@@ -4,97 +4,97 @@
   "speaker": "ルビア",
   "box": "line",
   "jp": "ねえ、ルカ、キールさん。\n学校ってどんな所？",
-  "en": ""
+  "en": "Say, Ruca, Keele,\nwhat's school like?"
  },
  {
   "id": "cv44_01.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "学校…ねぇ",
-  "en": ""
+  "en": "School, huh..."
  },
  {
   "id": "cv44_01.002",
   "speaker": "キール",
   "box": "line",
   "jp": "学校か。\nあそこはいい所だ。\n好きな勉強が好きなだけ出来る",
-  "en": ""
+  "en": "Ah, school. It's a wonderful\nplace. You can study whatever\nyou like, as much as you like."
  },
  {
   "id": "cv44_01.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "キールが行ってるのは大学だもんね。\nルビアが行くのは神学校でしょ？",
-  "en": ""
+  "en": "You go to a university\nthough, Keele. Rubia's going\nto a school for priests, right?"
  },
  {
   "id": "cv44_01.004",
   "speaker": "ルカ",
   "box": "line",
   "jp": "僕が通ってたのは、\nいわゆる私塾だからね。\nあまり参考にはならないかも",
-  "en": ""
+  "en": "And mine was just a\nsmall private school, so I\nmight not be much help..."
  },
  {
   "id": "cv44_01.005",
   "speaker": "キール",
   "box": "line",
   "jp": "でも、学生が集まって、\n勉学に勤しむ点では変わりはないさ",
-  "en": ""
+  "en": "They're all the same in one\nrespect. Students gather there and\ndevote themselves to their studies."
  },
  {
   "id": "cv44_01.006",
   "box": "other",
   "jp": "うーん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "cv44_01.007",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そういうのが聞きたいわけじゃなく、\nもっと青春とか友情とか、\n楽しげな話がいいなー",
-  "en": ""
+  "en": "That's not what I want to hear.\nTell me something fun, about\nfriendship and youth and stuff!"
  },
  {
   "id": "cv44_01.008",
   "speaker": "キール",
   "box": "line",
   "jp": "ぼ、ぼくは学問一筋だからな！\nそういう事に関心は無い！",
-  "en": ""
+  "en": "I-I live for my studies! I have no\ninterest in that sort of thing!"
  },
  {
   "id": "cv44_01.009",
   "speaker": "ルカ",
   "box": "line",
   "jp": "僕も…、そのなんて言うか…、\n医者を目指して勉強ばっかり\nだったから…、ええっと…",
-  "en": ""
+  "en": "Me too... I mean, how do I put it...\nI wanted to be a doctor, so I just\nstudied all the time, and, um..."
  },
  {
   "id": "cv44_01.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "…その方面、苦手なのね",
-  "en": ""
+  "en": "...Not your best subject, I see."
  },
  {
   "id": "cv44_01.011",
   "speaker": "キール",
   "box": "line",
   "jp": "その代わり、\n成績はいつも上位だったぞ！",
-  "en": ""
+  "en": "In exchange, my grades\nwere always near the top!"
  },
  {
   "id": "cv44_01.012",
   "speaker": "ルカ",
   "box": "line",
   "jp": "僕も！",
-  "en": ""
+  "en": "Mine too!"
  },
  {
   "id": "cv44_01.013",
   "speaker": "ルビア",
   "box": "line",
   "jp": "勉強以外にする事が無かったって事？",
-  "en": ""
+  "en": "You mean you had\nnothing to do BUT study?"
  },
  {
   "id": "cv44_01.014",
@@ -113,6 +113,6 @@
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ、やだ。\n図星だったのね",
-  "en": ""
+  "en": "Oh, dear. I hit the nail\non the head, didn't I?"
  }
 ]

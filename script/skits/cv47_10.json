@@ -4,70 +4,70 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "うっへ、弓矢使い二人もいるじゃん。\nパーティバランス悪ッ",
-  "en": ""
+  "en": "Eww, we've got TWO archers?\nThis party's balance is terrible."
  },
  {
   "id": "cv47_10.001",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "そんな事いうもんじゃないよ。\nちゃんと考えがあっての\n編成なんだろうからさ",
-  "en": ""
+  "en": "You shouldn't say things like\nthat. I'm sure someone put\nreal thought into this lineup."
  },
  {
   "id": "cv47_10.002",
   "speaker": "チェスター",
   "box": "line",
   "jp": "考えって、なんだよ？",
-  "en": ""
+  "en": "Thought? What sorta thought?"
  },
  {
   "id": "cv47_10.003",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "いや、そこまでわからないけどさ",
-  "en": ""
+  "en": "Well, that much I don't know."
  },
  {
   "id": "cv47_10.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "あたしいれば弓の援護なんて\nいらないんじゃないの？",
-  "en": ""
+  "en": "If you've got me, who\nneeds bows for support?"
  },
  {
   "id": "cv47_10.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "へっ、そいつぁどーかな。\n放物線を描く矢の軌道をなめんじゃねぇぞ",
-  "en": ""
+  "en": "Heh, I wouldn't be so sure.\nDon't underestimate an\narrow that flies in an arc."
  },
  {
   "id": "cv47_10.006",
   "speaker": "イリア",
   "box": "line",
   "jp": "どーいう意味？",
-  "en": ""
+  "en": "Meaning what?"
  },
  {
   "id": "cv47_10.007",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "つまり、直線にしか飛ばない銃弾より、\n便利な場合があるって事さ",
-  "en": ""
+  "en": "Meaning, bullets only fly straight.\nSometimes an arrow is handier."
  },
  {
   "id": "cv47_10.008",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "例えば…、岩の向こうに敵が\n隠れてたら、銃弾だと当てられないだろ？",
-  "en": ""
+  "en": "For example... if an enemy's\nhiding behind a rock, you can't\nhit them with a bullet, right?"
  },
  {
   "id": "cv47_10.009",
   "speaker": "イリア",
   "box": "line",
   "jp": "岩ごとぶち抜いて、\nハチの巣にしちゃえばいいじゃん？",
-  "en": ""
+  "en": "Just blast 'em full of\nholes, rock and all!"
  },
  {
   "id": "cv47_10.010",
@@ -80,6 +80,6 @@
   "speaker": "チェスター",
   "box": "line",
   "jp": "遠距離からの援護を\nイリアだけにしなかった編成の意図が\nわかったような気がするぜ…",
-  "en": ""
+  "en": "I think I'm startin' to see\nwhy they didn't leave Illia as\nour only long-range support..."
  }
 ]

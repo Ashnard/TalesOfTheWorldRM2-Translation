@@ -4,56 +4,56 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "ルカさん、\nホールの掃除をお願い\nしたいんですが",
-  "en": ""
+  "en": "Ruca, would you\nplease clean the hall?"
  },
  {
   "id": "cv46_01.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、うん、やっておくよ",
-  "en": ""
+  "en": "Oh, sure, I'll do it."
  },
  {
   "id": "cv46_01.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "ルカさん、今よろしゅうございます〜？\n晩御飯の下ごしらえを手伝って\nいただきたいんですけど…",
-  "en": ""
+  "en": "Ruca, dear, do you have a\nmoment? I was hoping you could\nhelp me get dinner ready..."
  },
  {
   "id": "cv46_01.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "えーっと、じゃあ、\nホールの掃除が終わったら\nそっち行くよ",
-  "en": ""
+  "en": "Um, okay. I'll come over once\nI've finished cleaning the hall."
  },
  {
   "id": "cv46_01.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "お願いしますね〜",
-  "en": ""
+  "en": "I'll be counting on you!"
  },
  {
   "id": "cv46_01.005",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ねえ、ルカ。\n帳簿の整理を手伝って\nもらえないかな？",
-  "en": ""
+  "en": "Say, Ruca, could you help me\nsort out the account books?"
  },
  {
   "id": "cv46_01.006",
   "speaker": "ルカ",
   "box": "line",
   "jp": "いいよ、急ぎじゃないなら、\n掃除と晩御飯の下ごしらえの後に\nなるけど…",
-  "en": ""
+  "en": "Sure. If you're not in a hurry,\nthat is. It'll have to be after\nthe cleaning and the cooking..."
  },
  {
   "id": "cv46_01.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "あ、うん。\nすぐじゃなくていいの。\n手が空いたらお願いね",
-  "en": ""
+  "en": "Oh, sure. It doesn't have to be right\naway. Whenever you have time."
  },
  {
   "id": "cv46_01.008",
@@ -66,69 +66,69 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "あのルカとかいう子。\nなかなか便利そうですね",
-  "en": ""
+  "en": "That boy, Ruca. He seems\nrather handy to have around."
  },
  {
   "id": "cv46_01.010",
   "speaker": "ティア",
   "box": "line",
   "jp": "…お人よしが過ぎて、他人に\n利用されてるんじゃないでしょうか？",
-  "en": ""
+  "en": "...Isn't he too kind for his\nown good? I think people\nare taking advantage of him."
  },
  {
   "id": "cv46_01.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "その通りです。\nですが本人が嫌がらないなら\n問題ありませんよ",
-  "en": ""
+  "en": "Quite so. But if the boy himself\ndoesn't object, there's no problem."
  },
  {
   "id": "cv46_01.012",
   "speaker": "ティア",
   "box": "line",
   "jp": "抱え込み過ぎて、\n自滅してしまうんじゃ…",
-  "en": ""
+  "en": "He'll take on too much and\nend up ruining himself..."
  },
  {
   "id": "cv46_01.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それも本人のせいですよ。\n組織においては物事の責任の所在が\n何よりも大切です",
-  "en": ""
+  "en": "That would be his own fault as\nwell. In an organization, nothing\nmatters more than who is to blame."
  },
  {
   "id": "cv46_01.014",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ルカのような人間は部下として\n重宝しますよ。\n身代わり要員として",
-  "en": ""
+  "en": "Someone like Ruca would\nmake a most valuable\nsubordinate. As a scapegoat."
  },
  {
   "id": "cv46_01.015",
   "speaker": "ルカ",
   "box": "line",
   "jp": "え？　あの…、僕を呼びましたか？",
-  "en": ""
+  "en": "Huh? Um... did you call me?"
  },
  {
   "id": "cv46_01.016",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ええ、あなたが部下なら\n良かったのに、と話をしていたところです",
-  "en": ""
+  "en": "Yes, I was just saying how I wish\nyou were one of my subordinates."
  },
  {
   "id": "cv46_01.017",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そ、そうですか？\nありがとうございます。\nじゃあ、用事があるので失礼しますね",
-  "en": ""
+  "en": "R-Really? Thank you very\nmuch! Well, I have things to\ndo, so please excuse me."
  },
  {
   "id": "cv46_01.018",
   "speaker": "ティア",
   "box": "line",
   "jp": "ほんと、お人よしね。\n大丈夫かしら……",
-  "en": ""
+  "en": "He really is too nice.\nWill he be all right......?"
  }
 ]

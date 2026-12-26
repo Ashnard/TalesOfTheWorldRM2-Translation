@@ -4,34 +4,34 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "スパーダ。\nおまえって、騎士になりたいんだって？",
-  "en": ""
+  "en": "Spada. I hear you\nwant to be a knight."
  },
  {
   "id": "cv52_08.001",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "まあな。\nけど、なりたくてなれるもんじゃねェさ。\n受け継ぐ資産とか領地とかがねェもん",
-  "en": ""
+  "en": "I guess. But it ain't somethin' you\ncan be just 'cause you want to.\nI've got no land or money comin'."
  },
  {
   "id": "cv52_08.002",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "なって後悔するより、\nいいんじゃねえか？",
-  "en": ""
+  "en": "Better than becoming one\nand regretting it, right?"
  },
  {
   "id": "cv52_08.003",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "しねェよ。\nするワケねーだろ？",
-  "en": ""
+  "en": "I wouldn't. No way would I regret it!"
  },
  {
   "id": "cv52_08.004",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "…だったらいいけどな",
-  "en": ""
+  "en": "...I hope you're right."
  }
 ]

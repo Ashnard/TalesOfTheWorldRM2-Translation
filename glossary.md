@@ -219,8 +219,33 @@ Status: style and names approved with the pilot (D11). Rows marked ? are our own
 | レイズデッド | Raise Dead |  |  |  |
 | ファイアボール | Fireball |  |  |  |
 | インディグネイション | Indignation |  |  |  |
+| エルロン | Aileron |  |  | Elron |
+| レイモーン | Leymon |  |  | Reimone |
+| ガジュマ | Gajuma |  |  |  |
+| ヴァレンス | Valens |  |  |  |
+| ベルフォルマ | Belforma |  |  |  |
+| ファブレ | Fabre |  |  |  |
+| ワイルダー | Wilder |  |  |  |
+| マクストン | Maxton |  |  |  |
+| アルベイン流 | Albane |  |  |  |
+| レグルス流 | Regulus |  |  |  |
+| アミィ | Ami |  |  |  |
+| ノーマ | Norma |  |  |  |
+| フレン | Flynn |  |  |  |
+| トクナガ | Tokunaga |  |  |  |
+| リカンツ | Lycanth |  |  |  |
+| テレジア | Terresia |  |  |  |
+| ザーフィアス | Zaphias |  |  |  |
+| クーリッジ | Coolidge |  |  |  |
+| フィリア・ボム | Philia Bomb |  |  |  |
+| 笛岩 | Whistling Rock |  |  |  |
+| 月光虫 | moonlight bug |  |  |  |
+| マグネエラ | Magneela |  |  |  |
+| 泡吹きサンゴ | bubble coral |  |  |  |
+| 精霊台石 | Spirit Tablet |  |  |  |
+| 闘技場 | Arena |  |  |  |
 
-Not enforced: マナ mana; 負 negativity; 負の想念 negative thoughts; 精霊 spirit; 秘奥義 mystic arte; 奥義 arcane arte; 術 spell,
+Not enforced: 親善大使 goodwill ambassador; マナ mana; 負 negativity; 負の想念 negative thoughts; 精霊 spirit; 秘奥義 mystic arte; 奥義 arcane arte; 術 spell,
 技 arte; オーバーリミッツ Over Limit; 称号 title; 依頼 request; 名声 fame; 世界樹の落し子 child of the World Tree.
 晶霊 craymel; ピコハン Pow Hammer; ケンダマ kendama; 魚介肉 Fish Paste; グミの元 Gel Base; 魔王 Demon King; 魔族 fiend; 特技 base arte, 秘技 master arte. Game titles shortened as the game does: ToP, ToD2.
 Items, artes and dishes as in `script/system/items.json` and `artes.json`: search there before naming one. Classes as in `script/system/names.json`; enemies as in `script/system/enemies.json`.

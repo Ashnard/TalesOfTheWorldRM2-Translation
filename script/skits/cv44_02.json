@@ -4,109 +4,109 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "ねえ、ルビア。\nリッド見なかった？",
-  "en": ""
+  "en": "Hey, Rubia, have you seen Reid?"
  },
  {
   "id": "cv44_02.001",
   "speaker": "ルビア",
   "box": "line",
   "jp": "えっと…、ごめん。\nあたし、わかんない",
-  "en": ""
+  "en": "Um... Sorry, I don't\nknow where he is."
  },
  {
   "id": "cv44_02.002",
   "speaker": "リッド",
   "box": "line",
   "jp": "あ？　なんか用か？",
-  "en": ""
+  "en": "Huh? You need me for something?"
  },
  {
   "id": "cv44_02.003",
   "speaker": "ファラ",
   "box": "line",
   "jp": "どこ行ってたのよ？\n探したんだから",
-  "en": ""
+  "en": "Where have you been? I was\nlooking all over for you!"
  },
  {
   "id": "cv44_02.004",
   "speaker": "リッド",
   "box": "line",
   "jp": "悪ぃ、ボンヤリ空眺めてたら、\n寝ちまってたんだ",
-  "en": ""
+  "en": "My bad. I was just starin' up\nat the sky, and I dozed off."
  },
  {
   "id": "cv44_02.005",
   "speaker": "ファラ",
   "box": "line",
   "jp": "もう、しょうがないな〜。\n今オムレツ作ったんだけど、\n食べる？",
-  "en": ""
+  "en": "Honestly, you're hopeless. I just\nmade an omelette. Want some?"
  },
  {
   "id": "cv44_02.006",
   "speaker": "リッド",
   "box": "line",
   "jp": "お、もちろん！\nへへ、行こーぜぇ",
-  "en": ""
+  "en": "Whoa, you bet! Heheh, let's go!"
  },
  {
   "id": "cv44_02.007",
   "box": "choice",
   "jp": "羨ましがる",
-  "en": ""
+  "en": "Be envious"
  },
  {
   "id": "cv44_02.008",
   "box": "choice",
   "jp": "妬む",
-  "en": ""
+  "en": "Be jealous"
  },
  {
   "id": "cv44_02.009",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうね…。\n仲良さそう",
-  "en": ""
+  "en": "Yeah... They seem so close."
  },
  {
   "id": "cv44_02.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "○○も\nオムレツが食べたいの？",
-  "en": ""
+  "en": "Do you want an\nomelette too, ○○?"
  },
  {
   "id": "cv44_02.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "なーんてね",
-  "en": ""
+  "en": "Just kidding."
  },
  {
   "id": "cv44_02.012",
   "speaker": "ルビア",
   "box": "line",
   "jp": "なんであたし、カイウスと\nケンカばっかりしてんのかな…",
-  "en": ""
+  "en": "Why am I always\nfighting with Caius...?"
  },
  {
   "id": "cv44_02.013",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ファラみたいに何か作って\nあげたりすれば…",
-  "en": ""
+  "en": "Maybe if I made him something,\nthe way Farah does..."
  },
  {
   "id": "cv44_02.014",
   "speaker": "ルビア",
   "box": "line",
   "jp": "って、あたし、\nカイウスの好物すら知らないわ…！",
-  "en": ""
+  "en": "Wait, I don't even know\nwhat food Caius likes...!"
  },
  {
   "id": "cv44_02.015",
   "speaker": "ルビア",
   "box": "line",
   "jp": "もっと、基本的な事から始めないとね…。\nは〜あ…、まずペンじゃなく\n包丁で料理出来るようにならなきゃ",
-  "en": ""
+  "en": "I'd better start with the basics...\nHaaah... First I need to learn to\ncook with a knife, not a pen."
  }
 ]

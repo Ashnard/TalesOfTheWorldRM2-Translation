@@ -4,179 +4,179 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "たぁ！　とぉ！　ほあ！\nおぁたたたたた！",
-  "en": ""
+  "en": "Taaah! Toooh! Hwaaah!\nOoowatatatata!"
  },
  {
   "id": "cv47_03.001",
   "speaker": "コレット",
   "box": "line",
   "jp": "イリア、何してんの？",
-  "en": ""
+  "en": "What are you doing, Illia?"
  },
  {
   "id": "cv47_03.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "ん、見てわかんでしょ？\nハタキを掛けてんの",
-  "en": ""
+  "en": "Huh? Can't you tell? I'm dusting."
  },
  {
   "id": "cv47_03.003",
   "speaker": "コレット",
   "box": "line",
   "jp": "わー、えらいねぇ",
-  "en": ""
+  "en": "Wow, good for you!"
  },
  {
   "id": "cv47_03.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "仕方ないでしょ〜？\n船の改造する為に、\nそこら中ひっかきまわしてんじゃん",
-  "en": ""
+  "en": "Well, I've got no choice! They're\nturning the whole place upside\ndown to remodel the ship."
  },
  {
   "id": "cv47_03.005",
   "speaker": "イリア",
   "box": "line",
   "jp": "あたし船酔いでフラッフラなのに、\nホコリ立ちまくりだから、\n寝るに寝れなくってさぁ〜",
-  "en": ""
+  "en": "I'm already woozy from being\nseasick, and now there's dust\neverywhere, so I can't even sleep!"
  },
  {
   "id": "cv47_03.006",
   "speaker": "コレット",
   "box": "line",
   "jp": "ふーん。\n船酔い、だいじょぶ？",
-  "en": ""
+  "en": "Ohh. Are you okay?\nWith the seasickness?"
  },
  {
   "id": "cv47_03.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "寝てるより、動いてる方が楽かも。\nハタキ掛けって\nストレス解消にもなるし〜",
-  "en": ""
+  "en": "Moving around might actually\nbe better than lying down. And\ndusting's great for stress!"
  },
  {
   "id": "cv47_03.008",
   "speaker": "イリア",
   "box": "line",
   "jp": "やっ！　はっ！　てりゃあ〜〜！",
-  "en": ""
+  "en": "Yah! Hah! Teryaaaah!"
  },
  {
   "id": "cv47_03.009",
   "speaker": "ルーク",
   "box": "line",
   "jp": "おお？　何大暴れしてんだ？",
-  "en": ""
+  "en": "Whoa! What are you\ngoing berserk for?"
  },
  {
   "id": "cv47_03.010",
   "speaker": "コレット",
   "box": "line",
   "jp": "イリアを見てるのよ。\nルークは何してんの？",
-  "en": ""
+  "en": "I'm watching Illia. What\nare you doing, Luke?"
  },
  {
   "id": "cv47_03.011",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あ〜…、\n船の改造でみんな忙しくしてんだろ？\n何か手伝おうかと思ってたんだけど…",
-  "en": ""
+  "en": "Uh... Everyone's busy remodeling\nthe ship, right? I figured I'd help\nout or something, but..."
  },
  {
   "id": "cv47_03.012",
   "speaker": "ルーク",
   "box": "line",
   "jp": "邪魔だから大人しくしてろって、\nあの野郎…",
-  "en": ""
+  "en": "I got told I'm in the way, so sit\nstill and behave. That jerk..."
  },
  {
   "id": "cv47_03.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "ガイに言われたの？",
-  "en": ""
+  "en": "Did Guy say that?"
  },
  {
   "id": "cv47_03.014",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ああ、ガイにな",
-  "en": ""
+  "en": "Yeah. Guy did."
  },
  {
   "id": "cv47_03.015",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あとティアとジェイドとアニスに",
-  "en": ""
+  "en": "And Tear, and Jade, and Anise."
  },
  {
   "id": "cv47_03.016",
   "speaker": "コレット",
   "box": "line",
   "jp": "じゃあ、私と同じだね。\n私も離れておくように言われたの",
-  "en": ""
+  "en": "Then you're just like me! They\ntold me to stay away, too."
  },
  {
   "id": "cv47_03.017",
   "speaker": "コレット",
   "box": "line",
   "jp": "近くで転んじゃったら\n助けられないからってね。\nみんな優しいね〜",
-  "en": ""
+  "en": "They said if I trip near them, they\ncan't save me. Everyone's so nice!"
  },
  {
   "id": "cv47_03.018",
   "box": "other",
   "jp": "（優しいのか？　それって）",
-  "en": ""
+  "en": "(Is that... nice?)"
  },
  {
   "id": "cv47_03.019",
   "box": "other",
   "jp": "（邪魔だ！　って直球で言わないだけ\n　優しいんじゃない？）",
-  "en": ""
+  "en": "(Well, it's nicer than saying \"You're\nin the way!\" right to her face.)"
  },
  {
   "id": "cv47_03.020",
   "speaker": "ルーク",
   "box": "line",
   "jp": "…それじゃ、ま、あぶれ者同士\n仲良くやろーぜ",
-  "en": ""
+  "en": "...Well, whatever. Guess us\nrejects should stick together."
  },
  {
   "id": "cv47_03.021",
   "speaker": "イリア",
   "box": "line",
   "jp": "あたしは掃除してんの！\nあぶれてないってば！",
-  "en": ""
+  "en": "I'm CLEANING here!\nI am NOT a reject!"
  },
  {
   "id": "cv47_03.022",
   "speaker": "コレット",
   "box": "line",
   "jp": "あ、そうだったよね。\nごめんね、掃除してるように\n見えないから…",
-  "en": ""
+  "en": "Oh, that's right. I'm sorry, it just\ndoesn't look like you're cleaning..."
  },
  {
   "id": "cv47_03.023",
   "speaker": "イリア",
   "box": "line",
   "jp": "んがっ！！\nはい邪魔！！　ハタキ掛けの邪魔！\nあっちいってちょーだい！",
-  "en": ""
+  "en": "Nngh!! Okay, you're in the way!!\nIn the way of my dusting! Go\naway, please and thank you!"
  },
  {
   "id": "cv47_03.024",
   "speaker": "ルーク",
   "box": "line",
   "jp": "おまえのハタキ掛けって、\n部屋の壁、ぶっ叩き回る事なわけ？",
-  "en": ""
+  "en": "So your idea of dusting is beating\nthe crap out of the walls?"
  },
  {
   "id": "cv47_03.025",
   "speaker": "イリア",
   "box": "line",
   "jp": "うっさーい！\nとっとと消えなさい！",
-  "en": ""
+  "en": "Shut UP! Get lost already!"
  }
 ]

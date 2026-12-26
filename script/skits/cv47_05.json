@@ -4,33 +4,33 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ル〜カ、○○に\nガレット地方まで付いてって\n迷惑とか掛けてないでしょうね？",
-  "en": ""
+  "en": "Rucaaa, you went all the way\nto Galette with ○○. You\nweren't a nuisance, were you?"
  },
  {
   "id": "cv47_05.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ど、どうだろ…。\n僕自信ないや",
-  "en": ""
+  "en": "I-I don't know... I'm not too sure..."
  },
  {
   "id": "cv47_05.002",
   "box": "choice",
   "jp": "頑張ってた",
-  "en": ""
+  "en": "Ruca worked hard"
  },
  {
   "id": "cv47_05.003",
   "box": "choice",
   "jp": "それなりだった",
-  "en": ""
+  "en": "Ruca did all right"
  },
  {
   "id": "cv47_05.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "ま、そういうしかないかもね。\n本人を目の前にしちゃあ",
-  "en": ""
+  "en": "Well, I guess you'd have to say\nthat. With him standing right there."
  },
  {
   "id": "cv47_05.005",
@@ -43,76 +43,76 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ま、迷惑掛けてないってだけ\n良かったじゃん？",
-  "en": ""
+  "en": "Well, at least you weren't a\nnuisance. That's something, right?"
  },
  {
   "id": "cv47_05.007",
   "speaker": "ルカ",
   "box": "line",
   "jp": "う、うん。\nそうだね、足手まといって\n言われなくてよかった…",
-  "en": ""
+  "en": "Y-Yeah. I'm just glad\nnobody called me a burden..."
  },
  {
   "id": "cv47_05.008",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "ふむ、アニーやヴェイグの評価とは\n随分違っているな",
-  "en": ""
+  "en": "Hm. That is very different from\nwhat Annie and Veigue told me."
  },
  {
   "id": "cv47_05.009",
   "speaker": "ルカ",
   "box": "line",
   "jp": "え？\n…もっと悪かったんですか？",
-  "en": ""
+  "en": "Huh? ...Was it even worse?"
  },
  {
   "id": "cv47_05.010",
   "speaker": "マオ",
   "box": "line",
   "jp": "ちがうヨ！\nだーい活躍だったってさ♪",
-  "en": ""
+  "en": "No way! They said\nyou were AWESOME♪"
  },
  {
   "id": "cv47_05.011",
   "speaker": "マオ",
   "box": "line",
   "jp": "見た目通り、冷静で的確な判断で、\n見た目以上に勇敢だったって！",
-  "en": ""
+  "en": "They said you're as\ncool-headed as you look, and\nway braver than you look!"
  },
  {
   "id": "cv47_05.012",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "そうだ。\n戦士の資質は充分だ",
-  "en": ""
+  "en": "Indeed. You have all the\nmakings of a warrior."
  },
  {
   "id": "cv47_05.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "…なーによぅ。\nベタボメじゃない。\nつまんない…",
-  "en": ""
+  "en": "...Whaaat? They're gushing\nover you. Well, that's no fun..."
  },
  {
   "id": "cv47_05.014",
   "speaker": "ルカ",
   "box": "line",
   "jp": "もう…、何を期待してたんだろ…",
-  "en": ""
+  "en": "Come on... What were\nyou hoping for...?"
  },
  {
   "id": "cv47_05.015",
   "speaker": "マオ",
   "box": "line",
   "jp": "落ち込んだキミを\n慰めたかったんじゃないの？",
-  "en": ""
+  "en": "Maybe she wanted to cheer\nyou up when you were down?"
  },
  {
   "id": "cv47_05.016",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…そうは見えなかったがな",
-  "en": ""
+  "en": "...It did not look that way to me."
  }
 ]

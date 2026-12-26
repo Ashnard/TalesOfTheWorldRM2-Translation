@@ -14,6 +14,7 @@
 
 ## From the story and skit agents
 - [ ] Hearts: where the Japanese has ￥ (draws a heart) and the English ♪ or nothing, put ￥ back
+- [ ] Arena menu, shop and ship names must match in talk and menus
 - [ ] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room")
 - [ ] Niata's riddle: ev1306_1.003/.005/.007 = ev1504.006 = ev1809.000, word for word
 - [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen

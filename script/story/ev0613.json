@@ -52,182 +52,182 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "…妙な船だな",
-  "en": ""
+  "en": "...This is one weird ship."
  },
  {
   "id": "ev0613.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "妙な船とは失敬ですね！",
-  "en": ""
+  "en": "How rude! There's nothing\nweird about my ship!"
  },
  {
   "id": "ev0613.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあまあ、船長…。\n船の価値は見た目ではありませんよ",
-  "en": ""
+  "en": "Now, now, Captain... A ship's\nworth isn't in its looks."
  },
  {
   "id": "ev0613.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それで、あなた達はどちら様でしょう。\nひょっとして\n依頼をしに来られたんですか？",
-  "en": ""
+  "en": "And who might you two be?\nHave you come to us with\na request, by any chance?"
  },
  {
   "id": "ev0613.012",
   "speaker": "エステル",
   "box": "line",
   "jp": "依頼…って…。\nあの、ここは一体…？",
-  "en": ""
+  "en": "A... request? Um, what\nexactly is this place...?"
  },
  {
   "id": "ev0613.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "ここはバンエルティア号。\n漂泊のギルド、アドリビトムの本部ですよ。\nそしてボクが船長のチャットです",
-  "en": ""
+  "en": "This is the Van Eltia, home of\nthe drifting guild Ad Libitum.\nAnd I'm Chat, the captain."
  },
  {
   "id": "ev0613.014",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "私はジェイド。\nどうぞお見知りおきを",
-  "en": ""
+  "en": "My name is Jade. I'm delighted\nto make your acquaintance."
  },
  {
   "id": "ev0613.015",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ギルド…だと？\nこんな所で活動してるとはな",
-  "en": ""
+  "en": "A guild...? Didn't think there'd be\none working out of a place like this."
  },
  {
   "id": "ev0613.016",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ちょうどいい。\n匿ってもらえないか？\nオレはユーリ、で、こっちは…",
-  "en": ""
+  "en": "Good timing. Could you hide\nus here? I'm Yuri, and this is..."
  },
  {
   "id": "ev0613.017",
   "speaker": "エステル",
   "box": "line",
   "jp": "あ、あのエステリーゼって言います",
-  "en": ""
+  "en": "Um, my name is Estellise."
  },
  {
   "id": "ev0613.018",
   "speaker": "チャット",
   "box": "line",
   "jp": "依頼という事ですね！\nいいでしょう、引き受けました！",
-  "en": ""
+  "en": "So you do have a request!\nVery well, we accept!"
  },
  {
   "id": "ev0613.019",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "素性も聞かないんですか？",
-  "en": ""
+  "en": "Without even asking who they are?"
  },
  {
   "id": "ev0613.020",
   "speaker": "チャット",
   "box": "line",
   "jp": "船長の言う事に従えないと？",
-  "en": ""
+  "en": "Are you questioning\nyour captain's orders?"
  },
  {
   "id": "ev0613.021",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はいはい、アイアイサー",
-  "en": ""
+  "en": "Yes, yes. Aye aye, Captain."
  },
  {
   "id": "ev0613.022",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "依頼…って、\nつまり金がいるって事か？",
-  "en": ""
+  "en": "A request... Meaning,\nyou want money?"
  },
  {
   "id": "ev0613.023",
   "speaker": "エステル",
   "box": "line",
   "jp": "持ち合わせはあまりありませんけど…、\nこういう場合、どうすればいいんです？",
-  "en": ""
+  "en": "We don't have very much\nwith us... What should we\ndo in a case like this?"
  },
  {
   "id": "ev0613.024",
   "speaker": "チャット",
   "box": "line",
   "jp": "なるほど。\n…では、こうしましょう",
-  "en": ""
+  "en": "I see. ...Then how about this?"
  },
  {
   "id": "ev0613.025",
   "speaker": "チャット",
   "box": "line",
   "jp": "ギルドの構成員になるのはどうです？\n働きながらほとぼりを冷ませばいいんです。\nもちろん、追っ手からは保護しますよ",
-  "en": ""
+  "en": "Why not join the guild? Work here\nuntil things cool down. We'll protect\nyou from pursuers, of course."
  },
  {
   "id": "ev0613.026",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあ、そんなところですね。\nどうです、ユーリにエステリーゼ？\nこの条件飲めますか？",
-  "en": ""
+  "en": "Well, that sounds about right.\nWhat do you say, Yuri, Estellise?\nDo you accept these terms?"
  },
  {
   "id": "ev0613.027",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ふーん、悪くないな。\nいいぜ",
-  "en": ""
+  "en": "Hmm, not bad. Sure."
  },
  {
   "id": "ev0613.028",
   "speaker": "エステル",
   "box": "line",
   "jp": "あ、あのユーリがそう言うんであれば…。\nはい、わたしも…",
-  "en": ""
+  "en": "W-Well, if Yuri says\nso... Yes, I accept too."
  },
  {
   "id": "ev0613.029",
   "speaker": "チャット",
   "box": "line",
   "jp": "決まりました！\nこれでまた子分が増えましたよ！",
-  "en": ""
+  "en": "Then it's settled! Now I've\ngot even more underlings!"
  },
  {
   "id": "ev0613.030",
   "speaker": "エステル",
   "box": "line",
   "jp": "こ…ぶん…？",
-  "en": ""
+  "en": "Under... lings...?"
  },
  {
   "id": "ev0613.031",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はい、ようこそ。\n海賊チャットの一味へ",
-  "en": ""
+  "en": "Yes, welcome. To the\ncrew of Chat the pirate."
  },
  {
   "id": "ev0613.032",
   "speaker": "エステル",
   "box": "line",
   "jp": "か、海賊…ですって？",
-  "en": ""
+  "en": "P-Pirate, did you say?"
  },
  {
   "id": "ev0613.033",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "なんか、やっかいな所に\n飛び込んじまったようだな…",
-  "en": ""
+  "en": "Looks like we jumped right\ninto some trouble here..."
  },
  {
   "id": "ev0613.034",

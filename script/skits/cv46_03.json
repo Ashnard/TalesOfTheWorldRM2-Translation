@@ -4,95 +4,95 @@
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "そういえば、ルカってさぁ、\n勉強が得意だったよね",
-  "en": ""
+  "en": "Come to think of it, you were good\nat studying, weren't you, Ruca?"
  },
  {
   "id": "cv46_03.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "え、あ…、うん…。\nどうかな…？\nジーニアスほどじゃないと思うけど",
-  "en": ""
+  "en": "Huh? Oh... yeah... I guess...? Not\nas good as you though, Genis."
  },
  {
   "id": "cv46_03.002",
   "box": "choice",
   "jp": "ルカを褒める",
-  "en": ""
+  "en": "Praise Ruca"
  },
  {
   "id": "cv46_03.003",
   "box": "choice",
   "jp": "ジーニアスを褒める",
-  "en": ""
+  "en": "Praise Genis"
  },
  {
   "id": "cv46_03.004",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そそそ、そんな！\n僕なんか大した事ないってば…。\nうん、全然まだまだ…",
-  "en": ""
+  "en": "N-N-No way! I'm nothing\nspecial, really... I've still got\na long, long way to go..."
  },
  {
   "id": "cv46_03.005",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そうだよ。\nだって、リフィル先生の弟でしょ？\n彼の方がずーっと優秀だと思うな",
-  "en": ""
+  "en": "That's right. I mean, he's\nProfessor Raine's brother! I think\nhe's waaay smarter than me."
  },
  {
   "id": "cv46_03.006",
   "speaker": "ロイド",
   "box": "line",
   "jp": "そりゃ謙遜だろ？\nリフィル先生、おまえの事\nかなり褒めてたぜ",
-  "en": ""
+  "en": "You're just being modest,\nright? Professor Raine\nwas really praising you."
  },
  {
   "id": "cv46_03.007",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "うん、基礎を良く学んでいるってさ。\nボクって簡単な問題って飽きちゃうから\n基礎的な部分って嫌いなんだよね〜",
-  "en": ""
+  "en": "Yeah, she said you've learned your\nbasics well. Easy problems bore\nme, so I hate doing the basics."
  },
  {
   "id": "cv46_03.008",
   "speaker": "ロイド",
   "box": "line",
   "jp": "自慢すんじゃねーよ…、ったく",
-  "en": ""
+  "en": "Quit bragging already... Sheesh."
  },
  {
   "id": "cv46_03.009",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ともかく、剣士なのに勉強出来るなんて\nずるいぜ…。\n先生、おまえをダシにお説教すんだもんな",
-  "en": ""
+  "en": "Anyway, a swordsman who's good\nat studying is just unfair... The\nProfessor uses you to lecture me."
  },
  {
   "id": "cv46_03.010",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "「剣の稽古ばっかししてないで、\n　ルカみたいに文武両道に努めなさい」\nってね",
-  "en": ""
+  "en": "\"Don't just practice your sword.\nTrain both mind and body, like\nRuca does!\" she says."
  },
  {
   "id": "cv46_03.011",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ご、ごめん…。\n僕が勉強出来たばっかりに…",
-  "en": ""
+  "en": "S-Sorry... It's all because\nI'm so good at studying..."
  },
  {
   "id": "cv46_03.012",
   "speaker": "ロイド",
   "box": "line",
   "jp": "い、いや、謝られても…。\nんで、びみょーに自慢されてるし",
-  "en": ""
+  "en": "N-No, you don't have to apologize...\nWait, was that kind of a brag?"
  },
  {
   "id": "cv46_03.013",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "謙虚なのかどうか、わかんないよね…",
-  "en": ""
+  "en": "I can't tell if he's humble or not..."
  }
 ]

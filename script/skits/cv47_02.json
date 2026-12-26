@@ -4,56 +4,56 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "イリアさんの銃って、\nひょっとして最新式ですか？",
-  "en": ""
+  "en": "Illia, are those guns of yours by\nany chance the latest model?"
  },
  {
   "id": "cv47_02.001",
   "speaker": "イリア",
   "box": "line",
   "jp": "ああ、これ…？",
-  "en": ""
+  "en": "Huh? Oh, these...?"
  },
  {
   "id": "cv47_02.002",
   "speaker": "キール",
   "box": "line",
   "jp": "ちょっと見せてくれ",
-  "en": ""
+  "en": "Let me see them for a moment."
  },
  {
   "id": "cv47_02.003",
   "speaker": "イリア",
   "box": "line",
   "jp": "ま、いいけど",
-  "en": ""
+  "en": "Sure, whatever."
  },
  {
   "id": "cv47_02.004",
   "speaker": "ティア",
   "box": "line",
   "jp": "私の師匠も、銃を使っていたの。\n見ていると懐かしくなるわ",
-  "en": ""
+  "en": "My mentor used guns, too.\nLooking at them takes me back."
  },
  {
   "id": "cv47_02.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "前込め式じゃありませんね。\n後込め…、ですか",
-  "en": ""
+  "en": "They're not muzzle-loaders. So\nthey load... from the breech?"
  },
  {
   "id": "cv47_02.006",
   "speaker": "キール",
   "box": "line",
   "jp": "それだけじゃない。\nシリンダーの連発式だぞ",
-  "en": ""
+  "en": "That's not all. They have cylinders.\nThey can fire repeatedly!"
  },
  {
   "id": "cv47_02.007",
   "speaker": "ティア",
   "box": "line",
   "jp": "弾丸もカートリッジ方式ね。\n師匠の銃とは全然違うわ。\nこれは凄い物よ…",
-  "en": ""
+  "en": "They even use cartridges.\nThey're nothing like my mentor's.\nThese are remarkable..."
  },
  {
   "id": "cv47_02.008",
@@ -65,90 +65,90 @@
   "id": "cv47_02.009",
   "box": "choice",
   "jp": "銃、キライなの？",
-  "en": ""
+  "en": "You don't like guns?"
  },
  {
   "id": "cv47_02.010",
   "box": "choice",
   "jp": "銃、凄いね",
-  "en": ""
+  "en": "Amazing guns!"
  },
  {
   "id": "cv47_02.011",
   "speaker": "イリア",
   "box": "line",
   "jp": "ん〜…、キライっていうか、\n興味ないのよね〜、全然",
-  "en": ""
+  "en": "Hmm... It's not that I don't like 'em.\nI'm just not interested, like, at all."
  },
  {
   "id": "cv47_02.012",
   "speaker": "イリア",
   "box": "line",
   "jp": "そーでしょ？",
-  "en": ""
+  "en": "I know, right?"
  },
  {
   "id": "cv47_02.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "っつってもあたし、銃にぜーんぜん\n関心ないんだけどね〜…",
-  "en": ""
+  "en": "Not that I care about\nguns. Like, AT ALL..."
  },
  {
   "id": "cv47_02.014",
   "speaker": "キール",
   "box": "line",
   "jp": "おい、これはとても立派な物だぞ。\nそれなのに、全然価値を\nわかってないんじゃないのか？",
-  "en": ""
+  "en": "Hey, these are truly splendid\npieces! Do you even understand\nwhat they're worth?"
  },
  {
   "id": "cv47_02.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "まったくですよ。\n勿体無い",
-  "en": ""
+  "en": "Seriously. What a waste."
  },
  {
   "id": "cv47_02.016",
   "speaker": "ティア",
   "box": "line",
   "jp": "命を預ける自分の武器よ。\nもっと愛情を持ってはどうなの？",
-  "en": ""
+  "en": "You trust your life to that\nweapon. Shouldn't you\nshow it a bit more love?"
  },
  {
   "id": "cv47_02.017",
   "speaker": "イリア",
   "box": "line",
   "jp": "うへぇ〜〜…、\nあたし責められてんじゃん",
-  "en": ""
+  "en": "Eww... Now I'm getting yelled at."
  },
  {
   "id": "cv47_02.018",
   "speaker": "イリア",
   "box": "line",
   "jp": "ってか、あたしの銃を\nどうしようと勝手でしょ？\nもう、みんなうっさいんだから…",
-  "en": ""
+  "en": "They're MY guns, so I can do\nwhat I want with 'em! Jeez,\nyou're all so annoying..."
  },
  {
   "id": "cv47_02.019",
   "speaker": "キール",
   "box": "line",
   "jp": "まあ、ぼくらが\nとやかく言う事じゃないが…",
-  "en": ""
+  "en": "Well, I suppose it's not our\nplace to tell you what to do..."
  },
  {
   "id": "cv47_02.020",
   "speaker": "ティア",
   "box": "line",
   "jp": "使いこなせているなら\nいいんだけど…",
-  "en": ""
+  "en": "As long as you can handle\nthem properly, I suppose..."
  },
  {
   "id": "cv47_02.021",
   "speaker": "チャット",
   "box": "line",
   "jp": "ルカさんの話じゃあ、\nバンバン撃つのが気持ちいいだけ\nらしいですよ？",
-  "en": ""
+  "en": "According to Ruca, she just\nenjoys blasting away with them."
  },
  {
   "id": "cv47_02.022",

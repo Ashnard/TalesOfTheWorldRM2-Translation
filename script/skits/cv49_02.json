@@ -4,132 +4,132 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ベルフォルマ家といえば\n武門の名家として有名だな",
-  "en": ""
+  "en": "The House of Belforma is\nrenowned as a distinguished\nfamily of warriors."
  },
  {
   "id": "cv49_02.001",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "スパーダ君の名を聞くだけで、\nその素性は容易に知られるだろう",
-  "en": ""
+  "en": "Spada, one need only hear your\nname to know your background."
  },
  {
   "id": "cv49_02.002",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "うへぇ、やっぱそーかぁ…。\n一応、貴族の出ってのは\n内緒にしとこうって思ってんだけどな",
-  "en": ""
+  "en": "Damn, I figured... I kinda\nwanted to keep the whole\nnoble birth thing a secret."
  },
  {
   "id": "cv49_02.003",
   "speaker": "すず",
   "box": "line",
   "jp": "なぜですか？",
-  "en": ""
+  "en": "Why is that?"
  },
  {
   "id": "cv49_02.004",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "だってよぉ、カッコ悪くねェ？",
-  "en": ""
+  "en": "'Cause, y'know, ain't it uncool?"
  },
  {
   "id": "cv49_02.005",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "いいトコのボンだから\nいきがっても周りが許してくれてたんだろ、\nみたいに思われんじゃねェかなって",
-  "en": ""
+  "en": "They'll figure I only got\naway with actin' tough\n'cause I was some rich kid."
  },
  {
   "id": "cv49_02.006",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "実際はどうだったのかね？",
-  "en": ""
+  "en": "And how was it, in truth?"
  },
  {
   "id": "cv49_02.007",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "親はオレに甘ェつうか、完全放置だったな。\nだって兄貴が六人もいるんだぜ。\n領地も財産も継がせてもらえねェんだ",
-  "en": ""
+  "en": "My folks just left me to myself.\nI got six big brothers. No land\nor money's comin' my way."
  },
  {
   "id": "cv49_02.008",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "だから見かねて、執事のじいが\nオレの面倒みてくれたっけな",
-  "en": ""
+  "en": "So our old butler felt\nsorry for me, and he's the\none who looked after me."
  },
  {
   "id": "cv49_02.009",
   "speaker": "すず",
   "box": "line",
   "jp": "跡目を継げない男子など\n必要ないという判断なのですね",
-  "en": ""
+  "en": "They judged that a son who\ncannot succeed the family\nis unnecessary, then."
  },
  {
   "id": "cv49_02.010",
   "speaker": "すず",
   "box": "line",
   "jp": "情を感じません。\nそれが貴族社会というものでしょうか",
-  "en": ""
+  "en": "I sense no love in that. Is that\nwhat noble society is like?"
  },
  {
   "id": "cv49_02.011",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "…どうかな。\nだが貴族は人の上に立つものとして\n宿命付けられた者だ",
-  "en": ""
+  "en": "...I wonder. But nobles are\nfated to stand above others."
  },
  {
   "id": "cv49_02.012",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "生き方には規範を求められる。\nその規範を守る精神が「誇り」に\n繋がる",
-  "en": ""
+  "en": "They must set an example by how\nthey live. The spirit to uphold\nthat example leads to \"pride\"."
  },
  {
   "id": "cv49_02.013",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "…じいと同じ様な事言いやがるぜ",
-  "en": ""
+  "en": "...You sound just like the old man."
  },
  {
   "id": "cv49_02.014",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "スパーダ君。\n家庭に事情はあるだろうが、\nそれで腐ってはいけない",
-  "en": ""
+  "en": "Spada, your family has its\ntroubles, no doubt, but you\nmust not let that spoil you."
  },
  {
   "id": "cv49_02.015",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "だからこそ誇りを保つんだ",
-  "en": ""
+  "en": "That is all the more reason\nto hold on to your pride."
  },
  {
   "id": "cv49_02.016",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "わかってらぁ！",
-  "en": ""
+  "en": "I know that!"
  },
  {
   "id": "cv49_02.017",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "家名なんてどうでもいい。\n生き様で騎士たる事を示す。\nこれがじいの教えだからなっ！",
-  "en": ""
+  "en": "Who cares about the family name?\nHow you live makes you a knight.\nThe old man taught me that!"
  },
  {
   "id": "cv49_02.018",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "…うむ、素晴らしい言葉だ。\n是非とも実践してくれたまえ",
-  "en": ""
+  "en": "...Yes, those are splendid words. By\nall means, put them into practice."
  }
 ]

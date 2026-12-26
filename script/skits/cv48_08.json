@@ -4,110 +4,110 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "あら、○○。\n丁度よかった。\n出来たてのピーチパイはいかが?",
-  "en": ""
+  "en": "Oh, ○○, perfect\ntiming. Would you like some\nfreshly baked peach pie?"
  },
  {
   "id": "cv48_08.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "マ〜、おいし！",
-  "en": ""
+  "en": "Mmm, scrumptious!"
  },
  {
   "id": "cv48_08.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "あの無口なヴェイグさんも\nこのピーチパイを前にすると\n無邪気な子どものように食べますからねぇ",
-  "en": ""
+  "en": "Even quiet Veigue goes after\nthis peach pie like an innocent\nlittle child, you know."
  },
  {
   "id": "cv48_08.003",
   "speaker": "クレア",
   "box": "line",
   "jp": "パニールさん、おかわりいかがですか？",
-  "en": ""
+  "en": "Would you like\nanother slice, Panille?"
  },
  {
   "id": "cv48_08.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "いえ、私はもういいわ。\n○○さん、\nもっといただきなさいな",
-  "en": ""
+  "en": "Oh, no, I've had enough. ○○,\ndear, you have some more!"
  },
  {
   "id": "cv48_08.005",
   "speaker": "クレア",
   "box": "line",
   "jp": "パニールさん。\nここのところ、食欲がないんじゃない？\nちょっと前は、たくさん食べていたのに",
-  "en": ""
+  "en": "Panille, haven't you lost your\nappetite lately? Not long ago\nyou were eating so much."
  },
  {
   "id": "cv48_08.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "えぇ…、ホラ、歳を取ると\n少ししか入らなくなるでしょ",
-  "en": ""
+  "en": "Oh... Well, you know, you can\nonly manage so much at my age."
  },
  {
   "id": "cv48_08.007",
   "speaker": "クレア",
   "box": "line",
   "jp": "まさか。\nそんなに急に歳をとったりはしないわ。\nひょっとしたら、病気かもしれない…",
-  "en": ""
+  "en": "That can't be. Nobody gets old\nthat suddenly. Maybe you're ill..."
  },
  {
   "id": "cv48_08.008",
   "speaker": "パニール",
   "box": "line",
   "jp": "な〜に、おおげさね〜。\nビョーキなんかに負ける\nパニールさんじゃなくってよ！",
-  "en": ""
+  "en": "Oh, don't make such a fuss! No\nillness could ever beat Panille!"
  },
  {
   "id": "cv48_08.009",
   "speaker": "パニール",
   "box": "line",
   "jp": "さー、\n洗濯物たたみに行こうかしら…っと",
-  "en": ""
+  "en": "Now then, time to go\nand fold the laundry..."
  },
  {
   "id": "cv48_08.010",
   "speaker": "パニール",
   "box": "line",
   "jp": "アイタタタ…、ヒザが…",
-  "en": ""
+  "en": "Ow, ow, ow... My knee..."
  },
  {
   "id": "cv48_08.011",
   "speaker": "クレア",
   "box": "line",
   "jp": "だいじょうぶ！？",
-  "en": ""
+  "en": "Are you all right!?"
  },
  {
   "id": "cv48_08.012",
   "speaker": "パニール",
   "box": "line",
   "jp": "イヤね〜、ホント。\nドジって足つっちゃったわ",
-  "en": ""
+  "en": "Oh, silly me! I went and\ngot a cramp in my leg."
  },
  {
   "id": "cv48_08.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "いいの、いいの。\n大丈夫よォ〜、ホント！",
-  "en": ""
+  "en": "Never mind, never\nmind! I'm fine, really!"
  },
  {
   "id": "cv48_08.014",
   "speaker": "クレア",
   "box": "line",
   "jp": "そう、だったらいいけど…",
-  "en": ""
+  "en": "Well, if you say so..."
  },
  {
   "id": "cv48_08.015",
   "box": "other",
   "jp": "（やっぱり、私これから\n　老化の時期に入るんだわ。\n　ナツナッツ族の宿命よね…）",
-  "en": ""
+  "en": "(So it's true. My old age\nis about to begin. It's the\nfate of all Natsunuts...)"
  }
 ]

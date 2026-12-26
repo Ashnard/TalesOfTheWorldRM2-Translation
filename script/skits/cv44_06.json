@@ -4,172 +4,172 @@
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ…",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "cv44_06.001",
   "speaker": "ルビア",
   "box": "line",
   "jp": "破れ…ちゃった？",
-  "en": ""
+  "en": "Did it... tear?"
  },
  {
   "id": "cv44_06.002",
   "box": "choice",
   "jp": "大丈夫？",
-  "en": ""
+  "en": "Are you okay?"
  },
  {
   "id": "cv44_06.003",
   "box": "choice",
   "jp": "破れちゃったね…",
-  "en": ""
+  "en": "It's torn, huh..."
  },
  {
   "id": "cv44_06.004",
   "speaker": "ルビア",
   "box": "line",
   "jp": "大丈夫…だけど、\nお気に入りのマントが…",
-  "en": ""
+  "en": "I'm okay... but my\nfavorite cape isn't..."
  },
  {
   "id": "cv44_06.005",
   "speaker": "ルビア",
   "box": "line",
   "jp": "うわ〜ん、\nお気に入りのマントだったのに〜",
-  "en": ""
+  "en": "Waaah! And it was my\nfavorite cape, too!"
  },
  {
   "id": "cv44_06.006",
   "speaker": "ルビア",
   "box": "line",
   "jp": "○○って\nお裁縫得意？",
-  "en": ""
+  "en": "○○, are you any\ngood at sewing?"
  },
  {
   "id": "cv44_06.007",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そんなわけないわよね…、\nキールじゃあるまいし",
-  "en": ""
+  "en": "Of course not... It's\nnot like you're Keele."
  },
  {
   "id": "cv44_06.008",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ、キールって\n実はお裁縫が得意らしいの。\nって、どうでもいいか、こんな事",
-  "en": ""
+  "en": "Oh, Keele's actually good\nat sewing, or so I hear. Not\nthat it matters right now."
  },
  {
   "id": "cv44_06.009",
   "speaker": "ルビア",
   "box": "line",
   "jp": "○○、\nお裁縫セット持ってない？",
-  "en": ""
+  "en": "○○, do you have a sewing kit?"
  },
  {
   "id": "cv44_06.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ないならキールにでも\n借りてこないと…",
-  "en": ""
+  "en": "If not, I'll have to go and\nborrow one from Keele..."
  },
  {
   "id": "cv44_06.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ、キールって\n実はお裁縫が得意らしいの。\nって、どうでもいいか、こんな事",
-  "en": ""
+  "en": "Oh, Keele's actually good\nat sewing, or so I hear. Not\nthat it matters right now."
  },
  {
   "id": "cv44_06.012",
   "speaker": "クレア",
   "box": "line",
   "jp": "あら、どうかしたの？\nルビア",
-  "en": ""
+  "en": "Oh, is something wrong, Rubia?"
  },
  {
   "id": "cv44_06.013",
   "speaker": "ミント",
   "box": "line",
   "jp": "マントが破れていますね。\n私が縫ってあげましょうか？",
-  "en": ""
+  "en": "Your cape is torn. Shall\nI sew it up for you?"
  },
  {
   "id": "cv44_06.014",
   "speaker": "ミント",
   "box": "line",
   "jp": "ちょっとお裁縫道具を取ってきますね",
-  "en": ""
+  "en": "I'll just go and get\nmy sewing things."
  },
  {
   "id": "cv44_06.015",
   "speaker": "クレア",
   "box": "line",
   "jp": "あ、ちょうど私持ってるわ。\nさっきまでヴェイグのズボンを\n繕っていたの",
-  "en": ""
+  "en": "Oh, I have some right here. I was\nmending Veigue's trousers just now."
  },
  {
   "id": "cv44_06.016",
   "speaker": "クレア",
   "box": "line",
   "jp": "これを使ってちょうだい",
-  "en": ""
+  "en": "Please, use these."
  },
  {
   "id": "cv44_06.017",
   "speaker": "ミント",
   "box": "line",
   "jp": "ありがとうございます、クレアさん",
-  "en": ""
+  "en": "Thank you very much, Claire."
  },
  {
   "id": "cv44_06.018",
   "speaker": "ミント",
   "box": "line",
   "jp": "じゃあ、ルビアさん。\nちょっと待っててくださいね",
-  "en": ""
+  "en": "Now then, Rubia, just\ngive me a moment."
  },
  {
   "id": "cv44_06.019",
   "speaker": "ルビア",
   "box": "line",
   "jp": "う、うん…",
-  "en": ""
+  "en": "O-Okay..."
  },
  {
   "id": "cv44_06.020",
   "speaker": "ミント",
   "box": "line",
   "jp": "はい、出来ました",
-  "en": ""
+  "en": "There, all done."
  },
  {
   "id": "cv44_06.021",
   "speaker": "クレア",
   "box": "line",
   "jp": "よかったわね",
-  "en": ""
+  "en": "Isn't that nice?"
  },
  {
   "id": "cv44_06.022",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ、ありがとう",
-  "en": ""
+  "en": "Th-Thank you!"
  },
  {
   "id": "cv44_06.023",
   "speaker": "ルビア",
   "box": "line",
   "jp": "…はぁ〜、緊張した〜。\nあの二人、ステキすぎるんだもん",
-  "en": ""
+  "en": "...Phew, I was so nervous!\nThose two are just too lovely..."
  },
  {
   "id": "cv44_06.024",
   "speaker": "ルビア",
   "box": "line",
   "jp": "背は高いし、綺麗な金髪だし…、\nスタイルだって…。\nあ〜あ…、あんな美人になりたいなぁ",
-  "en": ""
+  "en": "They're tall, they have beautiful\nblonde hair, and those figures...\nHaaah, I wish I were that pretty..."
  }
 ]

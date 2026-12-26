@@ -4,61 +4,61 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ねえ、ルカ。\n喉渇いちゃった。\n水持ってる？",
-  "en": ""
+  "en": "Hey, Ruca, I'm thirsty.\nGot any water?"
  },
  {
   "id": "cv47_09.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、あるよ。\nええっと、コップ、コップ…",
-  "en": ""
+  "en": "Oh, yeah. Umm, a cup, a cup..."
  },
  {
   "id": "cv47_09.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "いいから、水筒貸してよ",
-  "en": ""
+  "en": "Forget the cup, just\ngimme the canteen."
  },
  {
   "id": "cv47_09.003",
   "speaker": "イリア",
   "box": "line",
   "jp": "ングッ…ングッ…",
-  "en": ""
+  "en": "Glug... glug..."
  },
  {
   "id": "cv47_09.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "プハッ、ぬるいっ。\nはい、サンキュー",
-  "en": ""
+  "en": "Pwah! It's all warm.\nHere ya go, thanks."
  },
  {
   "id": "cv47_09.005",
   "box": "other",
   "jp": "（か、間接キス…だ）",
-  "en": ""
+  "en": "(Th-That was... an indirect kiss...)"
  },
  {
   "id": "cv47_09.006",
   "speaker": "イリア",
   "box": "line",
   "jp": "ん？　どーしたの？",
-  "en": ""
+  "en": "Hm? What's up?"
  },
  {
   "id": "cv47_09.007",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あわ、わわわわわわわ。\nな、なんでもないよ。\nウン、なんでも…",
-  "en": ""
+  "en": "Ah, wa-wa-wa-wah! N-Nothing!\nNope, nothing at all..."
  },
  {
   "id": "cv47_09.008",
   "speaker": "イリア",
   "box": "line",
   "jp": "変なヤツ…",
-  "en": ""
+  "en": "Weirdo..."
  }
 ]

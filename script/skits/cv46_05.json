@@ -4,61 +4,61 @@
   "speaker": "ルカ",
   "box": "line",
   "jp": "○○、大丈夫？\n倒れたんでしょ？",
-  "en": ""
+  "en": "Are you okay, ○○?\nI heard you collapsed."
  },
  {
   "id": "cv46_05.001",
   "box": "choice",
   "jp": "大丈夫",
-  "en": ""
+  "en": "I'm fine"
  },
  {
   "id": "cv46_05.002",
   "box": "choice",
   "jp": "まだ少し体調が…",
-  "en": ""
+  "en": "Still a bit unwell..."
  },
  {
   "id": "cv46_05.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…無理しちゃ駄目だよ。\n寝て起きた直後だったりすると、\n自分の体調ってよくわからないしね",
-  "en": ""
+  "en": "...Don't push yourself. It's hard\nto tell how you really feel when\nyou've only just woken up."
  },
  {
   "id": "cv46_05.004",
   "speaker": "ルカ",
   "box": "line",
   "jp": "うん、無理しない方がいいよ。\n起きて動いたりすると\nなかなか疲れは取れないしね",
-  "en": ""
+  "en": "Yeah, better not to push\nyourself. You won't get over it\nif you're up and moving around."
  },
  {
   "id": "cv46_05.005",
   "speaker": "ティア",
   "box": "line",
   "jp": "でも、顔色がもうほとんど\n戻ってるわ",
-  "en": ""
+  "en": "But your color is\nalmost back to normal."
  },
  {
   "id": "cv46_05.006",
   "speaker": "ティア",
   "box": "line",
   "jp": "あんなに顔色悪かったのに…。\nさすがディセンダー、といった\nところかしら",
-  "en": ""
+  "en": "And you were so pale\nbefore... I suppose that's\nthe Descender for you."
  },
  {
   "id": "cv46_05.007",
   "speaker": "リオン",
   "box": "line",
   "jp": "さすが…だって？\nフン、山道で倒れるやつにいう\n言葉じゃないな",
-  "en": ""
+  "en": "Impressed, are you? Hmph. That's\nhardly the word for someone who\ncollapses on a mountain path."
  },
  {
   "id": "cv46_05.008",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…リオンの言葉も\n病み上がりの人にいうものじゃ\nないよね",
-  "en": ""
+  "en": "...That's hardly the thing to say to\nsomeone who's just been ill, Leon."
  },
  {
   "id": "cv46_05.009",
@@ -70,35 +70,35 @@
   "id": "cv46_05.010",
   "box": "other",
   "jp": "（うう…、にらまれた…）",
-  "en": ""
+  "en": "(Urk... He glared at me...)"
  },
  {
   "id": "cv46_05.011",
   "speaker": "ティア",
   "box": "line",
   "jp": "憎まれ口なんて叩かないで\n素直に心配したらどう？",
-  "en": ""
+  "en": "Why not just admit you're worried,\ninstead of being so spiteful?"
  },
  {
   "id": "cv46_05.012",
   "speaker": "リオン",
   "box": "line",
   "jp": "心配なんてしてるものか。\n○○はただの馬鹿だ。\n馬鹿は放っておけばいい",
-  "en": ""
+  "en": "Who's worried? ○○ is just a\nfool. And fools are best left alone."
  },
  {
   "id": "cv46_05.013",
   "speaker": "ルカ",
   "box": "line",
   "jp": "なんであんな言い方をするんだろう…",
-  "en": ""
+  "en": "Why does he have to\nsay things like that...?"
  },
  {
   "id": "cv46_05.014",
   "speaker": "ティア",
   "box": "line",
   "jp": "そうね、\n人の顔色ばかり伺うルカには、\nリオンを理解出来ないでしょうね",
-  "en": ""
+  "en": "Well, you're always so worried\nwhat others think, Ruca. You\nwouldn't understand Leon."
  },
  {
   "id": "cv46_05.015",

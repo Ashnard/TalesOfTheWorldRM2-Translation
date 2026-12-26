@@ -4,28 +4,28 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "あらあら、どうしましょう？\n困ったわ〜…",
-  "en": ""
+  "en": "Oh dear, oh dear, what\nshall I do? What a bother..."
  },
  {
   "id": "cv52_03.001",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "どうした？",
-  "en": ""
+  "en": "What's wrong?"
  },
  {
   "id": "cv52_03.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "ビンの蓋をきつく締めすぎてしまって\nどうしても開かないんですのよ〜",
-  "en": ""
+  "en": "I screwed the lid on this jar too\ntight, and now it just won't open!"
  },
  {
   "id": "cv52_03.003",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "貸してみろ",
-  "en": ""
+  "en": "Let me see it."
  },
  {
   "id": "cv52_03.004",
@@ -38,76 +38,76 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ほら、開いたぞ",
-  "en": ""
+  "en": "There, it's open."
  },
  {
   "id": "cv52_03.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "あらあら、ありがとうございます。\n親切ですのね〜、ユーリさんったら",
-  "en": ""
+  "en": "Oh my, thank you! You're\nsuch a kind man, Yuri!"
  },
  {
   "id": "cv52_03.007",
   "speaker": "フィリア",
   "box": "line",
   "jp": "お優しいのですね",
-  "en": ""
+  "en": "That was very thoughtful of you."
  },
  {
   "id": "cv52_03.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "見かけによらねえな。\nおまえ、もっと冷たいやつかと思ってたぜ",
-  "en": ""
+  "en": "You sure don't look it. I\nfigured you'd be way colder."
  },
  {
   "id": "cv52_03.009",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "目の前で、困った人がいるなら\n手助けすんのは当然だろ",
-  "en": ""
+  "en": "If somebody's in trouble right\nin front of you, you help\nthem. That's just normal."
  },
  {
   "id": "cv52_03.010",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あ、じゃあ、俺の机の上、\n片付かなくて困ってんだよな。\n整理手伝ってくんねえ？",
-  "en": ""
+  "en": "Oh, then I'm in trouble 'cause\nmy desk's a mess. Help me\nclean it up, will you?"
  },
  {
   "id": "cv52_03.011",
   "speaker": "フィリア",
   "box": "line",
   "jp": "あ、私も本棚の目録作成に\n手間取っているんです",
-  "en": ""
+  "en": "Oh, and I'm having a hard\ntime putting together a\ncatalog of my bookshelves."
  },
  {
   "id": "cv52_03.012",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "…あいにく善意につけこまれるほど\nお人好しでもないんでね",
-  "en": ""
+  "en": "...Sorry, but I'm not nice enough to\nlet people take advantage of me."
  },
  {
   "id": "cv52_03.013",
   "speaker": "ルーク",
   "box": "line",
   "jp": "げっ、じゃあ、机の整頓、\nどうすりゃいいんだ？",
-  "en": ""
+  "en": "Aw, man. Then what am I\nsupposed to do about my desk?"
  },
  {
   "id": "cv52_03.014",
   "speaker": "フィリア",
   "box": "line",
   "jp": "…ご自分でやられる以外にないのでは\nないでしょうか",
-  "en": ""
+  "en": "...I believe you have no\nchoice but to do it yourself."
  },
  {
   "id": "cv52_03.015",
   "speaker": "ルーク",
   "box": "line",
   "jp": "めんどくせ〜…",
-  "en": ""
+  "en": "What a pain..."
  }
 ]

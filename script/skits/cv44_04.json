@@ -4,49 +4,49 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ねえ、アーチェ。\n何かおやつ持ってない？\n持ってたら大人しく出しなさいよっ",
-  "en": ""
+  "en": "Hey, Arche. Got any\nsnacks? If you do, hand 'em\nover and nobody gets hurt!"
  },
  {
   "id": "cv44_04.001",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ざ〜んねん☆\n今何にも持ってなかったりして",
-  "en": ""
+  "en": "Too baaad! I'm all out right now!"
  },
  {
   "id": "cv44_04.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "ちっ、使えないヤツ！",
-  "en": ""
+  "en": "Tch, you're useless!"
  },
  {
   "id": "cv44_04.003",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ふふん、あたしチョコレート持ってるわ。\n良かったらあげてもいいけど？",
-  "en": ""
+  "en": "Heehee, I've got some chocolate.\nIt's up for grabs, if you want it."
  },
  {
   "id": "cv44_04.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "ホント？",
-  "en": ""
+  "en": "For real?"
  },
  {
   "id": "cv44_04.005",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ちょーだい♪",
-  "en": ""
+  "en": "Gimme, gimme♪"
  },
  {
   "id": "cv44_04.006",
   "speaker": "ルビア",
   "box": "line",
   "jp": "はい、「上げた」",
-  "en": ""
+  "en": "There! Waaay UP for grabs!"
  },
  {
   "id": "cv44_04.007",
@@ -59,48 +59,48 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ほっほ〜、\nしでかしてくれんじゃん…",
-  "en": ""
+  "en": "Ohoho, now you've done it..."
  },
  {
   "id": "cv44_04.009",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ふふふ…、\nこーなりゃ無理に奪うっきゃないわね！",
-  "en": ""
+  "en": "Heheheh... Then we'll just\nhave to take it by force!"
  },
  {
   "id": "cv44_04.010",
   "speaker": "イリア",
   "box": "line",
   "jp": "わお！　その短絡的な考え、大賛成！",
-  "en": ""
+  "en": "Ooh! Not a single thought\nin your head! I'm all for it!"
  },
  {
   "id": "cv44_04.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "だーめよ！\n独り占めするんだから〜♪",
-  "en": ""
+  "en": "Nooo way! I'm keeping\nit all to myself♪"
  },
  {
   "id": "cv44_04.012",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あー、逃げようっての？\nふふん、このあたしから\n逃げられると思ってんのかしら",
-  "en": ""
+  "en": "Oh, running away, are we? Heh, you\nthink you can escape from ME?"
  },
  {
   "id": "cv44_04.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "つべこべ言わずに追うの、アーチェ！",
-  "en": ""
+  "en": "Quit yapping and get\nafter her, Arche!"
  },
  {
   "id": "cv44_04.014",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "合点！",
-  "en": ""
+  "en": "Roger!"
  }
 ]

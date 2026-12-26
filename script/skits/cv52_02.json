@@ -10,82 +10,82 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "どうかしたのか？\nユーリ",
-  "en": ""
+  "en": "Something wrong, Yuri?"
  },
  {
   "id": "cv52_02.002",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "あ、ああ、いや。\nちょっと聞きたい事あんだけど、\n「ギルド」ってのは一体なんなんだ？",
-  "en": ""
+  "en": "Oh, uh, no. There's just\nsomething I wanted to ask.\nWhat exactly is a \"guild\"?"
  },
  {
   "id": "cv52_02.003",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ギルドってのは、何でも屋さんさ。\n困った事、手が足りない事など「依頼」を\n持ち込んで、解決してもらう所だよ",
-  "en": ""
+  "en": "A guild does anything. In\ntrouble, or short of hands? Bring\nit a \"request\" and it's solved."
  },
  {
   "id": "cv52_02.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "正確に言うならば、\n国や自治体公認の相互扶助組織、ね",
-  "en": ""
+  "en": "To be precise, it's a mutual\naid society sanctioned by a\ncountry or local government."
  },
  {
   "id": "cv52_02.005",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "帝国に従わない者達が\n作った組織ってわけじゃねえのか？",
-  "en": ""
+  "en": "So it's not a group made\nup of people who won't\nbow to the Empire?"
  },
  {
   "id": "cv52_02.006",
   "speaker": "ガイ",
   "box": "line",
   "jp": "…帝国？\n皇帝が統治する国家はいくつもあるが、\nどの帝国を指してるんだ？",
-  "en": ""
+  "en": "...The Empire? There are plenty\nof countries ruled by an emperor.\nWhich one do you mean?"
  },
  {
   "id": "cv52_02.007",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "…いや、オレの知ってる\n「ギルド」と微妙に違うって事を\n確認したかっただけさ",
-  "en": ""
+  "en": "...Never mind. I just wanted to\ncheck that it's a bit different\nfrom the \"guilds\" I know."
  },
  {
   "id": "cv52_02.008",
   "speaker": "リフィル",
   "box": "line",
   "jp": "「組合」を指す言葉である事に\n違いはないわよ。\n「組合」の起源は、というと昔々…",
-  "en": ""
+  "en": "It does refer to an association\nof tradesmen, all the same. As\nfor its origins, long, long ago..."
  },
  {
   "id": "cv52_02.009",
   "box": "other",
   "jp": "（どうやら、ザーフィアスから\n　かなり離れちまったみたいだな…）",
-  "en": ""
+  "en": "(Looks like we've ended up a\npretty long way from Zaphias...)"
  },
  {
   "id": "cv52_02.010",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ん？\n何か言ったかい？",
-  "en": ""
+  "en": "Hm? Did you say something?"
  },
  {
   "id": "cv52_02.011",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "いや、なんでもないさ",
-  "en": ""
+  "en": "Nah, it's nothing."
  },
  {
   "id": "cv52_02.012",
   "speaker": "リフィル",
   "box": "line",
   "jp": "…もう、話は最後まで\n聞かないといけなくてよ",
-  "en": ""
+  "en": "...Really, you must listen\nto people until they finish."
  }
 ]
