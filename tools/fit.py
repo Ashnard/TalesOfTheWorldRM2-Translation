@@ -29,12 +29,14 @@ WIDTHS_AT, WIDTHS = 0x4A8B4C, 473        # { u16 character, u8, u8 width }, sort
 TITLES = 0x318F5C, 0x319138
 ITEMS = 0x2F9400, 0x30F220               # the item table
 SPEAKERS = 0x4261E8, 0x4264B0            # names shown over the dialogue
+ARENA = 0x366D00, 0x3689A0               # the arena's missions: { name, text } rows of 36 bytes
+MUSIC = 0x434BB8, 0x4353C1                # battle music: game#track
 ENEMIES = 0x413000                       # the first name after the effects' texts
 SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
 CODES = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$[A-Za-z]")
 NAME = "プレイヤー"                       # stands in for ○○, the player's name (5 characters at most by default)
 BY_BOX = {"line": "dialogue", "other": "dialogue", "qtext": "window", "label": "label", "row": "own"}
-PLAIN = {"floors": "place", "names": "name", "credits": "credits", "skits": "own", "enemies": "enemy_name"}
+PLAIN = {"floors": "place", "names": "name", "credits": "credits", "skits": "skit_title", "skitlist": "skit_list", "enemies": "enemy_name"}
 PAIRS = {"items": "item", "artes": "arte", "titles": "title"}
 
 
@@ -78,6 +80,14 @@ def pointers():
 
 
 @functools.cache
+def arena():
+    """{address: box} of the arena missions' names and texts"""
+    at = pointers()
+    rows = [p for p in at if ARENA[0] <= p < ARENA[1] and p + 4 in at and p - 4 not in at]
+    return {at[p + 4]: "arena_text" for p in rows} | {at[p]: "arena_name" for p in rows}
+
+
+@functools.cache
 def readings():
     """{id: id of its name}: items are { name, name in katakana (to sort by), text }. A reading gets its name's English."""
     at = pointers()
@@ -106,6 +116,10 @@ def group(e, folder):
     va = int(e["id"].split(".")[1], 16)
     if SPEAKERS[0] <= va < SPEAKERS[1]:
         return "speaker"
+    if va in arena():
+        return arena()[va]
+    if MUSIC[0] <= va < MUSIC[1]:
+        return "music"
     if stem in PAIRS:
         return PAIRS[stem] + ("_text" if va in second_columns() else "_name")
     if stem == "enemies" and va < ENEMIES:   # the rest of the effects

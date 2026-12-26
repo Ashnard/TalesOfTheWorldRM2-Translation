@@ -3,589 +3,589 @@
   "id": "boot.412794",
   "box": "enemies",
   "jp": "属性弱体(光)",
-  "en": ""
+  "en": "Light Low"
  },
  {
   "id": "boot.4127a4",
   "box": "enemies",
   "jp": "防御属性弱体化(光)",
-  "en": ""
+  "en": "Light Def Down"
  },
  {
   "id": "boot.4127b8",
   "box": "enemies",
   "jp": "弱体属性が光属性になります",
-  "en": ""
+  "en": "Weak against Light"
  },
  {
   "id": "boot.4127d4",
   "box": "enemies",
   "jp": "属性弱体(闇)",
-  "en": ""
+  "en": "Dark Low"
  },
  {
   "id": "boot.4127e4",
   "box": "enemies",
   "jp": "防御属性弱体化(闇)",
-  "en": ""
+  "en": "Dark Def Down"
  },
  {
   "id": "boot.4127f8",
   "box": "enemies",
   "jp": "弱体属性が闇属性になります",
-  "en": ""
+  "en": "Weak against Dark"
  },
  {
   "id": "boot.412814",
   "box": "enemies",
   "jp": "追加効果(毒)",
-  "en": ""
+  "en": "Add Poison"
  },
  {
   "id": "boot.412824",
   "box": "enemies",
   "jp": "毒効果%d％",
-  "en": ""
+  "en": "Odds %d％"
  },
  {
   "id": "boot.412830",
   "box": "enemies",
   "jp": "確率で、攻撃を与えられた敵が毒状態になります",
-  "en": ""
+  "en": "Attacks may poison the enemy"
  },
  {
   "id": "boot.412860",
   "box": "enemies",
   "jp": "追加効果(麻痺)",
-  "en": ""
+  "en": "Paralysis"
  },
  {
   "id": "boot.412870",
   "box": "enemies",
   "jp": "麻痺効果%d％",
-  "en": ""
+  "en": "Odds %d％"
  },
  {
   "id": "boot.412880",
   "box": "enemies",
   "jp": "確率で、攻撃を与えられた敵が麻痺状態になります",
-  "en": ""
+  "en": "Attacks may paralyze the enemy"
  },
  {
   "id": "boot.4128b0",
   "box": "enemies",
   "jp": "クリティカル率増Lv1",
-  "en": ""
+  "en": "Critical Up 1"
  },
  {
   "id": "boot.4128c4",
   "box": "enemies",
   "jp": "クリティカル%d％増加",
-  "en": ""
+  "en": "Critical +%d％"
  },
  {
   "id": "boot.4128dc",
   "box": "enemies",
   "jp": "クリティカル率が上昇します",
-  "en": ""
+  "en": "Critical rate up"
  },
  {
   "id": "boot.4128f8",
   "box": "enemies",
   "jp": "クリティカル率増Lv2",
-  "en": ""
+  "en": "Critical Up 2"
  },
  {
   "id": "boot.41290c",
   "box": "enemies",
   "jp": "クリティカル率増Lv3",
-  "en": ""
+  "en": "Critical Up 3"
  },
  {
   "id": "boot.412920",
   "box": "enemies",
   "jp": "詠唱時間減",
-  "en": ""
+  "en": "Fast Cast"
  },
  {
   "id": "boot.41292c",
   "box": "enemies",
   "jp": "詠唱時間%d％短縮",
-  "en": ""
+  "en": "Cast Time -%d％"
  },
  {
   "id": "boot.412940",
   "box": "enemies",
   "jp": "詠唱速度が上昇します",
-  "en": ""
+  "en": "Speeds up casting"
  },
  {
   "id": "boot.412958",
   "box": "enemies",
   "jp": "逃走時間短縮",
-  "en": ""
+  "en": "Fast Flee"
  },
  {
   "id": "boot.412968",
   "box": "enemies",
   "jp": "逃走時間%d％短縮",
-  "en": ""
+  "en": "Flee Time -%d％"
  },
  {
   "id": "boot.41297c",
   "box": "enemies",
   "jp": "逃走時間を短縮します",
-  "en": ""
+  "en": "Cuts flee time"
  },
  {
   "id": "boot.412994",
   "box": "enemies",
   "jp": "ガード強化",
-  "en": ""
+  "en": "Guard +"
  },
  {
   "id": "boot.4129a0",
   "box": "enemies",
   "jp": "ガード強化＋%d",
-  "en": ""
+  "en": "Guard +%d"
  },
  {
   "id": "boot.4129b0",
   "box": "enemies",
   "jp": "ガードブレイクが発生するまでの回数を増加します",
-  "en": ""
+  "en": "Takes more hits to break your guard"
  },
  {
   "id": "boot.4129e0",
   "box": "enemies",
   "jp": "ガード破壊",
-  "en": ""
+  "en": "Breaker"
  },
  {
   "id": "boot.4129ec",
   "box": "enemies",
   "jp": "ガード破壊＋%d",
-  "en": ""
+  "en": "Break +%d"
  },
  {
   "id": "boot.4129fc",
   "box": "enemies",
   "jp": "ガードブレイクを発生させやすくします",
-  "en": ""
+  "en": "Breaks guards more easily"
  },
  {
   "id": "boot.412a24",
   "box": "enemies",
   "jp": "アーマー強化",
-  "en": ""
+  "en": "Poise Up"
  },
  {
   "id": "boot.412a34",
   "box": "enemies",
   "jp": "仰け反り耐性＋%d",
-  "en": ""
+  "en": "Poise +%d"
  },
  {
   "id": "boot.412a48",
   "box": "enemies",
   "jp": "一定回数仰け反らなくなります",
-  "en": ""
+  "en": "Shrugs off a few hits"
  },
  {
   "id": "boot.412a68",
   "box": "enemies",
   "jp": "アーマー破壊",
-  "en": ""
+  "en": "Poise Cut"
  },
  {
   "id": "boot.412a78",
   "box": "enemies",
   "jp": "仰け反り耐性破壊＋%d",
-  "en": ""
+  "en": "Poise Cut +%d"
  },
  {
   "id": "boot.412a90",
   "box": "enemies",
   "jp": "敵の仰け反り耐性を下げます",
-  "en": ""
+  "en": "Enemies stagger easily"
  },
  {
   "id": "boot.412aac",
   "box": "enemies",
   "jp": "TP消費減少Lv1",
-  "en": ""
+  "en": "TP Saver 1"
  },
  {
   "id": "boot.412abc",
   "box": "enemies",
   "jp": "ＴＰ消費量%d％軽減",
-  "en": ""
+  "en": "TP Cost -%d％"
  },
  {
   "id": "boot.412ad0",
   "box": "enemies",
   "jp": "術技のTP消費量が減少します",
-  "en": ""
+  "en": "Artes cost less TP"
  },
  {
   "id": "boot.412aec",
   "box": "enemies",
   "jp": "TP消費減少Lv2",
-  "en": ""
+  "en": "TP Saver 2"
  },
  {
   "id": "boot.412afc",
   "box": "enemies",
   "jp": "TP消費減少Lv3",
-  "en": ""
+  "en": "TP Saver 3"
  },
  {
   "id": "boot.412b0c",
   "box": "enemies",
   "jp": "TP回復",
-  "en": ""
+  "en": "TP Fill"
  },
  {
   "id": "boot.412b14",
   "box": "enemies",
   "jp": "リザルトTP回復量%d％増加",
-  "en": ""
+  "en": "TP After Battle +%d％"
  },
  {
   "id": "boot.412b30",
   "box": "enemies",
   "jp": "リザルト時のTP回復量を増加します。",
-  "en": ""
+  "en": "More TP back after battle."
  },
  {
   "id": "boot.412b54",
   "box": "enemies",
   "jp": "TP吸収",
-  "en": ""
+  "en": "TP Hit"
  },
  {
   "id": "boot.412b5c",
   "box": "enemies",
   "jp": "通常攻撃時TP回復量＋%d",
-  "en": ""
+  "en": "TP per Attack +%d"
  },
  {
   "id": "boot.412b74",
   "box": "enemies",
   "jp": "攻撃時のTP回復量を増加します",
-  "en": ""
+  "en": "More TP back per attack"
  },
  {
   "id": "boot.412b94",
   "box": "enemies",
   "jp": "敏捷増加",
-  "en": ""
+  "en": "Agility"
  },
  {
   "id": "boot.412ba0",
   "box": "enemies",
   "jp": "敏捷＋%d",
-  "en": ""
+  "en": "Agi +%d"
  },
  {
   "id": "boot.412bac",
   "box": "enemies",
   "jp": "敏捷が上昇します",
-  "en": ""
+  "en": "Raises agility"
  },
  {
   "id": "boot.412bc0",
   "box": "enemies",
   "jp": "運増加",
-  "en": ""
+  "en": "Luck"
  },
  {
   "id": "boot.412bc8",
   "box": "enemies",
   "jp": "運＋%d",
-  "en": ""
+  "en": "+%d"
  },
  {
   "id": "boot.412bd0",
   "box": "enemies",
   "jp": "運が上昇します",
-  "en": ""
+  "en": "Raises luck"
  },
  {
   "id": "boot.412be0",
   "box": "enemies",
   "jp": "攻撃力減少",
-  "en": ""
+  "en": "Atk Down"
  },
  {
   "id": "boot.412bec",
   "box": "enemies",
   "jp": "武器性能%d％減少",
-  "en": ""
+  "en": "Weapon -%d％"
  },
  {
   "id": "boot.412c00",
   "box": "enemies",
   "jp": "物理攻撃力が減少します",
-  "en": ""
+  "en": "Physical atk. down"
  },
  {
   "id": "boot.412c18",
   "box": "enemies",
   "jp": "防御力減少",
-  "en": ""
+  "en": "Def Down"
  },
  {
   "id": "boot.412c24",
   "box": "enemies",
   "jp": "防具性能%d％減少",
-  "en": ""
+  "en": "Armor -%d％"
  },
  {
   "id": "boot.412c38",
   "box": "enemies",
   "jp": "物理防御力が減少します",
-  "en": ""
+  "en": "Physical def. down"
  },
  {
   "id": "boot.412c50",
   "box": "enemies",
   "jp": "フィールド移動",
-  "en": ""
+  "en": "Swift Feet"
  },
  {
   "id": "boot.412c60",
   "box": "enemies",
   "jp": "フィールド移動速度%d％増加",
-  "en": ""
+  "en": "Field Speed +%d％"
  },
  {
   "id": "boot.412c7c",
   "box": "enemies",
   "jp": "フィールド移動力が増加します",
-  "en": ""
+  "en": "Raises field speed"
  },
  {
   "id": "boot.412c9c",
   "box": "enemies",
   "jp": "経験値増加",
-  "en": ""
+  "en": "EXP Up"
  },
  {
   "id": "boot.412ca8",
   "box": "enemies",
   "jp": "獲得経験値%d％増加",
-  "en": ""
+  "en": "EXP Gain +%d％"
  },
  {
   "id": "boot.412cbc",
   "box": "enemies",
   "jp": "戦闘終了後にEXPボーナスが追加されます",
-  "en": ""
+  "en": "Adds bonus EXP after battle"
  },
  {
   "id": "boot.412ce4",
   "box": "enemies",
   "jp": "グレードアップ",
-  "en": ""
+  "en": "Grade Up"
  },
  {
   "id": "boot.412cf4",
   "box": "enemies",
   "jp": "獲得グレードポイント%d％増加",
-  "en": ""
+  "en": "Grade Points +%d％"
  },
  {
   "id": "boot.412d14",
   "box": "enemies",
   "jp": "グレードポイントにボーナスが追加されます",
-  "en": ""
+  "en": "Adds a bonus to grade points"
  },
  {
   "id": "boot.412d40",
   "box": "enemies",
   "jp": "リミット増加",
-  "en": ""
+  "en": "Limit Up"
  },
  {
   "id": "boot.412d50",
   "box": "enemies",
   "jp": "オーバーリミッツ%d％加算",
-  "en": ""
+  "en": "Over Limit +%d％"
  },
  {
   "id": "boot.412d6c",
   "box": "enemies",
   "jp": "リミットゲージにボーナスが付加します",
-  "en": ""
+  "en": "Fills the limit gauge more"
  },
  {
   "id": "boot.412d94",
   "box": "enemies",
   "jp": "獲得ガルド増加",
-  "en": ""
+  "en": "Gald Up"
  },
  {
   "id": "boot.412da4",
   "box": "enemies",
   "jp": "獲得ガルド%d％増加",
-  "en": ""
+  "en": "Gald Gain +%d％"
  },
  {
   "id": "boot.412db8",
   "box": "enemies",
   "jp": "戦闘終了時にガルドが多くもらえます",
-  "en": ""
+  "en": "More Gald after battle"
  },
  {
   "id": "boot.412ddc",
   "box": "enemies",
   "jp": "レア取得率増Lv1",
-  "en": ""
+  "en": "Rare Up 1"
  },
  {
   "id": "boot.412dec",
   "box": "enemies",
   "jp": "レア獲得率%d％増加",
-  "en": ""
+  "en": "Rare Rate +%d％"
  },
  {
   "id": "boot.412e00",
   "box": "enemies",
   "jp": "レア、ユニークへの変化率が上昇します",
-  "en": ""
+  "en": "More rare and unique items"
  },
  {
   "id": "boot.412e28",
   "box": "enemies",
   "jp": "レア取得率増Lv2",
-  "en": ""
+  "en": "Rare Up 2"
  },
  {
   "id": "boot.412e38",
   "box": "enemies",
   "jp": "レア取得率増Lv3",
-  "en": ""
+  "en": "Rare Up 3"
  },
  {
   "id": "boot.412e48",
   "box": "enemies",
   "jp": "レア取得率増Lv4",
-  "en": ""
+  "en": "Rare Up 4"
  },
  {
   "id": "boot.412e58",
   "box": "enemies",
   "jp": "レア取得率増Lv5",
-  "en": ""
+  "en": "Rare Up 5"
  },
  {
   "id": "boot.412e68",
   "box": "enemies",
   "jp": "付加効果アップ",
-  "en": ""
+  "en": "Effect Up"
  },
  {
   "id": "boot.412e78",
   "box": "enemies",
   "jp": "レア装備スキル数＋%d",
-  "en": ""
+  "en": "Rare Skills +%d"
  },
  {
   "id": "boot.412e90",
   "box": "enemies",
   "jp": "複数のスキル付き装備が落ちやすくなります",
-  "en": ""
+  "en": "Multi-skill gear drops more often"
  },
  {
   "id": "boot.412ebc",
   "box": "enemies",
   "jp": "アイテム収集",
-  "en": ""
+  "en": "Collector"
  },
  {
   "id": "boot.412ecc",
   "box": "enemies",
   "jp": "アイテム獲得率%d％増加",
-  "en": ""
+  "en": "Item Rate +%d％"
  },
  {
   "id": "boot.412ee4",
   "box": "enemies",
   "jp": "モンスターのアイテムドロップ率が上昇します",
-  "en": ""
+  "en": "Monsters drop items more often"
  },
  {
   "id": "boot.412f10",
   "box": "enemies",
   "jp": "料理スキル上昇",
-  "en": ""
+  "en": "Cooking Up"
  },
  {
   "id": "boot.412f20",
   "box": "enemies",
   "jp": "料理スキル＋%d",
-  "en": ""
+  "en": "Cooking+%d"
  },
  {
   "id": "boot.412f30",
   "box": "enemies",
   "jp": "調理生産スキルが上昇します",
-  "en": ""
+  "en": "Raises cooking skill"
  },
  {
   "id": "boot.412f4c",
   "box": "enemies",
   "jp": "道具スキル上昇",
-  "en": ""
+  "en": "Crafting Up"
  },
  {
   "id": "boot.412f5c",
   "box": "enemies",
   "jp": "道具スキル＋%d",
-  "en": ""
+  "en": "Crafting+%d"
  },
  {
   "id": "boot.412f6c",
   "box": "enemies",
   "jp": "道具生産スキルが上昇します",
-  "en": ""
+  "en": "Raises crafting skill"
  },
  {
   "id": "boot.412f88",
   "box": "enemies",
   "jp": "鍛冶スキル上昇",
-  "en": ""
+  "en": "Smithing Up"
  },
  {
   "id": "boot.412f98",
   "box": "enemies",
   "jp": "鍛冶スキル＋%d",
-  "en": ""
+  "en": "Smithing+%d"
  },
  {
   "id": "boot.412fa8",
   "box": "enemies",
   "jp": "鍛冶生産スキルが上昇します",
-  "en": ""
+  "en": "Raises smithing skill"
  },
  {
   "id": "boot.412fc4",
   "box": "enemies",
   "jp": "服飾スキル上昇",
-  "en": ""
+  "en": "Tailoring Up"
  },
  {
   "id": "boot.412fd4",
   "box": "enemies",
   "jp": "服飾スキル＋%d",
-  "en": ""
+  "en": "Tailoring+%d"
  },
  {
   "id": "boot.412fe4",
   "box": "enemies",
   "jp": "服飾生産スキルが上昇します",
-  "en": ""
+  "en": "Raises tailoring skill"
  },
  {
   "id": "boot.413000",

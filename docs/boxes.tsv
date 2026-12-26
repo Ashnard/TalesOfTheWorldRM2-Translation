@@ -52,3 +52,8 @@ field_512x24_13	px	490	docs/boxes/menu_quests--f000310.png	1	main menu, help lin
 field_512x24_14	px	500	docs/boxes/game_clear--f000400.png	8	page after the credits
 field_512x32_12	px	490	docs/boxes/evaluation--f000505.png	3	message windows
 speaker	px	300	docs/boxes/ending_1--f000375.png	1	name over the dialogue
+arena_name	px	226	docs/boxes/battle_win--f000999.png	1	widest regular Japanese name; the mission list itself is not toured
+arena_text	px	490	docs/boxes/arena--f000320.png	1	one row measured: field_512x24_12
+skit_title	px	230	docs/boxes/menu_items--f000305.png	1	fourth widest Japanese title of one uniform table; not toured
+skit_list	px	199	docs/boxes/menu_items--f000305.png	1	developers' skit list, by its Japanese; not toured
+music	px	229	docs/boxes/arena--f000320.png	2	by its Japanese; not toured

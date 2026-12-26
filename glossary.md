@@ -171,10 +171,58 @@ Status: style and names approved with the pilot (D11). Rows marked ? are our own
 | スペクタクルズ | Spectacles |  | item | Magic Lens |
 | アップルグミ | Apple Gel |  | gels: Apple, Orange, Lemon, Pine, Mix, Miracle | Gummy |
 | ライフボトル | Life Bottle |  |  |  |
+| ミスリル | mythril |  |  |  |
+| ねこにん | Katz |  |  |  |
+| グレードショップ | Grade Shop |  |  |  |
+| グレードポイント | Grade Point |  |  |  |
+| ジューダス | Judas |  |  |  |
+| クィッキー | Quickie |  |  |  |
+| コリン | Corrine |  |  |  |
+| ミュウ | Mieu |  |  |  |
+| 倶楽部「ドウラク」 | Club Doula |  |  |  |
+| フリオ | Julio |  |  |  |
+| キャロ | Caro |  |  |  |
+| 神子 | Chosen |  |  |  |
+| テセアラ | Tethe'alla |  |  |  |
+| ハロロニウム | Haroldium |  |  |  |
+| ギベオン | gibeon |  |  |  |
+| 飴細工の花 | Sugarwork Flower |  |  |  |
+| 電気ミツバチ | Electric Honeybee |  |  |  |
+| デザートローズ | Desert Rose |  |  |  |
+| 貝殻の髪飾り | Shell Hairpin |  |  |  |
+| 災厄の水 | Water of Calamity |  |  |  |
+| 生命の水 | Water of Life |  |  |  |
+| 調和の水 | Water of Harmony |  |  |  |
+| 月蝕の涙 | Eclipse Tear |  |  |  |
+| パナシーアボトル | Panacea Bottle |  |  |  |
+| ホーリィボトル | Holy Bottle |  |  |  |
+| エリクシール | Elixir |  |  |  |
+| マーボーカレー | Mabo Curry |  |  |  |
+| 麻婆豆腐 | Mabo Tofu |  |  |  |
+| イケテナイ | Uncool |  |  |  |
+| だご汁 | Dumpling Soup |  |  |  |
+| バラ寿司 | Bara Sushi |  |  |  |
+| ウオント | Wonto |  |  |  |
+| エレノッサス | Elenossus |  |  |  |
+| ギンモクセイ | osmanthus |  |  |  |
+| ベチバー | Vetiver |  |  |  |
+| ピコピコハンマー | Pow Pow Hammer |  |  |  |
+| 魔神剣 | Demon Fang |  |  |  |
+| 虎牙破斬 | Tiger Blade |  |  |  |
+| 瞬迅剣 | Sonic Thrust |  |  |  |
+| 獅子戦吼 | Beast |  |  |  |
+| 飛燕連脚 | Swallow Kick |  |  |  |
+| 殺劇舞荒拳 | Final Fury |  |  |  |
+| 死者の目覚め | Waking the Dead |  |  |  |
+| ファーストエイド | First Aid |  |  |  |
+| レイズデッド | Raise Dead |  |  |  |
+| ファイアボール | Fireball |  |  |  |
+| インディグネイション | Indignation |  |  |  |
 
 Not enforced: マナ mana; 負 negativity; 負の想念 negative thoughts; 精霊 spirit; 秘奥義 mystic arte; 奥義 arcane arte; 術 spell,
 技 arte; オーバーリミッツ Over Limit; 称号 title; 依頼 request; 名声 fame; 世界樹の落し子 child of the World Tree.
-Classes as in `script/system/names.json`; enemies as in `script/system/enemies.json`.
+晶霊 craymel; ピコハン Pow Hammer; ケンダマ kendama; 魚介肉 Fish Paste; グミの元 Gel Base; 魔王 Demon King; 魔族 fiend; 特技 base arte, 秘技 master arte. Game titles shortened as the game does: ToP, ToD2.
+Items, artes and dishes as in `script/system/items.json` and `artes.json`: search there before naming one. Classes as in `script/system/names.json`; enemies as in `script/system/enemies.json`.
 
 ## Voices (from the pilot)
 | Who | Japanese | English |

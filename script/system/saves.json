@@ -244,7 +244,7 @@
   "id": "boot.42f710",
   "box": "saves",
   "jp": "メモリースティック[TM]を検出できませんでした。\n%dKB以上の空き容量がある\nメモリースティック[TM]が必要です。",
-  "en": ""
+  "en": "No Memory Stick[TM] was found.\nA Memory Stick[TM] with at least\n%dKB of free space is needed."
  },
  {
   "id": "boot.42f77c",
@@ -262,7 +262,7 @@
   "id": "boot.42f7e8",
   "box": "saves",
   "jp": "セーブデータを読み込みませんでした。",
-  "en": ""
+  "en": "Save data was not loaded."
  },
  {
   "id": "boot.42f810",
@@ -334,7 +334,7 @@
   "id": "boot.42fb14",
   "box": "saves",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.42fb44",
@@ -616,13 +616,13 @@
   "id": "boot.4305a8",
   "box": "saves",
   "jp": "はい",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.4305b0",
   "box": "saves",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.4305f4",
@@ -706,13 +706,13 @@
   "id": "boot.430b78",
   "box": "saves",
   "jp": "はい",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.430b80",
   "box": "saves",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.430b88",

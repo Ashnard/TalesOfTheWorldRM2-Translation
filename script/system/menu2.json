@@ -597,7 +597,7 @@
   "id": "boot.427eb4",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.427ec4",
@@ -609,7 +609,7 @@
   "id": "boot.427ed8",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.427ee8",
@@ -711,7 +711,7 @@
   "id": "boot.428114",
   "box": "menu2",
   "jp": "%sがパーティから抜けました。",
-  "en": ""
+  "en": "%s left the party."
  },
  {
   "id": "boot.428134",
@@ -1737,7 +1737,7 @@
   "id": "boot.428e94",
   "box": "menu2",
   "jp": "%sがパーティから抜けました。",
-  "en": ""
+  "en": "%s left the party."
  },
  {
   "id": "boot.428eb4",
@@ -1797,7 +1797,7 @@
   "id": "boot.428f34",
   "box": "menu2",
   "jp": "ターゲット",
-  "en": ""
+  "en": "Target"
  },
  {
   "id": "boot.428f40",
@@ -2031,7 +2031,7 @@
   "id": "boot.42916c",
   "box": "menu2",
   "jp": "通常戦闘曲",
-  "en": ""
+  "en": "Battles"
  },
  {
   "id": "boot.429178",
@@ -2043,7 +2043,7 @@
   "id": "boot.42918c",
   "box": "menu2",
   "jp": "ボス戦闘曲",
-  "en": ""
+  "en": "Bosses"
  },
  {
   "id": "boot.429198",
@@ -4020,7 +4020,7 @@
   "id": "boot.42aa04",
   "box": "menu2",
   "jp": "「　%s　」の称号を得ました。",
-  "en": ""
+  "en": "Got the title \" %s \"."
  },
  {
   "id": "boot.42aa58",
@@ -4746,25 +4746,25 @@
   "id": "boot.42b2fc",
   "box": "menu2",
   "jp": "勝利を求めて",
-  "en": ""
+  "en": "To Victory"
  },
  {
   "id": "boot.42b3d8",
   "box": "menu2",
   "jp": "遭遇",
-  "en": ""
+  "en": "Foe"
  },
  {
   "id": "boot.42b3e0",
   "box": "menu2",
   "jp": "戦いの火蓋",
-  "en": ""
+  "en": "To Battle"
  },
  {
   "id": "boot.42b54c",
   "box": "menu2",
   "jp": "剣を以って切り拓け",
-  "en": ""
+  "en": "Carve by Blade"
  },
  {
   "id": "boot.42b560",
@@ -4788,7 +4788,7 @@
   "id": "boot.42b58c",
   "box": "menu2",
   "jp": "アメール洞窟",
-  "en": ""
+  "en": "Amer"
  },
  {
   "id": "boot.42b59c",
@@ -4818,7 +4818,7 @@
   "id": "boot.42b5e0",
   "box": "menu2",
   "jp": "ニアタモナド",
-  "en": ""
+  "en": "Monad"
  },
  {
   "id": "boot.42b5f0",
@@ -4854,13 +4854,13 @@
   "id": "boot.42b638",
   "box": "menu2",
   "jp": "EXダンジョン",
-  "en": ""
+  "en": "EX Cavern"
  },
  {
   "id": "boot.42b768",
   "box": "menu2",
   "jp": "I’m a champion！",
-  "en": ""
+  "en": "I'm a Champion"
  },
  {
   "id": "boot.42b77c",
@@ -5580,13 +5580,13 @@
   "id": "boot.42caf8",
   "box": "menu2",
   "jp": "はい",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.42cb00",
   "box": "menu2",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.42cb0c",
@@ -5652,7 +5652,7 @@
   "id": "boot.42cc6c",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.42cc7c",
@@ -5682,6 +5682,6 @@
   "id": "boot.42dce0",
   "box": "menu2",
   "jp": "「　%s　」の称号を得ました。",
-  "en": ""
+  "en": "Got the title \" %s \"."
  }
 ]

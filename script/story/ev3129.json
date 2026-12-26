@@ -4,7 +4,7 @@
   "speaker": "ニアタ",
   "box": "line",
   "jp": "気付いたか、ディセンダー。\n一体何があったのだ",
-  "en": ""
+  "en": "You have come to, Descender.\nWhat in the world happened?"
  },
  {
   "id": "ev3129.001",
@@ -18,20 +18,20 @@
   "speaker": "ニアタ",
   "box": "line",
   "jp": "ほう。\n大いなる実りの守り人、とな…",
-  "en": ""
+  "en": "Oh? The guardian of the\nGreat Harvest, you say..."
  },
  {
   "id": "ev3129.003",
   "speaker": "ニアタ",
   "box": "line",
   "jp": "ひょっとすれば、そのダオスという男、\nこの世界へ受け継がれた\nどこかの世界の記憶だろうな",
-  "en": ""
+  "en": "Perhaps this man Dhaos is a\nmemory of some other world,\npassed down to this one."
  },
  {
   "id": "ev3129.004",
   "speaker": "ニアタ",
   "box": "line",
   "jp": "遠い昔に、どこかの世界で\n世界樹とマナを守っていた\n存在なのだろう",
-  "en": ""
+  "en": "Long ago, in some world, he must\nhave been one who protected the\nWorld Tree and its mana."
  }
 ]

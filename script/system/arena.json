@@ -3,2635 +3,2635 @@
   "id": "boot.432648",
   "box": "arena",
   "jp": "スリープモードに移行したため、セーブが中断されました。\nやりなおしますか？",
-  "en": ""
+  "en": "Sleep Mode was entered, so saving was\ninterrupted. Try again?"
  },
  {
   "id": "boot.432694",
   "box": "arena",
   "jp": "はい",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.43269c",
   "box": "arena",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.4326a4",
   "box": "arena",
   "jp": "スリープモードに移行したため、ロードが中断されました。\nやりなおしますか？",
-  "en": ""
+  "en": "Sleep Mode was entered, so loading was\ninterrupted. Try again?"
  },
  {
   "id": "boot.4326f0",
   "box": "arena",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.432700",
   "box": "arena",
   "jp": "セーブデータを読み込みませんでした。",
-  "en": ""
+  "en": "Save data was not loaded."
  },
  {
   "id": "boot.432728",
   "box": "arena",
   "jp": "メモリースティック[TM]の空き容量が足りません。\nあと%dKB以上の空き容量が必要です。\n既存のセーブデータを削除しますか？",
-  "en": ""
+  "en": "Memory Stick[TM] is short of space.\nAt least %dKB more is needed.\nDelete existing save data?"
  },
  {
   "id": "boot.4327a0",
   "box": "arena",
   "jp": "ファイルの削除",
-  "en": ""
+  "en": "Delete File"
  },
  {
   "id": "boot.4327b0",
   "box": "arena",
   "jp": "削除しない",
-  "en": ""
+  "en": "Keep"
  },
  {
   "id": "boot.4327bc",
   "box": "arena",
   "jp": "削除する",
-  "en": ""
+  "en": "Delete"
  },
  {
   "id": "boot.4327f0",
   "box": "arena",
   "jp": "メモリースティック[TM]を検出できませんでした。\n%dKB以上の空き容量がある\nメモリースティック[TM]が必要です。",
-  "en": ""
+  "en": "No Memory Stick[TM] was found.\nA Memory Stick[TM] with at least\n%dKB of free space is needed."
  },
  {
   "id": "boot.43285c",
   "box": "arena",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.43286c",
   "box": "arena",
   "jp": "メモリースティック[TM]を検出できませんでした。\nこのゲームのデータをセーブするには空き容量が\n%dKB以上のメモリースティック[TM]が必要です。",
-  "en": ""
+  "en": "No Memory Stick[TM] was found.\nTo save data for this game, one with\nat least %dKB free is needed."
  },
  {
   "id": "boot.4328f8",
   "box": "arena",
   "jp": "メモリースティック[TM]の空き容量が不足しています。\nこのゲームのデータをセーブするには空き容量が\nあと%dKB以上必要です。",
-  "en": ""
+  "en": "Not enough space on Memory Stick[TM].\nTo save data for this game, at least\n%dKB more free space is needed."
  },
  {
   "id": "boot.432970",
   "box": "arena",
   "jp": "このままゲームを始めてもよろしいですか？",
-  "en": ""
+  "en": "Start the game without saving?"
  },
  {
   "id": "boot.43299c",
   "box": "arena",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.4329a4",
   "box": "arena",
   "jp": "はい",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.4329e0",
   "box": "arena",
   "jp": "テイルズ オブ ザ ワールド",
-  "en": ""
+  "en": "Tales of the World"
  },
  {
   "id": "boot.432a04",
   "box": "arena",
   "jp": "テイルズ オブ ザ ワールド レディアントマイソロジーのデータです",
-  "en": ""
+  "en": "Tales of the World: Radiant Mythology data"
  },
  {
   "id": "boot.432a78",
   "box": "arena",
   "jp": "戦闘してみる",
-  "en": ""
+  "en": "Test Fight"
  },
  {
   "id": "boot.432a88",
   "box": "arena",
   "jp": "勝利",
-  "en": ""
+  "en": "Win"
  },
  {
   "id": "boot.432a90",
   "box": "arena",
   "jp": "敗北",
-  "en": ""
+  "en": "Fail"
  },
  {
   "id": "boot.432b5c",
   "box": "arena",
   "jp": "無し",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.432b64",
   "box": "arena",
   "jp": "挑戦者あらわる！（１人）",
-  "en": ""
+  "en": "A Challenger! (1)"
  },
  {
   "id": "boot.432b80",
   "box": "arena",
   "jp": "突如として立ちはだかったライバルを倒せ！",
-  "en": ""
+  "en": "Defeat the rival who suddenly appeared!"
  },
  {
   "id": "boot.432bac",
   "box": "arena",
   "jp": "挑戦者あらわる！（２人）",
-  "en": ""
+  "en": "Challengers! (2)"
  },
  {
   "id": "boot.432bc8",
   "box": "arena",
   "jp": "突如として立ちはだかったライバル達を倒せ！",
-  "en": ""
+  "en": "Defeat the rivals who suddenly appeared!"
  },
  {
   "id": "boot.432bf4",
   "box": "arena",
   "jp": "挑戦者あらわる！（３人）",
-  "en": ""
+  "en": "Challengers! (3)"
  },
  {
   "id": "boot.432c10",
   "box": "arena",
   "jp": "挑戦者あらわる！（４人）",
-  "en": ""
+  "en": "Challengers! (4)"
  },
  {
   "id": "boot.432c2c",
   "box": "arena",
   "jp": "ダミー",
-  "en": ""
+  "en": "Test"
  },
  {
   "id": "boot.432c34",
   "box": "arena",
   "jp": "ビバトル！テイルズ　オブ",
-  "en": ""
+  "en": "Viva Battle! Tales of"
  },
  {
   "id": "boot.432c50",
   "box": "arena",
   "jp": "ゼロス、ジェイドを倒せ！",
-  "en": ""
+  "en": "Defeat Zelos and Jade!"
  },
  {
   "id": "boot.432c6c",
   "box": "arena",
   "jp": "闘神・バルバトス",
-  "en": ""
+  "en": "Barbatos, God of War"
  },
  {
   "id": "boot.432c80",
   "box": "arena",
   "jp": "闘神・バルバトスを倒せ！",
-  "en": ""
+  "en": "Defeat Barbatos, God of War!"
  },
  {
   "id": "boot.432c9c",
   "box": "arena",
   "jp": "アイアム ア チャンピオン",
-  "en": ""
+  "en": "I Am a Champion"
  },
  {
   "id": "boot.432cb8",
   "box": "arena",
   "jp": "闘技場のチャンピオンを倒せ！",
-  "en": ""
+  "en": "Defeat the champion of the arena!"
  },
  {
   "id": "boot.432cd8",
   "box": "arena",
   "jp": "ネガティブファング",
-  "en": ""
+  "en": "Negative Fang"
  },
  {
   "id": "boot.432cec",
   "box": "arena",
   "jp": "ネガティブファング×４を倒せ！",
-  "en": ""
+  "en": "Defeat 4 Negative Fangs!"
  },
  {
   "id": "boot.432d0c",
   "box": "arena",
   "jp": "ネガティブファング（２）",
-  "en": ""
+  "en": "Negative Fang (2)"
  },
  {
   "id": "boot.432d28",
   "box": "arena",
   "jp": "ネガティブファング（３）",
-  "en": ""
+  "en": "Negative Fang (3)"
  },
  {
   "id": "boot.432d44",
   "box": "arena",
   "jp": "ロックワーム",
-  "en": ""
+  "en": "Rockworm"
  },
  {
   "id": "boot.432d54",
   "box": "arena",
   "jp": "ロックワームを倒せ！",
-  "en": ""
+  "en": "Defeat the Rockworm!"
  },
  {
   "id": "boot.432d6c",
   "box": "arena",
   "jp": "ロックワーム（２）",
-  "en": ""
+  "en": "Rockworm (2)"
  },
  {
   "id": "boot.432d80",
   "box": "arena",
   "jp": "ロックワーム（３）",
-  "en": ""
+  "en": "Rockworm (3)"
  },
  {
   "id": "boot.432d94",
   "box": "arena",
   "jp": "チャージトータス",
-  "en": ""
+  "en": "Charge Tortoise"
  },
  {
   "id": "boot.432da8",
   "box": "arena",
   "jp": "チャージトータスを倒せ！",
-  "en": ""
+  "en": "Defeat the Charge Tortoise!"
  },
  {
   "id": "boot.432dc4",
   "box": "arena",
   "jp": "チャージトータス（２）",
-  "en": ""
+  "en": "Charge Tortoise (2)"
  },
  {
   "id": "boot.432ddc",
   "box": "arena",
   "jp": "チャージトータス（３）",
-  "en": ""
+  "en": "Charge Tortoise (3)"
  },
  {
   "id": "boot.432df4",
   "box": "arena",
   "jp": "ベヒモス",
-  "en": ""
+  "en": "Behemoth"
  },
  {
   "id": "boot.432e00",
   "box": "arena",
   "jp": "ベヒモスを倒せ！",
-  "en": ""
+  "en": "Defeat the Behemoth!"
  },
  {
   "id": "boot.432e14",
   "box": "arena",
   "jp": "ベヒモス（２）",
-  "en": ""
+  "en": "Behemoth (2)"
  },
  {
   "id": "boot.432e24",
   "box": "arena",
   "jp": "ベヒモス（３）",
-  "en": ""
+  "en": "Behemoth (3)"
  },
  {
   "id": "boot.432e34",
   "box": "arena",
   "jp": "アンキュラブルプ",
-  "en": ""
+  "en": "Incurable Bulb"
  },
  {
   "id": "boot.432e48",
   "box": "arena",
   "jp": "アンキュラブルプ、ブルプ×２を倒せ！",
-  "en": ""
+  "en": "Defeat the Incurable Bulb and 2 Bulbs!"
  },
  {
   "id": "boot.432e70",
   "box": "arena",
   "jp": "アンキュラブルプ（２）",
-  "en": ""
+  "en": "Incurable Bulb (2)"
  },
  {
   "id": "boot.432e88",
   "box": "arena",
   "jp": "アンキュラブルプを倒せ！",
-  "en": ""
+  "en": "Defeat the Incurable Bulb!"
  },
  {
   "id": "boot.432ea4",
   "box": "arena",
   "jp": "アンキュラブルプ（３）",
-  "en": ""
+  "en": "Incurable Bulb (3)"
  },
  {
   "id": "boot.432ebc",
   "box": "arena",
   "jp": "ケイブレックス",
-  "en": ""
+  "en": "Cave Rex"
  },
  {
   "id": "boot.432ecc",
   "box": "arena",
   "jp": "ケイブレックスを倒せ！",
-  "en": ""
+  "en": "Defeat the Cave Rex!"
  },
  {
   "id": "boot.432ee4",
   "box": "arena",
   "jp": "ケイブレックス（２）",
-  "en": ""
+  "en": "Cave Rex (2)"
  },
  {
   "id": "boot.432efc",
   "box": "arena",
   "jp": "ケイブレックス（３）",
-  "en": ""
+  "en": "Cave Rex (3)"
  },
  {
   "id": "boot.432f14",
   "box": "arena",
   "jp": "フィアブロンク",
-  "en": ""
+  "en": "Fearbronc"
  },
  {
   "id": "boot.432f24",
   "box": "arena",
   "jp": "フィアブロンクを倒せ！",
-  "en": ""
+  "en": "Defeat the Fearbronc!"
  },
  {
   "id": "boot.432f3c",
   "box": "arena",
   "jp": "フィアブロンク（２）",
-  "en": ""
+  "en": "Fearbronc (2)"
  },
  {
   "id": "boot.432f54",
   "box": "arena",
   "jp": "フィアブロンク（３）",
-  "en": ""
+  "en": "Fearbronc (3)"
  },
  {
   "id": "boot.432f6c",
   "box": "arena",
   "jp": "リターナー",
-  "en": ""
+  "en": "Returner"
  },
  {
   "id": "boot.432f78",
   "box": "arena",
   "jp": "リターナー×２、シャドウガイスト×２を倒せ！",
-  "en": ""
+  "en": "Defeat 2 Returners and 2 Shadowgeists!"
  },
  {
   "id": "boot.432fa8",
   "box": "arena",
   "jp": "リターナー（２）",
-  "en": ""
+  "en": "Returner (2)"
  },
  {
   "id": "boot.432fbc",
   "box": "arena",
   "jp": "リターナー（３）",
-  "en": ""
+  "en": "Returner (3)"
  },
  {
   "id": "boot.432fd0",
   "box": "arena",
   "jp": "ワイト",
-  "en": ""
+  "en": "Wight"
  },
  {
   "id": "boot.432fd8",
   "box": "arena",
   "jp": "ワイト×２、シャドウガイスト×２を倒せ！",
-  "en": ""
+  "en": "Defeat 2 Wights and 2 Shadowgeists!"
  },
  {
   "id": "boot.433004",
   "box": "arena",
   "jp": "ワイト（２）",
-  "en": ""
+  "en": "Wight (2)"
  },
  {
   "id": "boot.433014",
   "box": "arena",
   "jp": "ワイト（３）",
-  "en": ""
+  "en": "Wight (3)"
  },
  {
   "id": "boot.433024",
   "box": "arena",
   "jp": "エンシェントライガ",
-  "en": ""
+  "en": "Ancient Liger"
  },
  {
   "id": "boot.433038",
   "box": "arena",
   "jp": "エンシェントライガを倒せ！",
-  "en": ""
+  "en": "Defeat the Ancient Liger!"
  },
  {
   "id": "boot.433054",
   "box": "arena",
   "jp": "エンシェントライガ（２）",
-  "en": ""
+  "en": "Ancient Liger (2)"
  },
  {
   "id": "boot.433070",
   "box": "arena",
   "jp": "エンシェントライガ（３）",
-  "en": ""
+  "en": "Ancient Liger (3)"
  },
  {
   "id": "boot.43308c",
   "box": "arena",
   "jp": "ティランピオン",
-  "en": ""
+  "en": "Tyrampion"
  },
  {
   "id": "boot.43309c",
   "box": "arena",
   "jp": "ティランピオンを倒せ！",
-  "en": ""
+  "en": "Defeat the Tyrampion!"
  },
  {
   "id": "boot.4330b4",
   "box": "arena",
   "jp": "ティランピオン（２）",
-  "en": ""
+  "en": "Tyrampion (2)"
  },
  {
   "id": "boot.4330cc",
   "box": "arena",
   "jp": "ティランピオン（３）",
-  "en": ""
+  "en": "Tyrampion (3)"
  },
  {
   "id": "boot.4330e4",
   "box": "arena",
   "jp": "ユニセロス",
-  "en": ""
+  "en": "Uniceros"
  },
  {
   "id": "boot.4330f0",
   "box": "arena",
   "jp": "ユニセロスを倒せ！",
-  "en": ""
+  "en": "Defeat the Uniceros!"
  },
  {
   "id": "boot.433104",
   "box": "arena",
   "jp": "ユニセロス（２）",
-  "en": ""
+  "en": "Uniceros (2)"
  },
  {
   "id": "boot.433118",
   "box": "arena",
   "jp": "ユニセロス（３）",
-  "en": ""
+  "en": "Uniceros (3)"
  },
  {
   "id": "boot.43312c",
   "box": "arena",
   "jp": "デカラビアス",
-  "en": ""
+  "en": "Decarabias"
  },
  {
   "id": "boot.43313c",
   "box": "arena",
   "jp": "デカラビアスを倒せ！",
-  "en": ""
+  "en": "Defeat the Decarabias!"
  },
  {
   "id": "boot.433154",
   "box": "arena",
   "jp": "デカラビアス（２）",
-  "en": ""
+  "en": "Decarabias (2)"
  },
  {
   "id": "boot.433168",
   "box": "arena",
   "jp": "デカラビアス（３）",
-  "en": ""
+  "en": "Decarabias (3)"
  },
  {
   "id": "boot.43317c",
   "box": "arena",
   "jp": "バルバトス（１）",
-  "en": ""
+  "en": "Barbatos (1)"
  },
  {
   "id": "boot.433190",
   "box": "arena",
   "jp": "バルバトスを倒せ！",
-  "en": ""
+  "en": "Defeat Barbatos!"
  },
  {
   "id": "boot.4331a4",
   "box": "arena",
   "jp": "バルバトス（２）",
-  "en": ""
+  "en": "Barbatos (2)"
  },
  {
   "id": "boot.4331b8",
   "box": "arena",
   "jp": "バルバトス（３）",
-  "en": ""
+  "en": "Barbatos (3)"
  },
  {
   "id": "boot.4331cc",
   "box": "arena",
   "jp": "バルバトス（４）",
-  "en": ""
+  "en": "Barbatos (4)"
  },
  {
   "id": "boot.4331e0",
   "box": "arena",
   "jp": "バルバトス（５）",
-  "en": ""
+  "en": "Barbatos (5)"
  },
  {
   "id": "boot.4331f4",
   "box": "arena",
   "jp": "伝説の剣豪",
-  "en": ""
+  "en": "Legendary Swordsman"
  },
  {
   "id": "boot.433200",
   "box": "arena",
   "jp": "クレスを倒せ！",
-  "en": ""
+  "en": "Defeat Cress!"
  },
  {
   "id": "boot.433210",
   "box": "arena",
   "jp": "爆炎の剣",
-  "en": ""
+  "en": "Blade of Raging Fire"
  },
  {
   "id": "boot.43321c",
   "box": "arena",
   "jp": "スタンを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn!"
  },
  {
   "id": "boot.43322c",
   "box": "arena",
   "jp": "冷酷なる双牙",
-  "en": ""
+  "en": "Merciless Twin Fangs"
  },
  {
   "id": "boot.43323c",
   "box": "arena",
   "jp": "リオンを倒せ！",
-  "en": ""
+  "en": "Defeat Leon!"
  },
  {
   "id": "boot.43324c",
   "box": "arena",
   "jp": "王の威厳",
-  "en": ""
+  "en": "Majesty of a King"
  },
  {
   "id": "boot.433258",
   "box": "arena",
   "jp": "ウッドロウを倒せ！",
-  "en": ""
+  "en": "Defeat Woodrow!"
  },
  {
   "id": "boot.43326c",
   "box": "arena",
   "jp": "最強の妹",
-  "en": ""
+  "en": "Strongest Sister"
  },
  {
   "id": "boot.433278",
   "box": "arena",
   "jp": "リリスを倒せ！",
-  "en": ""
+  "en": "Defeat Lilith!"
  },
  {
   "id": "boot.433288",
   "box": "arena",
   "jp": "元王者の逆襲",
-  "en": ""
+  "en": "Ex-Champ's Revenge"
  },
  {
   "id": "boot.433298",
   "box": "arena",
   "jp": "コングマンを倒せ！",
-  "en": ""
+  "en": "Defeat Kongman!"
  },
  {
   "id": "boot.4332ac",
   "box": "arena",
   "jp": "極光の闘士",
-  "en": ""
+  "en": "Fighter of the Aurora"
  },
  {
   "id": "boot.4332b8",
   "box": "arena",
   "jp": "リッドを倒せ！",
-  "en": ""
+  "en": "Defeat Reid!"
  },
  {
   "id": "boot.4332c8",
   "box": "arena",
   "jp": "優しき拳",
-  "en": ""
+  "en": "Gentle Fists"
  },
  {
   "id": "boot.4332d4",
   "box": "arena",
   "jp": "ファラを倒せ！",
-  "en": ""
+  "en": "Defeat Farah!"
  },
  {
   "id": "boot.4332e4",
   "box": "arena",
   "jp": "絶対零度",
-  "en": ""
+  "en": "Absolute Zero"
  },
  {
   "id": "boot.4332f0",
   "box": "arena",
   "jp": "セルシウスを倒せ！",
-  "en": ""
+  "en": "Defeat Celsius!"
  },
  {
   "id": "boot.433304",
   "box": "arena",
   "jp": "英雄をめざす者",
-  "en": ""
+  "en": "Would-Be Hero"
  },
  {
   "id": "boot.433314",
   "box": "arena",
   "jp": "カイルを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle!"
  },
  {
   "id": "boot.433324",
   "box": "arena",
   "jp": "天翔ける双剣",
-  "en": ""
+  "en": "Soaring Twin Blades"
  },
  {
   "id": "boot.433334",
   "box": "arena",
   "jp": "ロイドを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd!"
  },
  {
   "id": "boot.433344",
   "box": "arena",
   "jp": "反逆の堕天使",
-  "en": ""
+  "en": "Rebel Fallen Angel"
  },
  {
   "id": "boot.433354",
   "box": "arena",
   "jp": "クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Kratos!"
  },
  {
   "id": "boot.433368",
   "box": "arena",
   "jp": "神子と呼ばれて",
-  "en": ""
+  "en": "They Call Me Chosen"
  },
  {
   "id": "boot.433378",
   "box": "arena",
   "jp": "ゼロスを倒せ！",
-  "en": ""
+  "en": "Defeat Zelos!"
  },
  {
   "id": "boot.433388",
   "box": "arena",
   "jp": "失われし心の闘士",
-  "en": ""
+  "en": "The Lost Heart"
  },
  {
   "id": "boot.43339c",
   "box": "arena",
   "jp": "プレセアを倒せ！",
-  "en": ""
+  "en": "Defeat Presea!"
  },
  {
   "id": "boot.4333b0",
   "box": "arena",
   "jp": "氷の中の炎",
-  "en": ""
+  "en": "Flame in the Ice"
  },
  {
   "id": "boot.4333bc",
   "box": "arena",
   "jp": "ヴェイグを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue!"
  },
  {
   "id": "boot.4333d0",
   "box": "arena",
   "jp": "鋼鉄の魔槍",
-  "en": ""
+  "en": "Demon Spear of Steel"
  },
  {
   "id": "boot.4333dc",
   "box": "arena",
   "jp": "ユージーンを倒せ！",
-  "en": ""
+  "en": "Defeat Eugene!"
  },
  {
   "id": "boot.4333f0",
   "box": "arena",
   "jp": "輝ける爪牙",
-  "en": ""
+  "en": "Shining Talons"
  },
  {
   "id": "boot.4333fc",
   "box": "arena",
   "jp": "セネルを倒せ！",
-  "en": ""
+  "en": "Defeat Senel!"
  },
  {
   "id": "boot.43340c",
   "box": "arena",
   "jp": "名門の剣",
-  "en": ""
+  "en": "A Noble House's Blade"
  },
  {
   "id": "boot.433418",
   "box": "arena",
   "jp": "クロエを倒せ！",
-  "en": ""
+  "en": "Defeat Chloe!"
  },
  {
   "id": "boot.433428",
   "box": "arena",
   "jp": "親善大使",
-  "en": ""
+  "en": "Goodwill Ambassador"
  },
  {
   "id": "boot.433434",
   "box": "arena",
   "jp": "ルークを倒せ！",
-  "en": ""
+  "en": "Defeat Luke!"
  },
  {
   "id": "boot.433444",
   "box": "arena",
   "jp": "居合いの達人",
-  "en": ""
+  "en": "Quick-Draw Master"
  },
  {
   "id": "boot.433454",
   "box": "arena",
   "jp": "ガイを倒せ！",
-  "en": ""
+  "en": "Defeat Guy!"
  },
  {
   "id": "boot.433464",
   "box": "arena",
   "jp": "冷酷な微笑",
-  "en": ""
+  "en": "A Cruel Smile"
  },
  {
   "id": "boot.433470",
   "box": "arena",
   "jp": "ジェイドを倒せ！",
-  "en": ""
+  "en": "Defeat Jade!"
  },
  {
   "id": "boot.433484",
   "box": "arena",
   "jp": "悲壮なる戦士",
-  "en": ""
+  "en": "The Tragic Warrior"
  },
  {
   "id": "boot.433494",
   "box": "arena",
   "jp": "アッシュを倒せ！",
-  "en": ""
+  "en": "Defeat Asch!"
  },
  {
   "id": "boot.4334a8",
   "box": "arena",
   "jp": "目覚めし野生",
-  "en": ""
+  "en": "The Wild Awakens"
  },
  {
   "id": "boot.4334b8",
   "box": "arena",
   "jp": "カイウスを倒せ！",
-  "en": ""
+  "en": "Defeat Caius!"
  },
  {
   "id": "boot.4334cc",
   "box": "arena",
   "jp": "静かなる炎",
-  "en": ""
+  "en": "The Quiet Flame"
  },
  {
   "id": "boot.4334d8",
   "box": "arena",
   "jp": "ルカを倒せ！",
-  "en": ""
+  "en": "Defeat Ruca!"
  },
  {
   "id": "boot.4334e8",
   "box": "arena",
   "jp": "守りし剣",
-  "en": ""
+  "en": "The Guardian Sword"
  },
  {
   "id": "boot.4334f4",
   "box": "arena",
   "jp": "スパーダを倒せ！",
-  "en": ""
+  "en": "Defeat Spada!"
  },
  {
   "id": "boot.433508",
   "box": "arena",
   "jp": "少女の見る夢",
-  "en": ""
+  "en": "A Girl's Dream"
  },
  {
   "id": "boot.433518",
   "box": "arena",
   "jp": "カノンノを倒せ！",
-  "en": ""
+  "en": "Defeat Kanonno!"
  },
  {
   "id": "boot.43352c",
   "box": "arena",
   "jp": "正義の剣",
-  "en": ""
+  "en": "Sword of Justice"
  },
  {
   "id": "boot.433538",
   "box": "arena",
   "jp": "ユーリを倒せ！",
-  "en": ""
+  "en": "Defeat Yuri!"
  },
  {
   "id": "boot.433548",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＰ",
-  "en": ""
+  "en": "Hero & Heroine P"
  },
  {
   "id": "boot.433560",
   "box": "arena",
   "jp": "クレス、ミントを倒せ！",
-  "en": ""
+  "en": "Defeat Cress and Mint!"
  },
  {
   "id": "boot.433578",
   "box": "arena",
   "jp": "復活！夫婦漫才",
-  "en": ""
+  "en": "Comic Couple's Back!"
  },
  {
   "id": "boot.433588",
   "box": "arena",
   "jp": "チェスター、アーチェを倒せ！",
-  "en": ""
+  "en": "Defeat Chester and Arche!"
  },
  {
   "id": "boot.4335a8",
   "box": "arena",
   "jp": "剣と魔法と",
-  "en": ""
+  "en": "Of Sword and Sorcery"
  },
  {
   "id": "boot.4335b4",
   "box": "arena",
   "jp": "クレス、アーチェを倒せ！",
-  "en": ""
+  "en": "Defeat Cress and Arche!"
  },
  {
   "id": "boot.4335d0",
   "box": "arena",
   "jp": "チームファンタジア（１）",
-  "en": ""
+  "en": "Team Phantasia (1)"
  },
  {
   "id": "boot.4335ec",
   "box": "arena",
   "jp": "クレス、ミント、チェスターを倒せ！",
-  "en": ""
+  "en": "Defeat Cress, Mint and Chester!"
  },
  {
   "id": "boot.433610",
   "box": "arena",
   "jp": "チームファンタジア（２）",
-  "en": ""
+  "en": "Team Phantasia (2)"
  },
  {
   "id": "boot.43362c",
   "box": "arena",
   "jp": "クレス、すず、アーチェを倒せ！",
-  "en": ""
+  "en": "Defeat Cress, Suzu and Arche!"
  },
  {
   "id": "boot.43364c",
   "box": "arena",
   "jp": "チームファンタジア（３）",
-  "en": ""
+  "en": "Team Phantasia (3)"
  },
  {
   "id": "boot.433668",
   "box": "arena",
   "jp": "クレス、ミント、チェスター、アーチェを倒せ！",
-  "en": ""
+  "en": "Defeat Cress, Mint, Chester and Arche!"
  },
  {
   "id": "boot.433698",
   "box": "arena",
   "jp": "チームファンタジア（４）",
-  "en": ""
+  "en": "Team Phantasia (4)"
  },
  {
   "id": "boot.4336b4",
   "box": "arena",
   "jp": "クレス、ミント、すず、アーチェを倒せ！",
-  "en": ""
+  "en": "Defeat Cress, Mint, Suzu and Arche!"
  },
  {
   "id": "boot.4336dc",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＤ",
-  "en": ""
+  "en": "Hero & Heroine D"
  },
  {
   "id": "boot.4336f4",
   "box": "arena",
   "jp": "スタン、ルーティを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn and Rutee!"
  },
  {
   "id": "boot.433710",
   "box": "arena",
   "jp": "運命の好敵手",
-  "en": ""
+  "en": "Fated Rivals"
  },
  {
   "id": "boot.433720",
   "box": "arena",
   "jp": "スタン、リオンを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn and Leon!"
  },
  {
   "id": "boot.433738",
   "box": "arena",
   "jp": "血の運命",
-  "en": ""
+  "en": "Destiny of Blood"
  },
  {
   "id": "boot.433744",
   "box": "arena",
   "jp": "ルーティ、リオンを倒せ！",
-  "en": ""
+  "en": "Defeat Rutee and Leon!"
  },
  {
   "id": "boot.433760",
   "box": "arena",
   "jp": "最強の兄弟",
-  "en": ""
+  "en": "Strongest Siblings"
  },
  {
   "id": "boot.43376c",
   "box": "arena",
   "jp": "スタン、リリスを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn and Lilith!"
  },
  {
   "id": "boot.433784",
   "box": "arena",
   "jp": "Ｄｅｓｔｉｎｙ　Ｆａｍｉｌｉｅｓ",
-  "en": ""
+  "en": "Destiny Families"
  },
  {
   "id": "boot.4337a8",
   "box": "arena",
   "jp": "スタン、ルーティ、リオンを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Rutee and Leon!"
  },
  {
   "id": "boot.4337cc",
   "box": "arena",
   "jp": "チームデスティニー（１）",
-  "en": ""
+  "en": "Team Destiny (1)"
  },
  {
   "id": "boot.4337e8",
   "box": "arena",
   "jp": "スタン、ウッドロウ、フィリアを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Woodrow and Philia!"
  },
  {
   "id": "boot.433810",
   "box": "arena",
   "jp": "チームデスティニー（２）",
-  "en": ""
+  "en": "Team Destiny (2)"
  },
  {
   "id": "boot.43382c",
   "box": "arena",
   "jp": "スタン、ルーティ、リオン、フィリアを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Rutee, Leon and Philia!"
  },
  {
   "id": "boot.433858",
   "box": "arena",
   "jp": "チームデスティニー（３）",
-  "en": ""
+  "en": "Team Destiny (3)"
  },
  {
   "id": "boot.433874",
   "box": "arena",
   "jp": "スタン、ルーティ、リオン、ウッドロウを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Rutee, Leon and Woodrow!"
  },
  {
   "id": "boot.4338a4",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＥ",
-  "en": ""
+  "en": "Hero & Heroine E"
  },
  {
   "id": "boot.4338bc",
   "box": "arena",
   "jp": "リッド、ファラを倒せ！",
-  "en": ""
+  "en": "Defeat Reid and Farah!"
  },
  {
   "id": "boot.4338d4",
   "box": "arena",
   "jp": "永遠の望郷",
-  "en": ""
+  "en": "Eternal Homesickness"
  },
  {
   "id": "boot.4338e0",
   "box": "arena",
   "jp": "リッド、ファラ、キールを倒せ！",
-  "en": ""
+  "en": "Defeat Reid, Farah and Keele!"
  },
  {
   "id": "boot.433900",
   "box": "arena",
   "jp": "チームエターニア（１）",
-  "en": ""
+  "en": "Team Eternia (1)"
  },
  {
   "id": "boot.433918",
   "box": "arena",
   "jp": "リッド、ファラ、キール、チャットを倒せ！",
-  "en": ""
+  "en": "Defeat Reid, Farah, Keele and Chat!"
  },
  {
   "id": "boot.433944",
   "box": "arena",
   "jp": "チームエターニア（２）",
-  "en": ""
+  "en": "Team Eternia (2)"
  },
  {
   "id": "boot.43395c",
   "box": "arena",
   "jp": "キール、チャット、セルシウスを倒せ！",
-  "en": ""
+  "en": "Defeat Keele, Chat and Celsius!"
  },
  {
   "id": "boot.433984",
   "box": "arena",
   "jp": "チームエターニア（３）",
-  "en": ""
+  "en": "Team Eternia (3)"
  },
  {
   "id": "boot.43399c",
   "box": "arena",
   "jp": "リッド、ファラ、セルシウスを倒せ！",
-  "en": ""
+  "en": "Defeat Reid, Farah and Celsius!"
  },
  {
   "id": "boot.4339c0",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＤ２",
-  "en": ""
+  "en": "Hero & Heroine D2"
  },
  {
   "id": "boot.4339dc",
   "box": "arena",
   "jp": "カイル、リアラを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle and Reala!"
  },
  {
   "id": "boot.4339f4",
   "box": "arena",
   "jp": "チームデスティニー２（１）",
-  "en": ""
+  "en": "Team Destiny 2 (1)"
  },
  {
   "id": "boot.433a10",
   "box": "arena",
   "jp": "カイル、リアラ、ナナリーを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle, Reala and Nanaly!"
  },
  {
   "id": "boot.433a34",
   "box": "arena",
   "jp": "チームデスティニー２（２）",
-  "en": ""
+  "en": "Team Destiny 2 (2)"
  },
  {
   "id": "boot.433a50",
   "box": "arena",
   "jp": "カイル、リアラ、ハロルドを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle, Reala and Harold!"
  },
  {
   "id": "boot.433a74",
   "box": "arena",
   "jp": "チームデスティニー２（３）",
-  "en": ""
+  "en": "Team Destiny 2 (3)"
  },
  {
   "id": "boot.433a90",
   "box": "arena",
   "jp": "カイル、ナナリー、ハロルドを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle, Nanaly and Harold!"
  },
  {
   "id": "boot.433ab4",
   "box": "arena",
   "jp": "チームデスティニー２（４）",
-  "en": ""
+  "en": "Team Destiny 2 (4)"
  },
  {
   "id": "boot.433ad0",
   "box": "arena",
   "jp": "カイル、リアラ、ナナリー、ハロルドを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle, Reala, Nanaly and Harold!"
  },
  {
   "id": "boot.433afc",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＳ",
-  "en": ""
+  "en": "Hero & Heroine S"
  },
  {
   "id": "boot.433b14",
   "box": "arena",
   "jp": "ロイド、コレットを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd and Colette!"
  },
  {
   "id": "boot.433b30",
   "box": "arena",
   "jp": "再対決！親子鷹",
-  "en": ""
+  "en": "Father-Son Rematch!"
  },
  {
   "id": "boot.433b40",
   "box": "arena",
   "jp": "ロイド、クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd and Kratos!"
  },
  {
   "id": "boot.433b5c",
   "box": "arena",
   "jp": "切なき片思い",
-  "en": ""
+  "en": "Bitter One-Sided Love"
  },
  {
   "id": "boot.433b6c",
   "box": "arena",
   "jp": "ジーニアス、プレセアを倒せ！",
-  "en": ""
+  "en": "Defeat Genis and Presea!"
  },
  {
   "id": "boot.433b8c",
   "box": "arena",
   "jp": "幼馴染",
-  "en": ""
+  "en": "Childhood Friends"
  },
  {
   "id": "boot.433b94",
   "box": "arena",
   "jp": "ロイド、コレット、ジーニアスを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd, Colette and Genis!"
  },
  {
   "id": "boot.433bcc",
   "box": "arena",
   "jp": "ゼロス、クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Zelos and Kratos!"
  },
  {
   "id": "boot.433be8",
   "box": "arena",
   "jp": "ヒーロー＆プリマドンナＲ",
-  "en": ""
+  "en": "Hero & Prima Donna R"
  },
  {
   "id": "boot.433c04",
   "box": "arena",
   "jp": "ヴェイグ、アニーを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue and Annie!"
  },
  {
   "id": "boot.433c20",
   "box": "arena",
   "jp": "轟爆の魔槍",
-  "en": ""
+  "en": "The Blasting Spear"
  },
  {
   "id": "boot.433c2c",
   "box": "arena",
   "jp": "ユージーン、マオを倒せ！",
-  "en": ""
+  "en": "Defeat Eugene and Mao!"
  },
  {
   "id": "boot.433c48",
   "box": "arena",
   "jp": "チームリバース（１）",
-  "en": ""
+  "en": "Team Rebirth (1)"
  },
  {
   "id": "boot.433c60",
   "box": "arena",
   "jp": "ヴェイグ、アニー、マオを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue, Annie and Mao!"
  },
  {
   "id": "boot.433c80",
   "box": "arena",
   "jp": "チームリバース（２）",
-  "en": ""
+  "en": "Team Rebirth (2)"
  },
  {
   "id": "boot.433c98",
   "box": "arena",
   "jp": "ヴェイグ、ユージーン、マオ、アニーを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue, Eugene, Mao and Annie!"
  },
  {
   "id": "boot.433cc4",
   "box": "arena",
   "jp": "ヒーロー＆プリマドンナＬ",
-  "en": ""
+  "en": "Hero & Prima Donna L"
  },
  {
   "id": "boot.433ce0",
   "box": "arena",
   "jp": "セネル、クロエを倒せ！",
-  "en": ""
+  "en": "Defeat Senel and Chloe!"
  },
  {
   "id": "boot.433cf8",
   "box": "arena",
   "jp": "生まれし意味",
-  "en": ""
+  "en": "The Meaning of Birth"
  },
  {
   "id": "boot.433d08",
   "box": "arena",
   "jp": "ルーク、アッシュを倒せ！",
-  "en": ""
+  "en": "Defeat Luke and Asch!"
  },
  {
   "id": "boot.433d24",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＡ",
-  "en": ""
+  "en": "Hero & Heroine A"
  },
  {
   "id": "boot.433d3c",
   "box": "arena",
   "jp": "ルーク、ティアを倒せ！",
-  "en": ""
+  "en": "Defeat Luke and Tear!"
  },
  {
   "id": "boot.433d54",
   "box": "arena",
   "jp": "刀槍の饗宴",
-  "en": ""
+  "en": "Feast of Blade, Spear"
  },
  {
   "id": "boot.433d60",
   "box": "arena",
   "jp": "ガイ、ジェイドを倒せ！",
-  "en": ""
+  "en": "Defeat Guy and Jade!"
  },
  {
   "id": "boot.433d78",
   "box": "arena",
   "jp": "上官と部下と",
-  "en": ""
+  "en": "Officer and Underling"
  },
  {
   "id": "boot.433d88",
   "box": "arena",
   "jp": "ジェイド、アニスを倒せ！",
-  "en": ""
+  "en": "Defeat Jade and Anise!"
  },
  {
   "id": "boot.433da4",
   "box": "arena",
   "jp": "チームアビス（１）",
-  "en": ""
+  "en": "Team Abyss (1)"
  },
  {
   "id": "boot.433db8",
   "box": "arena",
   "jp": "ルーク、ティア、ガイ、アニスを倒せ！",
-  "en": ""
+  "en": "Defeat Luke, Tear, Guy and Anise!"
  },
  {
   "id": "boot.433de0",
   "box": "arena",
   "jp": "チームアビス（２）",
-  "en": ""
+  "en": "Team Abyss (2)"
  },
  {
   "id": "boot.433df4",
   "box": "arena",
   "jp": "ルーク、ティア、アニス、ジェイドを倒せ！",
-  "en": ""
+  "en": "Defeat Luke, Tear, Anise and Jade!"
  },
  {
   "id": "boot.433e20",
   "box": "arena",
   "jp": "チームアビス（３）",
-  "en": ""
+  "en": "Team Abyss (3)"
  },
  {
   "id": "boot.433e34",
   "box": "arena",
   "jp": "ルーク、ティア、ジェイド、ガイを倒せ！",
-  "en": ""
+  "en": "Defeat Luke, Tear, Jade and Guy!"
  },
  {
   "id": "boot.433e5c",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＴ",
-  "en": ""
+  "en": "Hero & Heroine T"
  },
  {
   "id": "boot.433e74",
   "box": "arena",
   "jp": "カイウス、ルビアを倒せ！",
-  "en": ""
+  "en": "Defeat Caius and Rubia!"
  },
  {
   "id": "boot.433e90",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＩ",
-  "en": ""
+  "en": "Hero & Heroine I"
  },
  {
   "id": "boot.433ea8",
   "box": "arena",
   "jp": "ルカ、イリアを倒せ！",
-  "en": ""
+  "en": "Defeat Ruca and Illia!"
  },
  {
   "id": "boot.433ec0",
   "box": "arena",
   "jp": "いじめっこ世にはばかる",
-  "en": ""
+  "en": "Bullies Always Thrive"
  },
  {
   "id": "boot.433ed8",
   "box": "arena",
   "jp": "イリア、スパーダを倒せ！",
-  "en": ""
+  "en": "Defeat Illia and Spada!"
  },
  {
   "id": "boot.433ef4",
   "box": "arena",
   "jp": "チームイノセンス",
-  "en": ""
+  "en": "Team Innocence"
  },
  {
   "id": "boot.433f08",
   "box": "arena",
   "jp": "ルカ、スパーダ、イリアを倒せ！",
-  "en": ""
+  "en": "Defeat Ruca, Spada and Illia!"
  },
  {
   "id": "boot.433f28",
   "box": "arena",
   "jp": "ヒーロー＆ヒロインズＶ",
-  "en": ""
+  "en": "Hero & Heroine V"
  },
  {
   "id": "boot.433f40",
   "box": "arena",
   "jp": "ユーリ、エステルを倒せ！",
-  "en": ""
+  "en": "Defeat Yuri and Estelle!"
  },
  {
   "id": "boot.433f5c",
   "box": "arena",
   "jp": "人気者はつらいよ？",
-  "en": ""
+  "en": "Hard to Be Popular?"
  },
  {
   "id": "boot.433f70",
   "box": "arena",
   "jp": "リオン、クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Leon and Kratos!"
  },
  {
   "id": "boot.433f8c",
   "box": "arena",
   "jp": "２×３＝∞",
-  "en": ""
+  "en": "2 x 3 = Infinity"
  },
  {
   "id": "boot.433f98",
   "box": "arena",
   "jp": "ロイド、スパーダ、リオンを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd, Spada and Leon!"
  },
  {
   "id": "boot.433fbc",
   "box": "arena",
   "jp": "少年の部",
-  "en": ""
+  "en": "Boys' Division"
  },
  {
   "id": "boot.433fc8",
   "box": "arena",
   "jp": "ジーニアス、マオを倒せ！",
-  "en": ""
+  "en": "Defeat Genis and Mao!"
  },
  {
   "id": "boot.433fe4",
   "box": "arena",
   "jp": "少女の部",
-  "en": ""
+  "en": "Girls' Division"
  },
  {
   "id": "boot.433ff0",
   "box": "arena",
   "jp": "プレセア、アニス、チャットを倒せ！",
-  "en": ""
+  "en": "Defeat Presea, Anise and Chat!"
  },
  {
   "id": "boot.434014",
   "box": "arena",
   "jp": "野生の咆哮",
-  "en": ""
+  "en": "Howl of the Wild"
  },
  {
   "id": "boot.434020",
   "box": "arena",
   "jp": "カイウス、ユージーンを倒せ！",
-  "en": ""
+  "en": "Defeat Caius and Eugene!"
  },
  {
   "id": "boot.434040",
   "box": "arena",
   "jp": "時を越えて",
-  "en": ""
+  "en": "Across Time"
  },
  {
   "id": "boot.43404c",
   "box": "arena",
   "jp": "スタン、カイルを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn and Kyle!"
  },
  {
   "id": "boot.434064",
   "box": "arena",
   "jp": "御三家ヒーローズ",
-  "en": ""
+  "en": "The Big Three Heroes"
  },
  {
   "id": "boot.434078",
   "box": "arena",
   "jp": "クレス、スタン、リッドを倒せ！",
-  "en": ""
+  "en": "Defeat Cress, Stahn and Reid!"
  },
  {
   "id": "boot.434098",
   "box": "arena",
   "jp": "親の威厳",
-  "en": ""
+  "en": "Parental Authority"
  },
  {
   "id": "boot.4340a4",
   "box": "arena",
   "jp": "スタン、ルーティ、クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Rutee and Kratos!"
  },
  {
   "id": "boot.4340c8",
   "box": "arena",
   "jp": "2世コンビ",
-  "en": ""
+  "en": "Second-Gen Duo"
  },
  {
   "id": "boot.4340d4",
   "box": "arena",
   "jp": "カイル、ロイドを倒せ！",
-  "en": ""
+  "en": "Defeat Kyle and Lloyd!"
  },
  {
   "id": "boot.4340ec",
   "box": "arena",
   "jp": "地獄の参観日",
-  "en": ""
+  "en": "Parents' Day from Hell"
  },
  {
   "id": "boot.4340fc",
   "box": "arena",
   "jp": "スタン、カイル、ロイド、クラトスを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Kyle, Lloyd and Kratos!"
  },
  {
   "id": "boot.434128",
   "box": "arena",
   "jp": "Ｔ−１グランプリ",
-  "en": ""
+  "en": "T-1 Grand Prix"
  },
  {
   "id": "boot.43413c",
   "box": "arena",
   "jp": "ファラ、コングマン、セネル、セルシウスを倒せ！",
-  "en": ""
+  "en": "Defeat Farah, Kongman, Senel and Celsius!"
  },
  {
   "id": "boot.43416c",
   "box": "arena",
   "jp": "一閃必中",
-  "en": ""
+  "en": "Never Miss a Shot"
  },
  {
   "id": "boot.434178",
   "box": "arena",
   "jp": "ウッドロウ、ナナリー、チェスターを倒せ！",
-  "en": ""
+  "en": "Defeat Woodrow, Nanaly and Chester!"
  },
  {
   "id": "boot.4341a4",
   "box": "arena",
   "jp": "紅蓮の闘士達",
-  "en": ""
+  "en": "Crimson Fighters"
  },
  {
   "id": "boot.4341b4",
   "box": "arena",
   "jp": "スタン、ルカ、マオを倒せ！",
-  "en": ""
+  "en": "Defeat Stahn, Ruca and Mao!"
  },
  {
   "id": "boot.4341d0",
   "box": "arena",
   "jp": "氷の微笑",
-  "en": ""
+  "en": "Icy Smiles"
  },
  {
   "id": "boot.4341dc",
   "box": "arena",
   "jp": "ヴェイグ、ルーティ、イリアを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue, Rutee and Illia!"
  },
  {
   "id": "boot.434200",
   "box": "arena",
   "jp": "ヒロインズ",
-  "en": ""
+  "en": "Heroines"
  },
  {
   "id": "boot.43420c",
   "box": "arena",
   "jp": "ミント、ルーティ、イリア、ティアを倒せ！",
-  "en": ""
+  "en": "Defeat Mint, Rutee, Illia and Tear!"
  },
  {
   "id": "boot.434238",
   "box": "arena",
   "jp": "ニュージェネレーション（１）",
-  "en": ""
+  "en": "New Generation (1)"
  },
  {
   "id": "boot.434258",
   "box": "arena",
   "jp": "カイウス、ルカ、ユーリを倒せ！",
-  "en": ""
+  "en": "Defeat Caius, Ruca and Yuri!"
  },
  {
   "id": "boot.434278",
   "box": "arena",
   "jp": "ニュージェネレーション（２）",
-  "en": ""
+  "en": "New Generation (2)"
  },
  {
   "id": "boot.434298",
   "box": "arena",
   "jp": "ルビア、イリア、エステルを倒せ！",
-  "en": ""
+  "en": "Defeat Rubia, Illia and Estelle!"
  },
  {
   "id": "boot.4342bc",
   "box": "arena",
   "jp": "地獄の補講授業",
-  "en": ""
+  "en": "Remedial Class Hell"
  },
  {
   "id": "boot.4342cc",
   "box": "arena",
   "jp": "ロイド、ジーニアス、リフィルを倒せ！",
-  "en": ""
+  "en": "Defeat Lloyd, Genis and Raine!"
  },
  {
   "id": "boot.4342f4",
   "box": "arena",
   "jp": "大剣狂舞",
-  "en": ""
+  "en": "Greatsword Frenzy"
  },
  {
   "id": "boot.434300",
   "box": "arena",
   "jp": "ヴェイグ、ルカ、フィリア、カノンノを倒せ！",
-  "en": ""
+  "en": "Defeat Veigue, Ruca, Philia and Kanonno!"
  },
  {
   "id": "boot.43432c",
   "box": "arena",
   "jp": "オタオタの逆襲",
-  "en": ""
+  "en": "The Otaota's Revenge"
  },
  {
   "id": "boot.43433c",
   "box": "arena",
   "jp": "巨大オタオタが大逆襲！",
-  "en": ""
+  "en": "The giant Otaota strike back!"
  },
  {
   "id": "boot.434354",
   "box": "arena",
   "jp": "下克上",
-  "en": ""
+  "en": "Turning the Tables"
  },
  {
   "id": "boot.43435c",
   "box": "arena",
   "jp": "小さいと思って馬鹿にしてると痛い目見るパン！#今日は覚悟するパン！",
-  "en": ""
+  "en": "Mock us for being small and you'll be sorry, pan!#Prepare to pay for it today, pan!"
  },
  {
   "id": "boot.4343a0",
   "box": "arena",
   "jp": "大漁",
-  "en": ""
+  "en": "Big Catch"
  },
  {
   "id": "boot.4343a8",
   "box": "arena",
   "jp": "オラの釣り上げた大物とぜひ戦ってくれ！#ピチピチしてとっても強そうだ！",
-  "en": ""
+  "en": "Come fight the whopper I reeled in!#It's flappin' fresh, and it looks real strong!"
  },
  {
   "id": "boot.4343f0",
   "box": "arena",
   "jp": "謎の巨大植物",
-  "en": ""
+  "en": "Giant Mystery Plant"
  },
  {
   "id": "boot.434400",
   "box": "arena",
   "jp": "ラルヴァ実験後に発見されたプチプリが…#これはラルヴァによる影響なのか！？",
-  "en": ""
+  "en": "A Petit Puri found after a ralva experiment...#Could this be the influence of ralva!?"
  },
  {
   "id": "boot.43444c",
   "box": "arena",
   "jp": "動く広告塔",
-  "en": ""
+  "en": "Walking Billboard"
  },
  {
   "id": "boot.434458",
   "box": "arena",
   "jp": "カニ料理専門店、倶楽部「ドウラク」の#看板が動き出したとの噂が！",
-  "en": ""
+  "en": "Rumor has it the sign of the crab restaurant#Club Doula has started to move!"
  },
  {
   "id": "boot.434498",
   "box": "arena",
   "jp": "受付嬢の挑戦",
-  "en": ""
+  "en": "Receptionist's Dare"
  },
  {
   "id": "boot.4344a8",
   "box": "arena",
   "jp": "えぇ？私が相手するのですかぁ？#ケガしても知りませんよぅ",
-  "en": ""
+  "en": "Whaaat? I'm the one you're fighting?#Don't blame me if you get huuurt!"
  },
  {
   "id": "boot.4344e0",
   "box": "arena",
   "jp": "親子の挑戦",
-  "en": ""
+  "en": "Parent and Child"
  },
  {
   "id": "boot.4344ec",
   "box": "arena",
   "jp": "実はぁ、私たち親子なんですよぅ#お手柔らかにお願いしますねぇ",
-  "en": ""
+  "en": "You seeee, we're actually parent and child!#Do go easy on us, okaaay?"
  },
  {
   "id": "boot.434528",
   "box": "arena",
   "jp": "親子３代の挑戦",
-  "en": ""
+  "en": "Three Generations"
  },
  {
   "id": "boot.434538",
   "box": "arena",
   "jp": "今回はぁ、私のお婆ちゃんを紹介しますよぅ#３人交代で働いてるんですよぅ",
-  "en": ""
+  "en": "This time, I'll introduce my grandmaaa!#The three of us work in shifts, you seeee!"
  },
  {
   "id": "boot.434580",
   "box": "arena",
   "jp": "ハイパーカエル",
-  "en": ""
+  "en": "Hyper Frog"
  },
  {
   "id": "boot.434590",
   "box": "arena",
   "jp": "ハイパーカエルを倒せ！",
-  "en": ""
+  "en": "Defeat the Hyper Frog!"
  },
  {
   "id": "boot.4345a8",
   "box": "arena",
   "jp": "スーパーチキン",
-  "en": ""
+  "en": "Super Chicken"
  },
  {
   "id": "boot.4345b8",
   "box": "arena",
   "jp": "スーパーチキンを倒せ！",
-  "en": ""
+  "en": "Defeat the Super Chicken!"
  },
  {
   "id": "boot.4345d0",
   "box": "arena",
   "jp": "ヴァルキュリア",
-  "en": ""
+  "en": "Valkyrie"
  },
  {
   "id": "boot.4345e0",
   "box": "arena",
   "jp": "ヴァルキュリアを倒せ！",
-  "en": ""
+  "en": "Defeat the Valkyrie!"
  },
  {
   "id": "boot.4345f8",
   "box": "arena",
   "jp": "ゴールドナイト",
-  "en": ""
+  "en": "Gold Knight"
  },
  {
   "id": "boot.434608",
   "box": "arena",
   "jp": "ゴールドナイトを倒せ！",
-  "en": ""
+  "en": "Defeat the Gold Knight!"
  },
  {
   "id": "boot.434620",
   "box": "arena",
   "jp": "オタオタ討伐訓練",
-  "en": ""
+  "en": "Drill: Otaota"
  },
  {
   "id": "boot.434634",
   "box": "arena",
   "jp": "オタオタを倒せ！",
-  "en": ""
+  "en": "Defeat the Otaota!"
  },
  {
   "id": "boot.434648",
   "box": "arena",
   "jp": "キラービー討伐訓練",
-  "en": ""
+  "en": "Drill: Killer Bee"
  },
  {
   "id": "boot.43465c",
   "box": "arena",
   "jp": "キラービーを倒せ！",
-  "en": ""
+  "en": "Defeat the Killer Bees!"
  },
  {
   "id": "boot.434670",
   "box": "arena",
   "jp": "ウルフ討伐訓練",
-  "en": ""
+  "en": "Drill: Wolf"
  },
  {
   "id": "boot.434680",
   "box": "arena",
   "jp": "ウルフを倒せ！",
-  "en": ""
+  "en": "Defeat the Wolves!"
  },
  {
   "id": "boot.434690",
   "box": "arena",
   "jp": "デスシーカー討伐訓練",
-  "en": ""
+  "en": "Drill: Death Seeker"
  },
  {
   "id": "boot.4346a8",
   "box": "arena",
   "jp": "デスシーカーを倒せ！",
-  "en": ""
+  "en": "Defeat the Death Seekers!"
  },
  {
   "id": "boot.4346c0",
   "box": "arena",
   "jp": "ネガティブプラント討伐訓練",
-  "en": ""
+  "en": "Drill: Negative Plant"
  },
  {
   "id": "boot.4346dc",
   "box": "arena",
   "jp": "ネガティブプラントを倒せ！",
-  "en": ""
+  "en": "Defeat the Negative Plants!"
  },
  {
   "id": "boot.4346f8",
   "box": "arena",
   "jp": "タイラントタス討伐訓練",
-  "en": ""
+  "en": "Drill: Tyrant Tortoise"
  },
  {
   "id": "boot.434710",
   "box": "arena",
   "jp": "タイラントタスを倒せ！",
-  "en": ""
+  "en": "Defeat the Tyrant Tortoises!"
  },
  {
   "id": "boot.434728",
   "box": "arena",
   "jp": "ラフレシアン討伐訓練",
-  "en": ""
+  "en": "Drill: Rafflesian"
  },
  {
   "id": "boot.434740",
   "box": "arena",
   "jp": "ラフレシアンを倒せ！",
-  "en": ""
+  "en": "Defeat the Rafflesians!"
  },
  {
   "id": "boot.434758",
   "box": "arena",
   "jp": "ヘテロドクサ討伐訓練",
-  "en": ""
+  "en": "Drill: Heterodoxa"
  },
  {
   "id": "boot.434770",
   "box": "arena",
   "jp": "ヘテロドクサを倒せ！",
-  "en": ""
+  "en": "Defeat the Heterodoxa!"
  },
  {
   "id": "boot.434788",
   "box": "arena",
   "jp": "デスビーナイツ討伐訓練",
-  "en": ""
+  "en": "Drill:Death Bee Knight"
  },
  {
   "id": "boot.4347a0",
   "box": "arena",
   "jp": "デスビーナイツを倒せ！",
-  "en": ""
+  "en": "Defeat the Death Bee Knights!"
  },
  {
   "id": "boot.4347b8",
   "box": "arena",
   "jp": "ドレイク討伐訓練",
-  "en": ""
+  "en": "Drill: Drake"
  },
  {
   "id": "boot.4347cc",
   "box": "arena",
   "jp": "ドレイクを倒せ！",
-  "en": ""
+  "en": "Defeat the Drakes!"
  },
  {
   "id": "boot.4347e0",
   "box": "arena",
   "jp": "コリュンティス討伐訓練",
-  "en": ""
+  "en": "Drill: Corynthis"
  },
  {
   "id": "boot.4347f8",
   "box": "arena",
   "jp": "コリュンティスを倒せ！",
-  "en": ""
+  "en": "Defeat the Corynthis!"
  },
  {
   "id": "boot.434810",
   "box": "arena",
   "jp": "ファイアスピリッツ討伐訓練",
-  "en": ""
+  "en": "Drill: Fire Spirits"
  },
  {
   "id": "boot.43482c",
   "box": "arena",
   "jp": "ファイアスピリッツを倒せ！",
-  "en": ""
+  "en": "Defeat the Fire Spirits!"
  },
  {
   "id": "boot.434848",
   "box": "arena",
   "jp": "ラーヴァゴレム討伐訓練",
-  "en": ""
+  "en": "Drill: Lava Golem"
  },
  {
   "id": "boot.434860",
   "box": "arena",
   "jp": "ラーヴァゴレムを倒せ！",
-  "en": ""
+  "en": "Defeat the Lava Golems!"
  },
  {
   "id": "boot.434878",
   "box": "arena",
   "jp": "グラスルーダ討伐訓練",
-  "en": ""
+  "en": "Drill: Grassruda"
  },
  {
   "id": "boot.434890",
   "box": "arena",
   "jp": "グラスルーダを倒せ！",
-  "en": ""
+  "en": "Defeat the Grassrudas!"
  },
  {
   "id": "boot.4348a8",
   "box": "arena",
   "jp": "イエティ討伐訓練",
-  "en": ""
+  "en": "Drill: Yeti"
  },
  {
   "id": "boot.4348bc",
   "box": "arena",
   "jp": "イエティを倒せ！",
-  "en": ""
+  "en": "Defeat the Yetis!"
  },
  {
   "id": "boot.4348d0",
   "box": "arena",
   "jp": "ブラッサム討伐訓練",
-  "en": ""
+  "en": "Drill: Blossom"
  },
  {
   "id": "boot.4348e4",
   "box": "arena",
   "jp": "ブラッサムを倒せ！",
-  "en": ""
+  "en": "Defeat the Blossoms!"
  },
  {
   "id": "boot.4348f8",
   "box": "arena",
   "jp": "ジャバウォック討伐訓練",
-  "en": ""
+  "en": "Drill: Jabberwock"
  },
  {
   "id": "boot.434910",
   "box": "arena",
   "jp": "ジャバウォックを倒せ！",
-  "en": ""
+  "en": "Defeat the Jabberwocks!"
  },
  {
   "id": "boot.434928",
   "box": "arena",
   "jp": "テンプルバトラー討伐訓練",
-  "en": ""
+  "en": "Drill: Temple Battler"
  },
  {
   "id": "boot.434944",
   "box": "arena",
   "jp": "テンプルバトラーを倒せ！",
-  "en": ""
+  "en": "Defeat the Temple Battlers!"
  },
  {
   "id": "boot.434960",
   "box": "arena",
   "jp": "グレルホルン討伐訓練",
-  "en": ""
+  "en": "Drill: Grellhorn"
  },
  {
   "id": "boot.434978",
   "box": "arena",
   "jp": "グレルホルンを倒せ！",
-  "en": ""
+  "en": "Defeat the Grellhorns!"
  },
  {
   "id": "boot.434990",
   "box": "arena",
   "jp": "ネガティブシザー討伐訓練",
-  "en": ""
+  "en": "Drill: Negative Scissor"
  },
  {
   "id": "boot.4349ac",
   "box": "arena",
   "jp": "ネガティブシザーを倒せ！",
-  "en": ""
+  "en": "Defeat the Negative Scissors!"
  },
  {
   "id": "boot.4349c8",
   "box": "arena",
   "jp": "リヴァイアサン討伐訓練",
-  "en": ""
+  "en": "Drill: Leviathan"
  },
  {
   "id": "boot.4349e0",
   "box": "arena",
   "jp": "リヴァイアサンを倒せ！",
-  "en": ""
+  "en": "Defeat the Leviathans!"
  },
  {
   "id": "boot.4349f8",
   "box": "arena",
   "jp": "ウドゴレム討伐訓練",
-  "en": ""
+  "en": "Drill: Wood Golem"
  },
  {
   "id": "boot.434a0c",
   "box": "arena",
   "jp": "ウドゴレムを倒せ！",
-  "en": ""
+  "en": "Defeat the Wood Golems!"
  },
  {
   "id": "boot.434a20",
   "box": "arena",
   "jp": "ウッドルーダ討伐訓練",
-  "en": ""
+  "en": "Drill: Woodruda"
  },
  {
   "id": "boot.434a38",
   "box": "arena",
   "jp": "ウッドルーダを倒せ！",
-  "en": ""
+  "en": "Defeat the Woodrudas!"
  },
  {
   "id": "boot.434a50",
   "box": "arena",
   "jp": "サンドワーム討伐訓練",
-  "en": ""
+  "en": "Drill: Sandworm"
  },
  {
   "id": "boot.434a68",
   "box": "arena",
   "jp": "サンドワームを倒せ！",
-  "en": ""
+  "en": "Defeat the Sandworms!"
  },
  {
   "id": "boot.434a80",
   "box": "arena",
   "jp": "ガルムウルフ討伐訓練",
-  "en": ""
+  "en": "Drill: Garm Wolf"
  },
  {
   "id": "boot.434a98",
   "box": "arena",
   "jp": "ガルムウルフを倒せ！",
-  "en": ""
+  "en": "Defeat the Garm Wolves!"
  },
  {
   "id": "boot.434ab0",
   "box": "arena",
   "jp": "キアノランティス討伐訓練",
-  "en": ""
+  "en": "Drill: Cyanolanthis"
  },
  {
   "id": "boot.434acc",
   "box": "arena",
   "jp": "キアノランティスを倒せ！",
-  "en": ""
+  "en": "Defeat the Cyanolanthis!"
  },
  {
   "id": "boot.434ae8",
   "box": "arena",
   "jp": "アマードボア討伐訓練",
-  "en": ""
+  "en": "Drill: Armored Boar"
  },
  {
   "id": "boot.434b00",
   "box": "arena",
   "jp": "アマードボアを倒せ！",
-  "en": ""
+  "en": "Defeat the Armored Boars!"
  },
  {
   "id": "boot.434b18",
   "box": "arena",
   "jp": "ゲオプシティス討伐訓練",
-  "en": ""
+  "en": "Drill: Geopsitis"
  },
  {
   "id": "boot.434b30",
   "box": "arena",
   "jp": "ゲオプシティスを倒せ！",
-  "en": ""
+  "en": "Defeat the Geopsitis!"
  },
  {
   "id": "boot.434b48",
   "box": "arena",
   "jp": "グザファン討伐訓練",
-  "en": ""
+  "en": "Drill: Xaphan"
  },
  {
   "id": "boot.434b5c",
   "box": "arena",
   "jp": "グザファンを倒せ！",
-  "en": ""
+  "en": "Defeat the Xaphans!"
  },
  {
   "id": "boot.434b70",
   "box": "arena",
   "jp": "グロスベルヴァ討伐訓練",
-  "en": ""
+  "en": "Drill: Gross Belva"
  },
  {
   "id": "boot.434b88",
   "box": "arena",
   "jp": "グロスベルヴァを倒せ！",
-  "en": ""
+  "en": "Defeat the Gross Belvas!"
  },
  {
   "id": "boot.434ba0",
   "box": "arena",
   "jp": "最大",
-  "en": ""
+  "en": "Max"
  },
  {
   "id": "boot.434bb8",
   "box": "arena",
   "jp": "テイルズ　オブ　ジ　アビス#終盤戦闘",
-  "en": ""
+  "en": "Tales of the Abyss#Late Battle"
  },
  {
   "id": "boot.434bdc",
   "box": "arena",
   "jp": "テイルズ　オブ　ジ　アビス#通常戦闘",
-  "en": ""
+  "en": "Tales of the Abyss#Normal Battle"
  },
  {
   "id": "boot.434c00",
   "box": "arena",
   "jp": "テイルズ　オブ　ジ　アビス#中盤戦闘",
-  "en": ""
+  "en": "Tales of the Abyss#Middle Battle"
  },
  {
   "id": "boot.434c24",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー#通常戦闘",
-  "en": ""
+  "en": "Tales of Destiny#Normal Battle"
  },
  {
   "id": "boot.434c4c",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー#リオン戦",
-  "en": ""
+  "en": "Tales of Destiny#Leon Battle"
  },
  {
   "id": "boot.434c74",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#バルバトス戦",
-  "en": ""
+  "en": "Tales of Destiny 2#Barbatos Battle"
  },
  {
   "id": "boot.434ca0",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#中ボス戦",
-  "en": ""
+  "en": "Tales of Destiny 2#Mid-Boss Battle"
  },
  {
   "id": "boot.434cc8",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#通常戦闘",
-  "en": ""
+  "en": "Tales of Destiny 2#Normal Battle"
  },
  {
   "id": "boot.434cf0",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#過去戦闘",
-  "en": ""
+  "en": "Tales of Destiny 2#Battle in the Past"
  },
  {
   "id": "boot.434d18",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#フォルトゥナ戦序盤",
-  "en": ""
+  "en": "Tales of Destiny 2#Fortuna: Early Phase"
  },
  {
   "id": "boot.434d4c",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#TOP通常戦闘アレンジ",
-  "en": ""
+  "en": "Tales of Eternia#ToP Battle: Arranged"
  },
  {
   "id": "boot.434d7c",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#セレスティア通常戦闘",
-  "en": ""
+  "en": "Tales of Eternia#Celestia Battle"
  },
  {
   "id": "boot.434dac",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#インフェリア、セレスティア分断時",
-  "en": ""
+  "en": "Tales of Eternia#The Worlds Part"
  },
  {
   "id": "boot.434de8",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#インフェリア通常戦闘",
-  "en": ""
+  "en": "Tales of Eternia#Inferia Battle"
  },
  {
   "id": "boot.434e18",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#TOPダオス戦アレンジ",
-  "en": ""
+  "en": "Tales of Eternia#ToP Dhaos: Arranged"
  },
  {
   "id": "boot.434e48",
   "box": "arena",
   "jp": "テイルズ　オブ　レジェンディア　通常戦闘#編曲：椎名豪",
-  "en": ""
+  "en": "Tales of Legendia: Battle#Arranged by Go Shiina"
  },
  {
   "id": "boot.434e80",
   "box": "arena",
   "jp": "テイルズ　オブ　レジェンディア　中ボス戦#編曲：椎名豪",
-  "en": ""
+  "en": "Tales of Legendia: Mid-Boss#Arranged by Go Shiina"
  },
  {
   "id": "boot.434eb8",
   "box": "arena",
   "jp": "テイルズ　オブ　ファンタジア#精霊戦",
-  "en": ""
+  "en": "Tales of Phantasia#Spirit Battle"
  },
  {
   "id": "boot.434edc",
   "box": "arena",
   "jp": "テイルズ　オブ　ファンタジア#中ボス戦",
-  "en": ""
+  "en": "Tales of Phantasia#Mid-Boss Battle"
  },
  {
   "id": "boot.434f04",
   "box": "arena",
   "jp": "テイルズ　オブ　ファンタジア#通常戦闘",
-  "en": ""
+  "en": "Tales of Phantasia#Normal Battle"
  },
  {
   "id": "boot.434f2c",
   "box": "arena",
   "jp": "テイルズ　オブ　リバース#第１部通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth#Part 1 Normal Battle"
  },
  {
   "id": "boot.434f54",
   "box": "arena",
   "jp": "テイルズ　オブ　リバース#第２部通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth#Part 2 Normal Battle"
  },
  {
   "id": "boot.434f7c",
   "box": "arena",
   "jp": "テイルズ　オブ　リバース#ユリスの領域通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth#Yuris's Domain Battle"
  },
  {
   "id": "boot.434fac",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#天使戦",
-  "en": ""
+  "en": "Tales of Symphonia#Angel Battle"
  },
  {
   "id": "boot.434fd0",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#対人ボス戦",
-  "en": ""
+  "en": "Tales of Symphonia#Human Boss Battle"
  },
  {
   "id": "boot.434ff8",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#通常戦闘",
-  "en": ""
+  "en": "Tales of Symphonia#Normal Battle"
  },
  {
   "id": "boot.435020",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#テセアラ通常戦闘",
-  "en": ""
+  "en": "Tales of Symphonia#Tethe'alla Battle"
  },
  {
   "id": "boot.435050",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#クラトス戦",
-  "en": ""
+  "en": "Tales of Symphonia#Kratos Battle"
  },
  {
   "id": "boot.435078",
   "box": "arena",
   "jp": "テイルズ　オブ　ザ　テンペスト#通常戦闘",
-  "en": ""
+  "en": "Tales of the Tempest#Normal Battle"
  },
  {
   "id": "boot.4350a0",
   "box": "arena",
   "jp": "テイルズ　オブ　ヴェスペリア#通常戦闘",
-  "en": ""
+  "en": "Tales of Vesperia#Normal Battle"
  },
  {
   "id": "boot.4350c8",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#中継基地",
-  "en": ""
+  "en": "Tales of Eternia#Relay Base"
  },
  {
   "id": "boot.4350ec",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#チャットの小屋",
-  "en": ""
+  "en": "Tales of Eternia#Chat's Hut"
  },
  {
   "id": "boot.435118",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#バンエルティア号移動時",
-  "en": ""
+  "en": "Tales of Eternia#Van Eltia: Underway"
  },
  {
   "id": "boot.43514c",
   "box": "arena",
   "jp": "テイルズ　オブ　エターニア#バンエルティア号船内",
-  "en": ""
+  "en": "Tales of Eternia#Van Eltia: On Board"
  },
  {
   "id": "boot.43517c",
   "box": "arena",
   "jp": "テイルズ　オブ　リバース#イベント曲",
-  "en": ""
+  "en": "Tales of Rebirth#Event Theme"
  },
  {
   "id": "boot.4351a0",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー２#バルバトステーマ曲",
-  "en": ""
+  "en": "Tales of Destiny 2#Barbatos's Theme"
  },
  {
   "id": "boot.4351d4",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#リフィルテーマ曲",
-  "en": ""
+  "en": "Tales of Symphonia#Raine's Theme"
  },
  {
   "id": "boot.435204",
   "box": "arena",
   "jp": "テイルズ　オブ　シンフォニア#ゼロステーマ曲",
-  "en": ""
+  "en": "Tales of Symphonia#Zelos's Theme"
  },
  {
   "id": "boot.435230",
   "box": "arena",
   "jp": "レディアントマイソロジー２#ゲーデテーマ曲１",
-  "en": ""
+  "en": "Radiant Mythology 2#Gede's Theme 1"
  },
  {
   "id": "boot.43525c",
   "box": "arena",
   "jp": "レディアントマイソロジー２#ゲーデテーマ曲２",
-  "en": ""
+  "en": "Radiant Mythology 2#Gede's Theme 2"
  },
  {
   "id": "boot.435288",
   "box": "arena",
   "jp": "レディアントマイソロジー２#パニールのテーマ",
-  "en": ""
+  "en": "Radiant Mythology 2#Panille's Theme"
  },
  {
   "id": "boot.4352b4",
   "box": "arena",
   "jp": "レディアントマイソロジー２#イベント曲",
-  "en": ""
+  "en": "Radiant Mythology 2#Event Theme"
  },
  {
   "id": "boot.4352dc",
   "box": "arena",
   "jp": "レディアントマイソロジー２#カノンノのテーマ１",
-  "en": ""
+  "en": "Radiant Mythology 2#Kanonno's Theme 1"
  },
  {
   "id": "boot.43530c",
   "box": "arena",
   "jp": "レディアントマイソロジー２#カノンノのテーマ２",
-  "en": ""
+  "en": "Radiant Mythology 2#Kanonno's Theme 2"
  },
  {
   "id": "boot.43533c",
   "box": "arena",
   "jp": "レディアントマイソロジー２#カノンノのテーマ３",
-  "en": ""
+  "en": "Radiant Mythology 2#Kanonno's Theme 3"
  },
  {
   "id": "boot.43536c",
   "box": "arena",
   "jp": "レディアントマイソロジー２#タイトル画面",
-  "en": ""
+  "en": "Radiant Mythology 2#Title Screen"
  },
  {
   "id": "boot.435394",
   "box": "arena",
   "jp": "レディアントマイソロジー２#キャラメイク画面",
-  "en": ""
+  "en": "Radiant Mythology 2#Character Creation"
  },
  {
   "id": "boot.4353c0",
   "box": "arena",
   "jp": "レディアントマイソロジー２#エクストラモード画面",
-  "en": ""
+  "en": "Radiant Mythology 2#Extra Mode Screen"
  },
  {
   "id": "boot.4353f0",
   "box": "arena",
   "jp": "テイルズ　オブ　イノセンス　通常戦闘#編曲：中村和宏",
-  "en": ""
+  "en": "Tales of Innocence: Battle#Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.435424",
   "box": "arena",
   "jp": "レディアントマイソロジー２　ダンジョン曲#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Dungeon#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.435464",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲１#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.4354a4",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲２#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.4354e4",
   "box": "arena",
   "jp": "レディアントマイソロジー２　中ボス戦闘#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.435520",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲１#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 1#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.435560",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲２#作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 2#Music/Arr. Kazuhiro Nakamura"
  },
  {
   "id": "boot.4355a0",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲１#作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1#Music/Arr. Go Shiina"
  },
  {
   "id": "boot.4355dc",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲２#作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2#Music/Arr. Go Shiina"
  },
  {
   "id": "boot.435618",
   "box": "arena",
   "jp": "レディアントマイソロジー２　中ボス戦闘#作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss#Music/Arr. Go Shiina"
  },
  {
   "id": "boot.435654",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲１#作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 1#Music/Arr. Go Shiina"
  },
  {
   "id": "boot.435690",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲２#作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 2#Music/Arr. Go Shiina"
  },
  {
   "id": "boot.4356cc",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲１#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.435708",
   "box": "arena",
   "jp": "レディアントマイソロジー２　通常戦闘曲２#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.435744",
   "box": "arena",
   "jp": "レディアントマイソロジー２　中ボス戦闘#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.435780",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲１#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 1#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.4357bc",
   "box": "arena",
   "jp": "レディアントマイソロジー２　最終戦闘曲２#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Finale 2#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.4357f8",
   "box": "arena",
   "jp": "レディアントマイソロジー２　レディアント戦#作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Radiant#Music/Arr. Motoi Sakuraba"
  },
  {
   "id": "boot.435838",
   "box": "arena",
   "jp": "テイルズ　オブ　デスティニー#闘技場",
-  "en": ""
+  "en": "Tales of Destiny#Arena"
  },
  {
   "id": "boot.43585c",
   "box": "arena",
   "jp": "最大",
-  "en": ""
+  "en": "Max"
  },
  {
   "id": "boot.435864",
   "box": "arena",
   "jp": "無し",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.435970",
   "box": "arena",
   "jp": "バトル・アーティスト ",
-  "en": ""
+  "en": "Battle Artist "
  },
  {
   "id": "boot.435988",
   "box": "arena",
   "jp": "勝利を求めて",
-  "en": ""
+  "en": "To Victory"
  },
  {
   "id": "boot.435a64",
   "box": "arena",
   "jp": "遭遇",
-  "en": ""
+  "en": "Foe"
  },
  {
   "id": "boot.435a6c",
   "box": "arena",
   "jp": "戦いの火蓋",
-  "en": ""
+  "en": "To Battle"
  },
  {
   "id": "boot.435bd8",
   "box": "arena",
   "jp": "剣を以って切り拓け",
-  "en": ""
+  "en": "Carve by Blade"
  },
  {
   "id": "boot.435bec",
@@ -2655,7 +2655,7 @@
   "id": "boot.435c18",
   "box": "arena",
   "jp": "アメール洞窟",
-  "en": ""
+  "en": "Amer"
  },
  {
   "id": "boot.435c28",
@@ -2685,7 +2685,7 @@
   "id": "boot.435c6c",
   "box": "arena",
   "jp": "ニアタモナド",
-  "en": ""
+  "en": "Monad"
  },
  {
   "id": "boot.435c7c",
@@ -2721,654 +2721,654 @@
   "id": "boot.435cc4",
   "box": "arena",
   "jp": "EXダンジョン",
-  "en": ""
+  "en": "EX Cavern"
  },
  {
   "id": "boot.435da4",
   "box": "arena",
   "jp": "Primal ｒages",
-  "en": ""
+  "en": "Primal Rage"
  },
  {
   "id": "boot.435df4",
   "box": "arena",
   "jp": "I’m a champion！",
-  "en": ""
+  "en": "I'm a Champion"
  },
  {
   "id": "boot.435e08",
   "box": "arena",
   "jp": "ミッション中、一切アイテムを使用出来なくなります。",
-  "en": ""
+  "en": "No items can be used in the mission."
  },
  {
   "id": "boot.435e3c",
   "box": "arena",
   "jp": "ミッション中、回復系術技を使用出来なくなります。",
-  "en": ""
+  "en": "Healing artes are barred in the mission."
  },
  {
   "id": "boot.435e70",
   "box": "arena",
   "jp": "プレイヤー側のパーティが与えるダメージが半減します。",
-  "en": ""
+  "en": "The player's party deals only half damage."
  },
  {
   "id": "boot.435ea8",
   "box": "arena",
   "jp": "ダメージを受ける際、プレイヤー側のパーティの#物理防御力と術防御力が半減します。",
-  "en": ""
+  "en": "When hit, your party's physical and#magic defense are both halved."
  },
  {
   "id": "boot.435ef8",
   "box": "arena",
   "jp": "パーティ全員の最大ＨＰが半分になった状態から戦闘開始します。",
-  "en": ""
+  "en": "The whole party starts the battle at half max HP."
  },
  {
   "id": "boot.435f38",
   "box": "arena",
   "jp": "パーティ全員の最大ＴＰが半分になった状態から戦闘開始します。",
-  "en": ""
+  "en": "The whole party starts the battle at half max TP."
  },
  {
   "id": "boot.435f78",
   "box": "arena",
   "jp": "パーティ全員のＴＰが０に固定されます。#ＴＰ回復不能",
-  "en": ""
+  "en": "The party's TP is fixed at 0.#TP cannot be recovered."
  },
  {
   "id": "boot.435fac",
   "box": "arena",
   "jp": "パーティ全員が、気絶を受けた状態から戦闘開始します。",
-  "en": ""
+  "en": "The whole party starts the battle stunned."
  },
  {
   "id": "boot.435fe4",
   "box": "arena",
   "jp": "ミッション中、操作モードがAUTOに固定されます。#操作モード変更不可",
-  "en": ""
+  "en": "Control is locked to AUTO in battle.#The control mode cannot be changed."
  },
  {
   "id": "boot.436028",
   "box": "arena",
   "jp": "ミッション中、一定時間毎にパーティ全員のＨＰが減り続けます。",
-  "en": ""
+  "en": "During the mission, all allies steadily lose HP."
  },
  {
   "id": "boot.436068",
   "box": "arena",
   "jp": "ミッション中、一定時間毎にパーティ全員のＴＰが減り続けます。",
-  "en": ""
+  "en": "During the mission, all allies steadily lose TP."
  },
  {
   "id": "boot.4360b8",
   "box": "arena",
   "jp": "アイテム使用不可",
-  "en": ""
+  "en": "Items Disabled"
  },
  {
   "id": "boot.4360cc",
   "box": "arena",
   "jp": "回復系術技使用不可",
-  "en": ""
+  "en": "No Healing Artes"
  },
  {
   "id": "boot.4360e0",
   "box": "arena",
   "jp": "威力半減",
-  "en": ""
+  "en": "Half Hit"
  },
  {
   "id": "boot.4360ec",
   "box": "arena",
   "jp": "防御力半減",
-  "en": ""
+  "en": "Half DEF"
  },
  {
   "id": "boot.4360f8",
   "box": "arena",
   "jp": "最大HＰ半減",
-  "en": ""
+  "en": "Half HP"
  },
  {
   "id": "boot.436104",
   "box": "arena",
   "jp": "最大ＴＰ半減",
-  "en": ""
+  "en": "Half TP"
  },
  {
   "id": "boot.436114",
   "box": "arena",
   "jp": "術技使用不可",
-  "en": ""
+  "en": "No Artes"
  },
  {
   "id": "boot.436124",
   "box": "arena",
   "jp": "気絶状態から開始",
-  "en": ""
+  "en": "Start Stunned"
  },
  {
   "id": "boot.436138",
   "box": "arena",
   "jp": "操作不可",
-  "en": ""
+  "en": "Auto"
  },
  {
   "id": "boot.436144",
   "box": "arena",
   "jp": "ＨＰ減少",
-  "en": ""
+  "en": "HP Dip"
  },
  {
   "id": "boot.436150",
   "box": "arena",
   "jp": "ＴＰ減少",
-  "en": ""
+  "en": "TP Dip"
  },
  {
   "id": "boot.43615c",
   "box": "arena",
   "jp": "手続き中・・・・・・・・",
-  "en": ""
+  "en": "Processing........"
  },
  {
   "id": "boot.436178",
   "box": "arena",
   "jp": "再戦する",
-  "en": ""
+  "en": "Fight Again"
  },
  {
   "id": "boot.436184",
   "box": "arena",
   "jp": "再戦せずに抜ける",
-  "en": ""
+  "en": "Leave, No Rematch"
  },
  {
   "id": "boot.436198",
   "box": "arena",
   "jp": "テイルズ オブ ファンタジアの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Phantasia battle music."
  },
  {
   "id": "boot.4361d4",
   "box": "arena",
   "jp": "テイルズ オブ デスティニーの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Destiny battle music."
  },
  {
   "id": "boot.436210",
   "box": "arena",
   "jp": "テイルズ オブ エターニアの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Eternia battle music."
  },
  {
   "id": "boot.436248",
   "box": "arena",
   "jp": "テイルズ オブ ジ アビスの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of the Abyss music."
  },
  {
   "id": "boot.436280",
   "box": "arena",
   "jp": "テイルズ オブ デスティニー２の戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Destiny 2 battle music."
  },
  {
   "id": "boot.4362bc",
   "box": "arena",
   "jp": "テイルズ オブ シンフォニアの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Symphonia battle music."
  },
  {
   "id": "boot.4362f8",
   "box": "arena",
   "jp": "テイルズ オブ リバースの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Rebirth battle music."
  },
  {
   "id": "boot.436330",
   "box": "arena",
   "jp": "テイルズ オブ レジェンディアの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Legendia battle music."
  },
  {
   "id": "boot.43636c",
   "box": "arena",
   "jp": "テイルズ オブ ザ テンペストの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of the Tempest battle music."
  },
  {
   "id": "boot.4363a8",
   "box": "arena",
   "jp": "テイルズ オブ イノセンスの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Innocence battle music."
  },
  {
   "id": "boot.4363e0",
   "box": "arena",
   "jp": "テイルズ オブ ヴェスペリアの戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick from Tales of Vesperia battle music."
  },
  {
   "id": "boot.43641c",
   "box": "arena",
   "jp": "テイルズ オブ ファンタジア",
-  "en": ""
+  "en": "Tales of Phantasia"
  },
  {
   "id": "boot.436438",
   "box": "arena",
   "jp": "テイルズ オブ デスティニー",
-  "en": ""
+  "en": "Tales of Destiny"
  },
  {
   "id": "boot.436454",
   "box": "arena",
   "jp": "テイルズ オブ エターニア",
-  "en": ""
+  "en": "Tales of Eternia"
  },
  {
   "id": "boot.436470",
   "box": "arena",
   "jp": "テイルズ オブ ジ アビス",
-  "en": ""
+  "en": "Tales of the Abyss"
  },
  {
   "id": "boot.436488",
   "box": "arena",
   "jp": "テイルズ オブ デスティニー２",
-  "en": ""
+  "en": "Tales of Destiny 2"
  },
  {
   "id": "boot.4364a8",
   "box": "arena",
   "jp": "テイルズ オブ シンフォニア",
-  "en": ""
+  "en": "Tales of Symphonia"
  },
  {
   "id": "boot.4364c4",
   "box": "arena",
   "jp": "テイルズ オブ リバース",
-  "en": ""
+  "en": "Tales of Rebirth"
  },
  {
   "id": "boot.4364dc",
   "box": "arena",
   "jp": "テイルズ オブ レジェンディア",
-  "en": ""
+  "en": "Tales of Legendia"
  },
  {
   "id": "boot.4364fc",
   "box": "arena",
   "jp": "テイルズ オブ ザ テンペスト",
-  "en": ""
+  "en": "Tales of the Tempest"
  },
  {
   "id": "boot.436518",
   "box": "arena",
   "jp": "テイルズ オブ イノセンス",
-  "en": ""
+  "en": "Tales of Innocence"
  },
  {
   "id": "boot.436534",
   "box": "arena",
   "jp": "テイルズ オブ ヴェスペリア",
-  "en": ""
+  "en": "Tales of Vesperia"
  },
  {
   "id": "boot.436550",
   "box": "arena",
   "jp": "桜庭 統氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick music by/arranged by Motoi Sakuraba."
  },
  {
   "id": "boot.436588",
   "box": "arena",
   "jp": "中村 和宏氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick music by/arranged by Kazuhiro Nakamura."
  },
  {
   "id": "boot.4365c0",
   "box": "arena",
   "jp": "椎名 豪氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick music by/arranged by Go Shiina."
  },
  {
   "id": "boot.4365f8",
   "box": "arena",
   "jp": "桜庭 統",
-  "en": ""
+  "en": "Motoi"
  },
  {
   "id": "boot.436600",
   "box": "arena",
   "jp": "中村 和宏",
-  "en": ""
+  "en": "Kazuhiro"
  },
  {
   "id": "boot.43660c",
   "box": "arena",
   "jp": "椎名 豪",
-  "en": ""
+  "en": "Shiina"
  },
  {
   "id": "boot.436614",
   "box": "arena",
   "jp": "選択可能な曲から、ランダムで選択します。",
-  "en": ""
+  "en": "Pick available music at random."
  },
  {
   "id": "boot.436640",
   "box": "arena",
   "jp": "全ての選択可能な曲から、選択します。",
-  "en": ""
+  "en": "Pick from all available music."
  },
  {
   "id": "boot.436668",
   "box": "arena",
   "jp": "通常戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick a normal battle song."
  },
  {
   "id": "boot.43668c",
   "box": "arena",
   "jp": "ボス戦闘曲の中から、選択します。",
-  "en": ""
+  "en": "Pick a boss battle theme."
  },
  {
   "id": "boot.4366b0",
   "box": "arena",
   "jp": "シリーズを絞り込んで戦闘曲を選択します。",
-  "en": ""
+  "en": "Pick battle music by its series."
  },
  {
   "id": "boot.4366dc",
   "box": "arena",
   "jp": "アーティストを絞り込んで戦闘曲を選択します。",
-  "en": ""
+  "en": "Pick battle music by its artist."
  },
  {
   "id": "boot.43670c",
   "box": "arena",
   "jp": "ランダム",
-  "en": ""
+  "en": "Any"
  },
  {
   "id": "boot.436718",
   "box": "arena",
   "jp": "全戦闘曲",
-  "en": ""
+  "en": "All"
  },
  {
   "id": "boot.436724",
   "box": "arena",
   "jp": "通常戦闘曲",
-  "en": ""
+  "en": "Battles"
  },
  {
   "id": "boot.436730",
   "box": "arena",
   "jp": "ボス戦闘曲",
-  "en": ""
+  "en": "Bosses"
  },
  {
   "id": "boot.43673c",
   "box": "arena",
   "jp": "シリーズ別",
-  "en": ""
+  "en": "Series"
  },
  {
   "id": "boot.436748",
   "box": "arena",
   "jp": "アーティスト別",
-  "en": ""
+  "en": "By Artist"
  },
  {
   "id": "boot.43678c",
   "box": "arena",
   "jp": "ミッション条件がありません",
-  "en": ""
+  "en": "There are no mission conditions"
  },
  {
   "id": "boot.4367a8",
   "box": "arena",
   "jp": "ターゲット詳細",
-  "en": ""
+  "en": "Target Details"
  },
  {
   "id": "boot.4367b8",
   "box": "arena",
   "jp": "ミッション条件",
-  "en": ""
+  "en": "Mission Rules"
  },
  {
   "id": "boot.4367c8",
   "box": "arena",
   "jp": "レコード",
-  "en": ""
+  "en": "Records"
  },
  {
   "id": "boot.4367d4",
   "box": "arena",
   "jp": "最大ＨＩＴ数",
-  "en": ""
+  "en": "Max Hits"
  },
  {
   "id": "boot.4367e4",
   "box": "arena",
   "jp": "最大ダメージ",
-  "en": ""
+  "en": "Max Dmg."
  },
  {
   "id": "boot.4367f4",
   "box": "arena",
   "jp": "最速クリア時間",
-  "en": ""
+  "en": "Fastest Clear"
  },
  {
   "id": "boot.436804",
   "box": "arena",
   "jp": "最大取得グレード",
-  "en": ""
+  "en": "Most Grade"
  },
  {
   "id": "boot.436818",
   "box": "arena",
   "jp": "ミッション開始",
-  "en": ""
+  "en": "Start Mission"
  },
  {
   "id": "boot.436828",
   "box": "arena",
   "jp": "戦闘BGMを変更する",
-  "en": ""
+  "en": "Change Battle Music"
  },
  {
   "id": "boot.43683c",
   "box": "arena",
   "jp": "ミッションを開始します。",
-  "en": ""
+  "en": "Start the mission."
  },
  {
   "id": "boot.436858",
   "box": "arena",
   "jp": "ミッションで使用する戦闘ＢＧＭを変更します。",
-  "en": ""
+  "en": "Change the mission's battle music."
  },
  {
   "id": "boot.436888",
   "box": "arena",
   "jp": "まだ変更可能な戦闘ＢＧＭがありません。",
-  "en": ""
+  "en": "No music can be changed yet."
  },
  {
   "id": "boot.4368b0",
   "box": "arena",
   "jp": "定員をオーバーしています。",
-  "en": ""
+  "en": "Too many members."
  },
  {
   "id": "boot.4368cc",
   "box": "arena",
   "jp": "パーティメンバーにターゲットが含まれています。",
-  "en": ""
+  "en": "A target is in your party."
  },
  {
   "id": "boot.4368fc",
   "box": "arena",
   "jp": "ページ送り",
-  "en": ""
+  "en": "Turn Page"
  },
  {
   "id": "boot.436908",
   "box": "arena",
   "jp": "決定",
-  "en": ""
+  "en": "Confirm"
  },
  {
   "id": "boot.436910",
   "box": "arena",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.436918",
   "box": "arena",
   "jp": "試聴",
-  "en": ""
+  "en": "Try"
  },
  {
   "id": "boot.436920",
   "box": "arena",
   "jp": "０",
-  "en": ""
+  "en": "０"
  },
  {
   "id": "boot.436924",
   "box": "arena",
   "jp": "１",
-  "en": ""
+  "en": "１"
  },
  {
   "id": "boot.436928",
   "box": "arena",
   "jp": "２",
-  "en": ""
+  "en": "２"
  },
  {
   "id": "boot.43692c",
   "box": "arena",
   "jp": "３",
-  "en": ""
+  "en": "３"
  },
  {
   "id": "boot.436930",
   "box": "arena",
   "jp": "４",
-  "en": ""
+  "en": "4"
  },
  {
   "id": "boot.436934",
   "box": "arena",
   "jp": "有",
-  "en": ""
+  "en": "Y"
  },
  {
   "id": "boot.436938",
   "box": "arena",
   "jp": "無",
-  "en": ""
+  "en": "N"
  },
  {
   "id": "boot.43693c",
   "box": "arena",
   "jp": "ミッションタイトル",
-  "en": ""
+  "en": "Mission Title"
  },
  {
   "id": "boot.436950",
   "box": "arena",
   "jp": "条件",
-  "en": ""
+  "en": "Rules"
  },
  {
   "id": "boot.436958",
   "box": "arena",
   "jp": "定員",
-  "en": ""
+  "en": "Limit"
  },
  {
   "id": "boot.436960",
   "box": "arena",
   "jp": "ターゲット",
-  "en": ""
+  "en": "Target"
  },
  {
   "id": "boot.43696c",
   "box": "arena",
   "jp": "ミッションに失敗しました。",
-  "en": ""
+  "en": "Mission failed."
  },
  {
   "id": "boot.436988",
   "box": "arena",
   "jp": "%sの記録を更新しました。",
-  "en": ""
+  "en": "New record: %s"
  },
  {
   "id": "boot.4369a4",
   "box": "arena",
   "jp": "最大ＨＩＴ数",
-  "en": ""
+  "en": "Max Hits"
  },
  {
   "id": "boot.4369b4",
   "box": "arena",
   "jp": "最大ヒットダメージ",
-  "en": ""
+  "en": "Max Damage"
  },
  {
   "id": "boot.4369c8",
   "box": "arena",
   "jp": "最速クリア時間",
-  "en": ""
+  "en": "Best Time"
  },
  {
   "id": "boot.4369d8",
   "box": "arena",
   "jp": "最大獲得グレード",
-  "en": ""
+  "en": "Most Grade"
  },
  {
   "id": "boot.4369ec",
   "box": "arena",
   "jp": "%sの称号を獲得しました。",
-  "en": ""
+  "en": "Title earned: %s"
  },
  {
   "id": "boot.436a08",
   "box": "arena",
   "jp": "ミッションに成功しました。",
-  "en": ""
+  "en": "Mission complete."
  },
  {
   "id": "boot.436a24",
   "box": "arena",
   "jp": "ミッション",
-  "en": ""
+  "en": "Mission"
  },
  {
   "id": "boot.436a30",
   "box": "arena",
   "jp": "パーティ編成",
-  "en": ""
+  "en": "Form Party"
  },
  {
   "id": "boot.436a40",
   "box": "arena",
   "jp": "パーティ解散",
-  "en": ""
+  "en": "Disband Party"
  }
 ]

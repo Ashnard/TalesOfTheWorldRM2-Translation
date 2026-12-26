@@ -3,37 +3,37 @@
   "id": "boot.41f434",
   "box": "menu1",
   "jp": "報酬として%sを入手しました。",
-  "en": ""
+  "en": "Reward: %s"
  },
  {
   "id": "boot.41f454",
   "box": "menu1",
   "jp": "報酬として%sを%d個入手しました。",
-  "en": ""
+  "en": "Reward: %s x%d"
  },
  {
   "id": "boot.41f478",
   "box": "menu1",
   "jp": "%sを%d個受け取れませんでした。",
-  "en": ""
+  "en": "Couldn't receive %s x%d."
  },
  {
   "id": "boot.41f498",
   "box": "menu1",
   "jp": "今、届いている依頼はありません。\nどうでしょう、一旦外に出られてみては。\nその間に、新しい依頼が届くかもしれませんよ？",
-  "en": ""
+  "en": "There are no requests right now.\nWhy not step outside for a while?\nNew ones may come in meanwhile."
  },
  {
   "id": "boot.41f510",
   "box": "menu1",
   "jp": "%sを%d個納品しました。",
-  "en": ""
+  "en": "Delivered %s x%d."
  },
  {
   "id": "boot.41f528",
   "box": "menu1",
   "jp": "チャット",
-  "en": ""
+  "en": "Chat"
  },
  {
   "id": "boot.41f534",
@@ -45,97 +45,97 @@
   "id": "boot.41f53c",
   "box": "menu1",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold Off"
  },
  {
   "id": "boot.41f548",
   "box": "menu1",
   "jp": "目的地ではありませんが、入りますか？",
-  "en": ""
+  "en": "Not your destination. Enter?"
  },
  {
   "id": "boot.41f570",
   "box": "menu1",
   "jp": "%sがパーティから抜けました。",
-  "en": ""
+  "en": "%s left the party."
  },
  {
   "id": "boot.41f590",
   "box": "menu1",
   "jp": "依頼を受諾しました。",
-  "en": ""
+  "en": "Quest taken."
  },
  {
   "id": "boot.41f5a8",
   "box": "menu1",
   "jp": "%sがパーティに加わりました。",
-  "en": ""
+  "en": "%s joined the party."
  },
  {
   "id": "boot.41f5c8",
   "box": "menu1",
   "jp": "依頼を破棄しました。",
-  "en": ""
+  "en": "Quest dropped."
  },
  {
   "id": "boot.41f5e0",
   "box": "menu1",
   "jp": "「　%s　」の称号を得ました。",
-  "en": ""
+  "en": "Got the title \" %s \"."
  },
  {
   "id": "boot.41f600",
   "box": "menu1",
   "jp": "依頼を完了しました。",
-  "en": ""
+  "en": "Quest done."
  },
  {
   "id": "boot.41f618",
   "box": "menu1",
   "jp": "%dのグレードポイントを得ました。",
-  "en": ""
+  "en": "Got %d Grade Points."
  },
  {
   "id": "boot.41f63c",
   "box": "menu1",
   "jp": "%dガルドを得ました。",
-  "en": ""
+  "en": "Got %d Gald."
  },
  {
   "id": "boot.41f654",
   "box": "menu1",
   "jp": "%dの名声を得ました。",
-  "en": ""
+  "en": "Got %d fame."
  },
  {
   "id": "boot.41f66c",
   "box": "menu1",
   "jp": "レシピ「　%s　」を取得しました。",
-  "en": ""
+  "en": "Got the recipe \" %s \"."
  },
  {
   "id": "boot.41f690",
   "box": "menu1",
   "jp": "依頼殺到中・・・・・・",
-  "en": ""
+  "en": "Many jobs..."
  },
  {
   "id": "boot.41f6a8",
   "box": "menu1",
   "jp": "目標を達成しました！",
-  "en": ""
+  "en": "Goal achieved!"
  },
  {
   "id": "boot.41f6c0",
   "box": "menu1",
   "jp": "バンエルティア号に戻りますか？",
-  "en": ""
+  "en": "Return to the Van Eltia?"
  },
  {
   "id": "boot.41f720",
   "box": "menu1",
   "jp": "パニール",
-  "en": ""
+  "en": "Panille"
  },
  {
   "id": "boot.41f72c",
@@ -147,7 +147,7 @@
   "id": "boot.41f734",
   "box": "menu1",
   "jp": "ジャニス",
-  "en": ""
+  "en": "Janis"
  },
  {
   "id": "boot.41f740",
@@ -172,7 +172,7 @@
   "box": "menu1",
   "bytes": 12,
   "jp": "？アイテム？",
-  "en": ""
+  "en": "?Item?"
  },
  {
   "id": "boot.41f784",
@@ -196,7 +196,7 @@
   "id": "boot.41f7a0",
   "box": "menu1",
   "jp": "レディアント",
-  "en": ""
+  "en": "Radiant"
  },
  {
   "id": "boot.41f7b0",
@@ -256,7 +256,7 @@
   "id": "boot.41f7fc",
   "box": "menu1",
   "jp": "受け取り",
-  "en": ""
+  "en": "Pickup"
  },
  {
   "id": "boot.41f820",
@@ -286,7 +286,7 @@
   "id": "boot.41f844",
   "box": "menu1",
   "jp": "阻止",
-  "en": ""
+  "en": "Stop"
  },
  {
   "id": "boot.41f84c",
@@ -322,31 +322,31 @@
   "id": "boot.41fbd0",
   "box": "menu1",
   "jp": "△:%s",
-  "en": ""
+  "en": "△:%s"
  },
  {
   "id": "boot.41fbd8",
   "box": "menu1",
   "jp": "○:%s",
-  "en": ""
+  "en": "○:%s"
  },
  {
   "id": "boot.41fbe0",
   "box": "menu1",
   "jp": "×:%s",
-  "en": ""
+  "en": "×:%s"
  },
  {
   "id": "boot.41fbe8",
   "box": "menu1",
   "jp": "□:%s",
-  "en": ""
+  "en": "□:%s"
  },
  {
   "id": "boot.41fbf0",
   "box": "menu1",
   "jp": "■ Information",
-  "en": ""
+  "en": "Information"
  },
  {
   "id": "boot.42077c",
@@ -442,7 +442,7 @@
   "id": "boot.4207f4",
   "box": "menu1",
   "jp": "武器：片手剣",
-  "en": ""
+  "en": "Weapon: Sword"
  },
  {
   "id": "boot.420804",
@@ -917,13 +917,13 @@
   "id": "boot.4215d8",
   "box": "menu1",
   "jp": "勝利",
-  "en": ""
+  "en": "Win"
  },
  {
   "id": "boot.4215e0",
   "box": "menu1",
   "jp": "敗北",
-  "en": ""
+  "en": "Fail"
  },
  {
   "id": "boot.4215e8",
@@ -965,7 +965,7 @@
   "id": "boot.421628",
   "box": "menu1",
   "jp": "無し",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.421630",
@@ -1031,7 +1031,7 @@
   "id": "boot.42168c",
   "box": "menu1",
   "jp": "アメール洞窟",
-  "en": ""
+  "en": "Amer"
  },
  {
   "id": "boot.42169c",
@@ -1067,7 +1067,7 @@
   "id": "boot.4216dc",
   "box": "menu1",
   "jp": "ニアタモナド",
-  "en": ""
+  "en": "Monad"
  },
  {
   "id": "boot.4216ec",

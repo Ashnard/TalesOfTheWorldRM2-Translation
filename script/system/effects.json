@@ -165,522 +165,522 @@
   "id": "boot.4120ec",
   "box": "effects",
   "jp": "TP増加Lv3",
-  "en": ""
+  "en": "TP Up 3"
  },
  {
   "id": "boot.4120f8",
   "box": "effects",
   "jp": "TP増加Lv4",
-  "en": ""
+  "en": "TP Up 4"
  },
  {
   "id": "boot.412104",
   "box": "effects",
   "jp": "TP増加Lv5",
-  "en": ""
+  "en": "TP Up 5"
  },
  {
   "id": "boot.412110",
   "box": "effects",
   "jp": "攻撃力増加Lv1",
-  "en": ""
+  "en": "Attack Up 1"
  },
  {
   "id": "boot.412120",
   "box": "effects",
   "jp": "武器性能%d％増加",
-  "en": ""
+  "en": "Weapon +%d％"
  },
  {
   "id": "boot.412134",
   "box": "effects",
   "jp": "物理攻撃力が増加します",
-  "en": ""
+  "en": "Physical attack up"
  },
  {
   "id": "boot.41214c",
   "box": "effects",
   "jp": "攻撃力増加Lv2",
-  "en": ""
+  "en": "Attack Up 2"
  },
  {
   "id": "boot.41215c",
   "box": "effects",
   "jp": "攻撃力増加Lv3",
-  "en": ""
+  "en": "Attack Up 3"
  },
  {
   "id": "boot.41216c",
   "box": "effects",
   "jp": "攻撃力増加Lv4",
-  "en": ""
+  "en": "Attack Up 4"
  },
  {
   "id": "boot.41217c",
   "box": "effects",
   "jp": "攻撃力増加Lv5",
-  "en": ""
+  "en": "Attack Up 5"
  },
  {
   "id": "boot.41218c",
   "box": "effects",
   "jp": "攻撃力増加Lv6",
-  "en": ""
+  "en": "Attack Up 6"
  },
  {
   "id": "boot.41219c",
   "box": "effects",
   "jp": "攻撃力増加Lv7",
-  "en": ""
+  "en": "Attack Up 7"
  },
  {
   "id": "boot.4121ac",
   "box": "effects",
   "jp": "攻撃力増加Lv8",
-  "en": ""
+  "en": "Attack Up 8"
  },
  {
   "id": "boot.4121bc",
   "box": "effects",
   "jp": "攻撃力増加Lv9",
-  "en": ""
+  "en": "Attack Up 9"
  },
  {
   "id": "boot.4121cc",
   "box": "effects",
   "jp": "防御力増加Lv1",
-  "en": ""
+  "en": "Defense Up 1"
  },
  {
   "id": "boot.4121dc",
   "box": "effects",
   "jp": "防具性能%d％増加",
-  "en": ""
+  "en": "Armor +%d％"
  },
  {
   "id": "boot.4121f0",
   "box": "effects",
   "jp": "物理防御力が増加します",
-  "en": ""
+  "en": "Physical defense up"
  },
  {
   "id": "boot.412208",
   "box": "effects",
   "jp": "防御力増加Lv2",
-  "en": ""
+  "en": "Defense Up 2"
  },
  {
   "id": "boot.412218",
   "box": "effects",
   "jp": "防御力増加Lv3",
-  "en": ""
+  "en": "Defense Up 3"
  },
  {
   "id": "boot.412228",
   "box": "effects",
   "jp": "防御力増加Lv4",
-  "en": ""
+  "en": "Defense Up 4"
  },
  {
   "id": "boot.412238",
   "box": "effects",
   "jp": "防御力増加Lv5",
-  "en": ""
+  "en": "Defense Up 5"
  },
  {
   "id": "boot.412248",
   "box": "effects",
   "jp": "防御力増加Lv6",
-  "en": ""
+  "en": "Defense Up 6"
  },
  {
   "id": "boot.412258",
   "box": "effects",
   "jp": "防御力増加Lv7",
-  "en": ""
+  "en": "Defense Up 7"
  },
  {
   "id": "boot.412268",
   "box": "effects",
   "jp": "防御力増加Lv8",
-  "en": ""
+  "en": "Defense Up 8"
  },
  {
   "id": "boot.412278",
   "box": "effects",
   "jp": "防御力増加Lv9",
-  "en": ""
+  "en": "Defense Up 9"
  },
  {
   "id": "boot.412288",
   "box": "effects",
   "jp": "術攻撃増加Lv1",
-  "en": ""
+  "en": "Spell Atk 1"
  },
  {
   "id": "boot.412298",
   "box": "effects",
   "jp": "術攻撃力%d％増加",
-  "en": ""
+  "en": "Spell Atk +%d％"
  },
  {
   "id": "boot.4122ac",
   "box": "effects",
   "jp": "術攻撃力が上昇します",
-  "en": ""
+  "en": "Spell attack up"
  },
  {
   "id": "boot.4122c4",
   "box": "effects",
   "jp": "術攻撃増加Lv2",
-  "en": ""
+  "en": "Spell Atk 2"
  },
  {
   "id": "boot.4122d4",
   "box": "effects",
   "jp": "術攻撃増加Lv3",
-  "en": ""
+  "en": "Spell Atk 3"
  },
  {
   "id": "boot.4122e4",
   "box": "effects",
   "jp": "術攻撃増加Lv4",
-  "en": ""
+  "en": "Spell Atk 4"
  },
  {
   "id": "boot.4122f4",
   "box": "effects",
   "jp": "術攻撃増加Lv5",
-  "en": ""
+  "en": "Spell Atk 5"
  },
  {
   "id": "boot.412304",
   "box": "effects",
   "jp": "術防御増加Lv1",
-  "en": ""
+  "en": "Spell Def 1"
  },
  {
   "id": "boot.412314",
   "box": "effects",
   "jp": "術防御力%d％増加",
-  "en": ""
+  "en": "Spell Def +%d％"
  },
  {
   "id": "boot.412328",
   "box": "effects",
   "jp": "術防御が上昇します",
-  "en": ""
+  "en": "Spell def. up"
  },
  {
   "id": "boot.41233c",
   "box": "effects",
   "jp": "術防御増加Lv2",
-  "en": ""
+  "en": "Spell Def 2"
  },
  {
   "id": "boot.41234c",
   "box": "effects",
   "jp": "術防御増加Lv3",
-  "en": ""
+  "en": "Spell Def 3"
  },
  {
   "id": "boot.41235c",
   "box": "effects",
   "jp": "術防御増加Lv4",
-  "en": ""
+  "en": "Spell Def 4"
  },
  {
   "id": "boot.41236c",
   "box": "effects",
   "jp": "術防御増加Lv5",
-  "en": ""
+  "en": "Spell Def 5"
  },
  {
   "id": "boot.41237c",
   "box": "effects",
   "jp": "物攻属性付加（土）",
-  "en": ""
+  "en": "Add Earth"
  },
  {
   "id": "boot.412390",
   "box": "effects",
   "jp": "物理攻撃属性(土)",
-  "en": ""
+  "en": "Earth Attacks"
  },
  {
   "id": "boot.4123a4",
   "box": "effects",
   "jp": "物理攻撃が土属性になります",
-  "en": ""
+  "en": "Attacks turn to Earth"
  },
  {
   "id": "boot.4123c0",
   "box": "effects",
   "jp": "物攻属性付加（水）",
-  "en": ""
+  "en": "Add Water"
  },
  {
   "id": "boot.4123d4",
   "box": "effects",
   "jp": "物理攻撃属性(水)",
-  "en": ""
+  "en": "Water Attacks"
  },
  {
   "id": "boot.4123e8",
   "box": "effects",
   "jp": "物理攻撃が水属性になります",
-  "en": ""
+  "en": "Attacks turn to Water"
  },
  {
   "id": "boot.412404",
   "box": "effects",
   "jp": "物攻属性付加（火）",
-  "en": ""
+  "en": "Add Fire"
  },
  {
   "id": "boot.412418",
   "box": "effects",
   "jp": "物理攻撃属性(火)",
-  "en": ""
+  "en": "Fire Attacks"
  },
  {
   "id": "boot.41242c",
   "box": "effects",
   "jp": "物理攻撃が火属性になります",
-  "en": ""
+  "en": "Attacks turn to Fire"
  },
  {
   "id": "boot.412448",
   "box": "effects",
   "jp": "物攻属性付加（風）",
-  "en": ""
+  "en": "Add Wind"
  },
  {
   "id": "boot.41245c",
   "box": "effects",
   "jp": "物理攻撃属性(風)",
-  "en": ""
+  "en": "Wind Attacks"
  },
  {
   "id": "boot.412470",
   "box": "effects",
   "jp": "物理攻撃が風属性になります",
-  "en": ""
+  "en": "Attacks turn to Wind"
  },
  {
   "id": "boot.41248c",
   "box": "effects",
   "jp": "物攻属性付加（光）",
-  "en": ""
+  "en": "Add Light"
  },
  {
   "id": "boot.4124a0",
   "box": "effects",
   "jp": "物理攻撃属性(光)",
-  "en": ""
+  "en": "Light Attacks"
  },
  {
   "id": "boot.4124b4",
   "box": "effects",
   "jp": "物理攻撃が光属性になります",
-  "en": ""
+  "en": "Attacks turn to Light"
  },
  {
   "id": "boot.4124d0",
   "box": "effects",
   "jp": "物攻属性付加（闇）",
-  "en": ""
+  "en": "Add Dark"
  },
  {
   "id": "boot.4124e4",
   "box": "effects",
   "jp": "物理攻撃属性(闇)",
-  "en": ""
+  "en": "Dark Attacks"
  },
  {
   "id": "boot.4124f8",
   "box": "effects",
   "jp": "物理攻撃が闇属性になります",
-  "en": ""
+  "en": "Attacks turn to Dark"
  },
  {
   "id": "boot.412514",
   "box": "effects",
   "jp": "属性強化(土)",
-  "en": ""
+  "en": "Earth Up"
  },
  {
   "id": "boot.412524",
   "box": "effects",
   "jp": "防御属性強化(土)",
-  "en": ""
+  "en": "Earth Def Up"
  },
  {
   "id": "boot.412538",
   "box": "effects",
   "jp": "得意属性が土属性になります",
-  "en": ""
+  "en": "Strong against Earth"
  },
  {
   "id": "boot.412554",
   "box": "effects",
   "jp": "属性強化(水)",
-  "en": ""
+  "en": "Water Up"
  },
  {
   "id": "boot.412564",
   "box": "effects",
   "jp": "防御属性強化(水)",
-  "en": ""
+  "en": "Water Def Up"
  },
  {
   "id": "boot.412578",
   "box": "effects",
   "jp": "得意属性が水属性になります",
-  "en": ""
+  "en": "Strong against Water"
  },
  {
   "id": "boot.412594",
   "box": "effects",
   "jp": "属性強化(火)",
-  "en": ""
+  "en": "Fire Up"
  },
  {
   "id": "boot.4125a4",
   "box": "effects",
   "jp": "防御属性強化(火)",
-  "en": ""
+  "en": "Fire Def Up"
  },
  {
   "id": "boot.4125b8",
   "box": "effects",
   "jp": "得意属性が火属性になります",
-  "en": ""
+  "en": "Strong against Fire"
  },
  {
   "id": "boot.4125d4",
   "box": "effects",
   "jp": "属性強化(風)",
-  "en": ""
+  "en": "Wind Up"
  },
  {
   "id": "boot.4125e4",
   "box": "effects",
   "jp": "防御属性強化(風)",
-  "en": ""
+  "en": "Wind Def Up"
  },
  {
   "id": "boot.4125f8",
   "box": "effects",
   "jp": "得意属性が風属性になります",
-  "en": ""
+  "en": "Strong against Wind"
  },
  {
   "id": "boot.412614",
   "box": "effects",
   "jp": "属性強化(光)",
-  "en": ""
+  "en": "Light Up"
  },
  {
   "id": "boot.412624",
   "box": "effects",
   "jp": "防御属性強化(光)",
-  "en": ""
+  "en": "Light Def Up"
  },
  {
   "id": "boot.412638",
   "box": "effects",
   "jp": "得意属性が光属性になります",
-  "en": ""
+  "en": "Strong against Light"
  },
  {
   "id": "boot.412654",
   "box": "effects",
   "jp": "属性強化(闇)",
-  "en": ""
+  "en": "Dark Up"
  },
  {
   "id": "boot.412664",
   "box": "effects",
   "jp": "防御属性強化(闇)",
-  "en": ""
+  "en": "Dark Def Up"
  },
  {
   "id": "boot.412678",
   "box": "effects",
   "jp": "得意属性が闇属性になります",
-  "en": ""
+  "en": "Strong against Dark"
  },
  {
   "id": "boot.412694",
   "box": "effects",
   "jp": "属性弱体(土)",
-  "en": ""
+  "en": "Earth Low"
  },
  {
   "id": "boot.4126a4",
   "box": "effects",
   "jp": "防御属性弱体化(土)",
-  "en": ""
+  "en": "Earth Def Down"
  },
  {
   "id": "boot.4126b8",
   "box": "effects",
   "jp": "弱体属性が土属性になります",
-  "en": ""
+  "en": "Weak against Earth"
  },
  {
   "id": "boot.4126d4",
   "box": "effects",
   "jp": "属性弱体(水)",
-  "en": ""
+  "en": "Water Low"
  },
  {
   "id": "boot.4126e4",
   "box": "effects",
   "jp": "防御属性弱体化(水)",
-  "en": ""
+  "en": "Water Def Down"
  },
  {
   "id": "boot.4126f8",
   "box": "effects",
   "jp": "弱体属性が水属性になります",
-  "en": ""
+  "en": "Weak against Water"
  },
  {
   "id": "boot.412714",
   "box": "effects",
   "jp": "属性弱体(火)",
-  "en": ""
+  "en": "Fire Low"
  },
  {
   "id": "boot.412724",
   "box": "effects",
   "jp": "防御属性弱体化(火)",
-  "en": ""
+  "en": "Fire Def Down"
  },
  {
   "id": "boot.412738",
   "box": "effects",
   "jp": "弱体属性が火属性になります",
-  "en": ""
+  "en": "Weak against Fire"
  },
  {
   "id": "boot.412754",
   "box": "effects",
   "jp": "属性弱体(風)",
-  "en": ""
+  "en": "Wind Low"
  },
  {
   "id": "boot.412764",
   "box": "effects",
   "jp": "防御属性弱体化(風)",
-  "en": ""
+  "en": "Wind Def Down"
  },
  {
   "id": "boot.412778",
   "box": "effects",
   "jp": "弱体属性が風属性になります",
-  "en": ""
+  "en": "Weak against Wind"
  }
 ]
