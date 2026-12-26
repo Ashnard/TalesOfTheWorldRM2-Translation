@@ -1,8 +1,8 @@
 # Polish
 
 ## From wave 1 (items, artes, menus)
-- [ ] 95 menu labels held back in Japanese (`work/tl/held.tsv`: id, Japanese, English, problem): full English is wider than
-      the Japanese and their screens are not measured (body slots, weapon kinds, room names, speaker names, class names)
+- [x] Menu labels once held in Japanese (`work/tl/held.tsv`): translated and mapped to measured boxes or the field of
+      their list (character creation, puzzle screens, equipment, crafting, rooms, prompts); verify the inferred ones on screen in QA
 - [ ] Labels that got the width of the rest of their table (`fit.py` peers): see them on screen
 - [ ] Menu wording shortened in b168-b209 ("Strategy", "B:" for "Boss:", "1-Hand", crafting ranks): restore where it fits
 - [ ] Credits: name readings are from memory; check 431508 431584 4315a8 431710 43184c 431968 431b74 431c20 431c40 431db4
@@ -13,9 +13,9 @@
 - [ ] ev3127 "Great Harvest" and ev3128 "fruit" of the World Tree: same word in Japanese
 
 ## From the story and skit agents
-- [ ] Hearts: where the Japanese has ￥ (draws a heart) and the English ♪ or nothing, put ￥ back
+- [x] Hearts: the one line missing it (qsummary.064cc) has ￥ back
 - [ ] Arena menu, shop and ship names must match in talk and menus
-- [ ] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room")
+- [x] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room"; checked all 科学部屋 lines now say Science Lab)
 - [x] Niata's riddle repeats the seed instruction word for word in ev1306_1.005 and ev1504.006, and the volcano instruction in ev1306_1.007 and ev1809.000.
 - [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen
 - [ ] cv13_05.004-006: "a perfect gentleman": only for a male hero? cv18_04: the hurt person taken as Asch
