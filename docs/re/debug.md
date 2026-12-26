@@ -1,8 +1,40 @@
-# Debug tool: jumping to a chapter
+# Debug tool: jumping anywhere, and showing any text
 
-Code: `tools/debug/warp.py`. Addresses are vaddr; add 0x08804000 for the running game.
+Code: `tools/debug/jump.py` (scenes, menus, shops, battles, endings, viewer) on top of `tools/debug/warp.py` (chapters).
+Scene list: `tools/debug/scenes.tsv`. Addresses are vaddr; add 0x08804000 for the running game. Data starts at 0x46DE00.
+The disc is not changed: everything is done in RAM through the emulator's debugger.
 
-## The developers' room (verified: all five characters talked to, work/qa/talk2)
+After each build: `jump.py setup` (~40 s, cold boot), then `jump.py regen` (~60 s, 56 scenes, a sheet to look at).
+
+## Proof (2026-12-26, original disc)
+- `setup` then `regen`: 56/56 reached; every shot was looked at and shows the screen its row names.
+- "Reached" in the script means: the game's own mode, script name, talk call or fighter list says so, and no shot is
+  blank. It does not know whether the picture is right: look at the sheet.
+- `warp.py chapter N`: all 27 chapters ran without a memory error.
+
+## Ways in (all verified by the run above)
+| What | How |
+|---|---|
+| Top-level modes | main loop at 0xC48 calls table 0x46DE34[mode]; mode at 0x46DE2C, next mode at 0x46DE28. A cold boot can start in any of them: break at 0xC98, set v1 |
+| Any script | scene constructor 0x162770, a1 = scene id. Files with no id: write the name at 0x1654B8 (s1 = buffer, v0 = 1) |
+| Any ship room | next door used, 0x16D614, a2 = room << 16 \| entrance |
+| Talk to anybody | 0x16C980, a2 = character id. 0x11 captain (quests, party, ratings), 0x34 storage, 0x4E arena |
+| Shops, class change | instead of 0x16C980 run 0x18AF1C weapons, 0x18AAD0 items, 0x1ED4C4 grade, 0x187E90 class |
+| Items, money | call 0x40784(inventory, id 1-412, count); inventory = *0x510F04 + 0x67E4; money is the word before fame |
+| Battle | an arena mission; HP in the fighters' status objects, so a win or a loss can be forced |
+
+Modes: 0 boot, 1 title, 2 ship and dungeons (crashes from a cold boot, needs a game), 3 character creation, 4 world map,
+5 credits, 6 game clear, 7 EXTRA menu, 10 EX attack. 8 and 9 return at once to the boot sequence; not looked into.
+
+Scene ids -> names (0x153B54): `ev` 440 rows at 0x321258; `gv` 0x320D50; `cv` 0x320D80; `sq` 0x320A68; `facetest_N` =
+0x592 + N. 1,358 ids; 181 `facechat` files have no id (guess: unused scenes. They play with the name trick.)
+
+## Text viewer
+- Dialogue box: a skit is started and its script replaced in RAM by one holding the lines asked for (sizes at 0x165668,
+  data at 0x1656A0). With or without a portrait it is the same box.
+- NPC window box: the string pointer is swapped at 0x1F7A1C (a0 window, a1 string).
+
+## The developers' room
 The disc still has the script `npc/mapShip_x1.arc`. It puts five characters on the ship's deck (marker 10010):
 
 | Character | Does |
@@ -12,21 +44,15 @@ The disc still has the script `npc/mapShip_x1.arc`. It puts five characters on t
 | Suzu, Presea | remove / bring in characters |
 | Colette | not tried past her introduction |
 
-Each plays an introduction first; talk again for the menu.
-
-## How the tool gets there
-- 0x3231B0: 0x23 rows {s16 area, s16 room, u32 script name}. Area 0x11 is the ship. The tool points all 20 ship rows at
-  "mapShip_x1" (0x426AD0) in RAM, and puts them back once a chapter is chosen.
-- 0x16D614 changes room: a2 = room << 16 | entrance. A breakpoint there swaps the destination of the next door used.
-- The door table is in `dungeon/ship*.arc`, `s*_1_0.bin` (see formats.md); 0x1005A is the deck, 0x2005A the hall.
-
-## Proof (2026-12-26, original disc)
-- `room`: three boots out of three reached Anise. An earlier version with a fixed number of presses failed one boot in two.
-- `chapter N`: all 27 chapters ran without a memory error. 30 starts its first scene at once; the others end in the hall.
-  The hall differs between 1, 4 and 5+; from 5 to 29 it looks the same, so the right chapter is not proven there by sight.
+The room table 0x3231B0 (0x23 rows {s16 area, s16 room, u32 script name}, area 0x11 = ship) is pointed at "mapShip_x1"
+(0x426AD0) in RAM, and put back once a chapter is chosen. The door table is in `dungeon/ship*.arc` (see formats.md).
 
 ## Limits
-- Reaches the start of a chapter, not a given scene, battle, menu or ending. No string viewer yet.
-- Crash: in chapter 28, going from the hall back to the deck read a null pointer at 0x216688 (runaway memory errors,
-  black screen). Cause unknown; may come from the tool and not the game.
+- Emulator trap: a reused memory-stick folder makes new characters invisible after a state load (the emulator finds the
+  fonts it unpacked before and opens them another way). `warp.Driver` deletes the folder first. `emu.py` does not: give
+  it a new `--out`.
+- Dungeons: only the first, from chapter 4. Other dungeons are not tried.
+- Crafting lists, monster book, equipment and recipes are empty: nothing fills them yet.
+- Two crashes after a chapter jump, cause unknown, may come from the jump: chapter 28 hall -> deck (0x216688), and
+  chapter 9 world map -> forest (0x24C524, called from `bst020`). Chapters 4, 12 and 20 entered the forest without one.
 - Chapters 2, 3 and 25 are not in the developers' menu.

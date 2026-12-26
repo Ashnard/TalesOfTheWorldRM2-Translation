@@ -1,0 +1,57 @@
+# name	kind	arg	route (jump.py route())	what
+title	cold	-	.1500 start:300 start:300 ! start:300 !	title screen and its menu
+char_creation	mode	3	! circle:200 !	new game: name, looks, class
+world_map	mode	4	circle*24:55 !	world map after Chat's tutorial
+credits	mode	5	.300 ! .1500 !	staff roll
+game_clear	mode	6	!	"congratulations" page after the credits
+extra_menu	mode	7	! down:30 ! down:30 ! down:30 !	title menu EXTRA: network, export, import, delete
+ex_attack	mode	10	!	EX attack mode, no data message
+ending_1	scene	ev3002	! circle*2:120 ! circle*2:120 !	ending, first part
+ending_2	scene	ev3003	! circle*2:120 ! circle*2:120 !	ending, second part (one month later)
+opening	scene	ev0101	! circle*2:120 ! circle*2:120 !	an early story scene
+event_mid	scene	ev1408	! circle*2:120 !	a mid-game story scene
+event_no_id	scene	gv0401	! circle*2:120 !	a script the game has no id for
+skit	scene	cv10_03	! circle*2:120 !	skit
+sub_event	scene	sq003_00_003	! circle*2:120 !	side quest scene
+guide_event	scene	gv0101	! circle*2:120 !	guide scene
+chapter_1	chapter	1	.200 !	chapter jump, first
+chapter_30	chapter	30	.300 circle*3:120 !	chapter jump, last
+ship_deck	room	1	!	ship: deck
+ship_hall	room	2	!	ship: hall
+ship_engine	room	3	!	ship: engine room
+ship_garden	room	5	!	ship: farm room
+ship_infirmary	room	6	!	ship: infirmary
+ship_cabin	room	9	!	ship: cabins
+floor_menu	hall	-	.30 start:90 !	START in the hall: floor move menu
+menu_main	hall	-	.30 triangle:90 !	main menu
+menu_arts	hall	-	.30 triangle:90 circle:90 ! circle:60 !	artes
+menu_equip	hall	-	.30 triangle:90 down:15 circle:90 ! circle:60 !	equipment
+menu_items	hall	-	.30 triangle:90 down*2:15 circle:90 ! rtrigger:40 ! rtrigger:40 ! rtrigger:40 !	items, every category
+menu_tactics	hall	-	.30 triangle:90 down*3:15 circle:90 ! circle:60 !	tactics and formation
+menu_status	hall	-	.30 triangle:90 down*4:15 circle:90 ! right:60 ! triangle:60 !	status and titles
+menu_cooking	hall	-	.30 triangle:90 down*5:15 circle:60 ! circle:90 !	crafting: cooking
+menu_smithing	hall	-	.30 triangle:90 down*5:15 circle:60 down:15 circle:90 !	crafting: smithing
+menu_sewing	hall	-	.30 triangle:90 down*5:15 circle:60 down*2:15 circle:90 !	crafting: clothes
+menu_tools	hall	-	.30 triangle:90 down*5:15 circle:60 down*3:15 circle:90 !	crafting: tools
+menu_quests	hall	-	.30 triangle:90 down*6:15 circle:60 ! circle:90 !	library: accepted quests
+menu_synopsis	hall	-	.30 triangle:90 down*6:15 circle:60 down:15 circle:90 ! up:30 !	library: story so far
+menu_monsters	hall	-	.30 triangle:90 down*6:15 circle:60 down*2:15 circle:90 !	library: monster book
+menu_spirits	hall	-	.30 triangle:90 down*6:15 circle:60 down*3:15 circle:90 !	library: spirit pedestals
+menu_guide	hall	-	.30 triangle:90 down*6:15 circle:60 down*4:15 circle:90 ! circle:60 !	library: guide book
+menu_options	hall	-	.30 triangle:90 down*7:15 circle:60 ! down*3:15 circle:90 !	system: options
+menu_save	hall	-	.30 triangle:90 down*7:15 circle:60 circle:120 !	system: save (the PSP's own dialog)
+shop_weapon	talk	weapon	! circle:90 ! right:20 circle:60 !	weapon and armour shop
+shop_item	talk	item	! circle:90 ! right:20 circle:60 !	item shop
+shop_grade	talk	grade	! circle:90 !	grade shop
+quest_counter	talk	0x11	! circle:75 ! circle:75 ! circle:75 !	captain: accept a quest
+party_menu	talk	0x11	down:15 circle:90 ! circle:75 !	captain: party
+evaluation	talk	0x11	down*3:15 circle:90 circle*2:90 ! circle:90 ! circle*2:90 !	captain: what do they think of me
+class_change	talk	class	! circle:90 ! circle:90 !	captain: change class
+storage	talk	0x34	! circle:90 !	storage
+arena	talk	0x4e	! circle:75 ! circle:75 ! circle:75 !	arena missions
+battle	arena	-	! triangle:60 ! right:40 ! right:40 ! right:40 !	battle and its menu
+battle_win	win	-	.180 ! circle:60 ! circle:120 !	battle won: results
+battle_lose	lose	-	.180 ! .200 ! circle:90 !	battle lost: game over
+dungeon	dungeon	-	.60 !	coral forest
+view_dialogue	view	English text in the dialogue box.\nSecond line	-	text viewer: dialogue box
+view_window	window	English text in the window box.\nSecond line	-	text viewer: window box

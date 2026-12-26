@@ -8,6 +8,7 @@ code of the build it was made on, so run `room` again after every build."""
 import argparse
 import base64
 import json
+import shutil
 import struct
 import subprocess
 import sys
@@ -32,6 +33,9 @@ CHAPTERS = [1, *range(4, 25), *range(26, 31)]   # rows of the debug menu
 
 class Driver:
     def __init__(self, iso, out, state=None):
+        # A reused memory stick holds the fonts the emulator unpacked last time; it then opens the font another way,
+        # and characters not drawn yet stay blank after a state load.
+        shutil.rmtree(Path(out) / "memstick", ignore_errors=True)
         self.run = psp.Run(psp.find_emu(None), str(iso), str(out), state=state)
         self.f, self.every, self.shots = 0, 0, []
 
