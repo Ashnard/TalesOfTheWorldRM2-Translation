@@ -4,303 +4,303 @@
   "box": "puzzle",
   "bytes": 43,
   "jp": "＃ヒープサイズが不正です。[%dBytes : %d]\n",
-  "en": ""
+  "en": "Invalid heap size. [%dBytes : %d]\n"
  },
  {
   "id": "puzzle.1746c",
   "box": "puzzle",
   "bytes": 31,
   "jp": "＃メモリ確保できませんでした。\n",
-  "en": ""
+  "en": "Could not get memory.\n"
  },
  {
   "id": "puzzle.1748c",
   "box": "puzzle",
   "bytes": 35,
   "jp": "＃ヒープ管理領域がいっぱいです。\n",
-  "en": ""
+  "en": "Heap control area is full.\n"
  },
  {
   "id": "puzzle.174b0",
   "box": "puzzle",
   "bytes": 31,
   "jp": "＃ヒープ管理IDが不正です。[%d]\n",
-  "en": ""
+  "en": "Bad heap control ID. [%d]\n"
  },
  {
   "id": "puzzle.174d0",
   "box": "puzzle",
   "bytes": 31,
   "jp": "＃親ヒープが非アクティブです。",
-  "en": ""
+  "en": "Parent heap inactive."
  },
  {
   "id": "puzzle.174f0",
   "box": "puzzle",
   "bytes": 39,
   "jp": "＃ヒープサイズが不正です。[%dBytes]\n",
-  "en": ""
+  "en": "Invalid heap size. [%dBytes]\n"
  },
  {
   "id": "puzzle.17518",
   "box": "puzzle",
   "bytes": 75,
   "jp": "＃ヒープ領域が足りないため、ワンランク上のヒープを割り当てます。[%dBytes]\n",
-  "en": ""
+  "en": "Heap space too small. Using a heap one rank up. [%dBytes]\n"
  },
  {
   "id": "puzzle.17564",
   "box": "puzzle",
   "bytes": 47,
   "jp": "＃ヒープの割り当てに失敗しました。[%dBytes]\n",
-  "en": ""
+  "en": "Heap allocation failed. [%dBytes]\n"
  },
  {
   "id": "puzzle.17594",
   "box": "puzzle",
   "bytes": 31,
   "jp": "＃親ヒープを指定してください。",
-  "en": ""
+  "en": "Specify a parent heap."
  },
  {
   "id": "puzzle.17610",
   "box": "puzzle",
   "bytes": 27,
   "jp": "不正なシフト指定です。[%d]\n",
-  "en": ""
+  "en": "Bad shift value. [%d]\n"
  },
  {
   "id": "puzzle.17708",
   "box": "puzzle",
   "jp": "ページ切替",
-  "en": ""
+  "en": "Page"
  },
  {
   "id": "puzzle.17714",
   "box": "puzzle",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "puzzle.1771c",
   "box": "puzzle",
   "jp": "どうしますか？",
-  "en": ""
+  "en": "And now?"
  },
  {
   "id": "puzzle.1772c",
   "box": "puzzle",
   "jp": "続ける",
-  "en": ""
+  "en": "Next"
  },
  {
   "id": "puzzle.17734",
   "box": "puzzle",
   "jp": "やり直す",
-  "en": ""
+  "en": "Retry"
  },
  {
   "id": "puzzle.17740",
   "box": "puzzle",
   "jp": "あきらめる",
-  "en": ""
+  "en": "Give Up"
  },
  {
   "id": "puzzle.1774c",
   "box": "puzzle",
   "jp": "カーソル移動",
-  "en": ""
+  "en": "Cursor"
  },
  {
   "id": "puzzle.1775c",
   "box": "puzzle",
   "jp": "シフト実行",
-  "en": ""
+  "en": "Shift"
  },
  {
   "id": "puzzle.17768",
   "box": "puzzle",
   "jp": "メニュー",
-  "en": ""
+  "en": "Menu"
  },
  {
   "id": "puzzle.17774",
   "box": "puzzle",
   "jp": "あそびかた",
-  "en": ""
+  "en": "Help"
  },
  {
   "id": "puzzle.17780",
   "box": "puzzle",
   "jp": "水精霊の欠片",
-  "en": ""
+  "en": "Water Spirit"
  },
  {
   "id": "puzzle.17790",
   "box": "puzzle",
   "jp": "月精霊の欠片",
-  "en": ""
+  "en": "Moon Spirit"
  },
  {
   "id": "puzzle.177a0",
   "box": "puzzle",
   "jp": "地精霊の欠片",
-  "en": ""
+  "en": "Earth Spirit"
  },
  {
   "id": "puzzle.177b0",
   "box": "puzzle",
   "jp": "火精霊の欠片",
-  "en": ""
+  "en": "Fire Spirit"
  },
  {
   "id": "puzzle.177c0",
   "box": "puzzle",
   "jp": "樹精霊の欠片",
-  "en": ""
+  "en": "Tree Spirit"
  },
  {
   "id": "puzzle.177d0",
   "box": "puzzle",
   "jp": "氷精霊の欠片",
-  "en": ""
+  "en": "Ice Spirit"
  },
  {
   "id": "puzzle.177e0",
   "box": "puzzle",
   "jp": "闇精霊の欠片",
-  "en": ""
+  "en": "Dark Spirit"
  },
  {
   "id": "puzzle.177f0",
   "box": "puzzle",
   "jp": "時精霊の欠片",
-  "en": ""
+  "en": "Time Spirit"
  },
  {
   "id": "puzzle.17800",
   "box": "puzzle",
   "jp": "雷精霊の欠片",
-  "en": ""
+  "en": "Bolt Spirit"
  },
  {
   "id": "puzzle.17810",
   "box": "puzzle",
   "jp": "元精霊の欠片",
-  "en": ""
+  "en": "Origin Spirit"
  },
  {
   "id": "puzzle.17820",
   "box": "puzzle",
   "jp": "光精霊の欠片",
-  "en": ""
+  "en": "Light Spirit"
  },
  {
   "id": "puzzle.17830",
   "box": "puzzle",
   "jp": "風精霊の欠片",
-  "en": ""
+  "en": "Wind Spirit"
  },
  {
   "id": "puzzle.17840",
   "box": "puzzle",
   "jp": "精霊王の欠片",
-  "en": ""
+  "en": "Spirit King"
  },
  {
   "id": "puzzle.17850",
   "box": "puzzle",
   "jp": "？？？の欠片",
-  "en": ""
+  "en": "??? Shard"
  },
  {
   "id": "puzzle.17860",
   "box": "puzzle",
   "jp": "アメールの洞窟",
-  "en": ""
+  "en": "Amer Cave"
  },
  {
   "id": "puzzle.17870",
   "box": "puzzle",
   "jp": "サンゴの森",
-  "en": ""
+  "en": "Coral Woods"
  },
  {
   "id": "puzzle.1787c",
   "box": "puzzle",
   "jp": "ペリー鉱山",
-  "en": ""
+  "en": "Perry Mine"
  },
  {
   "id": "puzzle.17888",
   "box": "puzzle",
   "jp": "レーズン火山",
-  "en": ""
+  "en": "Raisin Volcano"
  },
  {
   "id": "puzzle.17898",
   "box": "puzzle",
   "jp": "粘菌の巣",
-  "en": ""
+  "en": "Den of Mycetozoan"
  },
  {
   "id": "puzzle.178a4",
   "box": "puzzle",
   "jp": "ガレット森林区",
-  "en": ""
+  "en": "Galette Forest"
  },
  {
   "id": "puzzle.178b4",
   "box": "puzzle",
   "jp": "獄門洞",
-  "en": ""
+  "en": "Gokumondou"
  },
  {
   "id": "puzzle.178bc",
   "box": "puzzle",
   "jp": "ニアタ・モナド",
-  "en": ""
+  "en": "Niata Monad"
  },
  {
   "id": "puzzle.178cc",
   "box": "puzzle",
   "jp": "チュロス海底遺跡",
-  "en": ""
+  "en": "Churros Ruins"
  },
  {
   "id": "puzzle.178e0",
   "box": "puzzle",
   "jp": "マンダージ地下都市跡",
-  "en": ""
+  "en": "Maandazi City Ruins"
  },
  {
   "id": "puzzle.178f8",
   "box": "puzzle",
   "jp": "モスコビー砂漠",
-  "en": ""
+  "en": "Moscobe Desert"
  },
  {
   "id": "puzzle.17908",
   "box": "puzzle",
   "jp": "メスカル山脈",
-  "en": ""
+  "en": "Mezcal Mountains"
  },
  {
   "id": "puzzle.17918",
   "box": "puzzle",
   "jp": "ネガティブ・ネスト",
-  "en": ""
+  "en": "Negative Nest"
  },
  {
   "id": "puzzle.1792c",
   "box": "puzzle",
   "jp": "？？？？？",
-  "en": ""
+  "en": "?????"
  },
  {
   "id": "puzzle.17938",
   "box": "puzzle",
   "jp": "精霊選択",
-  "en": ""
+  "en": "Select Spirit"
  }
 ]

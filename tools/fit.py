@@ -105,6 +105,45 @@ def fields():
     return {r[0]: r[1] for r in (x.split("\t") for x in FIELDS.read_text(encoding="utf-8").splitlines()[1:])}
 
 
+_INFERRED = {}
+
+
+def _infer(vas, group):
+    _INFERRED.update({va: group for va in vas})
+
+
+_infer((0x41F534, 0x42160C), "field_192x24_12")             # Give prompt, Class label
+_infer((0x41F72C, 0x41F740, 0x41F74C, 0x41F758), "speaker")  # character labels
+_infer((0x42077C, 0x420794, 0x42079C, 0x4207A0, 0x4207A4, 0x4207A8, 0x4207AC, 0x4207B0, 0x4207B4,
+        0x4207BC, 0x4207C0, 0x4207C8, 0x4207CC, 0x4207D4, 0x4207D8, 0x420804, 0x420814,
+        0x42255C, 0x422564, 0x42256C), "field_256x24_12")   # equipment slots, weapon types, battle tags
+_INFERRED.update({va: "place" for va in (
+    0x411F68, 0x411F74, 0x411F84, 0x411F90, 0x411F9C, 0x411FAC, 0x411FBC, 0x411FC4,
+    0x411FD4, 0x411FE8, 0x412000, 0x412010, 0x412020,  # dungeon name list
+    0x42169C, 0x4216A8, 0x4216B4, 0x4216C4, 0x4216D4, 0x421700, 0x421728, 0x426C94,
+    0x426C30, 0x426C5C, 0x426CC4, 0x426E24, 0x426E58, 0x426E84, 0x426EC4, 0x426F04,
+    0x426F38, 0x426F70, 0x426FAC, 0x426FDC, 0x427008,
+    0x42B56C, 0x42B57C, 0x42B59C, 0x42B5A8, 0x42B5B8, 0x42B5C8, 0x42B5FC, 0x42B604)})
+_infer((0x435BEC, 0x435BF8, 0x435C08, 0x435C28, 0x435C34, 0x435C44, 0x435C54, 0x435C7C,
+        0x435C88, 0x435C90), "arena_name")                   # arena mission locations
+_infer((0x427040, 0x427060, 0x427080, 0x4271A0, 0x4271A8, 0x4271B0, 0x427674), "label")
+_infer((0x41E4E8, 0x41E4FC, 0x41E520, 0x41E530, 0x41E540, 0x41E56C, 0x41E588, 0x41E598, 0x41E5A8,
+        0x41E5E0, 0x41E5E4, 0x41E5E8, 0x41E5EC, 0x41E5F0), "field_256x24_12")  # ship rooms
+_infer((0x428220, 0x428228, 0x428230, 0x428270, 0x428278, 0x42827C, 0x428280, 0x428284, 0x428288,
+        0x4282B8, 0x4296E8, 0x429C50, 0x429C64, 0x42A40C, 0x42A62C, 0x42A634, 0x42A63C, 0x42A644,
+        0x42A720, 0x42A784, 0x42AAFC, 0x42AB04, 0x42AB0C, 0x42C424, 0x42C430, 0x42C444, 0x42C554,
+        0x42C580, 0x42C5A8, 0x42CB0C, 0x42CBDC), "field_256x24_12")
+_infer((0x428260, 0x428268), "field_320x24_12")
+_infer((0x428FB4, 0x4291C0, 0x429270, 0x429278, 0x429284, 0x42928C, 0x4292C0, 0x4292CC, 0x429314,
+        0x4293A8, 0x4293EC, 0x4294BC, 0x4294C8), "field_192x24_14")
+_infer((0x42F9CC,), "field_512x24_12")
+
+
+def inferred(stem, va):
+    """Labels on screens the marker tour did not open: the measured field of the list or panel they sit in."""
+    return _INFERRED.get(va, "")
+
+
 def group(e, folder):
     """The box an entry is drawn in. folder: script/ subfolder and, in system/, the file: 'story', 'system/items'."""
     box, (top, _, stem) = e.get("box", ""), folder.partition("/")
@@ -113,6 +152,14 @@ def group(e, folder):
     if top == "modules":
         if box in ("barbatos", "daos", "ged000"):
             return "arte_name"          # boss arte announcements in the battle banner
+        if box == "puzzle":
+            va = int(e["id"].split(".")[1], 16)
+            if 0x17780 <= va <= 0x17850:
+                return "puzzle_list"     # Spirit Shard list in the library's spirits menu
+            if 0x17860 <= va <= 0x1792C:
+                return "puzzle_place"    # dungeon name under that list
+            if va in (0x17714, 0x17938):
+                return "puzzle_prompt"   # top-right button prompts of that menu
         return "own"
     if top != "system" or box == "label":
         return BY_BOX.get(box, box)
@@ -137,7 +184,7 @@ def group(e, folder):
         return "tactic_text" if e["jp"].endswith("。") else "tactic_name"
     if stem in PLAIN:
         return PLAIN[stem]
-    return fields().get(SAME.get(e["id"], e["id"]), "own")
+    return fields().get(SAME.get(e["id"], e["id"])) or inferred(stem, va) or "own"
 
 
 def entries():

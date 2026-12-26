@@ -788,154 +788,154 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "あ、あの…、お邪魔しています…",
-  "en": ""
+  "en": "U-Um... Pardon the intrusion..."
  },
  {
   "id": "npc_mapShip_g6.113",
   "speaker": "アニー",
   "box": "line",
   "jp": "わたしと一緒に、\nセルシウスに会ってください。\n…お、お願いします！",
-  "en": ""
+  "en": "Please come with me to meet\nCelsius. ...P-Please, I'm begging you!"
  },
  {
   "id": "npc_mapShip_g6.114",
   "speaker": "アニー",
   "box": "line",
   "jp": "…色々とありがとうございました。\n改めまして、よろしくお願いします。\n…あの、本当にディセンダーなんですよね…？",
-  "en": ""
+  "en": "...Thank you for everything. I look\nforward to working with you. ...Um, you\nreally are the Descender, aren't you...?"
  },
  {
   "id": "npc_mapShip_g6.115",
   "speaker": "アニー",
   "box": "line",
   "jp": "…ディセンダーが本当に現れたという事は、\n世界樹の傷が、予想以上に深い証拠ですね…。\n…早くなんとかしないと…世界は…",
-  "en": ""
+  "en": "...If the Descender really has come, the\nWorld Tree's wounds are deeper than we\nfeared... If we don't hurry... the world..."
  },
  {
   "id": "npc_mapShip_g6.116",
   "speaker": "アニー",
   "box": "line",
   "jp": "ああ見えて、マオやユージーンさんも\n料理が得意なんですよ。\n…でも、マオに習うのだけはシャクだな…",
-  "en": ""
+  "en": "You might not think so, but Mao and\nEugene are both good cooks. ...Still, I'd\nhate to have to take lessons from Mao..."
  },
  {
   "id": "npc_mapShip_g6.117",
   "speaker": "アニー",
   "box": "line",
   "jp": "…ここ、スタイル良い方が多いですよね…。\nイリアさん同じ年なのにスラリとしてるし…。\n将来、あんな感じになれたらいいのに…",
-  "en": ""
+  "en": "...So many here have nice figures...\nIllia's my age, and she's so slender...\nI hope I look like that someday..."
  },
  {
   "id": "npc_mapShip_g6.118",
   "speaker": "アニー",
   "box": "line",
   "jp": "…あ、あれは、いったい…？\n…あんな巨大なものが、\n海から出てくるなんて…",
-  "en": ""
+  "en": "...Wh-What in the world is\nthat...? ...Something that huge,\ncoming up out of the sea..."
  },
  {
   "id": "npc_mapShip_g6.119",
   "speaker": "アニー",
   "box": "line",
   "jp": "わたしの父は立派な医者です…。\n…父の後を継ぐ事が、わたしの夢なんです",
-  "en": ""
+  "en": "My father is a fine doctor... ...My\ndream is to follow in his footsteps."
  },
  {
   "id": "npc_mapShip_g6.120",
   "speaker": "アニー",
   "box": "line",
   "jp": "うふふっ！\nマオは歌がとても好きなんです。\nあなたはどうですか？",
-  "en": ""
+  "en": "Heehee! Mao really loves\nto sing. How about you?"
  },
  {
   "id": "npc_mapShip_g6.121",
   "speaker": "アニー",
   "box": "line",
   "jp": "…ヴェイグさん、無口ですか？\nマオがうるさいのなら、わかりますけど。\n…なーんて、フフフ…",
-  "en": ""
+  "en": "...Veigue, quiet? If you'd said\nMao was noisy, I'd understand.\n...Just kidding, heehee..."
  },
  {
   "id": "npc_mapShip_g6.122",
   "speaker": "アニー",
   "box": "line",
   "jp": "…記憶を持たずに生まれたディセンダー…。\n…素敵な思い出は築けていますか？\n…マオは、どうなのかしら…",
-  "en": ""
+  "en": "...A Descender, born without any\nmemories... ...Are you making some lovely\nnew ones? ...I wonder how it is for Mao..."
  },
  {
   "id": "npc_mapShip_g6.123",
   "speaker": "アニー",
   "box": "line",
   "jp": "本はお好きですか…？\nわたし、恋愛小説が大好きなんです…！\nパニールさんも、恋愛小説お好きなんですよね",
-  "en": ""
+  "en": "Do you like books...? I just love\nromance novels...! Panille loves\nromance novels too, doesn't she?"
  },
  {
   "id": "npc_mapShip_g6.124",
   "speaker": "アニー",
   "box": "line",
   "jp": "ユージーンさん、ギルドの女の子達に\n人気があるみたいで、触られたりしてて…。\n…お父さんに教えちゃおうかしら…ウフフ…",
-  "en": ""
+  "en": "The guild girls all seem to like\nEugene. They pet him and everything...\n...Maybe I'll tell my father... Heehee..."
  },
  {
   "id": "npc_mapShip_g6.125",
   "speaker": "アニー",
   "box": "line",
   "jp": "オ、オバケなんて、こ、怖くありません…！\n…マオの話し方が、ちょっと怖いだけです…。\n…ちょっとだけ…",
-  "en": ""
+  "en": "I-I'm not s-scared of ghosts...!\n...It's just that the way Mao tells it\nis a little scary... ...Just a little..."
  },
  {
   "id": "npc_mapShip_g6.126",
   "speaker": "アニー",
   "box": "line",
   "jp": "ええと…今日は…っと…。\nきゃっ…、す、すいません…。\n…日記、つけてたところなんです…",
-  "en": ""
+  "en": "Let's see... Today, I... Eek...! S-Sorry...\n...I was just writing in my diary..."
  },
  {
   "id": "npc_mapShip_g6.127",
   "speaker": "アニー",
   "box": "line",
   "jp": "…イリアさんとよく間違われます…。\n…う、後姿でですけど…。\n…わたし、性格、キツくないですよね…？",
-  "en": ""
+  "en": "...People often mistake me for Illia...\n...F-From behind, I mean... ...I don't\nhave a harsh personality, do I...?"
  },
  {
   "id": "npc_mapShip_g6.128",
   "speaker": "アニー",
   "box": "line",
   "jp": "……ううう……グスッ……。\n…あ、す、すいません…。　パニールさんから\nお借りした本が、とても切なくて…グスッ…",
-  "en": ""
+  "en": "......Uuu... Sniff...... Oh, s-sorry...\nThe book Panille lent me is just\nso heartrending... Sniff..."
  },
  {
   "id": "npc_mapShip_g6.129",
   "speaker": "アニー",
   "box": "line",
   "jp": "…だ、大丈夫ですか…？\n…低体温でしたら、温かいものを飲んで、\n脇の下などを温めながら休むと効果的ですよ",
-  "en": ""
+  "en": "...A-Are you all right...? If you're\nchilled, have a warm drink and rest,\nand warm places like your armpits."
  },
  {
   "id": "npc_mapShip_g6.130",
   "speaker": "アニー",
   "box": "line",
   "jp": "…美味しいお菓子とか作れる女性って、\n同性としても憧れます…。\n…クレアさんか誰かに、習おうかな…",
-  "en": ""
+  "en": "...I admire women who can make delicious\nsweets, even as a girl myself... Maybe I'll\nask Claire or someone to teach me..."
  },
  {
   "id": "npc_mapShip_g6.131",
   "speaker": "アニー",
   "box": "line",
   "jp": "…普通のヒトでしたら、急激な温度変化に\n体が耐えられず…と診断するんですけど…。\n…ディセンダーも同じなんでしょうか…？",
-  "en": ""
+  "en": "...A normal person's body couldn't stand\nsuch a sudden change in temperature...\n...Is a Descender the same...?"
  },
  {
   "id": "npc_mapShip_g6.132",
   "speaker": "アニー",
   "box": "line",
   "jp": "…確かに「負」は流せませんが、\n世界樹が回復している事は、吉兆です…。\n…そう、信じましょう…！",
-  "en": ""
+  "en": "...It's true we can't cleanse the\nnegativity, but the World Tree's recovery\nis a good omen... ...Let's believe that...!"
  },
  {
   "id": "npc_mapShip_g6.133",
   "speaker": "アニー",
   "box": "line",
   "jp": "…マオ、笑いながら怖い話をするんです…。\n…それが怖いのに…。\n…い、いいえ、…こ、怖くありません！",
-  "en": ""
+  "en": "...Mao laughs while he tells scary\nstories... ...And that's what's so\nscary... ...N-No, I'm... n-not scared!"
  },
  {
   "id": "npc_mapShip_g6.134",
@@ -949,42 +949,42 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "…クロエさん、無事で良かったです…！\n…自分自身と向き合える強さを持った方です。\nきっと、大丈夫ですよ",
-  "en": ""
+  "en": "...I'm so glad Chloe is safe...!\n...She's strong enough to face her\nown self. I'm sure she'll be fine."
  },
  {
   "id": "npc_mapShip_g6.136",
   "speaker": "アニー",
   "box": "line",
   "jp": "…帰ってきたときに、優しい笑顔で\n温かく迎えてくれる人が居ると安心します…。\n…クレアさんの存在は、大きいと思います",
-  "en": ""
+  "en": "...It's a comfort to come home to\nsomeone with a kind, warm smile...\n...Having Claire here means a lot, I think."
  },
  {
   "id": "npc_mapShip_g6.137",
   "speaker": "アニー",
   "box": "line",
   "jp": "…テロで傷つき命を落とした方も沢山います…。\n…ですから、ナディを心から賞賛出来ません…。\n…わたし、心が狭いですね…",
-  "en": ""
+  "en": "...Their terrorism hurt and killed many...\n...So I can't praise Nadi with all my\nheart... ...That's petty of me, isn't it...?"
  },
  {
   "id": "npc_mapShip_g6.138",
   "speaker": "アニー",
   "box": "line",
   "jp": "…ファラさんも無事で良かったです…！\nリッドさんやキールさんもホッとしてて…。\n…本当に、良かったです…",
-  "en": ""
+  "en": "...I'm so glad Farah is safe,\ntoo...! Reid and Keele looked so\nrelieved... ...I'm really so glad..."
  },
  {
   "id": "npc_mapShip_g6.139",
   "speaker": "アニー",
   "box": "line",
   "jp": "…わたし、そんなに子どもっぽいですか？\n…年下のマオにからかわれてるから…？\n…少し落ち込んじゃいます…",
-  "en": ""
+  "en": "...Am I really that childish? ...Is that why\nMao teases me, when he's younger than I\nam...? ...That gets me down a little..."
  },
  {
   "id": "npc_mapShip_g6.140",
   "speaker": "アニー",
   "box": "line",
   "jp": "…お父さんもユージーンさんも\nわたしに対して、ちょっと過保護です…。\n…まるで、お父さんが二人いるみたい…",
-  "en": ""
+  "en": "...Father and Eugene are both\na bit overprotective of me...\n...It's like having two fathers..."
  },
  {
   "id": "npc_mapShip_g6.141",
@@ -998,14 +998,14 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "…あ、すいません…。\nちょっとお父さんや村のみんなの事を\n考えていました…",
-  "en": ""
+  "en": "...Oh, I'm sorry... I was just thinking about\nmy father and everyone in the village..."
  },
  {
   "id": "npc_mapShip_g6.143",
   "speaker": "アニー",
   "box": "line",
   "jp": "…みんな、あなたを待ってますよ…！\n甲板に行ってください",
-  "en": ""
+  "en": "...Everyone is waiting for\nyou...! Please go to the deck."
  },
  {
   "id": "npc_mapShip_g6.144",
@@ -1026,6 +1026,6 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "…医者への道とギルドでの人助け、\nわたしにとって、両方大事なんです。\n…だから、わたし、がんばります…！",
-  "en": ""
+  "en": "...Becoming a doctor and helping\npeople in the guild are both important\nto me. ...So I'll do my best...!"
  }
 ]

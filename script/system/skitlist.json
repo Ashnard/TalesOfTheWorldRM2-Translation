@@ -15,7 +15,7 @@
   "id": "boot.425c48",
   "box": "skitlist",
   "jp": "探索：スタン・ルーティ・フィリア",
-  "en": ""
+  "en": "Stahn, Rutee, Philia"
  },
  {
   "id": "boot.425c6c",
@@ -345,7 +345,7 @@
   "id": "boot.426084",
   "box": "skitlist",
   "jp": "転職",
-  "en": ""
+  "en": "Change Class"
  },
  {
   "id": "boot.42608c",
@@ -399,43 +399,43 @@
   "id": "boot.42614c",
   "box": "skitlist",
   "jp": "カイル",
-  "en": ""
+  "en": "Kyle"
  },
  {
   "id": "boot.426154",
   "box": "skitlist",
   "jp": "リアラ",
-  "en": ""
+  "en": "Reala"
  },
  {
   "id": "boot.42615c",
   "box": "skitlist",
   "jp": "ハロルド",
-  "en": ""
+  "en": "Harold"
  },
  {
   "id": "boot.426168",
   "box": "skitlist",
   "jp": "ナナリー",
-  "en": ""
+  "en": "Nanaly"
  },
  {
   "id": "boot.426174",
   "box": "skitlist",
   "jp": "ジェイド",
-  "en": ""
+  "en": "Jade"
  },
  {
   "id": "boot.426180",
   "box": "skitlist",
   "jp": "ガイ",
-  "en": ""
+  "en": "Guy"
  },
  {
   "id": "boot.426188",
   "box": "skitlist",
   "jp": "アッシュ",
-  "en": ""
+  "en": "Asch"
  },
  {
   "id": "boot.426194",
@@ -453,13 +453,13 @@
   "id": "boot.4261a4",
   "box": "skitlist",
   "jp": "ティア",
-  "en": ""
+  "en": "Tear"
  },
  {
   "id": "boot.4261ac",
   "box": "skitlist",
   "jp": "リリス",
-  "en": ""
+  "en": "Lilith"
  },
  {
   "id": "boot.4261b4",
@@ -471,19 +471,19 @@
   "id": "boot.4261bc",
   "box": "skitlist",
   "jp": "スタン",
-  "en": ""
+  "en": "Stahn"
  },
  {
   "id": "boot.4261c4",
   "box": "skitlist",
   "jp": "ウッドロウ",
-  "en": ""
+  "en": "Woodrow"
  },
  {
   "id": "boot.4261d0",
   "box": "skitlist",
   "jp": "ルーティ",
-  "en": ""
+  "en": "Rutee"
  },
  {
   "id": "boot.4261dc",
@@ -873,7 +873,7 @@
   "id": "boot.426500",
   "box": "skitlist",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.426508",
@@ -1017,7 +1017,7 @@
   "id": "boot.426644",
   "box": "skitlist",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.42664c",
@@ -1078,12 +1078,12 @@
   "id": "boot.426c14",
   "box": "skitlist",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "boot.426c1c",
   "box": "skitlist",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  }
 ]

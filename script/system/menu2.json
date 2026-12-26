@@ -3,25 +3,25 @@
   "id": "boot.426c30",
   "box": "menu2",
   "jp": "アメールの洞窟",
-  "en": ""
+  "en": "Amer Cave"
  },
  {
   "id": "boot.426c5c",
   "box": "menu2",
   "jp": "チュロス海底遺跡",
-  "en": ""
+  "en": "Churros Ruins"
  },
  {
   "id": "boot.426c94",
   "box": "menu2",
   "jp": "世界樹の洞",
-  "en": ""
+  "en": "World Tree"
  },
  {
   "id": "boot.426cc4",
   "box": "menu2",
   "jp": "サンゴの森",
-  "en": ""
+  "en": "Coral Woods"
  },
  {
   "id": "boot.426d60",
@@ -75,79 +75,79 @@
   "id": "boot.426e24",
   "box": "menu2",
   "jp": "ガレット森林区",
-  "en": ""
+  "en": "Galette Forest"
  },
  {
   "id": "boot.426e58",
   "box": "menu2",
   "jp": "獄門洞",
-  "en": ""
+  "en": "Gokumondou"
  },
  {
   "id": "boot.426e84",
   "box": "menu2",
   "jp": "マンダージ地下都市跡",
-  "en": ""
+  "en": "Maandazi City Ruins"
  },
  {
   "id": "boot.426ec4",
   "box": "menu2",
   "jp": "メスカル山脈",
-  "en": ""
+  "en": "Mezcal Mountains"
  },
  {
   "id": "boot.426f04",
   "box": "menu2",
   "jp": "モスコビー砂漠",
-  "en": ""
+  "en": "Moscobe Desert"
  },
  {
   "id": "boot.426f38",
   "box": "menu2",
   "jp": "粘菌の巣",
-  "en": ""
+  "en": "Den of Mycetozoan"
  },
  {
   "id": "boot.426f70",
   "box": "menu2",
   "jp": "ネガティブ・ネスト",
-  "en": ""
+  "en": "Negative Nest"
  },
  {
   "id": "boot.426fac",
   "box": "menu2",
   "jp": "ニアタ・モナド",
-  "en": ""
+  "en": "Niata Monad"
  },
  {
   "id": "boot.426fdc",
   "box": "menu2",
   "jp": "ペリー鉱山",
-  "en": ""
+  "en": "Perry Mine"
  },
  {
   "id": "boot.427008",
   "box": "menu2",
   "jp": "レーズン火山",
-  "en": ""
+  "en": "Raisin Volcano"
  },
  {
   "id": "boot.427040",
   "box": "menu2",
   "jp": "拠点１",
-  "en": ""
+  "en": "Base 1"
  },
  {
   "id": "boot.427060",
   "box": "menu2",
   "jp": "拠点２",
-  "en": ""
+  "en": "Base 2"
  },
  {
   "id": "boot.427080",
   "box": "menu2",
   "jp": "拠点３",
-  "en": ""
+  "en": "Base 3"
  },
  {
   "id": "boot.4270a0",
@@ -183,19 +183,19 @@
   "id": "boot.4271a0",
   "box": "menu2",
   "jp": "宝箱",
-  "en": ""
+  "en": "Chest"
  },
  {
   "id": "boot.4271a8",
   "box": "menu2",
   "jp": "採取",
-  "en": ""
+  "en": "Gather"
  },
  {
   "id": "boot.4271b0",
   "box": "menu2",
   "jp": "採掘",
-  "en": ""
+  "en": "Mine"
  },
  {
   "id": "boot.427258",
@@ -285,7 +285,7 @@
   "id": "boot.427674",
   "box": "menu2",
   "jp": "%s  第%d層",
-  "en": ""
+  "en": "%s  Level %d"
  },
  {
   "id": "boot.427684",
@@ -765,67 +765,67 @@
   "id": "boot.428220",
   "box": "menu2",
   "jp": "道具",
-  "en": ""
+  "en": "Tools"
  },
  {
   "id": "boot.428228",
   "box": "menu2",
   "jp": "食材",
-  "en": ""
+  "en": "Ingredients"
  },
  {
   "id": "boot.428230",
   "box": "menu2",
   "jp": "資材",
-  "en": ""
+  "en": "Materials"
  },
  {
   "id": "boot.428260",
   "box": "menu2",
   "jp": "片手剣",
-  "en": ""
+  "en": "One-Handed Sword"
  },
  {
   "id": "boot.428268",
   "box": "menu2",
   "jp": "両手剣",
-  "en": ""
+  "en": "Two-Handed Sword"
  },
  {
   "id": "boot.428270",
   "box": "menu2",
   "jp": "短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "boot.428278",
   "box": "menu2",
   "jp": "斧",
-  "en": ""
+  "en": "Axe"
  },
  {
   "id": "boot.42827c",
   "box": "menu2",
   "jp": "拳",
-  "en": ""
+  "en": "Fists"
  },
  {
   "id": "boot.428280",
   "box": "menu2",
   "jp": "杖",
-  "en": ""
+  "en": "Staff"
  },
  {
   "id": "boot.428284",
   "box": "menu2",
   "jp": "弓",
-  "en": ""
+  "en": "Bow"
  },
  {
   "id": "boot.428288",
   "box": "menu2",
   "jp": "特殊",
-  "en": ""
+  "en": "Special"
  },
  {
   "id": "boot.428290",
@@ -861,7 +861,7 @@
   "id": "boot.4282b8",
   "box": "menu2",
   "jp": "盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "boot.4282bc",
@@ -1863,7 +1863,7 @@
   "id": "boot.428fb4",
   "box": "menu2",
   "jp": "再発クエスト",
-  "en": ""
+  "en": "Repeat Quests"
  },
  {
   "id": "boot.428fc4",
@@ -2067,7 +2067,7 @@
   "id": "boot.4291c0",
   "box": "menu2",
   "jp": "■ 確認",
-  "en": ""
+  "en": "■ Check"
  },
  {
   "id": "boot.4291c8",
@@ -2121,7 +2121,7 @@
   "id": "boot.429244",
   "box": "menu2",
   "jp": "ページ切替",
-  "en": ""
+  "en": "Page"
  },
  {
   "id": "boot.429250",
@@ -2145,25 +2145,25 @@
   "id": "boot.429270",
   "box": "menu2",
   "jp": "攻撃力",
-  "en": ""
+  "en": "Attack"
  },
  {
   "id": "boot.429278",
   "box": "menu2",
   "jp": "物理攻撃力",
-  "en": ""
+  "en": "Physical Attack"
  },
  {
   "id": "boot.429284",
   "box": "menu2",
   "jp": "防御力",
-  "en": ""
+  "en": "Defense"
  },
  {
   "id": "boot.42928c",
   "box": "menu2",
   "jp": "物理防御力",
-  "en": ""
+  "en": "Physical Defense"
  },
  {
   "id": "boot.4292a0",
@@ -2193,13 +2193,13 @@
   "id": "boot.4292c0",
   "box": "menu2",
   "jp": "レベル制限",
-  "en": ""
+  "en": "Level Limit"
  },
  {
   "id": "boot.4292cc",
   "box": "menu2",
   "jp": "装備不可",
-  "en": ""
+  "en": "Can't Equip"
  },
  {
   "id": "boot.4292dc",
@@ -2223,7 +2223,7 @@
   "id": "boot.429314",
   "box": "menu2",
   "jp": "術技使用",
-  "en": ""
+  "en": "Use Artes"
  },
  {
   "id": "boot.429320",
@@ -2301,7 +2301,7 @@
   "id": "boot.4293a8",
   "box": "menu2",
   "jp": "■ 材料",
-  "en": ""
+  "en": "■ Items"
  },
  {
   "id": "boot.4293b4",
@@ -2331,7 +2331,7 @@
   "id": "boot.4293ec",
   "box": "menu2",
   "jp": "■ 素材",
-  "en": ""
+  "en": "■ Parts"
  },
  {
   "id": "boot.429404",
@@ -2391,13 +2391,13 @@
   "id": "boot.4294bc",
   "box": "menu2",
   "jp": "攻撃力%d",
-  "en": ""
+  "en": "Attack %d"
  },
  {
   "id": "boot.4294c8",
   "box": "menu2",
   "jp": "防御力%d",
-  "en": ""
+  "en": "Defense %d"
  },
  {
   "id": "boot.4294d4",
@@ -2475,13 +2475,13 @@
   "id": "boot.42953c",
   "box": "menu2",
   "jp": "盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "boot.429540",
   "box": "menu2",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessories"
  },
  {
   "id": "boot.429548",
@@ -2556,7 +2556,7 @@
   "box": "menu2",
   "bytes": 6,
   "jp": "重量級",
-  "en": ""
+  "en": "Heavy"
  },
  {
   "id": "boot.4296f8",
@@ -2772,7 +2772,7 @@
   "id": "boot.42988c",
   "box": "menu2",
   "jp": "道具",
-  "en": ""
+  "en": "Tools"
  },
  {
   "id": "boot.429894",
@@ -2964,37 +2964,37 @@
   "id": "boot.429b48",
   "box": "menu2",
   "jp": "両手剣",
-  "en": ""
+  "en": "Two-Handed Sword"
  },
  {
   "id": "boot.429b50",
   "box": "menu2",
   "jp": "短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "boot.429b58",
   "box": "menu2",
   "jp": "斧",
-  "en": ""
+  "en": "Axe"
  },
  {
   "id": "boot.429b5c",
   "box": "menu2",
   "jp": "杖",
-  "en": ""
+  "en": "Staff"
  },
  {
   "id": "boot.429b60",
   "box": "menu2",
   "jp": "拳",
-  "en": ""
+  "en": "Fists"
  },
  {
   "id": "boot.429b64",
   "box": "menu2",
   "jp": "弓",
-  "en": ""
+  "en": "Bow"
  },
  {
   "id": "boot.429b68",
@@ -3048,7 +3048,7 @@
   "id": "boot.429ba8",
   "box": "menu2",
   "jp": "特殊",
-  "en": ""
+  "en": "Special"
  },
  {
   "id": "boot.429bb0",
@@ -3144,7 +3144,7 @@
   "id": "boot.429c50",
   "box": "menu2",
   "jp": "ノーマル",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.429c5c",
@@ -3156,7 +3156,7 @@
   "id": "boot.429c64",
   "box": "menu2",
   "jp": "マニア",
-  "en": ""
+  "en": "Mania"
  },
  {
   "id": "boot.429c6c",
@@ -3564,7 +3564,7 @@
   "id": "boot.42a40c",
   "box": "menu2",
   "jp": "内",
-  "en": ""
+  "en": " all"
  },
  {
   "id": "boot.42a410",
@@ -3720,25 +3720,25 @@
   "id": "boot.42a62c",
   "box": "menu2",
   "jp": "回転",
-  "en": ""
+  "en": "Rotate"
  },
  {
   "id": "boot.42a634",
   "box": "menu2",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "boot.42a63c",
   "box": "menu2",
   "jp": "縮小",
-  "en": ""
+  "en": "Zoom Out"
  },
  {
   "id": "boot.42a644",
   "box": "menu2",
   "jp": "拡大",
-  "en": ""
+  "en": "Zoom In"
  },
  {
   "id": "boot.42a64c",
@@ -3852,7 +3852,7 @@
   "id": "boot.42a720",
   "box": "menu2",
   "jp": "再生",
-  "en": ""
+  "en": "Play"
  },
  {
   "id": "boot.42a728",
@@ -3906,7 +3906,7 @@
   "id": "boot.42a784",
   "box": "menu2",
   "jp": "確認",
-  "en": ""
+  "en": "Check"
  },
  {
   "id": "boot.42a78c",
@@ -4062,19 +4062,19 @@
   "id": "boot.42aafc",
   "box": "menu2",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessory"
  },
  {
   "id": "boot.42ab04",
   "box": "menu2",
   "jp": "素材",
-  "en": ""
+  "en": "Materials"
  },
  {
   "id": "boot.42ab0c",
   "box": "menu2",
   "jp": "レシピ",
-  "en": ""
+  "en": "Recipe"
  },
  {
   "id": "boot.42ab14",
@@ -4428,13 +4428,13 @@
   "id": "boot.42b04c",
   "box": "menu2",
   "jp": "物理攻撃力",
-  "en": ""
+  "en": "Physical Attack"
  },
  {
   "id": "boot.42b058",
   "box": "menu2",
   "jp": "物理防御力",
-  "en": ""
+  "en": "Physical Defense"
  },
  {
   "id": "boot.42b064",
@@ -4482,43 +4482,43 @@
   "id": "boot.42b0ac",
   "box": "menu2",
   "jp": "片手剣",
-  "en": ""
+  "en": "One-Handed Sword"
  },
  {
   "id": "boot.42b0b4",
   "box": "menu2",
   "jp": "両手剣",
-  "en": ""
+  "en": "Two-Handed Sword"
  },
  {
   "id": "boot.42b0bc",
   "box": "menu2",
   "jp": "短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "boot.42b0c4",
   "box": "menu2",
   "jp": "斧",
-  "en": ""
+  "en": "Axe"
  },
  {
   "id": "boot.42b0c8",
   "box": "menu2",
   "jp": "杖",
-  "en": ""
+  "en": "Staff"
  },
  {
   "id": "boot.42b0cc",
   "box": "menu2",
   "jp": "拳",
-  "en": ""
+  "en": "Fists"
  },
  {
   "id": "boot.42b0d0",
   "box": "menu2",
   "jp": "弓",
-  "en": ""
+  "en": "Bow"
  },
  {
   "id": "boot.42b0d4",
@@ -4578,13 +4578,13 @@
   "id": "boot.42b11c",
   "box": "menu2",
   "jp": "頭",
-  "en": ""
+  "en": "Head"
  },
  {
   "id": "boot.42b120",
   "box": "menu2",
   "jp": "顔",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.42b124",
@@ -4602,19 +4602,19 @@
   "id": "boot.42b12c",
   "box": "menu2",
   "jp": "体",
-  "en": ""
+  "en": "Body"
  },
  {
   "id": "boot.42b130",
   "box": "menu2",
   "jp": "盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "boot.42b134",
   "box": "menu2",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessories"
  },
  {
   "id": "boot.42b13c",
@@ -4626,13 +4626,13 @@
   "id": "boot.42b144",
   "box": "menu2",
   "jp": "剣士",
-  "en": ""
+  "en": "Swordsman"
  },
  {
   "id": "boot.42b14c",
   "box": "menu2",
   "jp": "魔法剣士",
-  "en": ""
+  "en": "Spellblade"
  },
  {
   "id": "boot.42b158",
@@ -4680,13 +4680,13 @@
   "id": "boot.42b194",
   "box": "menu2",
   "jp": "双剣士",
-  "en": ""
+  "en": "Dual Blade"
  },
  {
   "id": "boot.42b19c",
   "box": "menu2",
   "jp": "大剣士",
-  "en": ""
+  "en": "Great Blade"
  },
  {
   "id": "boot.42b1a4",
@@ -4776,13 +4776,13 @@
   "id": "boot.42b56c",
   "box": "menu2",
   "jp": "モスコビー砂漠",
-  "en": ""
+  "en": "Moscobe Desert"
  },
  {
   "id": "boot.42b57c",
   "box": "menu2",
   "jp": "レーズン火山",
-  "en": ""
+  "en": "Raisin Volcano"
  },
  {
   "id": "boot.42b58c",
@@ -4794,25 +4794,25 @@
   "id": "boot.42b59c",
   "box": "menu2",
   "jp": "ペリー鉱山",
-  "en": ""
+  "en": "Perry Mine"
  },
  {
   "id": "boot.42b5a8",
   "box": "menu2",
   "jp": "メスカル山脈",
-  "en": ""
+  "en": "Mezcal Mountains"
  },
  {
   "id": "boot.42b5b8",
   "box": "menu2",
   "jp": "ガレット森林区",
-  "en": ""
+  "en": "Galette Forest"
  },
  {
   "id": "boot.42b5c8",
   "box": "menu2",
   "jp": "マンダージ地下都市跡",
-  "en": ""
+  "en": "Maandazi City Ruins"
  },
  {
   "id": "boot.42b5e0",
@@ -4830,13 +4830,13 @@
   "id": "boot.42b5fc",
   "box": "menu2",
   "jp": "獄門洞",
-  "en": ""
+  "en": "Gokumondou"
  },
  {
   "id": "boot.42b604",
   "box": "menu2",
   "jp": "チュロス海底遺跡",
-  "en": ""
+  "en": "Churros Ruins"
  },
  {
   "id": "boot.42b618",
@@ -5274,7 +5274,7 @@
   "id": "boot.42c424",
   "box": "menu2",
   "jp": "服",
-  "en": ""
+  "en": "Clothes"
  },
  {
   "id": "boot.42c428",
@@ -5286,7 +5286,7 @@
   "id": "boot.42c430",
   "box": "menu2",
   "jp": "兜",
-  "en": ""
+  "en": "Helmet"
  },
  {
   "id": "boot.42c434",
@@ -5304,7 +5304,7 @@
   "id": "boot.42c444",
   "box": "menu2",
   "jp": "籠手",
-  "en": ""
+  "en": "Gauntlet"
  },
  {
   "id": "boot.42c44c",
@@ -5316,19 +5316,19 @@
   "id": "boot.42c454",
   "box": "menu2",
   "jp": "アメールの洞窟",
-  "en": ""
+  "en": "Amer Cave"
  },
  {
   "id": "boot.42c464",
   "box": "menu2",
   "jp": "ニアタ・モナド",
-  "en": ""
+  "en": "Niata Monad"
  },
  {
   "id": "boot.42c474",
   "box": "menu2",
   "jp": "ネガティブ・ネスト",
-  "en": ""
+  "en": "Negative Nest"
  },
  {
   "id": "boot.42c488",
@@ -5388,7 +5388,7 @@
   "id": "boot.42c554",
   "box": "menu2",
   "jp": "毒状態",
-  "en": ""
+  "en": "Poison"
  },
  {
   "id": "boot.42c55c",
@@ -5412,7 +5412,7 @@
   "id": "boot.42c580",
   "box": "menu2",
   "jp": "麻痺状態",
-  "en": ""
+  "en": "Paralysis"
  },
  {
   "id": "boot.42c58c",
@@ -5436,7 +5436,7 @@
   "id": "boot.42c5a8",
   "box": "menu2",
   "jp": "を解除",
-  "en": ""
+  "en": " cured"
  },
  {
   "id": "boot.42c5b0",
@@ -5592,13 +5592,13 @@
   "id": "boot.42cb0c",
   "box": "menu2",
   "jp": "■ 確認",
-  "en": ""
+  "en": "■ Check"
  },
  {
   "id": "boot.42cbdc",
   "box": "menu2",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "boot.42cbe4",

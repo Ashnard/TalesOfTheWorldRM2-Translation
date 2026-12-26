@@ -4,27 +4,27 @@
   "box": "ptf000",
   "bytes": 23,
   "jp": "%dガルド手に入れた！",
-  "en": ""
+  "en": "Got %d Gald!"
  },
  {
   "id": "ptf000.1e984",
   "box": "ptf000",
   "bytes": 22,
   "jp": "何も手に入らなかった！",
-  "en": ""
+  "en": "Found nothing!"
  },
  {
   "id": "ptf000.1e99c",
   "box": "ptf000",
   "bytes": 15,
   "jp": "%sを盗んだ！",
-  "en": ""
+  "en": "Stole %s!"
  },
  {
   "id": "ptf000.1e9bc",
   "box": "ptf000",
   "bytes": 19,
   "jp": "%dガルド見つけた！",
-  "en": ""
+  "en": "Found %d Gald!"
  }
 ]

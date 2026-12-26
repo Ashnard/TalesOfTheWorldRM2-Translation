@@ -57,5 +57,8 @@ arena_text	px	490	docs/boxes/arena--f000320.png	1	one row measured: field_512x24
 skit_title	px	230	docs/boxes/menu_items--f000305.png	1	fourth widest Japanese title of one uniform table; not toured
 skit_list	px	199	docs/boxes/menu_items--f000305.png	1	developers' skit list, by its Japanese; not toured
 music	px	229	docs/boxes/arena--f000320.png	2	by its Japanese; not toured
+puzzle_list	px	130	docs/boxes/puzzle-spirits.png	1	size 14; spirit list ink starts x 44, border x 140, 4 px margin
+puzzle_place	px	230	docs/boxes/puzzle-spirits.png	1	size 18; right-aligned at x 470, longest English 203 units
+puzzle_prompt	px	180	docs/boxes/puzzle-spirits.png	1	size 12; top-right prompts, free space to their left
 creation_class	px	140	docs/boxes/creation-class.png	1	size 12; class picker has 90 px from ink start to the right border, with a 6 px margin
 creation_label	px	80	docs/boxes/creation-label.png	1	size 12; 159 px available; reserves 128 units for the class, name or sex inserted at %s

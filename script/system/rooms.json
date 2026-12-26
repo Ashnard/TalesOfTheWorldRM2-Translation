@@ -21,7 +21,7 @@
   "id": "boot.41e4e8",
   "box": "rooms",
   "jp": "機関室",
-  "en": ""
+  "en": "Engine Room"
  },
  {
   "id": "boot.41e4f0",
@@ -33,7 +33,7 @@
   "id": "boot.41e4fc",
   "box": "rooms",
   "jp": "食堂",
-  "en": ""
+  "en": "Dining Room"
  },
  {
   "id": "boot.41e504",
@@ -51,19 +51,19 @@
   "id": "boot.41e520",
   "box": "rooms",
   "jp": "ゲストルーム１",
-  "en": ""
+  "en": "Guest Room 1"
  },
  {
   "id": "boot.41e530",
   "box": "rooms",
   "jp": "ゲストルーム２",
-  "en": ""
+  "en": "Guest Room 2"
  },
  {
   "id": "boot.41e540",
   "box": "rooms",
   "jp": "ゲストルーム３",
-  "en": ""
+  "en": "Guest Room 3"
  },
  {
   "id": "boot.41e550",
@@ -87,7 +87,7 @@
   "id": "boot.41e56c",
   "box": "rooms",
   "jp": "科学部屋",
-  "en": ""
+  "en": "Science Lab"
  },
  {
   "id": "boot.41e578",
@@ -99,19 +99,19 @@
   "id": "boot.41e588",
   "box": "rooms",
   "jp": "ゲストルーム４",
-  "en": ""
+  "en": "Guest Room 4"
  },
  {
   "id": "boot.41e598",
   "box": "rooms",
   "jp": "ゲストルーム５",
-  "en": ""
+  "en": "Guest Room 5"
  },
  {
   "id": "boot.41e5a8",
   "box": "rooms",
   "jp": "ゲストルーム６",
-  "en": ""
+  "en": "Guest Room 6"
  },
  {
   "id": "boot.41e5cc",
@@ -153,35 +153,35 @@
   "box": "rooms",
   "bytes": 2,
   "jp": "５",
-  "en": ""
+  "en": "5"
  },
  {
   "id": "boot.41e5e4",
   "box": "rooms",
   "bytes": 2,
   "jp": "６",
-  "en": ""
+  "en": "6"
  },
  {
   "id": "boot.41e5e8",
   "box": "rooms",
   "bytes": 2,
   "jp": "７",
-  "en": ""
+  "en": "7"
  },
  {
   "id": "boot.41e5ec",
   "box": "rooms",
   "bytes": 2,
   "jp": "８",
-  "en": ""
+  "en": "8"
  },
  {
   "id": "boot.41e5f0",
   "box": "rooms",
   "bytes": 2,
   "jp": "９",
-  "en": ""
+  "en": "9"
  },
  {
   "id": "boot.41e5f4",

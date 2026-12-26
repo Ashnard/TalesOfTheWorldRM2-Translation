@@ -39,7 +39,7 @@
   "id": "boot.41f534",
   "box": "menu1",
   "jp": "渡す",
-  "en": ""
+  "en": "Give"
  },
  {
   "id": "boot.41f53c",
@@ -141,7 +141,7 @@
   "id": "boot.41f72c",
   "box": "menu1",
   "jp": "ニアタ",
-  "en": ""
+  "en": "Niata"
  },
  {
   "id": "boot.41f734",
@@ -153,19 +153,19 @@
   "id": "boot.41f740",
   "box": "menu1",
   "jp": "ギルドの男",
-  "en": ""
+  "en": "Guildsman"
  },
  {
   "id": "boot.41f74c",
   "box": "menu1",
   "jp": "遣いの男",
-  "en": ""
+  "en": "Messenger"
  },
  {
   "id": "boot.41f758",
   "box": "menu1",
   "jp": "グランマニエの遣い",
-  "en": ""
+  "en": "Grandmanier Envoy"
  },
  {
   "id": "boot.41f76c",
@@ -352,91 +352,91 @@
   "id": "boot.42077c",
   "box": "menu1",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.420794",
   "box": "menu1",
   "jp": "武器",
-  "en": ""
+  "en": "Weapon"
  },
  {
   "id": "boot.42079c",
   "box": "menu1",
   "jp": "体",
-  "en": ""
+  "en": "Body"
  },
  {
   "id": "boot.4207a0",
   "box": "menu1",
   "jp": "頭",
-  "en": ""
+  "en": "Head"
  },
  {
   "id": "boot.4207a4",
   "box": "menu1",
   "jp": "顔",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.4207a8",
   "box": "menu1",
   "jp": "手",
-  "en": ""
+  "en": "Hands"
  },
  {
   "id": "boot.4207ac",
   "box": "menu1",
   "jp": "足",
-  "en": ""
+  "en": "Feet"
  },
  {
   "id": "boot.4207b0",
   "box": "menu1",
   "jp": "盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "boot.4207b4",
   "box": "menu1",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessory"
  },
  {
   "id": "boot.4207bc",
   "box": "menu1",
   "jp": "剣",
-  "en": ""
+  "en": "Sword"
  },
  {
   "id": "boot.4207c0",
   "box": "menu1",
   "jp": "短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "boot.4207c8",
   "box": "menu1",
   "jp": "斧",
-  "en": ""
+  "en": "Axe"
  },
  {
   "id": "boot.4207cc",
   "box": "menu1",
   "jp": "格闘",
-  "en": ""
+  "en": "Fists"
  },
  {
   "id": "boot.4207d4",
   "box": "menu1",
   "jp": "弓",
-  "en": ""
+  "en": "Bow"
  },
  {
   "id": "boot.4207d8",
   "box": "menu1",
   "jp": "杖",
-  "en": ""
+  "en": "Staff"
  },
  {
   "id": "boot.4207f4",
@@ -448,13 +448,13 @@
   "id": "boot.420804",
   "box": "menu1",
   "jp": "武器：両手剣",
-  "en": ""
+  "en": "Greatsword"
  },
  {
   "id": "boot.420814",
   "box": "menu1",
   "jp": "武器：短剣",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "boot.420820",
@@ -545,7 +545,7 @@
   "id": "boot.4212ec",
   "box": "menu1",
   "jp": "説明の必要はない",
-  "en": ""
+  "en": "Says it all"
  },
  {
   "id": "boot.421300",
@@ -947,7 +947,7 @@
   "id": "boot.42160c",
   "box": "menu1",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.421614",
@@ -1037,31 +1037,31 @@
   "id": "boot.42169c",
   "box": "menu1",
   "jp": "粘菌の巣",
-  "en": ""
+  "en": "Den of Mycetozoan"
  },
  {
   "id": "boot.4216a8",
   "box": "menu1",
   "jp": "ペリー鉱山",
-  "en": ""
+  "en": "Perry Mine"
  },
  {
   "id": "boot.4216b4",
   "box": "menu1",
   "jp": "レーズン火山",
-  "en": ""
+  "en": "Raisin Volcano"
  },
  {
   "id": "boot.4216c4",
   "box": "menu1",
   "jp": "ガレット森林区",
-  "en": ""
+  "en": "Galette Forest"
  },
  {
   "id": "boot.4216d4",
   "box": "menu1",
   "jp": "獄門洞",
-  "en": ""
+  "en": "Gokumondou"
  },
  {
   "id": "boot.4216dc",
@@ -1079,7 +1079,7 @@
   "id": "boot.421700",
   "box": "menu1",
   "jp": "モスコビー砂漠",
-  "en": ""
+  "en": "Moscobe Desert"
  },
  {
   "id": "boot.421710",
@@ -1091,7 +1091,7 @@
   "id": "boot.421728",
   "box": "menu1",
   "jp": "メスカル山脈",
-  "en": ""
+  "en": "Mezcal Mountains"
  },
  {
   "id": "boot.421738",
@@ -1973,7 +1973,7 @@
   "id": "boot.42245c",
   "box": "menu1",
   "jp": "%sを盗んだ！",
-  "en": ""
+  "en": "Stole %s!"
  },
  {
   "id": "boot.4224c4",
@@ -1985,19 +1985,19 @@
   "id": "boot.42255c",
   "box": "menu1",
   "jp": "得意",
-  "en": ""
+  "en": "Strong"
  },
  {
   "id": "boot.422564",
   "box": "menu1",
   "jp": "弱点",
-  "en": ""
+  "en": "Weak"
  },
  {
   "id": "boot.42256c",
   "box": "menu1",
   "jp": "%sを覚えた！",
-  "en": ""
+  "en": "Learned %s!"
  },
  {
   "id": "boot.422710",
