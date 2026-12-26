@@ -1,0 +1,237 @@
+[
+ {
+  "id": "boot.41e4d0",
+  "box": "rooms",
+  "jp": "操舵室",
+  "en": ""
+ },
+ {
+  "id": "boot.41e4d8",
+  "box": "rooms",
+  "jp": "甲板",
+  "en": ""
+ },
+ {
+  "id": "boot.41e4e0",
+  "box": "rooms",
+  "jp": "ホール",
+  "en": ""
+ },
+ {
+  "id": "boot.41e4e8",
+  "box": "rooms",
+  "jp": "機関室",
+  "en": ""
+ },
+ {
+  "id": "boot.41e4f0",
+  "box": "rooms",
+  "jp": "１Ｆ通路１",
+  "en": ""
+ },
+ {
+  "id": "boot.41e4fc",
+  "box": "rooms",
+  "jp": "食堂",
+  "en": ""
+ },
+ {
+  "id": "boot.41e504",
+  "box": "rooms",
+  "jp": "ショップ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e510",
+  "box": "rooms",
+  "jp": "Ｂ１Ｆ通路１",
+  "en": ""
+ },
+ {
+  "id": "boot.41e520",
+  "box": "rooms",
+  "jp": "ゲストルーム１",
+  "en": ""
+ },
+ {
+  "id": "boot.41e530",
+  "box": "rooms",
+  "jp": "ゲストルーム２",
+  "en": ""
+ },
+ {
+  "id": "boot.41e540",
+  "box": "rooms",
+  "jp": "ゲストルーム３",
+  "en": ""
+ },
+ {
+  "id": "boot.41e550",
+  "box": "rooms",
+  "jp": "展望室",
+  "en": ""
+ },
+ {
+  "id": "boot.41e558",
+  "box": "rooms",
+  "jp": "１Ｆ通路２",
+  "en": ""
+ },
+ {
+  "id": "boot.41e564",
+  "box": "rooms",
+  "jp": "医務室",
+  "en": ""
+ },
+ {
+  "id": "boot.41e56c",
+  "box": "rooms",
+  "jp": "科学部屋",
+  "en": ""
+ },
+ {
+  "id": "boot.41e578",
+  "box": "rooms",
+  "jp": "Ｂ１Ｆ通路２",
+  "en": ""
+ },
+ {
+  "id": "boot.41e588",
+  "box": "rooms",
+  "jp": "ゲストルーム４",
+  "en": ""
+ },
+ {
+  "id": "boot.41e598",
+  "box": "rooms",
+  "jp": "ゲストルーム５",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5a8",
+  "box": "rooms",
+  "jp": "ゲストルーム６",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5cc",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "０",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5d0",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "１",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5d4",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "２",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5d8",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "３",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5dc",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "４",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5e0",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "５",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5e4",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "６",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5e8",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "７",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5ec",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "８",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5f0",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "９",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5f4",
+  "box": "rooms",
+  "bytes": 2,
+  "jp": "　",
+  "en": ""
+ },
+ {
+  "id": "boot.41e5f8",
+  "box": "rooms",
+  "bytes": 20,
+  "jp": "　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "boot.41e610",
+  "box": "rooms",
+  "jp": "周回プレイ開始",
+  "en": ""
+ },
+ {
+  "id": "boot.41e620",
+  "box": "rooms",
+  "jp": "継続プレイ開始",
+  "en": ""
+ },
+ {
+  "id": "boot.41e630",
+  "box": "rooms",
+  "jp": "ワールドマップ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e640",
+  "box": "rooms",
+  "jp": "%s　経過時間%s：%s",
+  "en": ""
+ },
+ {
+  "id": "boot.41e654",
+  "box": "rooms",
+  "bytes": 12,
+  "jp": "　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "boot.41e664",
+  "box": "rooms",
+  "jp": "%s　ＬＶ%s　ＨＰ%s　ＴＰ%s\n",
+  "en": ""
+ }
+]

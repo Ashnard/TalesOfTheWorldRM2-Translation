@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapNegativeNest_3.000",
+  "box": "other",
+  "jp": "２層目：憤怒の間",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNegativeNest_3.001",
+  "speaker": "#100",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

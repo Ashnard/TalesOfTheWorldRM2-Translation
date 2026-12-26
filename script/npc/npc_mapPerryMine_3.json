@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapPerryMine_3.000",
+  "box": "other",
+  "jp": "２層目：石切り場",
+  "en": ""
+ },
+ {
+  "id": "npc_mapPerryMine_3.001",
+  "speaker": "#92",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

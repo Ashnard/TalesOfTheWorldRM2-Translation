@@ -1,0 +1,29 @@
+[
+ {
+  "id": "npc_mapCaveAmer_4.000",
+  "box": "other",
+  "jp": "３層目：西側奥",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_4.002",
+  "speaker": "ビクター",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_4.003",
+  "speaker": "傷ついた兵士",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_4.004",
+  "speaker": "ナディ構成員",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

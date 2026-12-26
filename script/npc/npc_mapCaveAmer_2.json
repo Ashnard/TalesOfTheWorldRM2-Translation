@@ -1,0 +1,36 @@
+[
+ {
+  "id": "npc_mapCaveAmer_2.000",
+  "box": "other",
+  "jp": "２層目：東側奥",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_2.001",
+  "speaker": "ルーク",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_2.002",
+  "speaker": "ガイ",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_2.003",
+  "speaker": "ルカ",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_2.004",
+  "speaker": "イリア",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

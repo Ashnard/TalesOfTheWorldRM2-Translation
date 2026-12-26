@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapCoralWoods_1.000",
+  "box": "other",
+  "jp": "１層目：魔物の縄張り",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCoralWoods_1.001",
+  "speaker": "#115",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

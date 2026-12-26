@@ -1,0 +1,656 @@
+[
+ {
+  "id": "boot.41e700",
+  "box": "tactics",
+  "jp": "自由戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e70c",
+  "box": "tactics",
+  "jp": "全力戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e718",
+  "box": "tactics",
+  "jp": "近接戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e724",
+  "box": "tactics",
+  "jp": "後方戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e730",
+  "box": "tactics",
+  "jp": "支援戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e73c",
+  "box": "tactics",
+  "jp": "防御戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e748",
+  "box": "tactics",
+  "jp": "節約戦闘",
+  "en": ""
+ },
+ {
+  "id": "boot.41e754",
+  "box": "tactics",
+  "jp": "無し",
+  "en": ""
+ },
+ {
+  "id": "boot.41e75c",
+  "box": "tactics",
+  "jp": "攻撃に専念しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e76c",
+  "box": "tactics",
+  "jp": "術を盛大に使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e77c",
+  "box": "tactics",
+  "jp": "術を使って戦え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e78c",
+  "box": "tactics",
+  "jp": "弱い術を使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e79c",
+  "box": "tactics",
+  "jp": "後衛を攻撃しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e7ac",
+  "box": "tactics",
+  "jp": "秘奥義は積極的に",
+  "en": ""
+ },
+ {
+  "id": "boot.41e7c0",
+  "box": "tactics",
+  "jp": "秘奥義は消極的に",
+  "en": ""
+ },
+ {
+  "id": "boot.41e7d4",
+  "box": "tactics",
+  "jp": "詠唱を阻止しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e7e4",
+  "box": "tactics",
+  "jp": "同じ敵を狙え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e7f4",
+  "box": "tactics",
+  "jp": "違う敵を狙え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e804",
+  "box": "tactics",
+  "jp": "守りを固めろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e814",
+  "box": "tactics",
+  "jp": "回避行動を優先",
+  "en": ""
+ },
+ {
+  "id": "boot.41e824",
+  "box": "tactics",
+  "jp": "消極的な行動で",
+  "en": ""
+ },
+ {
+  "id": "boot.41e834",
+  "box": "tactics",
+  "jp": "弱ったときは待機",
+  "en": ""
+ },
+ {
+  "id": "boot.41e848",
+  "box": "tactics",
+  "jp": "敵から離れろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e858",
+  "box": "tactics",
+  "jp": "HPを小回復しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e868",
+  "box": "tactics",
+  "jp": "味方を蘇生しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e878",
+  "box": "tactics",
+  "jp": "HPを中回復しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e888",
+  "box": "tactics",
+  "jp": "HPを大回復しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e898",
+  "box": "tactics",
+  "jp": "状態異常回復優先",
+  "en": ""
+ },
+ {
+  "id": "boot.41e8ac",
+  "box": "tactics",
+  "jp": "HP回復は自力で",
+  "en": ""
+ },
+ {
+  "id": "boot.41e8bc",
+  "box": "tactics",
+  "jp": "アップルグミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e8d0",
+  "box": "tactics",
+  "jp": "オレンジグミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e8e4",
+  "box": "tactics",
+  "jp": "レモングミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e8f4",
+  "box": "tactics",
+  "jp": "ライフボトル使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e908",
+  "box": "tactics",
+  "jp": "敵を分析しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41e918",
+  "box": "tactics",
+  "jp": "回復アイテム使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e92c",
+  "box": "tactics",
+  "jp": "パイングミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e93c",
+  "box": "tactics",
+  "jp": "ミックスグミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e950",
+  "box": "tactics",
+  "jp": "ミラクルグミ使え",
+  "en": ""
+ },
+ {
+  "id": "boot.41e964",
+  "box": "tactics",
+  "jp": "ボトルで石化治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e978",
+  "box": "tactics",
+  "jp": "ボトルで毒治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e988",
+  "box": "tactics",
+  "jp": "ボトルでマヒ治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e99c",
+  "box": "tactics",
+  "jp": "ボトルで封印治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e9b0",
+  "box": "tactics",
+  "jp": "ボトルで衰弱治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e9c4",
+  "box": "tactics",
+  "jp": "ボトルで防御ダウン治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e9dc",
+  "box": "tactics",
+  "jp": "ボトルで術防御ダウン治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41e9f8",
+  "box": "tactics",
+  "jp": "ボトルで攻撃ダウン治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea10",
+  "box": "tactics",
+  "jp": "ボトルで術攻撃ダウン治療",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea2c",
+  "box": "tactics",
+  "jp": "ボトルで状態回復",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea40",
+  "box": "tactics",
+  "jp": "薬で全員HP回復",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea50",
+  "box": "tactics",
+  "jp": "薬で全員TP回復",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea60",
+  "box": "tactics",
+  "jp": "アイテムを奪え",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea70",
+  "box": "tactics",
+  "jp": "待機しろ",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea7c",
+  "box": "tactics",
+  "jp": "お金を奪え",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea88",
+  "box": "tactics",
+  "jp": "試し",
+  "en": ""
+ },
+ {
+  "id": "boot.41ea90",
+  "box": "tactics",
+  "jp": "職業に応じた思考で戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eab0",
+  "box": "tactics",
+  "jp": "残TPを気にせず、全力で戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ead4",
+  "box": "tactics",
+  "jp": "常に敵の近くで戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eaf0",
+  "box": "tactics",
+  "jp": "常に敵の遠くで戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eb0c",
+  "box": "tactics",
+  "jp": "サポートや援護攻撃中心の戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eb34",
+  "box": "tactics",
+  "jp": "防御に比重をおいた戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eb54",
+  "box": "tactics",
+  "jp": "TPを使わない状態での戦闘を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eb78",
+  "box": "tactics",
+  "jp": "通常攻撃と特技に比重をおいた戦闘を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ebac",
+  "box": "tactics",
+  "jp": "威力の高い術に比重をおいた戦闘を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ebdc",
+  "box": "tactics",
+  "jp": "中程度の威力の術までに比重をおいた戦闘を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ec14",
+  "box": "tactics",
+  "jp": "弱めの威力の術に抑えた戦闘を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ec40",
+  "box": "tactics",
+  "jp": "遠くにいる敵を優先して攻撃する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ec64",
+  "box": "tactics",
+  "jp": "積極的に秘奥義を実行する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ec80",
+  "box": "tactics",
+  "jp": "全力戦闘以外で、パーティが\n窮地に追い込まれるまでは秘奥義を控える。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ecc4",
+  "box": "tactics",
+  "jp": "詠唱中の敵を攻撃し、詠唱を阻止すべく行動する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ecf4",
+  "box": "tactics",
+  "jp": "PCがターゲットしている同じ敵を優先して攻撃する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ed28",
+  "box": "tactics",
+  "jp": "PCがターゲットしている以外の敵を攻撃する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ed54",
+  "box": "tactics",
+  "jp": "防御行動を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ed70",
+  "box": "tactics",
+  "jp": "回避行動を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ed8c",
+  "box": "tactics",
+  "jp": "攻撃を控え、防御や回避などの行動を優先的に行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41edc0",
+  "box": "tactics",
+  "jp": "HPが少ない時には攻撃を抑えた行動を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41edf4",
+  "box": "tactics",
+  "jp": "ターゲット中の敵から距離を空ける事を優先して行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ee28",
+  "box": "tactics",
+  "jp": "小回復の術や技を使用して回復を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ee50",
+  "box": "tactics",
+  "jp": "戦闘不能状態の仲間を術や技で蘇生する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ee78",
+  "box": "tactics",
+  "jp": "中回復の術や技を使用して回復を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eea0",
+  "box": "tactics",
+  "jp": "大回復の術や技を使用して回復を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eec8",
+  "box": "tactics",
+  "jp": "状態異常の仲間を術で治療する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41eee8",
+  "box": "tactics",
+  "jp": "自己回復の術や技を所有していれば\nそれを用いて自己を回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ef28",
+  "box": "tactics",
+  "jp": "アップルグミを使って仲間のHPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ef54",
+  "box": "tactics",
+  "jp": "オレンジグミを使って、仲間のTPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41ef80",
+  "box": "tactics",
+  "jp": "レモングミを使って、仲間のHPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41efac",
+  "box": "tactics",
+  "jp": "ライフボトルを使って戦闘不能状態の仲間を蘇生する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41efe0",
+  "box": "tactics",
+  "jp": "未分析の敵をスペクタクルズやインスペクトアイ、\nインスペクトマジックを用いて分析する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f038",
+  "box": "tactics",
+  "jp": "すべての回復アイテムを用いて\n『回復』『治療』『蘇生』の行動を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f07c",
+  "box": "tactics",
+  "jp": "パイングミを使って、仲間のTPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f0a8",
+  "box": "tactics",
+  "jp": "ミックスグミを使って、仲間のTPとHPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f0d8",
+  "box": "tactics",
+  "jp": "ミラクルグミを使って、仲間のTPとHPを回復する。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f108",
+  "box": "tactics",
+  "jp": "石化状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f130",
+  "box": "tactics",
+  "jp": "毒状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f154",
+  "box": "tactics",
+  "jp": "マヒ状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f17c",
+  "box": "tactics",
+  "jp": "封印状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f1a4",
+  "box": "tactics",
+  "jp": "衰弱状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f1cc",
+  "box": "tactics",
+  "jp": "防御力ダウン状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f1fc",
+  "box": "tactics",
+  "jp": "術防御ダウン状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f22c",
+  "box": "tactics",
+  "jp": "攻撃力ダウン状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f25c",
+  "box": "tactics",
+  "jp": "術攻撃力ダウン状態の治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f28c",
+  "box": "tactics",
+  "jp": "すべての状態異常や状態変化を治療可能なアイテムを使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f2c4",
+  "box": "tactics",
+  "jp": "仲間全員のHPを回復可能な薬を使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f2e8",
+  "box": "tactics",
+  "jp": "仲間全員のTPを回復可能な薬を使う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f30c",
+  "box": "tactics",
+  "jp": "盗む事のできる技を所有している場合に\n１戦闘中に盗んでいない敵からアイテムを盗む。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f360",
+  "box": "tactics",
+  "jp": "攻撃を止め、防御や回避などの待機行動を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f390",
+  "box": "tactics",
+  "jp": "サーチガルドを使って、お金を奪う、拾う行動を行う。",
+  "en": ""
+ },
+ {
+  "id": "boot.41f3c4",
+  "box": "tactics",
+  "jp": "依頼達成の報告は\n%sさんにお願いします",
+  "en": ""
+ },
+ {
+  "id": "boot.41f3ec",
+  "box": "tactics",
+  "jp": "これで依頼完了ですね。\nお疲れさまでした",
+  "en": ""
+ },
+ {
+  "id": "boot.41f414",
+  "box": "tactics",
+  "jp": "その%sを\n渡してくれるんですね？",
+  "en": ""
+ }
+]

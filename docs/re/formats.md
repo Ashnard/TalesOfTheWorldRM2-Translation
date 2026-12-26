@@ -43,16 +43,22 @@ The executable has printf-style strings; their conversions must be kept.
   u32 title offset at +0x18, u32 body offset at +0x1C.
 - `oldata.bin/epNN.bin`: story recap per chapter, plain text (seen in ep00, ep01).
 - `qdata.bin`: `VFS\0`, u32 0x10, u32 text pool start (0x14428), u32 file size, records, pool (0x71A0 bytes).
-  Records hold pool-relative u32 offsets at 2-byte-aligned positions; all 2,008 strings are accounted for.
+  474 quest records of 76 bytes from 0x14, with pool offsets at +0x00 title, +0x04 category, +0x0E client, +0x12 client
+  image name, +0x20 place (0xFFFFFFFF = none). These five fields reach all 2,008 strings.
 
 ## Executable
 - `EBOOT.BIN` decrypts (pyeboot) to exactly `BOOT.BIN` (verified: 0 bytes differ). Re-signed builds boot in PPSSPP.
 - Relocatable ELF: file offset 0xC0 = vaddr 0; second segment is vaddr 0x46DE00 at file 0x46DEC0.
   Relocations at file 0x4AA070, size 0x1A01B8, 8 bytes each.
-- Text lies in about 0x3F0000-0x440000: about 11,000 strings. 18,496 `R_MIPS_32` relocations point into that range at
-  13,079 addresses, so tables can be repointed. `lui`/`addiu` references are not counted yet.
+- Text pool 0x3F03B8-0x436A50 (verified: walked end to end): 13,902 strings, padded to 4 bytes, no gaps; 10,615 hold
+  Japanese and every one is referenced: 9,845 by pointers in tables, 776 by code (`tools/elf.py`), 6 by both.
+- A code reference is a `lui` and the nearest low half on the same register. Pairing by table order alone gives false hits.
+- 20 strings are copied inline by code (digits `０`-`９`, weight classes, `プレイヤー`...): entries with `bytes`.
+- New space for longer strings goes after the module's zeroed memory (the last segment grows).
+- Speaker names: table at 0x49236C, { u32 name, u32 } by character id, 72 rows (0 = none, 17 Chat, 49 Kanonno).
 - 0x332874: an EZBIND with the menu graphics, see graphics.md.
-- `puzzle.prx` has a few menu strings. `battle_prx/*.prx` hits looked like code read as text; not checked one by one.
+- `puzzle.prx` and six battle modules (barbatos, daos, dem000, ged000, ptf000, rutee) have text; hits in the other
+  modules are float constants read as text (looked through one by one).
 - `dungeon/*.arc` `.bin` members hold the exits: 0x38-byte records from 0x10, u32 label offset (from the file start) at
   +0x00, destination (room << 16 | entrance) at +0x18, room it stands in at +0x35. Strings are packed at the end of the
   file, next to archive names such as `DGadgetArchive/...` that must stay. Verified on the ship; other dungeons only

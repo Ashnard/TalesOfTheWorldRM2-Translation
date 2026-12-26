@@ -1,0 +1,36 @@
+[
+ {
+  "id": "npc_mapGokumondou_4.000",
+  "box": "other",
+  "jp": "２層目：黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "npc_mapGokumondou_4.002",
+  "speaker": "#97",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapGokumondou_4.003",
+  "speaker": "#114",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapGokumondou_4.004",
+  "speaker": "ゼロス",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapGokumondou_4.005",
+  "speaker": "ジェイド",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

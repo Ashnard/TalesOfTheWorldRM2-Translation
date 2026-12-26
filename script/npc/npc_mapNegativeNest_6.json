@@ -1,0 +1,22 @@
+[
+ {
+  "id": "npc_mapNegativeNest_6.000",
+  "box": "other",
+  "jp": "３層目：虚飾の間",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNegativeNest_6.001",
+  "speaker": "ゲーデ",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNegativeNest_6.002",
+  "speaker": "ショー・コーロン",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

@@ -1,0 +1,10676 @@
+[
+ {
+  "id": "quest.0000",
+  "box": "quest_title",
+  "jp": "グランマニエの要人の救助",
+  "en": ""
+ },
+ {
+  "id": "quest.001c",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0028",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.0034",
+  "box": "quest_place",
+  "jp": "２層目のどこか",
+  "en": ""
+ },
+ {
+  "id": "quest.0044",
+  "box": "quest_title",
+  "jp": "ラルヴァの公開デモを検視せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.0064",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0070",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.007c",
+  "box": "quest_place",
+  "jp": "２層目の吹き通し",
+  "en": ""
+ },
+ {
+  "id": "quest.0090",
+  "box": "quest_title",
+  "jp": "ラルヴァの生成方法を探れ",
+  "en": ""
+ },
+ {
+  "id": "quest.00ac",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.00b8",
+  "box": "quest_client",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "quest.00c4",
+  "box": "quest_place",
+  "jp": "西側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.00cc",
+  "box": "quest_title",
+  "jp": "ラルヴァ生成実験の現場助手",
+  "en": ""
+ },
+ {
+  "id": "quest.00e8",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.00f4",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.0100",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.0114",
+  "box": "quest_title",
+  "jp": "ハロルドを探し出せ",
+  "en": ""
+ },
+ {
+  "id": "quest.0128",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0134",
+  "box": "quest_client",
+  "jp": "ショー・コーロン",
+  "en": ""
+ },
+ {
+  "id": "quest.0148",
+  "box": "quest_place",
+  "jp": "２層目のどこか",
+  "en": ""
+ },
+ {
+  "id": "quest.0158",
+  "box": "quest_title",
+  "jp": "世界樹の根を守れ",
+  "en": ""
+ },
+ {
+  "id": "quest.016c",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0178",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.0184",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.0198",
+  "box": "quest_title",
+  "jp": "ガレット村の精霊を求めて",
+  "en": ""
+ },
+ {
+  "id": "quest.01b4",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.01c0",
+  "box": "quest_client",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "quest.01c8",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.01d8",
+  "box": "quest_title",
+  "jp": "失踪した民間人を捜索せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.01f4",
+  "box": "quest_category",
+  "jp": "捜索願い",
+  "en": ""
+ },
+ {
+  "id": "quest.0200",
+  "box": "quest_client",
+  "jp": "ビクターの両親",
+  "en": ""
+ },
+ {
+  "id": "quest.0218",
+  "box": "quest_place",
+  "jp": "１層目のどこか",
+  "en": ""
+ },
+ {
+  "id": "quest.0228",
+  "box": "quest_title",
+  "jp": "ニアタ・モナドに潜入せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.0244",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0250",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.025c",
+  "box": "quest_place",
+  "jp": "どこか",
+  "en": ""
+ },
+ {
+  "id": "quest.0264",
+  "box": "quest_title",
+  "jp": "海底遺跡の月光",
+  "en": ""
+ },
+ {
+  "id": "quest.0274",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0280",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.028c",
+  "box": "quest_place",
+  "jp": "月光ルートの最奥",
+  "en": ""
+ },
+ {
+  "id": "quest.02a0",
+  "box": "quest_title",
+  "jp": "ルチルブライトの設置",
+  "en": ""
+ },
+ {
+  "id": "quest.02b8",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.02c4",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.02d0",
+  "box": "quest_place",
+  "jp": "２層目の世界樹の間",
+  "en": ""
+ },
+ {
+  "id": "quest.02e4",
+  "box": "quest_title",
+  "jp": "トライライト・モスを採取せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.0304",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0310",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.031c",
+  "box": "quest_place",
+  "jp": "３層目のトライライト・モス群生地",
+  "en": ""
+ },
+ {
+  "id": "quest.0340",
+  "box": "quest_title",
+  "jp": "エコー・フラワーの種を採取せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.0360",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.036c",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.0378",
+  "box": "quest_place",
+  "jp": "１層目の最奥通路",
+  "en": ""
+ },
+ {
+  "id": "quest.038c",
+  "box": "quest_title",
+  "jp": "シード・ベッドの設置",
+  "en": ""
+ },
+ {
+  "id": "quest.03a4",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.03b0",
+  "box": "quest_client",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "quest.03bc",
+  "box": "quest_place",
+  "jp": "３層目の笛岩",
+  "en": ""
+ },
+ {
+  "id": "quest.03cc",
+  "box": "quest_title",
+  "jp": "ジャニスに協力を要請せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.03e8",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.03f4",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.0400",
+  "box": "quest_place",
+  "jp": "３層目のジャニス・ラボ",
+  "en": ""
+ },
+ {
+  "id": "quest.0418",
+  "box": "quest_title",
+  "jp": "火山エネルギーの採取",
+  "en": ""
+ },
+ {
+  "id": "quest.0430",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.043c",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.0448",
+  "box": "quest_place",
+  "jp": "５層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.0458",
+  "box": "quest_title",
+  "jp": "ニアタ・モナドの修復",
+  "en": ""
+ },
+ {
+  "id": "quest.0470",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.047c",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.0488",
+  "box": "quest_place",
+  "jp": "修復箇所",
+  "en": ""
+ },
+ {
+  "id": "quest.0494",
+  "box": "quest_title",
+  "jp": "クロエの捜索",
+  "en": ""
+ },
+ {
+  "id": "quest.04a4",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.04b0",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.04bc",
+  "box": "quest_place",
+  "jp": "４層目の最奥の間",
+  "en": ""
+ },
+ {
+  "id": "quest.04d0",
+  "box": "quest_title",
+  "jp": "モスコビー砂漠へのＡ・アンテナ設置",
+  "en": ""
+ },
+ {
+  "id": "quest.04f4",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0500",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.050c",
+  "box": "quest_place",
+  "jp": "２層目の太陽の門",
+  "en": ""
+ },
+ {
+  "id": "quest.0520",
+  "box": "quest_title",
+  "jp": "ファラの捜索",
+  "en": ""
+ },
+ {
+  "id": "quest.0530",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.053c",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.0548",
+  "box": "quest_place",
+  "jp": "５層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.0558",
+  "box": "quest_title",
+  "jp": "獄門洞へのＡ・アンテナの設置",
+  "en": ""
+ },
+ {
+  "id": "quest.0578",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0584",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.0590",
+  "box": "quest_place",
+  "jp": "２層目の黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.05a4",
+  "box": "quest_title",
+  "jp": "アニスの捜索",
+  "en": ""
+ },
+ {
+  "id": "quest.05b4",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.05c0",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.05cc",
+  "box": "quest_place",
+  "jp": "６層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.05dc",
+  "box": "quest_title",
+  "jp": "ガレット森林区へのＡ・アンテナ設置",
+  "en": ""
+ },
+ {
+  "id": "quest.0600",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.060c",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.0618",
+  "box": "quest_place",
+  "jp": "２層目の穢れ流しの場",
+  "en": ""
+ },
+ {
+  "id": "quest.0630",
+  "box": "quest_title",
+  "jp": "ネガティブ・ネストを討て",
+  "en": ""
+ },
+ {
+  "id": "quest.064c",
+  "box": "quest_category",
+  "jp": "重要任務！",
+  "en": ""
+ },
+ {
+  "id": "quest.0658",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.0664",
+  "box": "quest_place",
+  "jp": "虚飾の間",
+  "en": ""
+ },
+ {
+  "id": "quest.0670",
+  "box": "quest_title",
+  "jp": "いなくなった船員？",
+  "en": ""
+ },
+ {
+  "id": "quest.0684",
+  "box": "quest_category",
+  "jp": "Ｇビクトリー",
+  "en": ""
+ },
+ {
+  "id": "quest.0694",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.06a0",
+  "box": "quest_place",
+  "jp": "２層目の東側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.06b0",
+  "box": "quest_title",
+  "jp": "怪しい動きをするのは誰？",
+  "en": ""
+ },
+ {
+  "id": "quest.06cc",
+  "box": "quest_category",
+  "jp": "Ｇビクトリー",
+  "en": ""
+ },
+ {
+  "id": "quest.06dc",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.06e8",
+  "box": "quest_place",
+  "jp": "５層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.06f8",
+  "box": "quest_title",
+  "jp": "女性陣の目論見",
+  "en": ""
+ },
+ {
+  "id": "quest.0708",
+  "box": "quest_category",
+  "jp": "Ｇビクトリー",
+  "en": ""
+ },
+ {
+  "id": "quest.0718",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.0724",
+  "box": "quest_place",
+  "jp": "太陽の門",
+  "en": ""
+ },
+ {
+  "id": "quest.0730",
+  "box": "quest_title",
+  "jp": "お暇ならどうぞ…",
+  "en": ""
+ },
+ {
+  "id": "quest.0744",
+  "box": "quest_category",
+  "jp": "Ｇビクトリー",
+  "en": ""
+ },
+ {
+  "id": "quest.0754",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.0760",
+  "box": "quest_place",
+  "jp": "黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.076c",
+  "box": "quest_title",
+  "jp": "ゲコゲコ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.077c",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.078c",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.07a4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.07ac",
+  "box": "quest_title",
+  "jp": "クラブス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.07bc",
+  "box": "quest_category",
+  "jp": "畑の敵退治",
+  "en": ""
+ },
+ {
+  "id": "quest.07c8",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.07e0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.07e8",
+  "box": "quest_title",
+  "jp": "ドレッドクラブ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.07fc",
+  "box": "quest_category",
+  "jp": "内緒で討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0808",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0820",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0828",
+  "box": "quest_title",
+  "jp": "シャーキン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0838",
+  "box": "quest_category",
+  "jp": "モンスター占い",
+  "en": ""
+ },
+ {
+  "id": "quest.0848",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.085c",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0864",
+  "box": "quest_title",
+  "jp": "テンプルガード退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0878",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.0888",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.08a0",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.08a8",
+  "box": "quest_title",
+  "jp": "ナイトオウル大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.08bc",
+  "box": "quest_category",
+  "jp": "魔物群討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.08c8",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.08dc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.08e4",
+  "box": "quest_title",
+  "jp": "チュンチュン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.08f8",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.0908",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.0920",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0930",
+  "box": "quest_title",
+  "jp": "コパン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.093c",
+  "box": "quest_category",
+  "jp": "街に活気を！",
+  "en": ""
+ },
+ {
+  "id": "quest.094c",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0964",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.096c",
+  "box": "quest_title",
+  "jp": "コパン大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.097c",
+  "box": "quest_category",
+  "jp": "街に活気を！",
+  "en": ""
+ },
+ {
+  "id": "quest.098c",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.09a4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.09ac",
+  "box": "quest_title",
+  "jp": "マンドロテン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.09c0",
+  "box": "quest_category",
+  "jp": "モンスター占い",
+  "en": ""
+ },
+ {
+  "id": "quest.09d0",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.09e4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.09f4",
+  "box": "quest_title",
+  "jp": "デスビー大繁殖",
+  "en": ""
+ },
+ {
+  "id": "quest.0a04",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.0a14",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.0a2c",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0a34",
+  "box": "quest_title",
+  "jp": "デスビー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0a44",
+  "box": "quest_category",
+  "jp": "街に活気を！",
+  "en": ""
+ },
+ {
+  "id": "quest.0a54",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0a6c",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0a74",
+  "box": "quest_title",
+  "jp": "バット大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.0a84",
+  "box": "quest_category",
+  "jp": "内緒で討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0a90",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0aa8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0ab0",
+  "box": "quest_title",
+  "jp": "ストーンゴレム退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0ac4",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.0ad4",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.0aec",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0af4",
+  "box": "quest_title",
+  "jp": "ワイバーン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0b04",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.0b14",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.0b2c",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0b34",
+  "box": "quest_title",
+  "jp": "レドゲコ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0b44",
+  "box": "quest_category",
+  "jp": "畑の敵退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0b50",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.0b68",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0b78",
+  "box": "quest_title",
+  "jp": "レッドローパー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0b8c",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.0b9c",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.0bb4",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0bc4",
+  "box": "quest_title",
+  "jp": "サラマンダー大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.0bd8",
+  "box": "quest_category",
+  "jp": "魔物群討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0be4",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.0bf8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0c00",
+  "box": "quest_title",
+  "jp": "アイスリザード退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0c14",
+  "box": "quest_category",
+  "jp": "畑の敵退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0c20",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.0c38",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0c40",
+  "box": "quest_title",
+  "jp": "アイスバット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0c54",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.0c64",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.0c7c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0c84",
+  "box": "quest_title",
+  "jp": "アイススピリッツ大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.0c9c",
+  "box": "quest_category",
+  "jp": "魔物群討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0ca8",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.0cbc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0cc4",
+  "box": "quest_title",
+  "jp": "ゾンビ大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.0cd4",
+  "box": "quest_category",
+  "jp": "街に活気を！",
+  "en": ""
+ },
+ {
+  "id": "quest.0ce4",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0cfc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0d04",
+  "box": "quest_title",
+  "jp": "ストーンシーサー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0d1c",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.0d2c",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.0d44",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0d4c",
+  "box": "quest_title",
+  "jp": "スケルトンウォリア退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0d64",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.0d74",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.0d8c",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0d94",
+  "box": "quest_title",
+  "jp": "ポルターガイスト退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0dac",
+  "box": "quest_category",
+  "jp": "モンスター占い",
+  "en": ""
+ },
+ {
+  "id": "quest.0dbc",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.0dd0",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0de0",
+  "box": "quest_title",
+  "jp": "ラップオン大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.0df4",
+  "box": "quest_category",
+  "jp": "魔物群討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0e00",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.0e14",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0e1c",
+  "box": "quest_title",
+  "jp": "ミラゴイル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0e2c",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.0e3c",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.0e54",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0e5c",
+  "box": "quest_title",
+  "jp": "オタブル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0e6c",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.0e7c",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.0e94",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0ea8",
+  "box": "quest_title",
+  "jp": "ウォーターバット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0ec0",
+  "box": "quest_category",
+  "jp": "内緒で討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0ecc",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0ee4",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0ef8",
+  "box": "quest_title",
+  "jp": "ネコント大繁殖",
+  "en": ""
+ },
+ {
+  "id": "quest.0f08",
+  "box": "quest_category",
+  "jp": "街に活気を！",
+  "en": ""
+ },
+ {
+  "id": "quest.0f18",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0f30",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0f38",
+  "box": "quest_title",
+  "jp": "カクトゥス大繁殖",
+  "en": ""
+ },
+ {
+  "id": "quest.0f4c",
+  "box": "quest_category",
+  "jp": "モンスター占い",
+  "en": ""
+ },
+ {
+  "id": "quest.0f5c",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.0f70",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.0f78",
+  "box": "quest_title",
+  "jp": "サイノッサス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0f8c",
+  "box": "quest_category",
+  "jp": "内緒で討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.0f98",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.0fb0",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0fb8",
+  "box": "quest_title",
+  "jp": "サンドファング退治",
+  "en": ""
+ },
+ {
+  "id": "quest.0fcc",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.0fdc",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.0ff4",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.0ffc",
+  "box": "quest_title",
+  "jp": "マンドラゴラ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.1010",
+  "box": "quest_category",
+  "jp": "モンスター占い",
+  "en": ""
+ },
+ {
+  "id": "quest.1020",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.1034",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.103c",
+  "box": "quest_title",
+  "jp": "ハチェットビーク退治",
+  "en": ""
+ },
+ {
+  "id": "quest.1054",
+  "box": "quest_category",
+  "jp": "畑の敵退治",
+  "en": ""
+ },
+ {
+  "id": "quest.1060",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.1078",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1080",
+  "box": "quest_title",
+  "jp": "マンドラゴラ大繁殖",
+  "en": ""
+ },
+ {
+  "id": "quest.1094",
+  "box": "quest_category",
+  "jp": "魔物群討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.10a0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.10b4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.10bc",
+  "box": "quest_title",
+  "jp": "ウリボア退治",
+  "en": ""
+ },
+ {
+  "id": "quest.10cc",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.10dc",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.10f4",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1108",
+  "box": "quest_title",
+  "jp": "ブーボア退治",
+  "en": ""
+ },
+ {
+  "id": "quest.1118",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.1128",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.1140",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1154",
+  "box": "quest_title",
+  "jp": "ウィンドスピリッツ大発生",
+  "en": ""
+ },
+ {
+  "id": "quest.1170",
+  "box": "quest_category",
+  "jp": "内緒で討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.117c",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.1194",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.119c",
+  "box": "quest_title",
+  "jp": "ネガティブプラントの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.11bc",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.11c8",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.11dc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.11e4",
+  "box": "quest_title",
+  "jp": "デスシーカーの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.11fc",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.120c",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1220",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1228",
+  "box": "quest_title",
+  "jp": "タイラントタスの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1244",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1250",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1264",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.126c",
+  "box": "quest_title",
+  "jp": "ラフレシアンの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1284",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.1294",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.12a8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.12b0",
+  "box": "quest_title",
+  "jp": "ヘテロドクサの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.12c8",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.12d4",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.12e8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.12f0",
+  "box": "quest_title",
+  "jp": "デスビーナイツの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.130c",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.131c",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1330",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1338",
+  "box": "quest_title",
+  "jp": "ドレイクの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.134c",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1358",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.136c",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1374",
+  "box": "quest_title",
+  "jp": "コリュンティスの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1390",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.13a0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.13b4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.13bc",
+  "box": "quest_title",
+  "jp": "ファイアスピリッツの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.13dc",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.13e8",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.13fc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1404",
+  "box": "quest_title",
+  "jp": "ラーヴァゴレムの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1420",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.1430",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1444",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.144c",
+  "box": "quest_title",
+  "jp": "グラスルーダの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1464",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1470",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1484",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.148c",
+  "box": "quest_title",
+  "jp": "イエティの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.14a0",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.14b0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.14c4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.14cc",
+  "box": "quest_title",
+  "jp": "ブラッサムの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.14e4",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.14f0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1504",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.150c",
+  "box": "quest_title",
+  "jp": "ジャバウォックの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1528",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.1538",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.154c",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1554",
+  "box": "quest_title",
+  "jp": "グレルホルンの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.156c",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1578",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.158c",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1594",
+  "box": "quest_title",
+  "jp": "テンプルバトラーの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.15b0",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.15c0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.15d4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.15dc",
+  "box": "quest_title",
+  "jp": "ネガティブシザーの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.15f8",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1604",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1618",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1620",
+  "box": "quest_title",
+  "jp": "リヴァイアサンの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.163c",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.164c",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1660",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1668",
+  "box": "quest_title",
+  "jp": "サンドワームの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1680",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.168c",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.16a0",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.16a8",
+  "box": "quest_title",
+  "jp": "ガルムウルフの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.16c0",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.16d0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.16e4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.16ec",
+  "box": "quest_title",
+  "jp": "ウドゴレムの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1704",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1710",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1724",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.172c",
+  "box": "quest_title",
+  "jp": "ウッドルーダの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1744",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.1754",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.1768",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.1770",
+  "box": "quest_title",
+  "jp": "キアノランティスの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.178c",
+  "box": "quest_category",
+  "jp": "厄災の象徴",
+  "en": ""
+ },
+ {
+  "id": "quest.1798",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.17ac",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.17b4",
+  "box": "quest_title",
+  "jp": "アマードボアの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.17cc",
+  "box": "quest_category",
+  "jp": "新顔リーダー",
+  "en": ""
+ },
+ {
+  "id": "quest.17dc",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.17f0",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.17f8",
+  "box": "quest_title",
+  "jp": "ウオントの切り身の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1814",
+  "box": "quest_category",
+  "jp": "看板料理なの",
+  "en": ""
+ },
+ {
+  "id": "quest.1824",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.183c",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1844",
+  "box": "quest_title",
+  "jp": "石像の肉球の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.185c",
+  "box": "quest_category",
+  "jp": "旦那の魔除け",
+  "en": ""
+ },
+ {
+  "id": "quest.186c",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.1884",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.188c",
+  "box": "quest_title",
+  "jp": "オタオタゼリーの入手",
+  "en": ""
+ },
+ {
+  "id": "quest.18a4",
+  "box": "quest_category",
+  "jp": "切らした材料",
+  "en": ""
+ },
+ {
+  "id": "quest.18b4",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.18cc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.18dc",
+  "box": "quest_title",
+  "jp": "デリシャスポークの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.18f8",
+  "box": "quest_category",
+  "jp": "在庫切れの品",
+  "en": ""
+ },
+ {
+  "id": "quest.1908",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.1920",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1934",
+  "box": "quest_title",
+  "jp": "トレントの種子",
+  "en": ""
+ },
+ {
+  "id": "quest.1944",
+  "box": "quest_category",
+  "jp": "ブームで品切",
+  "en": ""
+ },
+ {
+  "id": "quest.1954",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.196c",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1974",
+  "box": "quest_title",
+  "jp": "ハードチーズの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.198c",
+  "box": "quest_category",
+  "jp": "営業上手",
+  "en": ""
+ },
+ {
+  "id": "quest.1998",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.19b0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.19b8",
+  "box": "quest_title",
+  "jp": "激辛チキンの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.19d0",
+  "box": "quest_category",
+  "jp": "看板料理なの",
+  "en": ""
+ },
+ {
+  "id": "quest.19e0",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.19f8",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1a08",
+  "box": "quest_title",
+  "jp": "フレイムバットの血収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1a20",
+  "box": "quest_category",
+  "jp": "研究熱心",
+  "en": ""
+ },
+ {
+  "id": "quest.1a2c",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.1a44",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1a54",
+  "box": "quest_title",
+  "jp": "触手の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1a64",
+  "box": "quest_category",
+  "jp": "収集家の意地",
+  "en": ""
+ },
+ {
+  "id": "quest.1a74",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.1a90",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1a98",
+  "box": "quest_title",
+  "jp": "マンドラゴラの球根の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1ab8",
+  "box": "quest_category",
+  "jp": "ブームで品切",
+  "en": ""
+ },
+ {
+  "id": "quest.1ac8",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.1ae0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1ae8",
+  "box": "quest_title",
+  "jp": "ミラゴイルの欠片収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1b00",
+  "box": "quest_category",
+  "jp": "目立つ一品♪",
+  "en": ""
+ },
+ {
+  "id": "quest.1b10",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.1b24",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1b2c",
+  "box": "quest_title",
+  "jp": "薄味チキンの入手",
+  "en": ""
+ },
+ {
+  "id": "quest.1b40",
+  "box": "quest_category",
+  "jp": "切らした材料",
+  "en": ""
+ },
+ {
+  "id": "quest.1b50",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.1b68",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1b78",
+  "box": "quest_title",
+  "jp": "研磨剤の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1b8c",
+  "box": "quest_category",
+  "jp": "研磨剤を頼む！",
+  "en": ""
+ },
+ {
+  "id": "quest.1b9c",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.1bb4",
+  "box": "quest_title",
+  "jp": "プチプリの葉",
+  "en": ""
+ },
+ {
+  "id": "quest.1bc4",
+  "box": "quest_category",
+  "jp": "営業上手",
+  "en": ""
+ },
+ {
+  "id": "quest.1bd0",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.1be8",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1bf8",
+  "box": "quest_title",
+  "jp": "炎の触手収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1c08",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1c18",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1c30",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1c40",
+  "box": "quest_title",
+  "jp": "エレノッサスの牙収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1c58",
+  "box": "quest_category",
+  "jp": "見栄ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.1c64",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.1c7c",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1c8c",
+  "box": "quest_title",
+  "jp": "甲羅収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1c98",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1ca8",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1cc0",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1cd0",
+  "box": "quest_title",
+  "jp": "ウルフの牙収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1ce0",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1cf0",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1d08",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1d10",
+  "box": "quest_title",
+  "jp": "斧のクチバシの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.1d24",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1d34",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1d4c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1d5c",
+  "box": "quest_title",
+  "jp": "クラブスのハサミの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1d78",
+  "box": "quest_category",
+  "jp": "目立つ一品♪",
+  "en": ""
+ },
+ {
+  "id": "quest.1d88",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.1d9c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1da4",
+  "box": "quest_title",
+  "jp": "ゲコゲコの舌収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1db8",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1dc8",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1de0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1de8",
+  "box": "quest_title",
+  "jp": "サボテンの棘収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1dfc",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1e0c",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1e24",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1e2c",
+  "box": "quest_title",
+  "jp": "スノウトレントの種子の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1e4c",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1e5c",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1e74",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1e7c",
+  "box": "quest_title",
+  "jp": "石像の欠片納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1e90",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1ea0",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1eb8",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1ec8",
+  "box": "quest_title",
+  "jp": "棘の触手収集",
+  "en": ""
+ },
+ {
+  "id": "quest.1ed8",
+  "box": "quest_category",
+  "jp": "収集家の意地",
+  "en": ""
+ },
+ {
+  "id": "quest.1ee8",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.1f04",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1f0c",
+  "box": "quest_title",
+  "jp": "コウモリの血",
+  "en": ""
+ },
+ {
+  "id": "quest.1f1c",
+  "box": "quest_category",
+  "jp": "研究熱心",
+  "en": ""
+ },
+ {
+  "id": "quest.1f28",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.1f40",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1f50",
+  "box": "quest_title",
+  "jp": "キラービーの針の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1f6c",
+  "box": "quest_category",
+  "jp": "ブラボーな品",
+  "en": ""
+ },
+ {
+  "id": "quest.1f7c",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.1f94",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1fa4",
+  "box": "quest_title",
+  "jp": "ガルーダの翼の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.1fbc",
+  "box": "quest_category",
+  "jp": "見栄ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.1fc8",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.1fe0",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.1ff0",
+  "box": "quest_title",
+  "jp": "ネガティブプラントの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.200c",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.201c",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.2034",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.203c",
+  "box": "quest_title",
+  "jp": "デスシーカーの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2050",
+  "box": "quest_category",
+  "jp": "目撃報告確認",
+  "en": ""
+ },
+ {
+  "id": "quest.2060",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2074",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.207c",
+  "box": "quest_title",
+  "jp": "タイラントタスの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2094",
+  "box": "quest_category",
+  "jp": "無理な宿題",
+  "en": ""
+ },
+ {
+  "id": "quest.20a0",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.20b4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.20bc",
+  "box": "quest_title",
+  "jp": "ラフレシアンの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.20d0",
+  "box": "quest_category",
+  "jp": "無茶な宿題",
+  "en": ""
+ },
+ {
+  "id": "quest.20dc",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.20f4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.20fc",
+  "box": "quest_title",
+  "jp": "ヘテロドクサの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2110",
+  "box": "quest_category",
+  "jp": "旅人達の敵？",
+  "en": ""
+ },
+ {
+  "id": "quest.2120",
+  "box": "quest_client",
+  "jp": "相談者ジョージ",
+  "en": ""
+ },
+ {
+  "id": "quest.2138",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2140",
+  "box": "quest_title",
+  "jp": "デスビーナイツの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2158",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2168",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.2180",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2188",
+  "box": "quest_title",
+  "jp": "ドレイクの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2198",
+  "box": "quest_category",
+  "jp": "魚が獲れねぇ",
+  "en": ""
+ },
+ {
+  "id": "quest.21a8",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.21c0",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.21c8",
+  "box": "quest_title",
+  "jp": "コリュンティスの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.21e0",
+  "box": "quest_category",
+  "jp": "目撃報告確認",
+  "en": ""
+ },
+ {
+  "id": "quest.21f0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2204",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.220c",
+  "box": "quest_title",
+  "jp": "ファイアスピリッツの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2228",
+  "box": "quest_category",
+  "jp": "魚が獲れねぇ",
+  "en": ""
+ },
+ {
+  "id": "quest.2238",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.2250",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2258",
+  "box": "quest_title",
+  "jp": "ラーヴァゴレムの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2270",
+  "box": "quest_category",
+  "jp": "目撃報告確認",
+  "en": ""
+ },
+ {
+  "id": "quest.2280",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2294",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.229c",
+  "box": "quest_title",
+  "jp": "グラスルーダの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.22b0",
+  "box": "quest_category",
+  "jp": "農場の敵調査",
+  "en": ""
+ },
+ {
+  "id": "quest.22c0",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.22d8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.22e0",
+  "box": "quest_title",
+  "jp": "イエティの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.22f0",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2300",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.2318",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2320",
+  "box": "quest_title",
+  "jp": "ブラッサムの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2334",
+  "box": "quest_category",
+  "jp": "農場の敵調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2344",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.235c",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2364",
+  "box": "quest_title",
+  "jp": "ジャバウォックの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.237c",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.238c",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.23a4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.23ac",
+  "box": "quest_title",
+  "jp": "グレルホルンの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.23c0",
+  "box": "quest_category",
+  "jp": "ニアタの魔物",
+  "en": ""
+ },
+ {
+  "id": "quest.23d0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.23e4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.23ec",
+  "box": "quest_title",
+  "jp": "テンプルバトラーの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2404",
+  "box": "quest_category",
+  "jp": "ニアタの魔物",
+  "en": ""
+ },
+ {
+  "id": "quest.2414",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2428",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2430",
+  "box": "quest_title",
+  "jp": "ネガティブシザーの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2448",
+  "box": "quest_category",
+  "jp": "魚が獲れねぇ",
+  "en": ""
+ },
+ {
+  "id": "quest.2458",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.2470",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2478",
+  "box": "quest_title",
+  "jp": "リヴァイアサンの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2490",
+  "box": "quest_category",
+  "jp": "目撃報告確認",
+  "en": ""
+ },
+ {
+  "id": "quest.24a0",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.24b4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.24bc",
+  "box": "quest_title",
+  "jp": "サンドワームの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.24d0",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.24e0",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.24f8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2500",
+  "box": "quest_title",
+  "jp": "ガルムウルフの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2514",
+  "box": "quest_category",
+  "jp": "目撃報告確認",
+  "en": ""
+ },
+ {
+  "id": "quest.2524",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2538",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2540",
+  "box": "quest_title",
+  "jp": "ウドゴレムの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2554",
+  "box": "quest_category",
+  "jp": "無理な宿題",
+  "en": ""
+ },
+ {
+  "id": "quest.2560",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.2574",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.257c",
+  "box": "quest_title",
+  "jp": "ウッドルーダの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2590",
+  "box": "quest_category",
+  "jp": "無茶な宿題",
+  "en": ""
+ },
+ {
+  "id": "quest.259c",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.25b4",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.25bc",
+  "box": "quest_title",
+  "jp": "キアノランティスの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.25d4",
+  "box": "quest_category",
+  "jp": "農場の敵調査",
+  "en": ""
+ },
+ {
+  "id": "quest.25e4",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.25fc",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2604",
+  "box": "quest_title",
+  "jp": "アマードボアの調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2618",
+  "box": "quest_category",
+  "jp": "演習の前調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2628",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.2640",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.2648",
+  "box": "quest_title",
+  "jp": "アイスウルフ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.265c",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.266c",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.2674",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.267c",
+  "box": "quest_title",
+  "jp": "ドレッドクラブ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.2690",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.26a0",
+  "box": "quest_client",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "quest.26a8",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.26b0",
+  "box": "quest_title",
+  "jp": "アイスリザード退治",
+  "en": ""
+ },
+ {
+  "id": "quest.26c4",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.26d4",
+  "box": "quest_client",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "quest.26e0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.26e8",
+  "box": "quest_title",
+  "jp": "チューパン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.26f8",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.2708",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.2710",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2718",
+  "box": "quest_title",
+  "jp": "ナイトレイド退治",
+  "en": ""
+ },
+ {
+  "id": "quest.272c",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.273c",
+  "box": "quest_client",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "quest.2748",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2750",
+  "box": "quest_title",
+  "jp": "ポルターガイスト退治",
+  "en": ""
+ },
+ {
+  "id": "quest.2768",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.2778",
+  "box": "quest_client",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "quest.2784",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2794",
+  "box": "quest_title",
+  "jp": "バルムンクラブ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.27a8",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.27b8",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.27c0",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.27d4",
+  "box": "quest_title",
+  "jp": "バット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.27e0",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.27f0",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.27fc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.280c",
+  "box": "quest_title",
+  "jp": "ウオント討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.281c",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.282c",
+  "box": "quest_client",
+  "jp": "チェスター",
+  "en": ""
+ },
+ {
+  "id": "quest.2838",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2840",
+  "box": "quest_title",
+  "jp": "コパン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.284c",
+  "box": "quest_category",
+  "jp": "船長も修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.285c",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.2868",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2870",
+  "box": "quest_title",
+  "jp": "スケルトン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.2880",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.2890",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.289c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.28a4",
+  "box": "quest_title",
+  "jp": "ウルフ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.28b0",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.28c0",
+  "box": "quest_client",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "quest.28c8",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.28d0",
+  "box": "quest_title",
+  "jp": "ウォーターバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.28e8",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.28f8",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.2900",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2914",
+  "box": "quest_title",
+  "jp": "アックスビーク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.2928",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.2938",
+  "box": "quest_client",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "quest.2940",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2950",
+  "box": "quest_title",
+  "jp": "ロックル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.2960",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.2970",
+  "box": "quest_client",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "quest.2978",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2988",
+  "box": "quest_title",
+  "jp": "ガーゴイル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.2998",
+  "box": "quest_category",
+  "jp": "４人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.29a8",
+  "box": "quest_client",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "quest.29b0",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.29c0",
+  "box": "quest_title",
+  "jp": "泡吹きサンゴの定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.29d8",
+  "box": "quest_category",
+  "jp": "サンゴ調査",
+  "en": ""
+ },
+ {
+  "id": "quest.29e4",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.29f8",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.2a00",
+  "box": "quest_title",
+  "jp": "世界樹の根の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2a18",
+  "box": "quest_category",
+  "jp": "「根」を調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2a28",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.2a34",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.2a48",
+  "box": "quest_title",
+  "jp": "火山エネルギーの定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2a64",
+  "box": "quest_category",
+  "jp": "定期地質調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2a74",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2a88",
+  "box": "quest_place",
+  "jp": "５層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.2a98",
+  "box": "quest_title",
+  "jp": "穢れ流しの場の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2ab0",
+  "box": "quest_category",
+  "jp": "精霊の頼み事",
+  "en": ""
+ },
+ {
+  "id": "quest.2ac0",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.2acc",
+  "box": "quest_place",
+  "jp": "２層目の穢れ流しの場",
+  "en": ""
+ },
+ {
+  "id": "quest.2ae4",
+  "box": "quest_title",
+  "jp": "黄泉の門の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2af8",
+  "box": "quest_category",
+  "jp": "精霊の頼み事",
+  "en": ""
+ },
+ {
+  "id": "quest.2b08",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.2b14",
+  "box": "quest_place",
+  "jp": "２層目の黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.2b28",
+  "box": "quest_title",
+  "jp": "海底遺跡の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2b3c",
+  "box": "quest_category",
+  "jp": "遺跡調査だ！",
+  "en": ""
+ },
+ {
+  "id": "quest.2b4c",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.2b58",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.2b6c",
+  "box": "quest_title",
+  "jp": "太陽の門の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2b80",
+  "box": "quest_category",
+  "jp": "精霊の頼み事",
+  "en": ""
+ },
+ {
+  "id": "quest.2b90",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.2b9c",
+  "box": "quest_place",
+  "jp": "２層目の太陽の門",
+  "en": ""
+ },
+ {
+  "id": "quest.2bb0",
+  "box": "quest_title",
+  "jp": "世界樹の間の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2bc8",
+  "box": "quest_category",
+  "jp": "定期地質調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2bd8",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2bec",
+  "box": "quest_place",
+  "jp": "２層目の世界樹の間",
+  "en": ""
+ },
+ {
+  "id": "quest.2c00",
+  "box": "quest_title",
+  "jp": "笛岩の定期調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2c10",
+  "box": "quest_category",
+  "jp": "定期地質調査",
+  "en": ""
+ },
+ {
+  "id": "quest.2c20",
+  "box": "quest_client",
+  "jp": "研究員シド",
+  "en": ""
+ },
+ {
+  "id": "quest.2c34",
+  "box": "quest_place",
+  "jp": "３層目の笛岩",
+  "en": ""
+ },
+ {
+  "id": "quest.2c44",
+  "box": "quest_title",
+  "jp": "バルバトス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.2c54",
+  "box": "quest_category",
+  "jp": "バルバトス",
+  "en": ""
+ },
+ {
+  "id": "quest.2c60",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.2c6c",
+  "box": "quest_place",
+  "jp": "１層目の行き止まり",
+  "en": ""
+ },
+ {
+  "id": "quest.2c80",
+  "box": "quest_title",
+  "jp": "バルバトス討伐２",
+  "en": ""
+ },
+ {
+  "id": "quest.2c94",
+  "box": "quest_category",
+  "jp": "バルバトス２",
+  "en": ""
+ },
+ {
+  "id": "quest.2ca4",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.2cb0",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.2cc4",
+  "box": "quest_title",
+  "jp": "バルバトス討伐３",
+  "en": ""
+ },
+ {
+  "id": "quest.2cd8",
+  "box": "quest_category",
+  "jp": "バルバトス３",
+  "en": ""
+ },
+ {
+  "id": "quest.2ce8",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.2cf4",
+  "box": "quest_place",
+  "jp": "５層目の山頂",
+  "en": ""
+ },
+ {
+  "id": "quest.2d04",
+  "box": "quest_title",
+  "jp": "銅の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2d14",
+  "box": "quest_category",
+  "jp": "銅を頼む！",
+  "en": ""
+ },
+ {
+  "id": "quest.2d20",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.2d38",
+  "box": "quest_title",
+  "jp": "鉄の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2d48",
+  "box": "quest_category",
+  "jp": "鉄を頼む！",
+  "en": ""
+ },
+ {
+  "id": "quest.2d54",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.2d6c",
+  "box": "quest_title",
+  "jp": "スチールの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2d80",
+  "box": "quest_category",
+  "jp": "マニアの悦び",
+  "en": ""
+ },
+ {
+  "id": "quest.2d90",
+  "box": "quest_client",
+  "jp": "Ｍマニア・タクト",
+  "en": ""
+ },
+ {
+  "id": "quest.2dac",
+  "box": "quest_title",
+  "jp": "銀の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2dbc",
+  "box": "quest_category",
+  "jp": "銀を頼む！",
+  "en": ""
+ },
+ {
+  "id": "quest.2dc8",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.2de0",
+  "box": "quest_title",
+  "jp": "金の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2df0",
+  "box": "quest_category",
+  "jp": "マニアの悦び",
+  "en": ""
+ },
+ {
+  "id": "quest.2e00",
+  "box": "quest_client",
+  "jp": "Ｍマニア・タクト",
+  "en": ""
+ },
+ {
+  "id": "quest.2e1c",
+  "box": "quest_title",
+  "jp": "プラチナの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2e30",
+  "box": "quest_category",
+  "jp": "プラチナ希望",
+  "en": ""
+ },
+ {
+  "id": "quest.2e40",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.2e58",
+  "box": "quest_title",
+  "jp": "ミスリルの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2e6c",
+  "box": "quest_category",
+  "jp": "ミスリル希望",
+  "en": ""
+ },
+ {
+  "id": "quest.2e7c",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.2e94",
+  "box": "quest_title",
+  "jp": "オパールの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2ea8",
+  "box": "quest_category",
+  "jp": "幸せの宝石￥",
+  "en": ""
+ },
+ {
+  "id": "quest.2eb8",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.2ecc",
+  "box": "quest_title",
+  "jp": "アメジストの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2ee4",
+  "box": "quest_category",
+  "jp": "満足させて￥",
+  "en": ""
+ },
+ {
+  "id": "quest.2ef4",
+  "box": "quest_client",
+  "jp": "貴婦人バタフライ",
+  "en": ""
+ },
+ {
+  "id": "quest.2f10",
+  "box": "quest_title",
+  "jp": "ガーネットの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2f28",
+  "box": "quest_category",
+  "jp": "幸せの宝石￥",
+  "en": ""
+ },
+ {
+  "id": "quest.2f38",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.2f4c",
+  "box": "quest_title",
+  "jp": "アクアマリンの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2f64",
+  "box": "quest_category",
+  "jp": "満足させて￥",
+  "en": ""
+ },
+ {
+  "id": "quest.2f74",
+  "box": "quest_client",
+  "jp": "貴婦人バタフライ",
+  "en": ""
+ },
+ {
+  "id": "quest.2f90",
+  "box": "quest_title",
+  "jp": "エメラルドの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2fa8",
+  "box": "quest_category",
+  "jp": "ビバ、宝石！",
+  "en": ""
+ },
+ {
+  "id": "quest.2fb8",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.2fd0",
+  "box": "quest_title",
+  "jp": "ルビーの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.2fe4",
+  "box": "quest_category",
+  "jp": "ビバ、宝石！",
+  "en": ""
+ },
+ {
+  "id": "quest.2ff4",
+  "box": "quest_client",
+  "jp": "貴族ピエール",
+  "en": ""
+ },
+ {
+  "id": "quest.300c",
+  "box": "quest_title",
+  "jp": "サファイアの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.3024",
+  "box": "quest_category",
+  "jp": "満足させて￥",
+  "en": ""
+ },
+ {
+  "id": "quest.3034",
+  "box": "quest_client",
+  "jp": "貴婦人バタフライ",
+  "en": ""
+ },
+ {
+  "id": "quest.3050",
+  "box": "quest_title",
+  "jp": "銀の鍵の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.3064",
+  "box": "quest_category",
+  "jp": "用途不明の鍵",
+  "en": ""
+ },
+ {
+  "id": "quest.3074",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.308c",
+  "box": "quest_title",
+  "jp": "シルバーマトックの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.30a8",
+  "box": "quest_category",
+  "jp": "鉱石ラッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.30b8",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.30d0",
+  "box": "quest_title",
+  "jp": "銀の草刈鎌の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.30e8",
+  "box": "quest_category",
+  "jp": "山盛り草刈鎌",
+  "en": ""
+ },
+ {
+  "id": "quest.30f8",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.3110",
+  "box": "quest_title",
+  "jp": "金の鍵の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.3124",
+  "box": "quest_category",
+  "jp": "用途不明の鍵",
+  "en": ""
+ },
+ {
+  "id": "quest.3134",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.314c",
+  "box": "quest_title",
+  "jp": "ゴールドマトックの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.3168",
+  "box": "quest_category",
+  "jp": "鉱石ラッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.3178",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.3190",
+  "box": "quest_title",
+  "jp": "金の草刈鎌の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.31a8",
+  "box": "quest_category",
+  "jp": "山盛り草刈鎌",
+  "en": ""
+ },
+ {
+  "id": "quest.31b8",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.31d0",
+  "box": "quest_title",
+  "jp": "ブローチ（赤）の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.31ec",
+  "box": "quest_category",
+  "jp": "揃いの装飾品",
+  "en": ""
+ },
+ {
+  "id": "quest.31fc",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.3210",
+  "box": "quest_title",
+  "jp": "ブローチ（桃）の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.322c",
+  "box": "quest_category",
+  "jp": "プレゼント♪",
+  "en": ""
+ },
+ {
+  "id": "quest.323c",
+  "box": "quest_client",
+  "jp": "ナンパ男ジミー",
+  "en": ""
+ },
+ {
+  "id": "quest.3254",
+  "box": "quest_title",
+  "jp": "ブローチ（白）の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.3270",
+  "box": "quest_category",
+  "jp": "揃いの装飾品",
+  "en": ""
+ },
+ {
+  "id": "quest.3280",
+  "box": "quest_client",
+  "jp": "元気娘リズ",
+  "en": ""
+ },
+ {
+  "id": "quest.3294",
+  "box": "quest_title",
+  "jp": "ブローチ（黒）の納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.32b0",
+  "box": "quest_category",
+  "jp": "プレゼント♪",
+  "en": ""
+ },
+ {
+  "id": "quest.32c0",
+  "box": "quest_client",
+  "jp": "ナンパ男ジミー",
+  "en": ""
+ },
+ {
+  "id": "quest.32d8",
+  "box": "quest_title",
+  "jp": "貝殻の髪飾りの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.32f0",
+  "box": "quest_category",
+  "jp": "求む目玉商品",
+  "en": ""
+ },
+ {
+  "id": "quest.3300",
+  "box": "quest_client",
+  "jp": "雑貨屋グロリア",
+  "en": ""
+ },
+ {
+  "id": "quest.3318",
+  "box": "quest_title",
+  "jp": "デザートローズのランプの納品依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.333c",
+  "box": "quest_category",
+  "jp": "求む目玉商品",
+  "en": ""
+ },
+ {
+  "id": "quest.334c",
+  "box": "quest_client",
+  "jp": "雑貨屋グロリア",
+  "en": ""
+ },
+ {
+  "id": "quest.3364",
+  "box": "quest_title",
+  "jp": "銅鉱石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3374",
+  "box": "quest_category",
+  "jp": "銅鉱石を頼む",
+  "en": ""
+ },
+ {
+  "id": "quest.3384",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.339c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.33ac",
+  "box": "quest_title",
+  "jp": "鉄鉱石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.33bc",
+  "box": "quest_category",
+  "jp": "鉄鉱石を頼む",
+  "en": ""
+ },
+ {
+  "id": "quest.33cc",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.33e4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.33f4",
+  "box": "quest_title",
+  "jp": "銀鉱石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3404",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.3410",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3428",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3430",
+  "box": "quest_title",
+  "jp": "金鉱石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3440",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.344c",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3464",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3478",
+  "box": "quest_title",
+  "jp": "プラチナ鉱石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.348c",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.3498",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.34b0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.34b8",
+  "box": "quest_title",
+  "jp": "幻のミスリル鉱石を求めて",
+  "en": ""
+ },
+ {
+  "id": "quest.34d4",
+  "box": "quest_category",
+  "jp": "幻の鉱石希望",
+  "en": ""
+ },
+ {
+  "id": "quest.34e4",
+  "box": "quest_client",
+  "jp": "鍛冶屋スミス",
+  "en": ""
+ },
+ {
+  "id": "quest.34fc",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3504",
+  "box": "quest_title",
+  "jp": "オパールの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.351c",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.3528",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3540",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3550",
+  "box": "quest_title",
+  "jp": "アメジストの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3568",
+  "box": "quest_category",
+  "jp": "原石を大至急",
+  "en": ""
+ },
+ {
+  "id": "quest.3578",
+  "box": "quest_client",
+  "jp": "装飾職人ミラ",
+  "en": ""
+ },
+ {
+  "id": "quest.3590",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.35a0",
+  "box": "quest_title",
+  "jp": "ガーネットの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.35b8",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.35c4",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.35dc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.35ec",
+  "box": "quest_title",
+  "jp": "アクアマリンの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3608",
+  "box": "quest_category",
+  "jp": "原石を大至急",
+  "en": ""
+ },
+ {
+  "id": "quest.3618",
+  "box": "quest_client",
+  "jp": "装飾職人ミラ",
+  "en": ""
+ },
+ {
+  "id": "quest.3630",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3638",
+  "box": "quest_title",
+  "jp": "エメラルドの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3650",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.365c",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3674",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3688",
+  "box": "quest_title",
+  "jp": "ルビーの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.369c",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.36a8",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.36c0",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.36d0",
+  "box": "quest_title",
+  "jp": "サファイアの原石の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.36e8",
+  "box": "quest_category",
+  "jp": "原石を大至急",
+  "en": ""
+ },
+ {
+  "id": "quest.36f8",
+  "box": "quest_client",
+  "jp": "装飾職人ミラ",
+  "en": ""
+ },
+ {
+  "id": "quest.3710",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3720",
+  "box": "quest_title",
+  "jp": "ラベンダーの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3734",
+  "box": "quest_category",
+  "jp": "特製スープ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3744",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.375c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.376c",
+  "box": "quest_title",
+  "jp": "バジルの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.377c",
+  "box": "quest_category",
+  "jp": "理論の証明",
+  "en": ""
+ },
+ {
+  "id": "quest.3788",
+  "box": "quest_client",
+  "jp": "薬剤師ロベルト",
+  "en": ""
+ },
+ {
+  "id": "quest.37a0",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.37b0",
+  "box": "quest_title",
+  "jp": "ベルベーヌの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.37c4",
+  "box": "quest_category",
+  "jp": "お手製ポプリ",
+  "en": ""
+ },
+ {
+  "id": "quest.37d4",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.37ec",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.37fc",
+  "box": "quest_title",
+  "jp": "セボリーの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.380c",
+  "box": "quest_category",
+  "jp": "理論の証明",
+  "en": ""
+ },
+ {
+  "id": "quest.3818",
+  "box": "quest_client",
+  "jp": "薬剤師ロベルト",
+  "en": ""
+ },
+ {
+  "id": "quest.3830",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3840",
+  "box": "quest_title",
+  "jp": "セージの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3850",
+  "box": "quest_category",
+  "jp": "特製スープ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3860",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.3878",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3888",
+  "box": "quest_title",
+  "jp": "レッドラベンダーの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.38a0",
+  "box": "quest_category",
+  "jp": "理論の証明",
+  "en": ""
+ },
+ {
+  "id": "quest.38ac",
+  "box": "quest_client",
+  "jp": "薬剤師ロベルト",
+  "en": ""
+ },
+ {
+  "id": "quest.38c4",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.38d4",
+  "box": "quest_title",
+  "jp": "レッドバジルの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.38e8",
+  "box": "quest_category",
+  "jp": "お手製ポプリ",
+  "en": ""
+ },
+ {
+  "id": "quest.38f8",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.3910",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3920",
+  "box": "quest_title",
+  "jp": "レッドベルベーヌの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3938",
+  "box": "quest_category",
+  "jp": "お手製ポプリ",
+  "en": ""
+ },
+ {
+  "id": "quest.3948",
+  "box": "quest_client",
+  "jp": "肝太良妻モリー",
+  "en": ""
+ },
+ {
+  "id": "quest.3960",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3970",
+  "box": "quest_title",
+  "jp": "レッドセボリーの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3988",
+  "box": "quest_category",
+  "jp": "薬の材料探し",
+  "en": ""
+ },
+ {
+  "id": "quest.3998",
+  "box": "quest_client",
+  "jp": "薬剤師ロベルト",
+  "en": ""
+ },
+ {
+  "id": "quest.39b0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.39b8",
+  "box": "quest_title",
+  "jp": "レッドセージの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.39cc",
+  "box": "quest_category",
+  "jp": "薬の材料探し",
+  "en": ""
+ },
+ {
+  "id": "quest.39dc",
+  "box": "quest_client",
+  "jp": "薬剤師ロベルト",
+  "en": ""
+ },
+ {
+  "id": "quest.39f4",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.39fc",
+  "box": "quest_title",
+  "jp": "丸太の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3a08",
+  "box": "quest_category",
+  "jp": "無駄無き素材",
+  "en": ""
+ },
+ {
+  "id": "quest.3a18",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.3a30",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3a40",
+  "box": "quest_title",
+  "jp": "小麦の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3a4c",
+  "box": "quest_category",
+  "jp": "彼への手料理",
+  "en": ""
+ },
+ {
+  "id": "quest.3a5c",
+  "box": "quest_client",
+  "jp": "セレブ娘カタリナ",
+  "en": ""
+ },
+ {
+  "id": "quest.3a78",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3a88",
+  "box": "quest_title",
+  "jp": "キノコの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3a98",
+  "box": "quest_category",
+  "jp": "お料理指南",
+  "en": ""
+ },
+ {
+  "id": "quest.3aa4",
+  "box": "quest_client",
+  "jp": "セレブ母マクシマ",
+  "en": ""
+ },
+ {
+  "id": "quest.3ac0",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.3ac8",
+  "box": "quest_title",
+  "jp": "パスタの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3ad8",
+  "box": "quest_category",
+  "jp": "切らした材料",
+  "en": ""
+ },
+ {
+  "id": "quest.3ae8",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.3b00",
+  "box": "quest_title",
+  "jp": "マグロの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3b10",
+  "box": "quest_category",
+  "jp": "お料理指南",
+  "en": ""
+ },
+ {
+  "id": "quest.3b1c",
+  "box": "quest_client",
+  "jp": "セレブ母マクシマ",
+  "en": ""
+ },
+ {
+  "id": "quest.3b38",
+  "box": "quest_place",
+  "jp": "７層目の最深部",
+  "en": ""
+ },
+ {
+  "id": "quest.3b48",
+  "box": "quest_title",
+  "jp": "サボテン収集",
+  "en": ""
+ },
+ {
+  "id": "quest.3b58",
+  "box": "quest_category",
+  "jp": "癒しを求めて",
+  "en": ""
+ },
+ {
+  "id": "quest.3b68",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3b80",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3b88",
+  "box": "quest_title",
+  "jp": "エアープランツ収集",
+  "en": ""
+ },
+ {
+  "id": "quest.3b9c",
+  "box": "quest_category",
+  "jp": "癒しを求めて",
+  "en": ""
+ },
+ {
+  "id": "quest.3bac",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.3bc4",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3bcc",
+  "box": "quest_title",
+  "jp": "聖なる水の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3bdc",
+  "box": "quest_category",
+  "jp": "奇跡水探索",
+  "en": ""
+ },
+ {
+  "id": "quest.3be8",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.3c04",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3c0c",
+  "box": "quest_title",
+  "jp": "災厄の水の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3c1c",
+  "box": "quest_category",
+  "jp": "奇跡水探索",
+  "en": ""
+ },
+ {
+  "id": "quest.3c28",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.3c44",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3c4c",
+  "box": "quest_title",
+  "jp": "調和の水の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3c5c",
+  "box": "quest_category",
+  "jp": "奇跡水探索",
+  "en": ""
+ },
+ {
+  "id": "quest.3c68",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.3c84",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3c8c",
+  "box": "quest_title",
+  "jp": "生命の水の納品",
+  "en": ""
+ },
+ {
+  "id": "quest.3c9c",
+  "box": "quest_category",
+  "jp": "奇跡水探索",
+  "en": ""
+ },
+ {
+  "id": "quest.3ca8",
+  "box": "quest_client",
+  "jp": "物知り翁フロイト",
+  "en": ""
+ },
+ {
+  "id": "quest.3cc4",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3ccc",
+  "box": "quest_title",
+  "jp": "クレスとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3ce0",
+  "box": "quest_category",
+  "jp": "vsクレス！",
+  "en": ""
+ },
+ {
+  "id": "quest.3cec",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.3cf4",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.3d04",
+  "box": "quest_title",
+  "jp": "スタンとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3d18",
+  "box": "quest_category",
+  "jp": "vsスタン！",
+  "en": ""
+ },
+ {
+  "id": "quest.3d24",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.3d2c",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.3d40",
+  "box": "quest_title",
+  "jp": "リッドとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3d54",
+  "box": "quest_category",
+  "jp": "vsリッド！",
+  "en": ""
+ },
+ {
+  "id": "quest.3d60",
+  "box": "quest_client",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "quest.3d68",
+  "box": "quest_place",
+  "jp": "東側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.3d70",
+  "box": "quest_title",
+  "jp": "カイルとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3d84",
+  "box": "quest_category",
+  "jp": "vsカイル！",
+  "en": ""
+ },
+ {
+  "id": "quest.3d90",
+  "box": "quest_client",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "quest.3d98",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.3dac",
+  "box": "quest_title",
+  "jp": "ロイドとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3dc0",
+  "box": "quest_category",
+  "jp": "vsロイド！",
+  "en": ""
+ },
+ {
+  "id": "quest.3dcc",
+  "box": "quest_client",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "quest.3dd4",
+  "box": "quest_place",
+  "jp": "３層目の粘菌の獣道",
+  "en": ""
+ },
+ {
+  "id": "quest.3de8",
+  "box": "quest_title",
+  "jp": "ヴェイグとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3dfc",
+  "box": "quest_category",
+  "jp": "vsヴェイグ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3e0c",
+  "box": "quest_client",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "quest.3e18",
+  "box": "quest_place",
+  "jp": "２層目の東の間",
+  "en": ""
+ },
+ {
+  "id": "quest.3e28",
+  "box": "quest_title",
+  "jp": "セネルとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3e3c",
+  "box": "quest_category",
+  "jp": "vsセネル！",
+  "en": ""
+ },
+ {
+  "id": "quest.3e48",
+  "box": "quest_client",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "quest.3e50",
+  "box": "quest_place",
+  "jp": "３層目の粘菌の獣道",
+  "en": ""
+ },
+ {
+  "id": "quest.3e64",
+  "box": "quest_title",
+  "jp": "ルークとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3e78",
+  "box": "quest_category",
+  "jp": "vsルーク！",
+  "en": ""
+ },
+ {
+  "id": "quest.3e84",
+  "box": "quest_client",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "quest.3e8c",
+  "box": "quest_place",
+  "jp": "東側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.3e94",
+  "box": "quest_title",
+  "jp": "カイウスとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3ea8",
+  "box": "quest_category",
+  "jp": "vsカイウス！",
+  "en": ""
+ },
+ {
+  "id": "quest.3eb8",
+  "box": "quest_client",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "quest.3ec4",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.3ed8",
+  "box": "quest_title",
+  "jp": "ルカとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3ee8",
+  "box": "quest_category",
+  "jp": "vsルカ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3ef4",
+  "box": "quest_client",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "quest.3efc",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.3f10",
+  "box": "quest_title",
+  "jp": "ユーリとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3f24",
+  "box": "quest_category",
+  "jp": "vsユーリ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3f30",
+  "box": "quest_client",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "quest.3f38",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.3f48",
+  "box": "quest_title",
+  "jp": "カノンノとの腕試し",
+  "en": ""
+ },
+ {
+  "id": "quest.3f5c",
+  "box": "quest_category",
+  "jp": "vsカノンノ！",
+  "en": ""
+ },
+ {
+  "id": "quest.3f6c",
+  "box": "quest_client",
+  "jp": "カノンノ",
+  "en": ""
+ },
+ {
+  "id": "quest.3f78",
+  "box": "quest_place",
+  "jp": "２層目の西の間",
+  "en": ""
+ },
+ {
+  "id": "quest.3f88",
+  "box": "quest_title",
+  "jp": "ウルフ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.3f94",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.3fa4",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.3fbc",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.3fc4",
+  "box": "quest_title",
+  "jp": "プチプリ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.3fd4",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.3fe4",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.3ffc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.400c",
+  "box": "quest_title",
+  "jp": "キラービー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.401c",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.402c",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.4044",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4054",
+  "box": "quest_title",
+  "jp": "オタオタ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4064",
+  "box": "quest_category",
+  "jp": "エマの遊び場",
+  "en": ""
+ },
+ {
+  "id": "quest.4074",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.4088",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4098",
+  "box": "quest_title",
+  "jp": "ライニネール退治",
+  "en": ""
+ },
+ {
+  "id": "quest.40ac",
+  "box": "quest_category",
+  "jp": "遊び場奪還！",
+  "en": ""
+ },
+ {
+  "id": "quest.40bc",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.40d4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.40e4",
+  "box": "quest_title",
+  "jp": "アックスビーク退治",
+  "en": ""
+ },
+ {
+  "id": "quest.40f8",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.4108",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.4120",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4130",
+  "box": "quest_title",
+  "jp": "ロックル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4140",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.4150",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4168",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4178",
+  "box": "quest_title",
+  "jp": "バット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4184",
+  "box": "quest_category",
+  "jp": "ジミーの嫉妬",
+  "en": ""
+ },
+ {
+  "id": "quest.4194",
+  "box": "quest_client",
+  "jp": "ナンパ男ジミー",
+  "en": ""
+ },
+ {
+  "id": "quest.41ac",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.41bc",
+  "box": "quest_title",
+  "jp": "オタレド退治",
+  "en": ""
+ },
+ {
+  "id": "quest.41cc",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.41dc",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.41f4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4204",
+  "box": "quest_title",
+  "jp": "ボーボー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4214",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.4224",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.423c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.424c",
+  "box": "quest_title",
+  "jp": "ムスシプラ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.425c",
+  "box": "quest_category",
+  "jp": "エマの遊び場",
+  "en": ""
+ },
+ {
+  "id": "quest.426c",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.4280",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4288",
+  "box": "quest_title",
+  "jp": "フォッシル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4298",
+  "box": "quest_category",
+  "jp": "遊び場奪還！",
+  "en": ""
+ },
+ {
+  "id": "quest.42a8",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.42c0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.42c8",
+  "box": "quest_title",
+  "jp": "アイスウルフ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.42dc",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.42ec",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4304",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.430c",
+  "box": "quest_title",
+  "jp": "ゾンビ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4318",
+  "box": "quest_category",
+  "jp": "畑の新顔退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4328",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.4340",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4348",
+  "box": "quest_title",
+  "jp": "ナイトレイド退治",
+  "en": ""
+ },
+ {
+  "id": "quest.435c",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.436c",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.4384",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.438c",
+  "box": "quest_title",
+  "jp": "スケルトン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.439c",
+  "box": "quest_category",
+  "jp": "血税は大事に",
+  "en": ""
+ },
+ {
+  "id": "quest.43ac",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.43c4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.43cc",
+  "box": "quest_title",
+  "jp": "ガーゴイル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.43dc",
+  "box": "quest_category",
+  "jp": "荒される漁場",
+  "en": ""
+ },
+ {
+  "id": "quest.43ec",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.4404",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4414",
+  "box": "quest_title",
+  "jp": "バルムンクラブ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4428",
+  "box": "quest_category",
+  "jp": "所謂、露払い",
+  "en": ""
+ },
+ {
+  "id": "quest.4438",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.4450",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4464",
+  "box": "quest_title",
+  "jp": "ゲルゲコ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4474",
+  "box": "quest_category",
+  "jp": "エマの遊び場",
+  "en": ""
+ },
+ {
+  "id": "quest.4484",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.4498",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.44a0",
+  "box": "quest_title",
+  "jp": "ヒラリス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.44b0",
+  "box": "quest_category",
+  "jp": "遊び場奪還！",
+  "en": ""
+ },
+ {
+  "id": "quest.44c0",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.44d8",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.44e0",
+  "box": "quest_title",
+  "jp": "カクトゥス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.44f0",
+  "box": "quest_category",
+  "jp": "旅人襲う魔物",
+  "en": ""
+ },
+ {
+  "id": "quest.4500",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.4518",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4520",
+  "box": "quest_title",
+  "jp": "ブリーズスピリッツ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4538",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.4548",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4560",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4568",
+  "box": "quest_title",
+  "jp": "バシリスク退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4578",
+  "box": "quest_category",
+  "jp": "所謂、露払い",
+  "en": ""
+ },
+ {
+  "id": "quest.4588",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.45a0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.45a8",
+  "box": "quest_title",
+  "jp": "ローボア退治",
+  "en": ""
+ },
+ {
+  "id": "quest.45b8",
+  "box": "quest_category",
+  "jp": "畑の新顔退治",
+  "en": ""
+ },
+ {
+  "id": "quest.45c8",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.45e0",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.45f4",
+  "box": "quest_title",
+  "jp": "ウインドバット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4608",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.4618",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.4630",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4638",
+  "box": "quest_title",
+  "jp": "ウオント退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4648",
+  "box": "quest_category",
+  "jp": "広場奪還任務",
+  "en": ""
+ },
+ {
+  "id": "quest.4658",
+  "box": "quest_client",
+  "jp": "子煩悩親父ボブ",
+  "en": ""
+ },
+ {
+  "id": "quest.4670",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4678",
+  "box": "quest_title",
+  "jp": "グール退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4684",
+  "box": "quest_category",
+  "jp": "エマの遊び場",
+  "en": ""
+ },
+ {
+  "id": "quest.4694",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.46a8",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.46b0",
+  "box": "quest_title",
+  "jp": "ポイズンバット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.46c4",
+  "box": "quest_category",
+  "jp": "遊び場奪還！",
+  "en": ""
+ },
+ {
+  "id": "quest.46d4",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.46ec",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.46f4",
+  "box": "quest_title",
+  "jp": "メデューサローパー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.470c",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.471c",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4734",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.473c",
+  "box": "quest_title",
+  "jp": "ナイトオウル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4750",
+  "box": "quest_category",
+  "jp": "所謂、露払い",
+  "en": ""
+ },
+ {
+  "id": "quest.4760",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.4778",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4780",
+  "box": "quest_title",
+  "jp": "チューパン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4790",
+  "box": "quest_category",
+  "jp": "エマの遊び場",
+  "en": ""
+ },
+ {
+  "id": "quest.47a0",
+  "box": "quest_client",
+  "jp": "女の子エマ",
+  "en": ""
+ },
+ {
+  "id": "quest.47b4",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.47bc",
+  "box": "quest_title",
+  "jp": "デカパン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.47cc",
+  "box": "quest_category",
+  "jp": "遊び場奪還！",
+  "en": ""
+ },
+ {
+  "id": "quest.47dc",
+  "box": "quest_client",
+  "jp": "男の子ハリー",
+  "en": ""
+ },
+ {
+  "id": "quest.47f4",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.47fc",
+  "box": "quest_title",
+  "jp": "グリロックル退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4810",
+  "box": "quest_category",
+  "jp": "ジミーの嫉妬",
+  "en": ""
+ },
+ {
+  "id": "quest.4820",
+  "box": "quest_client",
+  "jp": "ナンパ男ジミー",
+  "en": ""
+ },
+ {
+  "id": "quest.4838",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4840",
+  "box": "quest_title",
+  "jp": "サラマンダー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4854",
+  "box": "quest_category",
+  "jp": "雑貨屋の悩み",
+  "en": ""
+ },
+ {
+  "id": "quest.4864",
+  "box": "quest_client",
+  "jp": "雑貨屋グロリア",
+  "en": ""
+ },
+ {
+  "id": "quest.487c",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.488c",
+  "box": "quest_title",
+  "jp": "ネコント討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.489c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.48ac",
+  "box": "quest_client",
+  "jp": "カノンノ",
+  "en": ""
+ },
+ {
+  "id": "quest.48b8",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.48c8",
+  "box": "quest_title",
+  "jp": "フレイムバット退治",
+  "en": ""
+ },
+ {
+  "id": "quest.48dc",
+  "box": "quest_category",
+  "jp": "旅人襲う魔物",
+  "en": ""
+ },
+ {
+  "id": "quest.48ec",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.4904",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4914",
+  "box": "quest_title",
+  "jp": "スノウトレント退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4928",
+  "box": "quest_category",
+  "jp": "畑の新顔退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4938",
+  "box": "quest_client",
+  "jp": "農場主ホーマー",
+  "en": ""
+ },
+ {
+  "id": "quest.4950",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4958",
+  "box": "quest_title",
+  "jp": "アイススピリッツ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4970",
+  "box": "quest_category",
+  "jp": "血税は大事に",
+  "en": ""
+ },
+ {
+  "id": "quest.4980",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.4998",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.49a0",
+  "box": "quest_title",
+  "jp": "スティンローパー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.49b8",
+  "box": "quest_category",
+  "jp": "雑貨屋の悩み",
+  "en": ""
+ },
+ {
+  "id": "quest.49c8",
+  "box": "quest_client",
+  "jp": "雑貨屋グロリア",
+  "en": ""
+ },
+ {
+  "id": "quest.49e0",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.49e8",
+  "box": "quest_title",
+  "jp": "ラップオン退治",
+  "en": ""
+ },
+ {
+  "id": "quest.49f8",
+  "box": "quest_category",
+  "jp": "荒される漁場",
+  "en": ""
+ },
+ {
+  "id": "quest.4a08",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.4a20",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4a28",
+  "box": "quest_title",
+  "jp": "ネコント退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4a38",
+  "box": "quest_category",
+  "jp": "所謂、露払い",
+  "en": ""
+ },
+ {
+  "id": "quest.4a48",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.4a60",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4a70",
+  "box": "quest_title",
+  "jp": "ザーザー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4a80",
+  "box": "quest_category",
+  "jp": "荒される漁場",
+  "en": ""
+ },
+ {
+  "id": "quest.4a90",
+  "box": "quest_client",
+  "jp": "漁師グレゴリオ",
+  "en": ""
+ },
+ {
+  "id": "quest.4aa8",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4ab8",
+  "box": "quest_title",
+  "jp": "ストムトータス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4acc",
+  "box": "quest_category",
+  "jp": "無謀な冒険家",
+  "en": ""
+ },
+ {
+  "id": "quest.4adc",
+  "box": "quest_client",
+  "jp": "冒険者ミウラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4af4",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4b04",
+  "box": "quest_title",
+  "jp": "トレント退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4b14",
+  "box": "quest_category",
+  "jp": "所謂、露払い",
+  "en": ""
+ },
+ {
+  "id": "quest.4b24",
+  "box": "quest_client",
+  "jp": "ゴロツキ・ビフ",
+  "en": ""
+ },
+ {
+  "id": "quest.4b3c",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4b44",
+  "box": "quest_title",
+  "jp": "グリーンローパー退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4b5c",
+  "box": "quest_category",
+  "jp": "弱腰男の見栄",
+  "en": ""
+ },
+ {
+  "id": "quest.4b6c",
+  "box": "quest_client",
+  "jp": "弱腰青年トム",
+  "en": ""
+ },
+ {
+  "id": "quest.4b84",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4b8c",
+  "box": "quest_title",
+  "jp": "ドライアド退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4b9c",
+  "box": "quest_category",
+  "jp": "血税は大事に",
+  "en": ""
+ },
+ {
+  "id": "quest.4bac",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.4bc4",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4bcc",
+  "box": "quest_title",
+  "jp": "エレノッサス退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4be0",
+  "box": "quest_category",
+  "jp": "旅人襲う魔物",
+  "en": ""
+ },
+ {
+  "id": "quest.4bf0",
+  "box": "quest_client",
+  "jp": "女将メリッサ",
+  "en": ""
+ },
+ {
+  "id": "quest.4c08",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4c18",
+  "box": "quest_title",
+  "jp": "ウィンドスピリッツ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4c30",
+  "box": "quest_category",
+  "jp": "道具屋の嘆き",
+  "en": ""
+ },
+ {
+  "id": "quest.4c40",
+  "box": "quest_client",
+  "jp": "道具屋ゼペット",
+  "en": ""
+ },
+ {
+  "id": "quest.4c58",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4c68",
+  "box": "quest_title",
+  "jp": "ガルーダ退治",
+  "en": ""
+ },
+ {
+  "id": "quest.4c78",
+  "box": "quest_category",
+  "jp": "血税は大事に",
+  "en": ""
+ },
+ {
+  "id": "quest.4c88",
+  "box": "quest_client",
+  "jp": "軍将校ハインツ",
+  "en": ""
+ },
+ {
+  "id": "quest.4ca0",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4cb0",
+  "box": "quest_title",
+  "jp": "赤サンゴの納品",
+  "en": ""
+ },
+ {
+  "id": "quest.4cc0",
+  "box": "quest_category",
+  "jp": "職人への道",
+  "en": ""
+ },
+ {
+  "id": "quest.4ccc",
+  "box": "quest_client",
+  "jp": "職人見習いエル",
+  "en": ""
+ },
+ {
+  "id": "quest.4ce4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4cf4",
+  "box": "quest_title",
+  "jp": "モンスター退治のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d0c",
+  "box": "quest_category",
+  "jp": "退治のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d1c",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.4d28",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4d38",
+  "box": "quest_title",
+  "jp": "採取のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d48",
+  "box": "quest_category",
+  "jp": "採取のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d58",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.4d64",
+  "box": "quest_place",
+  "jp": "1層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4d6c",
+  "box": "quest_title",
+  "jp": "生産のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d7c",
+  "box": "quest_category",
+  "jp": "生産のやり方",
+  "en": ""
+ },
+ {
+  "id": "quest.4d8c",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.4d98",
+  "box": "quest_place",
+  "jp": "1層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4da0",
+  "box": "quest_title",
+  "jp": "バルムンクラブ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4db4",
+  "box": "quest_category",
+  "jp": "船長も修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4dc4",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.4dd0",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4de4",
+  "box": "quest_title",
+  "jp": "ウルフ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4df0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4e00",
+  "box": "quest_client",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "quest.4e08",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4e10",
+  "box": "quest_title",
+  "jp": "ブリーズスピリッツ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4e28",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4e38",
+  "box": "quest_client",
+  "jp": "ティア",
+  "en": ""
+ },
+ {
+  "id": "quest.4e40",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4e48",
+  "box": "quest_title",
+  "jp": "グール討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4e54",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4e64",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.4e70",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4e78",
+  "box": "quest_title",
+  "jp": "ゲコゲコ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4e88",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4e98",
+  "box": "quest_client",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "quest.4ea4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4eac",
+  "box": "quest_title",
+  "jp": "ウォーターバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4ec4",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4ed4",
+  "box": "quest_client",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "quest.4edc",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4ef0",
+  "box": "quest_title",
+  "jp": "デスビー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4f00",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4f10",
+  "box": "quest_client",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "quest.4f18",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4f20",
+  "box": "quest_title",
+  "jp": "ガーゴイル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4f30",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4f40",
+  "box": "quest_client",
+  "jp": "ルビア",
+  "en": ""
+ },
+ {
+  "id": "quest.4f48",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4f58",
+  "box": "quest_title",
+  "jp": "アイスリザード討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4f6c",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4f7c",
+  "box": "quest_client",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.4f88",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4f90",
+  "box": "quest_title",
+  "jp": "レドゲコ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4fa0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4fb0",
+  "box": "quest_client",
+  "jp": "チェスター",
+  "en": ""
+ },
+ {
+  "id": "quest.4fbc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4fcc",
+  "box": "quest_title",
+  "jp": "コパン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.4fd8",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.4fe8",
+  "box": "quest_client",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "quest.4ff0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.4ff8",
+  "box": "quest_title",
+  "jp": "ポルターガイスト討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5010",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5020",
+  "box": "quest_client",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "quest.502c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.503c",
+  "box": "quest_title",
+  "jp": "フォッシル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.504c",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.505c",
+  "box": "quest_client",
+  "jp": "プレセア",
+  "en": ""
+ },
+ {
+  "id": "quest.5068",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5070",
+  "box": "quest_title",
+  "jp": "グリロックル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5084",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5094",
+  "box": "quest_client",
+  "jp": "リリス",
+  "en": ""
+ },
+ {
+  "id": "quest.509c",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.50a4",
+  "box": "quest_title",
+  "jp": "ムスシプラ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.50b4",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.50c4",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.50d0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.50d8",
+  "box": "quest_title",
+  "jp": "ストーンゴレム討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.50ec",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.50fc",
+  "box": "quest_client",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "quest.5108",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5110",
+  "box": "quest_title",
+  "jp": "シャーキン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5120",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5130",
+  "box": "quest_client",
+  "jp": "すず",
+  "en": ""
+ },
+ {
+  "id": "quest.5138",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5140",
+  "box": "quest_title",
+  "jp": "ポイズンバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5154",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5164",
+  "box": "quest_client",
+  "jp": "エステル",
+  "en": ""
+ },
+ {
+  "id": "quest.5170",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5178",
+  "box": "quest_title",
+  "jp": "ウインドバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.518c",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.519c",
+  "box": "quest_client",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "quest.51a4",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.51ac",
+  "box": "quest_title",
+  "jp": "ウリボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.51bc",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.51cc",
+  "box": "quest_client",
+  "jp": "ルーティ",
+  "en": ""
+ },
+ {
+  "id": "quest.51d8",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.51ec",
+  "box": "quest_title",
+  "jp": "ローボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.51fc",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.520c",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.5218",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.522c",
+  "box": "quest_title",
+  "jp": "ドレッドクラブ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5240",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5250",
+  "box": "quest_client",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "quest.5258",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5260",
+  "box": "quest_title",
+  "jp": "クラブス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5270",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5280",
+  "box": "quest_client",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "quest.5288",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5290",
+  "box": "quest_title",
+  "jp": "ボーボー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.52a0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.52b0",
+  "box": "quest_client",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "quest.52b8",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.52c8",
+  "box": "quest_title",
+  "jp": "アックスビーク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.52dc",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.52ec",
+  "box": "quest_client",
+  "jp": "キール",
+  "en": ""
+ },
+ {
+  "id": "quest.52f4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5304",
+  "box": "quest_title",
+  "jp": "オタブル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5314",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5324",
+  "box": "quest_client",
+  "jp": "ガイ",
+  "en": ""
+ },
+ {
+  "id": "quest.532c",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5340",
+  "box": "quest_title",
+  "jp": "バット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.534c",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.535c",
+  "box": "quest_client",
+  "jp": "ゼロス",
+  "en": ""
+ },
+ {
+  "id": "quest.5364",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5374",
+  "box": "quest_title",
+  "jp": "デカパン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5384",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5394",
+  "box": "quest_client",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "quest.53a0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.53a8",
+  "box": "quest_title",
+  "jp": "ウオント討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.53b8",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.53c8",
+  "box": "quest_client",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "quest.53d0",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.53d8",
+  "box": "quest_title",
+  "jp": "チューパン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.53e8",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.53f8",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.5400",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5408",
+  "box": "quest_title",
+  "jp": "ロックル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5418",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5428",
+  "box": "quest_client",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "quest.5430",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5440",
+  "box": "quest_title",
+  "jp": "アイスバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5454",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5464",
+  "box": "quest_client",
+  "jp": "ナナリー",
+  "en": ""
+ },
+ {
+  "id": "quest.5470",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5478",
+  "box": "quest_title",
+  "jp": "スケルトン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5488",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5498",
+  "box": "quest_client",
+  "jp": "ユージーン",
+  "en": ""
+ },
+ {
+  "id": "quest.54a4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.54ac",
+  "box": "quest_title",
+  "jp": "アイスウルフ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.54c0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.54d0",
+  "box": "quest_client",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "quest.54d8",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.54e0",
+  "box": "quest_title",
+  "jp": "ブーボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.54f0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5500",
+  "box": "quest_client",
+  "jp": "ジーニアス",
+  "en": ""
+ },
+ {
+  "id": "quest.550c",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5520",
+  "box": "quest_title",
+  "jp": "マンドラゴラ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5534",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5544",
+  "box": "quest_client",
+  "jp": "クロエ",
+  "en": ""
+ },
+ {
+  "id": "quest.554c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5554",
+  "box": "quest_title",
+  "jp": "カクトゥス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5564",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5574",
+  "box": "quest_client",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "quest.5580",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5588",
+  "box": "quest_title",
+  "jp": "ゲルゲコ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5598",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.55a8",
+  "box": "quest_client",
+  "jp": "ミント",
+  "en": ""
+ },
+ {
+  "id": "quest.55b0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.55b8",
+  "box": "quest_title",
+  "jp": "ナイトレイド討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.55cc",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.55dc",
+  "box": "quest_client",
+  "jp": "マオ",
+  "en": ""
+ },
+ {
+  "id": "quest.55e4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.55ec",
+  "box": "quest_title",
+  "jp": "ヒラリス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.55fc",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.560c",
+  "box": "quest_client",
+  "jp": "コレット",
+  "en": ""
+ },
+ {
+  "id": "quest.5618",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5620",
+  "box": "quest_title",
+  "jp": "ゾンビ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.562c",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.563c",
+  "box": "quest_client",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "quest.5648",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5650",
+  "box": "quest_title",
+  "jp": "バシリスク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5660",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5670",
+  "box": "quest_client",
+  "jp": "スパーダ",
+  "en": ""
+ },
+ {
+  "id": "quest.567c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5684",
+  "box": "quest_title",
+  "jp": "オタレド討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5694",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.56a4",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.56ac",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.56bc",
+  "box": "quest_title",
+  "jp": "サラマンダー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.56d0",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.56e0",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.56ec",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.56fc",
+  "box": "quest_title",
+  "jp": "レッドローパー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5710",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5720",
+  "box": "quest_client",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "quest.5728",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5738",
+  "box": "quest_title",
+  "jp": "ワイバーン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5748",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5758",
+  "box": "quest_client",
+  "jp": "リアラ",
+  "en": ""
+ },
+ {
+  "id": "quest.5760",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5768",
+  "box": "quest_title",
+  "jp": "レッドローパー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.577c",
+  "box": "quest_category",
+  "jp": "船長も修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.578c",
+  "box": "quest_client",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "quest.5798",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.57a8",
+  "box": "quest_title",
+  "jp": "ナイトレイド討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.57bc",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.57cc",
+  "box": "quest_client",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "quest.57d4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.57dc",
+  "box": "quest_title",
+  "jp": "サイノッサス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.57f0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5800",
+  "box": "quest_client",
+  "jp": "ティア",
+  "en": ""
+ },
+ {
+  "id": "quest.5808",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5810",
+  "box": "quest_title",
+  "jp": "テンプルガード討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5824",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5834",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.5840",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5848",
+  "box": "quest_title",
+  "jp": "ムスシプラ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5858",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5868",
+  "box": "quest_client",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "quest.5874",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.587c",
+  "box": "quest_title",
+  "jp": "フレイムバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5890",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.58a0",
+  "box": "quest_client",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "quest.58a8",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.58b8",
+  "box": "quest_title",
+  "jp": "ポルターガイスト討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.58d0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.58e0",
+  "box": "quest_client",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "quest.58e8",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.58f8",
+  "box": "quest_title",
+  "jp": "ワイバーン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5908",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5918",
+  "box": "quest_client",
+  "jp": "ルビア",
+  "en": ""
+ },
+ {
+  "id": "quest.5920",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5928",
+  "box": "quest_title",
+  "jp": "ブーボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5938",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5948",
+  "box": "quest_client",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.5954",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5968",
+  "box": "quest_title",
+  "jp": "シャーキン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5978",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5988",
+  "box": "quest_client",
+  "jp": "チェスター",
+  "en": ""
+ },
+ {
+  "id": "quest.5994",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.599c",
+  "box": "quest_title",
+  "jp": "アイスバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.59b0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.59c0",
+  "box": "quest_client",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "quest.59c8",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.59d0",
+  "box": "quest_title",
+  "jp": "グリロックル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.59e4",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.59f4",
+  "box": "quest_client",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "quest.5a00",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5a08",
+  "box": "quest_title",
+  "jp": "バシリスク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5a18",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5a28",
+  "box": "quest_client",
+  "jp": "プレセア",
+  "en": ""
+ },
+ {
+  "id": "quest.5a34",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5a3c",
+  "box": "quest_title",
+  "jp": "エレノッサス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5a50",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5a60",
+  "box": "quest_client",
+  "jp": "リリス",
+  "en": ""
+ },
+ {
+  "id": "quest.5a68",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5a78",
+  "box": "quest_title",
+  "jp": "グール討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5a84",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5a94",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.5aa0",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5aa8",
+  "box": "quest_title",
+  "jp": "ウィンドスピリッツ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5ac0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5ad0",
+  "box": "quest_client",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "quest.5adc",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5aec",
+  "box": "quest_title",
+  "jp": "ナイトオウル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5b00",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5b10",
+  "box": "quest_client",
+  "jp": "すず",
+  "en": ""
+ },
+ {
+  "id": "quest.5b18",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5b20",
+  "box": "quest_title",
+  "jp": "メデューサローパー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5b38",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5b48",
+  "box": "quest_client",
+  "jp": "エステル",
+  "en": ""
+ },
+ {
+  "id": "quest.5b54",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5b5c",
+  "box": "quest_title",
+  "jp": "スケルトン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5b6c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5b7c",
+  "box": "quest_client",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "quest.5b84",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5b8c",
+  "box": "quest_title",
+  "jp": "ガルーダ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5b9c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5bac",
+  "box": "quest_client",
+  "jp": "ルーティ",
+  "en": ""
+ },
+ {
+  "id": "quest.5bb8",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5bc8",
+  "box": "quest_title",
+  "jp": "スケルトンウォリア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5be0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5bf0",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.5bfc",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5c04",
+  "box": "quest_title",
+  "jp": "ザーザー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5c14",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5c24",
+  "box": "quest_client",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "quest.5c2c",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5c3c",
+  "box": "quest_title",
+  "jp": "フォッシル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5c4c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5c5c",
+  "box": "quest_client",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "quest.5c64",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5c6c",
+  "box": "quest_title",
+  "jp": "ポイズンバット討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5c80",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5c90",
+  "box": "quest_client",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "quest.5c98",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5ca0",
+  "box": "quest_title",
+  "jp": "ハチェットビーク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5cb8",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5cc8",
+  "box": "quest_client",
+  "jp": "キール",
+  "en": ""
+ },
+ {
+  "id": "quest.5cd0",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5cd8",
+  "box": "quest_title",
+  "jp": "ストーンゴレム討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5cec",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5cfc",
+  "box": "quest_client",
+  "jp": "ガイ",
+  "en": ""
+ },
+ {
+  "id": "quest.5d04",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5d0c",
+  "box": "quest_title",
+  "jp": "グリーンローパー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5d24",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5d34",
+  "box": "quest_client",
+  "jp": "ゼロス",
+  "en": ""
+ },
+ {
+  "id": "quest.5d3c",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5d44",
+  "box": "quest_title",
+  "jp": "トレント討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5d54",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5d64",
+  "box": "quest_client",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "quest.5d70",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5d78",
+  "box": "quest_title",
+  "jp": "アイスリザード討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5d8c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5d9c",
+  "box": "quest_client",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "quest.5da4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5dac",
+  "box": "quest_title",
+  "jp": "アイスウルフ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5dc0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5dd0",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.5dd8",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5de0",
+  "box": "quest_title",
+  "jp": "デスビー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5df0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5e00",
+  "box": "quest_client",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "quest.5e08",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5e10",
+  "box": "quest_title",
+  "jp": "カクトゥス討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5e20",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5e30",
+  "box": "quest_client",
+  "jp": "ナナリー",
+  "en": ""
+ },
+ {
+  "id": "quest.5e3c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5e44",
+  "box": "quest_title",
+  "jp": "ウリボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5e54",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5e64",
+  "box": "quest_client",
+  "jp": "ユージーン",
+  "en": ""
+ },
+ {
+  "id": "quest.5e70",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5e84",
+  "box": "quest_title",
+  "jp": "ブリーズスピリッツ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5e9c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5eac",
+  "box": "quest_client",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "quest.5eb4",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5ebc",
+  "box": "quest_title",
+  "jp": "ストーンシーサー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5ed4",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5ee4",
+  "box": "quest_client",
+  "jp": "ジーニアス",
+  "en": ""
+ },
+ {
+  "id": "quest.5ef0",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5ef8",
+  "box": "quest_title",
+  "jp": "ミラゴイル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5f08",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5f18",
+  "box": "quest_client",
+  "jp": "クロエ",
+  "en": ""
+ },
+ {
+  "id": "quest.5f20",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5f28",
+  "box": "quest_title",
+  "jp": "サンドファング討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5f3c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5f4c",
+  "box": "quest_client",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "quest.5f58",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5f60",
+  "box": "quest_title",
+  "jp": "ラップオン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5f70",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5f80",
+  "box": "quest_client",
+  "jp": "ミント",
+  "en": ""
+ },
+ {
+  "id": "quest.5f88",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5f90",
+  "box": "quest_title",
+  "jp": "ローボア討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5fa0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5fb0",
+  "box": "quest_client",
+  "jp": "マオ",
+  "en": ""
+ },
+ {
+  "id": "quest.5fb8",
+  "box": "quest_place",
+  "jp": "１層目から３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.5fcc",
+  "box": "quest_title",
+  "jp": "サラマンダー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.5fe0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.5ff0",
+  "box": "quest_client",
+  "jp": "コレット",
+  "en": ""
+ },
+ {
+  "id": "quest.5ffc",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.600c",
+  "box": "quest_title",
+  "jp": "ガーゴイル討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.601c",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.602c",
+  "box": "quest_client",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "quest.6038",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6048",
+  "box": "quest_title",
+  "jp": "ドライアド討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.6058",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.6068",
+  "box": "quest_client",
+  "jp": "スパーダ",
+  "en": ""
+ },
+ {
+  "id": "quest.6074",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.607c",
+  "box": "quest_title",
+  "jp": "ゾンビ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.6088",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.6098",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.60a0",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.60a8",
+  "box": "quest_title",
+  "jp": "アイススピリッツ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.60c0",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.60d0",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.60dc",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.60e4",
+  "box": "quest_title",
+  "jp": "スティンローパー討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.60fc",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.610c",
+  "box": "quest_client",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "quest.6114",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.611c",
+  "box": "quest_title",
+  "jp": "スノウトレント討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.6130",
+  "box": "quest_category",
+  "jp": "２人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.6140",
+  "box": "quest_client",
+  "jp": "リアラ",
+  "en": ""
+ },
+ {
+  "id": "quest.6148",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6150",
+  "box": "quest_title",
+  "jp": "ブリーズスピリッツ討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.6168",
+  "box": "quest_category",
+  "jp": "３人で修行！",
+  "en": ""
+ },
+ {
+  "id": "quest.6178",
+  "box": "quest_client",
+  "jp": "コングマン",
+  "en": ""
+ },
+ {
+  "id": "quest.6184",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.618c",
+  "box": "quest_title",
+  "jp": "クレス、ミントと救援物資を集めろ",
+  "en": ""
+ },
+ {
+  "id": "quest.61b0",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.61b8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.61c0",
+  "box": "quest_title",
+  "jp": "クレス、ミントと救援物資を集めろ２",
+  "en": ""
+ },
+ {
+  "id": "quest.61e4",
+  "box": "quest_client",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "quest.61ec",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.61f4",
+  "box": "quest_title",
+  "jp": "アーチェのギンモクセイの花収集",
+  "en": ""
+ },
+ {
+  "id": "quest.6214",
+  "box": "quest_client",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "quest.6220",
+  "box": "quest_place",
+  "jp": "２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6228",
+  "box": "quest_title",
+  "jp": "アーチェのベチバーの根収集",
+  "en": ""
+ },
+ {
+  "id": "quest.6244",
+  "box": "quest_client",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "quest.6250",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.6258",
+  "box": "quest_title",
+  "jp": "アーチェのレモン収集",
+  "en": ""
+ },
+ {
+  "id": "quest.6270",
+  "box": "quest_client",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "quest.627c",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6284",
+  "box": "quest_title",
+  "jp": "ルーティへのプレゼント",
+  "en": ""
+ },
+ {
+  "id": "quest.629c",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.62a4",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.62ac",
+  "box": "quest_title",
+  "jp": "ルチルブライトを作成せよ",
+  "en": ""
+ },
+ {
+  "id": "quest.62c8",
+  "box": "quest_client",
+  "jp": "ルーティ",
+  "en": ""
+ },
+ {
+  "id": "quest.62d4",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.62e8",
+  "box": "quest_title",
+  "jp": "フィリアへのプレゼント",
+  "en": ""
+ },
+ {
+  "id": "quest.6300",
+  "box": "quest_client",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "quest.6308",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6310",
+  "box": "quest_title",
+  "jp": "新鮮なタマゴを手に入れろ",
+  "en": ""
+ },
+ {
+  "id": "quest.632c",
+  "box": "quest_client",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "quest.6334",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.6348",
+  "box": "quest_title",
+  "jp": "究極のオムレツ",
+  "en": ""
+ },
+ {
+  "id": "quest.6358",
+  "box": "quest_client",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "quest.6360",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6368",
+  "box": "quest_title",
+  "jp": "アニスの親孝行",
+  "en": ""
+ },
+ {
+  "id": "quest.6378",
+  "box": "quest_client",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "quest.6380",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.6388",
+  "box": "quest_title",
+  "jp": "アニスの親孝行２",
+  "en": ""
+ },
+ {
+  "id": "quest.639c",
+  "box": "quest_client",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "quest.63a4",
+  "box": "quest_place",
+  "jp": "３層目の中腹",
+  "en": ""
+ },
+ {
+  "id": "quest.63b4",
+  "box": "quest_title",
+  "jp": "ハロルドの助手",
+  "en": ""
+ },
+ {
+  "id": "quest.63c4",
+  "box": "quest_client",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "quest.63cc",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.63dc",
+  "box": "quest_title",
+  "jp": "医務室の薬の補充",
+  "en": ""
+ },
+ {
+  "id": "quest.63f0",
+  "box": "quest_client",
+  "jp": "クレア",
+  "en": ""
+ },
+ {
+  "id": "quest.63f8",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.6400",
+  "box": "quest_title",
+  "jp": "食材の補充",
+  "en": ""
+ },
+ {
+  "id": "quest.640c",
+  "box": "quest_client",
+  "jp": "リリス",
+  "en": ""
+ },
+ {
+  "id": "quest.6414",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6424",
+  "box": "quest_title",
+  "jp": "夢の肉天国",
+  "en": ""
+ },
+ {
+  "id": "quest.6430",
+  "box": "quest_client",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "quest.6438",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6440",
+  "box": "quest_title",
+  "jp": "アニーのクレーム",
+  "en": ""
+ },
+ {
+  "id": "quest.6454",
+  "box": "quest_client",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "quest.645c",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.646c",
+  "box": "quest_title",
+  "jp": "ルカの母の味",
+  "en": ""
+ },
+ {
+  "id": "quest.647c",
+  "box": "quest_client",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "quest.6484",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.648c",
+  "box": "quest_title",
+  "jp": "獄門洞の霊水",
+  "en": ""
+ },
+ {
+  "id": "quest.649c",
+  "box": "quest_client",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "quest.64a8",
+  "box": "quest_place",
+  "jp": "２層目の黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.64bc",
+  "box": "quest_title",
+  "jp": "グランマニエからの重要文書",
+  "en": ""
+ },
+ {
+  "id": "quest.64d8",
+  "box": "quest_client",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "quest.64e0",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.64f4",
+  "box": "quest_title",
+  "jp": "バンエルティア号の修理",
+  "en": ""
+ },
+ {
+  "id": "quest.650c",
+  "box": "quest_client",
+  "jp": "ガイ",
+  "en": ""
+ },
+ {
+  "id": "quest.6514",
+  "box": "quest_place",
+  "jp": "２層目の玉座",
+  "en": ""
+ },
+ {
+  "id": "quest.6524",
+  "box": "quest_title",
+  "jp": "災害地へ救援物資を送れ",
+  "en": ""
+ },
+ {
+  "id": "quest.653c",
+  "box": "quest_client",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "quest.6548",
+  "box": "quest_place",
+  "jp": "２層目の東側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.6558",
+  "box": "quest_title",
+  "jp": "オパールの原石の採掘",
+  "en": ""
+ },
+ {
+  "id": "quest.6570",
+  "box": "quest_client",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "quest.657c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.658c",
+  "box": "quest_title",
+  "jp": "カノンノとキノコ狩り",
+  "en": ""
+ },
+ {
+  "id": "quest.65a4",
+  "box": "quest_client",
+  "jp": "カノンノ",
+  "en": ""
+ },
+ {
+  "id": "quest.65b0",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.65c0",
+  "box": "quest_title",
+  "jp": "リフィルの遺跡調査",
+  "en": ""
+ },
+ {
+  "id": "quest.65d4",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.65e0",
+  "box": "quest_place",
+  "jp": "２層目の世界樹の間",
+  "en": ""
+ },
+ {
+  "id": "quest.65f4",
+  "box": "quest_title",
+  "jp": "謎の物質を求めて",
+  "en": ""
+ },
+ {
+  "id": "quest.6608",
+  "box": "quest_client",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "quest.6614",
+  "box": "quest_place",
+  "jp": "２層目の玉座",
+  "en": ""
+ },
+ {
+  "id": "quest.6624",
+  "box": "quest_title",
+  "jp": "フィリアのモンスター調査",
+  "en": ""
+ },
+ {
+  "id": "quest.6640",
+  "box": "quest_client",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "quest.664c",
+  "box": "quest_place",
+  "jp": "４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6654",
+  "box": "quest_title",
+  "jp": "ハロルドからのお使い",
+  "en": ""
+ },
+ {
+  "id": "quest.666c",
+  "box": "quest_client",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "quest.6678",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.6680",
+  "box": "quest_title",
+  "jp": "修士論文のお手伝い",
+  "en": ""
+ },
+ {
+  "id": "quest.6694",
+  "box": "quest_client",
+  "jp": "キール",
+  "en": ""
+ },
+ {
+  "id": "quest.669c",
+  "box": "quest_place",
+  "jp": "1層目",
+  "en": ""
+ },
+ {
+  "id": "quest.66a4",
+  "box": "quest_title",
+  "jp": "アワユキの頭領を救え",
+  "en": ""
+ },
+ {
+  "id": "quest.66bc",
+  "box": "quest_client",
+  "jp": "すず",
+  "en": ""
+ },
+ {
+  "id": "quest.66c4",
+  "box": "quest_place",
+  "jp": "２層目の黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.66d8",
+  "box": "quest_title",
+  "jp": "プレセアの宿題",
+  "en": ""
+ },
+ {
+  "id": "quest.66e8",
+  "box": "quest_client",
+  "jp": "プレセア",
+  "en": ""
+ },
+ {
+  "id": "quest.66f4",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6708",
+  "box": "quest_title",
+  "jp": "ロイドとコレットの学習ノート",
+  "en": ""
+ },
+ {
+  "id": "quest.6728",
+  "box": "quest_client",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "quest.6730",
+  "box": "quest_place",
+  "jp": "２層目の溜まり場１",
+  "en": ""
+ },
+ {
+  "id": "quest.6744",
+  "box": "quest_title",
+  "jp": "ナナリーのパートナー",
+  "en": ""
+ },
+ {
+  "id": "quest.675c",
+  "box": "quest_client",
+  "jp": "ナナリー",
+  "en": ""
+ },
+ {
+  "id": "quest.6768",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6770",
+  "box": "quest_title",
+  "jp": "クラトスと修行",
+  "en": ""
+ },
+ {
+  "id": "quest.6780",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.678c",
+  "box": "quest_place",
+  "jp": "３層目と４層目",
+  "en": ""
+ },
+ {
+  "id": "quest.679c",
+  "box": "quest_title",
+  "jp": "アッシュとの修行",
+  "en": ""
+ },
+ {
+  "id": "quest.67b0",
+  "box": "quest_client",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.67bc",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.67c4",
+  "box": "quest_title",
+  "jp": "ゼロスとのアックスビーク討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.67e4",
+  "box": "quest_client",
+  "jp": "ゼロス",
+  "en": ""
+ },
+ {
+  "id": "quest.67ec",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.67f4",
+  "box": "quest_title",
+  "jp": "カイウスとルビアの討伐依頼",
+  "en": ""
+ },
+ {
+  "id": "quest.6810",
+  "box": "quest_client",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "quest.681c",
+  "box": "quest_place",
+  "jp": "３層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6824",
+  "box": "quest_title",
+  "jp": "リオンとのスケルトン討伐",
+  "en": ""
+ },
+ {
+  "id": "quest.6840",
+  "box": "quest_client",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "quest.6848",
+  "box": "quest_place",
+  "jp": "１層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6850",
+  "box": "quest_title",
+  "jp": "コングマンの筋肉修行",
+  "en": ""
+ },
+ {
+  "id": "quest.6868",
+  "box": "quest_client",
+  "jp": "コングマン",
+  "en": ""
+ },
+ {
+  "id": "quest.6874",
+  "box": "quest_place",
+  "jp": "４層目と５層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6884",
+  "box": "quest_title",
+  "jp": "セネルとクロエの修行",
+  "en": ""
+ },
+ {
+  "id": "quest.689c",
+  "box": "quest_client",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "quest.68a4",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.68b4",
+  "box": "quest_title",
+  "jp": "グランマニエ国からの指令",
+  "en": ""
+ },
+ {
+  "id": "quest.68d0",
+  "box": "quest_client",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "quest.68dc",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.68ec",
+  "box": "quest_title",
+  "jp": "マオの特訓",
+  "en": ""
+ },
+ {
+  "id": "quest.68f8",
+  "box": "quest_client",
+  "jp": "ユージーン",
+  "en": ""
+ },
+ {
+  "id": "quest.6904",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6914",
+  "box": "quest_title",
+  "jp": "ユーリの賛助",
+  "en": ""
+ },
+ {
+  "id": "quest.6924",
+  "box": "quest_client",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "quest.692c",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.693c",
+  "box": "quest_title",
+  "jp": "アッシュとルークの対決の立会い",
+  "en": ""
+ },
+ {
+  "id": "quest.695c",
+  "box": "quest_client",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "quest.6968",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.697c",
+  "box": "quest_title",
+  "jp": "ヴェイグの魔神剣",
+  "en": ""
+ },
+ {
+  "id": "quest.6990",
+  "box": "quest_client",
+  "jp": "クレア",
+  "en": ""
+ },
+ {
+  "id": "quest.6998",
+  "box": "quest_place",
+  "jp": "２層目の黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "quest.69ac",
+  "box": "quest_title",
+  "jp": "パニールの通販",
+  "en": ""
+ },
+ {
+  "id": "quest.69bc",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.69c8",
+  "box": "quest_place",
+  "jp": "２層目の東側奥",
+  "en": ""
+ },
+ {
+  "id": "quest.69d8",
+  "box": "quest_title",
+  "jp": "パニールのおつかい",
+  "en": ""
+ },
+ {
+  "id": "quest.69ec",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.69f8",
+  "box": "quest_place",
+  "jp": "３層目のジャニス・ラボ",
+  "en": ""
+ },
+ {
+  "id": "quest.6a10",
+  "box": "quest_title",
+  "jp": "パニールの楽しみ",
+  "en": ""
+ },
+ {
+  "id": "quest.6a24",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.6a30",
+  "box": "quest_place",
+  "jp": "１層目の東側連絡通路",
+  "en": ""
+ },
+ {
+  "id": "quest.6a48",
+  "box": "quest_title",
+  "jp": "パニールの民間療法",
+  "en": ""
+ },
+ {
+  "id": "quest.6a5c",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.6a68",
+  "box": "quest_place",
+  "jp": "１層目と２層目",
+  "en": ""
+ },
+ {
+  "id": "quest.6a78",
+  "box": "quest_title",
+  "jp": "パニールのパイナップルご飯",
+  "en": ""
+ },
+ {
+  "id": "quest.6a94",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.6aa0",
+  "box": "quest_place",
+  "jp": "全域",
+  "en": ""
+ },
+ {
+  "id": "quest.6aa8",
+  "box": "quest_title",
+  "jp": "レディアントへの扉",
+  "en": ""
+ },
+ {
+  "id": "quest.6abc",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6ac8",
+  "box": "quest_place",
+  "jp": "２層目の世界樹の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6adc",
+  "box": "quest_title",
+  "jp": "輝ける光器（戦士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6af0",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6afc",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.6b0c",
+  "box": "quest_title",
+  "jp": "輝ける光器（剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6b20",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6b2c",
+  "box": "quest_place",
+  "jp": "３層目の奥",
+  "en": ""
+ },
+ {
+  "id": "quest.6b38",
+  "box": "quest_title",
+  "jp": "輝ける光器（魔法剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6b50",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6b5c",
+  "box": "quest_place",
+  "jp": "２層目の東の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6b6c",
+  "box": "quest_title",
+  "jp": "輝ける光器（格闘家）",
+  "en": ""
+ },
+ {
+  "id": "quest.6b84",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6b90",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6ba4",
+  "box": "quest_title",
+  "jp": "輝ける光器（狩人）",
+  "en": ""
+ },
+ {
+  "id": "quest.6bb8",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6bc4",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.6bd8",
+  "box": "quest_title",
+  "jp": "輝ける光器（盗賊）",
+  "en": ""
+ },
+ {
+  "id": "quest.6bec",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6bf8",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.6c0c",
+  "box": "quest_title",
+  "jp": "輝ける光器（忍者）",
+  "en": ""
+ },
+ {
+  "id": "quest.6c20",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6c2c",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6c40",
+  "box": "quest_title",
+  "jp": "輝ける光器（魔術師）",
+  "en": ""
+ },
+ {
+  "id": "quest.6c58",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6c64",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.6c78",
+  "box": "quest_title",
+  "jp": "輝ける光器（僧侶）",
+  "en": ""
+ },
+ {
+  "id": "quest.6c8c",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6c98",
+  "box": "quest_place",
+  "jp": "３層目の奥",
+  "en": ""
+ },
+ {
+  "id": "quest.6ca4",
+  "box": "quest_title",
+  "jp": "輝ける光器（ビショップ）",
+  "en": ""
+ },
+ {
+  "id": "quest.6cc0",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6ccc",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6ce0",
+  "box": "quest_title",
+  "jp": "輝ける光器（双剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6cf8",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6d04",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.6d18",
+  "box": "quest_title",
+  "jp": "輝ける光器（大剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6d30",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6d3c",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.6d50",
+  "box": "quest_title",
+  "jp": "輝ける光器（モンク）",
+  "en": ""
+ },
+ {
+  "id": "quest.6d68",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6d74",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.6d88",
+  "box": "quest_title",
+  "jp": "輝ける光器（海賊）",
+  "en": ""
+ },
+ {
+  "id": "quest.6d9c",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6da8",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.6db8",
+  "box": "quest_title",
+  "jp": "輝ける光器（聖騎士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6dd0",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6ddc",
+  "box": "quest_place",
+  "jp": "２層目の西の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6dec",
+  "box": "quest_title",
+  "jp": "伝説を越えて（戦士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6e04",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6e10",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.6e20",
+  "box": "quest_title",
+  "jp": "伝説を越えて（剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6e38",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6e44",
+  "box": "quest_place",
+  "jp": "３層目の奥",
+  "en": ""
+ },
+ {
+  "id": "quest.6e50",
+  "box": "quest_title",
+  "jp": "伝説を越えて（魔法剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.6e6c",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6e78",
+  "box": "quest_place",
+  "jp": "２層目の東の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6e88",
+  "box": "quest_title",
+  "jp": "伝説を越えて（格闘家）",
+  "en": ""
+ },
+ {
+  "id": "quest.6ea0",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6eac",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6ec0",
+  "box": "quest_title",
+  "jp": "伝説を越えて（狩人）",
+  "en": ""
+ },
+ {
+  "id": "quest.6ed8",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6ee4",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.6ef8",
+  "box": "quest_title",
+  "jp": "伝説を越えて（盗賊）",
+  "en": ""
+ },
+ {
+  "id": "quest.6f10",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6f1c",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.6f30",
+  "box": "quest_title",
+  "jp": "伝説を越えて（忍者）",
+  "en": ""
+ },
+ {
+  "id": "quest.6f48",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6f54",
+  "box": "quest_place",
+  "jp": "６層目の月光の間",
+  "en": ""
+ },
+ {
+  "id": "quest.6f68",
+  "box": "quest_title",
+  "jp": "伝説を越えて（魔術師）",
+  "en": ""
+ },
+ {
+  "id": "quest.6f80",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6f8c",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.6fa0",
+  "box": "quest_title",
+  "jp": "伝説を越えて（僧侶）",
+  "en": ""
+ },
+ {
+  "id": "quest.6fb8",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6fc4",
+  "box": "quest_place",
+  "jp": "３層目の奥",
+  "en": ""
+ },
+ {
+  "id": "quest.6fd0",
+  "box": "quest_title",
+  "jp": "伝説を越えて（ビショップ）",
+  "en": ""
+ },
+ {
+  "id": "quest.6fec",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.6ff8",
+  "box": "quest_place",
+  "jp": "２層目の瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "quest.700c",
+  "box": "quest_title",
+  "jp": "伝説を越えて（双剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.7024",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.7030",
+  "box": "quest_place",
+  "jp": "３層目の世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "quest.7044",
+  "box": "quest_title",
+  "jp": "伝説を越えて（大剣士）",
+  "en": ""
+ },
+ {
+  "id": "quest.705c",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.7068",
+  "box": "quest_place",
+  "jp": "２層目の石切り場",
+  "en": ""
+ },
+ {
+  "id": "quest.707c",
+  "box": "quest_title",
+  "jp": "伝説を越えて（モンク）",
+  "en": ""
+ },
+ {
+  "id": "quest.7094",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.70a0",
+  "box": "quest_place",
+  "jp": "１層目の三途の川",
+  "en": ""
+ },
+ {
+  "id": "quest.70b4",
+  "box": "quest_title",
+  "jp": "伝説を越えて（海賊）",
+  "en": ""
+ },
+ {
+  "id": "quest.70cc",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.70d8",
+  "box": "quest_place",
+  "jp": "１層目の氷の滝",
+  "en": ""
+ },
+ {
+  "id": "quest.70e8",
+  "box": "quest_title",
+  "jp": "伝説を越えて（聖騎士）",
+  "en": ""
+ },
+ {
+  "id": "quest.7100",
+  "box": "quest_client",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "quest.710c",
+  "box": "quest_place",
+  "jp": "２層目の西の間",
+  "en": ""
+ },
+ {
+  "id": "quest.711c",
+  "box": "quest_title",
+  "jp": "野菜のフリットを作れ！",
+  "en": ""
+ },
+ {
+  "id": "quest.7134",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.7140",
+  "box": "quest_title",
+  "jp": "ポトフを作れ！",
+  "en": ""
+ },
+ {
+  "id": "quest.7150",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.715c",
+  "box": "quest_title",
+  "jp": "薬膳鍋を作れ！",
+  "en": ""
+ },
+ {
+  "id": "quest.716c",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ },
+ {
+  "id": "quest.7178",
+  "box": "quest_title",
+  "jp": "フルーツグラタンを作れ！",
+  "en": ""
+ },
+ {
+  "id": "quest.7194",
+  "box": "quest_client",
+  "jp": "パニール",
+  "en": ""
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "id": "npc_mapPerryMine_7.000",
+  "box": "other",
+  "jp": "３層目：ジャニス・ラボ",
+  "en": ""
+ },
+ {
+  "id": "npc_mapPerryMine_7.001",
+  "speaker": "ジャニス",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapPerryMine_7.002",
+  "speaker": "助手",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapPerryMine_7.003",
+  "speaker": "ナディ構成員",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapPerryMine_7.004",
+  "speaker": "#94",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

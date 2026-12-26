@@ -1,0 +1,926 @@
+[
+ {
+  "id": "boot.41d418",
+  "box": "names",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d420",
+  "box": "names",
+  "jp": "剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d428",
+  "box": "names",
+  "jp": "チェスター",
+  "en": ""
+ },
+ {
+  "id": "boot.41d434",
+  "box": "names",
+  "jp": "狩人",
+  "en": ""
+ },
+ {
+  "id": "boot.41d43c",
+  "box": "names",
+  "jp": "ハンター",
+  "en": ""
+ },
+ {
+  "id": "boot.41d448",
+  "box": "names",
+  "jp": "ミント",
+  "en": ""
+ },
+ {
+  "id": "boot.41d450",
+  "box": "names",
+  "jp": "僧侶",
+  "en": ""
+ },
+ {
+  "id": "boot.41d458",
+  "box": "names",
+  "jp": "ヒーラー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d464",
+  "box": "names",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d470",
+  "box": "names",
+  "jp": "魔術師",
+  "en": ""
+ },
+ {
+  "id": "boot.41d478",
+  "box": "names",
+  "jp": "マジックユーザー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d48c",
+  "box": "names",
+  "jp": "すず",
+  "en": ""
+ },
+ {
+  "id": "boot.41d494",
+  "box": "names",
+  "jp": "忍者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d49c",
+  "box": "names",
+  "jp": "雀忍者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4a4",
+  "box": "names",
+  "jp": "ダオス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4ac",
+  "box": "names",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4b4",
+  "box": "names",
+  "jp": "魔法剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4c0",
+  "box": "names",
+  "jp": "英雄志願",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4cc",
+  "box": "names",
+  "jp": "ルーティ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4d8",
+  "box": "names",
+  "jp": "レンズハンター",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4e8",
+  "box": "names",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d4f0",
+  "box": "names",
+  "jp": "謎の凄腕剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d500",
+  "box": "names",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d50c",
+  "box": "names",
+  "jp": "神官",
+  "en": ""
+ },
+ {
+  "id": "boot.41d514",
+  "box": "names",
+  "jp": "研究者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d51c",
+  "box": "names",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d528",
+  "box": "names",
+  "jp": "剣弓戦士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d534",
+  "box": "names",
+  "jp": "王族",
+  "en": ""
+ },
+ {
+  "id": "boot.41d53c",
+  "box": "names",
+  "jp": "リリス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d544",
+  "box": "names",
+  "jp": "料理人",
+  "en": ""
+ },
+ {
+  "id": "boot.41d54c",
+  "box": "names",
+  "jp": "家事手伝い",
+  "en": ""
+ },
+ {
+  "id": "boot.41d558",
+  "box": "names",
+  "jp": "コングマン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d564",
+  "box": "names",
+  "jp": "格闘家",
+  "en": ""
+ },
+ {
+  "id": "boot.41d56c",
+  "box": "names",
+  "jp": "チャンピオン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d57c",
+  "box": "names",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "boot.41d584",
+  "box": "names",
+  "jp": "猟師",
+  "en": ""
+ },
+ {
+  "id": "boot.41d58c",
+  "box": "names",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d594",
+  "box": "names",
+  "jp": "モンク",
+  "en": ""
+ },
+ {
+  "id": "boot.41d59c",
+  "box": "names",
+  "jp": "農民",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5a4",
+  "box": "names",
+  "jp": "キール",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5ac",
+  "box": "names",
+  "jp": "学士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5b4",
+  "box": "names",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5c0",
+  "box": "names",
+  "jp": "海賊",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5c8",
+  "box": "names",
+  "jp": "キャプテン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5d4",
+  "box": "names",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5dc",
+  "box": "names",
+  "jp": "リアラ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5e4",
+  "box": "names",
+  "jp": "聖女",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5ec",
+  "box": "names",
+  "jp": "時をかける少女",
+  "en": ""
+ },
+ {
+  "id": "boot.41d5fc",
+  "box": "names",
+  "jp": "ナナリー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d608",
+  "box": "names",
+  "jp": "弓使い",
+  "en": ""
+ },
+ {
+  "id": "boot.41d610",
+  "box": "names",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "boot.41d61c",
+  "box": "names",
+  "jp": "科学者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d624",
+  "box": "names",
+  "jp": "天才科学者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d630",
+  "box": "names",
+  "jp": "バルバトス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d63c",
+  "box": "names",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "boot.41d644",
+  "box": "names",
+  "jp": "双剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d64c",
+  "box": "names",
+  "jp": "見習い剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d658",
+  "box": "names",
+  "jp": "コレット",
+  "en": ""
+ },
+ {
+  "id": "boot.41d664",
+  "box": "names",
+  "jp": "神子",
+  "en": ""
+ },
+ {
+  "id": "boot.41d66c",
+  "box": "names",
+  "jp": "かけだし神子",
+  "en": ""
+ },
+ {
+  "id": "boot.41d67c",
+  "box": "names",
+  "jp": "ジーニアス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d688",
+  "box": "names",
+  "jp": "天才少年",
+  "en": ""
+ },
+ {
+  "id": "boot.41d694",
+  "box": "names",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6a0",
+  "box": "names",
+  "jp": "教師",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6a8",
+  "box": "names",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6b4",
+  "box": "names",
+  "jp": "傭兵",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6bc",
+  "box": "names",
+  "jp": "ゼロス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6c4",
+  "box": "names",
+  "jp": "魔剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6cc",
+  "box": "names",
+  "jp": "プレセア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6d8",
+  "box": "names",
+  "jp": "戦士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6e0",
+  "box": "names",
+  "jp": "寡黙な娘",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6ec",
+  "box": "names",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d6f8",
+  "box": "names",
+  "jp": "精霊",
+  "en": ""
+ },
+ {
+  "id": "boot.41d700",
+  "box": "names",
+  "jp": "大晶霊",
+  "en": ""
+ },
+ {
+  "id": "boot.41d708",
+  "box": "names",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d714",
+  "box": "names",
+  "jp": "大剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d71c",
+  "box": "names",
+  "jp": "クレア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d724",
+  "box": "names",
+  "jp": "ユージーン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d730",
+  "box": "names",
+  "jp": "槍戦士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d738",
+  "box": "names",
+  "jp": "元隊長",
+  "en": ""
+ },
+ {
+  "id": "boot.41d740",
+  "box": "names",
+  "jp": "マオ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d748",
+  "box": "names",
+  "jp": "術使い",
+  "en": ""
+ },
+ {
+  "id": "boot.41d750",
+  "box": "names",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d758",
+  "box": "names",
+  "jp": "法陣師",
+  "en": ""
+ },
+ {
+  "id": "boot.41d760",
+  "box": "names",
+  "jp": "医者の卵",
+  "en": ""
+ },
+ {
+  "id": "boot.41d76c",
+  "box": "names",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d774",
+  "box": "names",
+  "jp": "探求者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d77c",
+  "box": "names",
+  "jp": "クロエ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d784",
+  "box": "names",
+  "jp": "少女剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d790",
+  "box": "names",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "boot.41d798",
+  "box": "names",
+  "jp": "公爵子息",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7a4",
+  "box": "names",
+  "jp": "ティア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7ac",
+  "box": "names",
+  "jp": "音律士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7b4",
+  "box": "names",
+  "jp": "謎の侵入者",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7c0",
+  "box": "names",
+  "jp": "ガイ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7c8",
+  "box": "names",
+  "jp": "護衛剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7d4",
+  "box": "names",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7e0",
+  "box": "names",
+  "jp": "譜術士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7e8",
+  "box": "names",
+  "jp": "大佐",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7f0",
+  "box": "names",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d7f8",
+  "box": "names",
+  "jp": "人形士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d800",
+  "box": "names",
+  "jp": "元・付き人",
+  "en": ""
+ },
+ {
+  "id": "boot.41d80c",
+  "box": "names",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d818",
+  "box": "names",
+  "jp": "謎の剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d824",
+  "box": "names",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d830",
+  "box": "names",
+  "jp": "リカンツの少年",
+  "en": ""
+ },
+ {
+  "id": "boot.41d840",
+  "box": "names",
+  "jp": "ルビア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d848",
+  "box": "names",
+  "jp": "教会の娘",
+  "en": ""
+ },
+ {
+  "id": "boot.41d854",
+  "box": "names",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d85c",
+  "box": "names",
+  "jp": "商家の息子",
+  "en": ""
+ },
+ {
+  "id": "boot.41d868",
+  "box": "names",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "boot.41d870",
+  "box": "names",
+  "jp": "ガンマン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d87c",
+  "box": "names",
+  "jp": "村長の娘",
+  "en": ""
+ },
+ {
+  "id": "boot.41d888",
+  "box": "names",
+  "jp": "スパーダ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d894",
+  "box": "names",
+  "jp": "不良少年",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8a0",
+  "box": "names",
+  "jp": "カノンノ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8ac",
+  "box": "names",
+  "jp": "おとぎ少女",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8b8",
+  "box": "names",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8c0",
+  "box": "names",
+  "jp": "元・騎士",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8cc",
+  "box": "names",
+  "jp": "エステル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8d8",
+  "box": "names",
+  "jp": "王女",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8e0",
+  "box": "names",
+  "jp": "オーギュスト",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8f0",
+  "box": "names",
+  "jp": "レイチェル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d8fc",
+  "box": "names",
+  "jp": "ヴォイト",
+  "en": ""
+ },
+ {
+  "id": "boot.41d908",
+  "box": "names",
+  "jp": "ヴィヴィアン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d918",
+  "box": "names",
+  "jp": "フォックス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d924",
+  "box": "names",
+  "jp": "ハルベリー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d930",
+  "box": "names",
+  "jp": "ステイサム",
+  "en": ""
+ },
+ {
+  "id": "boot.41d93c",
+  "box": "names",
+  "jp": "ナオミ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d944",
+  "box": "names",
+  "jp": "ディーゼル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d950",
+  "box": "names",
+  "jp": "ロビンライト",
+  "en": ""
+ },
+ {
+  "id": "boot.41d960",
+  "box": "names",
+  "jp": "ムスタファ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d96c",
+  "box": "names",
+  "jp": "盗賊",
+  "en": ""
+ },
+ {
+  "id": "boot.41d974",
+  "box": "names",
+  "jp": "フェイ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d97c",
+  "box": "names",
+  "jp": "マシュー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d988",
+  "box": "names",
+  "jp": "マギー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d990",
+  "box": "names",
+  "jp": "リチャード",
+  "en": ""
+ },
+ {
+  "id": "boot.41d99c",
+  "box": "names",
+  "jp": "ユン",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9a4",
+  "box": "names",
+  "jp": "シーガル",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9b0",
+  "box": "names",
+  "jp": "ロッタ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9b8",
+  "box": "names",
+  "jp": "ハーヴェイ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9c4",
+  "box": "names",
+  "jp": "ビショップ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9d0",
+  "box": "names",
+  "jp": "ウルスラ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9dc",
+  "box": "names",
+  "jp": "ラザー",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9e4",
+  "box": "names",
+  "jp": "ザジ",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9ec",
+  "box": "names",
+  "jp": "トラビス",
+  "en": ""
+ },
+ {
+  "id": "boot.41d9f8",
+  "box": "names",
+  "jp": "サンディ",
+  "en": ""
+ },
+ {
+  "id": "boot.41da04",
+  "box": "names",
+  "jp": "イヅマル",
+  "en": ""
+ },
+ {
+  "id": "boot.41da10",
+  "box": "names",
+  "jp": "リュー・イー",
+  "en": ""
+ },
+ {
+  "id": "boot.41da20",
+  "box": "names",
+  "jp": "バーニー",
+  "en": ""
+ },
+ {
+  "id": "boot.41da2c",
+  "box": "names",
+  "jp": "アラニス",
+  "en": ""
+ },
+ {
+  "id": "boot.41da38",
+  "box": "names",
+  "jp": "パイパー",
+  "en": ""
+ },
+ {
+  "id": "boot.41da44",
+  "box": "names",
+  "jp": "聖騎士",
+  "en": ""
+ },
+ {
+  "id": "boot.41da4c",
+  "box": "names",
+  "jp": "ペール",
+  "en": ""
+ }
+]

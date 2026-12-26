@@ -1,0 +1,22 @@
+[
+ {
+  "id": "npc_mapDenMycetozoan_7.000",
+  "box": "other",
+  "jp": "３層目：粘菌の獣道",
+  "en": ""
+ },
+ {
+  "id": "npc_mapDenMycetozoan_7.001",
+  "speaker": "ジャニス",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapDenMycetozoan_7.002",
+  "speaker": "助手",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

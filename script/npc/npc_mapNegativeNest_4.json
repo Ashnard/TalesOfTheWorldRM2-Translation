@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapNegativeNest_4.000",
+  "box": "other",
+  "jp": "２層目：暴食の間",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNegativeNest_4.001",
+  "speaker": "#99",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

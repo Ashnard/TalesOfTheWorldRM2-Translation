@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapNiataMonad_2.000",
+  "box": "other",
+  "jp": "２層目：モナド・テンプレート",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNiataMonad_2.001",
+  "speaker": "#73",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

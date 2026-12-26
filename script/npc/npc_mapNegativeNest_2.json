@@ -1,0 +1,15 @@
+[
+ {
+  "id": "npc_mapNegativeNest_2.000",
+  "box": "other",
+  "jp": "２層目：傲慢の間",
+  "en": ""
+ },
+ {
+  "id": "npc_mapNegativeNest_2.001",
+  "speaker": "#98",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

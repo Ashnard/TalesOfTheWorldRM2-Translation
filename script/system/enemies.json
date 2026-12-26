@@ -1,0 +1,1988 @@
+[
+ {
+  "id": "boot.412794",
+  "box": "enemies",
+  "jp": "属性弱体(光)",
+  "en": ""
+ },
+ {
+  "id": "boot.4127a4",
+  "box": "enemies",
+  "jp": "防御属性弱体化(光)",
+  "en": ""
+ },
+ {
+  "id": "boot.4127b8",
+  "box": "enemies",
+  "jp": "弱体属性が光属性になります",
+  "en": ""
+ },
+ {
+  "id": "boot.4127d4",
+  "box": "enemies",
+  "jp": "属性弱体(闇)",
+  "en": ""
+ },
+ {
+  "id": "boot.4127e4",
+  "box": "enemies",
+  "jp": "防御属性弱体化(闇)",
+  "en": ""
+ },
+ {
+  "id": "boot.4127f8",
+  "box": "enemies",
+  "jp": "弱体属性が闇属性になります",
+  "en": ""
+ },
+ {
+  "id": "boot.412814",
+  "box": "enemies",
+  "jp": "追加効果(毒)",
+  "en": ""
+ },
+ {
+  "id": "boot.412824",
+  "box": "enemies",
+  "jp": "毒効果%d％",
+  "en": ""
+ },
+ {
+  "id": "boot.412830",
+  "box": "enemies",
+  "jp": "確率で、攻撃を与えられた敵が毒状態になります",
+  "en": ""
+ },
+ {
+  "id": "boot.412860",
+  "box": "enemies",
+  "jp": "追加効果(麻痺)",
+  "en": ""
+ },
+ {
+  "id": "boot.412870",
+  "box": "enemies",
+  "jp": "麻痺効果%d％",
+  "en": ""
+ },
+ {
+  "id": "boot.412880",
+  "box": "enemies",
+  "jp": "確率で、攻撃を与えられた敵が麻痺状態になります",
+  "en": ""
+ },
+ {
+  "id": "boot.4128b0",
+  "box": "enemies",
+  "jp": "クリティカル率増Lv1",
+  "en": ""
+ },
+ {
+  "id": "boot.4128c4",
+  "box": "enemies",
+  "jp": "クリティカル%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.4128dc",
+  "box": "enemies",
+  "jp": "クリティカル率が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.4128f8",
+  "box": "enemies",
+  "jp": "クリティカル率増Lv2",
+  "en": ""
+ },
+ {
+  "id": "boot.41290c",
+  "box": "enemies",
+  "jp": "クリティカル率増Lv3",
+  "en": ""
+ },
+ {
+  "id": "boot.412920",
+  "box": "enemies",
+  "jp": "詠唱時間減",
+  "en": ""
+ },
+ {
+  "id": "boot.41292c",
+  "box": "enemies",
+  "jp": "詠唱時間%d％短縮",
+  "en": ""
+ },
+ {
+  "id": "boot.412940",
+  "box": "enemies",
+  "jp": "詠唱速度が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412958",
+  "box": "enemies",
+  "jp": "逃走時間短縮",
+  "en": ""
+ },
+ {
+  "id": "boot.412968",
+  "box": "enemies",
+  "jp": "逃走時間%d％短縮",
+  "en": ""
+ },
+ {
+  "id": "boot.41297c",
+  "box": "enemies",
+  "jp": "逃走時間を短縮します",
+  "en": ""
+ },
+ {
+  "id": "boot.412994",
+  "box": "enemies",
+  "jp": "ガード強化",
+  "en": ""
+ },
+ {
+  "id": "boot.4129a0",
+  "box": "enemies",
+  "jp": "ガード強化＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.4129b0",
+  "box": "enemies",
+  "jp": "ガードブレイクが発生するまでの回数を増加します",
+  "en": ""
+ },
+ {
+  "id": "boot.4129e0",
+  "box": "enemies",
+  "jp": "ガード破壊",
+  "en": ""
+ },
+ {
+  "id": "boot.4129ec",
+  "box": "enemies",
+  "jp": "ガード破壊＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.4129fc",
+  "box": "enemies",
+  "jp": "ガードブレイクを発生させやすくします",
+  "en": ""
+ },
+ {
+  "id": "boot.412a24",
+  "box": "enemies",
+  "jp": "アーマー強化",
+  "en": ""
+ },
+ {
+  "id": "boot.412a34",
+  "box": "enemies",
+  "jp": "仰け反り耐性＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412a48",
+  "box": "enemies",
+  "jp": "一定回数仰け反らなくなります",
+  "en": ""
+ },
+ {
+  "id": "boot.412a68",
+  "box": "enemies",
+  "jp": "アーマー破壊",
+  "en": ""
+ },
+ {
+  "id": "boot.412a78",
+  "box": "enemies",
+  "jp": "仰け反り耐性破壊＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412a90",
+  "box": "enemies",
+  "jp": "敵の仰け反り耐性を下げます",
+  "en": ""
+ },
+ {
+  "id": "boot.412aac",
+  "box": "enemies",
+  "jp": "TP消費減少Lv1",
+  "en": ""
+ },
+ {
+  "id": "boot.412abc",
+  "box": "enemies",
+  "jp": "ＴＰ消費量%d％軽減",
+  "en": ""
+ },
+ {
+  "id": "boot.412ad0",
+  "box": "enemies",
+  "jp": "術技のTP消費量が減少します",
+  "en": ""
+ },
+ {
+  "id": "boot.412aec",
+  "box": "enemies",
+  "jp": "TP消費減少Lv2",
+  "en": ""
+ },
+ {
+  "id": "boot.412afc",
+  "box": "enemies",
+  "jp": "TP消費減少Lv3",
+  "en": ""
+ },
+ {
+  "id": "boot.412b0c",
+  "box": "enemies",
+  "jp": "TP回復",
+  "en": ""
+ },
+ {
+  "id": "boot.412b14",
+  "box": "enemies",
+  "jp": "リザルトTP回復量%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412b30",
+  "box": "enemies",
+  "jp": "リザルト時のTP回復量を増加します。",
+  "en": ""
+ },
+ {
+  "id": "boot.412b54",
+  "box": "enemies",
+  "jp": "TP吸収",
+  "en": ""
+ },
+ {
+  "id": "boot.412b5c",
+  "box": "enemies",
+  "jp": "通常攻撃時TP回復量＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412b74",
+  "box": "enemies",
+  "jp": "攻撃時のTP回復量を増加します",
+  "en": ""
+ },
+ {
+  "id": "boot.412b94",
+  "box": "enemies",
+  "jp": "敏捷増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412ba0",
+  "box": "enemies",
+  "jp": "敏捷＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412bac",
+  "box": "enemies",
+  "jp": "敏捷が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412bc0",
+  "box": "enemies",
+  "jp": "運増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412bc8",
+  "box": "enemies",
+  "jp": "運＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412bd0",
+  "box": "enemies",
+  "jp": "運が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412be0",
+  "box": "enemies",
+  "jp": "攻撃力減少",
+  "en": ""
+ },
+ {
+  "id": "boot.412bec",
+  "box": "enemies",
+  "jp": "武器性能%d％減少",
+  "en": ""
+ },
+ {
+  "id": "boot.412c00",
+  "box": "enemies",
+  "jp": "物理攻撃力が減少します",
+  "en": ""
+ },
+ {
+  "id": "boot.412c18",
+  "box": "enemies",
+  "jp": "防御力減少",
+  "en": ""
+ },
+ {
+  "id": "boot.412c24",
+  "box": "enemies",
+  "jp": "防具性能%d％減少",
+  "en": ""
+ },
+ {
+  "id": "boot.412c38",
+  "box": "enemies",
+  "jp": "物理防御力が減少します",
+  "en": ""
+ },
+ {
+  "id": "boot.412c50",
+  "box": "enemies",
+  "jp": "フィールド移動",
+  "en": ""
+ },
+ {
+  "id": "boot.412c60",
+  "box": "enemies",
+  "jp": "フィールド移動速度%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412c7c",
+  "box": "enemies",
+  "jp": "フィールド移動力が増加します",
+  "en": ""
+ },
+ {
+  "id": "boot.412c9c",
+  "box": "enemies",
+  "jp": "経験値増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412ca8",
+  "box": "enemies",
+  "jp": "獲得経験値%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412cbc",
+  "box": "enemies",
+  "jp": "戦闘終了後にEXPボーナスが追加されます",
+  "en": ""
+ },
+ {
+  "id": "boot.412ce4",
+  "box": "enemies",
+  "jp": "グレードアップ",
+  "en": ""
+ },
+ {
+  "id": "boot.412cf4",
+  "box": "enemies",
+  "jp": "獲得グレードポイント%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412d14",
+  "box": "enemies",
+  "jp": "グレードポイントにボーナスが追加されます",
+  "en": ""
+ },
+ {
+  "id": "boot.412d40",
+  "box": "enemies",
+  "jp": "リミット増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412d50",
+  "box": "enemies",
+  "jp": "オーバーリミッツ%d％加算",
+  "en": ""
+ },
+ {
+  "id": "boot.412d6c",
+  "box": "enemies",
+  "jp": "リミットゲージにボーナスが付加します",
+  "en": ""
+ },
+ {
+  "id": "boot.412d94",
+  "box": "enemies",
+  "jp": "獲得ガルド増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412da4",
+  "box": "enemies",
+  "jp": "獲得ガルド%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412db8",
+  "box": "enemies",
+  "jp": "戦闘終了時にガルドが多くもらえます",
+  "en": ""
+ },
+ {
+  "id": "boot.412ddc",
+  "box": "enemies",
+  "jp": "レア取得率増Lv1",
+  "en": ""
+ },
+ {
+  "id": "boot.412dec",
+  "box": "enemies",
+  "jp": "レア獲得率%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412e00",
+  "box": "enemies",
+  "jp": "レア、ユニークへの変化率が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412e28",
+  "box": "enemies",
+  "jp": "レア取得率増Lv2",
+  "en": ""
+ },
+ {
+  "id": "boot.412e38",
+  "box": "enemies",
+  "jp": "レア取得率増Lv3",
+  "en": ""
+ },
+ {
+  "id": "boot.412e48",
+  "box": "enemies",
+  "jp": "レア取得率増Lv4",
+  "en": ""
+ },
+ {
+  "id": "boot.412e58",
+  "box": "enemies",
+  "jp": "レア取得率増Lv5",
+  "en": ""
+ },
+ {
+  "id": "boot.412e68",
+  "box": "enemies",
+  "jp": "付加効果アップ",
+  "en": ""
+ },
+ {
+  "id": "boot.412e78",
+  "box": "enemies",
+  "jp": "レア装備スキル数＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412e90",
+  "box": "enemies",
+  "jp": "複数のスキル付き装備が落ちやすくなります",
+  "en": ""
+ },
+ {
+  "id": "boot.412ebc",
+  "box": "enemies",
+  "jp": "アイテム収集",
+  "en": ""
+ },
+ {
+  "id": "boot.412ecc",
+  "box": "enemies",
+  "jp": "アイテム獲得率%d％増加",
+  "en": ""
+ },
+ {
+  "id": "boot.412ee4",
+  "box": "enemies",
+  "jp": "モンスターのアイテムドロップ率が上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412f10",
+  "box": "enemies",
+  "jp": "料理スキル上昇",
+  "en": ""
+ },
+ {
+  "id": "boot.412f20",
+  "box": "enemies",
+  "jp": "料理スキル＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412f30",
+  "box": "enemies",
+  "jp": "調理生産スキルが上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412f4c",
+  "box": "enemies",
+  "jp": "道具スキル上昇",
+  "en": ""
+ },
+ {
+  "id": "boot.412f5c",
+  "box": "enemies",
+  "jp": "道具スキル＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412f6c",
+  "box": "enemies",
+  "jp": "道具生産スキルが上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412f88",
+  "box": "enemies",
+  "jp": "鍛冶スキル上昇",
+  "en": ""
+ },
+ {
+  "id": "boot.412f98",
+  "box": "enemies",
+  "jp": "鍛冶スキル＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412fa8",
+  "box": "enemies",
+  "jp": "鍛冶生産スキルが上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.412fc4",
+  "box": "enemies",
+  "jp": "服飾スキル上昇",
+  "en": ""
+ },
+ {
+  "id": "boot.412fd4",
+  "box": "enemies",
+  "jp": "服飾スキル＋%d",
+  "en": ""
+ },
+ {
+  "id": "boot.412fe4",
+  "box": "enemies",
+  "jp": "服飾生産スキルが上昇します",
+  "en": ""
+ },
+ {
+  "id": "boot.413000",
+  "box": "enemies",
+  "jp": "無し",
+  "en": ""
+ },
+ {
+  "id": "boot.413010",
+  "box": "enemies",
+  "jp": "クレス",
+  "en": ""
+ },
+ {
+  "id": "boot.413028",
+  "box": "enemies",
+  "jp": "チェスター",
+  "en": ""
+ },
+ {
+  "id": "boot.413044",
+  "box": "enemies",
+  "jp": "ミント",
+  "en": ""
+ },
+ {
+  "id": "boot.41305c",
+  "box": "enemies",
+  "jp": "アーチェ",
+  "en": ""
+ },
+ {
+  "id": "boot.413078",
+  "box": "enemies",
+  "jp": "すず",
+  "en": ""
+ },
+ {
+  "id": "boot.413090",
+  "box": "enemies",
+  "jp": "ダオス",
+  "en": ""
+ },
+ {
+  "id": "boot.4130a8",
+  "box": "enemies",
+  "jp": "スタン",
+  "en": ""
+ },
+ {
+  "id": "boot.4130c0",
+  "box": "enemies",
+  "jp": "ルーティ",
+  "en": ""
+ },
+ {
+  "id": "boot.4130dc",
+  "box": "enemies",
+  "jp": "リオン",
+  "en": ""
+ },
+ {
+  "id": "boot.4130f4",
+  "box": "enemies",
+  "jp": "フィリア",
+  "en": ""
+ },
+ {
+  "id": "boot.413110",
+  "box": "enemies",
+  "jp": "ウッドロウ",
+  "en": ""
+ },
+ {
+  "id": "boot.41312c",
+  "box": "enemies",
+  "jp": "リリス",
+  "en": ""
+ },
+ {
+  "id": "boot.413144",
+  "box": "enemies",
+  "jp": "コングマン",
+  "en": ""
+ },
+ {
+  "id": "boot.413160",
+  "box": "enemies",
+  "jp": "リッド",
+  "en": ""
+ },
+ {
+  "id": "boot.413174",
+  "box": "enemies",
+  "jp": "ファラ",
+  "en": ""
+ },
+ {
+  "id": "boot.41318c",
+  "box": "enemies",
+  "jp": "キール",
+  "en": ""
+ },
+ {
+  "id": "boot.4131a4",
+  "box": "enemies",
+  "jp": "チャット",
+  "en": ""
+ },
+ {
+  "id": "boot.4131c0",
+  "box": "enemies",
+  "jp": "カイル",
+  "en": ""
+ },
+ {
+  "id": "boot.4131d8",
+  "box": "enemies",
+  "jp": "リアラ",
+  "en": ""
+ },
+ {
+  "id": "boot.4131f0",
+  "box": "enemies",
+  "jp": "ナナリー",
+  "en": ""
+ },
+ {
+  "id": "boot.41320c",
+  "box": "enemies",
+  "jp": "ハロルド",
+  "en": ""
+ },
+ {
+  "id": "boot.413228",
+  "box": "enemies",
+  "jp": "バルバトス",
+  "en": ""
+ },
+ {
+  "id": "boot.413248",
+  "box": "enemies",
+  "jp": "ロイド",
+  "en": ""
+ },
+ {
+  "id": "boot.413260",
+  "box": "enemies",
+  "jp": "コレット",
+  "en": ""
+ },
+ {
+  "id": "boot.41327c",
+  "box": "enemies",
+  "jp": "ジーニアス",
+  "en": ""
+ },
+ {
+  "id": "boot.413298",
+  "box": "enemies",
+  "jp": "リフィル",
+  "en": ""
+ },
+ {
+  "id": "boot.4132b4",
+  "box": "enemies",
+  "jp": "クラトス",
+  "en": ""
+ },
+ {
+  "id": "boot.4132d0",
+  "box": "enemies",
+  "jp": "ゼロス",
+  "en": ""
+ },
+ {
+  "id": "boot.4132e8",
+  "box": "enemies",
+  "jp": "プレセア",
+  "en": ""
+ },
+ {
+  "id": "boot.413304",
+  "box": "enemies",
+  "jp": "セルシウス",
+  "en": ""
+ },
+ {
+  "id": "boot.413320",
+  "box": "enemies",
+  "jp": "ヴェイグ",
+  "en": ""
+ },
+ {
+  "id": "boot.41333c",
+  "box": "enemies",
+  "jp": "クレア",
+  "en": ""
+ },
+ {
+  "id": "boot.413354",
+  "box": "enemies",
+  "jp": "ユージーン",
+  "en": ""
+ },
+ {
+  "id": "boot.413370",
+  "box": "enemies",
+  "jp": "マオ",
+  "en": ""
+ },
+ {
+  "id": "boot.413384",
+  "box": "enemies",
+  "jp": "アニー",
+  "en": ""
+ },
+ {
+  "id": "boot.41339c",
+  "box": "enemies",
+  "jp": "セネル",
+  "en": ""
+ },
+ {
+  "id": "boot.4133b4",
+  "box": "enemies",
+  "jp": "クロエ",
+  "en": ""
+ },
+ {
+  "id": "boot.4133cc",
+  "box": "enemies",
+  "jp": "ルーク",
+  "en": ""
+ },
+ {
+  "id": "boot.4133e4",
+  "box": "enemies",
+  "jp": "ティア",
+  "en": ""
+ },
+ {
+  "id": "boot.4133fc",
+  "box": "enemies",
+  "jp": "ガイ",
+  "en": ""
+ },
+ {
+  "id": "boot.413410",
+  "box": "enemies",
+  "jp": "ジェイド",
+  "en": ""
+ },
+ {
+  "id": "boot.41342c",
+  "box": "enemies",
+  "jp": "アニス",
+  "en": ""
+ },
+ {
+  "id": "boot.413444",
+  "box": "enemies",
+  "jp": "アッシュ",
+  "en": ""
+ },
+ {
+  "id": "boot.413460",
+  "box": "enemies",
+  "jp": "カイウス",
+  "en": ""
+ },
+ {
+  "id": "boot.41347c",
+  "box": "enemies",
+  "jp": "ルビア",
+  "en": ""
+ },
+ {
+  "id": "boot.413494",
+  "box": "enemies",
+  "jp": "ルカ",
+  "en": ""
+ },
+ {
+  "id": "boot.4134ac",
+  "box": "enemies",
+  "jp": "イリア",
+  "en": ""
+ },
+ {
+  "id": "boot.4134c4",
+  "box": "enemies",
+  "jp": "スパーダ",
+  "en": ""
+ },
+ {
+  "id": "boot.4134e0",
+  "box": "enemies",
+  "jp": "カノンノ",
+  "en": ""
+ },
+ {
+  "id": "boot.4134fc",
+  "box": "enemies",
+  "jp": "ユーリ",
+  "en": ""
+ },
+ {
+  "id": "boot.413514",
+  "box": "enemies",
+  "jp": "エステル",
+  "en": ""
+ },
+ {
+  "id": "boot.413530",
+  "box": "enemies",
+  "jp": "男：戦士",
+  "en": ""
+ },
+ {
+  "id": "boot.413544",
+  "box": "enemies",
+  "jp": "女：戦士",
+  "en": ""
+ },
+ {
+  "id": "boot.413558",
+  "box": "enemies",
+  "jp": "男：剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41356c",
+  "box": "enemies",
+  "jp": "女：剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.413580",
+  "box": "enemies",
+  "jp": "男：魔法剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.413598",
+  "box": "enemies",
+  "jp": "女：魔法剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.4135b0",
+  "box": "enemies",
+  "jp": "男：格闘家",
+  "en": ""
+ },
+ {
+  "id": "boot.4135c4",
+  "box": "enemies",
+  "jp": "女：格闘家",
+  "en": ""
+ },
+ {
+  "id": "boot.4135d8",
+  "box": "enemies",
+  "jp": "男：狩人",
+  "en": ""
+ },
+ {
+  "id": "boot.4135ec",
+  "box": "enemies",
+  "jp": "女：狩人",
+  "en": ""
+ },
+ {
+  "id": "boot.413600",
+  "box": "enemies",
+  "jp": "男：盗賊",
+  "en": ""
+ },
+ {
+  "id": "boot.413614",
+  "box": "enemies",
+  "jp": "女：盗賊",
+  "en": ""
+ },
+ {
+  "id": "boot.413628",
+  "box": "enemies",
+  "jp": "男：忍者",
+  "en": ""
+ },
+ {
+  "id": "boot.41363c",
+  "box": "enemies",
+  "jp": "女：忍者",
+  "en": ""
+ },
+ {
+  "id": "boot.413650",
+  "box": "enemies",
+  "jp": "男：魔術師",
+  "en": ""
+ },
+ {
+  "id": "boot.413664",
+  "box": "enemies",
+  "jp": "女：魔術師",
+  "en": ""
+ },
+ {
+  "id": "boot.413678",
+  "box": "enemies",
+  "jp": "男：僧侶",
+  "en": ""
+ },
+ {
+  "id": "boot.41368c",
+  "box": "enemies",
+  "jp": "女：僧侶",
+  "en": ""
+ },
+ {
+  "id": "boot.4136a0",
+  "box": "enemies",
+  "jp": "男：ビショップ",
+  "en": ""
+ },
+ {
+  "id": "boot.4136b8",
+  "box": "enemies",
+  "jp": "女：ビショップ",
+  "en": ""
+ },
+ {
+  "id": "boot.4136d0",
+  "box": "enemies",
+  "jp": "男：双剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.4136e4",
+  "box": "enemies",
+  "jp": "女：双剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.4136f8",
+  "box": "enemies",
+  "jp": "男：大剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.41370c",
+  "box": "enemies",
+  "jp": "女：大剣士",
+  "en": ""
+ },
+ {
+  "id": "boot.413720",
+  "box": "enemies",
+  "jp": "男：モンク",
+  "en": ""
+ },
+ {
+  "id": "boot.413734",
+  "box": "enemies",
+  "jp": "女：モンク",
+  "en": ""
+ },
+ {
+  "id": "boot.413748",
+  "box": "enemies",
+  "jp": "男：パイレーツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413760",
+  "box": "enemies",
+  "jp": "女：パイレーツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413778",
+  "box": "enemies",
+  "jp": "男：聖騎士",
+  "en": ""
+ },
+ {
+  "id": "boot.41378c",
+  "box": "enemies",
+  "jp": "女：聖騎士",
+  "en": ""
+ },
+ {
+  "id": "boot.4137a0",
+  "box": "enemies",
+  "jp": "ゲコゲコ",
+  "en": ""
+ },
+ {
+  "id": "boot.4137b4",
+  "box": "enemies",
+  "jp": "レドゲコ",
+  "en": ""
+ },
+ {
+  "id": "boot.4137c8",
+  "box": "enemies",
+  "jp": "ゲルゲコ",
+  "en": ""
+ },
+ {
+  "id": "boot.4137dc",
+  "box": "enemies",
+  "jp": "オタオタ",
+  "en": ""
+ },
+ {
+  "id": "boot.4137f0",
+  "box": "enemies",
+  "jp": "オタブル",
+  "en": ""
+ },
+ {
+  "id": "boot.413804",
+  "box": "enemies",
+  "jp": "オタレド",
+  "en": ""
+ },
+ {
+  "id": "boot.413818",
+  "box": "enemies",
+  "jp": "チャージトータス",
+  "en": ""
+ },
+ {
+  "id": "boot.41383c",
+  "box": "enemies",
+  "jp": "タイラントタス",
+  "en": ""
+ },
+ {
+  "id": "boot.413854",
+  "box": "enemies",
+  "jp": "ネコント",
+  "en": ""
+ },
+ {
+  "id": "boot.413868",
+  "box": "enemies",
+  "jp": "ウオント",
+  "en": ""
+ },
+ {
+  "id": "boot.41387c",
+  "box": "enemies",
+  "jp": "コリュンティス",
+  "en": ""
+ },
+ {
+  "id": "boot.413894",
+  "box": "enemies",
+  "jp": "キアノランティス",
+  "en": ""
+ },
+ {
+  "id": "boot.4138b0",
+  "box": "enemies",
+  "jp": "ゲオプシティス",
+  "en": ""
+ },
+ {
+  "id": "boot.4138c8",
+  "box": "enemies",
+  "jp": "バシリスク",
+  "en": ""
+ },
+ {
+  "id": "boot.4138dc",
+  "box": "enemies",
+  "jp": "サラマンダー",
+  "en": ""
+ },
+ {
+  "id": "boot.4138f4",
+  "box": "enemies",
+  "jp": "アイスリザード",
+  "en": ""
+ },
+ {
+  "id": "boot.41390c",
+  "box": "enemies",
+  "jp": "ウルフ",
+  "en": ""
+ },
+ {
+  "id": "boot.41391c",
+  "box": "enemies",
+  "jp": "ガルムウルフ",
+  "en": ""
+ },
+ {
+  "id": "boot.413934",
+  "box": "enemies",
+  "jp": "アイスウルフ",
+  "en": ""
+ },
+ {
+  "id": "boot.41394c",
+  "box": "enemies",
+  "jp": "ナイトレイド",
+  "en": ""
+ },
+ {
+  "id": "boot.413964",
+  "box": "enemies",
+  "jp": "アックスビーク",
+  "en": ""
+ },
+ {
+  "id": "boot.41397c",
+  "box": "enemies",
+  "jp": "ハチェットビーク",
+  "en": ""
+ },
+ {
+  "id": "boot.413998",
+  "box": "enemies",
+  "jp": "グロスベルヴァ",
+  "en": ""
+ },
+ {
+  "id": "boot.4139b8",
+  "box": "enemies",
+  "jp": "グレルホルン",
+  "en": ""
+ },
+ {
+  "id": "boot.4139d0",
+  "box": "enemies",
+  "jp": "サイノッサス",
+  "en": ""
+ },
+ {
+  "id": "boot.4139e8",
+  "box": "enemies",
+  "jp": "アマードボア",
+  "en": ""
+ },
+ {
+  "id": "boot.413a00",
+  "box": "enemies",
+  "jp": "エレノッサス",
+  "en": ""
+ },
+ {
+  "id": "boot.413a18",
+  "box": "enemies",
+  "jp": "ストーンゴレム",
+  "en": ""
+ },
+ {
+  "id": "boot.413a38",
+  "box": "enemies",
+  "jp": "ラーヴァゴレム",
+  "en": ""
+ },
+ {
+  "id": "boot.413a50",
+  "box": "enemies",
+  "jp": "ウドゴレム",
+  "en": ""
+ },
+ {
+  "id": "boot.413a64",
+  "box": "enemies",
+  "jp": "クラブス",
+  "en": ""
+ },
+ {
+  "id": "boot.413a78",
+  "box": "enemies",
+  "jp": "ドレッドクラブ",
+  "en": ""
+ },
+ {
+  "id": "boot.413a90",
+  "box": "enemies",
+  "jp": "キラービー",
+  "en": ""
+ },
+ {
+  "id": "boot.413aac",
+  "box": "enemies",
+  "jp": "デスビー",
+  "en": ""
+ },
+ {
+  "id": "boot.413ac0",
+  "box": "enemies",
+  "jp": "デスビーナイツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413ad8",
+  "box": "enemies",
+  "jp": "ポルターガイスト",
+  "en": ""
+ },
+ {
+  "id": "boot.413af4",
+  "box": "enemies",
+  "jp": "ラップオン",
+  "en": ""
+ },
+ {
+  "id": "boot.413b08",
+  "box": "enemies",
+  "jp": "サンドワーム",
+  "en": ""
+ },
+ {
+  "id": "boot.413b20",
+  "box": "enemies",
+  "jp": "ロックワーム",
+  "en": ""
+ },
+ {
+  "id": "boot.413b38",
+  "box": "enemies",
+  "jp": "ガーゴイル",
+  "en": ""
+ },
+ {
+  "id": "boot.413b4c",
+  "box": "enemies",
+  "jp": "ミラゴイル",
+  "en": ""
+ },
+ {
+  "id": "boot.413b60",
+  "box": "enemies",
+  "jp": "ペデスタル",
+  "en": ""
+ },
+ {
+  "id": "boot.413b7c",
+  "box": "enemies",
+  "jp": "ドレステブル",
+  "en": ""
+ },
+ {
+  "id": "boot.413b94",
+  "box": "enemies",
+  "jp": "スティンローパー",
+  "en": ""
+ },
+ {
+  "id": "boot.413bb0",
+  "box": "enemies",
+  "jp": "レッドローパー",
+  "en": ""
+ },
+ {
+  "id": "boot.413bc8",
+  "box": "enemies",
+  "jp": "グリーンローパー",
+  "en": ""
+ },
+ {
+  "id": "boot.413be4",
+  "box": "enemies",
+  "jp": "メデューサローパー",
+  "en": ""
+ },
+ {
+  "id": "boot.413c00",
+  "box": "enemies",
+  "jp": "フォッシル",
+  "en": ""
+ },
+ {
+  "id": "boot.413c14",
+  "box": "enemies",
+  "jp": "グリロックル",
+  "en": ""
+ },
+ {
+  "id": "boot.413c2c",
+  "box": "enemies",
+  "jp": "ロックル",
+  "en": ""
+ },
+ {
+  "id": "boot.413c40",
+  "box": "enemies",
+  "jp": "ライニネール",
+  "en": ""
+ },
+ {
+  "id": "boot.413c58",
+  "box": "enemies",
+  "jp": "バット",
+  "en": ""
+ },
+ {
+  "id": "boot.413c68",
+  "box": "enemies",
+  "jp": "フレイムバット",
+  "en": ""
+ },
+ {
+  "id": "boot.413c80",
+  "box": "enemies",
+  "jp": "アイスバット",
+  "en": ""
+ },
+ {
+  "id": "boot.413c98",
+  "box": "enemies",
+  "jp": "ポイズンバット",
+  "en": ""
+ },
+ {
+  "id": "boot.413cb0",
+  "box": "enemies",
+  "jp": "ガルーダ",
+  "en": ""
+ },
+ {
+  "id": "boot.413cc4",
+  "box": "enemies",
+  "jp": "グラスルーダ",
+  "en": ""
+ },
+ {
+  "id": "boot.413cdc",
+  "box": "enemies",
+  "jp": "ナイトオウル",
+  "en": ""
+ },
+ {
+  "id": "boot.413cf4",
+  "box": "enemies",
+  "jp": "ウッドルーダ",
+  "en": ""
+ },
+ {
+  "id": "boot.413d0c",
+  "box": "enemies",
+  "jp": "チュンチュン",
+  "en": ""
+ },
+ {
+  "id": "boot.413d24",
+  "box": "enemies",
+  "jp": "ボーボー",
+  "en": ""
+ },
+ {
+  "id": "boot.413d38",
+  "box": "enemies",
+  "jp": "ワイバーン",
+  "en": ""
+ },
+ {
+  "id": "boot.413d4c",
+  "box": "enemies",
+  "jp": "ドレイク",
+  "en": ""
+ },
+ {
+  "id": "boot.413d60",
+  "box": "enemies",
+  "jp": "コパン",
+  "en": ""
+ },
+ {
+  "id": "boot.413d78",
+  "box": "enemies",
+  "jp": "ウリボア",
+  "en": ""
+ },
+ {
+  "id": "boot.413d8c",
+  "box": "enemies",
+  "jp": "チューパン",
+  "en": ""
+ },
+ {
+  "id": "boot.413da8",
+  "box": "enemies",
+  "jp": "ローボア",
+  "en": ""
+ },
+ {
+  "id": "boot.413dbc",
+  "box": "enemies",
+  "jp": "デカパン",
+  "en": ""
+ },
+ {
+  "id": "boot.413dd8",
+  "box": "enemies",
+  "jp": "ブーボア",
+  "en": ""
+ },
+ {
+  "id": "boot.413dec",
+  "box": "enemies",
+  "jp": "イエティ",
+  "en": ""
+ },
+ {
+  "id": "boot.413e08",
+  "box": "enemies",
+  "jp": "ベヒモス",
+  "en": ""
+ },
+ {
+  "id": "boot.413e1c",
+  "box": "enemies",
+  "jp": "ジャバウォック",
+  "en": ""
+ },
+ {
+  "id": "boot.413e34",
+  "box": "enemies",
+  "jp": "ゾンビ",
+  "en": ""
+ },
+ {
+  "id": "boot.413e44",
+  "box": "enemies",
+  "jp": "グール",
+  "en": ""
+ },
+ {
+  "id": "boot.413e54",
+  "box": "enemies",
+  "jp": "スケルトン",
+  "en": ""
+ },
+ {
+  "id": "boot.413e68",
+  "box": "enemies",
+  "jp": "スケルトンウォリア",
+  "en": ""
+ },
+ {
+  "id": "boot.413e84",
+  "box": "enemies",
+  "jp": "マンドラゴラ",
+  "en": ""
+ },
+ {
+  "id": "boot.413e9c",
+  "box": "enemies",
+  "jp": "ラフレシアン",
+  "en": ""
+ },
+ {
+  "id": "boot.413eb4",
+  "box": "enemies",
+  "jp": "カクトゥス",
+  "en": ""
+ },
+ {
+  "id": "boot.413ec8",
+  "box": "enemies",
+  "jp": "マンドロテン",
+  "en": ""
+ },
+ {
+  "id": "boot.413ee0",
+  "box": "enemies",
+  "jp": "トレント",
+  "en": ""
+ },
+ {
+  "id": "boot.413ef4",
+  "box": "enemies",
+  "jp": "スノウトレント",
+  "en": ""
+ },
+ {
+  "id": "boot.413f0c",
+  "box": "enemies",
+  "jp": "プチプリ",
+  "en": ""
+ },
+ {
+  "id": "boot.413f20",
+  "box": "enemies",
+  "jp": "ヒラリス",
+  "en": ""
+ },
+ {
+  "id": "boot.413f34",
+  "box": "enemies",
+  "jp": "ムスシプラ",
+  "en": ""
+ },
+ {
+  "id": "boot.413f48",
+  "box": "enemies",
+  "jp": "ヘテロドクサ",
+  "en": ""
+ },
+ {
+  "id": "boot.413f60",
+  "box": "enemies",
+  "jp": "ファイアスピリッツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413f7c",
+  "box": "enemies",
+  "jp": "アイススピリッツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413f98",
+  "box": "enemies",
+  "jp": "ウィンドスピリッツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413fb4",
+  "box": "enemies",
+  "jp": "ブリーズスピリッツ",
+  "en": ""
+ },
+ {
+  "id": "boot.413fd0",
+  "box": "enemies",
+  "jp": "ストムトータス",
+  "en": ""
+ },
+ {
+  "id": "boot.413fe8",
+  "box": "enemies",
+  "jp": "シャーキン",
+  "en": ""
+ },
+ {
+  "id": "boot.413ffc",
+  "box": "enemies",
+  "jp": "サンドファング",
+  "en": ""
+ },
+ {
+  "id": "boot.414014",
+  "box": "enemies",
+  "jp": "デスシーカー",
+  "en": ""
+ },
+ {
+  "id": "boot.41402c",
+  "box": "enemies",
+  "jp": "ネガティブファング",
+  "en": ""
+ },
+ {
+  "id": "boot.414048",
+  "box": "enemies",
+  "jp": "ネガティブシザー",
+  "en": ""
+ },
+ {
+  "id": "boot.414064",
+  "box": "enemies",
+  "jp": "バルムンクラブ",
+  "en": ""
+ },
+ {
+  "id": "boot.41407c",
+  "box": "enemies",
+  "jp": "シャドウガイスト",
+  "en": ""
+ },
+ {
+  "id": "boot.414098",
+  "box": "enemies",
+  "jp": "リヴァイアサン",
+  "en": ""
+ },
+ {
+  "id": "boot.4140b0",
+  "box": "enemies",
+  "jp": "ストーンシーサー",
+  "en": ""
+ },
+ {
+  "id": "boot.4140cc",
+  "box": "enemies",
+  "jp": "シーサーチェスト",
+  "en": ""
+ },
+ {
+  "id": "boot.4140e8",
+  "box": "enemies",
+  "jp": "ウォーターバット",
+  "en": ""
+ },
+ {
+  "id": "boot.414104",
+  "box": "enemies",
+  "jp": "ウインドバット",
+  "en": ""
+ },
+ {
+  "id": "boot.41411c",
+  "box": "enemies",
+  "jp": "ザーザー",
+  "en": ""
+ },
+ {
+  "id": "boot.414130",
+  "box": "enemies",
+  "jp": "グザファン",
+  "en": ""
+ },
+ {
+  "id": "boot.414144",
+  "box": "enemies",
+  "jp": "ワイト",
+  "en": ""
+ },
+ {
+  "id": "boot.414154",
+  "box": "enemies",
+  "jp": "リターナー",
+  "en": ""
+ },
+ {
+  "id": "boot.414168",
+  "box": "enemies",
+  "jp": "テンプルバトラー",
+  "en": ""
+ },
+ {
+  "id": "boot.414184",
+  "box": "enemies",
+  "jp": "テンプルガード",
+  "en": ""
+ },
+ {
+  "id": "boot.41419c",
+  "box": "enemies",
+  "jp": "ドライアド",
+  "en": ""
+ },
+ {
+  "id": "boot.4141b0",
+  "box": "enemies",
+  "jp": "ブラッサム",
+  "en": ""
+ },
+ {
+  "id": "boot.4141c4",
+  "box": "enemies",
+  "jp": "ネガティブプラント",
+  "en": ""
+ },
+ {
+  "id": "boot.4141e0",
+  "box": "enemies",
+  "jp": "エンシェントライガ",
+  "en": ""
+ },
+ {
+  "id": "boot.414204",
+  "box": "enemies",
+  "jp": "デカラビアス",
+  "en": ""
+ },
+ {
+  "id": "boot.414224",
+  "box": "enemies",
+  "jp": "アンキュラブルプ",
+  "en": ""
+ },
+ {
+  "id": "boot.414240",
+  "box": "enemies",
+  "jp": "ブルプ",
+  "en": ""
+ },
+ {
+  "id": "boot.414250",
+  "box": "enemies",
+  "jp": "ケイブレックス",
+  "en": ""
+ },
+ {
+  "id": "boot.414270",
+  "box": "enemies",
+  "jp": "ティランピオン",
+  "en": ""
+ },
+ {
+  "id": "boot.414288",
+  "box": "enemies",
+  "jp": "ユニセロス",
+  "en": ""
+ },
+ {
+  "id": "boot.41429c",
+  "box": "enemies",
+  "jp": "フィアブロンク",
+  "en": ""
+ },
+ {
+  "id": "boot.4142b4",
+  "box": "enemies",
+  "jp": "ゲーデ",
+  "en": ""
+ },
+ {
+  "id": "boot.4142c4",
+  "box": "enemies",
+  "jp": "デウスエクスマキナ",
+  "en": ""
+ },
+ {
+  "id": "boot.4142e0",
+  "box": "enemies",
+  "jp": "ネガ・アニス",
+  "en": ""
+ },
+ {
+  "id": "boot.4142f8",
+  "box": "enemies",
+  "jp": "ネガ・ファラ",
+  "en": ""
+ },
+ {
+  "id": "boot.414310",
+  "box": "enemies",
+  "jp": "ネガ・クロエ",
+  "en": ""
+ },
+ {
+  "id": "boot.414328",
+  "box": "enemies",
+  "jp": "デカオタ",
+  "en": ""
+ },
+ {
+  "id": "boot.414334",
+  "box": "enemies",
+  "jp": "デカコパン",
+  "en": ""
+ },
+ {
+  "id": "boot.414340",
+  "box": "enemies",
+  "jp": "ミニデカパン",
+  "en": ""
+ },
+ {
+  "id": "boot.414350",
+  "box": "enemies",
+  "jp": "デカウオント",
+  "en": ""
+ },
+ {
+  "id": "boot.414360",
+  "box": "enemies",
+  "jp": "デカプリ",
+  "en": ""
+ },
+ {
+  "id": "boot.41436c",
+  "box": "enemies",
+  "jp": "ドウラクラブ",
+  "en": ""
+ },
+ {
+  "id": "boot.41437c",
+  "box": "enemies",
+  "jp": "Ｒウォーリア",
+  "en": ""
+ },
+ {
+  "id": "boot.414398",
+  "box": "enemies",
+  "jp": "Ｒフェンサー",
+  "en": ""
+ },
+ {
+  "id": "boot.4143b4",
+  "box": "enemies",
+  "jp": "Ｒマジックフェンサー",
+  "en": ""
+ },
+ {
+  "id": "boot.4143d8",
+  "box": "enemies",
+  "jp": "Ｒグラップラー",
+  "en": ""
+ },
+ {
+  "id": "boot.4143f4",
+  "box": "enemies",
+  "jp": "Ｒアーチャー",
+  "en": ""
+ },
+ {
+  "id": "boot.414410",
+  "box": "enemies",
+  "jp": "Ｒシーフ",
+  "en": ""
+ },
+ {
+  "id": "boot.414428",
+  "box": "enemies",
+  "jp": "Ｒニンジャ",
+  "en": ""
+ },
+ {
+  "id": "boot.414440",
+  "box": "enemies",
+  "jp": "Ｒウィザード",
+  "en": ""
+ },
+ {
+  "id": "boot.41445c",
+  "box": "enemies",
+  "jp": "Ｒヒーラー",
+  "en": ""
+ },
+ {
+  "id": "boot.414474",
+  "box": "enemies",
+  "jp": "Ｒセージ",
+  "en": ""
+ },
+ {
+  "id": "boot.41448c",
+  "box": "enemies",
+  "jp": "Ｒデュアルフェンサー",
+  "en": ""
+ },
+ {
+  "id": "boot.4144b0",
+  "box": "enemies",
+  "jp": "Ｒラージフェンサー",
+  "en": ""
+ },
+ {
+  "id": "boot.4144d0",
+  "box": "enemies",
+  "jp": "Ｒモンク",
+  "en": ""
+ },
+ {
+  "id": "boot.4144e8",
+  "box": "enemies",
+  "jp": "Ｒパイレーツ",
+  "en": ""
+ },
+ {
+  "id": "boot.414504",
+  "box": "enemies",
+  "jp": "Ｒパラディン",
+  "en": ""
+ },
+ {
+  "id": "boot.4145d4",
+  "box": "enemies",
+  "jp": "ゴールドナイト",
+  "en": ""
+ },
+ {
+  "id": "boot.4145f0",
+  "box": "enemies",
+  "jp": "ヴァルキュリア",
+  "en": ""
+ },
+ {
+  "id": "boot.41460c",
+  "box": "enemies",
+  "jp": "スーパーチキン",
+  "en": ""
+ },
+ {
+  "id": "boot.414628",
+  "box": "enemies",
+  "jp": "ハイパーカエル",
+  "en": ""
+ },
+ {
+  "id": "boot.41464c",
+  "box": "enemies",
+  "jp": "受付嬢",
+  "en": ""
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "npc_mapMezcalMountain_6.000",
+  "box": "other",
+  "jp": "６層目：山頂",
+  "en": ""
+ },
+ {
+  "id": "npc_mapMezcalMountain_6.001",
+  "speaker": "アニス",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapMezcalMountain_6.002",
+  "speaker": "受付お姉さん",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

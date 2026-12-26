@@ -24,13 +24,13 @@
       "phase": 3,
       "name": "Identity build",
       "check": "python -X utf8 tools/check.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 4,
       "name": "Extract",
-      "check": "<roundtrip test command>",
-      "passes": false
+      "check": "python -X utf8 tools/text.py test",
+      "passes": true
     },
     {
       "phase": 5,

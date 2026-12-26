@@ -1,0 +1,22 @@
+[
+ {
+  "id": "npc_mapCaveAmer_0.000",
+  "box": "other",
+  "jp": "１層目：入り口",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_0.001",
+  "speaker": "ジェイド",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ },
+ {
+  "id": "npc_mapCaveAmer_0.002",
+  "speaker": "ジェイド",
+  "box": "line",
+  "jp": "会話データなし",
+  "en": ""
+ }
+]

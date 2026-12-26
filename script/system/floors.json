@@ -1,0 +1,608 @@
+[
+ {
+  "id": "boot.3f03b8",
+  "box": "floors",
+  "jp": "第1層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03c0",
+  "box": "floors",
+  "jp": "第2層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03c8",
+  "box": "floors",
+  "jp": "第3層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03d0",
+  "box": "floors",
+  "jp": "第4層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03d8",
+  "box": "floors",
+  "jp": "第5層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03e0",
+  "box": "floors",
+  "jp": "第6層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03e8",
+  "box": "floors",
+  "jp": "第7層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03f0",
+  "box": "floors",
+  "jp": "第8層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f03f8",
+  "box": "floors",
+  "jp": "第9層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0400",
+  "box": "floors",
+  "jp": "第10層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0408",
+  "box": "floors",
+  "jp": "第11層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0410",
+  "box": "floors",
+  "jp": "第12層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0418",
+  "box": "floors",
+  "jp": "第13層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0420",
+  "box": "floors",
+  "jp": "第14層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0428",
+  "box": "floors",
+  "jp": "第15層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0430",
+  "box": "floors",
+  "jp": "第16層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0438",
+  "box": "floors",
+  "jp": "１層目：誘いのサンゴ礁",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0450",
+  "box": "floors",
+  "jp": "１層目：魔物の縄張り",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0468",
+  "box": "floors",
+  "jp": "２層目：サンゴ礁中層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0480",
+  "box": "floors",
+  "jp": "２層目：閉ざされたサンゴ礁",
+  "en": ""
+ },
+ {
+  "id": "boot.3f049c",
+  "box": "floors",
+  "jp": "２層目：瑠璃の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f04b0",
+  "box": "floors",
+  "jp": "３層目：怨念のサンゴ礁",
+  "en": ""
+ },
+ {
+  "id": "boot.3f04c8",
+  "box": "floors",
+  "jp": "３層目：トライライト・モス群生地",
+  "en": ""
+ },
+ {
+  "id": "boot.3f04ec",
+  "box": "floors",
+  "jp": "４層目：血塗られた珊瑚礁",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0508",
+  "box": "floors",
+  "jp": "４層目：最奥の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f051c",
+  "box": "floors",
+  "jp": "１層目：入り口",
+  "en": ""
+ },
+ {
+  "id": "boot.3f052c",
+  "box": "floors",
+  "jp": "２層目：東側通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0540",
+  "box": "floors",
+  "jp": "２層目：東側奥",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0550",
+  "box": "floors",
+  "jp": "３層目：西側通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0564",
+  "box": "floors",
+  "jp": "３層目：西側奥",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0574",
+  "box": "floors",
+  "jp": "１層目：粘菌の通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0588",
+  "box": "floors",
+  "jp": "１層目：閉ざされた通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f05a0",
+  "box": "floors",
+  "jp": "２層目：粘菌の通路・北",
+  "en": ""
+ },
+ {
+  "id": "boot.3f05b8",
+  "box": "floors",
+  "jp": "２層目：溜まり場１",
+  "en": ""
+ },
+ {
+  "id": "boot.3f05cc",
+  "box": "floors",
+  "jp": "２層目：溜まり場２",
+  "en": ""
+ },
+ {
+  "id": "boot.3f05e0",
+  "box": "floors",
+  "jp": "２層目：粘菌の門",
+  "en": ""
+ },
+ {
+  "id": "boot.3f05f4",
+  "box": "floors",
+  "jp": "３層目：粘菌の通路・東",
+  "en": ""
+ },
+ {
+  "id": "boot.3f060c",
+  "box": "floors",
+  "jp": "３層目：粘菌の獣道",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0620",
+  "box": "floors",
+  "jp": "３層目：深き粘菌の層",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0638",
+  "box": "floors",
+  "jp": "３層目：世界樹の根",
+  "en": ""
+ },
+ {
+  "id": "boot.3f064c",
+  "box": "floors",
+  "jp": "１層目：東側連絡通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0664",
+  "box": "floors",
+  "jp": "２層目：坑道・北",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0678",
+  "box": "floors",
+  "jp": "２層目：石切り場",
+  "en": ""
+ },
+ {
+  "id": "boot.3f068c",
+  "box": "floors",
+  "jp": "２層目：吹き抜け",
+  "en": ""
+ },
+ {
+  "id": "boot.3f06a0",
+  "box": "floors",
+  "jp": "３層目：坑道・東",
+  "en": ""
+ },
+ {
+  "id": "boot.3f06b4",
+  "box": "floors",
+  "jp": "３層目：行き止まり",
+  "en": ""
+ },
+ {
+  "id": "boot.3f06c8",
+  "box": "floors",
+  "jp": "３層目：ジャニス・ラボ",
+  "en": ""
+ },
+ {
+  "id": "boot.3f06e0",
+  "box": "floors",
+  "jp": "１層目：１合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f06f0",
+  "box": "floors",
+  "jp": "２層目：３合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0700",
+  "box": "floors",
+  "jp": "３層目：５合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0710",
+  "box": "floors",
+  "jp": "４層目：８合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0720",
+  "box": "floors",
+  "jp": "５層目：山頂",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0730",
+  "box": "floors",
+  "jp": "１層目：西区",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0740",
+  "box": "floors",
+  "jp": "１層目：氷の滝",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0750",
+  "box": "floors",
+  "jp": "２層目：東区",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0760",
+  "box": "floors",
+  "jp": "２層目：北区",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0770",
+  "box": "floors",
+  "jp": "２層目：穢れ流しの場",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0788",
+  "box": "floors",
+  "jp": "１層目：此岸",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0798",
+  "box": "floors",
+  "jp": "１層目：賽の河原",
+  "en": ""
+ },
+ {
+  "id": "boot.3f07ac",
+  "box": "floors",
+  "jp": "１層目：三途の川",
+  "en": ""
+ },
+ {
+  "id": "boot.3f07c0",
+  "box": "floors",
+  "jp": "２層目：彼岸",
+  "en": ""
+ },
+ {
+  "id": "boot.3f07d0",
+  "box": "floors",
+  "jp": "２層目：黄泉の門",
+  "en": ""
+ },
+ {
+  "id": "boot.3f07e4",
+  "box": "floors",
+  "jp": "２層目：中央エリア",
+  "en": ""
+ },
+ {
+  "id": "boot.3f07f8",
+  "box": "floors",
+  "jp": "２層目：モナド・テンプレート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0818",
+  "box": "floors",
+  "jp": "３層目：右エリア",
+  "en": ""
+ },
+ {
+  "id": "boot.3f082c",
+  "box": "floors",
+  "jp": "３層目：左エリア",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0840",
+  "box": "floors",
+  "jp": "２層目：月光ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0854",
+  "box": "floors",
+  "jp": "２層目：深海ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0868",
+  "box": "floors",
+  "jp": "３層目：月光ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f087c",
+  "box": "floors",
+  "jp": "３層目：深海ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0890",
+  "box": "floors",
+  "jp": "４層目：月光ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f08a4",
+  "box": "floors",
+  "jp": "４層目：深海ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f08b8",
+  "box": "floors",
+  "jp": "５層目：月光ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f08cc",
+  "box": "floors",
+  "jp": "５層目：深海ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f08e0",
+  "box": "floors",
+  "jp": "６層目：月光の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f08f4",
+  "box": "floors",
+  "jp": "６層目：深海ルート",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0908",
+  "box": "floors",
+  "jp": "６層目：脱出口",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0918",
+  "box": "floors",
+  "jp": "７層目：最深部",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0928",
+  "box": "floors",
+  "jp": "１層目：中間通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f093c",
+  "box": "floors",
+  "jp": "１層目：最奥通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0950",
+  "box": "floors",
+  "jp": "１層目：行き止まり",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0964",
+  "box": "floors",
+  "jp": "２層目：奥地入り口",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0978",
+  "box": "floors",
+  "jp": "２層目：奥地中間通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0990",
+  "box": "floors",
+  "jp": "２層目：奥地最奥通路",
+  "en": ""
+ },
+ {
+  "id": "boot.3f09a8",
+  "box": "floors",
+  "jp": "２層目：太陽の門",
+  "en": ""
+ },
+ {
+  "id": "boot.3f09bc",
+  "box": "floors",
+  "jp": "１層目：中央区",
+  "en": ""
+ },
+ {
+  "id": "boot.3f09cc",
+  "box": "floors",
+  "jp": "２層目：西区",
+  "en": ""
+ },
+ {
+  "id": "boot.3f09dc",
+  "box": "floors",
+  "jp": "２層目：世界樹の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f09f0",
+  "box": "floors",
+  "jp": "２層目：西の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a00",
+  "box": "floors",
+  "jp": "２層目：東の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a10",
+  "box": "floors",
+  "jp": "３層目：中腹",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a20",
+  "box": "floors",
+  "jp": "４層目：７合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a30",
+  "box": "floors",
+  "jp": "５層目：９合目",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a40",
+  "box": "floors",
+  "jp": "６層目：山頂",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a50",
+  "box": "floors",
+  "jp": "３層目：笛岩",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a60",
+  "box": "floors",
+  "jp": "２層目：行き止まり",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a74",
+  "box": "floors",
+  "jp": "２層目：傲慢の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a88",
+  "box": "floors",
+  "jp": "２層目：憤怒の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0a9c",
+  "box": "floors",
+  "jp": "２層目：暴食の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0ab0",
+  "box": "floors",
+  "jp": "２層目：色欲の間",
+  "en": ""
+ },
+ {
+  "id": "boot.3f0ac4",
+  "box": "floors",
+  "jp": "３層目：虚飾の間",
+  "en": ""
+ }
+]
