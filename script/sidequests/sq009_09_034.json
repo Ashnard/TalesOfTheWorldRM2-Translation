@@ -4,7 +4,7 @@
   "speaker": "――――",
   "box": "line",
   "jp": "「武器強化」の説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout \"Weapon Boosting\"?"
  },
  {
   "id": "sq009_09_034.001",
@@ -23,34 +23,34 @@
   "speaker": "――――",
   "box": "line",
   "jp": "武器は「強化レシピ」を入手すれば、\n金属素材を使って、該当武器を\n強化する事が可能です",
-  "en": ""
+  "en": "Once you have a \"boosting recipe\",\nyou can use metal materials to\nboost that type of weapon."
  },
  {
   "id": "sq009_09_034.004",
   "speaker": "――――",
   "box": "line",
   "jp": "「強化レシピ」とは、例えば「片手剣」用だと\n『片手剣強化』が、そのレシピとなります",
-  "en": ""
+  "en": "For example, the \"boosting\nrecipe\" for swords is\ncalled \"Sword Boosting\"."
  },
  {
   "id": "sq009_09_034.005",
   "speaker": "――――",
   "box": "line",
   "jp": "「武器強化」は、△メニューの「生産／鍛冶」\nの中から選んで実行します",
-  "en": ""
+  "en": "To boost a weapon, open the\nTriangle menu and choose \"Weapon\nBoosting\" under \"Create/Smithing\"."
  },
  {
   "id": "sq009_09_034.006",
   "speaker": "――――",
   "box": "line",
   "jp": "強化する事で、スキルが付く場合もあります。\n積極的に強化を試してみましょう",
-  "en": ""
+  "en": "Boosting can also add a\nskill to the weapon. Give\nit a try whenever you can!"
  },
  {
   "id": "sq009_09_034.007",
   "speaker": "――――",
   "box": "line",
   "jp": "強化に必要な金属素材が不足している時には、\n同じく「生産／鍛冶」の「鉱石鍛錬」を\n実行して、素材を確保して下さい",
-  "en": ""
+  "en": "If you're short on the metal you\nneed, use \"Ore Forging\", also under\n\"Create/Smithing\", to get more."
  }
 ]

@@ -4,14 +4,14 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "ロイド。\nおまえは今後どうするつもりだ？",
-  "en": ""
+  "en": "Lloyd. What do you intend\nto do from here on?"
  },
  {
   "id": "cv40_05.001",
   "speaker": "ロイド",
   "box": "line",
   "jp": "そんなの決まってるだろ？\nメシ食って寝るよ",
-  "en": ""
+  "en": "Isn't it obvious?\nEat, then go to bed!"
  },
  {
   "id": "cv40_05.002",
@@ -24,82 +24,82 @@
   "speaker": "カイル",
   "box": "line",
   "jp": "あれ？　クラトスさんが\nすごい怖い顔になったけど…",
-  "en": ""
+  "en": "Huh? Kratos has a really\nscary look on his face..."
  },
  {
   "id": "cv40_05.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "恐らく今後の進路について\nクラトスさんはお聞きになったんじゃ\nないでしょうか？",
-  "en": ""
+  "en": "Perhaps Kratos was asking\nwhat path you mean to\ntake in the future?"
  },
  {
   "id": "cv40_05.005",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ああ、そっちの事か。\nそれも決まってるって。\n細工師と剣士だな",
-  "en": ""
+  "en": "Oh, that! Well, that's\nobvious too. I'll be a\ncraftsman and a swordsman!"
  },
  {
   "id": "cv40_05.006",
   "box": "choice",
   "jp": "どっちもいけそう",
-  "en": ""
+  "en": "You could be either!"
  },
  {
   "id": "cv40_05.007",
   "box": "choice",
   "jp": "決まってないじゃん…",
-  "en": ""
+  "en": "That's not deciding..."
  },
  {
   "id": "cv40_05.008",
   "speaker": "ロイド",
   "box": "line",
   "jp": "だろ？\nどっちも自信あるんだよな",
-  "en": ""
+  "en": "Right? I'm pretty confident in both."
  },
  {
   "id": "cv40_05.009",
   "speaker": "ロイド",
   "box": "line",
   "jp": "え？　どっちかに\nしないといけないってのか？",
-  "en": ""
+  "en": "Huh? You mean I have to pick one?"
  },
  {
   "id": "cv40_05.010",
   "speaker": "カイル",
   "box": "line",
   "jp": "でも、両方なれるもんなの？",
-  "en": ""
+  "en": "But can you really be both?"
  },
  {
   "id": "cv40_05.011",
   "speaker": "ロイド",
   "box": "line",
   "jp": "なれるだろ？\n現に今まで両方やってたし",
-  "en": ""
+  "en": "Why not? I've been\ndoing both up to now."
  },
  {
   "id": "cv40_05.012",
   "speaker": "クラトス",
   "box": "line",
   "jp": "剣の道は険しい。\n二足のわらじで進めるほど\n簡単ではないぞ？",
-  "en": ""
+  "en": "The path of the sword is steep.\nIt is no road to be walked while\npursuing another trade."
  },
  {
   "id": "cv40_05.013",
   "speaker": "ロイド",
   "box": "line",
   "jp": "そんなのわかんねぇだろ？\n俺には剣と細工が両立しないなんて\n思えないな",
-  "en": ""
+  "en": "How do you know that? I\ndon't see why swords and\ncrafting can't go together."
  },
  {
   "id": "cv40_05.014",
   "speaker": "ロイド",
   "box": "line",
   "jp": "クラトスは剣の事は知ってんだろうけど、\n細工の事を何も知らないじゃないか。\nなんで決めつけんだよ",
-  "en": ""
+  "en": "You might know swords, Kratos, but\nyou don't know a thing about\ncrafting. So how can you say that?"
  },
  {
   "id": "cv40_05.015",
@@ -112,69 +112,69 @@
   "speaker": "ミント",
   "box": "line",
   "jp": "ロイドさんのおっしゃる通りです。\n剣士にも剣を握らない瞬間はあります",
-  "en": ""
+  "en": "Lloyd is quite right. Even a\nswordsman has moments when\nhe isn't holding his sword."
  },
  {
   "id": "cv40_05.017",
   "speaker": "カイル",
   "box": "line",
   "jp": "だよね。\n剣を片時も手放せないような\n過酷な状況に生きる事が、剣士の証なの？",
-  "en": ""
+  "en": "Yeah! Does living so rough you\ncan never put down your sword\nmake you a swordsman?"
  },
  {
   "id": "cv40_05.018",
   "speaker": "クラトス",
   "box": "line",
   "jp": "そういうわけではないが…",
-  "en": ""
+  "en": "That is not what I mean, but..."
  },
  {
   "id": "cv40_05.019",
   "speaker": "ミント",
   "box": "line",
   "jp": "これからずっと平和になりますよ",
-  "en": ""
+  "en": "There will be peace from now\non, for a long, long time."
  },
  {
   "id": "cv40_05.020",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん、なるよ！",
-  "en": ""
+  "en": "Yeah, there will!"
  },
  {
   "id": "cv40_05.021",
   "speaker": "クラトス",
   "box": "line",
   "jp": "かもしれんな",
-  "en": ""
+  "en": "Perhaps so."
  },
  {
   "id": "cv40_05.022",
   "speaker": "ロイド",
   "box": "line",
   "jp": "クラトスは剣の厳しさを知ってる。\n俺だってちょっとはわかってるつもりさ",
-  "en": ""
+  "en": "You know how harsh the\nsword can be, Kratos. I think\nI understand that a little, too."
  },
  {
   "id": "cv40_05.023",
   "speaker": "ロイド",
   "box": "line",
   "jp": "生半可な気持ちで剣の道に進むと、\n死んでしまうかもしれないから、クラトスが\nわざと厳しく言うのも知ってるよ",
-  "en": ""
+  "en": "Going in half-hearted could get\nme killed. I know that's why\nyou're so hard on me, Kratos."
  },
  {
   "id": "cv40_05.024",
   "speaker": "クラトス",
   "box": "line",
   "jp": "…そうか。\nならば私から言う事はない。\n二刀流剣士に相応しい人生を送れ",
-  "en": ""
+  "en": "...I see. Then I have nothing\nmore to say. Live a life worthy\nof a dual-wielding swordsman."
  },
  {
   "id": "cv40_05.025",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ああ、まかせろって",
-  "en": ""
+  "en": "Yeah, leave it to me!"
  }
 ]

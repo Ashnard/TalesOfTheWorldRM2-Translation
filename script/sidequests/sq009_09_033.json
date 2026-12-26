@@ -4,7 +4,7 @@
   "speaker": "――――",
   "box": "line",
   "jp": "「ダウンロード傭兵」の説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear about\n\"Download Mercenaries\"?"
  },
  {
   "id": "sq009_09_033.001",
@@ -23,13 +23,13 @@
   "speaker": "――――",
   "box": "line",
   "jp": "「ダウンロード傭兵」とは、連動サイトから\nダウンロードされたキャラクターで、\n「展望室」に配置されています",
-  "en": ""
+  "en": "\"Download Mercenaries\" are\ncharacters downloaded from the\nlinked site. Look in the \"Lookout\"."
  },
  {
   "id": "sq009_09_033.004",
   "speaker": "――――",
   "box": "line",
   "jp": "このキャラを傭兵としてパーティに加え\nクエスト攻略出来ますが、自分よりLv１０以上\nのキャラは雇用出来ないので注意して下さい",
-  "en": ""
+  "en": "They can join your party for quests,\nbut note that you can't hire anyone\n10 or more levels above you."
  }
 ]

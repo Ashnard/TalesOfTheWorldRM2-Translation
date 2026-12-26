@@ -4,68 +4,68 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "○○、\nちょっと肩もんでくんない？",
-  "en": ""
+  "en": "○○, could you rub\nmy shoulders a sec?"
  },
  {
   "id": "ev2411.001",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "今、全自動マッサージ機の\n「凝りほぐし大明神君ゼロ号機」が\n故障してんのよね〜",
-  "en": ""
+  "en": "My full-auto massager, \"Almighty\nLord Knotbuster Prototype Zero\",\nis on the fritz right now."
  },
  {
   "id": "ev2411.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "パニールをこき使うわけにも\nいかないしさ〜",
-  "en": ""
+  "en": "And it's not like I can go\nworking Panille to the bone..."
  },
  {
   "id": "ev2411.003",
   "box": "choice",
   "jp": "やだよ！",
-  "en": ""
+  "en": "No way!"
  },
  {
   "id": "ev2411.004",
   "box": "choice",
   "jp": "なぜ直さないの？",
-  "en": ""
+  "en": "Why don't you fix it?"
  },
  {
   "id": "ev2411.005",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あれ？　なんで？\n私、結構頑張ったってのに？\nご褒美もないわけ？",
-  "en": ""
+  "en": "Huh? How come? I worked\nreally hard, you know? And\nI don't even get a reward?"
  },
  {
   "id": "ev2411.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あんたって、心の狭い奴ね〜",
-  "en": ""
+  "en": "Wow, you've got a tiny\nlittle heart, don't you?"
  },
  {
   "id": "ev2411.007",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "忙しかったのよ",
-  "en": ""
+  "en": "I was busy, okay?"
  },
  {
   "id": "ev2411.008",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あんたが依頼解決してるように、\nこっちも天才としての\n務めを果たしてたって事よ",
-  "en": ""
+  "en": "While you've been solving\nrequests, I've been over here\ndoing my duty as a genius."
  },
  {
   "id": "ev2411.009",
   "speaker": "フィリア",
   "box": "line",
   "jp": "これで残り、あと一つですね",
-  "en": ""
+  "en": "Now there is only one left."
  },
  {
   "id": "ev2411.010",
@@ -79,27 +79,27 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "アンテナ、二つ目完成したの。\nたった、今",
-  "en": ""
+  "en": "The second antenna's done.\nAs of right this second."
  },
  {
   "id": "ev2411.012",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ほら、ポカンとしてないで\n私の偉業を称えなさいよ。\nほら、もんで、もんで！",
-  "en": ""
+  "en": "Hey, quit gaping and praise\nmy great achievement!\nCome on, rub, rub!"
  },
  {
   "id": "ev2411.013",
   "speaker": "フィリア",
   "box": "line",
   "jp": "ハロルドさんは、近頃ニアタさんの持つ\n技術にかなり理解を進められたそうですよ",
-  "en": ""
+  "en": "I hear Harold has come to\nunderstand a great deal of\nNiata's technology of late."
  },
  {
   "id": "ev2411.014",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そうねー。\nこれでリアラとカイルの方も\n何とか解決してあげられそうよ",
-  "en": ""
+  "en": "Yeah. Looks like I'll be\nable to sort something out\nfor Reala and Kyle, too."
  }
 ]

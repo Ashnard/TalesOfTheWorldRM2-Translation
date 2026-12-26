@@ -4,20 +4,20 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ラルヴァについて調査する為に、\n私より先行してナパージュを出た\n仲間と合流したいの",
-  "en": ""
+  "en": "Some friends of mine left Nappage\nahead of me to investigate ralva.\nI'd like to join up with them."
  },
  {
   "id": "ev0118.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "わかりました。\nよい報告であればいいですね。\nでは、船の移動を伝えておきます",
-  "en": ""
+  "en": "Understood. Let's hope they\nhave good news. I'll pass on\nword that the ship is to move."
  },
  {
   "id": "ev0118.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ、よろしく",
-  "en": ""
+  "en": "Yes, please do."
  }
 ]

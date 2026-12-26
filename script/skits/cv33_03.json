@@ -4,138 +4,138 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "えーっと………",
-  "en": ""
+  "en": "Let's see........."
  },
  {
   "id": "cv33_03.001",
   "speaker": "プレセア",
   "box": "line",
   "jp": "何をしているのですか？",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "cv33_03.002",
   "box": "other",
   "jp": "！！",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "cv33_03.003",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…何故、隠すのですか？",
-  "en": ""
+  "en": "...Why are you hiding it?"
  },
  {
   "id": "cv33_03.004",
   "speaker": "アニー",
   "box": "line",
   "jp": "こ、これは日記です。\nプライベートな事だから、\n見せられないの",
-  "en": ""
+  "en": "Th-This is my diary. It's\nprivate, so I can't show you."
  },
  {
   "id": "cv33_03.005",
   "speaker": "プレセア",
   "box": "line",
   "jp": "日記…ですか？\nなんの為にそんな事を",
-  "en": ""
+  "en": "A diary...? What is\nthe purpose of that?"
  },
  {
   "id": "cv33_03.006",
   "speaker": "アニー",
   "box": "line",
   "jp": "その日の嬉しかった事、\n悲しかった事を忘れない為よ。\n後で読み返す楽しみがあるでしょう？",
-  "en": ""
+  "en": "It's so I don't forget the day's\njoys and sorrows. And it's fun\nto read back later, you see?"
  },
  {
   "id": "cv33_03.007",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…理解出来ません",
-  "en": ""
+  "en": "...I do not understand."
  },
  {
   "id": "cv33_03.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "アニーさん！\n今日の日記はもう書きましたか？\nボクはもう航海日誌をつけましたよ",
-  "en": ""
+  "en": "Annie! Have you written\ntoday's diary yet? I've\nalready filled in my ship's log!"
  },
  {
   "id": "cv33_03.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "今日は商船２隻を恭順させて、\n海軍の艦隊を壊滅させた事にしました！",
-  "en": ""
+  "en": "Today, I decided that I\nsubdued two merchant ships\nand annihilated a naval fleet!"
  },
  {
   "id": "cv33_03.010",
   "speaker": "アニー",
   "box": "line",
   "jp": "嘘を書いてもしょうがないでしょ？\n自分に嘘をつく事になっちゃう",
-  "en": ""
+  "en": "What's the use of writing lies?\nYou'd only be lying to yourself."
  },
  {
   "id": "cv33_03.011",
   "speaker": "チャット",
   "box": "line",
   "jp": "どうせ後で読み返すなら面白い方が\nいいに決まってるじゃありませんか！",
-  "en": ""
+  "en": "If I'm going to read it\nback later, then obviously\nit ought to be exciting!"
  },
  {
   "id": "cv33_03.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "それにボクにはアイフリードの名を\nさらに後世に語り継ぐ役目がありますから",
-  "en": ""
+  "en": "Besides, it's my duty to pass\nthe name of Aifread down to\ngenerations to come."
  },
  {
   "id": "cv33_03.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "つまらない日常の雑務で日誌を埋める\nわけにはいかないんですよ",
-  "en": ""
+  "en": "I can't go filling my log\nwith dull everyday chores!"
  },
  {
   "id": "cv33_03.014",
   "speaker": "プレセア",
   "box": "line",
   "jp": "なるほど。\nそれなら理解出来ます",
-  "en": ""
+  "en": "I see. That I can understand."
  },
  {
   "id": "cv33_03.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "それならプレセアさんも\n早速今日から日記をつけられては\nどうですか？",
-  "en": ""
+  "en": "In that case, why don't you\nstart a diary today too, Presea?"
  },
  {
   "id": "cv33_03.016",
   "speaker": "プレセア",
   "box": "line",
   "jp": "そうですね。\n今日は５０メートルの巨木を\n１０本切り倒した、と書いてみます",
-  "en": ""
+  "en": "Yes. I will write that today\nI cut down ten giant trees,\neach fifty meters tall."
  },
  {
   "id": "cv33_03.017",
   "speaker": "プレセア",
   "box": "line",
   "jp": "そして巨大な猫を飼い始めた事にします。\n…にくきゅう、ぷにぷに",
-  "en": ""
+  "en": "And I will write that I now\nown a gigantic cat. ...Paw\npads. Squishy, squishy."
  },
  {
   "id": "cv33_03.018",
   "speaker": "チャット",
   "box": "line",
   "jp": "その意気です！\nボク、明日の分の日誌も書こうっと",
-  "en": ""
+  "en": "That's the spirit! I think I'll\nwrite tomorrow's log now, too!"
  },
  {
   "id": "cv33_03.019",
   "speaker": "アニー",
   "box": "line",
   "jp": "日記は、過去の自分を\n振り返る為のものなのに。\n真面目に書いてるわたしが馬鹿みたい…",
-  "en": ""
+  "en": "But diaries are for looking back\non your past self. I feel silly for\nwriting mine seriously..."
  }
 ]

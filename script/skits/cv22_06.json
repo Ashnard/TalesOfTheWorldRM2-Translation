@@ -4,68 +4,68 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "気になってたんだけど…",
-  "en": ""
+  "en": "There's something\nI've been wondering..."
  },
  {
   "id": "cv22_06.001",
   "speaker": "クロエ",
   "box": "line",
   "jp": "なんだ？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "cv22_06.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "セネルと二人きりになるのを\n避けてない？",
-  "en": ""
+  "en": "Are you avoiding being\nalone with Senel?"
  },
  {
   "id": "cv22_06.003",
   "speaker": "クロエ",
   "box": "line",
   "jp": "そ、それは…。\n相手に変に意識させないように\n立ち回っているだけだ",
-  "en": ""
+  "en": "Th-That's... I'm merely taking care\nthat nobody gets the wrong idea."
  },
  {
   "id": "cv22_06.004",
   "speaker": "クロエ",
   "box": "line",
   "jp": "こういうのは騎士として\n当然の気遣いだからな",
-  "en": ""
+  "en": "As a knight, it's only natural to\nbe considerate in such matters."
  },
  {
   "id": "cv22_06.005",
   "speaker": "セネル",
   "box": "line",
   "jp": "クロエ、カノンノ、\nどうかしたのか？",
-  "en": ""
+  "en": "Chloe, Kanonno, is\nsomething the matter?"
  },
  {
   "id": "cv22_06.006",
   "speaker": "クロエ",
   "box": "line",
   "jp": "だ、大丈夫だ！\nクーリッジ！　心配いらない！",
-  "en": ""
+  "en": "N-Not a thing! There's no\nneed to worry, Coolidge!"
  },
  {
   "id": "cv22_06.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "そうか？　ならいいが…",
-  "en": ""
+  "en": "Really? If you say so..."
  },
  {
   "id": "cv22_06.008",
   "box": "other",
   "jp": "………んー",
-  "en": ""
+  "en": ".........Hmm."
  },
  {
   "id": "cv22_06.009",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "セネルを意識してるのって\nクロエの方じゃないのかなぁ？",
-  "en": ""
+  "en": "I think the one with ideas\nabout Senel is you, Chloe..."
  }
 ]

@@ -4,47 +4,47 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "cv43_07.001",
   "speaker": "カイウス",
   "box": "line",
   "jp": "ハァ…",
-  "en": ""
+  "en": "*sigh*..."
  },
  {
   "id": "cv43_07.002",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "どうしたんだい？\nでっかい溜息ついてさぁ",
-  "en": ""
+  "en": "What's the matter? That\nwas one great big sigh."
  },
  {
   "id": "cv43_07.003",
   "speaker": "カイウス",
   "box": "line",
   "jp": "悩んでるんだ。\n家族の事で",
-  "en": ""
+  "en": "Something's bothering\nme. It's about my family."
  },
  {
   "id": "cv43_07.004",
   "box": "choice",
   "jp": "鼻で笑う",
-  "en": ""
+  "en": "Snort at him"
  },
  {
   "id": "cv43_07.005",
   "box": "choice",
   "jp": "ほっとく",
-  "en": ""
+  "en": "Leave him be"
  },
  {
   "id": "cv43_07.006",
   "speaker": "カイウス",
   "box": "line",
   "jp": "笑われると思ったんだよな…",
-  "en": ""
+  "en": "I knew you'd laugh at me..."
  },
  {
   "id": "cv43_07.007",
@@ -58,181 +58,181 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "無言かよ…。\n相変わらず冷たいなぁ",
-  "en": ""
+  "en": "Not even a word, huh...\nYou're as cold as ever."
  },
  {
   "id": "cv43_07.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "まあ、一応聞くけどさぁ",
-  "en": ""
+  "en": "Well, I might as well ask what it is."
  },
  {
   "id": "cv43_07.010",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…親父と思ってたのが、\nどうも血の繋がりは\nなかったらしいんだよな",
-  "en": ""
+  "en": "...The man I thought was\nmy dad... It turns out\nwe're not related by blood."
  },
  {
   "id": "cv43_07.011",
   "speaker": "カイウス",
   "box": "line",
   "jp": "この前手紙で知らされてさ。\nちょっとショックだったんだよな",
-  "en": ""
+  "en": "I found out from a letter the\nother day. It was kind of a shock."
  },
  {
   "id": "cv43_07.012",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "なんだ。\nそんな事なんだね",
-  "en": ""
+  "en": "Oh, is that all?"
  },
  {
   "id": "cv43_07.013",
   "speaker": "カイウス",
   "box": "line",
   "jp": "おい、そんな事ってなんだよ！\nオレは真剣なんだぞ",
-  "en": ""
+  "en": "Hey, what do you mean, \"is\nthat all\"!? I'm serious here!"
  },
  {
   "id": "cv43_07.014",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ああ、ゴメンよ。\nただねぇ、あたしの目から見て、\nあんたはまだまだ恵まれてる",
-  "en": ""
+  "en": "Ah, sorry. It's just, the way I see it,\nyou're still one of the lucky ones."
  },
  {
   "id": "cv43_07.015",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "たとえば、○○。\n記憶喪失だから、\n家族が健在かどうかもわからない",
-  "en": ""
+  "en": "Take ○○. With no memories,\nthere's no way to know if there's\nany family alive out there."
  },
  {
   "id": "cv43_07.016",
   "speaker": "カイウス",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "cv43_07.017",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "それと…、チェスター",
-  "en": ""
+  "en": "And then there's... Chester!"
  },
  {
   "id": "cv43_07.018",
   "speaker": "チェスター",
   "box": "line",
   "jp": "なんだ？\n俺に用事か？",
-  "en": ""
+  "en": "What? You need me for something?"
  },
  {
   "id": "cv43_07.019",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あんた、家族は？",
-  "en": ""
+  "en": "What about your family?"
  },
  {
   "id": "cv43_07.020",
   "speaker": "チェスター",
   "box": "line",
   "jp": "両親とも、俺がガキの頃に\n死んじまった",
-  "en": ""
+  "en": "My parents both died\nback when I was a kid."
  },
  {
   "id": "cv43_07.021",
   "speaker": "チェスター",
   "box": "line",
   "jp": "幼い妹抱えて生きていくのは\n大変だったぜ",
-  "en": ""
+  "en": "It was tough, getting by with\na little sister to look after."
  },
  {
   "id": "cv43_07.022",
   "speaker": "カイウス",
   "box": "line",
   "jp": "じゃあ今は一人なのか…。\n寂しいだろうな",
-  "en": ""
+  "en": "So you're all alone now...\nYou must be lonely."
  },
  {
   "id": "cv43_07.023",
   "speaker": "チェスター",
   "box": "line",
   "jp": "妹は生きてるよ！\n…何故か妹がよく死んだ事に\nされちまうんだよなぁ",
-  "en": ""
+  "en": "My sister's ALIVE! ...I don't\nknow why, but people always\ngo and decide she's dead."
  },
  {
   "id": "cv43_07.024",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "プレセア、あんたは？",
-  "en": ""
+  "en": "What about you, Presea?"
  },
  {
   "id": "cv43_07.025",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…母は知りません。\n父は…、ラルヴァのエネルギーを\n浴びすぎたせいか死んでしまいました",
-  "en": ""
+  "en": "...I never knew my mother. My\nfather... died, perhaps from too\nmuch exposure to ralva energy."
  },
  {
   "id": "cv43_07.026",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…そうか",
-  "en": ""
+  "en": "...I see."
  },
  {
   "id": "cv43_07.027",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "…そしてあたしも\n親に死なれてさ",
-  "en": ""
+  "en": "...And I lost my parents, too."
  },
  {
   "id": "cv43_07.028",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "弟を養ってたんだけどね、\n病気で死んじゃったよ",
-  "en": ""
+  "en": "I was raising my little brother,\nbut he got sick and died."
  },
  {
   "id": "cv43_07.029",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…そうか。\nみんな色々抱えてんだな",
-  "en": ""
+  "en": "...I see. Everyone's\ncarrying something, huh."
  },
  {
   "id": "cv43_07.030",
   "speaker": "カイウス",
   "box": "line",
   "jp": "よし、悩んだりするのは\nもう止めるよ！",
-  "en": ""
+  "en": "All right! I'm done\nwith moping around!"
  },
  {
   "id": "cv43_07.031",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ああ、そうしな。\n家族の事なんて悩んでも\n仕方ないもんさ",
-  "en": ""
+  "en": "Yeah, that's the way. Fretting over\nfamily won't get you anywhere."
  },
  {
   "id": "cv43_07.032",
   "speaker": "プレセア",
   "box": "line",
   "jp": "悩める事、そのものが\n幸せなのかもしれません…",
-  "en": ""
+  "en": "Being able to fret over them\nmay itself be happiness..."
  },
  {
   "id": "cv43_07.033",
   "speaker": "カイウス",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  }
 ]

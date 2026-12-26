@@ -11,3 +11,14 @@
 - [ ] Not seen on screen: arena mission list, skit titles, battle music list
 - [ ] Arte names are official ones from memory: check the doubtful ones (Rising Dragon, Thunder Tiger, Rising Phoenix)
 - [ ] ev3127 "Great Harvest" and ev3128 "fruit" of the World Tree: same word in Japanese
+
+## From the story and skit agents
+- [ ] Hearts: where the Japanese has ￥ (draws a heart) and the English ♪ or nothing, put ￥ back
+- [ ] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room")
+- [ ] Niata's riddle: ev1306_1.003/.005/.007 = ev1504.006 = ev1809.000, word for word
+- [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen
+- [ ] cv13_05.004-006: "a perfect gentleman": only for a male hero? cv18_04: the hurt person taken as Asch
+- [ ] Menu names in sq009_09_032/034 against the final menu labels (Weapon Boosting, Change Battle Music)
+- [ ] Softened on purpose: cv25_04.004 (a child), cv27_01.003, cv29_02.019. Shortened: cv25_01.003, cv30_04.003
+- [ ] Names from memory: Leymon, Maxton, Albane style, Regulus style, Rutee Katrea, House Valens, Lower Quarter
+- [ ] Leftover debug text in ev2004.016/.017

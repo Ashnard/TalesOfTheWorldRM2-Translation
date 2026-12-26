@@ -4,153 +4,153 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "キール、廊下で本読むのやめなよ？\n誰かにぶつかっちゃうじゃない",
-  "en": ""
+  "en": "Keele, don't read in the hallway!\nYou'll end up bumping into someone."
  },
  {
   "id": "cv19_06.001",
   "speaker": "キール",
   "box": "line",
   "jp": "歩き読みしているわけじゃないぞ。\nこの通り立ち止まっている。\nつまり、ぶつかるやつが悪いんだ",
-  "en": ""
+  "en": "I'm not reading while walking. As\nyou can see, I'm standing still.\nSo the one who bumps is at fault."
  },
  {
   "id": "cv19_06.002",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そうじゃなくて、マナーの問題でしょ！\nいい？　すぐ止めなさい！",
-  "en": ""
+  "en": "That's not the point.\nIt's bad manners! Got\nit? Stop that right now!"
  },
  {
   "id": "cv19_06.003",
   "speaker": "キール",
   "box": "line",
   "jp": "お、脅す気か？\nぼくは論理にしか従わないからな！\nそんな怖い顔したって…",
-  "en": ""
+  "en": "A-Are you threatening\nme? I bow only to logic!\nThat scary face won't..."
  },
  {
   "id": "cv19_06.004",
   "speaker": "ファラ",
   "box": "line",
   "jp": "キ〜ルッ！",
-  "en": ""
+  "en": "KEELE!"
  },
  {
   "id": "cv19_06.005",
   "speaker": "キール",
   "box": "line",
   "jp": "わ、わかったよ…",
-  "en": ""
+  "en": "A-All right, all right..."
  },
  {
   "id": "cv19_06.006",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そ♪\nそれでいいの！",
-  "en": ""
+  "en": "Good♪ That's more like it!"
  },
  {
   "id": "cv19_06.007",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ふ〜ん…、\nきっちりしつけられてるのね",
-  "en": ""
+  "en": "Hmm... She's got you\nvery well trained."
  },
  {
   "id": "cv19_06.008",
   "speaker": "キール",
   "box": "line",
   "jp": "あ、あれはっ！",
-  "en": ""
+  "en": "Th-That was just...!"
  },
  {
   "id": "cv19_06.009",
   "speaker": "キール",
   "box": "line",
   "jp": "…平和的解決ってヤツさ。\n男が本気で女をどなりつけるわけには\nいかないだろ？",
-  "en": ""
+  "en": "...a peaceful resolution, that's\nall. A man can't very well shout\nat a woman in earnest, can he?"
  },
  {
   "id": "cv19_06.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "でも、いい関係ね。\nカイウスも、あんな風に\nしつけられたら楽チンなのにな",
-  "en": ""
+  "en": "It's a nice relationship, though.\nIf I could train Caius like that,\nlife would be so easy."
  },
  {
   "id": "cv19_06.011",
   "speaker": "リアラ",
   "box": "line",
   "jp": "でも…、なんでも\n受け入れてくれる人っていうのも\n大変なのよ？",
-  "en": ""
+  "en": "But... it's hard, too, you know,\nhaving someone who'll go\nalong with anything you say."
  },
  {
   "id": "cv19_06.012",
   "speaker": "ルビア",
   "box": "line",
   "jp": "どういう事？",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "cv19_06.013",
   "speaker": "リアラ",
   "box": "line",
   "jp": "カイルーッ！\n来てーっ！",
-  "en": ""
+  "en": "Kyyyle! Come heeere!"
  },
  {
   "id": "cv19_06.014",
   "box": "other",
   "jp": "？？",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "cv19_06.015",
   "speaker": "カイル",
   "box": "line",
   "jp": "リ、リアラ！\nどうしたの？",
-  "en": ""
+  "en": "R-Reala! What's wrong!?"
  },
  {
   "id": "cv19_06.016",
   "speaker": "カイル",
   "box": "line",
   "jp": "敵でも出たの？\nそれともお腹でも痛いの？\nはっ、ゴキブリが出てきたりして！？",
-  "en": ""
+  "en": "Is it an enemy!? Does your\ntummy hurt!? Wait, did a\ncockroach come out!?"
  },
  {
   "id": "cv19_06.017",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…ごめんなさい、カイル。\n大した用事じゃないの。\nちょっと色々不安になってしまって…",
-  "en": ""
+  "en": "...I'm sorry, Kyle. It's nothing\nimportant. I was just feeling\na little anxious about things..."
  },
  {
   "id": "cv19_06.018",
   "speaker": "カイル",
   "box": "line",
   "jp": "何言ってるんだよ、リアラ！\nオレ、キミの為なら、いつでもどこでも\n駆けつけるよ！",
-  "en": ""
+  "en": "What are you saying,\nReala!? For you, I'll come\nrunning anytime, anywhere!"
  },
  {
   "id": "cv19_06.019",
   "speaker": "カイル",
   "box": "line",
   "jp": "だって、英雄ならそれが当然でしょ？",
-  "en": ""
+  "en": "I mean, that's what\na hero does, right?"
  },
  {
   "id": "cv19_06.020",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…ありがとう。\n本当に、ごめんなさい",
-  "en": ""
+  "en": "...Thank you. I really am sorry."
  },
  {
   "id": "cv19_06.021",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん、いいっていいって！\nまたいつでも呼んでよ",
-  "en": ""
+  "en": "It's fine, it's fine! Call\nme again anytime!"
  },
  {
   "id": "cv19_06.022",
@@ -163,27 +163,27 @@
   "speaker": "リアラ",
   "box": "line",
   "jp": "こんなかんじ…。\nわたしは嬉しいんだけど…、他の人から見れば\nかなり変みたいで…",
-  "en": ""
+  "en": "It's like that... It makes me\nhappy, but it seems pretty\nstrange to other people..."
  },
  {
   "id": "cv19_06.024",
   "speaker": "キール",
   "box": "line",
   "jp": "…うん、かなり、な",
-  "en": ""
+  "en": "...Yes. Pretty strange indeed."
  },
  {
   "id": "cv19_06.025",
   "speaker": "ルビア",
   "box": "line",
   "jp": "はぁ〜、\nカイウスがああなったら…",
-  "en": ""
+  "en": "Haah... If Caius ever got like that..."
  },
  {
   "id": "cv19_06.026",
   "speaker": "ルビア",
   "box": "line",
   "jp": "うーん、やっぱり想像出来ないわ",
-  "en": ""
+  "en": "Hmm, no, I just can't imagine it."
  }
 ]

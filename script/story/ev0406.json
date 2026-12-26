@@ -4,41 +4,41 @@
   "speaker": "セネル",
   "box": "line",
   "jp": "アドリビトムというギルドはここか？",
-  "en": ""
+  "en": "Is this the guild called Ad Libitum?"
  },
  {
   "id": "ev0406.001",
   "speaker": "カイウス",
   "box": "line",
   "jp": "見慣れないヤツだな。\n一体何の用だ？",
-  "en": ""
+  "en": "Haven't seen you around\nbefore. What do you want?"
  },
  {
   "id": "ev0406.002",
   "speaker": "セネル",
   "box": "line",
   "jp": "俺は、グランマニエ皇国海軍から\n業務委託された民間のマリントルーパーだ",
-  "en": ""
+  "en": "I'm a civilian marine trooper,\nunder contract to the\nGrandmanier Imperial Navy."
  },
  {
   "id": "ev0406.003",
   "speaker": "セネル",
   "box": "line",
   "jp": "海上活動の専門家が必要だと言われて\nこのギルドに派遣されたんだ",
-  "en": ""
+  "en": "I was told this guild needs\nan expert in operations at\nsea, so they sent me here."
  },
  {
   "id": "ev0406.004",
   "speaker": "カイウス",
   "box": "line",
   "jp": "なるほど。\nじゃあ、これから一緒に働く同僚だな",
-  "en": ""
+  "en": "I see. Then we'll be working\ntogether from now on."
  },
  {
   "id": "ev0406.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "キャプテンは機関室だ。\n適当に挨拶してくればいい",
-  "en": ""
+  "en": "The captain's in the Engine Room.\nJust go and say hello or something."
  }
 ]

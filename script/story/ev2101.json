@@ -4,123 +4,123 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "はい、今回の依頼よ〜♪\nあんたにはニアタ・モナドの修理に\n行ってもらうわよ",
-  "en": ""
+  "en": "Okay, here's your next\nrequest♪ I'm sending you\noff to repair Niata Monad!"
  },
  {
   "id": "ev2101.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "何で、あなたがしゃしゃり出て\nくるんですか！",
-  "en": ""
+  "en": "Why are YOU barging in\nand giving the orders!?"
  },
  {
   "id": "ev2101.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "それじゃ、手順を説明するわよ。\nまず、どこを修復すればいいか",
-  "en": ""
+  "en": "Now, let me walk you\nthrough it. First up: which\nparts need repairing?"
  },
  {
   "id": "ev2101.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "この小型ネズミ型ロボット\n「ハロッチュＧＯＧＯ号」が\n故障箇所をサーチしてきてくれるわ",
-  "en": ""
+  "en": "This little mouse robot, the\nHarosqueak GOGO, will go and\nsearch out the broken spots for you."
  },
  {
   "id": "ev2101.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "んで、修理マニュアルと\n必要な工具も用意してあるから♪",
-  "en": ""
+  "en": "And I've got a repair manual and all\nthe tools you'll need ready to go♪"
  },
  {
   "id": "ev2101.005",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "多分、数箇所回る必要があると思うから\nあとは自分で考えて対応してね♪",
-  "en": ""
+  "en": "You'll probably have to visit\na few spots, so use your\nhead and figure out the rest♪"
  },
  {
   "id": "ev2101.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あと、ガイもあそこに興味を\n持ってたっぽいから連れていってね。\nそれと人質としてカノンノ",
-  "en": ""
+  "en": "Oh, and Guy seemed pretty\ninterested in the place, so take him\nalong. Plus Kanonno, as a hostage."
  },
  {
   "id": "ev2101.007",
   "box": "choice",
   "jp": "どういう意味だ",
-  "en": ""
+  "en": "What's that supposed to mean?"
  },
  {
   "id": "ev2101.008",
   "box": "choice",
   "jp": "なるほど",
-  "en": ""
+  "en": "That makes sense."
  },
  {
   "id": "ev2101.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "やーね、冗談。\nでも、カノンノがいれば、\n反応感度が良くなるかもしれないわ",
-  "en": ""
+  "en": "Oh, come on, I'm kidding.\nBut with Kanonno there, it\nmight get more responsive."
  },
  {
   "id": "ev2101.010",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そ〜そ〜、そういう事！",
-  "en": ""
+  "en": "Yep, yep, exactly!"
  },
  {
   "id": "ev2101.011",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "カノンノがいれば、\n反応速度が良くなるんじゃないかなって\n推測してんだけどね",
-  "en": ""
+  "en": "My guess is that with\nKanonno around, it'll\nreact a whole lot faster."
  },
  {
   "id": "ev2101.012",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "だって、ニアタにとって\nカノンノは娘というか孫みたいな\n存在なんでしょ",
-  "en": ""
+  "en": "I mean, to Niata,\nKanonno's like a daughter,\nor a granddaughter, right?"
  },
  {
   "id": "ev2101.013",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "大事な人を思う気持ちは、\n時にカオス理論も越えるものよ",
-  "en": ""
+  "en": "Caring about someone precious can\neven defy chaos theory sometimes."
  },
  {
   "id": "ev2101.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "…意味がわかりません",
-  "en": ""
+  "en": "...I have no idea what\nyou're talking about."
  },
  {
   "id": "ev2101.015",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "それじゃ、行ってらっしゃ〜い",
-  "en": ""
+  "en": "Okay, off you go!"
  },
  {
   "id": "ev2101.016",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "私はここで研究があるから。\nんじゃ、あとはよろしく〜",
-  "en": ""
+  "en": "I've got research to do here.\nSo, the rest is up to you!"
  },
  {
   "id": "ev2101.017",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ニアタを頼んだわよ。\n私とハロルドで、マナの観測をするから\n今回は抜けさせてもらうわ",
-  "en": ""
+  "en": "Take good care of Niata. Harold\nand I will be observing the\nmana, so I'll sit this one out."
  }
 ]

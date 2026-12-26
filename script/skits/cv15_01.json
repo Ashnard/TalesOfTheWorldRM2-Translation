@@ -4,139 +4,139 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "初めまして。\n私はウッドロウ・ケルヴィン",
-  "en": ""
+  "en": "How do you do? I\nam Woodrow Kelvin."
  },
  {
   "id": "cv15_01.001",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "以前は別のギルドに所属していたんだが、\n一箇所に止まって依頼を待っているだけでは\nいかんと思ってね、こちらに寄せてもらった",
-  "en": ""
+  "en": "I belonged to another guild, but\nfelt it wrong to sit in one place\nawaiting requests. So here I am."
  },
  {
   "id": "cv15_01.002",
   "speaker": "クレス",
   "box": "line",
   "jp": "なんて立派な心がけなんだろう。\n僕は剣術修行の傍ら、\nギルドの仕事をしていたというのに",
-  "en": ""
+  "en": "What an admirable attitude. I\nonly did guild work on the side\nwhile training with my sword."
  },
  {
   "id": "cv15_01.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…僕、ギルドって\nただの便利屋だと思ってたよ",
-  "en": ""
+  "en": "...I thought guilds were\njust for odd jobs."
  },
  {
   "id": "cv15_01.004",
   "speaker": "ロイド",
   "box": "line",
   "jp": "なあ、ウッドロウ。\n世界中を回って片っ端から困った人を\n助けようってのか？",
-  "en": ""
+  "en": "Hey, Woodrow. Are you saying\nyou're gonna go around the world\nand help everyone in trouble?"
  },
  {
   "id": "cv15_01.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "もちろん、世界そのものを救おうなどと\n自惚れてはいないつもりだよ",
-  "en": ""
+  "en": "Of course, I am not so\nconceited as to think I\ncould save the world itself."
  },
  {
   "id": "cv15_01.006",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "だが、本気で世界を救いたいと願うような、\nそんな大器を持った誰かに会えるかも\nしれないだろう？",
-  "en": ""
+  "en": "But I might meet someone great\nenough to wish to save it with\nall their heart, don't you think?"
  },
  {
   "id": "cv15_01.007",
   "speaker": "クレス",
   "box": "line",
   "jp": "それはディセンダーの事を\n言っているのですか？",
-  "en": ""
+  "en": "Do you mean the Descender?"
  },
  {
   "id": "cv15_01.008",
   "speaker": "ロイド",
   "box": "line",
   "jp": "おとぎ話だろ？　あれってさぁ",
-  "en": ""
+  "en": "That's just a fairy\ntale, though, right?"
  },
  {
   "id": "cv15_01.009",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "だが、ディセンダーが救ったとされる\n世界の危機は、過去に実際に起こった事だよ",
-  "en": ""
+  "en": "And yet the crises from which\nthe Descender is said to have\nsaved the world really happened."
  },
  {
   "id": "cv15_01.010",
   "speaker": "ルカ",
   "box": "line",
   "jp": "じゃあ、本当にディセンダーは\nいたって事ですか？",
-  "en": ""
+  "en": "So does that mean the\nDescender really existed?"
  },
  {
   "id": "cv15_01.011",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "いや、そうは言いきれないな。\nだが世界の危機を乗り越えられた、という\n事実は誇ってもいい事だと思う",
-  "en": ""
+  "en": "No, I couldn't go so far as to say\nthat. But that the world overcame\nthem is a thing to be proud of."
  },
  {
   "id": "cv15_01.012",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "私はその誇りを世界中のみんなが\n共有出来れば、と考えている",
-  "en": ""
+  "en": "I should like everyone in the world\nto be able to share in that pride."
  },
  {
   "id": "cv15_01.013",
   "speaker": "クレス",
   "box": "line",
   "jp": "それは…、\n僕もそう出来ればいいと思います",
-  "en": ""
+  "en": "That... would be\nwonderful. I hope so, too."
  },
  {
   "id": "cv15_01.014",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "賛同してくれてありがとう。\nでは、諸君。\nこれからよろしく頼む",
-  "en": ""
+  "en": "Thank you for your support.\nWell then, everyone, I look\nforward to working with you."
  },
  {
   "id": "cv15_01.015",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…なんだか、立派な人だったねえ",
-  "en": ""
+  "en": "...What a great man he seems to be."
  },
  {
   "id": "cv15_01.016",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ああ、でも偉そうってわけでもねぇし。\n…俺、なんか自分の子どもっぽさが\n恥ずかしくなっちまったぜ",
-  "en": ""
+  "en": "Yeah, and he isn't stuck-up at all,\neither. ...Kinda makes me\nembarrassed at how childish I am."
  },
  {
   "id": "cv15_01.017",
   "speaker": "クレス",
   "box": "line",
   "jp": "歳だって\n１０も２０も違わないはずなのにね。\n僕なんか一生追いつけそうにない",
-  "en": ""
+  "en": "And he can't even be ten or\ntwenty years older than us. I don't\nthink I'll ever catch up to him."
  },
  {
   "id": "cv15_01.018",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…僕、足引っ張ってしまわないかなぁ",
-  "en": ""
+  "en": "...I hope I don't drag him down."
  },
  {
   "id": "cv15_01.019",
   "speaker": "ロイド",
   "box": "line",
   "jp": "お互い気をつけようぜ…",
-  "en": ""
+  "en": "Let's both watch out for that..."
  }
 ]

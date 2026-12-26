@@ -4,131 +4,131 @@
   "speaker": "スタン",
   "box": "line",
   "jp": "ここはいいギルドだな！\n同年代が多いし、\nみんないい人ばっかりだし",
-  "en": ""
+  "en": "This is a great guild! There\nare lots of people my age,\nand everybody's so nice!"
  },
  {
   "id": "ev1110.001",
   "speaker": "スタン",
   "box": "line",
   "jp": "それに…",
-  "en": ""
+  "en": "And besides..."
  },
  {
   "id": "ev1110.002",
   "speaker": "リリス",
   "box": "line",
   "jp": "お兄ちゃん！！",
-  "en": ""
+  "en": "Stahn!!"
  },
  {
   "id": "ev1110.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "へ？",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "ev1110.004",
   "speaker": "スタン",
   "box": "line",
   "jp": "リ、リリスじゃないか！\nなんでここに…",
-  "en": ""
+  "en": "L-Lilith!? What are\nyou doing here...?"
  },
  {
   "id": "ev1110.005",
   "speaker": "リリス",
   "box": "line",
   "jp": "なんで、じゃないでしょ？\n手紙の一つもよこさないなんて、\n家族をなんだと思ってるの？",
-  "en": ""
+  "en": "Don't you \"what are you doing\nhere\" me! Not one single letter!\nWhat do you think family is?"
  },
  {
   "id": "ev1110.006",
   "speaker": "スタン",
   "box": "line",
   "jp": "ああ…、俺、手紙書くの\n苦手でさ…。\nずーっと出しそびれてたんだよな",
-  "en": ""
+  "en": "Aah... I'm just no good at\nwriting letters... I kept meaning\nto send one and never did."
  },
  {
   "id": "ev1110.007",
   "speaker": "パニール",
   "box": "line",
   "jp": "あの〜、リリスさん？\nお手伝いの事だけど、\nさっそく洗濯物お願い出来ます？",
-  "en": ""
+  "en": "Excuse me, Lilith? About\nhelping out... Could you start\nwith the laundry, please?"
  },
  {
   "id": "ev1110.008",
   "speaker": "リリス",
   "box": "line",
   "jp": "あ、はい！\n喜んで！",
-  "en": ""
+  "en": "Oh, yes! I'd be happy to!"
  },
  {
   "id": "ev1110.009",
   "speaker": "スタン",
   "box": "line",
   "jp": "え？　なんで手伝ってんの？",
-  "en": ""
+  "en": "Huh? Why are you helping out?"
  },
  {
   "id": "ev1110.010",
   "speaker": "リリス",
   "box": "line",
   "jp": "決まってるでしょ！\nお兄ちゃんの面倒を他の人に\n押し付けられないでしょ",
-  "en": ""
+  "en": "Isn't it obvious? I can't\ndump the job of looking after\nmy brother on other people!"
  },
  {
   "id": "ev1110.011",
   "speaker": "リリス",
   "box": "line",
   "jp": "ここでお世話になる代わりに、\n色々お手伝いする事にしたのよ",
-  "en": ""
+  "en": "They're letting me stay here,\nso in return I'm going to help\nout with all sorts of things."
  },
  {
   "id": "ev1110.012",
   "speaker": "スタン",
   "box": "line",
   "jp": "えっ…、じょ、冗談だろ…？",
-  "en": ""
+  "en": "Wha... Y-You're kidding, right...?"
  },
  {
   "id": "ev1110.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "あらあら、妹さん、立派ですよ？\n家族の為に、わざわざ遠くから\n駆けつけてくれたんですからね",
-  "en": ""
+  "en": "Oh my, but your sister is so\nadmirable! She came all this\nway for the sake of her family."
  },
  {
   "id": "ev1110.014",
   "speaker": "パニール",
   "box": "line",
   "jp": "並大抵の覚悟じゃ出来ませんよ。\nですから、邪険にしては\nいけませんからね",
-  "en": ""
+  "en": "That takes real resolve, you\nknow. So you mustn't go\ntreating her like a nuisance."
  },
  {
   "id": "ev1110.015",
   "speaker": "リリス",
   "box": "line",
   "jp": "じゃあ、お洗濯、いってきまーす！",
-  "en": ""
+  "en": "Okay, I'm off to do the laundry!"
  },
  {
   "id": "ev1110.016",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ、ちょっと！　リリス！\nじーちゃんはどうすんだよ！\nおーい！",
-  "en": ""
+  "en": "Ah, wait! Lilith! What\nabout Grandpa!? Heeey!"
  },
  {
   "id": "ev1110.017",
   "speaker": "パニール",
   "box": "line",
   "jp": "あらあら、仲のおよろしいこと…。\nやはり家族は一緒に暮らすのが\n一番よねぇ",
-  "en": ""
+  "en": "My, my, how close they are...\nIt really is best when a family\nlives together, isn't it?"
  },
  {
   "id": "ev1110.018",
   "box": "notice",
   "jp": "リリスがギルドに加わりました。",
-  "en": ""
+  "en": "Lilith joined the guild."
  }
 ]

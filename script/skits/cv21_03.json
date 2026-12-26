@@ -4,242 +4,242 @@
   "speaker": "リッド",
   "box": "line",
   "jp": "もぐもぐ…",
-  "en": ""
+  "en": "Munch, munch..."
  },
  {
   "id": "cv21_03.001",
   "speaker": "リッド",
   "box": "line",
   "jp": "食ったぞ",
-  "en": ""
+  "en": "Done with that one."
  },
  {
   "id": "cv21_03.002",
   "speaker": "カイウス",
   "box": "line",
   "jp": "まだまだあるよ。\nはい、次、これだ",
-  "en": ""
+  "en": "There's plenty more.\nHere, this one's next."
  },
  {
   "id": "cv21_03.003",
   "speaker": "リッド",
   "box": "line",
   "jp": "また豆の缶詰か…。\n飽きてきたなぁ",
-  "en": ""
+  "en": "Canned beans again...?\nI'm gettin' sick of these."
  },
  {
   "id": "cv21_03.004",
   "box": "choice",
   "jp": "食事中？",
-  "en": ""
+  "en": "Having a meal?"
  },
  {
   "id": "cv21_03.005",
   "box": "choice",
   "jp": "何してるの？",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "cv21_03.006",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ？　違うって。\nよく見ろよ",
-  "en": ""
+  "en": "Huh? Nah, that's not\nit. Take a good look."
  },
  {
   "id": "cv21_03.007",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…いや、物食ってるようにしか\n見えないって",
-  "en": ""
+  "en": "...No, all anyone's gonna see\nis you stuffing your face."
  },
  {
   "id": "cv21_03.008",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ？　見りゃわかんだろ？",
-  "en": ""
+  "en": "Huh? Can't ya tell by lookin'?"
  },
  {
   "id": "cv21_03.009",
   "speaker": "カイウス",
   "box": "line",
   "jp": "いや、わかんないんじゃないか？\nただ物食ってるだけにしか\n見えないって…",
-  "en": ""
+  "en": "No, I don't think anyone\ncould. All they're gonna see\nis you stuffing your face..."
  },
  {
   "id": "cv21_03.010",
   "speaker": "リッド",
   "box": "line",
   "jp": "こう見えて働いてるんだぜ？\n今、船の改装だかなんだか知らねぇけど、\n船内を全部調べてんだ",
-  "en": ""
+  "en": "I'm workin' here, believe it or not.\nThey're refitting the ship or\nsomething, so we're checking it all."
  },
  {
   "id": "cv21_03.011",
   "speaker": "カイウス",
   "box": "line",
   "jp": "んで、食料庫も一度キレイに\nさらってしまおうって事になってさ、\n古い保存食を片付けてるんだ",
-  "en": ""
+  "en": "So we figured we'd clear out\nthe pantry too, and we're\ngetting rid of all the old food."
  },
  {
   "id": "cv21_03.012",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…じゃ、次はこれだな",
-  "en": ""
+  "en": "...Okay, this one's next."
  },
  {
   "id": "cv21_03.013",
   "speaker": "リッド",
   "box": "line",
   "jp": "お？　イワシの油漬けじゃん。\nこれ、好きなんだよな〜",
-  "en": ""
+  "en": "Ooh, sardines in oil!\nMan, I love these."
  },
  {
   "id": "cv21_03.014",
   "speaker": "カイウス",
   "box": "line",
   "jp": "○○も食うか？",
-  "en": ""
+  "en": "Want some too, ○○?"
  },
  {
   "id": "cv21_03.015",
   "speaker": "リッド",
   "box": "line",
   "jp": "油っこいからな、\n食いすぎに注意しろよ？",
-  "en": ""
+  "en": "They're pretty oily, so don't\ngo eating too many, okay?"
  },
  {
   "id": "cv21_03.016",
   "speaker": "リッド",
   "box": "line",
   "jp": "油っこくて、カロリー高いからな。\nあんまり女に勧めない方がいいと思うぜ",
-  "en": ""
+  "en": "They're oily and loaded\nwith calories. Prob'ly better\nnot to push 'em on a girl."
  },
  {
   "id": "cv21_03.017",
   "speaker": "カイウス",
   "box": "line",
   "jp": "あ、クラッカー発見！\nコレと一緒に食おうぜ",
-  "en": ""
+  "en": "Oh, I found some crackers!\nLet's eat 'em together."
  },
  {
   "id": "cv21_03.018",
   "speaker": "リッド",
   "box": "line",
   "jp": "お〜、いいじゃん！\nへへ…、食べるのが仕事なんて、\n最高に楽しいなぁ",
-  "en": ""
+  "en": "Ooh, nice one! Heheh... Eating for\na living. This is the best job ever!"
  },
  {
   "id": "cv21_03.019",
   "speaker": "プレセア",
   "box": "line",
   "jp": "あの…",
-  "en": ""
+  "en": "Excuse me..."
  },
  {
   "id": "cv21_03.020",
   "speaker": "プレセア",
   "box": "line",
   "jp": "散らかさないで下さい。\nお掃除の効率が低下しますので…",
-  "en": ""
+  "en": "Please do not make a\nmess. It lowers the\nefficiency of the cleaning..."
  },
  {
   "id": "cv21_03.021",
   "speaker": "リッド",
   "box": "line",
   "jp": "あ、悪ぃ…",
-  "en": ""
+  "en": "Oh, sorry..."
  },
  {
   "id": "cv21_03.022",
   "speaker": "カイウス",
   "box": "line",
   "jp": "プ、プレセアは掃除当番なのか？",
-  "en": ""
+  "en": "P-Presea, are you on cleaning duty?"
  },
  {
   "id": "cv21_03.023",
   "speaker": "プレセア",
   "box": "line",
   "jp": "重いものを動かす役、です。\n棚や機材の後ろや床に、扉やハッチが\n隠されている場合がありますから",
-  "en": ""
+  "en": "I move heavy objects. There may be\ndoors or hatches hidden in the floor,\nor behind shelves and equipment."
  },
  {
   "id": "cv21_03.024",
   "speaker": "プレセア",
   "box": "line",
   "jp": "私は背が低く、高所に手が届きませんので、\nはたきかけや拭き掃除には不適正だと\n判断しました",
-  "en": ""
+  "en": "I am short and cannot reach\nhigh places. I judged myself\nunsuited to dusting and wiping."
  },
  {
   "id": "cv21_03.025",
   "speaker": "カイウス",
   "box": "line",
   "jp": "へえ〜…",
-  "en": ""
+  "en": "Huh..."
  },
  {
   "id": "cv21_03.026",
   "speaker": "プレセア",
   "box": "line",
   "jp": "これから、そこの箱を動かします。\n床にゴミが散らばっていると、\n一緒に運んでしまいますから…",
-  "en": ""
+  "en": "I will now move those boxes. If\nthere is litter on the floor, it will\nbe dragged along with them..."
  },
  {
   "id": "cv21_03.027",
   "speaker": "リッド",
   "box": "line",
   "jp": "ほら、カイウス…。\n散らかすなよ",
-  "en": ""
+  "en": "See, Caius...? Quit makin' a mess."
  },
  {
   "id": "cv21_03.028",
   "speaker": "カイウス",
   "box": "line",
   "jp": "リッドの食べ方が悪いんだろ！\nオレだけのせいにするなよな",
-  "en": ""
+  "en": "It's the way YOU eat, Reid!\nDon't go pinning it all on me!"
  },
  {
   "id": "cv21_03.029",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…こちらはあと回しにします",
-  "en": ""
+  "en": "...I will leave this area for later."
  },
  {
   "id": "cv21_03.030",
   "speaker": "プレセア",
   "box": "line",
   "jp": "進行手順変更による、作業低下率…、\n約１２パーセント…",
-  "en": ""
+  "en": "Loss of efficiency due to\nchange in procedure...\napproximately twelve percent..."
  },
  {
   "id": "cv21_03.031",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…なんだか、サボってる気持ちに\nなっちまった",
-  "en": ""
+  "en": "...Now I kinda feel like\nwe're slacking off."
  },
  {
   "id": "cv21_03.032",
   "speaker": "リッド",
   "box": "line",
   "jp": "そんなの一生懸命働けば\nいいんだって！",
-  "en": ""
+  "en": "Then all we gotta do\nis work our hardest!"
  },
  {
   "id": "cv21_03.033",
   "speaker": "リッド",
   "box": "line",
   "jp": "じゃあ、次の食い物はなんだ？",
-  "en": ""
+  "en": "So, what's the next thing to eat?"
  },
  {
   "id": "cv21_03.034",
   "speaker": "カイウス",
   "box": "line",
   "jp": "やる事は一緒なんだよなぁ…",
-  "en": ""
+  "en": "It's still the exact\nsame job, though..."
  }
 ]

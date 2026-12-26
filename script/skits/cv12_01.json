@@ -4,158 +4,158 @@
   "speaker": "リリス",
   "box": "line",
   "jp": "皆さん初めまして！\n私、リリス・エルロンと申します",
-  "en": ""
+  "en": "Nice to meet you, everyone!\nMy name is Lilith Aileron!"
  },
  {
   "id": "cv12_01.001",
   "speaker": "リリス",
   "box": "line",
   "jp": "あの、スタンは私の兄なんです。\n皆さんにご迷惑かけてると思いますけど、\nどうか許してあげて下さい",
-  "en": ""
+  "en": "Um, Stahn is my brother. I'm\nsure he's been a bother to you\nall, but please forgive him."
  },
  {
   "id": "cv12_01.002",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ、よろしくな",
-  "en": ""
+  "en": "Yeah, good to meet ya."
  },
  {
   "id": "cv12_01.003",
   "speaker": "カイウス",
   "box": "line",
   "jp": "へえ、兄の代わりに謝るなんて\nしっかりした妹だな",
-  "en": ""
+  "en": "Wow, apologizing for her brother.\nWhat a responsible little sister."
  },
  {
   "id": "cv12_01.004",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あの兄にして、\nこのしっかり妹ありってカンジね！",
-  "en": ""
+  "en": "With a brother like that, no wonder\nshe turned out so responsible!"
  },
  {
   "id": "cv12_01.005",
   "speaker": "リリス",
   "box": "line",
   "jp": "…というとやっぱり\nご迷惑を？",
-  "en": ""
+  "en": "...So he HAS been a bother?"
  },
  {
   "id": "cv12_01.006",
   "box": "choice",
   "jp": "そんな事ないよ",
-  "en": ""
+  "en": "Not at all"
  },
  {
   "id": "cv12_01.007",
   "box": "choice",
   "jp": "まあ、多少は…",
-  "en": ""
+  "en": "Well, a little..."
  },
  {
   "id": "cv12_01.008",
   "speaker": "リリス",
   "box": "line",
   "jp": "…お優しいんですね。\n兄はいい人に囲まれてるようで\n安心しました",
-  "en": ""
+  "en": "...You're very kind. I'm so\nrelieved that my brother has\ngood people around him."
  },
  {
   "id": "cv12_01.009",
   "speaker": "リリス",
   "box": "line",
   "jp": "ああ、やっぱり…。\n本当にごめんなさい",
-  "en": ""
+  "en": "Oh, I knew it... I'm really sorry."
  },
  {
   "id": "cv12_01.010",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "とーにかくさぁ、\n寝坊が凄いのよね〜",
-  "en": ""
+  "en": "The thing is, he sleeps in\nlike you wouldn't believe."
  },
  {
   "id": "cv12_01.011",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "しょっちゅう遅刻するし、\n起こしに行っても起きやしないし",
-  "en": ""
+  "en": "He's always late, and\neven if you go to wake\nhim up, he doesn't get up!"
  },
  {
   "id": "cv12_01.012",
   "speaker": "カイウス",
   "box": "line",
   "jp": "目を離すと、立ったまま寝てたりするしさ。\nとにかく、よく眠る人だよな",
-  "en": ""
+  "en": "Take your eyes off him and\nhe's asleep on his feet. The\nguy sure does sleep a lot."
  },
  {
   "id": "cv12_01.013",
   "speaker": "リリス",
   "box": "line",
   "jp": "大丈夫です。\nまかせて下さい。\nそんな事もあろうかとコレを…",
-  "en": ""
+  "en": "Don't worry. Leave it to me!\nI thought this might happen,\nso I brought these..."
  },
  {
   "id": "cv12_01.014",
   "speaker": "リッド",
   "box": "line",
   "jp": "そのフライパンとお玉で\n美味しい物を作って、その匂いで\n目覚めさせるってわけか？",
-  "en": ""
+  "en": "You're gonna cook something tasty\nwith that frying pan and ladle, and\nwake him up with the smell?"
  },
  {
   "id": "cv12_01.015",
   "speaker": "リリス",
   "box": "line",
   "jp": "いえ、こうします！",
-  "en": ""
+  "en": "No, I'm going to do this!"
  },
  {
   "id": "cv12_01.016",
   "speaker": "リリス",
   "box": "line",
   "jp": "エルロン家秘技！\n「死者の目覚め」！！",
-  "en": ""
+  "en": "The Aileron family's secret\nart! \"Waking the Dead\"!!"
  },
  {
   "id": "cv12_01.017",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "うひゃ〜っ！　耳が！",
-  "en": ""
+  "en": "Yowww! My ears!"
  },
  {
   "id": "cv12_01.018",
   "speaker": "リッド",
   "box": "line",
   "jp": "すっげぇ音…",
-  "en": ""
+  "en": "What a racket..."
  },
  {
   "id": "cv12_01.019",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…ってかここまでしないと\nスタンさんって起きないのか…？",
-  "en": ""
+  "en": "...Wait, does it really take\nall that to wake Stahn up...?"
  },
  {
   "id": "cv12_01.020",
   "speaker": "リリス",
   "box": "line",
   "jp": "という事で、兄の面倒と\n料理は私に任せて下さいね！",
-  "en": ""
+  "en": "So, please leave the cooking and\nthe care of my brother to me!"
  },
  {
   "id": "cv12_01.021",
   "speaker": "リッド",
   "box": "line",
   "jp": "…料理方面で期待してんぜ。\n兄の世話は…勝手にやってくれ",
-  "en": ""
+  "en": "...I've got high hopes for the\ncooking part. As for your\nbrother... knock yourself out."
  },
  {
   "id": "cv12_01.022",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あ〜…、うるさかった…",
-  "en": ""
+  "en": "Ugh... That was so loud..."
  }
 ]

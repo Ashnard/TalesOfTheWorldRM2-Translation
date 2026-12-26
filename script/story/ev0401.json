@@ -4,34 +4,34 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "今回の依頼は、\nデモンストレーション実験の検視です",
-  "en": ""
+  "en": "Your job this time is to observe\nthe demonstration experiment."
  },
  {
   "id": "ev0401.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "実験そのものは「ペリー鉱山」で\n行われるわけではありませんが、\n検視に丁度いい場所が鉱山内にあります",
-  "en": ""
+  "en": "The experiment itself won't be\nheld in \"Perry Mine\", but there's an\nideal spot to watch from inside."
  },
  {
   "id": "ev0401.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "詳しいデータを取る為に\nリフィルさんとジーニアスさんが同行します。\nあなたは道中、二人の護衛に務めて下さい",
-  "en": ""
+  "en": "Raine and Genis will go with you\nto collect detailed data. Please\nguard them both on the way."
  },
  {
   "id": "ev0401.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、よろしくお願いします",
-  "en": ""
+  "en": "Well then, I'm counting on you."
  },
  {
   "id": "ev0401.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "私は、他国の動きを調査するので、\n本件に関しては、\nここで報告を待つ事にします",
-  "en": ""
+  "en": "I'll be looking into the movements\nof other nations, so I'll wait here\nfor your report on this matter."
  }
 ]

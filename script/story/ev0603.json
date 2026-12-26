@@ -4,34 +4,34 @@
   "speaker": "ビクター",
   "box": "line",
   "jp": "ここがジャニスのアジトだな…。\n奴は、いないのか！？",
-  "en": ""
+  "en": "So this is Janis's\nhideout... He's not here!?"
  },
  {
   "id": "ev0603.001",
   "speaker": "チェスター",
   "box": "line",
   "jp": "やばいぞ。\nあいつらナディじゃねぇのか？",
-  "en": ""
+  "en": "This is bad. Aren't\nthose guys Nadi?"
  },
  {
   "id": "ev0603.002",
   "speaker": "ビクター",
   "box": "line",
   "jp": "仕方ない。\nラルヴァについての資料を集めろ。\n焼き払うんだ",
-  "en": ""
+  "en": "We have no choice.\nGather up all the papers\non ralva. We'll burn them."
  },
  {
   "id": "ev0603.003",
   "speaker": "クレス",
   "box": "line",
   "jp": "まずい！\n資料を奪われたらお終いだ",
-  "en": ""
+  "en": "Oh no! If they take those\npapers, it's all over!"
  },
  {
   "id": "ev0603.004",
   "speaker": "チェスター",
   "box": "line",
   "jp": "仕方ない。\n踏み込むか",
-  "en": ""
+  "en": "No choice, then. Let's go in."
  }
 ]

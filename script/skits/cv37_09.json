@@ -4,74 +4,74 @@
   "speaker": "コレット",
   "box": "line",
   "jp": "あ…",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "cv37_09.001",
   "speaker": "ロイド",
   "box": "line",
   "jp": "うわわ、コレット！",
-  "en": ""
+  "en": "Whoa! Colette!"
  },
  {
   "id": "cv37_09.002",
   "speaker": "コレット",
   "box": "line",
   "jp": "ごめん、ロイド…。\nありがとね",
-  "en": ""
+  "en": "Sorry, Lloyd... Thank you."
  },
  {
   "id": "cv37_09.003",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ああ、怪我はないか？",
-  "en": ""
+  "en": "It's okay. Are you hurt?"
  },
  {
   "id": "cv37_09.004",
   "box": "choice",
   "jp": "心配する",
-  "en": ""
+  "en": "Look worried"
  },
  {
   "id": "cv37_09.005",
   "box": "choice",
   "jp": "ビックリする",
-  "en": ""
+  "en": "Look startled"
  },
  {
   "id": "cv37_09.006",
   "speaker": "コレット",
   "box": "line",
   "jp": "あ、私ならだいじょぶだよ。\n慣れてるから",
-  "en": ""
+  "en": "Oh, don't worry about\nme. I'm used to it!"
  },
  {
   "id": "cv37_09.007",
   "speaker": "コレット",
   "box": "line",
   "jp": "あ、ごめん…。\n私ならだいじょぶだから…",
-  "en": ""
+  "en": "Oh, sorry... I'm fine, really..."
  },
  {
   "id": "cv37_09.008",
   "speaker": "ロイド",
   "box": "line",
   "jp": "コレットって、よく転ぶんだ",
-  "en": ""
+  "en": "Colette trips a lot, you see."
  },
  {
   "id": "cv37_09.009",
   "speaker": "ロイド",
   "box": "line",
   "jp": "だから○○、\n近くにいる時は気をつけてやってくれよな",
-  "en": ""
+  "en": "So look out for her when you're\nclose by, okay, ○○?"
  },
  {
   "id": "cv37_09.010",
   "speaker": "コレット",
   "box": "line",
   "jp": "そこまで私、ドジじゃないってば。\nうん、だいじょぶだいじょぶ",
-  "en": ""
+  "en": "I'm not THAT clumsy!\nYep, I'm fine, I'm fine!"
  }
 ]

@@ -4,27 +4,27 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ところでアニス。\nあなた一人で来たのですか？",
-  "en": ""
+  "en": "By the way, Anise, did\nyou come here alone?"
  },
  {
   "id": "cv09_09.001",
   "speaker": "アニス",
   "box": "line",
   "jp": "はい",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "cv09_09.002",
   "speaker": "アニス",
   "box": "line",
   "jp": "大佐の伝書が届いてから、\nもう、心配で心配で居ても立っても\nいられなくなっちゃいました",
-  "en": ""
+  "en": "After I got your message,\nColonel, I was so, so worried\nthat I just couldn't sit still!"
  },
  {
   "id": "cv09_09.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "心配なんていりませんよ。\nむしろここは安全な所ですから",
-  "en": ""
+  "en": "There was no need to worry. If\nanything, this is a safe place."
  }
 ]

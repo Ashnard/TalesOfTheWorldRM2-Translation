@@ -4,88 +4,88 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おや、追っ手…ですか。\nまったく、仕事熱心で結構な事ですね",
-  "en": ""
+  "en": "Oh? A pursuer, is it? My, what\nadmirable dedication to your work."
  },
  {
   "id": "ev0102.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さてと、では私も仕事をしますか。\n…命の保証はしませんよ？",
-  "en": ""
+  "en": "Well then, I suppose I'll do my\njob, too. ...I can't guarantee\nyou'll live, you know."
  },
  {
   "id": "ev0102.002",
   "box": "choice",
   "jp": "まず話をしてみる",
-  "en": ""
+  "en": "Try talking first"
  },
  {
   "id": "ev0102.003",
   "box": "choice",
   "jp": "気は進まないが、応じる",
-  "en": ""
+  "en": "Fight, if reluctantly"
  },
  {
   "id": "ev0102.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "…なんですか？\nせっかくやる気になったというのに…",
-  "en": ""
+  "en": "...What is it? And just when I'd\nfinally gotten into the mood..."
  },
  {
   "id": "ev0102.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おやおや、随分殺意に欠けた構えですね。\nやる気あるんですか？\n…ないんですね",
-  "en": ""
+  "en": "My, my. That stance is sorely\nlacking in bloodlust. Are you\neven trying? ...I see you aren't."
  },
  {
   "id": "ev0102.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "…なるほど、あなたはギルドの有志で、\n我々の救助にやって来られた、\nという事ですか",
-  "en": ""
+  "en": "...I see. So you are a volunteer\nfrom a guild, and you've come\nhere to rescue us."
  },
  {
   "id": "ev0102.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "私は、ジェイド・カーティス。\nグランマニエ皇国軍大佐を務めております。\nと、まあ、見ての通り困った状態でして",
-  "en": ""
+  "en": "I'm Colonel Jade Curtiss of the\nGrandmanier Imperial Army. And as\nyou can see, I'm in a bit of a bind."
  },
  {
   "id": "ev0102.008",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "どうか、仲間の捜索をお願い出来ませんか？\n部下の一人に探させている最中ですが、\n人手は多いに越した事はありませんから",
-  "en": ""
+  "en": "Could you help find my companions?\nOne of my subordinates is looking,\nbut the more hands, the better."
  },
  {
   "id": "ev0102.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "では仲間の風貌をお伝えしておきましょう。\n赤い髪に白い上着の青年",
-  "en": ""
+  "en": "Then let me describe one of\nthem for you. A young man\nwith red hair and a white coat."
  },
  {
   "id": "ev0102.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "いわゆる「やんごとなき」身分の\nお方ですから、無礼のないように\nお願いしますよ",
-  "en": ""
+  "en": "He is what one might call a\nperson of \"exalted\" birth, so do\nmind your manners with him."
  },
  {
   "id": "ev0102.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "私は、外から捜索にあたります。\nひょっとしたら岩場に引っかかって、\nフナムシに集られているかもしれませんし",
-  "en": ""
+  "en": "I'll search from outside. He may\nwell be stuck on the rocks\nsomewhere, swarming with sea lice."
  },
  {
   "id": "ev0102.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それでは、\n捜索をお願いします",
-  "en": ""
+  "en": "Well then, I leave\nthe search to you."
  }
 ]

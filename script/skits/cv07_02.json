@@ -4,152 +4,152 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "…機械はいいな",
-  "en": ""
+  "en": "...Machines are great."
  },
  {
   "id": "cv07_02.001",
   "box": "choice",
   "jp": "そう？",
-  "en": ""
+  "en": "Are they?"
  },
  {
   "id": "cv07_02.002",
   "box": "choice",
   "jp": "うん",
-  "en": ""
+  "en": "Yeah"
  },
  {
   "id": "cv07_02.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ああ、いい。\nすごくいい。\nたまらん…",
-  "en": ""
+  "en": "Yeah, they are. Really\ngreat. I can't get enough..."
  },
  {
   "id": "cv07_02.004",
   "speaker": "ガイ",
   "box": "line",
   "jp": "だろ？\n話のわかるヤツだな",
-  "en": ""
+  "en": "Right? You know what\nyou're talking about!"
  },
  {
   "id": "cv07_02.005",
   "speaker": "ガイ",
   "box": "line",
   "jp": "女性のほとんどが機械嫌いだしな。\nこの機関室なら、ゆっくり落ち着いて\n機械を堪能出来るってもんさ",
-  "en": ""
+  "en": "Most women hate machines, after\nall. Here in the Engine Room, I can\nrelax and savor them in peace."
  },
  {
   "id": "cv07_02.006",
   "speaker": "ガイ",
   "box": "line",
   "jp": "しかし、キミが来るとはなぁ。\n女性って機械とか苦手な場合が\n多いだろ？",
-  "en": ""
+  "en": "I didn't expect to see you here,\nthough. Women often don't care\nfor machines, do they?"
  },
  {
   "id": "cv07_02.007",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ここならゆっくり機械を堪能出来ると\n思ったのさ",
-  "en": ""
+  "en": "I figured I could savor the\nmachines in peace here."
  },
  {
   "id": "cv07_02.008",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あ、誤解しないでくれよ？\nキミを迷惑に思ってるわけじゃ\nないからな",
-  "en": ""
+  "en": "Oh, don't get me wrong, okay?\nI don't mean you're in the way."
  },
  {
   "id": "cv07_02.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "うーん…、あんま静かだと\n逆に波の音が気になっちゃうわ。\nここは落ち着くわね〜",
-  "en": ""
+  "en": "Hmm... When it's too quiet,\nthe sound of the waves gets\nto me. It's so relaxing in here!"
  },
  {
   "id": "cv07_02.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "でしょう？\n最高ですよ！",
-  "en": ""
+  "en": "Isn't it? It's the best!"
  },
  {
   "id": "cv07_02.011",
   "speaker": "リリス",
   "box": "line",
   "jp": "こんな所で\n落ち着けるんですか？",
-  "en": ""
+  "en": "You can relax in a place like this?"
  },
  {
   "id": "cv07_02.012",
   "speaker": "リリス",
   "box": "line",
   "jp": "やっぱり私、ハロルドさんを\n理解出来ません",
-  "en": ""
+  "en": "I just can't understand you, Harold."
  },
  {
   "id": "cv07_02.013",
   "speaker": "ミント",
   "box": "line",
   "jp": "でも、この騒々しさは\n逆に心に沁みる時がありますね",
-  "en": ""
+  "en": "But there are times when\nthis racket touches your\nheart, in its own way."
  },
  {
   "id": "cv07_02.014",
   "speaker": "ミント",
   "box": "line",
   "jp": "…あ、ガイさん、○○さん。\nこんにちは",
-  "en": ""
+  "en": "...Oh, Guy, ○○. Hello."
  },
  {
   "id": "cv07_02.015",
   "speaker": "ガイ",
   "box": "line",
   "jp": "や、やあ、皆さん。\nええっと、ここには\n良く来るのかな？",
-  "en": ""
+  "en": "H-Hey there, everybody. So,\nuh, do you come here often?"
  },
  {
   "id": "cv07_02.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "当然でしょう！\nここはボクの居場所ですから",
-  "en": ""
+  "en": "Of course! This is where I belong!"
  },
  {
   "id": "cv07_02.017",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ちょくちょくね",
-  "en": ""
+  "en": "Now and then."
  },
  {
   "id": "cv07_02.018",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "なんかデッカイもんが\nガショガショ動いてるのを見ると、\nテンションあがっちゃうのよね〜",
-  "en": ""
+  "en": "Seeing something great\nbig go clankety-clank\njust gets me all fired up!"
  },
  {
   "id": "cv07_02.019",
   "speaker": "ミント",
   "box": "line",
   "jp": "それ、少しわかりますね",
-  "en": ""
+  "en": "I think I understand that, a little."
  },
  {
   "id": "cv07_02.020",
   "speaker": "ミント",
   "box": "line",
   "jp": "今まで機関室なんて\n来たことがありませんでしたが、\nこれからはちょくちょく来てみようと思います",
-  "en": ""
+  "en": "I'd never been to the Engine Room\nuntil now, but I think I'll start\ndropping by from time to time."
  },
  {
   "id": "cv07_02.021",
   "speaker": "リリス",
   "box": "line",
   "jp": "私は特になんとも思わないけど、\nでもまあ、たまには来たりしよっと",
-  "en": ""
+  "en": "It doesn't do much for me, but, well,\nI guess I'll come by once in a while."
  },
  {
   "id": "cv07_02.022",

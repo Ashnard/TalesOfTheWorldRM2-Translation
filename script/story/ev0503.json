@@ -4,34 +4,34 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "怪我人の様子はどうですか？",
-  "en": ""
+  "en": "How is our patient?"
  },
  {
   "id": "ev0503.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "よく寝ています。\nというより、目を覚ます様子が\nないみたいですねぇ",
-  "en": ""
+  "en": "He's sleeping soundly. Or\nrather, he shows no sign\nof waking up, I'm afraid."
  },
  {
   "id": "ev0503.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "リフィルさんが処置を行ってくれて\nいるので、大丈夫だとは思いますよ",
-  "en": ""
+  "en": "Raine is treating him for us,\nthough, so I think he'll be all right."
  },
  {
   "id": "ev0503.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうですか",
-  "en": ""
+  "en": "I see."
  },
  {
   "id": "ev0503.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "さて、新しい氷のうを用意しないと…。\nそれじゃ、失礼します",
-  "en": ""
+  "en": "Now, I'd better get a fresh ice\npack ready... If you'll excuse me."
  }
 ]

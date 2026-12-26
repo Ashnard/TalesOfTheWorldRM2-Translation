@@ -10,56 +10,56 @@
   "speaker": "プレセア",
   "box": "line",
   "jp": "お腹が空きました",
-  "en": ""
+  "en": "I am hungry."
  },
  {
   "id": "cv36_05.002",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ちょうどいいよ。\nほら、今、暇つぶしに\nお弁当を作ってみたのさ",
-  "en": ""
+  "en": "Perfect timing. Here, I\nhad some time to kill, so\nI made us a packed lunch."
  },
  {
   "id": "cv36_05.003",
   "speaker": "セネル",
   "box": "line",
   "jp": "…奇遇だな。\n実は俺もさっき作った",
-  "en": ""
+  "en": "...What a coincidence. I\nactually just made one, too."
  },
  {
   "id": "cv36_05.004",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "へえ、あんたマメだねえ。\n何作って来たんだい？\nあたしはサンドイッチだよ",
-  "en": ""
+  "en": "Wow, aren't you hardworking! What\ndid you make? I've got sandwiches."
  },
  {
   "id": "cv36_05.005",
   "speaker": "セネル",
   "box": "line",
   "jp": "…メニューまで被っちまったか。\n俺はパンのメニューしか作れなくてな",
-  "en": ""
+  "en": "...Even the menu's the same.\nBread's the only thing I\nknow how to work with."
  },
  {
   "id": "cv36_05.006",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ま、美味けりゃ問題ないさ。\nほら、プレセア、食べな",
-  "en": ""
+  "en": "Well, if it tastes good, who\ncares? Here, Presea, eat up."
  },
  {
   "id": "cv36_05.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ、食べてくれ",
-  "en": ""
+  "en": "Yeah, help yourself."
  },
  {
   "id": "cv36_05.008",
   "speaker": "プレセア",
   "box": "line",
   "jp": "いただきます",
-  "en": ""
+  "en": "Thank you for the food."
  },
  {
   "id": "cv36_05.009",
@@ -72,41 +72,41 @@
   "speaker": "プレセア",
   "box": "line",
   "jp": "…なぜ、私を見つめるのですか？",
-  "en": ""
+  "en": "...Why are you staring at me?"
  },
  {
   "id": "cv36_05.011",
   "speaker": "セネル",
   "box": "line",
   "jp": "いや、その…、なんだ…",
-  "en": ""
+  "en": "No, I mean, uh... It's just..."
  },
  {
   "id": "cv36_05.012",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "普段笑わないあんたが、\nもしあたし達の作ったお弁当で\n嬉しそうに笑ったりしたらって思うと…",
-  "en": ""
+  "en": "You never smile, so we\nthought, what if our lunches\ngot a happy smile out of you...?"
  },
  {
   "id": "cv36_05.013",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ、つい期待してしまうよな",
-  "en": ""
+  "en": "Yeah. We couldn't help\ngetting our hopes up."
  },
  {
   "id": "cv36_05.014",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…見つめられると食べ難いです",
-  "en": ""
+  "en": "...It is hard to eat\nwhile being stared at."
  },
  {
   "id": "cv36_05.015",
   "speaker": "セネル",
   "box": "line",
   "jp": "…ま、そりゃそうか",
-  "en": ""
+  "en": "...Well, yeah, I guess it would be."
  }
 ]

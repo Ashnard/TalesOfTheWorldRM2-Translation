@@ -4,41 +4,41 @@
   "speaker": "フィリア",
   "box": "line",
   "jp": "ご苦労様です、○○さん",
-  "en": ""
+  "en": "Thank you for your\nhard work, ○○."
  },
  {
   "id": "ev2607.001",
   "speaker": "フィリア",
   "box": "line",
   "jp": "いよいよ最後の一つですね",
-  "en": ""
+  "en": "At last, there is only\none more to go."
  },
  {
   "id": "ev2607.002",
   "speaker": "フィリア",
   "box": "line",
   "jp": "アニスさんが見つからないのが\n気掛かりなのですが…",
-  "en": ""
+  "en": "It does worry me that Anise\nstill hasn't been found, though..."
  },
  {
   "id": "ev2607.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "フィリア。\n試運転を始めるから手伝って",
-  "en": ""
+  "en": "Philia! I'm starting the\ntest run, so gimme a hand."
  },
  {
   "id": "ev2607.004",
   "speaker": "フィリア",
   "box": "line",
   "jp": "はい、今すぐに",
-  "en": ""
+  "en": "Yes, right away."
  },
  {
   "id": "ev2607.005",
   "speaker": "フィリア",
   "box": "line",
   "jp": "それでは、失礼します。\n依頼が終了した事は、伝えておきます",
-  "en": ""
+  "en": "Please excuse me, then.\nI will let them know that\nthe request is complete."
  }
 ]

@@ -4,28 +4,28 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "ルーク、普段から\n剣の手入れはしてるか？",
-  "en": ""
+  "en": "Luke, are you taking\ncare of your sword?"
  },
  {
   "id": "cv07_06.001",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ああ？　心配すんなって。\nちゃーんとやってるよ",
-  "en": ""
+  "en": "Huh? Quit worrying.\nI'm doing it, okay?"
  },
  {
   "id": "cv07_06.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "靴や服は汚れてもいいやつか？",
-  "en": ""
+  "en": "Are those shoes and\nclothes you can get dirty?"
  },
  {
   "id": "cv07_06.003",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ああ、お気に入りに似せてるけど、\n安くて動きやすい素材で作ったもんだよ",
-  "en": ""
+  "en": "Yeah. They look like my favorites,\nbut they're made from cheap stuff\nthat's easy to move in."
  },
  {
   "id": "cv07_06.004",
@@ -38,27 +38,27 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんだよ？\nどーかしたか、ガイ",
-  "en": ""
+  "en": "What? Something wrong, Guy?"
  },
  {
   "id": "cv07_06.006",
   "speaker": "ガイ",
   "box": "line",
   "jp": "なんでもないさ。\nじゃあ、行こうぜ",
-  "en": ""
+  "en": "No, nothing. Let's get going."
  },
  {
   "id": "cv07_06.007",
   "speaker": "ルーク",
   "box": "line",
   "jp": "おい、ガイ。\n油断すんなよ、\nちゃんと周囲を警戒してだなぁ",
-  "en": ""
+  "en": "Hey, Guy. Don't let your guard\ndown. You've gotta watch\nyour surroundings and..."
  },
  {
   "id": "cv07_06.008",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ははっ！\nルークに心配されるとはな…",
-  "en": ""
+  "en": "Haha! Who'd have thought I'd\nhave Luke worrying about me...?"
  }
 ]

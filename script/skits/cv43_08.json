@@ -4,164 +4,164 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "○○！\nルビアを見なかったか？",
-  "en": ""
+  "en": "○○! Have you seen Rubia?"
  },
  {
   "id": "cv43_08.001",
   "box": "choice",
   "jp": "見ていないと答える",
-  "en": ""
+  "en": "Say you haven't"
  },
  {
   "id": "cv43_08.002",
   "box": "choice",
   "jp": "首をひねる",
-  "en": ""
+  "en": "Tilt your head"
  },
  {
   "id": "cv43_08.003",
   "speaker": "カイウス",
   "box": "line",
   "jp": "くそ…、\nどこ行ったんだよ！\nあいつ…",
-  "en": ""
+  "en": "Damn it... Where did she go!?"
  },
  {
   "id": "cv43_08.004",
   "speaker": "カイウス",
   "box": "line",
   "jp": "なんか迷惑そうな反応だな",
-  "en": ""
+  "en": "You don't have to look so annoyed."
  },
  {
   "id": "cv43_08.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "知らないんだったらいいさ",
-  "en": ""
+  "en": "If you don't know, then never mind."
  },
  {
   "id": "cv43_08.006",
   "speaker": "クレア",
   "box": "line",
   "jp": "どうかしたの？\n慌ててるみたいだけど",
-  "en": ""
+  "en": "Is something wrong? You\nseem to be in a hurry."
  },
  {
   "id": "cv43_08.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "トイレでも行きたいんじゃない？",
-  "en": ""
+  "en": "Maybe he needs the toilet?"
  },
  {
   "id": "cv43_08.008",
   "speaker": "カイウス",
   "box": "line",
   "jp": "違うよ！\nルビアがいないんだよ！",
-  "en": ""
+  "en": "No! I can't find Rubia!"
  },
  {
   "id": "cv43_08.009",
   "speaker": "カイウス",
   "box": "line",
   "jp": "あいつまで…、いなくなって\nしまったってのか…？\nそれとも連れ去られたのか…",
-  "en": ""
+  "en": "Don't tell me... she's disappeared,\ntoo...? Or did someone take her...?"
  },
  {
   "id": "cv43_08.010",
   "speaker": "クレア",
   "box": "line",
   "jp": "うーん…。\nじゃあ一度、\nお手洗いに行ってみたらどうかな？",
-  "en": ""
+  "en": "Hmm... Then why don't\nyou try the restroom?"
  },
  {
   "id": "cv43_08.011",
   "speaker": "カイウス",
   "box": "line",
   "jp": "…クレアさん。\nあんたまでそんな冗談言うのか？",
-  "en": ""
+  "en": "...Claire. Not you, too. Is this\nreally the time for jokes?"
  },
  {
   "id": "cv43_08.012",
   "speaker": "クレア",
   "box": "line",
   "jp": "そうじゃなくて…。\nその…",
-  "en": ""
+  "en": "No, that's not it... You see..."
  },
  {
   "id": "cv43_08.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "ルビア、お腹の調子が\nよくなかったみたいなの。\n朝からこもりっきり",
-  "en": ""
+  "en": "Rubia's had an upset\nstomach. She's been holed up\nin there since this morning."
  },
  {
   "id": "cv43_08.014",
   "speaker": "カイウス",
   "box": "line",
   "jp": "そ、そうだったのか",
-  "en": ""
+  "en": "O-Oh, is that all?"
  },
  {
   "id": "cv43_08.015",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あ〜、スッキリ☆\nクレアさん、\nハンカチありがとね",
-  "en": ""
+  "en": "Ahh, that's better! Claire,\nthanks for the handkerchief!"
  },
  {
   "id": "cv43_08.016",
   "speaker": "カイウス",
   "box": "line",
   "jp": "ルビア！　おまえっ！",
-  "en": ""
+  "en": "Rubia! You...!"
  },
  {
   "id": "cv43_08.017",
   "speaker": "ルビア",
   "box": "line",
   "jp": "なに？　どうしたの？\nなんで怒ってんの？",
-  "en": ""
+  "en": "What? What's the matter?\nWhy are you mad?"
  },
  {
   "id": "cv43_08.018",
   "speaker": "カイウス",
   "box": "line",
   "jp": "そのっ！　なんていうか、\nえーっと…だなっ",
-  "en": ""
+  "en": "It's just...! I mean, uh... You should..."
  },
  {
   "id": "cv43_08.019",
   "speaker": "カイウス",
   "box": "line",
   "jp": "い…、胃腸は大事にしろよな！",
-  "en": ""
+  "en": "T-Take better care of your bowels!"
  },
  {
   "id": "cv43_08.020",
   "speaker": "ルビア",
   "box": "line",
   "jp": "…なんだったの、カイウスったら",
-  "en": ""
+  "en": "...What was that about?\nHonestly, Caius..."
  },
  {
   "id": "cv43_08.021",
   "speaker": "クレア",
   "box": "line",
   "jp": "とりあえず、あなたの事を\n心配してくれたみたいね",
-  "en": ""
+  "en": "Well, it seems he was\nworried about you."
  },
  {
   "id": "cv43_08.022",
   "speaker": "イリア",
   "box": "line",
   "jp": "胃腸方面を主に、ねっ♪",
-  "en": ""
+  "en": "Mostly about your bowels♪"
  },
  {
   "id": "cv43_08.023",
   "box": "other",
   "jp": "？？",
-  "en": ""
+  "en": "??"
  }
 ]

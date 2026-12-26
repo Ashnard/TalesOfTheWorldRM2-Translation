@@ -4,96 +4,96 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "へ〜、あんた料理に興味あんのかい？",
-  "en": ""
+  "en": "Oh, so you're interested in cooking?"
  },
  {
   "id": "cv35_03.001",
   "speaker": "クレア",
   "box": "line",
   "jp": "皆さんの為に出来る事を\nしたいんです。\n私、戦ったり出来ませんから…",
-  "en": ""
+  "en": "I want to do whatever I can for\neveryone. I can't fight, after all..."
  },
  {
   "id": "cv35_03.002",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "何もしなくたっていいさ、ハニー。\n君のその美しい顔で笑いかけてさえくれれば\nどんな疲れだって吹っ飛んじまう",
-  "en": ""
+  "en": "You don't have to do a thing, hunny.\nOne smile from that gorgeous face\nand I'll forget I was ever tired!"
  },
  {
   "id": "cv35_03.003",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あら、ありがとね。\nお世辞でも嬉しいよ",
-  "en": ""
+  "en": "Aw, thanks. Even if it's just\nflattery, I'm happy to hear it."
  },
  {
   "id": "cv35_03.004",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "クレアちゃんに言ったんだけどねぇ",
-  "en": ""
+  "en": "I was talking to Claire, you know."
  },
  {
   "id": "cv35_03.005",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ナナリーちゃんには別の口説き文句を\n用意してたさ",
-  "en": ""
+  "en": "I had a whole different\nline ready for you, Nanaly."
  },
  {
   "id": "cv35_03.006",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "そりゃ、ありがたい事だね。\nでもクレアを口説いたりしない方がいいよ",
-  "en": ""
+  "en": "Well, aren't I lucky. But you'd be\nbetter off not hitting on Claire."
  },
  {
   "id": "cv35_03.007",
   "box": "choice",
   "jp": "怖い目にあうよ",
-  "en": ""
+  "en": "You'll be in for a scare."
  },
  {
   "id": "cv35_03.008",
   "box": "choice",
   "jp": "公序良俗に反するからね",
-  "en": ""
+  "en": "It offends public morals."
  },
  {
   "id": "cv35_03.009",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "俺さま自身、自分の愛の深さに\n時々恐怖を感じてしまうもんな",
-  "en": ""
+  "en": "Even the great Zelos gets\nscared sometimes by the\ndepth of his own love."
  },
  {
   "id": "cv35_03.010",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "おいおい、自由恋愛ぐらい\n認めて欲しいもんだねぇ",
-  "en": ""
+  "en": "Hey, hey, can't a guy have\na little freedom to love?"
  },
  {
   "id": "cv35_03.011",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "それとも船の上じゃあ、\n愛を語るのはご法度なのかい？",
-  "en": ""
+  "en": "Or is it against the rules to\nspeak of love aboard this ship?"
  },
  {
   "id": "cv35_03.012",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あー、いや、そういう事じゃなくて…",
-  "en": ""
+  "en": "Uh, no, that's not what I meant..."
  },
  {
   "id": "cv35_03.013",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "クレアちゃ〜ん、キレイな金髪だねぇ￥\nさぞ触り心地いいんだろうな。\n触ってみても構わないかい？",
-  "en": ""
+  "en": "Claire, my sweet, what lovely\ngolden hair♪ I bet it feels\ndivine. Mind if I touch it?"
  },
  {
   "id": "cv35_03.014",
@@ -106,21 +106,21 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "あら、ヴェイグ",
-  "en": ""
+  "en": "Oh, Veigue."
  },
  {
   "id": "cv35_03.016",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ほら、来たよ。\n怖いヤツが",
-  "en": ""
+  "en": "There, see? Here comes your scare."
  },
  {
   "id": "cv35_03.017",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ああ？　なんだよ、おまえ。\n今俺さま忙しいんだけどなぁ〜",
-  "en": ""
+  "en": "Huh? What do you want? The great\nZelos is kinda busy right now."
  },
  {
   "id": "cv35_03.018",
@@ -133,7 +133,7 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "うぉぉ、おまえ、そ、そんな怖い顔\nすんなよな。\nほら、ナナリーが怯えてるぜぇ〜？",
-  "en": ""
+  "en": "Whoa, h-hey, don't make\nsuch a scary face! Look,\nyou're frightening Nanaly!"
  },
  {
   "id": "cv35_03.020",
@@ -146,27 +146,27 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "わ、わかった。\n俺さま用事を思い出したりしよっと…",
-  "en": ""
+  "en": "O-Okay, I get it. The great\nZelos just remembered\nhe's got things to do..."
  },
  {
   "id": "cv35_03.022",
   "speaker": "クレア",
   "box": "line",
   "jp": "ヴェイグ。\nありがとう。\nでも心配しないで",
-  "en": ""
+  "en": "Thank you, Veigue. But\ndon't worry about me."
  },
  {
   "id": "cv35_03.023",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "………ああ",
-  "en": ""
+  "en": ".........Yeah."
  },
  {
   "id": "cv35_03.024",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "やれやれ、一件落着！　だね",
-  "en": ""
+  "en": "Good grief. Well, case closed!"
  }
 ]

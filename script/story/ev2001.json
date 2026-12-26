@@ -4,69 +4,69 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "この依頼を受けるんですね？",
-  "en": ""
+  "en": "You'll be taking this request, then?"
  },
  {
   "id": "ev2001.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、今回はリフィルさんに\n説明をしてもらいます",
-  "en": ""
+  "en": "In that case, I'll have\nRaine explain it this time."
  },
  {
   "id": "ev2001.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "今回、あなたには、レーズン火山の\nエネルギーを採取してきてもらいます",
-  "en": ""
+  "en": "This time, I need you to go and\ncollect energy from Raisin Volcano."
  },
  {
   "id": "ev2001.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "あそこには二つの祠があるのだけれど、\nそのうちの一つが、今回エネルギーを\n採取する場所よ",
-  "en": ""
+  "en": "There are two shrines there,\nand one of them is where you'll\nbe collecting the energy."
  },
  {
   "id": "ev2001.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "そこは、炎の魔法の発祥地と\n言われているけれど、\n注意するのはもう一つの祠…",
-  "en": ""
+  "en": "That one is said to be the\nbirthplace of fire magic. The one\nto beware of is the other shrine..."
  },
  {
   "id": "ev2001.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "そっちは、災厄が封印されていると\n伝えられる祠なの",
-  "en": ""
+  "en": "Legend says that a\ncalamity is sealed inside it."
  },
  {
   "id": "ev2001.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "でも、大丈夫。\n今回、ミントが同行して\n判別してくれるわ",
-  "en": ""
+  "en": "But don't worry. Mint is\ngoing with you, and she'll\ntell you which is which."
  },
  {
   "id": "ev2001.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "というわけで、今回はミントさん、\nそれからクロエさんに同行を\nお願いしています",
-  "en": ""
+  "en": "And so, I've asked Mint and\nChloe to go with you this time."
  },
  {
   "id": "ev2001.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "それではよろしくお願いします。\nお気をつけて！",
-  "en": ""
+  "en": "I'm counting on you. Do take care!"
  },
  {
   "id": "ev2001.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "私は、抜けるわね。\n用意しなきゃいけないモノがあるの。\nそれは、あとあとわかるわ",
-  "en": ""
+  "en": "I'm sitting this one out. There's\nsomething I've gotta get ready.\nYou'll find out what later!"
  }
 ]

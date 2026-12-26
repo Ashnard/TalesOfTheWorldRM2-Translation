@@ -4,34 +4,34 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "一つ依頼の登録を\nお願いしていいかしら",
-  "en": ""
+  "en": "Could I ask you to register\na request for me?"
  },
  {
   "id": "ev0213.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "ええ、どうぞ！",
-  "en": ""
+  "en": "Yes, by all means!"
  },
  {
   "id": "ev0213.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ラルヴァについて他国へ\n調査に行っている仲間が他にいるの",
-  "en": ""
+  "en": "I have some other companions\nwho are off in another\ncountry, investigating ralva."
  },
  {
   "id": "ev0213.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "そろそろその仲間と合流しなければ\nならない時期でね。\nこちらから迎えをよこしたいのだけれど",
-  "en": ""
+  "en": "It's about time we joined up with\nthem, so I'd like to send someone\nfrom here to meet them."
  },
  {
   "id": "ev0213.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "了解しました。\nでは、誰かに迎えに行って\nもらいましょう",
-  "en": ""
+  "en": "Understood. Then I'll have\nsomeone go and fetch them."
  }
 ]

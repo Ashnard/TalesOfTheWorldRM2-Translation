@@ -4,14 +4,14 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "…なぜ身分を隠す？",
-  "en": ""
+  "en": "...Why do you hide your rank?"
  },
  {
   "id": "cv39_04.001",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "まあ、色々事情があってね。\nそういうクラトス殿は、\n何やら前歴を隠しているようだが",
-  "en": ""
+  "en": "Well, I have my reasons. You,\nKratos, seem to be hiding\nsomething of your own past."
  },
  {
   "id": "cv39_04.002",
@@ -24,27 +24,27 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "身分を隠す者は信用して\nもらえないのかね？",
-  "en": ""
+  "en": "Can a man who hides\nhis rank not be trusted?"
  },
  {
   "id": "cv39_04.004",
   "speaker": "クラトス",
   "box": "line",
   "jp": "いや",
-  "en": ""
+  "en": "I did not say that."
  },
  {
   "id": "cv39_04.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "私もあなたを信頼している。\nならば問題は無いようだな",
-  "en": ""
+  "en": "I trust you as well. Then it\nseems we have no problem."
  },
  {
   "id": "cv39_04.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "ああ",
-  "en": ""
+  "en": "Indeed."
  }
 ]

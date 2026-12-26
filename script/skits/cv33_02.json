@@ -4,165 +4,165 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ねえ、イリア！\nあんた、暇だったらさぁ、\nちょっと手伝ってくんない？",
-  "en": ""
+  "en": "Hey, Illia! If you've got nothing\nto do, could you lend me a hand?"
  },
  {
   "id": "cv33_02.001",
   "speaker": "アニー",
   "box": "line",
   "jp": "は、はい？\nわかりました。\n何をしましょう",
-  "en": ""
+  "en": "Y-Yes? All right. What should I do?"
  },
  {
   "id": "cv33_02.002",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あ…。\nごめん、アニーだったんだね。\n髪型そっくりだからわかんなかったよ",
-  "en": ""
+  "en": "Oh... Sorry, it's you, Annie. Your\nhair's so alike, I couldn't tell."
  },
  {
   "id": "cv33_02.003",
   "speaker": "コレット",
   "box": "line",
   "jp": "ねえねえ、イリア。\n聞いて聞いて、さっきルカが\n泣いてたんだけどね、それが…",
-  "en": ""
+  "en": "Hey, hey, Illia! Listen to\nthis! Ruca was crying just\nnow, and guess why..."
  },
  {
   "id": "cv33_02.004",
   "speaker": "コレット",
   "box": "line",
   "jp": "って、アニーだったんだね",
-  "en": ""
+  "en": "Oh, it's you, Annie."
  },
  {
   "id": "cv33_02.005",
   "speaker": "コレット",
   "box": "line",
   "jp": "間違えちゃった。\nごめんね",
-  "en": ""
+  "en": "I got you mixed up. Sorry!"
  },
  {
   "id": "cv33_02.006",
   "speaker": "アニー",
   "box": "line",
   "jp": "い、いえ、大丈夫です",
-  "en": ""
+  "en": "N-No, it's all right."
  },
  {
   "id": "cv33_02.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "んあ〜、しかし。\nなーんでか最近アニーに\n間違えられまくりなんだな、しかし…",
-  "en": ""
+  "en": "Mmgh, y'know... Lately everybody\nkeeps mixing me up with Annie,\nand I have NO idea why, y'know..."
  },
  {
   "id": "cv33_02.008",
   "speaker": "コレット",
   "box": "line",
   "jp": "…あ、イリア",
-  "en": ""
+  "en": "...Oh, Illia!"
  },
  {
   "id": "cv33_02.009",
   "speaker": "コレット",
   "box": "line",
   "jp": "並んで見ると、確かに似てるかも…",
-  "en": ""
+  "en": "Side by side, you\nreally do look alike..."
  },
  {
   "id": "cv33_02.010",
   "box": "choice",
   "jp": "髪型だけだよ",
-  "en": ""
+  "en": "Only the hair."
  },
  {
   "id": "cv33_02.011",
   "box": "choice",
   "jp": "偶然、かな",
-  "en": ""
+  "en": "A coincidence, maybe?"
  },
  {
   "id": "cv33_02.012",
   "speaker": "アニー",
   "box": "line",
   "jp": "そうですよ。\n中身は全然似てないと思います",
-  "en": ""
+  "en": "That's right. I don't think we're\nanything alike on the inside."
  },
  {
   "id": "cv33_02.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "なーんか険がない？\n微妙に…",
-  "en": ""
+  "en": "Is it me, or was there a sting\nin that? Just a teensy bit...?"
  },
  {
   "id": "cv33_02.014",
   "speaker": "アニー",
   "box": "line",
   "jp": "偶然ですよ！\n決まってます",
-  "en": ""
+  "en": "It's a coincidence! It has to be!"
  },
  {
   "id": "cv33_02.015",
   "speaker": "イリア",
   "box": "line",
   "jp": "そ、そんなに力説する事？\nあたしと似てるのって、\nそんな嫌だったのね、アニーって",
-  "en": ""
+  "en": "D-Do you have to insist that\nhard? Wow, Annie, you really\nhate looking like me, huh."
  },
  {
   "id": "cv33_02.016",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "でも、すごい偶然だね。\n名前だって、イリア・アニーミと\nアニーでかぶってるし",
-  "en": ""
+  "en": "It's some coincidence,\nthough. Even your names\noverlap: Illia Animi and Annie."
  },
  {
   "id": "cv33_02.017",
   "speaker": "コレット",
   "box": "line",
   "jp": "作った人が同じだったりして",
-  "en": ""
+  "en": "Maybe the same\nperson made you both!"
  },
  {
   "id": "cv33_02.018",
   "speaker": "イリア",
   "box": "line",
   "jp": "作った人って親の事？\nだったらアニーとあたし、\n姉妹ってわけね",
-  "en": ""
+  "en": "Made us? You mean, like,\nour parents? Then that'd\nmake me and Annie sisters."
  },
  {
   "id": "cv33_02.019",
   "speaker": "アニー",
   "box": "line",
   "jp": "わたし、イリアのお姉さんかぁ。\n逆にいじめられそう…",
-  "en": ""
+  "en": "So I'd be Illia's big sister. I feel like\nI'd be the one getting picked on..."
  },
  {
   "id": "cv33_02.020",
   "speaker": "イリア",
   "box": "line",
   "jp": "あの、アニー？\nあたしとあんた、同い年",
-  "en": ""
+  "en": "Um, Annie? You and\nme are the same age."
  },
  {
   "id": "cv33_02.021",
   "speaker": "イリア",
   "box": "line",
   "jp": "ってか身長も胸もあたしの方が\nずっとデカいじゃん。\nどっちかってぇと、あたしがお姉さんでしょ",
-  "en": ""
+  "en": "And I'm way taller AND way\nbigger in the chest! If anyone's\nthe big sister, it's me!"
  },
  {
   "id": "cv33_02.022",
   "speaker": "アニー",
   "box": "line",
   "jp": "同い年…。\nなんだかショック…",
-  "en": ""
+  "en": "The same age... Why is\nthat such a shock...?"
  },
  {
   "id": "cv33_02.023",
   "speaker": "イリア",
   "box": "line",
   "jp": "なんでそこで\nショック受けんのよぉ！",
-  "en": ""
+  "en": "Why would THAT shock you!?"
  }
 ]

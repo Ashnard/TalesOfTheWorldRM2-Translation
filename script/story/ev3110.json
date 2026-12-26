@@ -4,48 +4,48 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "おかえりなさい",
-  "en": ""
+  "en": "Welcome back!"
  },
  {
   "id": "ev3110.001",
   "speaker": "リッド",
   "box": "line",
   "jp": "また、一緒に仕事が出来るんだな。\nへへ、退屈せずにすみそうだ",
-  "en": ""
+  "en": "So we get to work\ntogether again, huh? Heh,\nlooks like I won't be bored."
  },
  {
   "id": "ev3110.002",
   "speaker": "キール",
   "box": "line",
   "jp": "冗談じゃない、退屈なくらいで充分だ。\nおまえが現れたってことは、また世界の\n危機って状況になるんじゃないだろうな？",
-  "en": ""
+  "en": "Don't joke. Boring is plenty for me.\nYou being here doesn't mean the\nworld's in danger again, does it?"
  },
  {
   "id": "ev3110.003",
   "speaker": "ファラ",
   "box": "line",
   "jp": "もう、キール。\nそんな事言わないの",
-  "en": ""
+  "en": "Oh, Keele! Don't say\nthings like that."
  },
  {
   "id": "ev3110.004",
   "speaker": "キール",
   "box": "line",
   "jp": "まあいいさ。\n修士論文でディセンダーについて\n知りたいと思っていたところだ",
-  "en": ""
+  "en": "Well, fine. I was just wanting\nto learn about the Descender\nfor my master's thesis."
  },
  {
   "id": "ev3110.005",
   "speaker": "キール",
   "box": "line",
   "jp": "何があっても、付き合ってやるさ",
-  "en": ""
+  "en": "Whatever happens, I'll\nsee it through with you."
  },
  {
   "id": "ev3110.006",
   "speaker": "リッド",
   "box": "line",
   "jp": "じゃあ、仕事で組みたい時は\nいつでも声をかけてくれよ",
-  "en": ""
+  "en": "So, when you want to team up for\na job, just gimme a shout anytime."
  }
 ]

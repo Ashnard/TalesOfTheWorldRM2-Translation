@@ -4,28 +4,28 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "○○。\nルークの事は、俺からもよろしく頼む",
-  "en": ""
+  "en": "○○, let me ask you\ntoo. Please look after Luke."
  },
  {
   "id": "cv07_09.001",
   "speaker": "ガイ",
   "box": "line",
   "jp": "世間知らずで、貴族の自覚が\nまるでないヤツだから、\nその点容赦してやってくれよ",
-  "en": ""
+  "en": "He's sheltered, and he doesn't\nact one bit like a noble, so go\neasy on him there."
  },
  {
   "id": "cv07_09.002",
   "speaker": "ルーク",
   "box": "line",
   "jp": "よけーなお世話だよ！",
-  "en": ""
+  "en": "Mind your own business!"
  },
  {
   "id": "cv07_09.003",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あ、そうだ！　ジェイドから\n聞いてるとは思うけど、一応\n俺からも今の状況を説明しとくよ",
-  "en": ""
+  "en": "Oh, right! You've probably heard\nit from Jade, but I'll explain\nwhat's going on too, just in case."
  },
  {
   "id": "cv07_09.004",
@@ -39,105 +39,105 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "今、俺の国ではマナに替わる、\n新しいエネルギー開発が行われてるんだ",
-  "en": ""
+  "en": "Right now, my country's\nworking on a new energy\nsource to replace mana."
  },
  {
   "id": "cv07_09.006",
   "speaker": "ルーク",
   "box": "line",
   "jp": "で、こういう事業は一国だけで頑張っても\nなかなか上手くいかないらしくてさ",
-  "en": ""
+  "en": "But I guess it's hard to pull off\na project like this when just\none country's working on it."
  },
  {
   "id": "cv07_09.007",
   "speaker": "ルーク",
   "box": "line",
   "jp": "周りの国にも手伝ってもらおうとして\nいるところなんだ",
-  "en": ""
+  "en": "So we're trying to get the\ncountries around us to help out."
  },
  {
   "id": "cv07_09.008",
   "speaker": "ガイ",
   "box": "line",
   "jp": "だから、今近隣諸国にマナの枯渇問題と\n代替エネルギー開発の重要性を\n理解してもらう為、遊説して周ってるのさ",
-  "en": ""
+  "en": "We're on a tour, getting our\nneighbors to see how vital the\nmana shortage and new energy are."
  },
  {
   "id": "cv07_09.009",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そういうわけで俺は\n「親善大使」として各国を訪問中なんだが…",
-  "en": ""
+  "en": "So that's why I'm visiting\nall these countries as\n\"goodwill ambassador\"..."
  },
  {
   "id": "cv07_09.010",
   "speaker": "ルーク",
   "box": "line",
   "jp": "今回こんな風に\nテロの対象になっちまって…",
-  "en": ""
+  "en": "And now I've ended up as\na target for terrorists..."
  },
  {
   "id": "cv07_09.011",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ああ、こんな強行手段に出るなんて、\n思いもしなかったぜ。\nナディのヤツら、焦ってる証拠だな",
-  "en": ""
+  "en": "Yeah, I never thought they'd resort\nto such drastic measures. It proves\nthe Nadi are getting desperate."
  },
  {
   "id": "cv07_09.012",
   "speaker": "ルーク",
   "box": "line",
   "jp": "とにかく、しばらくここで大人しく\nしておいた方がいいのかな…",
-  "en": ""
+  "en": "Anyway, I guess we'd better\nlie low here for a while..."
  },
  {
   "id": "cv07_09.013",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ああ、そうしよう。\n世話になるよ、○○",
-  "en": ""
+  "en": "Yeah, let's do that. We'll\nbe in your care, ○○."
  },
  {
   "id": "cv07_09.014",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あ、じゃあ俺も握手を",
-  "en": ""
+  "en": "Oh, then let me\nshake your hand too."
  },
  {
   "id": "cv07_09.015",
   "speaker": "ガイ",
   "box": "line",
   "jp": "おっと！！",
-  "en": ""
+  "en": "WHOA!!"
  },
  {
   "id": "cv07_09.016",
   "speaker": "ガイ",
   "box": "line",
   "jp": "…あ、いや、気にしないでくれ",
-  "en": ""
+  "en": "...Ah, no, please don't mind me."
  },
  {
   "id": "cv07_09.017",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ああ、言い忘れてた。\nガイは女の人が嫌いなんだよな",
-  "en": ""
+  "en": "Oh yeah, I forgot to\nsay. Guy hates women."
  },
  {
   "id": "cv07_09.018",
   "speaker": "ガイ",
   "box": "line",
   "jp": "嫌いじゃない！\nただ、近くにいられるのが\n苦手なだけなんだ！",
-  "en": ""
+  "en": "I don't hate them! I'm just not good\nwith having them close to me!"
  },
  {
   "id": "cv07_09.019",
   "speaker": "ガイ",
   "box": "line",
   "jp": "すまん、○○。\n気を悪くしてなきゃいいんだが…",
-  "en": ""
+  "en": "Sorry, ○○. I hope\nI didn't offend you..."
  },
  {
   "id": "cv07_09.020",
@@ -151,13 +151,13 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "それは良かった。\nキミに嫌われたくはないからな",
-  "en": ""
+  "en": "That's a relief. I wouldn't\nwant you to dislike me."
  },
  {
   "id": "cv07_09.022",
   "speaker": "ルーク",
   "box": "line",
   "jp": "…これで女嫌いなんだから、\n世の中わかんないよなぁ",
-  "en": ""
+  "en": "...And this is a guy who\nhates women. Go figure."
  }
 ]

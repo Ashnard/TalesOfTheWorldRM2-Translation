@@ -3,26 +3,26 @@
   "id": "ev0103_1.000",
   "box": "choice",
   "jp": "グランマニエの要人か？",
-  "en": ""
+  "en": "Are you the Grandmanier dignitaries?"
  },
  {
   "id": "ev0103_1.001",
   "box": "choice",
   "jp": "あなた達を捜していた",
-  "en": ""
+  "en": "I've been looking for you"
  },
  {
   "id": "ev0103_1.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "もう追って来やがったな。\nだが、ルークを渡すわけにはいかないな",
-  "en": ""
+  "en": "So you've caught up\nwith us already. Well, I\ncan't let you have Luke."
  },
  {
   "id": "ev0103_1.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "で、このまま俺達を捕まえる気か？\nやってみるのはいいが、\nこっちもそれなりの対応はするぜ",
-  "en": ""
+  "en": "So, you plan on capturing us?\nYou're welcome to try, but\ndon't expect us to go quietly."
  }
 ]

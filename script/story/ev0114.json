@@ -4,147 +4,147 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "私は、リフィル・セイジ。\nナパージュ村で学者をやっていたの",
-  "en": ""
+  "en": "I'm Raine Sage. I was a scholar\nin the village of Nappage."
  },
  {
   "id": "ev0114.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ラルヴァについて、お話出来る事は\n実はあまり多くないわ",
-  "en": ""
+  "en": "The truth is, there isn't very\nmuch I can tell you about ralva."
  },
  {
   "id": "ev0114.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "というのも、ラルヴァはナパージュで\n開発されたものではなく、ある時突然\n村に導入されたものなの",
-  "en": ""
+  "en": "You see, ralva wasn't developed\nin Nappage. It was suddenly\nintroduced to the village one day."
  },
  {
   "id": "ev0114.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ラルヴァの生成方法や、その性質について\n詳しく分析もされないままに\n使用され始めたの",
-  "en": ""
+  "en": "People began to use ralva without\nany proper analysis of how it's\nmade or what its properties are."
  },
  {
   "id": "ev0114.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そこまで急いでラルヴァに\n飛びつく必要があったんですか？",
-  "en": ""
+  "en": "Was there really any need to\njump at ralva in such a hurry?"
  },
  {
   "id": "ev0114.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "元々マナの恵みが少ない村だったの。\n強力なエネルギーであるラルヴァは\nすぐに村民に歓迎されたわ",
-  "en": ""
+  "en": "The village never had much mana\nto begin with. Ralva is powerful,\nso the villagers soon embraced it."
  },
  {
   "id": "ev0114.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "村はラルヴァによって豊かになった。\nしかし、未だ得体の知れないモノで\nある事には変わりはないわ",
-  "en": ""
+  "en": "Ralva made the village prosper.\nBut that doesn't change the fact\nthat we still don't know what it is."
  },
  {
   "id": "ev0114.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "確かに",
-  "en": ""
+  "en": "Quite so."
  },
  {
   "id": "ev0114.008",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "いかに強力なエネルギーだとしても\n安全性や供給性の確認を怠るわけには\nいかないでしょう",
-  "en": ""
+  "en": "However powerful the\nenergy, one can't neglect to\nverify its safety and supply."
  },
  {
   "id": "ev0114.009",
   "speaker": "リフィル",
   "box": "line",
   "jp": "その通りよ。\n私はラルヴァの安全性を確認してから\n使用する様に提案し続けたわ",
-  "en": ""
+  "en": "Exactly. I kept urging them\nto confirm that ralva was\nsafe before they used it."
  },
  {
   "id": "ev0114.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "でも、村民は簡単にラルヴァを受け入れ\nすでに依存しきってしまった。\n私の話にまったく耳を貸さずにね",
-  "en": ""
+  "en": "But they accepted ralva all too\neasily, and now they fully depend\non it. My words fell on deaf ears."
  },
  {
   "id": "ev0114.011",
   "speaker": "リフィル",
   "box": "line",
   "jp": "挙句の果てには、ラルヴァの研究に\n邪魔が入る始末よ",
-  "en": ""
+  "en": "In the end, they even began to\ninterfere with my ralva research."
  },
  {
   "id": "ev0114.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "では、こちらでラルヴァについての\n研究を進めてはいかがでしょう？",
-  "en": ""
+  "en": "In that case, why not continue\nyour research on ralva here?"
  },
  {
   "id": "ev0114.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "もちろん、必要な資材や資金、人材を\nこちらで提供するよう掛け合ってみますが",
-  "en": ""
+  "en": "Naturally, I'll see about having\nus provide the materials,\nfunds, and staff you need."
  },
  {
   "id": "ev0114.014",
   "speaker": "リフィル",
   "box": "line",
   "jp": "それなら、ここで働かせてもらえない？\n私も、私の教え子達も元々はギルドに\n所属していたの",
-  "en": ""
+  "en": "Then could you let us work\nhere? My students and I used\nto belong to a guild ourselves."
  },
  {
   "id": "ev0114.015",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それは、船長が喜ぶでしょう。\nでは、今後ともよろしく\nお願いします",
-  "en": ""
+  "en": "I'm sure the captain will be\ndelighted. Well then, we look\nforward to working with you."
  },
  {
   "id": "ev0114.016",
   "box": "notice",
   "jp": "ロイドがギルドに加わりました。",
-  "en": ""
+  "en": "Lloyd joined the guild."
  },
  {
   "id": "ev0114.017",
   "box": "notice",
   "jp": "コレットがギルドに加わりました。",
-  "en": ""
+  "en": "Colette joined the guild."
  },
  {
   "id": "ev0114.018",
   "box": "notice",
   "jp": "ゼロスがギルドに加わりました。",
-  "en": ""
+  "en": "Zelos joined the guild."
  },
  {
   "id": "ev0114.019",
   "box": "notice",
   "jp": "リフィルがギルドに加わりました。",
-  "en": ""
+  "en": "Raine joined the guild."
  },
  {
   "id": "ev0114.020",
   "box": "notice",
   "jp": "ティアがギルドに戻ってきました。",
-  "en": ""
+  "en": "Tear returned to the guild."
  },
  {
   "id": "ev0114.021",
   "box": "notice",
   "jp": "ガイがギルドに戻ってきました。",
-  "en": ""
+  "en": "Guy returned to the guild."
  }
 ]

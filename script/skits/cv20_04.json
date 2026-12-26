@@ -4,158 +4,158 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "ちょっと、ジェイドさん！\n勝手に乗組員を増やされては困ります！",
-  "en": ""
+  "en": "Just a moment, Jade! I can't\nhave you adding to the crew\nwithout permission!"
  },
  {
   "id": "cv20_04.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おや、ご機嫌を損ねてしまいましたね。\nまだ収容人数には余裕がありそうだったので\n問題ないと判断したんですが",
-  "en": ""
+  "en": "Oh dear, I've upset you. There\nseemed to be room for more aboard,\nso I judged it would be no problem."
  },
  {
   "id": "cv20_04.002",
   "speaker": "ファラ",
   "box": "line",
   "jp": "うん。\nまだまだ部屋は空いてるよ",
-  "en": ""
+  "en": "Yep, we've still got\nlots of empty rooms."
  },
  {
   "id": "cv20_04.003",
   "speaker": "リッド",
   "box": "line",
   "jp": "…だよな。\n何、怒ってんだ、船長は…？",
-  "en": ""
+  "en": "...Yeah, we do. So what's\nthe captain so mad about?"
  },
  {
   "id": "cv20_04.004",
   "box": "choice",
   "jp": "乗組員は多い方がいい、という",
-  "en": ""
+  "en": "Say a bigger crew is better"
  },
  {
   "id": "cv20_04.005",
   "box": "choice",
   "jp": "乗組員は少ない方がいい、という",
-  "en": ""
+  "en": "Say a smaller crew is better"
  },
  {
   "id": "cv20_04.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "そんなの当然です！\n子分の数は、海賊としての格を示します",
-  "en": ""
+  "en": "That goes without saying!\nThe number of underlings\nshows a pirate's standing."
  },
  {
   "id": "cv20_04.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうですか？\n子分は多いに越した事ありませんよ",
-  "en": ""
+  "en": "Do you think so? One can never\nhave too many underlings."
  },
  {
   "id": "cv20_04.008",
   "speaker": "リッド",
   "box": "line",
   "jp": "んじゃあ、何が問題なんだ？\n子分がまた増えて嬉しいんだろ",
-  "en": ""
+  "en": "So what's the problem?\nYou're happy to have more\nunderlings, aren't ya?"
  },
  {
   "id": "cv20_04.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "それは…その…",
-  "en": ""
+  "en": "Well... that's... um..."
  },
  {
   "id": "cv20_04.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "私が手順を無視した事を\n怒っておいでなのですね？",
-  "en": ""
+  "en": "You're angry with me for ignoring\nthe proper procedure, aren't you?"
  },
  {
   "id": "cv20_04.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "すみません、なにせ急を要したもので、\n事後承諾させていただこうと思ってたんです",
-  "en": ""
+  "en": "I'm sorry. It was a matter of\nsome urgency, so I meant to ask\nfor your approval after the fact."
  },
  {
   "id": "cv20_04.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "そういう手順は守ってもらわなければ\n困りますよ！\nあなたはまだ新顔の子分なんですからね？",
-  "en": ""
+  "en": "I must insist you follow\nprocedure! You're still one of\nthe new underlings, you know!"
  },
  {
   "id": "cv20_04.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "ファラさん、あなただって\nこのギルドの発起人じゃないですか。\nジェイドさんに大きな顔させていいんですか？",
-  "en": ""
+  "en": "Farah, you're a founder of this\nguild, too. Are you going to let\nJade act like he owns the place?"
  },
  {
   "id": "cv20_04.014",
   "speaker": "ファラ",
   "box": "line",
   "jp": "んー、いいんじゃないの？\nだって、ちゃんとギルドが機能しだしたのは\n大佐のおかげじゃない",
-  "en": ""
+  "en": "Hmm, I don't see why not. It's\nthanks to the Colonel that the\nguild really got going, isn't it?"
  },
  {
   "id": "cv20_04.015",
   "speaker": "ファラ",
   "box": "line",
   "jp": "人の役に立てる事には\nかわりないんだから問題ないよ",
-  "en": ""
+  "en": "We still get to help people\neither way, so it's no problem!"
  },
  {
   "id": "cv20_04.016",
   "speaker": "リッド",
   "box": "line",
   "jp": "だってよ。\nだからそんなに怒んなよ！",
-  "en": ""
+  "en": "You heard her. So don't get so mad!"
  },
  {
   "id": "cv20_04.017",
   "speaker": "チャット",
   "box": "line",
   "jp": "そ、そんな事で怒るボクじゃありません！\nボクが怒ってるのは、\nその事後承諾を結局しなかった事です",
-  "en": ""
+  "en": "I-I would never get angry over that!\nI'm angry because he never DID ask\nfor my approval after the fact!"
  },
  {
   "id": "cv20_04.018",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ああ、そういう事ですか。\nそういえばすっかり忘れていましたねぇ",
-  "en": ""
+  "en": "Ah, so that's what this is\nabout. Now that you mention it,\nit completely slipped my mind."
  },
  {
   "id": "cv20_04.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "もう、今後こういう事はないように\nお願いしますよ！",
-  "en": ""
+  "en": "Honestly! Please see to it\nthat this never happens again!"
  },
  {
   "id": "cv20_04.020",
   "speaker": "ファラ",
   "box": "line",
   "jp": "駄目だよ、大佐。\n次から気をつけないと",
-  "en": ""
+  "en": "That's no good, Colonel. You need\nto be more careful next time."
  },
  {
   "id": "cv20_04.021",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうですねぇ…。\nええ、上官を立てる有能な部下として\nなお一層の忠勤を約束させていただきますよ",
-  "en": ""
+  "en": "Quite so... As an able subordinate\nwho respects his superior, I\npledge you still greater loyalty."
  },
  {
   "id": "cv20_04.022",
   "speaker": "リッド",
   "box": "line",
   "jp": "…なんて心のこもってないセリフ",
-  "en": ""
+  "en": "...Never heard a line\nwith less heart in it."
  }
 ]

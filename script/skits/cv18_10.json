@@ -10,84 +10,84 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "どうしたの？　リオン。\n元気なさそうだけど",
-  "en": ""
+  "en": "What's wrong, Leon?\nYou look kind of down."
  },
  {
   "id": "cv18_10.002",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕に構うな",
-  "en": ""
+  "en": "Leave me alone."
  },
  {
   "id": "cv18_10.003",
   "speaker": "マオ",
   "box": "line",
   "jp": "リッドと模擬戦をしてたんだヨ。\nリオン、簡単に負けちゃったから\n少し機嫌が悪いみたいでネ〜♪",
-  "en": ""
+  "en": "He had a practice match\nwith Reid! Leon lost just like\nthat, so he's a bit grumpy♪"
  },
  {
   "id": "cv18_10.004",
   "speaker": "リオン",
   "box": "line",
   "jp": "うるさいぞ、マオ。\n少し油断しただけだ…",
-  "en": ""
+  "en": "Shut up, Mao. I let my guard\ndown a little, that's all..."
  },
  {
   "id": "cv18_10.005",
   "speaker": "マオ",
   "box": "line",
   "jp": "リッドを格下だって思ってた\nキミが悪いんじゃないの〜？",
-  "en": ""
+  "en": "Isn't it your own fault for\nthinking Reid was beneath you?"
  },
  {
   "id": "cv18_10.006",
   "speaker": "リオン",
   "box": "line",
   "jp": "くっ…、僕が本気になれば\nあんなヤツ…",
-  "en": ""
+  "en": "Ngh... If I got serious,\nhe'd be no match for me..."
  },
  {
   "id": "cv18_10.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "リッド、頑張ってるみたいね",
-  "en": ""
+  "en": "It sounds like Reid's\nbeen working hard."
  },
  {
   "id": "cv18_10.008",
   "speaker": "ファラ",
   "box": "line",
   "jp": "どうしたんだろ、リッド…。\nあんなに無理のない暮らしを\nしたがってたのに",
-  "en": ""
+  "en": "What's gotten into Reid...? He\nalways wanted such an easy life."
  },
  {
   "id": "cv18_10.009",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "心当たりない？",
-  "en": ""
+  "en": "You can't think of a reason?"
  },
  {
   "id": "cv18_10.010",
   "speaker": "ファラ",
   "box": "line",
   "jp": "う〜ん…、キールに何か\n言われたのかな？",
-  "en": ""
+  "en": "Hmm... Maybe Keele\nsaid something to him?"
  },
  {
   "id": "cv18_10.011",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "…私が言ったって内緒よ？",
-  "en": ""
+  "en": "...Don't tell him I told you, okay?"
  },
  {
   "id": "cv18_10.012",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "リッドはね、応援したい人がいるんだって。\nその人に頑張ってもらいたいから\nまず自分が頑張るって",
-  "en": ""
+  "en": "There's someone Reid wants\nto root for. He's working hard\nfirst, so that person will, too."
  },
  {
   "id": "cv18_10.013",
@@ -100,27 +100,27 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "ふぅん…、そんな事言ってたんだ…",
-  "en": ""
+  "en": "Huh... So he said that..."
  },
  {
   "id": "cv18_10.015",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "リッド、優しい人だね",
-  "en": ""
+  "en": "Reid's a kind person, isn't he?"
  },
  {
   "id": "cv18_10.016",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そう…ね",
-  "en": ""
+  "en": "Yeah... he is."
  },
  {
   "id": "cv18_10.017",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "…照れてる…のかな？",
-  "en": ""
+  "en": "...Is she... blushing?"
  }
 ]

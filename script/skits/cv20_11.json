@@ -4,55 +4,55 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "さあ、ルーティさん。\n海賊と盗賊のコンビ結成ですよ。\n一緒に頑張りましょうね",
-  "en": ""
+  "en": "Now then, Rutee. Pirate and\nthief, together as a team!\nLet's both do our best."
  },
  {
   "id": "cv20_11.001",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ちょっとぉ！\nあたしは盗賊じゃなく\nトレジャー・ハンターなの！",
-  "en": ""
+  "en": "Hey, hold it! I'm not a\nthief, I'm a treasure hunter!"
  },
  {
   "id": "cv20_11.002",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "人聞きの悪い事を\n言わないでもらいたいわね",
-  "en": ""
+  "en": "I'll thank you not to go\naround ruining my good name."
  },
  {
   "id": "cv20_11.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "敵からアイテムを盗むじゃありませんか。\nアレはドロボウではないと\nおっしゃるわけですか？",
-  "en": ""
+  "en": "But you steal items from\nenemies. Are you telling\nme that isn't robbery?"
  },
  {
   "id": "cv20_11.004",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "敵を倒すと、お金もらえるでしょ？\nアイテムも見つかる事もあるしね",
-  "en": ""
+  "en": "When you beat an enemy, you\nget money, right? And\nsometimes you find items, too."
  },
  {
   "id": "cv20_11.005",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "倒して手に入れるか、\n倒す前に手に入れるのか、だなんて\n些細な違いだと思わない？",
-  "en": ""
+  "en": "So whether I get it after I beat\nthem or before I beat them is a\ntrivial detail, don't you think?"
  },
  {
   "id": "cv20_11.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "説得力ゼロですね",
-  "en": ""
+  "en": "That is not even\nslightly convincing."
  },
  {
   "id": "cv20_11.007",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "う〜ん、やっぱり？",
-  "en": ""
+  "en": "Mmm, yeah, I figured."
  }
 ]

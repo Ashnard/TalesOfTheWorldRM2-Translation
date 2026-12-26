@@ -4,124 +4,124 @@
   "speaker": "リッド",
   "box": "line",
   "jp": "なあ、○○",
-  "en": ""
+  "en": "Hey, ○○."
  },
  {
   "id": "cv21_01.001",
   "speaker": "リッド",
   "box": "line",
   "jp": "ここで拾われたからって、\n律儀に恩返ししなくたって\nいいと思うぜ",
-  "en": ""
+  "en": "Just 'cause they took you in\nhere, you don't have to go all\nout paying 'em back, ya know."
  },
  {
   "id": "cv21_01.002",
   "box": "choice",
   "jp": "そうだろうか",
-  "en": ""
+  "en": "Is that so?"
  },
  {
   "id": "cv21_01.003",
   "box": "choice",
   "jp": "そうかも…",
-  "en": ""
+  "en": "Maybe you're right..."
  },
  {
   "id": "cv21_01.004",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうよ。\nこれが世間のしがらみってものでしょ。\nリッドさん",
-  "en": ""
+  "en": "That's right. That's what they call\nsocial obligation, isn't it, Reid?"
  },
  {
   "id": "cv21_01.005",
   "speaker": "リッド",
   "box": "line",
   "jp": "そうかもしんねぇけど…、\nオレはあんまりそういうの\n好きじゃないなぁ",
-  "en": ""
+  "en": "Maybe so... but I'm not real\nbig on that kinda thing."
  },
  {
   "id": "cv21_01.006",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ええ〜？　駄目よ、そんなの。\nそれが世間のしがらみって\nものでしょう？",
-  "en": ""
+  "en": "Whaaat? You can't say\nthat! That's what they call\nsocial obligation, isn't it?"
  },
  {
   "id": "cv21_01.007",
   "speaker": "リッド",
   "box": "line",
   "jp": "そういうもんかな。\n…オレよくわかんねぇや",
-  "en": ""
+  "en": "Is that how it works? ...I\ndunno, it's beyond me."
  },
  {
   "id": "cv21_01.008",
   "speaker": "パニール",
   "box": "line",
   "jp": "またまた〜、\nそんなに悪ぶらなくてもいいじゃ\nありませんか",
-  "en": ""
+  "en": "Oh, come now! There's no need\nto act so tough, you know."
  },
  {
   "id": "cv21_01.009",
   "speaker": "ルビア",
   "box": "line",
   "jp": "どういう意味？",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "cv21_01.010",
   "speaker": "パニール",
   "box": "line",
   "jp": "リッドさんって、なんだかんだで\n他の皆さんの後始末ばかり\nなさってるじゃありませんか？",
-  "en": ""
+  "en": "For all his talk, isn't Reid\nalways the one cleaning\nup after everybody else?"
  },
  {
   "id": "cv21_01.011",
   "speaker": "リッド",
   "box": "line",
   "jp": "しょーがねぇだろ？\nキールは口ばっかりだし、\nファラは後先考えねぇしさ…",
-  "en": ""
+  "en": "What else can I do? Keele's all\ntalk, and Farah never thinks ahead..."
  },
  {
   "id": "cv21_01.012",
   "speaker": "パニール",
   "box": "line",
   "jp": "いえ、あのお二人だけじゃなくて、\n皆さんの分も、ですよ。\n私はちゃんと見てるんですから",
-  "en": ""
+  "en": "Oh, not just for those two.\nYou do it for everyone. I've\nbeen watching, you know."
  },
  {
   "id": "cv21_01.013",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…僕と似てますよね。\n僕もみんなの当番を代わったり、\nおやつを分けたりしてるし…",
-  "en": ""
+  "en": "...He's just like me. I take\nover everyone's chores\nand share my snacks, too..."
  },
  {
   "id": "cv21_01.014",
   "speaker": "ルビア",
   "box": "line",
   "jp": "それは、あなたが\n利用されてるだけじゃないの？",
-  "en": ""
+  "en": "Isn't that just people\ntaking advantage of you?"
  },
  {
   "id": "cv21_01.015",
   "speaker": "パニール",
   "box": "line",
   "jp": "ルカさんはお人よし過ぎるというか、\n押しに弱すぎるというか…",
-  "en": ""
+  "en": "Ruca, you're too good-natured,\ndear, or perhaps just too\neasily pushed around..."
  },
  {
   "id": "cv21_01.016",
   "speaker": "パニール",
   "box": "line",
   "jp": "ともかくリッドさんの気遣いとは\nちょっと違うかしら…？",
-  "en": ""
+  "en": "Anyway, that's not quite the same\nas Reid's thoughtfulness, I'd say..."
  },
  {
   "id": "cv21_01.017",
   "speaker": "リッド",
   "box": "line",
   "jp": "…だってよ",
-  "en": ""
+  "en": "...So there ya go."
  },
  {
   "id": "cv21_01.018",

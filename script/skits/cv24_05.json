@@ -4,75 +4,75 @@
   "speaker": "チェスター",
   "box": "line",
   "jp": "三人でしか探索に出られないってのは\n残念だな",
-  "en": ""
+  "en": "It's a shame we can only\ngo exploring in threes."
  },
  {
   "id": "cv24_05.001",
   "speaker": "ミント",
   "box": "line",
   "jp": "そうですね、\n前衛後衛の振り分けが\n均等に出来ませんものね",
-  "en": ""
+  "en": "It is. We can't split evenly into\na front line and a back line."
  },
  {
   "id": "cv24_05.002",
   "speaker": "クレス",
   "box": "line",
   "jp": "前衛は僕、後衛はチェスター。\nそれにミントが回復役。\nこれが理想的なんだけどね",
-  "en": ""
+  "en": "Me in front, Chester in the\nrear, and Mint to heal us.\nThat's the ideal setup, though."
  },
  {
   "id": "cv24_05.003",
   "speaker": "ミント",
   "box": "line",
   "jp": "でも敵が多いと、\nクレスさんに負担がかかりますね。\n私が白兵が出来ればいいんですけど…",
-  "en": ""
+  "en": "But with a lot of enemies, it's\na burden on you, Cress. If\nonly I could fight up close..."
  },
  {
   "id": "cv24_05.004",
   "speaker": "クレス",
   "box": "line",
   "jp": "大丈夫だよ。\nミントに敵を近寄らせたりしないさ",
-  "en": ""
+  "en": "It's okay. I won't let any\nenemies get near you, Mint."
  },
  {
   "id": "cv24_05.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "やれやれ、\n俺の心配はしてくれねぇのかよ",
-  "en": ""
+  "en": "Sheesh, isn't anybody\ngonna worry about me?"
  },
  {
   "id": "cv24_05.006",
   "speaker": "ミント",
   "box": "line",
   "jp": "クレスさんはチェスターさんを\n信用してくれてるんですよ",
-  "en": ""
+  "en": "That's because Cress\nhas faith in you, Chester."
  },
  {
   "id": "cv24_05.007",
   "speaker": "チェスター",
   "box": "line",
   "jp": "なーんてな、冗談だよ",
-  "en": ""
+  "en": "Kidding, I'm just kidding."
  },
  {
   "id": "cv24_05.008",
   "speaker": "クレス",
   "box": "line",
   "jp": "相変わらず\nチェスターの冗談はいまいちだな",
-  "en": ""
+  "en": "Your jokes still need work, Chester."
  },
  {
   "id": "cv24_05.009",
   "speaker": "チェスター",
   "box": "line",
   "jp": "おまえが言うなっての！",
-  "en": ""
+  "en": "Look who's talking!"
  },
  {
   "id": "cv24_05.010",
   "box": "other",
   "jp": "（…どっちもどっちだと思うんですが）",
-  "en": ""
+  "en": "(...I'd say one is as\nbad as the other.)"
  }
 ]

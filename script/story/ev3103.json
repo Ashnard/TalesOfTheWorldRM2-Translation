@@ -4,55 +4,55 @@
   "speaker": "カイル",
   "box": "line",
   "jp": "○○、\n戻ってきたんだね",
-  "en": ""
+  "en": "○○! You came back!"
  },
  {
   "id": "ev3103.001",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "こっちは変わりなしだよ",
-  "en": ""
+  "en": "Nothing's changed on our end."
  },
  {
   "id": "ev3103.002",
   "speaker": "リアラ",
   "box": "line",
   "jp": "ハロルド博士の研究はまだ\n完全じゃないみたいだし",
-  "en": ""
+  "en": "It seems Dr. Harold's research\nstill isn't quite perfect."
  },
  {
   "id": "ev3103.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "一度、帰る為の装置を\n作ってもらったけど、\n失敗作だったんだ",
-  "en": ""
+  "en": "She did make us a device to get\nhome once, but it was a dud!"
  },
  {
   "id": "ev3103.004",
   "speaker": "リアラ",
   "box": "line",
   "jp": "元の世界へ飛んだつもりが、\n一週間後のここに移動しただけ…",
-  "en": ""
+  "en": "We thought we'd leapt to our\nown world, but we'd only\nmoved here, one week later..."
  },
  {
   "id": "ev3103.005",
   "speaker": "カイル",
   "box": "line",
   "jp": "だから、また厄介になってるんだ。\nへへへ…",
-  "en": ""
+  "en": "So we're back to imposing\non everybody. Hehehe..."
  },
  {
   "id": "ev3103.006",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "でも、あんたとはもっと\n話をしたかったから、うれしいよ",
-  "en": ""
+  "en": "But I wanted to talk with\nyou some more, so I'm glad."
  },
  {
   "id": "ev3103.007",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "じゃあ、またよろしく頼むよ",
-  "en": ""
+  "en": "Well, we'll be counting\non you again!"
  }
 ]

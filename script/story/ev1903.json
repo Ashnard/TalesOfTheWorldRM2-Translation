@@ -4,41 +4,41 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あら、お留守？",
-  "en": ""
+  "en": "Oh, nobody home?"
  },
  {
   "id": "ev1903.001",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "ちっ…、どこにいやがるんだ",
-  "en": ""
+  "en": "Tch... Where the hell is he?"
  },
  {
   "id": "ev1903.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そうね。\nナディが先に見つけたか、\nもしくは、上手く逃げおおせているか…",
-  "en": ""
+  "en": "Let's see. Either the Nadi found\nhim first, or he's managed to\ngive them the slip..."
  },
  {
   "id": "ev1903.003",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "は、離せ！！\nドント・タッチ・ミー！",
-  "en": ""
+  "en": "U-Unhand me!! DON'T TOUCH ME!"
  },
  {
   "id": "ev1903.004",
   "speaker": "助手",
   "box": "line",
   "jp": "ニャーーーーッ！！",
-  "en": ""
+  "en": "Nyaaaaah!!"
  },
  {
   "id": "ev1903.005",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "悪い予感的中ね。\n行くわよ！",
-  "en": ""
+  "en": "My bad feeling was\nspot on. Let's go!"
  }
 ]

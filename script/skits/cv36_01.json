@@ -4,61 +4,61 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたがプレセアさんですね。\nよろしくお願いします",
-  "en": ""
+  "en": "You must be Presea.\nPleased to have you aboard."
  },
  {
   "id": "cv36_01.001",
   "speaker": "プレセア",
   "box": "line",
   "jp": "はい…",
-  "en": ""
+  "en": "Yes..."
  },
  {
   "id": "cv36_01.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "あーんた無口ねぇ。\n緊張してんの？",
-  "en": ""
+  "en": "You sure don't talk\nmuch. Are you nervous?"
  },
  {
   "id": "cv36_01.003",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…心拍数、アドレナリン濃度、\nともに平常値。\n緊張してません",
-  "en": ""
+  "en": "...Heart rate and adrenaline levels\nboth normal. I am not nervous."
  },
  {
   "id": "cv36_01.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "ふええ？　何この子…？",
-  "en": ""
+  "en": "Whaaa? What's with this kid...?"
  },
  {
   "id": "cv36_01.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "とにかく歓迎しますよ。\nええっと、ボクと同い年ぐらいですか？",
-  "en": ""
+  "en": "In any case, you're welcome here.\nLet's see, are you about my age?"
  },
  {
   "id": "cv36_01.006",
   "box": "choice",
   "jp": "年下じゃない？",
-  "en": ""
+  "en": "Isn't she younger?"
  },
  {
   "id": "cv36_01.007",
   "box": "choice",
   "jp": "案外年上かも",
-  "en": ""
+  "en": "She might be older."
  },
  {
   "id": "cv36_01.008",
   "speaker": "プレセア",
   "box": "line",
   "jp": "…どうでしょう",
-  "en": ""
+  "en": "...I wonder."
  },
  {
   "id": "cv36_01.009",
@@ -71,21 +71,21 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "チャットって１２歳だっけ？\nプレセアはチャットよりちっさいもん。\n年下じゃない？",
-  "en": ""
+  "en": "You're 12, right, Chat?\nPresea's even tinier than you,\nso she's gotta be younger."
  },
  {
   "id": "cv36_01.011",
   "speaker": "プレセア",
   "box": "line",
   "jp": "目算ですが、身長で８センチ、\n体重はおおよそ６キロ程度の\n差異が見られます",
-  "en": ""
+  "en": "By my visual estimate, we differ\nby 8 centimeters in height and\nroughly 6 kilograms in weight."
  },
  {
   "id": "cv36_01.012",
   "speaker": "イリア",
   "box": "line",
   "jp": "だから何？\nその意味不明なリアクション",
-  "en": ""
+  "en": "So WHAT? What kind\nof answer is that?"
  },
  {
   "id": "cv36_01.013",
@@ -98,13 +98,13 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "イリアさん、年端もいかない\n女の子ですから、許してあげましょう",
-  "en": ""
+  "en": "Now, Illia, she's only a\nlittle girl. Let's forgive her."
  },
  {
   "id": "cv36_01.015",
   "speaker": "イリア",
   "box": "line",
   "jp": "ま、いいけどさぁ",
-  "en": ""
+  "en": "I mean, whatever."
  }
 ]

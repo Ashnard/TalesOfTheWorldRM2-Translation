@@ -4,102 +4,102 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "あーあー！\nあ〜〜〜〜〜〜〜！！\nえー、ホンジツハ　セイテン　ナリ",
-  "en": ""
+  "en": "Aaah, aaah! Aaaaaaah!! Ahem.\nTesting, testing. One, two, three."
  },
  {
   "id": "cv43_01.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "…ど、どうしたの？\nカイウス",
-  "en": ""
+  "en": "...Wh-What are you doing, Caius?"
  },
  {
   "id": "cv43_01.002",
   "box": "choice",
   "jp": "嬉しそうだね",
-  "en": ""
+  "en": "You look happy."
  },
  {
   "id": "cv43_01.003",
   "box": "choice",
   "jp": "発声練習？",
-  "en": ""
+  "en": "Vocal practice?"
  },
  {
   "id": "cv43_01.004",
   "speaker": "カイウス",
   "box": "line",
   "jp": "そりゃあ、嬉しいよ！\n普通に声出せるなんて\n気分最高だもんな",
-  "en": ""
+  "en": "Well, yeah, I'm happy! It\nfeels great just to be able\nto use my voice like normal!"
  },
  {
   "id": "cv43_01.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "そーなんだよ！\n今まで、普通に喋る機会なんて\nなかったからさ",
-  "en": ""
+  "en": "That's right! I've never really\nhad the chance to talk like\nnormal before, you know?"
  },
  {
   "id": "cv43_01.006",
   "speaker": "カイウス",
   "box": "line",
   "jp": "しっかり準備しとかないと\n喉を傷めてしまうかもしれないもん",
-  "en": ""
+  "en": "If I don't warm up properly,\nI might hurt my throat."
  },
  {
   "id": "cv43_01.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "どういう意味…？",
-  "en": ""
+  "en": "What do you mean...?"
  },
  {
   "id": "cv43_01.008",
   "speaker": "カイウス",
   "box": "line",
   "jp": "どういう意味って、\nそりゃ、なんていうか…",
-  "en": ""
+  "en": "What do I mean? Well,\nyou know, it's like..."
  },
  {
   "id": "cv43_01.009",
   "speaker": "カイウス",
   "box": "line",
   "jp": "あ、ルビア！",
-  "en": ""
+  "en": "Oh, Rubia!"
  },
  {
   "id": "cv43_01.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ら〜ら〜ら〜♪",
-  "en": ""
+  "en": "La, la, laaa♪"
  },
  {
   "id": "cv43_01.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あら、カイウス！\n声が出るって気持ちいいわねっ",
-  "en": ""
+  "en": "Oh, Caius! Doesn't it feel\ngood to have a voice?"
  },
  {
   "id": "cv43_01.012",
   "speaker": "カイウス",
   "box": "line",
   "jp": "だよな〜！\nあはははははは！",
-  "en": ""
+  "en": "It sure does! Ahahahahaha!"
  },
  {
   "id": "cv43_01.013",
   "speaker": "ルビア",
   "box": "line",
   "jp": "えへへへへへへ！",
-  "en": ""
+  "en": "Eheheheheheh!"
  },
  {
   "id": "cv43_01.014",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "…一体なんだったの？",
-  "en": ""
+  "en": "...What in the world\nwas that about?"
  }
 ]

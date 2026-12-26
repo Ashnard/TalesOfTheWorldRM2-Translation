@@ -4,172 +4,172 @@
   "speaker": "ユージーン",
   "box": "line",
   "jp": "失礼。\n少し挨拶させてもらいたい",
-  "en": ""
+  "en": "Excuse me. Allow me\nto introduce myself."
  },
  {
   "id": "cv34_01.001",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "俺はユージーン・ガラルド。\nガレット地方ではギルドを運営していた。\nこれから世話になるのでよろしく頼む",
-  "en": ""
+  "en": "I am Eugene Gallardo. I ran a\nguild in the Galette region. I'll\nbe in your care from now on."
  },
  {
   "id": "cv34_01.002",
   "speaker": "コレット",
   "box": "line",
   "jp": "大きいね〜",
-  "en": ""
+  "en": "You're so big!"
  },
  {
   "id": "cv34_01.003",
   "speaker": "クレス",
   "box": "line",
   "jp": "巌のように鍛え上げられた筋肉…。\nその身体を見ればわかります。\nあなたは歴戦の武人ですね",
-  "en": ""
+  "en": "Muscles forged as hard as\nrock... One look at you tells\nme. You're a seasoned warrior."
  },
  {
   "id": "cv34_01.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "ちょうど良かったわ〜。\n調理場の天袋に入れた調理用具が\n取れなくて困ってたのよ〜",
-  "en": ""
+  "en": "Oh, what perfect timing! I\ncan't reach the utensils in the\ntop cupboard of the galley!"
  },
  {
   "id": "cv34_01.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "この人をそんな風に使うのか？",
-  "en": ""
+  "en": "You're going to use a\nman like this for that?"
  },
  {
   "id": "cv34_01.006",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "ははは、構わんぞ。\nここはギルドだ。\n困った者を助ける仕事だ",
-  "en": ""
+  "en": "Hahaha, I don't mind. This is a guild.\nHelping those in need is the job."
  },
  {
   "id": "cv34_01.007",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "それに先任者を立てるのは当然だからな",
-  "en": ""
+  "en": "Besides, it's only proper\nto respect one's seniors."
  },
  {
   "id": "cv34_01.008",
   "box": "choice",
   "jp": "先任者？",
-  "en": ""
+  "en": "Seniors?"
  },
  {
   "id": "cv34_01.009",
   "box": "choice",
   "jp": "軍隊出身者か？",
-  "en": ""
+  "en": "Are you ex-military?"
  },
  {
   "id": "cv34_01.010",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "先に任務へ着いた者という意味だ。\n軍隊内で使われる言葉だな",
-  "en": ""
+  "en": "It means those who took up\ntheir post before you. It's a\nterm we use in the military."
  },
  {
   "id": "cv34_01.011",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "その通りだ。\nよくわかったな",
-  "en": ""
+  "en": "That's right. You're\nquite perceptive."
  },
  {
   "id": "cv34_01.012",
   "speaker": "パニール",
   "box": "line",
   "jp": "ま〜、プロの軍人さんだったんですか〜。\n頼もしいですわね〜",
-  "en": ""
+  "en": "My, so you were a professional\nsoldier? How very reassuring!"
  },
  {
   "id": "cv34_01.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "その身体ですもの。\n沢山お食べになるんでしょ？",
-  "en": ""
+  "en": "With a body like that, you\nmust have quite the appetite!"
  },
  {
   "id": "cv34_01.014",
   "speaker": "コレット",
   "box": "line",
   "jp": "やっぱり肉と魚が好き？",
-  "en": ""
+  "en": "I guess you like meat\nand fish best, then?"
  },
  {
   "id": "cv34_01.015",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "「やっぱり」とはどういう意味だ？",
-  "en": ""
+  "en": "What do you mean, \"I guess\"?"
  },
  {
   "id": "cv34_01.016",
   "speaker": "コレット",
   "box": "line",
   "jp": "ええと、その、\n猫さんに似てるな、って思って\n……ごめんなさい",
-  "en": ""
+  "en": "Um, well... I just thought you look a\nbit like a kitty cat... ......I'm sorry."
  },
  {
   "id": "cv34_01.017",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "俺のような人種をガジュマという。\n猫扱いは困るな",
-  "en": ""
+  "en": "My people are called Gajuma. I'd\nrather not be treated as a cat."
  },
  {
   "id": "cv34_01.018",
   "speaker": "コレット",
   "box": "line",
   "jp": "…ごめんなさい",
-  "en": ""
+  "en": "...I'm sorry."
  },
  {
   "id": "cv34_01.019",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "はははは、謝る事はない。\n怖がられるよりマシだからな",
-  "en": ""
+  "en": "Hahahaha, no need to apologize.\nIt's better than being feared."
  },
  {
   "id": "cv34_01.020",
   "speaker": "コレット",
   "box": "line",
   "jp": "じゃあ、今度触っていい？",
-  "en": ""
+  "en": "Then can I pet you sometime?"
  },
  {
   "id": "cv34_01.021",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "ああ、いいぞ",
-  "en": ""
+  "en": "Sure, I don't mind."
  },
  {
   "id": "cv34_01.022",
   "speaker": "コレット",
   "box": "line",
   "jp": "じゃあ、ティアとプレセアにも\n声掛けておくね！\nありがと、ユージーン",
-  "en": ""
+  "en": "Then I'll go tell Tear and\nPresea, too! Thank you, Eugene!"
  },
  {
   "id": "cv34_01.023",
   "speaker": "クレス",
   "box": "line",
   "jp": "…知りませんよ？\nあとでもみくちゃにされても",
-  "en": ""
+  "en": "...Don't blame me if they\nmaul you half to death."
  },
  {
   "id": "cv34_01.024",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "早計だったか…",
-  "en": ""
+  "en": "Perhaps I spoke too soon..."
  }
 ]

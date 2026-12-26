@@ -4,123 +4,123 @@
   "speaker": "リアラ",
   "box": "line",
   "jp": "バルバトスに会った…ですって？",
-  "en": ""
+  "en": "You met... Barbatos?"
  },
  {
   "id": "cv03_03.001",
   "speaker": "ティア",
   "box": "line",
   "jp": "ええ。\nそう名乗ってたわ",
-  "en": ""
+  "en": "Yes. That's what he called himself."
  },
  {
   "id": "cv03_03.002",
   "speaker": "リオン",
   "box": "line",
   "jp": "知っているのか？",
-  "en": ""
+  "en": "Do you know him?"
  },
  {
   "id": "cv03_03.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん。\n元いた世界で…、ちょっとね",
-  "en": ""
+  "en": "Yeah. From our own\nworld... It's a long story."
  },
  {
   "id": "cv03_03.004",
   "box": "choice",
   "jp": "追ってきたの？",
-  "en": ""
+  "en": "Did he follow you here?"
  },
  {
   "id": "cv03_03.005",
   "box": "choice",
   "jp": "勝ったの？",
-  "en": ""
+  "en": "Did you beat him?"
  },
  {
   "id": "cv03_03.006",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…ううん、それはないと思う。\n恐らく…、これも偶然\n「同じ名前のよく似た人」なんでしょうね",
-  "en": ""
+  "en": "...No, I don't think so. This is\nprobably... another coincidence.\n\"A lookalike with the same name.\""
  },
  {
   "id": "cv03_03.007",
   "speaker": "リアラ",
   "box": "line",
   "jp": "勝ったというか…、\nとりあえず凌げた程度かしら",
-  "en": ""
+  "en": "I wouldn't say we beat\nhim... It was more like we\nmanaged to hold him off."
  },
  {
   "id": "cv03_03.008",
   "speaker": "リオン",
   "box": "line",
   "jp": "よく事情はわからないが、\nあいつは常軌を逸している",
-  "en": ""
+  "en": "I don't know the whole story,\nbut that man is beyond insane."
  },
  {
   "id": "cv03_03.009",
   "speaker": "ティア",
   "box": "line",
   "jp": "ええ、もう二度と会いたくないわね",
-  "en": ""
+  "en": "Yes. I'd rather not\nmeet him ever again."
  },
  {
   "id": "cv03_03.010",
   "speaker": "カイル",
   "box": "line",
   "jp": "…ここでもあいつに\n悩まされるのか",
-  "en": ""
+  "en": "...So he's going to give\nus trouble here too?"
  },
  {
   "id": "cv03_03.011",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…わたし達の知るバルバトスなのかは\nわからないけれど、これも因縁だわ",
-  "en": ""
+  "en": "...I don't know if he's the Barbatos\nwe know, but it must be fate."
  },
  {
   "id": "cv03_03.012",
   "speaker": "カイル",
   "box": "line",
   "jp": "そうだね！",
-  "en": ""
+  "en": "You're right!"
  },
  {
   "id": "cv03_03.013",
   "speaker": "カイル",
   "box": "line",
   "jp": "よし、オレ、アイツを倒す！\n本当の英雄なら、\nこんな事でへこたれないもんね！",
-  "en": ""
+  "en": "Okay, I'm gonna beat him! A\nreal hero wouldn't let a\nthing like this get him down!"
  },
  {
   "id": "cv03_03.014",
   "speaker": "リオン",
   "box": "line",
   "jp": "ふん、軽々しく英雄を名乗るな",
-  "en": ""
+  "en": "Hmph. Don't call yourself\na hero so lightly."
  },
  {
   "id": "cv03_03.015",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…いえ、カイルは英雄よ。\nわたしだけの…",
-  "en": ""
+  "en": "...No, Kyle is a hero.\nMine, and mine alone..."
  },
  {
   "id": "cv03_03.016",
   "speaker": "ティア",
   "box": "line",
   "jp": "何か言った？　リアラ",
-  "en": ""
+  "en": "Did you say something, Reala?"
  },
  {
   "id": "cv03_03.017",
   "speaker": "リアラ",
   "box": "line",
   "jp": "ううん、独り言よ",
-  "en": ""
+  "en": "No, just talking to myself."
  }
 ]

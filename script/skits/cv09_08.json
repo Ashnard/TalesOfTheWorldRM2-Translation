@@ -4,14 +4,14 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "すずに、プレセアに、私…かぁ",
-  "en": ""
+  "en": "So it's Suzu, Presea and me, huh...?"
  },
  {
   "id": "cv09_08.001",
   "speaker": "すず",
   "box": "line",
   "jp": "そうですね",
-  "en": ""
+  "en": "Yes, it is."
  },
  {
   "id": "cv09_08.002",
@@ -24,63 +24,63 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "…何？　この二人。\n無口ペアで私を仲間外れにする気？",
-  "en": ""
+  "en": "...What? Are you two teaming up\nto be quiet and leave me out?"
  },
  {
   "id": "cv09_08.004",
   "speaker": "プレセア",
   "box": "line",
   "jp": "考えすぎです",
-  "en": ""
+  "en": "You are overthinking it."
  },
  {
   "id": "cv09_08.005",
   "speaker": "すず",
   "box": "line",
   "jp": "そう思います",
-  "en": ""
+  "en": "I think so too."
  },
  {
   "id": "cv09_08.006",
   "speaker": "アニス",
   "box": "line",
   "jp": "あ、でもこの組み合わせってさぁ",
-  "en": ""
+  "en": "Oh, but you know,\nthis combination..."
  },
  {
   "id": "cv09_08.007",
   "speaker": "すず",
   "box": "line",
   "jp": "どうしました？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "cv09_08.008",
   "speaker": "アニス",
   "box": "line",
   "jp": "なんかそーいう趣味の人が\n好みそうじゃない？",
-  "en": ""
+  "en": "Don't you think people with, y'know,\nTHAT kind of taste would love it?"
  },
  {
   "id": "cv09_08.009",
   "speaker": "プレセア",
   "box": "line",
   "jp": "「そーいう趣味」が何を指すのか\n不明です。\n具体的な発言を希望します",
-  "en": ""
+  "en": "It is unclear what \"that kind\nof taste\" refers to. I request\na more specific statement."
  },
  {
   "id": "cv09_08.010",
   "speaker": "アニス",
   "box": "line",
   "jp": "あー…、まあ、その…",
-  "en": ""
+  "en": "Ahh... Well, you see..."
  },
  {
   "id": "cv09_08.011",
   "speaker": "すず",
   "box": "line",
   "jp": "はい………",
-  "en": ""
+  "en": "Yes.........?"
  },
  {
   "id": "cv09_08.012",
@@ -93,6 +93,6 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "やっぱいいや…",
-  "en": ""
+  "en": "Never mind..."
  }
 ]

@@ -4,94 +4,94 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "どうですか、ギルドの仕事は。\n大体、おわかりいただけたと思いますが。\nカノンノさんから見て、どうでしょう？",
-  "en": ""
+  "en": "How is guild work treating you? I\ntrust you have the gist of it by\nnow. What do you think, Kanonno?"
  },
  {
   "id": "ev0017.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "○○は、もう、一人前だよ。\n私よりも、飲み込みが早かったし！",
-  "en": ""
+  "en": "○○ is a full-fledged\nmember now! And a faster\nlearner than I was, too!"
  },
  {
   "id": "ev0017.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "そういえば、\nパーティ編成について知ってる？",
-  "en": ""
+  "en": "Oh, that reminds me. Do you\nknow about forming a party?"
  },
  {
   "id": "ev0017.003",
   "box": "choice",
   "jp": "知らない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ev0017.004",
   "box": "choice",
   "jp": "知ってる",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ev0017.005",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ダンジョンには凶暴なモンスターがいるの。\n一人では危険だから、そういう時は\n『パーティ』を組むといいよ",
-  "en": ""
+  "en": "There are fierce monsters in the\ndungeons. It's dangerous alone,\nso you should form a \"party\"."
  },
  {
   "id": "ev0017.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクに言えば『パーティ編成』が出来ます。\nクエストやダンジョンへ行く時には\nパーティを組んでから出かけると安心ですよ",
-  "en": ""
+  "en": "Talk to me to use \"Form Party\".\nIt's safer to form one before you\nleave for a quest or dungeon."
  },
  {
   "id": "ev0017.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "一人よりもみんなと一緒の方が\n心強いもんね",
-  "en": ""
+  "en": "It's more reassuring to\nhave everyone with you\nthan to be alone, right?"
  },
  {
   "id": "ev0017.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "ご存知でしたか。\n以前にも、あなたはギルドの仕事を\n経験していたのかもしれませんね",
-  "en": ""
+  "en": "Oh, you knew already? Perhaps\nyou've had some experience of\nguild work before."
  },
  {
   "id": "ev0017.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうだ、これをさしあげましょう",
-  "en": ""
+  "en": "That reminds me. Allow\nme to give you this."
  },
  {
   "id": "ev0017.010",
   "box": "notice",
   "jp": "『ガイドブック』が閲覧可能になりました。",
-  "en": ""
+  "en": "You can now read the \"Guidebook\"."
  },
  {
   "id": "ev0017.011",
   "speaker": "チャット",
   "box": "line",
   "jp": "クエストなどで困ったことがあれば\nこの『ガイドブック』を見ると\nいいでしょう",
-  "en": ""
+  "en": "If you ever get stuck on a\nquest or the like, take a\nlook at this \"Guidebook\"."
  },
  {
   "id": "ev0017.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "ちゃんと読めばいろいろと良い事も\nありますので、しっかりと目を通して\nみてくださいね",
-  "en": ""
+  "en": "Good things come to those\nwho read it properly, so do\nlook through it carefully."
  },
  {
   "id": "ev0017.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "それじゃ、今後も頑張ってくださいね",
-  "en": ""
+  "en": "Well then, keep up the good work."
  }
 ]

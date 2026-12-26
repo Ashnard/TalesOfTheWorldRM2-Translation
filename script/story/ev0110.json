@@ -4,145 +4,145 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "じゃ、本国へは戻られないんですかぁ？",
-  "en": ""
+  "en": "So you're not going\nback home, Colonel?"
  },
  {
   "id": "ev0110.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はい",
-  "en": ""
+  "en": "No, I'm not."
  },
  {
   "id": "ev0110.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "敬愛する皇帝陛下へは、\n懇切丁寧に文書で説明しましたから、\n大丈夫ですよ",
-  "en": ""
+  "en": "I've explained it all to our beloved\nemperor in a most courteous and\nthorough letter. It will be fine."
  },
  {
   "id": "ev0110.003",
   "speaker": "アニス",
   "box": "line",
   "jp": "んもぉ〜、大佐☆\n私をお側に置いてもらわないと\n困っちゃいますぅ",
-  "en": ""
+  "en": "Aww, Colonel! You've gotta\nkeep me by your side, or I\njust don't know what I'll do!"
  },
  {
   "id": "ev0110.004",
   "speaker": "アニス",
   "box": "line",
   "jp": "なんたって、アニスちゃんは\n大佐の部下なんですから！",
-  "en": ""
+  "en": "I mean, little Anise is your\nsubordinate, after all!"
  },
  {
   "id": "ev0110.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "あなたには本国で情報を集めるという\n仕事があるでしょう",
-  "en": ""
+  "en": "Don't you have a job to do back\nhome, gathering information?"
  },
  {
   "id": "ev0110.006",
   "speaker": "アニス",
   "box": "line",
   "jp": "その情報を持って来たんですから！\nお仕事忘れてませんよ、偉いでしょ♪",
-  "en": ""
+  "en": "I brought that information\nwith me! See, I didn't forget\nmy job. Aren't I good♪"
  },
  {
   "id": "ev0110.007",
   "speaker": "アニス",
   "box": "line",
   "jp": "実はですねぇ、ナパージュという村で\nマナではない代替エネルギーが\n普及し始めているみたいなんです",
-  "en": ""
+  "en": "So, like, there's this village called\nNappage, where an energy that\nreplaces mana is catching on!"
  },
  {
   "id": "ev0110.008",
   "speaker": "アニス",
   "box": "line",
   "jp": "確か、「ラルヴァ」とかいうエネルギー\nらしいですよ",
-  "en": ""
+  "en": "I think the energy is called\n\"ralva\" or something."
  },
  {
   "id": "ev0110.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それは興味深いですね。\nぜひとも詳細を知りたいものです",
-  "en": ""
+  "en": "Now that is interesting. I would\nvery much like to know the details."
  },
  {
   "id": "ev0110.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "この方は、どなたです？",
-  "en": ""
+  "en": "And who might this be?"
  },
  {
   "id": "ev0110.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "これは私の部下でして。\nアニス、この船の皆さんに自己紹介を",
-  "en": ""
+  "en": "This is a subordinate of mine.\nAnise, introduce yourself to\neveryone on the ship."
  },
  {
   "id": "ev0110.012",
   "speaker": "アニス",
   "box": "line",
   "jp": "アニス・タトリン。\nピッチピチの１３歳です￥\nよろしく",
-  "en": ""
+  "en": "I'm Anise Tatlin, a fresh and bubbly\nthirteen-year-old! Nice to meet you!"
  },
  {
   "id": "ev0110.013",
   "speaker": "アニス",
   "box": "line",
   "jp": "私もここで\n大佐のお手伝いをしますぅ。\nいいでしょ？　いいですよね〜♪",
-  "en": ""
+  "en": "I'm gonna help the Colonel\nout here, too! That's\nokay, right? It is, isn't it♪"
  },
  {
   "id": "ev0110.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "その代わり、ここで働いてもらいますよ。\nアニスさんがそれで構わなければ",
-  "en": ""
+  "en": "In return, you'll have to work here.\nIf that's all right with you, Anise."
  },
  {
   "id": "ev0110.015",
   "speaker": "アニス",
   "box": "line",
   "jp": "はうわぁっ！　ここギルドでしょ？\n結構ハードな仕事とかはちょっと\n遠慮したいかな〜、なんて…",
-  "en": ""
+  "en": "Eeep! This is a guild, right? I'd\nkinda like to pass on any really\nhard jobs, if that's okay..."
  },
  {
   "id": "ev0110.016",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "どうやら私は部下を\n甘やかせ過ぎたようですね",
-  "en": ""
+  "en": "It seems I have been\nspoiling my subordinate."
  },
  {
   "id": "ev0110.017",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "もちろん、アニスの為に\nとびっきりハードな任務を\n用意してもいいんですよ",
-  "en": ""
+  "en": "Of course, I'd be happy to\narrange an especially hard\nassignment, just for you, Anise."
  },
  {
   "id": "ev0110.018",
   "speaker": "アニス",
   "box": "line",
   "jp": "な、何を言ってるんですかぁ、大佐。\nギルドの仕事も頑張っちゃいますよ！",
-  "en": ""
+  "en": "Wh-What are you saying,\nColonel? I'll work super\nhard at my guild jobs, too!"
  },
  {
   "id": "ev0110.019",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうですか。\nでは、暴走しない程度に\nがんばってください",
-  "en": ""
+  "en": "Is that so? Then do your best,\nwithin reason. Try not to run amok."
  },
  {
   "id": "ev0110.020",
   "box": "notice",
   "jp": "アニスがギルドに加わりました。",
-  "en": ""
+  "en": "Anise joined the guild."
  }
 ]

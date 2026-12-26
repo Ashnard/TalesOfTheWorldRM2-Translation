@@ -4,20 +4,20 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ただ今、高度５０メートルまで\n飛行テスト中です",
-  "en": ""
+  "en": "We are currently on a test flight,\nat an altitude of up to fifty meters."
  },
  {
   "id": "ev2813.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ふむ、問題なさそうだ。\nこのまま宇宙にまで行けそうですね",
-  "en": ""
+  "en": "Hmm, there seem to be no\nproblems. At this rate, we could\nmake it all the way to space."
  },
  {
   "id": "ev2813.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "では、そろそろ行きますか？\nディセンダー・○○",
-  "en": ""
+  "en": "Well then, shall we be\ngoing? Descender ○○."
  }
 ]

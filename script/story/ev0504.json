@@ -4,61 +4,61 @@
   "speaker": "すず",
   "box": "line",
   "jp": "ただ今戻りました",
-  "en": ""
+  "en": "I have returned."
  },
  {
   "id": "ev0504.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "お疲れ様です。\n何か探れましたか？",
-  "en": ""
+  "en": "Welcome back. Did\nyou find anything out?"
  },
  {
   "id": "ev0504.002",
   "speaker": "すず",
   "box": "line",
   "jp": "ナディに近づいて、\nラルヴァを生成している場所を\n掴みました",
-  "en": ""
+  "en": "I got close to Nadi and\nlearned the location where\nralva is being produced."
  },
  {
   "id": "ev0504.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ラルヴァを発明した\nジャニス・カーンの居場所ですか",
-  "en": ""
+  "en": "You mean the whereabouts of\nJanis Kahn, the inventor of ralva?"
  },
  {
   "id": "ev0504.004",
   "speaker": "すず",
   "box": "line",
   "jp": "はい。\n現在ナディはその研究所を破壊する為に\n動いている様子です",
-  "en": ""
+  "en": "Yes. Nadi appears to be on\nthe move at present, in order\nto destroy his laboratory."
  },
  {
   "id": "ev0504.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それは阻止しなければなりませんね。\nラルヴァが何であるか、ジャニスに\n吐いてもらうまで死なせるわけにはいきません",
-  "en": ""
+  "en": "We must put a stop to that. I\ncan't have Janis dying before he\ncoughs up what ralva really is."
  },
  {
   "id": "ev0504.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "もっとも、ラルヴァについての資料が\n手に入るのなら、その限りでは\nありませんが",
-  "en": ""
+  "en": "Then again, if we can get our\nhands on his papers about\nralva, that need not apply."
  },
  {
   "id": "ev0504.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さて。\n誰に動いてもらいましょうか…",
-  "en": ""
+  "en": "Now then. Whom shall\nI send, I wonder..."
  },
  {
   "id": "ev0504.008",
   "box": "notice",
   "jp": "すずがギルドに戻ってきました。",
-  "en": ""
+  "en": "Suzu returned to the guild."
  }
 ]

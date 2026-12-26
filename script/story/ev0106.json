@@ -4,113 +4,113 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おや、中は立派なものですね。\nこれは意外です",
-  "en": ""
+  "en": "My, it's quite splendid\ninside. How unexpected."
  },
  {
   "id": "ev0106.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "意外って、どういう意味ですか！",
-  "en": ""
+  "en": "Unexpected? What do\nyou mean by that!?"
  },
  {
   "id": "ev0106.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "随分失礼な物言いじゃないですか。\n…助けるんじゃなかった",
-  "en": ""
+  "en": "What an extremely rude\nthing to say. ...I should\nnever have rescued you."
  },
  {
   "id": "ev0106.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "これはこれは、失礼を。\n私はグランマニエ皇国陸軍大佐の\nジェイド・カーティスと申します",
-  "en": ""
+  "en": "Oh dear, do forgive me. I am\nColonel Jade Curtiss of the\nGrandmanier Imperial Army."
  },
  {
   "id": "ev0106.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "あまりに立派な船に見惚れてしまいました",
-  "en": ""
+  "en": "I was simply captivated\nby such a splendid ship."
  },
  {
   "id": "ev0106.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "何を白々しい…。　まあいいでしょう。\nボクはこのバンエルティア号の船長、\nチャットといいます",
-  "en": ""
+  "en": "How insincere... Well, never\nmind. I'm Chat, captain of\nthis ship, the Van Eltia."
  },
  {
   "id": "ev0106.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "船長の勇敢かつ迅速な判断で\n我々を助けてくださったこと、\n大いに感謝します",
-  "en": ""
+  "en": "You have our deepest gratitude,\nCaptain, for your brave and\nswift decision to rescue us."
  },
  {
   "id": "ev0106.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "出来ればこれからグランマニエに向かって\n頂きたいのですが",
-  "en": ""
+  "en": "Now, if at all possible, we would\nlike you to take us to Grandmanier."
  },
  {
   "id": "ev0106.008",
   "speaker": "キール",
   "box": "line",
   "jp": "残念だったな。\nこの船は近海しか移動出来ない",
-  "en": ""
+  "en": "Too bad. This ship can only\nsail in coastal waters."
  },
  {
   "id": "ev0106.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうですか。\nでは、こちらでよい策が見つかるまで\nしばらくご厄介になりますよ",
-  "en": ""
+  "en": "Is that so? Then we'll impose\non your hospitality here until\nwe come up with a good plan."
  },
  {
   "id": "ev0106.010",
   "box": "other",
   "jp": "………む",
-  "en": ""
+  "en": "......Hmm."
  },
  {
   "id": "ev0106.011",
   "speaker": "チャット",
   "box": "line",
   "jp": "…しょうがありませんね。\nそれじゃあ、ゲストとしてお迎えします",
-  "en": ""
+  "en": "...I suppose it can't be\nhelped. Very well, I shall\nwelcome you as our guests."
  },
  {
   "id": "ev0106.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "感謝します",
-  "en": ""
+  "en": "You have my thanks."
  },
  {
   "id": "ev0106.013",
   "box": "notice",
   "jp": "ルークがギルドに加わりました。",
-  "en": ""
+  "en": "Luke joined the guild."
  },
  {
   "id": "ev0106.014",
   "box": "notice",
   "jp": "ティアがギルドに加わりました。",
-  "en": ""
+  "en": "Tear joined the guild."
  },
  {
   "id": "ev0106.015",
   "box": "notice",
   "jp": "ガイがギルドに加わりました。",
-  "en": ""
+  "en": "Guy joined the guild."
  },
  {
   "id": "ev0106.016",
   "box": "notice",
   "jp": "ジェイドがギルドに加わりました。",
-  "en": ""
+  "en": "Jade joined the guild."
  }
 ]

@@ -4,47 +4,47 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "キミ、ケンダマなんて\n持ってきてどーするつもり？\nナニ？　ふざけてるの？",
-  "en": ""
+  "en": "What are you gonna do with\na kendama? What is this?\nAre you kidding around?"
  },
  {
   "id": "cv41_05.001",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "違うよっ！\nコレは武器なんだって！\nマオだって、変だよ、ソレ",
-  "en": ""
+  "en": "No! This is a weapon! And\nyours is weird too, Mao!"
  },
  {
   "id": "cv41_05.002",
   "speaker": "マオ",
   "box": "line",
   "jp": "コレはトンファーっていう\nちゃんとした武器だヨ！\nケンダマより変じゃないってば",
-  "en": ""
+  "en": "These are called tonfa, and\nthey're proper weapons! They're\nnot weirder than a kendama!"
  },
  {
   "id": "cv41_05.003",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "変だってば！",
-  "en": ""
+  "en": "They are SO weird!"
  },
  {
   "id": "cv41_05.004",
   "speaker": "リリス",
   "box": "line",
   "jp": "もう！\nどっちも変なんだから、\n文句言わないの！",
-  "en": ""
+  "en": "Oh, stop it! They're BOTH\nweird, so quit complaining!"
  },
  {
   "id": "cv41_05.005",
   "box": "other",
   "jp": "マオ・ジーニアス",
-  "en": ""
+  "en": "Mao & Genis"
  },
  {
   "id": "cv41_05.006",
   "speaker": "#130",
   "box": "line",
   "jp": "って、キミが言うなよ！",
-  "en": ""
+  "en": "Hey, look who's talking!"
  }
 ]

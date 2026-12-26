@@ -4,116 +4,116 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "○○さん！\nあの船の乗組員！\n絶対助けないといけませんよ！",
-  "en": ""
+  "en": "○○! The crew of that ship!\nWe absolutely must save them!"
  },
  {
   "id": "cv20_02.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "なんてったって、\nグランマニエ皇国の船ですからね",
-  "en": ""
+  "en": "After all, it's a ship of\nthe Grandmanier Empire!"
  },
  {
   "id": "cv20_02.002",
   "box": "choice",
   "jp": "皇国籍じゃないと救助しないのか？",
-  "en": ""
+  "en": "So we only rescue imperial ships?"
  },
  {
   "id": "cv20_02.003",
   "box": "choice",
   "jp": "当たり前だ",
-  "en": ""
+  "en": "Of course."
  },
  {
   "id": "cv20_02.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "そんなワケないでしょう！",
-  "en": ""
+  "en": "Of course not!"
  },
  {
   "id": "cv20_02.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "ですよね！\n頑張りましょう！",
-  "en": ""
+  "en": "Exactly! Let's give it our all!"
  },
  {
   "id": "cv20_02.006",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "でも…、今の言い方って、\nグランマニエの船だから助けるみたいに\n聞こえるんだけど…",
-  "en": ""
+  "en": "But... the way you said that, it\nsounds like we're saving them\nbecause the ship is Grandmanier's..."
  },
  {
   "id": "cv20_02.007",
   "speaker": "ルビア",
   "box": "line",
   "jp": "グランマニエは大きな国だものね。\n見返りを求めてるって事？",
-  "en": ""
+  "en": "Grandmanier's a big country,\nafter all. So are you hoping\nfor something in return?"
  },
  {
   "id": "cv20_02.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "何を言ってるんです！\n遭難者を見捨てるなんて、\n船乗りの道義にもとる行為です",
-  "en": ""
+  "en": "What are you saying!?\nAbandoning castaways goes\nagainst a sailor's moral code!"
  },
  {
   "id": "cv20_02.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "もっとも見返りぐらいは\nこの場合期待してもいいとは思いますけどね",
-  "en": ""
+  "en": "Although in this case, I\ndo think we may expect a\nlittle something in return."
  },
  {
   "id": "cv20_02.010",
   "speaker": "ルカ",
   "box": "line",
   "jp": "じゃ、じゃあ、\n見捨てたりしないんだね…。\nよかった〜…",
-  "en": ""
+  "en": "S-So you're not going to abandon\nthem, then... Thank goodness..."
  },
  {
   "id": "cv20_02.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そんなに、あの人達の事を\n助けたかったの？\nルカって優しいのね",
-  "en": ""
+  "en": "Did you want to save those people\nthat badly? You're so kind, Ruca."
  },
  {
   "id": "cv20_02.012",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…いや、もし僕が海に落ちて、\nそれでそのまま放っておかれたら\nどうしようって思ってたんだ",
-  "en": ""
+  "en": "...No, I was just wondering\nwhat I'd do if I fell into the\nsea and got left there..."
  },
  {
   "id": "cv20_02.013",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "もう…、ルカって心配性ね。\n船長はそんな冷たい人じゃないよ",
-  "en": ""
+  "en": "Oh, Ruca, you worry too much. The\ncaptain isn't that cold-hearted."
  },
  {
   "id": "cv20_02.014",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そんな事より、早く行かないと！",
-  "en": ""
+  "en": "Never mind that, we have to hurry!"
  },
  {
   "id": "cv20_02.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうですね。\nあの辺りの海流は危険です。\nこの船はここに投錨し、待機します",
-  "en": ""
+  "en": "Quite right. The currents around\nthere are dangerous. The ship will\ndrop anchor here and stand by."
  },
  {
   "id": "cv20_02.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "皆さん、早く向かって下さいね",
-  "en": ""
+  "en": "Please hurry to them, everyone!"
  }
 ]

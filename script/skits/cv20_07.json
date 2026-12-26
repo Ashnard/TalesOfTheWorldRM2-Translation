@@ -4,144 +4,144 @@
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "あれ？\nチャット、どーしちゃったの？\n何だか機嫌良さそうだけど",
-  "en": ""
+  "en": "Huh? What's up, Chat? You\nlook like you're in a good mood."
  },
  {
   "id": "cv20_07.001",
   "box": "other",
   "jp": "ム………",
-  "en": ""
+  "en": "Hmph........."
  },
  {
   "id": "cv20_07.002",
   "speaker": "クレア",
   "box": "line",
   "jp": "ほら、ジーニアス。\nその呼び方じゃいけないみたいよ",
-  "en": ""
+  "en": "Now, Genis. It seems you're not\nsupposed to say it like that."
  },
  {
   "id": "cv20_07.003",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "もう…、面倒だなぁ。\nせーんちょ！\nどうかしたの？",
-  "en": ""
+  "en": "Oh, brother... What a pain.\nCaaaptain! Did something happen?"
  },
  {
   "id": "cv20_07.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "ええ！　ほら、ボクって普段、\nクエストの説明をする事が多いでしょう？",
-  "en": ""
+  "en": "Yes! You see, I'm usually the\none explaining the quests to\neveryone, aren't I?"
  },
  {
   "id": "cv20_07.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "だから、逆に説明される立場に\nなってみたいって思ってたんですよね",
-  "en": ""
+  "en": "So I've been wanting to try\nbeing the one who gets things\nexplained to them, for a change."
  },
  {
   "id": "cv20_07.006",
   "speaker": "クレア",
   "box": "line",
   "jp": "ああ、それわかるわ。\n私も普段、守られてばっかりだから、\nたまには逆の立場に立ちたいって思うもの",
-  "en": ""
+  "en": "Oh, I know just what you mean. I'm\nalways being protected, so I'd like\nto try the opposite sometimes."
  },
  {
   "id": "cv20_07.007",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "守るの逆って事は、\n誰かを襲う立場って事？",
-  "en": ""
+  "en": "The opposite of protecting...\nSo you want to be the one\nattacking people?"
  },
  {
   "id": "cv20_07.008",
   "speaker": "クレア",
   "box": "line",
   "jp": "え…？\nいや、違…",
-  "en": ""
+  "en": "Huh...? No, that's not..."
  },
  {
   "id": "cv20_07.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "あ、気が合いますね",
-  "en": ""
+  "en": "Ah, we think alike!"
  },
  {
   "id": "cv20_07.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクも最近、ギルドの仕事ばっかりで\n海賊らしい事で全然出来ていないなって\n思ってたんです",
-  "en": ""
+  "en": "Lately I've done nothing but\nguild work. I was just thinking\nI've hardly been a pirate at all."
  },
  {
   "id": "cv20_07.011",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "クレアさんも立派な海賊の一味だね！",
-  "en": ""
+  "en": "You're a fine member of\nthe pirate gang too, Claire!"
  },
  {
   "id": "cv20_07.012",
   "speaker": "クレア",
   "box": "line",
   "jp": "あら、困ったわね。\nそんな風に取られるなんて意外だわ",
-  "en": ""
+  "en": "Oh dear, what am I to do? I never\nexpected to be taken that way."
  },
  {
   "id": "cv20_07.013",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "どうした、クレア？",
-  "en": ""
+  "en": "What's wrong, Claire?"
  },
  {
   "id": "cv20_07.014",
   "speaker": "クレア",
   "box": "line",
   "jp": "あら、ヴェイグ。\n何でもないのよ？\nちょっと船長さんとジーニアスとお話を…",
-  "en": ""
+  "en": "Oh, Veigue. It's nothing, really.\nI was just having a little chat\nwith the captain and Genis..."
  },
  {
   "id": "cv20_07.015",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "そ、そうだよ！\nからかってなんていないよ？",
-  "en": ""
+  "en": "Y-Yeah! We're not teasing\nanybody or anything, okay?"
  },
  {
   "id": "cv20_07.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "ジーニアスさんが\n余計な事を言うからですよ！！",
-  "en": ""
+  "en": "This is your fault for saying\nthings you shouldn't, Genis!!"
  },
  {
   "id": "cv20_07.017",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "人のせいにするなんて、\nずるいや！",
-  "en": ""
+  "en": "Hey, no fair blaming it all on me!"
  },
  {
   "id": "cv20_07.018",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "………？\nどうしたんだ、あの二人…？",
-  "en": ""
+  "en": "......? What's gotten\ninto those two...?"
  },
  {
   "id": "cv20_07.019",
   "speaker": "クレア",
   "box": "line",
   "jp": "そうね…、きっと用事を思い出したのよ。\nそういう事にしときましょう",
-  "en": ""
+  "en": "Let's see... I'm sure they just\nremembered something they had\nto do. Let's leave it at that."
  },
  {
   "id": "cv20_07.020",
   "box": "other",
   "jp": "………？",
-  "en": ""
+  "en": ".........?"
  }
 ]

@@ -4,54 +4,54 @@
   "speaker": "セネル",
   "box": "line",
   "jp": "君とは、初対面…だな。\n俺はセネル・クーリッジ",
-  "en": ""
+  "en": "I don't think... we've\nmet. I'm Senel Coolidge."
  },
  {
   "id": "ev0407.001",
   "speaker": "クロエ",
   "box": "line",
   "jp": "私はクロエ・ヴァレンス。\n誇り高き、ヴァレンス家の名を継ぐ者だ。\nよろしくお見知りおきいただきたい",
-  "en": ""
+  "en": "I am Chloe Valens, heir to the proud\nname of House Valens. I am honored\nto make your acquaintance."
  },
  {
   "id": "ev0407.002",
   "box": "choice",
   "jp": "貴族？",
-  "en": ""
+  "en": "Are you a noble?"
  },
  {
   "id": "ev0407.003",
   "box": "choice",
   "jp": "二人とも知り合い？",
-  "en": ""
+  "en": "Do you two know each other?"
  },
  {
   "id": "ev0407.004",
   "speaker": "クロエ",
   "box": "line",
   "jp": "いや、貴族ではない…。\nとにかく、よろしく頼む",
-  "en": ""
+  "en": "No, I am no noble... In any case, I\nlook forward to working with you."
  },
  {
   "id": "ev0407.005",
   "speaker": "セネル",
   "box": "line",
   "jp": "…まあ、仲良くしてやってくれ",
-  "en": ""
+  "en": "...Well, be nice to her, okay?"
  },
  {
   "id": "ev0407.006",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ、まあ、そういう事だ",
-  "en": ""
+  "en": "Yeah, well, something like that."
  },
  {
   "id": "ev0407.007",
   "speaker": "クロエ",
   "box": "line",
   "jp": "なんだ、その迷惑そうな\nいい振りは！",
-  "en": ""
+  "en": "What's that supposed to\nmean!? You make it\nsound like I'm a nuisance!"
  },
  {
   "id": "ev0407.008",

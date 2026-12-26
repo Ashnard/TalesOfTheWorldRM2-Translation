@@ -4,41 +4,41 @@
   "speaker": "リリス",
   "box": "line",
   "jp": "じゃあ、お兄ちゃん。\nボーっとしてて敵に囲まれないように\n注意してね",
-  "en": ""
+  "en": "Okay, Stahn. Don't space out and\nget yourself surrounded by enemies."
  },
  {
   "id": "cv12_04.001",
   "speaker": "スタン",
   "box": "line",
   "jp": "おまえが仕切るなよな。\nというより、危ないから帰れよ",
-  "en": ""
+  "en": "Quit bossing me around. Actually,\nit's dangerous here, so go home."
  },
  {
   "id": "cv12_04.002",
   "speaker": "リリス",
   "box": "line",
   "jp": "私の腕っ節、見くびらないでよね。\nフライパンとお玉とマンボウがあれば、\nお兄ちゃんにだって勝つ自信あるんだもん",
-  "en": ""
+  "en": "Don't underestimate how strong I\nam! With a frying pan, a ladle and\na sunfish, I could even beat you!"
  },
  {
   "id": "cv12_04.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "…んで、そのマンボウってなんだ？",
-  "en": ""
+  "en": "...So, what's this sunfish about?"
  },
  {
   "id": "cv12_04.004",
   "speaker": "リリス",
   "box": "line",
   "jp": "？？\nマンボウはマンボウだけど。\n魚の…",
-  "en": ""
+  "en": "?? A sunfish is a sunfish.\nYou know, the fish..."
  },
  {
   "id": "cv12_04.005",
   "speaker": "スタン",
   "box": "line",
   "jp": "…いや、もういいや",
-  "en": ""
+  "en": "...Never mind."
  }
 ]

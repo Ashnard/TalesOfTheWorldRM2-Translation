@@ -4,14 +4,14 @@
   "speaker": "ティア",
   "box": "line",
   "jp": "あなた達にはまだ挨拶してなかったわね。\n私はティア。\nグランマニエ陸軍情報部所属よ",
-  "en": ""
+  "en": "I haven't introduced myself to you\nyet. I'm Tear, of the Grandmanier\nArmy Intelligence Division."
  },
  {
   "id": "cv11_01.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、あの…、はい…。\nルカ・ミルダ…、です…",
-  "en": ""
+  "en": "Oh, um... Y-Yes... I'm Ruca Milda..."
  },
  {
   "id": "cv11_01.002",
@@ -24,56 +24,56 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "よ、よろしくな…、はは…。\nオレはカ、カイウス。\nこっちはキールだ",
-  "en": ""
+  "en": "N-Nice to meet you... Haha...\nI'm C-Caius. This is Keele."
  },
  {
   "id": "cv11_01.004",
   "speaker": "ティア",
   "box": "line",
   "jp": "………。\nよろしくね",
-  "en": ""
+  "en": "......... Nice to meet you."
  },
  {
   "id": "cv11_01.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "み、見たか？\nあの胸…",
-  "en": ""
+  "en": "D-Did you see that? That chest..."
  },
  {
   "id": "cv11_01.006",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…失礼だってわかってるけど、\nあれは…見ちゃうよね",
-  "en": ""
+  "en": "...I know it's rude, but... you\ncan't help looking, can you?"
  },
  {
   "id": "cv11_01.007",
   "speaker": "キール",
   "box": "line",
   "jp": "ぼ、ぼくは見てないからな！\nおまえらと一緒にするなよ",
-  "en": ""
+  "en": "I-I wasn't looking! Don't\nlump me in with you two!"
  },
  {
   "id": "cv11_01.008",
   "speaker": "カイウス",
   "box": "line",
   "jp": "でもティアの挨拶の時、\n黙り込んでたじゃないか！\nほんとは見てたくせに",
-  "en": ""
+  "en": "But you went all quiet when\nTear was introducing herself!\nYou so were looking!"
  },
  {
   "id": "cv11_01.009",
   "speaker": "キール",
   "box": "line",
   "jp": "あ、あれは…！",
-  "en": ""
+  "en": "Th-That was...!"
  },
  {
   "id": "cv11_01.010",
   "speaker": "キール",
   "box": "line",
   "jp": "ああいう…、大人っぽい女性が\n苦手なだけだ…",
-  "en": ""
+  "en": "I'm just not good with...\nmature women like that..."
  },
  {
   "id": "cv11_01.011",
@@ -85,27 +85,27 @@
   "id": "cv11_01.012",
   "box": "choice",
   "jp": "彼らを軽蔑する？",
-  "en": ""
+  "en": "Do you despise them?"
  },
  {
   "id": "cv11_01.013",
   "box": "choice",
   "jp": "気にしない方がいい",
-  "en": ""
+  "en": "Don't let it bother you"
  },
  {
   "id": "cv11_01.014",
   "speaker": "ティア",
   "box": "line",
   "jp": "……し、しないわ。\nこれから一緒に戦わなければいけない\n仲間ですもの",
-  "en": ""
+  "en": "......N-No, I don't. We're\ncomrades. We have to fight\nside by side from now on."
  },
  {
   "id": "cv11_01.015",
   "speaker": "ティア",
   "box": "line",
   "jp": "だ、大丈夫よ。\n気にしていないわ",
-  "en": ""
+  "en": "I-I'm fine. It doesn't bother me."
  },
  {
   "id": "cv11_01.016",
@@ -119,13 +119,13 @@
   "speaker": "ティア",
   "box": "line",
   "jp": "……あまりじろじろ見ないで\nもらえるかしら？",
-  "en": ""
+  "en": "......Could you please not\nstare at me so much?"
  },
  {
   "id": "cv11_01.018",
   "speaker": "ティア",
   "box": "line",
   "jp": "あなたも人目を惹く方だと思うけど\nくじけちゃ駄目よ",
-  "en": ""
+  "en": "I think you draw people's eyes\ntoo, but don't let it get you down."
  }
 ]

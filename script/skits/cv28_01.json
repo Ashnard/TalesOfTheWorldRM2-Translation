@@ -4,109 +4,109 @@
   "speaker": "チェスター",
   "box": "line",
   "jp": "よぉ、初めまして。\nオレはチェスター・バークライトだ。\n弓を使わせたら結構なもんだぜ",
-  "en": ""
+  "en": "Hey, nice to meet you. I'm Chester\nBurklight. Put a bow in my hands\nand I'm pretty darn good."
  },
  {
   "id": "cv28_01.001",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ご用命とあらば、いつでも声を\nかけてくれよ。\nよろしくな",
-  "en": ""
+  "en": "If you ever need me, just say\nthe word. Good to know you."
  },
  {
   "id": "cv28_01.002",
   "box": "choice",
   "jp": "よろしく",
-  "en": ""
+  "en": "Nice to meet you"
  },
  {
   "id": "cv28_01.003",
   "box": "choice",
   "jp": "頼りになりそう",
-  "en": ""
+  "en": "You look reliable"
  },
  {
   "id": "cv28_01.004",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…って、それだけか？\n素っ気ねぇヤツだなぁ",
-  "en": ""
+  "en": "...What, that's it? You're\na cold one, aren't you?"
  },
  {
   "id": "cv28_01.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "はっ、おまえは頼りになりそうに\n見えねぇけどな。\nでもま、人は見かけによらないもんさ",
-  "en": ""
+  "en": "Hah, can't say the same for\nyou. But hey, you can't\njudge people by their looks."
  },
  {
   "id": "cv28_01.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "ふむ、本格的な弓術家のようだな。\n戦術の幅が広がる",
-  "en": ""
+  "en": "Hm, a genuine archer, it seems.\nThis broadens our tactical options."
  },
  {
   "id": "cv28_01.007",
   "speaker": "ロイド",
   "box": "line",
   "jp": "でも、なんか口の利き方が\nよくねぇな",
-  "en": ""
+  "en": "He's kinda got a\nmouth on him, though."
  },
  {
   "id": "cv28_01.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "おめーが言うなっつーの！",
-  "en": ""
+  "en": "Look who's talking!"
  },
  {
   "id": "cv28_01.009",
   "speaker": "ロイド",
   "box": "line",
   "jp": "おまえこそ俺に言うなよ！",
-  "en": ""
+  "en": "Same goes for you!"
  },
  {
   "id": "cv28_01.010",
   "speaker": "チェスター",
   "box": "line",
   "jp": "なんだよ、弓使うヤツ、\n他にいねぇってのか？\n猟師とか、他の飛び道具とか",
-  "en": ""
+  "en": "What, don't you have anybody\nelse who uses a bow? A hunter,\nor some other ranged weapon?"
  },
  {
   "id": "cv28_01.011",
   "speaker": "クラトス",
   "box": "line",
   "jp": "…いない事もないのだが",
-  "en": ""
+  "en": "...It is not as if there\nis no one, but..."
  },
  {
   "id": "cv28_01.012",
   "speaker": "ロイド",
   "box": "line",
   "jp": "弓を使わない猟師と、\n無駄玉撃ちまくる銃使いがいるな",
-  "en": ""
+  "en": "There's a hunter who doesn't\nuse a bow, and a gunner who\nwastes her shots like crazy."
  },
  {
   "id": "cv28_01.013",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あと、ヘンな輪っか投げる少女だな",
-  "en": ""
+  "en": "And that girl who throws\nthose weird rings."
  },
  {
   "id": "cv28_01.014",
   "speaker": "ロイド",
   "box": "line",
   "jp": "コレットの事か？",
-  "en": ""
+  "en": "You mean Colette?"
  },
  {
   "id": "cv28_01.015",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…よくわかんねぇけど、\nま、世話になるぜ",
-  "en": ""
+  "en": "...I don't really get it, but\nanyway, I'll be in your care."
  }
 ]

@@ -4,26 +4,26 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "オレは、ヴェイグ・リュングベル…。\nあらためてよろしく頼む",
-  "en": ""
+  "en": "I'm Veigue Lungberg... Let\nme say it again: I look\nforward to working with you."
  },
  {
   "id": "cv31_01.001",
   "box": "choice",
   "jp": "よろしく",
-  "en": ""
+  "en": "Nice to meet you"
  },
  {
   "id": "cv31_01.002",
   "box": "choice",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "cv31_01.003",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "ああ………",
-  "en": ""
+  "en": "Yeah........."
  },
  {
   "id": "cv31_01.004",
@@ -43,56 +43,56 @@
   "speaker": "セネル",
   "box": "line",
   "jp": "って、終わりなのか？\n無口なヤツだな",
-  "en": ""
+  "en": "Wait, that's it? You\nsure don't talk much."
  },
  {
   "id": "cv31_01.007",
   "speaker": "ガイ",
   "box": "line",
   "jp": "おいおい、セネル。\nおまえが言うなよ",
-  "en": ""
+  "en": "Hey now, Senel. You're one to talk."
  },
  {
   "id": "cv31_01.008",
   "speaker": "プレセア",
   "box": "line",
   "jp": "本当ですね",
-  "en": ""
+  "en": "He certainly is."
  },
  {
   "id": "cv31_01.009",
   "speaker": "ガイ",
   "box": "line",
   "jp": "いや、プレセアが一番言っちゃ\nいけないだろうに",
-  "en": ""
+  "en": "No, Presea, you're the last person\nwho should be saying that."
  },
  {
   "id": "cv31_01.010",
   "speaker": "ガイ",
   "box": "line",
   "jp": "んで、自己紹介は\nもう終わりなのか？\nなんか、ほら、もっとあるだろ？",
-  "en": ""
+  "en": "So, is that the end of the\nintroduction? Come on, there\nmust be something more?"
  },
  {
   "id": "cv31_01.011",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…精霊を守護する役目を負っていた。\nオレは…、その使命を守る。\nマナやラルヴァにはあまり興味がない",
-  "en": ""
+  "en": "...My role was to guard the spirit. I\nwill... see that duty through. I have\nlittle interest in mana or ralva."
  },
  {
   "id": "cv31_01.012",
   "speaker": "ガイ",
   "box": "line",
   "jp": "そうか、それならそれでいい。\n手を貸してもらえるだけ\nありがたいからな",
-  "en": ""
+  "en": "I see. Well, that's fine by\nus. We're just grateful\nyou're lending us a hand."
  },
  {
   "id": "cv31_01.013",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "cv31_01.014",
@@ -105,14 +105,14 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "…おまえらもなんかあるだろ？",
-  "en": ""
+  "en": "...You two must have\nsomething to say, right?"
  },
  {
   "id": "cv31_01.016",
   "speaker": "プレセア",
   "box": "line",
   "jp": "いえ、特に",
-  "en": ""
+  "en": "No, not particularly."
  },
  {
   "id": "cv31_01.017",
@@ -137,6 +137,6 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "ほら、俺まで黙ると\n誰も喋らないじゃないか…",
-  "en": ""
+  "en": "See? The moment I shut\nup, nobody says a word..."
  }
 ]

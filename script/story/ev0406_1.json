@@ -4,135 +4,135 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "お話はわかりました。\nでは、アドリビトムの一員として\nこれからがんばってください",
-  "en": ""
+  "en": "I understand the situation. Then\nplease do your best from now\non as a member of Ad Libitum."
  },
  {
   "id": "ev0406_1.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "大丈夫ですか？\n真っ青ですけど…",
-  "en": ""
+  "en": "Are you all right? You're\nas white as a sheet..."
  },
  {
   "id": "ev0406_1.002",
   "box": "other",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ev0406_1.003",
   "box": "other",
   "jp": "だ、大丈夫だ…",
-  "en": ""
+  "en": "I-I'm fine..."
  },
  {
   "id": "ev0406_1.004",
   "speaker": "セネル",
   "box": "line",
   "jp": "あの声は…",
-  "en": ""
+  "en": "That voice..."
  },
  {
   "id": "ev0406_1.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "パニールさん、どうしたんですか？",
-  "en": ""
+  "en": "Panille, what's the matter?"
  },
  {
   "id": "ev0406_1.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "こちらのお嬢さんが、\n船にいらっしゃったとたん、\n気分を悪くされたようで…",
-  "en": ""
+  "en": "This young lady here seems\nto have taken ill the moment\nshe came aboard the ship..."
  },
  {
   "id": "ev0406_1.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "クロエ…",
-  "en": ""
+  "en": "Chloe..."
  },
  {
   "id": "ev0406_1.008",
   "speaker": "クロエ",
   "box": "line",
   "jp": "おまえは、クーリッジ！",
-  "en": ""
+  "en": "You're... Coolidge!"
  },
  {
   "id": "ev0406_1.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "お知り合いですか？",
-  "en": ""
+  "en": "Do you know each other?"
  },
  {
   "id": "ev0406_1.010",
   "speaker": "セネル",
   "box": "line",
   "jp": "…まあな",
-  "en": ""
+  "en": "...Yeah, you could say that."
  },
  {
   "id": "ev0406_1.011",
   "speaker": "セネル",
   "box": "line",
   "jp": "それでクロエ、何しにこの船へ？",
-  "en": ""
+  "en": "So, Chloe, what brings\nyou to this ship?"
  },
  {
   "id": "ev0406_1.012",
   "speaker": "クロエ",
   "box": "line",
   "jp": "元いたギルドから、\nここに移籍するように\n言われたんだ…",
-  "en": ""
+  "en": "My old guild told me\nto transfer here..."
  },
  {
   "id": "ev0406_1.013",
   "speaker": "クロエ",
   "box": "line",
   "jp": "さ、騒がせてすまない。\n緊張…してたんだ…",
-  "en": ""
+  "en": "F-Forgive me for the commotion.\nI was... nervous, that's all..."
  },
  {
   "id": "ev0406_1.014",
   "speaker": "パニール",
   "box": "line",
   "jp": "緊張なんてしなくても。\nここはみんないい人ばかりですし",
-  "en": ""
+  "en": "There's no need to be\nnervous. Everyone here is\never so nice, you know."
  },
  {
   "id": "ev0406_1.015",
   "speaker": "クロエ",
   "box": "line",
   "jp": "い、いや、\nそういうわけではなくて…",
-  "en": ""
+  "en": "N-No, that is not the reason..."
  },
  {
   "id": "ev0406_1.016",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ、海の上だからか…",
-  "en": ""
+  "en": "Oh, it's because we're out at sea..."
  },
  {
   "id": "ev0406_1.017",
   "speaker": "パニール",
   "box": "line",
   "jp": "まーまー、お二人とも。\nどうぞ、お部屋にお通しします。\nすぐ、ココアを入れてまいりますね",
-  "en": ""
+  "en": "Now, now, you two. Let me show\nyou to your rooms. I'll bring you\nsome hot cocoa right away!"
  },
  {
   "id": "ev0406_1.018",
   "box": "notice",
   "jp": "セネルがギルドに加わりました。",
-  "en": ""
+  "en": "Senel joined the guild."
  },
  {
   "id": "ev0406_1.019",
   "box": "notice",
   "jp": "クロエがギルドに加わりました。",
-  "en": ""
+  "en": "Chloe joined the guild."
  }
 ]

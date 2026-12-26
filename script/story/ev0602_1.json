@@ -4,88 +4,88 @@
   "speaker": "クレス",
   "box": "line",
   "jp": "なあ、ラルヴァを作ったジャニスって\nどんな人かな？",
-  "en": ""
+  "en": "Say, what do you think Janis is\nlike, the man who made ralva?"
  },
  {
   "id": "ev0602_1.001",
   "box": "choice",
   "jp": "普通の人",
-  "en": ""
+  "en": "An ordinary person"
  },
  {
   "id": "ev0602_1.002",
   "box": "choice",
   "jp": "悪人",
-  "en": ""
+  "en": "A bad guy"
  },
  {
   "id": "ev0602_1.003",
   "speaker": "チェスター",
   "box": "line",
   "jp": "はっ、だったらこんなヘンピな場所に\nこもったりしねえよ。\n悪人に決まってんじゃねえか！",
-  "en": ""
+  "en": "Hah, then he wouldn't hole\nup in a backwater like this.\nHe's gotta be a bad guy!"
  },
  {
   "id": "ev0602_1.004",
   "speaker": "クレス",
   "box": "line",
   "jp": "たしかに変な場所だけど…、\nまあ、会えばわかるかな",
-  "en": ""
+  "en": "It is a strange place, that's\nfor sure... Well, I guess we'll\nknow when we meet him."
  },
  {
   "id": "ev0602_1.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "だろ？　すげえ悪人に決まってるさ。",
-  "en": ""
+  "en": "Right? He's gotta be a real villain."
  },
  {
   "id": "ev0602_1.006",
   "speaker": "チェスター",
   "box": "line",
   "jp": "考えてもみろよ。\n普通こんな所に研究所を持とうと思うか？",
-  "en": ""
+  "en": "Just think about it. Would\nany normal guy want his\nlab in a place like this?"
  },
  {
   "id": "ev0602_1.007",
   "speaker": "チェスター",
   "box": "line",
   "jp": "やましいと思ってるから、\nこんなトコで隠れて\nコソコソやってんだろ",
-  "en": ""
+  "en": "He's hiding in here and\nsneaking around because he\nknows he's up to no good."
  },
  {
   "id": "ev0602_1.008",
   "speaker": "クレス",
   "box": "line",
   "jp": "それは…、そうかもしれない",
-  "en": ""
+  "en": "That... might be true."
  },
  {
   "id": "ev0602_1.009",
   "speaker": "チェスター",
   "box": "line",
   "jp": "さあ、行こうぜ。\nここはあんまり気持ちいい雰囲気じゃ\nないもんな",
-  "en": ""
+  "en": "Come on, let's go. This\nplace doesn't exactly\nhave a nice feel to it."
  },
  {
   "id": "ev0602_1.010",
   "speaker": "クレス",
   "box": "line",
   "jp": "そうだな",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "ev0602_1.011",
   "speaker": "クレス",
   "box": "line",
   "jp": "ここはマナが少ない。\nロゼットでは穢れた場所とまで\n言われていた所だ",
-  "en": ""
+  "en": "There's not much mana here.\nIn Rosette, people even\ncalled this a defiled place."
  },
  {
   "id": "ev0602_1.012",
   "speaker": "チェスター",
   "box": "line",
   "jp": "とっととジャニスって奴の\n首根っこをひっ捕まえて\nラルヴァについて吐かせてやるぜ！",
-  "en": ""
+  "en": "Let's hurry up and grab this Janis\nby the scruff of the neck, and\nmake him spill it all about ralva!"
  }
 ]

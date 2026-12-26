@@ -4,157 +4,157 @@
   "speaker": "カイル",
   "box": "line",
   "jp": "ねえねえ、忍者ってさ、\n色々な道具を使うんだよね！\nどんなの持ってるの？",
-  "en": ""
+  "en": "Hey, hey, ninja use all\nkinds of tools, right!?\nWhat've you got on you?"
  },
  {
   "id": "cv25_02.001",
   "speaker": "すず",
   "box": "line",
   "jp": "あまり詳しくお教え出来ませんが、\nクナイや煙球、カギ縄、兵糧などは\n常に携帯しています",
-  "en": ""
+  "en": "I cannot go into detail, but I\nalways carry kunai, smoke bombs,\na grappling hook and rations."
  },
  {
   "id": "cv25_02.002",
   "speaker": "リアラ",
   "box": "line",
   "jp": "携帯って、手ぶらのようだけど",
-  "en": ""
+  "en": "Carry? But you look empty-handed."
  },
  {
   "id": "cv25_02.003",
   "speaker": "すず",
   "box": "line",
   "jp": "すべて懐に入っています",
-  "en": ""
+  "en": "It is all inside my robe."
  },
  {
   "id": "cv25_02.004",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…その服、\nそんなに収納個所があるの？",
-  "en": ""
+  "en": "...Does that outfit really\nhave that many pockets?"
  },
  {
   "id": "cv25_02.005",
   "box": "choice",
   "jp": "忍の秘術だ",
-  "en": ""
+  "en": "It's a secret ninja technique"
  },
  {
   "id": "cv25_02.006",
   "box": "choice",
   "jp": "今、たまたま持ってない",
-  "en": ""
+  "en": "She just isn't carrying any now"
  },
  {
   "id": "cv25_02.007",
   "speaker": "すず",
   "box": "line",
   "jp": "まあ、そう言う事に\nしておきましょう",
-  "en": ""
+  "en": "Well, let us leave it at that."
  },
  {
   "id": "cv25_02.008",
   "speaker": "すず",
   "box": "line",
   "jp": "そう思われている方が\nこちらの都合がいいですね",
-  "en": ""
+  "en": "It is to our advantage\nif people think so."
  },
  {
   "id": "cv25_02.009",
   "speaker": "カイル",
   "box": "line",
   "jp": "すごいや！　すずちゃん！\nじゃあ、巻物は？　巻物！",
-  "en": ""
+  "en": "That's awesome, Suzu! Then\nwhat about scrolls? Scrolls!"
  },
  {
   "id": "cv25_02.010",
   "speaker": "リアラ",
   "box": "line",
   "jp": "大きな蛙を召喚する為の\n呪文が記されているのでしょう？",
-  "en": ""
+  "en": "They have spells written\non them for summoning\ngiant toads, don't they?"
  },
  {
   "id": "cv25_02.011",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ははは、まさか。\n忍者は魔法使いではない",
-  "en": ""
+  "en": "Hahaha, surely not.\nNinja are not mages."
  },
  {
   "id": "cv25_02.012",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "修行により身につけた体術で\nまるで魔法のように\n見せかけているだけだよ",
-  "en": ""
+  "en": "They simply use physical\nskills honed by training, and\nmake it look like magic."
  },
  {
   "id": "cv25_02.013",
   "speaker": "カイル",
   "box": "line",
   "jp": "そ、そうなのか…",
-  "en": ""
+  "en": "O-Oh, is that it..."
  },
  {
   "id": "cv25_02.014",
   "speaker": "すず",
   "box": "line",
   "jp": "種明かしは困ります",
-  "en": ""
+  "en": "I would prefer that you\nnot give away our tricks."
  },
  {
   "id": "cv25_02.015",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "おっと、すまない、すず君。\n内緒にしておくべき事だったようだね",
-  "en": ""
+  "en": "Oh, pardon me, Suzu. It seems that\nwas meant to be kept a secret."
  },
  {
   "id": "cv25_02.016",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "偽りの姿を相手に見せ付けるのも\n忍者の技だものな",
-  "en": ""
+  "en": "Showing others a false image is one\nof the ninja's arts too, after all."
  },
  {
   "id": "cv25_02.017",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…なるほど。\nそうやって実態を隠しているのね",
-  "en": ""
+  "en": "...I see. So that's how\nyou hide the truth."
  },
  {
   "id": "cv25_02.018",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "水の上を歩くというのも、\n実は水ぐもという道具を使っての事だ",
-  "en": ""
+  "en": "Even walking on water is\nreally done with a tool.\nThey call it a water spider."
  },
  {
   "id": "cv25_02.019",
   "speaker": "カイル",
   "box": "line",
   "jp": "へ〜、やっぱりウッドロウさんは\nなんでも知っててすごいや！",
-  "en": ""
+  "en": "Wow, you really do know\neverything, Woodrow!\nThat's awesome!"
  },
  {
   "id": "cv25_02.020",
   "box": "other",
   "jp": "（…水ぐもなんて忍具は無いのに）",
-  "en": ""
+  "en": "(...There is no such\ntool as a water spider.)"
  },
  {
   "id": "cv25_02.021",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "どうかしたかね？",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "cv25_02.022",
   "speaker": "すず",
   "box": "line",
   "jp": "いえ、なんでもありません",
-  "en": ""
+  "en": "No, it is nothing."
  }
 ]

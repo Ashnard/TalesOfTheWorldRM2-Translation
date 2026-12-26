@@ -4,14 +4,14 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "フィリア、\nあなた宛に荷物が届いているわよ",
-  "en": ""
+  "en": "Philia, a package\nhas arrived for you."
  },
  {
   "id": "cv17_02.001",
   "speaker": "フィリア",
   "box": "line",
   "jp": "あら、ありがとうございます",
-  "en": ""
+  "en": "Oh, thank you very much."
  },
  {
   "id": "cv17_02.002",
@@ -24,90 +24,90 @@
   "speaker": "プレセア",
   "box": "line",
   "jp": "こちらです。\nかなりの重さでした",
-  "en": ""
+  "en": "Here it is. It was quite heavy."
  },
  {
   "id": "cv17_02.004",
   "speaker": "フィリア",
   "box": "line",
   "jp": "わざわざ持ってきていただけたのですか？\nすみません、感謝いたします",
-  "en": ""
+  "en": "You went to the trouble\nof bringing it here? I'm\nsorry. Thank you so much."
  },
  {
   "id": "cv17_02.005",
   "speaker": "プレセア",
   "box": "line",
   "jp": "いえ…",
-  "en": ""
+  "en": "Not at all..."
  },
  {
   "id": "cv17_02.006",
   "speaker": "フィリア",
   "box": "line",
   "jp": "…この量の荷物を軽々と？\nあの方、いったい何者なのでしょう…",
-  "en": ""
+  "en": "...She carried all this with\nease? Just what is that girl...?"
  },
  {
   "id": "cv17_02.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "それで、これは何なのかしら？",
-  "en": ""
+  "en": "So, what is all this?"
  },
  {
   "id": "cv17_02.008",
   "speaker": "フィリア",
   "box": "line",
   "jp": "これは標本と、図鑑。\nそれに化学実験の器具です",
-  "en": ""
+  "en": "These are specimens and illustrated\nencyclopedias. And equipment for\nchemical experiments."
  },
  {
   "id": "cv17_02.009",
   "speaker": "フィリア",
   "box": "line",
   "jp": "私、博物学に興味がありまして、\n化石や鉱物などの収集を\nささやかな趣味としております",
-  "en": ""
+  "en": "I'm interested in natural history.\nCollecting fossils, minerals, and\nthe like is my modest little hobby."
  },
  {
   "id": "cv17_02.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ささやか…ねぇ。\nこの量はささやかとは\n思えないわね",
-  "en": ""
+  "en": "\"Modest\", you say... I wouldn't\ncall this amount modest."
  },
  {
   "id": "cv17_02.011",
   "speaker": "フィリア",
   "box": "line",
   "jp": "興味がおありですか？\nよろしければ、少しお話を…",
-  "en": ""
+  "en": "Oh, are you interested? If you like,\nI could tell you a little about it..."
  },
  {
   "id": "cv17_02.012",
   "speaker": "リフィル",
   "box": "line",
   "jp": "い、いえ、ちょっと時間が無いの。\nまたよろしくお願いするわ",
-  "en": ""
+  "en": "N-No, I'm a little short\non time. I'd love to hear\nabout it some other day."
  },
  {
   "id": "cv17_02.013",
   "speaker": "フィリア",
   "box": "line",
   "jp": "そうですか？\nでは、またお暇な時に",
-  "en": ""
+  "en": "Is that so? Then\nwhenever you're free."
  },
  {
   "id": "cv17_02.014",
   "speaker": "リフィル",
   "box": "line",
   "jp": "………。\nあの目…、かなり熱心なようね",
-  "en": ""
+  "en": "......... That look in her eyes... She\nmust be quite passionate about it."
  },
  {
   "id": "cv17_02.015",
   "speaker": "リフィル",
   "box": "line",
   "jp": "私も遺跡について語る時って、\nあんなカンジなのかしら",
-  "en": ""
+  "en": "I wonder if I look like that\nwhen I talk about ruins..."
  }
 ]

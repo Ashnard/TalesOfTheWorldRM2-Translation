@@ -4,14 +4,14 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "やあ〜、愛しのロイド君！",
-  "en": ""
+  "en": "Heyyy, Lloyd, my darling!"
  },
  {
   "id": "cv39_05.001",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "って、クラトスも一緒かよ…",
-  "en": ""
+  "en": "Oh, great, Kratos is here too..."
  },
  {
   "id": "cv39_05.002",
@@ -24,42 +24,42 @@
   "speaker": "ロイド",
   "box": "line",
   "jp": "文句あるのかよ。\nイヤならあっち行ってろよな",
-  "en": ""
+  "en": "Got a problem with that? If\nyou don't like it, go away."
  },
  {
   "id": "cv39_05.004",
   "speaker": "クラトス",
   "box": "line",
   "jp": "どうしようとおまえの勝手だ。\n私は、おまえとロイドがどんな話をしようと\n気にしない",
-  "en": ""
+  "en": "Do as you please. Whatever\nyou and Lloyd discuss is no\nconcern of mine."
  },
  {
   "id": "cv39_05.005",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "お〜いおい、\n二人して結託して\n俺さまをイジめるなんて、ひどいぜ…",
-  "en": ""
+  "en": "Hey, heyyy, you two are\nganging up to bully the great\nZelos? That's just cruel..."
  },
  {
   "id": "cv39_05.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "結託などしていない",
-  "en": ""
+  "en": "We are not ganging up on you."
  },
  {
   "id": "cv39_05.007",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "へーへー。\nじゃ、俺さま、ロイド君と\nもっと仲良くしよっかなぁ",
-  "en": ""
+  "en": "Yeah, yeah. Then maybe\nthe great Zelos and Lloyd\nwill get even friendlier."
  },
  {
   "id": "cv39_05.008",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "嫉妬すんなよ、クラトスさんよぉ",
-  "en": ""
+  "en": "Don't get jealous now,\nKratos ol' buddy."
  },
  {
   "id": "cv39_05.009",
@@ -72,6 +72,6 @@
   "speaker": "ロイド",
   "box": "line",
   "jp": "俺をダシに気持ちの悪い\n話をすんな！",
-  "en": ""
+  "en": "Don't use me to make\ncreepy conversation!"
  }
 ]

@@ -4,70 +4,70 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おや、お早いお帰りですね",
-  "en": ""
+  "en": "Oh? You're back early."
  },
  {
   "id": "ev0113.001",
   "speaker": "ティア",
   "box": "line",
   "jp": "途中でナパージュの学者に会い、\n詳しく話が聞けると思って、\n連れてきました",
-  "en": ""
+  "en": "We met a scholar from Nappage\non the way. We thought you\ncould hear the details in person."
  },
  {
   "id": "ev0113.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "おい、こっちだぞ",
-  "en": ""
+  "en": "Hey, it's this way."
  },
  {
   "id": "ev0113.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "…素晴らしい",
-  "en": ""
+  "en": "...Fantastic!"
  },
  {
   "id": "ev0113.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はい…？",
-  "en": ""
+  "en": "Pardon...?"
  },
  {
   "id": "ev0113.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "するぞするぞ、この船から遺跡の匂いが！！\n伝説にうたわれるバンエルティア号が\n実在するのであれば、きっとこのような…",
-  "en": ""
+  "en": "Yes, yes, this ship reeks of\nruins!! If the Van Eltia of legend\ntruly exists, then surely it's like..."
  },
  {
   "id": "ev0113.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "その、まさかですよ。\n驚きましたね。\nこの船についての知識をお持ちとは",
-  "en": ""
+  "en": "It is the very same. I'm surprised\nthat you know about this ship."
  },
  {
   "id": "ev0113.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "素晴らしい！　とうに失われ、\n文献の中でのみ見るものと\n思っていたが、こんな所で出会えるとは",
-  "en": ""
+  "en": "Fantastic! I thought it was lost\nlong ago, found only in old\ntexts. To think I'd meet it here!"
  },
  {
   "id": "ev0113.008",
   "speaker": "キール",
   "box": "line",
   "jp": "…この前言ってた、\n船が空を飛ぶって話か？\nおとぎ話を真に受けるなんて、馬鹿馬鹿しい",
-  "en": ""
+  "en": "...You mean that story about the\nship flying? Taking a fairy tale\nat face value. How ridiculous."
  },
  {
   "id": "ev0113.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "その意見ももっともですが、\n古代の文献について知らなかったご自分を\n少々省みる必要があるのではありませんか？",
-  "en": ""
+  "en": "A fair opinion, but shouldn't you\nreflect a little on your own\nignorance of the ancient texts?"
  },
  {
   "id": "ev0113.010",
@@ -80,6 +80,6 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあ、とりあえず話を聞きましょう。\nナパージュの皆さん、ゲストルームへ\nお通しします",
-  "en": ""
+  "en": "Well, let's hear what you have\nto say. I'll show our friends from\nNappage to the guest room."
  }
 ]

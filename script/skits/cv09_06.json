@@ -4,34 +4,34 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おや、お二人お揃いで。\n子守の時間ですか？",
-  "en": ""
+  "en": "Oh, the two of you together?\nIs it babysitting time?"
  },
  {
   "id": "cv09_06.001",
   "speaker": "ルーク",
   "box": "line",
   "jp": "おいおい、アニスが可愛そうだろ？",
-  "en": ""
+  "en": "Hey, come on. Don't\nbe so mean to Anise."
  },
  {
   "id": "cv09_06.002",
   "speaker": "アニス",
   "box": "line",
   "jp": "ぶーぶー、ひどいですぅ、大佐ぁ",
-  "en": ""
+  "en": "Boo, boo! You're so mean, Colonel!"
  },
  {
   "id": "cv09_06.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "いえ、ルークも込みで子守かなぁと",
-  "en": ""
+  "en": "No, no. I meant that you're\none of the babies too, Luke."
  },
  {
   "id": "cv09_06.004",
   "speaker": "ルーク",
   "box": "line",
   "jp": "だー！　なんだそりゃ！",
-  "en": ""
+  "en": "Gaaah! What's THAT\nsupposed to mean!?"
  }
 ]

@@ -4,130 +4,130 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "かくしてディセンダーは現れた。\n世界はこれで安心かな",
-  "en": ""
+  "en": "And so the Descender has\nappeared. Can the world\nrest easy now, I wonder?"
  },
  {
   "id": "cv15_04.001",
   "box": "choice",
   "jp": "うん",
-  "en": ""
+  "en": "Yeah"
  },
  {
   "id": "cv15_04.002",
   "box": "choice",
   "jp": "どうかな",
-  "en": ""
+  "en": "Who knows?"
  },
  {
   "id": "cv15_04.003",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "そうだ。\n君がそう言えば、多くの者が\n心休まる事だろう",
-  "en": ""
+  "en": "That's right. When you say\nso, it must set a great\nmany hearts at ease."
  },
  {
   "id": "cv15_04.004",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "人を導く者が、\nその態度では困るな",
-  "en": ""
+  "en": "One who leads others cannot\nafford such an attitude."
  },
  {
   "id": "cv15_04.005",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕には未だにこいつが\nディセンダーだなんて思えない。\n何度接しても、やはりただの馬鹿だ",
-  "en": ""
+  "en": "I still can't believe this one is the\nDescender. We've met countless\ntimes, and I still see a mere fool."
  },
  {
   "id": "cv15_04.006",
   "speaker": "リッド",
   "box": "line",
   "jp": "そーか？\n○○って、\n結構いいヤツだぜ？",
-  "en": ""
+  "en": "Ya think? I'd say ○○'s\na pretty good sort."
  },
  {
   "id": "cv15_04.007",
   "speaker": "マオ",
   "box": "line",
   "jp": "うん♪　ボクもそう思うヨ。\nでもリッドの「いいヤツ」基準は\n食べ物くれる人なんでしょ？",
-  "en": ""
+  "en": "Yep♪ I think so, too! But isn't your\nidea of a \"good sort\" anybody who\ngives you food, Reid?"
  },
  {
   "id": "cv15_04.008",
   "speaker": "リッド",
   "box": "line",
   "jp": "それだけで決めてんじゃねぇよ。\nまあ、デカい要因ではあるけどさ",
-  "en": ""
+  "en": "That's not ALL I go by. I mean, it's\na pretty big part of it, but still."
  },
  {
   "id": "cv15_04.009",
   "speaker": "リオン",
   "box": "line",
   "jp": "フン、まあ僕がどう思おうと、\n○○が\nディセンダーである事に変わりはない",
-  "en": ""
+  "en": "Hmph. Well, whatever I may\nthink, it doesn't change the fact\nthat ○○ is the Descender."
  },
  {
   "id": "cv15_04.010",
   "speaker": "リオン",
   "box": "line",
   "jp": "すべてはコイツ次第というワケか。\nそのわりには、各国からの\n注目が集まっていないじゃないか",
-  "en": ""
+  "en": "So everything depends on this\none. Yet the nations don't seem\nto be paying much attention."
  },
  {
   "id": "cv15_04.011",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "…いや、そうでもない。\nルーク殿やジェイド殿が\n方々に働きかけてくれているらしい",
-  "en": ""
+  "en": "...No, that's not quite so. I\nhear Luke and Jade have been\nappealing to all quarters."
  },
  {
   "id": "cv15_04.012",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "だが各国で起こる混乱のお陰で、\nこちらへの支援の手が回らないといった\n状態だそうだ",
-  "en": ""
+  "en": "But with the turmoil in their\nown lands, it seems the nations\nhave no hands to spare for us."
  },
  {
   "id": "cv15_04.013",
   "speaker": "マオ",
   "box": "line",
   "jp": "あ〜、まあ、仕方ないヨ。\n船に乗ってるとわかんないけど、\n結構色々起こってるらしいし",
-  "en": ""
+  "en": "Well, that can't be helped. You\ncan't tell from on board, but I\nhear lots of stuff is going on."
  },
  {
   "id": "cv15_04.014",
   "speaker": "リオン",
   "box": "line",
   "jp": "…僕達が一つ一つ事件を潰していく\nわけにはいかないからな",
-  "en": ""
+  "en": "...And we can't very well\ngo around stamping out\nevery incident one by one."
  },
  {
   "id": "cv15_04.015",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "その通りだ。\n我々のみで○○を\n全力で支援し、事態の収束を図る以外無い",
-  "en": ""
+  "en": "Precisely. All we can do is give\n○○ our full support and try\nto bring the situation to a close."
  },
  {
   "id": "cv15_04.016",
   "speaker": "リオン",
   "box": "line",
   "jp": "…やはりこの馬鹿頼りか。\n気に入らんな",
-  "en": ""
+  "en": "...So we have to rely on this\nfool after all. I don't like it."
  },
  {
   "id": "cv15_04.017",
   "speaker": "リッド",
   "box": "line",
   "jp": "だからいいヤツだって",
-  "en": ""
+  "en": "I'm telling ya, this\none's a good sort."
  },
  {
   "id": "cv15_04.018",
   "speaker": "マオ",
   "box": "line",
   "jp": "もういいってば、その話は",
-  "en": ""
+  "en": "Okay, okay, enough\nabout that already!"
  }
 ]

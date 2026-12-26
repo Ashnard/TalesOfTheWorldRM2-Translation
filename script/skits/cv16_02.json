@@ -4,147 +4,147 @@
   "speaker": "スパーダ",
   "box": "line",
   "jp": "よォ、機嫌良さげじゃねェ？\nなんか遺跡で見つけたってのか",
-  "en": ""
+  "en": "Yo, you're in a good mood.\nFind somethin' in some ruins?"
  },
  {
   "id": "cv16_02.001",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あはは、やっぱわかっちゃう？\nほら、コレ見て。\n海底遺跡で見つけたの",
-  "en": ""
+  "en": "Ahaha, is it that obvious?\nHere, look at this. I found\nit in some undersea ruins."
  },
  {
   "id": "cv16_02.002",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…なに？　これ。\n価値がある物には見えないけど…",
-  "en": ""
+  "en": "...What is it? It doesn't look\nlike it's worth anything..."
  },
  {
   "id": "cv16_02.003",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "うす汚れた石像にしか見えねェな",
-  "en": ""
+  "en": "Looks like a grubby\nold statue to me."
  },
  {
   "id": "cv16_02.004",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ありゃあ、節穴ね、あんたの目って。\nほら、よく見て！",
-  "en": ""
+  "en": "Oh dear, are those eyes\nof yours just for show?\nHere, take a good look!"
  },
  {
   "id": "cv16_02.005",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "うわっ！",
-  "en": ""
+  "en": "Whoa!"
  },
  {
   "id": "cv16_02.006",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "馬鹿女！　放るヤツがあるか！",
-  "en": ""
+  "en": "You idiot! Who just\nTHROWS it at a guy!?"
  },
  {
   "id": "cv16_02.007",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ〜あ、壊れちゃった…",
-  "en": ""
+  "en": "Ohh, it's broken..."
  },
  {
   "id": "cv16_02.008",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あらまぁ、大変な事してくれたわねぇ。\n弁償してくれる￥",
-  "en": ""
+  "en": "Oh my, now look what\nyou've done. You'll be\npaying for that, won't you?♪"
  },
  {
   "id": "cv16_02.009",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "これは世界樹を神格化した\n古代の石像なのよ？\n霊験あらたかな逸品だったんだから",
-  "en": ""
+  "en": "This was an ancient statue of the\nWorld Tree as a god, you know.\nA treasure of miraculous power."
  },
  {
   "id": "cv16_02.010",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "…いくらだよ？",
-  "en": ""
+  "en": "...How much?"
  },
  {
   "id": "cv16_02.011",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "そ〜ねぇ、１万ガルドは要求したいけど、\n５千にまけとくわ",
-  "en": ""
+  "en": "Let's see. I'd like to ask\nfor ten thousand Gald, but\nI'll let you off with five."
  },
  {
   "id": "cv16_02.012",
   "speaker": "ルカ",
   "box": "line",
   "jp": "うわぁ、高っ…",
-  "en": ""
+  "en": "Wow, that's a lot..."
  },
  {
   "id": "cv16_02.013",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ふ〜ん、霊験あらたか、ねぇ。\nコレ、古代神の石像なんかじゃないじゃん。\nただの石像っぽい、石だね",
-  "en": ""
+  "en": "Hmm, miraculous power, huh?\nThis isn't a statue of any ancient\ngod. It's just a statue-ish rock."
  },
  {
   "id": "cv16_02.014",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "さ〜んきゅ、アーチェ。\nなぁるほどねえ、オレから金を\n巻き上げようとしたってのか",
-  "en": ""
+  "en": "Thaaanks, Arche. I get it\nnow. You were tryin' to\nsqueeze money outta me."
  },
  {
   "id": "cv16_02.015",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "さては、オレの実家が金持ちだって\n誰かに聞いたんだろ？",
-  "en": ""
+  "en": "I bet somebody told you my\nfolks are rich, didn't they?"
  },
  {
   "id": "cv16_02.016",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あは、あはははは…、誤解だわよ？\nじゃ、じゃあ、弁償額は\n５０ガルドにしとくわ",
-  "en": ""
+  "en": "Aha, ahahahaha... It's all a\nmisunderstanding! O-Okay,\nlet's call it fifty Gald, then."
  },
  {
   "id": "cv16_02.017",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "失せろ！",
-  "en": ""
+  "en": "Get lost!"
  },
  {
   "id": "cv16_02.018",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…この期に及んで、まだ５０ガルドを\nせしめようとしてたよ。\nたくましいなあ",
-  "en": ""
+  "en": "...Even now, she was still\ntrying to get fifty Gald\nout of you. She's tough."
  },
  {
   "id": "cv16_02.019",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "ありゃ、意地汚いってんだよ。\nとにかくアーチェ、感謝してんぜ。\nありがとよ",
-  "en": ""
+  "en": "Nah, that's just plain\ngreedy. Anyway, I owe\nya one, Arche. Thanks."
  },
  {
   "id": "cv16_02.020",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "い〜ってばぁ。\nだって、スパーダんちが貴族だって\n言いまくったの、あたしだし",
-  "en": ""
+  "en": "Oh, don't mention it! I mean, I'm\nthe one who blabbed to\neverybody that Spada's a noble."
  },
  {
   "id": "cv16_02.021",

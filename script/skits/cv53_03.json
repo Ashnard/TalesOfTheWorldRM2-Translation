@@ -4,89 +4,89 @@
   "speaker": "リリス",
   "box": "line",
   "jp": "ねえ、エステルさん。\nこれから料理の下ごしらえをするんだけど\n手伝ってもらえませんか？",
-  "en": ""
+  "en": "Say, Estelle? I'm about to\nget things ready for cooking.\nCould you give me a hand?"
  },
  {
   "id": "cv53_03.001",
   "speaker": "エステル",
   "box": "line",
   "jp": "はい、構いませんよ",
-  "en": ""
+  "en": "Yes, I'd be glad to."
  },
  {
   "id": "cv53_03.002",
   "speaker": "エステル",
   "box": "line",
   "jp": "でも、わたし、\n料理をした事がないので、\n上手く出来るかどうか…",
-  "en": ""
+  "en": "But I've never cooked before,\nso I'm not sure how well I'll do..."
  },
  {
   "id": "cv53_03.003",
   "speaker": "クレア",
   "box": "line",
   "jp": "あ、じゃあ洗濯を\n手伝ってもらえるかしら？",
-  "en": ""
+  "en": "Oh, then could you help me\nwith the laundry instead?"
  },
  {
   "id": "cv53_03.004",
   "speaker": "エステル",
   "box": "line",
   "jp": "洗濯も初めてなんですが\nそれで構わなければ",
-  "en": ""
+  "en": "I've never done laundry either,\nbut if you don't mind that..."
  },
  {
   "id": "cv53_03.005",
   "speaker": "リリス",
   "box": "line",
   "jp": "う〜ん…、炊事も洗濯も経験なし？\n筋金入りのお嬢様なんですね",
-  "en": ""
+  "en": "Hmm... No cooking and no\nlaundry? You really are a\nborn-and-bred lady, aren't you?"
  },
  {
   "id": "cv53_03.006",
   "speaker": "エステル",
   "box": "line",
   "jp": "すみません…",
-  "en": ""
+  "en": "I'm sorry..."
  },
  {
   "id": "cv53_03.007",
   "speaker": "クレア",
   "box": "line",
   "jp": "謝らなくていいですよ。\nだって手伝ってくれるんでしょ？",
-  "en": ""
+  "en": "You don't need to apologize. You're\ngoing to help us, aren't you?"
  },
  {
   "id": "cv53_03.008",
   "speaker": "エステル",
   "box": "line",
   "jp": "はい、もちろんです！\nやり方を教えていただけますか？",
-  "en": ""
+  "en": "Yes, of course! Could you\nteach me how it's done?"
  },
  {
   "id": "cv53_03.009",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "じゃ、あたしが教えてあげるね☆",
-  "en": ""
+  "en": "Okay, then I'll teach you!"
  },
  {
   "id": "cv53_03.010",
   "speaker": "エステル",
   "box": "line",
   "jp": "よろしくお願いします",
-  "en": ""
+  "en": "Thank you, I'm in your hands."
  },
  {
   "id": "cv53_03.011",
   "speaker": "リリス",
   "box": "line",
   "jp": "え？　あ、エステルさん！\n待って！　待ってください！",
-  "en": ""
+  "en": "Huh? Oh, Estelle!\nWait! Please, wait!"
  },
  {
   "id": "cv53_03.012",
   "box": "other",
   "jp": "（ああ…、いずれ花開いたかもしれない\n　家事の才能が、摘み取られてしまったわ）",
-  "en": ""
+  "en": "(Oh no... A talent for housework\nthat might have bloomed\nsomeday, nipped in the bud.)"
  }
 ]

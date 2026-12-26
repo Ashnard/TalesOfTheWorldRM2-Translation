@@ -4,138 +4,138 @@
   "speaker": "キール",
   "box": "line",
   "jp": "リッド！\nファラが倒れたそうじゃないか！",
-  "en": ""
+  "en": "Reid! I heard Farah collapsed!"
  },
  {
   "id": "cv21_05.001",
   "speaker": "リッド",
   "box": "line",
   "jp": "知ってるさ…",
-  "en": ""
+  "en": "Yeah, I know..."
  },
  {
   "id": "cv21_05.002",
   "box": "choice",
   "jp": "心配する",
-  "en": ""
+  "en": "Look worried"
  },
  {
   "id": "cv21_05.003",
   "box": "choice",
   "jp": "大丈夫だ、という",
-  "en": ""
+  "en": "Say she'll be fine"
  },
  {
   "id": "cv21_05.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "疲労が溜まっていたみたいですね。\nあまり無理をさせないように\n私達も気をつけましょう",
-  "en": ""
+  "en": "It seems she was worn out.\nWe should all take care not to\nlet her push herself too hard."
  },
  {
   "id": "cv21_05.005",
   "speaker": "キール",
   "box": "line",
   "jp": "ふーん…、そっか…。\nだったら安心かな",
-  "en": ""
+  "en": "Hmm... I see... Then I suppose\nthere's no need to worry."
  },
  {
   "id": "cv21_05.006",
   "speaker": "ミント",
   "box": "line",
   "jp": "少し疲労が溜まってたみたいです。\nたっぷり休んだから\nもう心配ないでしょう",
-  "en": ""
+  "en": "It seems she was a little worn\nout. She's had plenty of rest, so\nthere's no need to worry now."
  },
  {
   "id": "cv21_05.007",
   "speaker": "キール",
   "box": "line",
   "jp": "そ、そうか…。\nだったら大丈夫…かな？",
-  "en": ""
+  "en": "I-I see... Then she's\nall right... I suppose?"
  },
  {
   "id": "cv21_05.008",
   "speaker": "イリア",
   "box": "line",
   "jp": "だ〜いじょぶだって。\nさっき見たけど、もう元気そうだったもん",
-  "en": ""
+  "en": "She's fiiine! I just saw her, and\nshe looked perky enough to me."
  },
  {
   "id": "cv21_05.009",
   "speaker": "キール",
   "box": "line",
   "jp": "どう思う？\nリッド",
-  "en": ""
+  "en": "What do you think, Reid?"
  },
  {
   "id": "cv21_05.010",
   "speaker": "リッド",
   "box": "line",
   "jp": "ん、ああ…。\nまぁ、今んトコ大丈夫じゃねぇかな",
-  "en": ""
+  "en": "Hm? Oh... Well, I guess\nshe's okay for now."
  },
  {
   "id": "cv21_05.011",
   "speaker": "キール",
   "box": "line",
   "jp": "…おまえがそういうなら、\n大丈夫か",
-  "en": ""
+  "en": "...If you say so, then\nshe must be all right."
  },
  {
   "id": "cv21_05.012",
   "speaker": "イリア",
   "box": "line",
   "jp": "何よぉ、あんたら随分ファラを\n甘やかしてんじゃん",
-  "en": ""
+  "en": "What's with you guys?\nYou totally baby Farah!"
  },
  {
   "id": "cv21_05.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "まあ実際あの子、\n結構丈夫そうだけどさ",
-  "en": ""
+  "en": "I mean, she actually\nlooks pretty tough to me."
  },
  {
   "id": "cv21_05.014",
   "speaker": "キール",
   "box": "line",
   "jp": "ファラは農家の手伝いをしてるし、\nなによりレグルス流道場で\nかなり鍛えこまれてる",
-  "en": ""
+  "en": "Farah helps out with farm work,\nand above all, she's been drilled\nhard at the Regulus Dojo."
  },
  {
   "id": "cv21_05.015",
   "speaker": "キール",
   "box": "line",
   "jp": "体はかなり丈夫な方だろう",
-  "en": ""
+  "en": "I'd say she's a good\ndeal tougher than most."
  },
  {
   "id": "cv21_05.016",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ、おまえなんかよりな",
-  "en": ""
+  "en": "Yep. Tougher than you, for sure."
  },
  {
   "id": "cv21_05.017",
   "speaker": "キール",
   "box": "line",
   "jp": "か、関係ないだろ！\nぼくの事は！",
-  "en": ""
+  "en": "Wh-What does that have to do with\nanything!? Leave me out of this!"
  },
  {
   "id": "cv21_05.018",
   "speaker": "ミント",
   "box": "line",
   "jp": "私の目から、ファラさんは何かに\n追い立てられているかのように\n見えるんです",
-  "en": ""
+  "en": "To my eyes, Farah looks as though\nsomething is driving her on."
  },
  {
   "id": "cv21_05.019",
   "speaker": "ミント",
   "box": "line",
   "jp": "それが彼女に無理をさせて\nしまったんじゃないでしょうか？",
-  "en": ""
+  "en": "Perhaps that's what made\nher push herself too far."
  },
  {
   "id": "cv21_05.020",
@@ -147,68 +147,68 @@
   "id": "cv21_05.021",
   "box": "other",
   "jp": "………………",
-  "en": ""
+  "en": ".................."
  },
  {
   "id": "cv21_05.022",
   "box": "other",
   "jp": "…………………",
-  "en": ""
+  "en": "....................."
  },
  {
   "id": "cv21_05.023",
   "speaker": "キール",
   "box": "line",
   "jp": "…なんでおまえまで黙り込む？",
-  "en": ""
+  "en": "...Why have YOU gone quiet, too?"
  },
  {
   "id": "cv21_05.024",
   "speaker": "イリア",
   "box": "line",
   "jp": "いや〜、なんかそんなどっかに\nおちゃらけ入れといた方がいいかな〜\nなんて、ね",
-  "en": ""
+  "en": "Well, y'know, I kinda felt\nlike somebody oughta toss\na joke in there somewhere..."
  },
  {
   "id": "cv21_05.025",
   "speaker": "イリア",
   "box": "line",
   "jp": "あはは、お邪魔みたいね、あたしぃ♪\nんじゃね〜",
-  "en": ""
+  "en": "Ahaha, guess I'm just in\nthe way here♪ Seeya!"
  },
  {
   "id": "cv21_05.026",
   "speaker": "キール",
   "box": "line",
   "jp": "なんなんだ…、一体…",
-  "en": ""
+  "en": "What on earth was that about...?"
  },
  {
   "id": "cv21_05.027",
   "speaker": "ミント",
   "box": "line",
   "jp": "ファラさんがイリアさんのような\n性格だったら、追い詰められる事も\nなかったのかもしれませんね",
-  "en": ""
+  "en": "If Farah had a personality like\nIllia's, perhaps she wouldn't\nhave been driven into a corner."
  },
  {
   "id": "cv21_05.028",
   "speaker": "リッド",
   "box": "line",
   "jp": "ファラが、イリアみたいに…？",
-  "en": ""
+  "en": "Farah... like Illia...?"
  },
  {
   "id": "cv21_05.029",
   "speaker": "キール",
   "box": "line",
   "jp": "無鉄砲さに磨きがかかるだけだな",
-  "en": ""
+  "en": "It would only make her\neven more reckless."
  },
  {
   "id": "cv21_05.030",
   "speaker": "ミント",
   "box": "line",
   "jp": "そ、そうですね…",
-  "en": ""
+  "en": "Y-Yes, I suppose so..."
  }
 ]

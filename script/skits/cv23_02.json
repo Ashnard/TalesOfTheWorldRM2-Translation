@@ -4,145 +4,145 @@
   "speaker": "クレス",
   "box": "line",
   "jp": "セネルは格闘技主体なんだよな",
-  "en": ""
+  "en": "Senel, you mostly fight\nhand to hand, don't you?"
  },
  {
   "id": "cv23_02.001",
   "speaker": "セネル",
   "box": "line",
   "jp": "ああ。\nそれがどうかしたか？",
-  "en": ""
+  "en": "Yeah. What about it?"
  },
  {
   "id": "cv23_02.002",
   "speaker": "ルーク",
   "box": "line",
   "jp": "それにしちゃあ、体格が\n貧相じゃねーの？",
-  "en": ""
+  "en": "You're kinda scrawny\nfor that, aren't you?"
  },
  {
   "id": "cv23_02.003",
   "speaker": "リッド",
   "box": "line",
   "jp": "いや、おまえもセネルとかわんねぇだろ",
-  "en": ""
+  "en": "Dude, you're no bigger\nthan Senel yourself."
  },
  {
   "id": "cv23_02.004",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ウェイトは全然違うだろ。\n剣の威力には体重が必要なんだぜ",
-  "en": ""
+  "en": "My weight's totally different!\nYou need weight to put power\nbehind a sword, y'know."
  },
  {
   "id": "cv23_02.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "違う！\n体格と筋力の不利を補うのは技だ",
-  "en": ""
+  "en": "No! What makes up for a lack of\nsize and strength is technique."
  },
  {
   "id": "cv23_02.006",
   "speaker": "クレス",
   "box": "line",
   "jp": "僕のアルベイン流なら\n大きな相手だったとしても引けは取らない",
-  "en": ""
+  "en": "With my Albane style, I can hold my\nown even against a big opponent."
  },
  {
   "id": "cv23_02.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "だったら俺も同じだな。\n俺の爪術は打撃だけじゃない。\n相手の体重を利用した投げ技もあるんだ",
-  "en": ""
+  "en": "Then I'm the same. My eres isn't\njust strikes. I have throws that\nuse the enemy's own weight."
  },
  {
   "id": "cv23_02.008",
   "speaker": "リッド",
   "box": "line",
   "jp": "どーせオレは技なんてねぇよ。\n体格で戦ってるだけさ",
-  "en": ""
+  "en": "Well, I got no technique, okay? I\njust fight with the body I've got."
  },
  {
   "id": "cv23_02.009",
   "speaker": "クレス",
   "box": "line",
   "jp": "それが出来るリッドが羨ましいよ",
-  "en": ""
+  "en": "I envy you for being\nable to do that, Reid."
  },
  {
   "id": "cv23_02.010",
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんか自慢されてる気がする",
-  "en": ""
+  "en": "Why do I feel like he's bragging?"
  },
  {
   "id": "cv23_02.011",
   "speaker": "セネル",
   "box": "line",
   "jp": "…まあ、\n体格がいいに越した事はないよな",
-  "en": ""
+  "en": "...Well, there's no denying\nthat a good build helps."
  },
  {
   "id": "cv23_02.012",
   "box": "choice",
   "jp": "大丈夫だよ",
-  "en": ""
+  "en": "You'll be fine"
  },
  {
   "id": "cv23_02.013",
   "box": "choice",
   "jp": "仕方ないさ",
-  "en": ""
+  "en": "It can't be helped"
  },
  {
   "id": "cv23_02.014",
   "speaker": "セネル",
   "box": "line",
   "jp": "そう…だな、\nそうあってもらいたい",
-  "en": ""
+  "en": "Yeah... I hope you're right."
  },
  {
   "id": "cv23_02.015",
   "speaker": "セネル",
   "box": "line",
   "jp": "…仕方ない…のか。\nだが、まだ諦めたくないな",
-  "en": ""
+  "en": "...It can't be helped, huh? I'm not\nready to give up just yet, though."
  },
  {
   "id": "cv23_02.016",
   "speaker": "ルーク",
   "box": "line",
   "jp": "俺達１７歳だもんな。\n年齢的に、まだ伸びる…はずだろ？",
-  "en": ""
+  "en": "Hey, we're seventeen. At our\nage, we've still gotta have\nsome growing left... right?"
  },
  {
   "id": "cv23_02.017",
   "speaker": "クレス",
   "box": "line",
   "jp": "どうかな…。\n伸びればいいとは思うけどね",
-  "en": ""
+  "en": "I wonder... It'd be nice if we did."
  },
  {
   "id": "cv23_02.018",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ、もうちょい身長欲しいしな",
-  "en": ""
+  "en": "Yeah, I could go for a\nbit more height myself."
  },
  {
   "id": "cv23_02.019",
   "speaker": "セネル",
   "box": "line",
   "jp": "リッドはもういいだろ。\n欲張るなよな",
-  "en": ""
+  "en": "You're tall enough,\nReid. Don't be greedy."
  },
  {
   "id": "cv23_02.020",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そーだぜ。\nリッドが伸びる分、こっちに回してくれよ",
-  "en": ""
+  "en": "Yeah! Whatever you were gonna\ngrow, Reid, hand it over to us!"
  },
  {
   "id": "cv23_02.021",

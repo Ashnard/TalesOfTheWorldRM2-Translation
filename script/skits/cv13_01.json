@@ -4,165 +4,165 @@
   "speaker": "リオン",
   "box": "line",
   "jp": "…なんだ？\n何か用か？",
-  "en": ""
+  "en": "...What? Do you want something?"
  },
  {
   "id": "cv13_01.001",
   "box": "choice",
   "jp": "自己紹介して",
-  "en": ""
+  "en": "Introduce yourself."
  },
  {
   "id": "cv13_01.002",
   "box": "choice",
   "jp": "…別に",
-  "en": ""
+  "en": "...Not really."
  },
  {
   "id": "cv13_01.003",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕が？\n…なぜ、いちいち",
-  "en": ""
+  "en": "Me? ...Why should I have\nto bother with that?"
  },
  {
   "id": "cv13_01.004",
   "speaker": "リオン",
   "box": "line",
   "jp": "………。\nまあいい",
-  "en": ""
+  "en": "......... Oh, very well."
  },
  {
   "id": "cv13_01.005",
   "speaker": "リオン",
   "box": "line",
   "jp": "だったら、\n話したそうな顔をするな",
-  "en": ""
+  "en": "Then don't stand there\nlooking as if you want to talk."
  },
  {
   "id": "cv13_01.006",
   "speaker": "リオン",
   "box": "line",
   "jp": "どうせ挨拶したいんだろう？\nいいだろう、ちょっとぐらいなら\n付き合ってやる",
-  "en": ""
+  "en": "You came to say hello, didn't\nyou? Fine. I can spare you a\nmoment, but only a moment."
  },
  {
   "id": "cv13_01.007",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕はリオン・マグナス。\n見ての通り、剣士だ。\n剣で他人に遅れを取った事はない",
-  "en": ""
+  "en": "I am Leon Magnus. As you can\nsee, I'm a swordsman. I have\nnever been bested with a blade."
  },
  {
   "id": "cv13_01.008",
   "speaker": "リオン",
   "box": "line",
   "jp": "…どうだ、これでいいだろう？",
-  "en": ""
+  "en": "...There. Satisfied?"
  },
  {
   "id": "cv13_01.009",
   "speaker": "ミント",
   "box": "line",
   "jp": "もう少し、お話しませんか？",
-  "en": ""
+  "en": "Won't you stay and talk\nwith us a little longer?"
  },
  {
   "id": "cv13_01.010",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕は忙しいんだ",
-  "en": ""
+  "en": "I'm busy."
  },
  {
   "id": "cv13_01.011",
   "speaker": "セネル",
   "box": "line",
   "jp": "仲間と交友を深めるのも\n立派な仕事だと思うけどな",
-  "en": ""
+  "en": "I'd say getting to know your\nteammates is part of the job, too."
  },
  {
   "id": "cv13_01.012",
   "speaker": "ミント",
   "box": "line",
   "jp": "そうですよ。\nこれから困難に立ち向かう仲間ですもの\n色々知っておかないと…",
-  "en": ""
+  "en": "It is. We'll be facing hardships\ntogether as friends, so we\nshould learn about each other..."
  },
  {
   "id": "cv13_01.013",
   "speaker": "リオン",
   "box": "line",
   "jp": "仲間、だと？\nフン…、思い上がるな。\n僕は請われてここにいるだけだ",
-  "en": ""
+  "en": "Friends? Hmph... Don't flatter\nyourselves. I'm only here\nbecause I was asked to be."
  },
  {
   "id": "cv13_01.014",
   "speaker": "セネル",
   "box": "line",
   "jp": "なんだと？\nおまえ…",
-  "en": ""
+  "en": "What was that? Why, you..."
  },
  {
   "id": "cv13_01.015",
   "speaker": "ガイ",
   "box": "line",
   "jp": "はいはい、セネル。\nあんまり熱くなるなよ",
-  "en": ""
+  "en": "All right, all right, Senel.\nNo need to get all fired up."
  },
  {
   "id": "cv13_01.016",
   "speaker": "ガイ",
   "box": "line",
   "jp": "リオンも、あまりつんつんするな。\nお互い、背中を預けあう事もあるだろうし",
-  "en": ""
+  "en": "And Leon, try not to be so\nprickly. We may have to watch\neach other's backs someday."
  },
  {
   "id": "cv13_01.017",
   "speaker": "リオン",
   "box": "line",
   "jp": "…そうだな。\n背中から刺されるのは御免だからな",
-  "en": ""
+  "en": "...True. I'd hate to\nbe stabbed in mine."
  },
  {
   "id": "cv13_01.018",
   "speaker": "セネル",
   "box": "line",
   "jp": "…ここにいるやつらは\nそんな事しない。\n信用しろ",
-  "en": ""
+  "en": "...Nobody here would\ndo that. Trust us."
  },
  {
   "id": "cv13_01.019",
   "speaker": "ミント",
   "box": "line",
   "jp": "ええ、信用して下さい。\nそして私達、みんなあなたと\n仲良くしたいと思っていますよ",
-  "en": ""
+  "en": "Yes, please trust us. And\nplease know that every one\nof us wants to be your friend."
  },
  {
   "id": "cv13_01.020",
   "speaker": "リオン",
   "box": "line",
   "jp": "ふん…、おめでたいやつらだな。\nせいぜい僕の足を引っ張るなよ",
-  "en": ""
+  "en": "Hmph... What a bunch of naive fools.\nJust try not to drag me down."
  },
  {
   "id": "cv13_01.021",
   "speaker": "セネル",
   "box": "line",
   "jp": "…なんだあいつ？\n無理して嫌われようとしてるように\n見えるんだが",
-  "en": ""
+  "en": "...What's his problem? It's like he's\ngoing out of his way to be hated."
  },
  {
   "id": "cv13_01.022",
   "speaker": "ガイ",
   "box": "line",
   "jp": "さあな、何か事情があるんだろ？",
-  "en": ""
+  "en": "Who knows? I'm sure\nhe has his reasons."
  },
  {
   "id": "cv13_01.023",
   "speaker": "ミント",
   "box": "line",
   "jp": "仲良くしたいものですが、\n上手くいきますでしょうか…",
-  "en": ""
+  "en": "I do hope we can become friends,\nbut I wonder if it will work out..."
  }
 ]

@@ -4,48 +4,48 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "お帰りなさいませ。\nさあさ、皆さんお疲れでしょう",
-  "en": ""
+  "en": "Welcome back! Come,\ncome, you must all be tired."
  },
  {
   "id": "ev2207.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "今日はクロエさんの好物にしましょうね",
-  "en": ""
+  "en": "Let's have Chloe's favorite\nfor dinner tonight, shall we?"
  },
  {
   "id": "ev2207.002",
   "speaker": "セネル",
   "box": "line",
   "jp": "クロエ。\nさあ、入ろう。\n俺達の場所だ",
-  "en": ""
+  "en": "Chloe. Come on, let's\ngo in. This is our place."
  },
  {
   "id": "ev2207.003",
   "speaker": "クロエ",
   "box": "line",
   "jp": "パニール…",
-  "en": ""
+  "en": "Panille..."
  },
  {
   "id": "ev2207.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "ハイ",
-  "en": ""
+  "en": "Yes, dear?"
  },
  {
   "id": "ev2207.005",
   "speaker": "クロエ",
   "box": "line",
   "jp": "…ただいま",
-  "en": ""
+  "en": "...I'm home."
  },
  {
   "id": "ev2207.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "はい。\nお帰りなさいませ、クロエさん",
-  "en": ""
+  "en": "Yes. Welcome home, Chloe."
  }
 ]

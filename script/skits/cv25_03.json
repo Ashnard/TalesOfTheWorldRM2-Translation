@@ -4,119 +4,119 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "すずちゃんの、あの伝統料理…、\n「スシ」だっけ？\nアレ、美味しかったネ〜",
-  "en": ""
+  "en": "That traditional dish of\nyours, Suzu... \"sushi\", was\nit? That was sooo good!"
  },
  {
   "id": "cv25_03.001",
   "speaker": "すず",
   "box": "line",
   "jp": "気に入っていただけて幸いです",
-  "en": ""
+  "en": "I am glad that it was to your liking."
  },
  {
   "id": "cv25_03.002",
   "speaker": "マオ",
   "box": "line",
   "jp": "ねえ、魚を生で食べるって事は\nすずちゃんの故郷の人達って、\n火の使い方を知らないの？",
-  "en": ""
+  "en": "Hey, if you eat your fish raw, does\nthat mean people where you're\nfrom don't know how to use fire?"
  },
  {
   "id": "cv25_03.003",
   "speaker": "フィリア",
   "box": "line",
   "jp": "そんなはずありませんよ。\nだって、火がないとお米が\n炊けませんもの",
-  "en": ""
+  "en": "That can't be right. After all,\nyou can't cook rice without fire."
  },
  {
   "id": "cv25_03.004",
   "speaker": "マオ",
   "box": "line",
   "jp": "あ、そっか…",
-  "en": ""
+  "en": "Oh, yeah..."
  },
  {
   "id": "cv25_03.005",
   "speaker": "フィリア",
   "box": "line",
   "jp": "肉食を禁じられているんですよね。\n伝統宗教の戒律で",
-  "en": ""
+  "en": "Eating meat is forbidden to\nyou, isn't it? By the precepts\nof your traditional religion."
  },
  {
   "id": "cv25_03.006",
   "speaker": "すず",
   "box": "line",
   "jp": "…それは、違います",
-  "en": ""
+  "en": "...That is not the case."
  },
  {
   "id": "cv25_03.007",
   "speaker": "フィリア",
   "box": "line",
   "jp": "そうなのですか？",
-  "en": ""
+  "en": "Is it not?"
  },
  {
   "id": "cv25_03.008",
   "speaker": "フィリア",
   "box": "line",
   "jp": "私の宗派の宣教師が、すずさんの国へ\n訪れた際の日記が残っていまして、\nそのような記載があったのですが…",
-  "en": ""
+  "en": "We have the diary of a missionary\nof my order who visited your land,\nand it said so there..."
  },
  {
   "id": "cv25_03.009",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…ただ生で食う美味しさを\n知っている美食家の民族である、\nという事だろう",
-  "en": ""
+  "en": "...I'd say they're simply a\npeople of gourmets, who know\nhow good raw food can be."
  },
  {
   "id": "cv25_03.010",
   "speaker": "すず",
   "box": "line",
   "jp": "ユージーンさんの言う通りです。\n鳥や猪なども食べる習慣があります",
-  "en": ""
+  "en": "Eugene is correct. We also\nhave a custom of eating\nbirds and wild boar."
  },
  {
   "id": "cv25_03.011",
   "speaker": "すず",
   "box": "line",
   "jp": "肉食が禁じられていたのは\nとても古い時代の話です",
-  "en": ""
+  "en": "Eating meat was forbidden\nonly in very ancient times."
  },
  {
   "id": "cv25_03.012",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "フィリアの資料は正しいのかもしれんが、\n随分古いものなのだろう。\nそれ以降にも文化流入があったはずだ",
-  "en": ""
+  "en": "Philia's source may be right, but it\nmust be very old. Other cultures\nwill have reached them since."
  },
  {
   "id": "cv25_03.013",
   "speaker": "マオ",
   "box": "line",
   "jp": "ユージーンって、\n何気にいろいろ詳しいよネ",
-  "en": ""
+  "en": "You sure know a lot\nabout stuff, huh, Eugene?"
  },
  {
   "id": "cv25_03.014",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…昔、少しあの地方にいた事があった。\n軍務の最中に船が沈没してな、\nあそこに運良く流れ着いた",
-  "en": ""
+  "en": "...I was in that region for a while,\nlong ago. My ship sank on duty, and\nI had the luck to wash ashore there."
  },
  {
   "id": "cv25_03.015",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "そこで数ヶ月過ごしたってわけだ",
-  "en": ""
+  "en": "And so I ended up spending\nseveral months there."
  },
  {
   "id": "cv25_03.016",
   "speaker": "フィリア",
   "box": "line",
   "jp": "なるほど、どうりでお詳しいはずですね。\n私も文献の知識に頼ってばかりでは\nいけないと痛感いたしました",
-  "en": ""
+  "en": "I see. No wonder you know so\nmuch. It pains me to realize I\nmustn't rely only on books."
  },
  {
   "id": "cv25_03.017",
@@ -129,13 +129,13 @@
   "speaker": "すず",
   "box": "line",
   "jp": "私の地方に伝わる妖怪、\n「猫顔男」との関連性が\n激しく気になります…",
-  "en": ""
+  "en": "We have a legend of a monster, the\n\"Cat-Faced Man\". I am intensely\ncurious about a connection..."
  },
  {
   "id": "cv25_03.019",
   "speaker": "すず",
   "box": "line",
   "jp": "まさかユージーンさんの噂が\n伝播していく過程で妖怪に\n変化していったんでしょうか…？",
-  "en": ""
+  "en": "Could the rumors about\nEugene have turned into a\nmonster as they spread...?"
  }
 ]

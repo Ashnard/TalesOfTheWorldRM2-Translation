@@ -4,7 +4,7 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "大丈夫か、○○。\n…無理はするなよ",
-  "en": ""
+  "en": "Are you all right, ○○?\n...Don't push yourself."
  },
  {
   "id": "cv31_03.001",
@@ -18,7 +18,7 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…そうか。\n平気ならいい",
-  "en": ""
+  "en": "...I see. As long as you're fine."
  },
  {
   "id": "cv31_03.003",
@@ -32,28 +32,28 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "稽古も必要だが、\n急な運動は止めておけ。\n怪我するかもしれないからな",
-  "en": ""
+  "en": "Training matters, but don't rush into\nhard exercise. You could get hurt."
  },
  {
   "id": "cv31_03.005",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あんたら無口者同士で\nテレパシーでも使ってんのかい？",
-  "en": ""
+  "en": "What, do you silent types\ntalk to each other by\ntelepathy or something?"
  },
  {
   "id": "cv31_03.006",
   "speaker": "ロイド",
   "box": "line",
   "jp": "ああ、どうやってんだ？\nぜんぜんわかんないぞ",
-  "en": ""
+  "en": "Yeah, how are you doing\nthat? I don't get it at all!"
  },
  {
   "id": "cv31_03.007",
   "speaker": "クレア",
   "box": "line",
   "jp": "ヴェイグ。\n明日の買出しだけど、\n何か欲しいものある？",
-  "en": ""
+  "en": "Veigue, about tomorrow's shopping.\nIs there anything you'd like?"
  },
  {
   "id": "cv31_03.008",
@@ -66,7 +66,7 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "ああ、この前言ってたアレね。\n今の時期に売ってるかしら",
-  "en": ""
+  "en": "Oh, that thing you mentioned\nthe other day. I wonder if\nthey sell it this time of year."
  },
  {
   "id": "cv31_03.010",
@@ -79,21 +79,21 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "そう？\nわかったわ、そうする。\nじゃあ、また後でね",
-  "en": ""
+  "en": "You think so? All right, I'll\ndo that. See you later, then."
  },
  {
   "id": "cv31_03.012",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ヴェイグと会話するなら、\nテレパシー必須って事かい？",
-  "en": ""
+  "en": "So you're telling me you\nneed telepathy to have\na chat with Veigue?"
  },
  {
   "id": "cv31_03.013",
   "speaker": "ロイド",
   "box": "line",
   "jp": "剣とか拳なら\nまだわかるかもしんねぇけどさ、\nテレパシーまではなぁ",
-  "en": ""
+  "en": "I might get it if it was\nswords or fists, but\ntelepathy's a bit much for me."
  },
  {
   "id": "cv31_03.014",
@@ -106,7 +106,7 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "だから、あたし達は\nわかんないっての！\nそんな熱視線送られても困るよ！",
-  "en": ""
+  "en": "I'm telling you, WE can't\nhear it! Don't go giving\nus that smoldering look!"
  },
  {
   "id": "cv31_03.016",

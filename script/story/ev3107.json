@@ -4,20 +4,20 @@
   "speaker": "コレット",
   "box": "line",
   "jp": "○○だ〜。\n帰ってきてくれたんだね",
-  "en": ""
+  "en": "It's ○○! You came back to us!"
  },
  {
   "id": "ev3107.001",
   "speaker": "ロイド",
   "box": "line",
   "jp": "みんな、ここへ戻ってきたけど、\nやっぱ、おまえがいないと\n何か変な感じだったもんな",
-  "en": ""
+  "en": "Everybody came back here, but it\njust felt kinda weird without you."
  },
  {
   "id": "ev3107.002",
   "speaker": "コレット",
   "box": "line",
   "jp": "また、一緒にここで\nがんばっていこうね",
-  "en": ""
+  "en": "Let's do our best here\ntogether again, okay?"
  }
 ]

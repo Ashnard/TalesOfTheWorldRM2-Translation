@@ -4,7 +4,7 @@
   "speaker": "ロイド",
   "box": "line",
   "jp": "紹介しとくよ、こいつクラトス",
-  "en": ""
+  "en": "Let me introduce you.\nThis guy's Kratos."
  },
  {
   "id": "cv39_01.001",
@@ -17,7 +17,7 @@
   "speaker": "ロイド",
   "box": "line",
   "jp": "剣の腕はすっげぇ立つし、魔法も使う。\nただ無口なやつでさぁ",
-  "en": ""
+  "en": "He's crazy good with a sword,\nand he uses magic, too. He\njust doesn't talk much."
  },
  {
   "id": "cv39_01.003",
@@ -30,97 +30,97 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "へえ、そいつぁ頼もしいな",
-  "en": ""
+  "en": "Oh, now that's reassuring."
  },
  {
   "id": "cv39_01.005",
   "speaker": "ルーク",
   "box": "line",
   "jp": "傭兵なんだって？\nそこまですげぇなら\nウチの国に仕官してもらえればなぁ",
-  "en": ""
+  "en": "I hear you're a mercenary. If\nyou're that good, I wish you'd\ncome and serve my country."
  },
  {
   "id": "cv39_01.006",
   "speaker": "ロイド",
   "box": "line",
   "jp": "こいつはそんなヤツじゃねぇって。\n誰の頼りにもならず、\nひとりで剣の道を進んでんだ",
-  "en": ""
+  "en": "Nah, he's not like that. He\nrelies on no one, and walks\nthe path of the sword alone."
  },
  {
   "id": "cv39_01.007",
   "speaker": "ガイ",
   "box": "line",
   "jp": "志が高くて結構だな。\nその剣、また見せてくれ",
-  "en": ""
+  "en": "That's a noble goal. Show us\nthat sword of yours sometime."
  },
  {
   "id": "cv39_01.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ああ、楽しみにしてる",
-  "en": ""
+  "en": "Yeah, I'm looking forward to it."
  },
  {
   "id": "cv39_01.009",
   "speaker": "クラトス",
   "box": "line",
   "jp": "………ロイド",
-  "en": ""
+  "en": ".........Lloyd."
  },
  {
   "id": "cv39_01.010",
   "speaker": "ロイド",
   "box": "line",
   "jp": "どうしたんだ？",
-  "en": ""
+  "en": "What's up?"
  },
  {
   "id": "cv39_01.011",
   "speaker": "クラトス",
   "box": "line",
   "jp": "自己紹介ぐらい自分で出来る",
-  "en": ""
+  "en": "I am capable of introducing myself."
  },
  {
   "id": "cv39_01.012",
   "speaker": "ロイド",
   "box": "line",
   "jp": "え？　だって喋るのキライじゃ\nなかったっけ？",
-  "en": ""
+  "en": "Huh? But I thought\nyou hated talking."
  },
  {
   "id": "cv39_01.013",
   "speaker": "クラトス",
   "box": "line",
   "jp": "余計な事を口に出さんだけだ。\n…自分で挨拶も出来ぬ、無礼な男だと\n相手に思われたのではないか？",
-  "en": ""
+  "en": "I merely say nothing needless.\n...Do they not now think me too\nrude to greet them myself?"
  },
  {
   "id": "cv39_01.014",
   "speaker": "ロイド",
   "box": "line",
   "jp": "そうか…、そうだよな。\nじゃあ、俺、あいつらに\n謝ってくる",
-  "en": ""
+  "en": "Oh... Yeah, I guess so. Okay,\nI'll go say sorry to them!"
  },
  {
   "id": "cv39_01.015",
   "speaker": "ロイド",
   "box": "line",
   "jp": "んで、挨拶をやり直してくれって\n伝えてきてやるよ",
-  "en": ""
+  "en": "And I'll tell them you want to\ndo your introduction over again!"
  },
  {
   "id": "cv39_01.016",
   "speaker": "クラトス",
   "box": "line",
   "jp": "だから、それは私が自分で…",
-  "en": ""
+  "en": "As I said, I will do that mysel..."
  },
  {
   "id": "cv39_01.017",
   "speaker": "クラトス",
   "box": "line",
   "jp": "ええい、せっかちなヤツだ…",
-  "en": ""
+  "en": "Confound it, he never waits..."
  }
 ]

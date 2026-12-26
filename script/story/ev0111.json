@@ -4,33 +4,33 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "○○、\nあんたもギルドのメンバー？",
-  "en": ""
+  "en": "Hey, ○○, are you\na guild member too?"
  },
  {
   "id": "ev0111.001",
   "box": "choice",
   "jp": "随分感じが違う、と言う",
-  "en": ""
+  "en": "Say how different she seems"
  },
  {
   "id": "ev0111.002",
   "box": "choice",
   "jp": "驚く",
-  "en": ""
+  "en": "Look surprised"
  },
  {
   "id": "ev0111.003",
   "speaker": "アニス",
   "box": "line",
   "jp": "え〜、だって○○の\n前で猫かぶっても、\nしょーがないじゃん！",
-  "en": ""
+  "en": "Well, duh! What's the point of\nplaying sweet and innocent in\nfront of you, ○○?"
  },
  {
   "id": "ev0111.004",
   "speaker": "アニス",
   "box": "line",
   "jp": "ふへ？\n何驚いてんの？",
-  "en": ""
+  "en": "Huh? What're you\nso surprised about?"
  },
  {
   "id": "ev0111.005",
@@ -44,70 +44,70 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "まあ細かい事は\n気にしない気にしないっと！",
-  "en": ""
+  "en": "Anyway, don't sweat\nthe small stuff!"
  },
  {
   "id": "ev0111.007",
   "speaker": "アニス",
   "box": "line",
   "jp": "あ、ところで○○って\nお金持ちだったりするの？",
-  "en": ""
+  "en": "Oh, by the way, ○○,\nare you rich or anything?"
  },
  {
   "id": "ev0111.008",
   "speaker": "アニス",
   "box": "line",
   "jp": "な〜んてねっ！\nだったらこんな所で働いてたり\nするわけないもん",
-  "en": ""
+  "en": "Just kidding! If you were,\nthere's no way you'd be\nworking in a place like this."
  },
  {
   "id": "ev0111.009",
   "speaker": "アニス",
   "box": "line",
   "jp": "あ、でも待てよ？\n○○って\n記憶喪失の漂流者だっけ？",
-  "en": ""
+  "en": "Oh, but wait a sec. ○○, aren't\nyou that castaway with amnesia?"
  },
  {
   "id": "ev0111.010",
   "speaker": "アニス",
   "box": "line",
   "jp": "じゃ、ひょっとして\nどこかの国の貴族様だったりする\n可能性もありって事？",
-  "en": ""
+  "en": "Then maybe there's a chance\nyou're some kind of noble\nfrom some country or other?"
  },
  {
   "id": "ev0111.011",
   "speaker": "アニス",
   "box": "line",
   "jp": "うにゃ〜〜〜♪\nアニスちゃん、俄然○○に\n興味出てきちゃいました￥",
-  "en": ""
+  "en": "Ooh-hoo-hoo♪ Little Anise\nis suddenly verrry\ninterested in you, ○○!"
  },
  {
   "id": "ev0111.012",
   "speaker": "アニス",
   "box": "line",
   "jp": "まあ、仲良くするに越した事ないもんね。\nそんなワケで、よろしくね☆",
-  "en": ""
+  "en": "Well, it can't hurt to be friends,\nright? So yeah, nice to meet you!"
  },
  {
   "id": "ev0111.013",
   "speaker": "アニス",
   "box": "line",
   "jp": "まあ細かい事は\n気にしない気にしないっと！",
-  "en": ""
+  "en": "Anyway, don't sweat\nthe small stuff!"
  },
  {
   "id": "ev0111.014",
   "speaker": "アニス",
   "box": "line",
   "jp": "あ、ところで○○って\n誰かに目つけてたりする？",
-  "en": ""
+  "en": "Oh, by the way, ○○, have\nyou got your eye on anybody?"
  },
  {
   "id": "ev0111.015",
   "speaker": "アニス",
   "box": "line",
   "jp": "っていうか、お金持ってそうな人、\nアニスちゃんに優先させてね￥\nいい？　いいでしょ？",
-  "en": ""
+  "en": "I mean, if anyone looks\nloaded, little Anise gets first\ndibs! Okay? It's okay, right?"
  },
  {
   "id": "ev0111.016",
@@ -121,13 +121,13 @@
   "speaker": "アニス",
   "box": "line",
   "jp": "わっは〜！\n○○って話わかるぅ！",
-  "en": ""
+  "en": "Woo-hoo! You really\nget it, ○○!"
  },
  {
   "id": "ev0111.018",
   "speaker": "アニス",
   "box": "line",
   "jp": "ついでに援護射撃もよろしく￥\nじゃ、約束だからね！",
-  "en": ""
+  "en": "And while you're at it,\ngive me some backup,\ntoo! Okay, it's a promise!"
  }
 ]

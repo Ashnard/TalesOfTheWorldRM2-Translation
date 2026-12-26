@@ -4,21 +4,21 @@
   "speaker": "コレット",
   "box": "line",
   "jp": "あ、ティアさん、ルークさん、\nこんにちは",
-  "en": ""
+  "en": "Oh, Miss Tear! Mister Luke! Hello!"
  },
  {
   "id": "cv37_02.001",
   "speaker": "ティア",
   "box": "line",
   "jp": "お話中？",
-  "en": ""
+  "en": "Are we interrupting?"
  },
  {
   "id": "cv37_02.002",
   "speaker": "リアラ",
   "box": "line",
   "jp": "そうなの",
-  "en": ""
+  "en": "No, just chatting."
  },
  {
   "id": "cv37_02.003",
@@ -31,139 +31,139 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "どーしたんだ？　ティア",
-  "en": ""
+  "en": "What's up, Tear?"
  },
  {
   "id": "cv37_02.005",
   "speaker": "ティア",
   "box": "line",
   "jp": "ねえ、二人とも、年はいくつ？",
-  "en": ""
+  "en": "Say, how old are you two?"
  },
  {
   "id": "cv37_02.006",
   "speaker": "コレット",
   "box": "line",
   "jp": "１６だけど？",
-  "en": ""
+  "en": "I'm 16. Why?"
  },
  {
   "id": "cv37_02.007",
   "speaker": "リアラ",
   "box": "line",
   "jp": "わたしも…",
-  "en": ""
+  "en": "So am I..."
  },
  {
   "id": "cv37_02.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "でええッ！！！\nマジで？\nティアと同い年…？",
-  "en": ""
+  "en": "WHAAAT!!! Seriously?\nThe same age as Tear...?"
  },
  {
   "id": "cv37_02.009",
   "speaker": "リアラ",
   "box": "line",
   "jp": "…ウソでしょ？",
-  "en": ""
+  "en": "...You're joking, right?"
  },
  {
   "id": "cv37_02.010",
   "speaker": "ティア",
   "box": "line",
   "jp": "…本当よ",
-  "en": ""
+  "en": "...It's true."
  },
  {
   "id": "cv37_02.011",
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんでおまえ、そんなに\n育っちまったんだ？",
-  "en": ""
+  "en": "How'd you end up so... grown?"
  },
  {
   "id": "cv37_02.012",
   "speaker": "コレット",
   "box": "line",
   "jp": "すごいねー。\n私、全然大人っぽくなれないから\nティアさんが羨ましいな",
-  "en": ""
+  "en": "Wow! I never look the\nleast bit grown-up, so I'm\njealous of you, Miss Tear."
  },
  {
   "id": "cv37_02.013",
   "speaker": "リアラ",
   "box": "line",
   "jp": "いいなぁ…。\nティアぐらい大きかったら、\nカイルは喜んでくれたかしら",
-  "en": ""
+  "en": "I wish I were you... If I were\nas big as you, Tear, would\nit have made Kyle happy?"
  },
  {
   "id": "cv37_02.014",
   "speaker": "コレット",
   "box": "line",
   "jp": "そんなに大きくなったら、\nカイルの身長を追い越しちゃう。\n今ぐらいがちょうどいいよ",
-  "en": ""
+  "en": "If you got that big, you'd\nbe taller than Kyle! I think\nyou're just right as you are."
  },
  {
   "id": "cv37_02.015",
   "speaker": "リアラ",
   "box": "line",
   "jp": "いえ、そっちじゃなくて…",
-  "en": ""
+  "en": "No, I didn't mean that kind of big..."
  },
  {
   "id": "cv37_02.016",
   "speaker": "ルーク",
   "box": "line",
   "jp": "し、身長の事は言ってやるなよ！\n気にするからなっ",
-  "en": ""
+  "en": "H-Hey, leave his height out of\nit! He's sensitive about that!"
  },
  {
   "id": "cv37_02.017",
   "speaker": "ティア",
   "box": "line",
   "jp": "気にしてるのはルークでしょ",
-  "en": ""
+  "en": "You're the one who's\nsensitive about it, Luke."
  },
  {
   "id": "cv37_02.018",
   "speaker": "ティア",
   "box": "line",
   "jp": "と、とにかく同い年なんだから、\n私に「さん」付けはやめてもらえないかしら",
-  "en": ""
+  "en": "A-Anyway, we're all the same\nage, so could you please stop\ncalling me \"Miss\"?"
  },
  {
   "id": "cv37_02.019",
   "speaker": "コレット",
   "box": "line",
   "jp": "うん、わかった。\nティアさん",
-  "en": ""
+  "en": "Okay, I will, Miss Tear."
  },
  {
   "id": "cv37_02.020",
   "speaker": "コレット",
   "box": "line",
   "jp": "…じゃないや。\nティア",
-  "en": ""
+  "en": "...Oops. I mean, Tear."
  },
  {
   "id": "cv37_02.021",
   "speaker": "リアラ",
   "box": "line",
   "jp": "もういいんじゃない？\n年上で",
-  "en": ""
+  "en": "Why don't we just say she's older?"
  },
  {
   "id": "cv37_02.022",
   "speaker": "コレット",
   "box": "line",
   "jp": "だよね",
-  "en": ""
+  "en": "Yeah, let's!"
  },
  {
   "id": "cv37_02.023",
   "speaker": "ティア",
   "box": "line",
   "jp": "よくないわよ！",
-  "en": ""
+  "en": "Let's not!"
  }
 ]

@@ -4,41 +4,41 @@
   "speaker": "スタン",
   "box": "line",
   "jp": "おかえり、○○",
-  "en": ""
+  "en": "Welcome back, ○○!"
  },
  {
   "id": "ev3121.001",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "おかえりなさい",
-  "en": ""
+  "en": "Welcome back."
  },
  {
   "id": "ev3121.002",
   "speaker": "スタン",
   "box": "line",
   "jp": "また会いに来てくれて、\nうれしいよ",
-  "en": ""
+  "en": "I'm so happy you\ncame to see us again!"
  },
  {
   "id": "ev3121.003",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "やっぱり、ここがいいんでしょ？\nみんな、そう言うもの",
-  "en": ""
+  "en": "This place really is the best,\nisn't it? Everyone says so."
  },
  {
   "id": "ev3121.004",
   "speaker": "スタン",
   "box": "line",
   "jp": "やっぱり、にぎやかな方がいいよな",
-  "en": ""
+  "en": "Yeah, it's way better\nwhen it's lively!"
  },
  {
   "id": "ev3121.005",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "お互い楽しく仲良くやっていきましょ。\nこれからも、ね！",
-  "en": ""
+  "en": "Let's have fun and get along,\nokay? From now on, too!"
  }
 ]

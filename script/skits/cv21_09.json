@@ -4,117 +4,117 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "村のみんな、どうしてるかな？",
-  "en": ""
+  "en": "I wonder how everyone\nin the village is doing."
  },
  {
   "id": "cv21_09.001",
   "speaker": "キール",
   "box": "line",
   "jp": "そろそろ収穫の季節だろ？\n村総出で農具の手入れでもしてんじゃ\nないのかな",
-  "en": ""
+  "en": "It's almost harvest season, isn't\nit? I expect the whole village is\nout tending to their tools."
  },
  {
   "id": "cv21_09.002",
   "speaker": "リッド",
   "box": "line",
   "jp": "だな。\nでも…、今年は凶作かもしんねぇ",
-  "en": ""
+  "en": "Prob'ly. But... we might be in\nfor a bad harvest this year."
  },
  {
   "id": "cv21_09.003",
   "box": "choice",
   "jp": "マナの枯渇のせいか？",
-  "en": ""
+  "en": "Because the mana's drying up?"
  },
  {
   "id": "cv21_09.004",
   "box": "choice",
   "jp": "仕方ない",
-  "en": ""
+  "en": "It can't be helped."
  },
  {
   "id": "cv21_09.005",
   "speaker": "リッド",
   "box": "line",
   "jp": "仕方ねぇよ。\nこればっかりは",
-  "en": ""
+  "en": "Yeah, it can't. Not this kinda thing."
  },
  {
   "id": "cv21_09.006",
   "speaker": "リッド",
   "box": "line",
   "jp": "マナの枯渇のせいだもんな。\nどーしょうもねぇさ",
-  "en": ""
+  "en": "Yeah, 'cause the mana's drying up.\nNot a thing we can do about it."
  },
  {
   "id": "cv21_09.007",
   "speaker": "ファラ",
   "box": "line",
   "jp": "でも、これで落ち込んでちゃ\n駄目だよね！",
-  "en": ""
+  "en": "But we can't let this\nget us down, right?"
  },
  {
   "id": "cv21_09.008",
   "speaker": "ファラ",
   "box": "line",
   "jp": "お野菜は愛情を注がないと\n美味しく育ってくれないんだから",
-  "en": ""
+  "en": "Because vegetables won't\ngrow up tasty unless you\ngive them lots of love!"
  },
  {
   "id": "cv21_09.009",
   "speaker": "キール",
   "box": "line",
   "jp": "いや、ぼくが思うに土の成分が\n大きく関係してるんじゃないかな",
-  "en": ""
+  "en": "No, I believe the composition of the\nsoil has a great deal to do with it."
  },
  {
   "id": "cv21_09.010",
   "speaker": "キール",
   "box": "line",
   "jp": "野菜の持つ独特の甘味を「美味しさ」と\nするならば、つまり育成過程の中で…",
-  "en": ""
+  "en": "If we define \"tasty\" as the\nsweetness peculiar to vegetables,\nthen in the growing process..."
  },
  {
   "id": "cv21_09.011",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ、もういいって。\n大体おまえって、収穫で忙しいってのに\n全然手伝わなかっただろ",
-  "en": ""
+  "en": "Okay, okay, enough. Anyway, you\nnever helped out one bit, even when\nwe were busy with the harvest."
  },
  {
   "id": "cv21_09.012",
   "speaker": "リッド",
   "box": "line",
   "jp": "そんなヤツが味がどうこう言うのは\n変じゃねーのか？",
-  "en": ""
+  "en": "Isn't it kinda weird for a\nguy like that to go on\nabout how stuff tastes?"
  },
  {
   "id": "cv21_09.013",
   "speaker": "キール",
   "box": "line",
   "jp": "あれはっ！",
-  "en": ""
+  "en": "That was...!"
  },
  {
   "id": "cv21_09.014",
   "speaker": "キール",
   "box": "line",
   "jp": "…手伝わなくていいって言われてたんだ",
-  "en": ""
+  "en": "...I was told I didn't have to help."
  },
  {
   "id": "cv21_09.015",
   "speaker": "ファラ",
   "box": "line",
   "jp": "だって、キールは秀才だもん！\n勉強の為に、作業を\n免除されてたんだよ",
-  "en": ""
+  "en": "Well, Keele was our star pupil! They\nlet him off work so he could study."
  },
  {
   "id": "cv21_09.016",
   "speaker": "ファラ",
   "box": "line",
   "jp": "村から大学生が出るなんて、\nすごくおめでたいことだもんね！",
-  "en": ""
+  "en": "It was a big deal for our village\nto have someone go to university!"
  },
  {
   "id": "cv21_09.017",
@@ -127,55 +127,55 @@
   "speaker": "リッド",
   "box": "line",
   "jp": "体力無くて、\nすぐ倒れちまうからじゃねーの？\n介抱するのも手が掛かるし",
-  "en": ""
+  "en": "Wasn't it 'cause he had no\nstamina and kept keeling over?\nNursing him was a pain, too."
  },
  {
   "id": "cv21_09.019",
   "speaker": "キール",
   "box": "line",
   "jp": "な、なんで知ってるんだよ！",
-  "en": ""
+  "en": "H-How do you know about that!?"
  },
  {
   "id": "cv21_09.020",
   "speaker": "ファラ",
   "box": "line",
   "jp": "まあいいじゃない",
-  "en": ""
+  "en": "Oh, what does it matter?"
  },
  {
   "id": "cv21_09.021",
   "speaker": "ファラ",
   "box": "line",
   "jp": "一段落したら、一度村に\n帰ってみようよ",
-  "en": ""
+  "en": "Once things settle down, let's go\nback to the village for a visit."
  },
  {
   "id": "cv21_09.022",
   "speaker": "リッド",
   "box": "line",
   "jp": "そうだな…。\n久しぶりに、見晴し台に行くか…",
-  "en": ""
+  "en": "Good idea... I haven't been\nup to the lookout in ages..."
  },
  {
   "id": "cv21_09.023",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そだね、もう夜更かししても\n怒られない年齢だし、\n今度はちゃんと星を眺めようっと",
-  "en": ""
+  "en": "Yeah! We're old enough now to stay\nup late without getting scolded.\nThis time I'll really watch the stars!"
  },
  {
   "id": "cv21_09.024",
   "speaker": "リッド",
   "box": "line",
   "jp": "キールも、もう暗くて怖い怖いって\n泣かないだろうしな",
-  "en": ""
+  "en": "And I guess Keele won't\nbe bawlin' about how dark\nand scary it is anymore."
  },
  {
   "id": "cv21_09.025",
   "speaker": "キール",
   "box": "line",
   "jp": "だから、なんでそんな事ばっかり\n覚えているんだよ！",
-  "en": ""
+  "en": "Why do you only ever\nremember things like that!?"
  }
 ]

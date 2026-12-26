@@ -10,124 +10,124 @@
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あ、ファラ〜！\nもう起きて大丈夫なの？",
-  "en": ""
+  "en": "Oh, hey, Farah! Are you okay\nto be up and about already?"
  },
  {
   "id": "cv18_05.002",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "立って歩けるぐらいなら、\nもう平気…だよね？",
-  "en": ""
+  "en": "If you can stand and walk,\nyou must be fine now... right?"
  },
  {
   "id": "cv18_05.003",
   "box": "choice",
   "jp": "気遣う",
-  "en": ""
+  "en": "Show concern"
  },
  {
   "id": "cv18_05.004",
   "box": "choice",
   "jp": "普通に接する",
-  "en": ""
+  "en": "Act normally"
  },
  {
   "id": "cv18_05.005",
   "speaker": "ファラ",
   "box": "line",
   "jp": "もう大丈夫だから、\n気遣いなんていらないって…",
-  "en": ""
+  "en": "I'm all right now, so you don't\nhave to worry about me..."
  },
  {
   "id": "cv18_05.006",
   "speaker": "ファラ",
   "box": "line",
   "jp": "○○にも心配かけたね…",
-  "en": ""
+  "en": "Sorry for making you\nworry too, ○○..."
  },
  {
   "id": "cv18_05.007",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あっれー…？\nなんかいつもと感じ違わなくない？",
-  "en": ""
+  "en": "Huuuh...? Doesn't she seem\nkinda different from usual?"
  },
  {
   "id": "cv18_05.008",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "まだ体調が万全じゃなかったりして？",
-  "en": ""
+  "en": "Maybe she's still not\nfeeling a hundred percent?"
  },
  {
   "id": "cv18_05.009",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そっ、そんな事ないよ！\nちょっと休み過ぎて、\n身体がなまっちゃったかなあ",
-  "en": ""
+  "en": "Th-That's not true! Maybe\nI rested a little too long\nand got out of shape!"
  },
  {
   "id": "cv18_05.010",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ふうん…、だったらいいけどさァ",
-  "en": ""
+  "en": "Hmm... Well, if you say so..."
  },
  {
   "id": "cv18_05.011",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "なんなら、\n姉さんに診てもらう？",
-  "en": ""
+  "en": "Do you want my sister\nto take a look at you?"
  },
  {
   "id": "cv18_05.012",
   "speaker": "ファラ",
   "box": "line",
   "jp": "ううん、平気だってば！\nじゃ、ちょっと身体をほぐしてくるね！",
-  "en": ""
+  "en": "No, I'm fine, really! Well, I'm\noff to go loosen up a little!"
  },
  {
   "id": "cv18_05.013",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "…ホントに大丈夫かなぁ？",
-  "en": ""
+  "en": "...Is she REALLY all right?"
  },
  {
   "id": "cv18_05.014",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "無理してんのかなー？",
-  "en": ""
+  "en": "You think she's pushing herself?"
  },
  {
   "id": "cv18_05.015",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "でも、弱音を吐いたりする人じゃ\nないよねぇ…",
-  "en": ""
+  "en": "But she's not the type to let\non when she's struggling..."
  },
  {
   "id": "cv18_05.016",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "無理矢理聞き出しちゃおうか☆",
-  "en": ""
+  "en": "Maybe we should MAKE her tell us!"
  },
  {
   "id": "cv18_05.017",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "もう！　止めなよ！",
-  "en": ""
+  "en": "Hey! Cut it out!"
  },
  {
   "id": "cv18_05.018",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "じょーだんよ♪",
-  "en": ""
+  "en": "Only kidding♪"
  },
  {
   "id": "cv18_05.019",

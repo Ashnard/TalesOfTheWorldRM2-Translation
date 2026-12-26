@@ -4,118 +4,118 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ふ〜ん、ここが機関室かぁ。\n想像してたより、けれんみのない構造ね",
-  "en": ""
+  "en": "Sooo, this is the Engine\nRoom, huh? It's more\nno-nonsense than I pictured."
  },
  {
   "id": "cv04_02.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "何か用ですか？　ハロルドさん",
-  "en": ""
+  "en": "Do you need something, Harold?"
  },
  {
   "id": "cv04_02.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ここに来た理由なら、\n２５６種類ぐらい挙げられるけど、\n一番の理由は暇つぶしね",
-  "en": ""
+  "en": "I could give you about 256\nreasons why I'm here, but the\nbiggest one is that I'm bored."
  },
  {
   "id": "cv04_02.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あんたも同好の志…というか\n科学者だもんな。\n興味あって当然か",
-  "en": ""
+  "en": "You too, huh? A fellow enthu-...\nWell, you're a scientist. Of\ncourse you'd be interested."
  },
  {
   "id": "cv04_02.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "そういう事なら\nどうぞ見学していって下さい",
-  "en": ""
+  "en": "In that case, please,\nhave a good look around."
  },
  {
   "id": "cv04_02.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "どうです？\nこの…",
-  "en": ""
+  "en": "What do you think? This is..."
  },
  {
   "id": "cv04_02.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あら、マクストン機関ね。\n今となっちゃあ古臭いけど、\n大出力を出すのに適した構造よ",
-  "en": ""
+  "en": "Oh, a Maxton engine. It's an\nantique these days, but the\ndesign is great for high output."
  },
  {
   "id": "cv04_02.007",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "臨界トルクをざっと暗算するなら、\n…そうねぇ理論値を越えて\n３万エスト近く出るんじゃないの？",
-  "en": ""
+  "en": "Critical torque, quick math in my\nhead... it'd beat the theoretical\nlimit, close to 30,000 est, right?"
  },
  {
   "id": "cv04_02.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "え、ええ…、\nおっしゃる通りです…けど",
-  "en": ""
+  "en": "Y-Yes... That's... exactly right..."
  },
  {
   "id": "cv04_02.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あらら？　どうしたの？\n機嫌悪そうだけど",
-  "en": ""
+  "en": "Huh? What's the matter?\nYou look grumpy."
  },
  {
   "id": "cv04_02.010",
   "speaker": "ガイ",
   "box": "line",
   "jp": "説明したかったのに、\n先に言われてしまったからじゃないのか",
-  "en": ""
+  "en": "Maybe because someone said\nit all first when our captain\nwanted to explain it?"
  },
  {
   "id": "cv04_02.011",
   "speaker": "ガイ",
   "box": "line",
   "jp": "こりゃあ、船長の生き甲斐を\n奪ったようなもんかな",
-  "en": ""
+  "en": "You basically stole the\ncaptain's reason for living."
  },
  {
   "id": "cv04_02.012",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そりゃ悪かったわねぇ。\nハイ、じゃあ、聞いてあげるから、\n何か言ってみて",
-  "en": ""
+  "en": "Well, sorry about that.\nOkay, I'll listen now, so go\nahead and say something."
  },
  {
   "id": "cv04_02.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "もう全部言われました！",
-  "en": ""
+  "en": "You already said it all!"
  },
  {
   "id": "cv04_02.014",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あ〜あ…",
-  "en": ""
+  "en": "Oh, boy..."
  },
  {
   "id": "cv04_02.015",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "まあ、これも科学による\n犠牲者ってヤツね",
-  "en": ""
+  "en": "Oh well. Chalk up one\nmore victim of science."
  },
  {
   "id": "cv04_02.016",
   "speaker": "ガイ",
   "box": "line",
   "jp": "やれやれ…、なんて言い草だ",
-  "en": ""
+  "en": "Good grief... What a way to put it."
  }
 ]

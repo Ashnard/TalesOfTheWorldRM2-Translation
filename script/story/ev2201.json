@@ -4,69 +4,69 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたが、この依頼を受けて\nくれるんですね。\nでは、依頼について説明を行います",
-  "en": ""
+  "en": "So you'll be taking this request.\nThen allow me to explain it."
  },
  {
   "id": "ev2201.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "船から姿を消した三人の行方を追っていますが、\nセネルさんがクロエさんについて心当たりが\nあるそうです",
-  "en": ""
+  "en": "We're tracking the three who\nvanished from the ship, and\nSenel has a lead on Chloe."
  },
  {
   "id": "ev2201.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "何でも、サンゴの森を重点的に\n探す必要があるとの事で。\n多くは、語ってくれませんでしたけど…",
-  "en": ""
+  "en": "He says we should focus our\nsearch on the Coral Woods. He\nwouldn't say much more than that..."
  },
  {
   "id": "ev2201.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "何にせよ、わずかにでも手掛かりが\nあるのなら行くべきでしょうね",
-  "en": ""
+  "en": "In any case, if there's even the\nslightest clue, we ought to go."
  },
  {
   "id": "ev2201.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "今回は、\nセネルさんとカノンノさんに\n同行してもらいます",
-  "en": ""
+  "en": "This time, Senel and Kanonno\nwill be going with you."
  },
  {
   "id": "ev2201.005",
   "speaker": "ニアタ",
   "box": "line",
   "jp": "我々もいいかね？\n何も出来はしないが、\n少しでも外の世界を見ておきたいのでね",
-  "en": ""
+  "en": "May we come as well? We can do\nnothing to help, but we wish to see\na little more of the outside world."
  },
  {
   "id": "ev2201.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "学者の皆さんにレクチャーは？",
-  "en": ""
+  "en": "What about your lectures\nfor the scholars?"
  },
  {
   "id": "ev2201.007",
   "speaker": "ニアタ",
   "box": "line",
   "jp": "皆、優秀だからね。\nもう作成に取り掛かっているよ",
-  "en": ""
+  "en": "They are all most capable. They\nhave already begun the building."
  },
  {
   "id": "ev2201.008",
   "speaker": "ニアタ",
   "box": "line",
   "jp": "では、行こうか。\n○○",
-  "en": ""
+  "en": "Shall we go, then, ○○?"
  },
  {
   "id": "ev2201.009",
   "speaker": "リフィル",
   "box": "line",
   "jp": "アンテナの作成は任せて。\nさあ、あなた達はサンゴの森へ急ぎなさい",
-  "en": ""
+  "en": "Leave the antenna to us. Now, all\nof you, hurry to the Coral Woods."
  }
 ]

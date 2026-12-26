@@ -4,48 +4,48 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "いたたた…",
-  "en": ""
+  "en": "Ow, ow, ow..."
  },
  {
   "id": "cv27_03.001",
   "speaker": "ミント",
   "box": "line",
   "jp": "クレアさん、どうしたのですか？",
-  "en": ""
+  "en": "Claire, what happened?"
  },
  {
   "id": "cv27_03.002",
   "speaker": "クレア",
   "box": "line",
   "jp": "洗い物をしてたんです。\n包丁を洗っている時によそ見してしまって、\nそうしたら…",
-  "en": ""
+  "en": "I was washing the dishes. I\nlooked away while I was cleaning\na kitchen knife, and then..."
  },
  {
   "id": "cv27_03.003",
   "speaker": "ミント",
   "box": "line",
   "jp": "かなり深く切れていますね。\n筋も損傷しているかもしれません。\nでは、こうしましょう…",
-  "en": ""
+  "en": "It's a rather deep cut. The\ntendon may be damaged, too.\nNow then, let's do this..."
  },
  {
   "id": "cv27_03.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "クレアさん、楽にして下さい",
-  "en": ""
+  "en": "Claire, please relax."
  },
  {
   "id": "cv27_03.005",
   "box": "other",
   "jp": "？？",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "cv27_03.006",
   "speaker": "ミント",
   "box": "line",
   "jp": "ファーストエイド！",
-  "en": ""
+  "en": "First Aid!"
  },
  {
   "id": "cv27_03.007",
@@ -58,111 +58,111 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "すごい、傷が塞がりましたね。\nよかった、ヴェイグを心配させずに済んだわ",
-  "en": ""
+  "en": "Amazing, the cut has closed\nup! Thank goodness, now\nVeigue won't have to worry."
  },
  {
   "id": "cv27_03.009",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "どうかしたか、クレア",
-  "en": ""
+  "en": "Is something wrong, Claire?"
  },
  {
   "id": "cv27_03.010",
   "speaker": "クレア",
   "box": "line",
   "jp": "い、いえ、大丈夫よ。\n怪我なんてしてないから…",
-  "en": ""
+  "en": "N-No, I'm fine. I'm not\nhurt or anything..."
  },
  {
   "id": "cv27_03.011",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "そうか？\nならいいんだが…",
-  "en": ""
+  "en": "Really? Then it's all right..."
  },
  {
   "id": "cv27_03.012",
   "speaker": "クレア",
   "box": "line",
   "jp": "でも不思議ね。\nこんな簡単に傷が治るなんて",
-  "en": ""
+  "en": "It's a wonder, though, that\na wound can heal so easily."
  },
  {
   "id": "cv27_03.013",
   "speaker": "ミント",
   "box": "line",
   "jp": "人の身体もマナで構成されています。\nマナを注入して、治癒を促進させるんですよ",
-  "en": ""
+  "en": "The human body is made of mana,\ntoo. We infuse it with more mana\nto speed up the healing."
  },
  {
   "id": "cv27_03.014",
   "speaker": "クレア",
   "box": "line",
   "jp": "でもそうすると…、\n世界樹のマナが奪われてしまうのでしょう？",
-  "en": ""
+  "en": "But then... doesn't that take\nmana away from the World Tree?"
  },
  {
   "id": "cv27_03.015",
   "speaker": "ミント",
   "box": "line",
   "jp": "その通りです。\nですから安易に法術に頼ってはいけません。\n今回は緊急でしたからね",
-  "en": ""
+  "en": "It does. So we mustn't rely on\nhealing arts too readily. This\ntime it was an emergency."
  },
  {
   "id": "cv27_03.016",
   "speaker": "クレア",
   "box": "line",
   "jp": "そうね、まず怪我しないように\n注意しないといけないわね",
-  "en": ""
+  "en": "You're right. First of all, we need\nto be careful not to get hurt."
  },
  {
   "id": "cv27_03.017",
   "speaker": "カイル",
   "box": "line",
   "jp": "…いたたた。\nマストを滑り降りたら、\n手の平擦りむいちゃった",
-  "en": ""
+  "en": "...Ow, ow, ow. I slid down the\nmast and scraped my palms."
  },
  {
   "id": "cv27_03.018",
   "speaker": "ミント",
   "box": "line",
   "jp": "どれどれ…",
-  "en": ""
+  "en": "Let me see..."
  },
  {
   "id": "cv27_03.019",
   "speaker": "ミント",
   "box": "line",
   "jp": "この程度なら法術は\nいらないわね",
-  "en": ""
+  "en": "This won't need any healing arts."
  },
  {
   "id": "cv27_03.020",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん…、じゃあ、コレを…。\nアップルグミ、いっただきまーす。\nモグモグ…",
-  "en": ""
+  "en": "Okay... then I'll use this.\nOne Apple Gel, down the\nhatch! Munch, munch..."
  },
  {
   "id": "cv27_03.021",
   "speaker": "カイル",
   "box": "line",
   "jp": "へへへ、治った〜…",
-  "en": ""
+  "en": "Hehehe, all better!"
  },
  {
   "id": "cv27_03.022",
   "speaker": "クレア",
   "box": "line",
   "jp": "えーっと、アップルグミは、\nマナと関係するの？",
-  "en": ""
+  "en": "Umm, does an Apple Gel have\nanything to do with mana?"
  },
  {
   "id": "cv27_03.023",
   "speaker": "ミント",
   "box": "line",
   "jp": "さあ、どうなんでしょう……",
-  "en": ""
+  "en": "I really couldn't say......"
  }
 ]

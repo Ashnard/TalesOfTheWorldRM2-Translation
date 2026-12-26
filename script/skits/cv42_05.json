@@ -4,21 +4,21 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ねえ、クラトス。\nあなたの本当の目的は？",
-  "en": ""
+  "en": "Tell me, Kratos. What\nare you really after?"
  },
  {
   "id": "cv42_05.001",
   "speaker": "クラトス",
   "box": "line",
   "jp": "私は傭兵だ。\nただ雇われて同行してるに過ぎん…",
-  "en": ""
+  "en": "I am a mercenary. I was hired to\naccompany you, nothing more..."
  },
  {
   "id": "cv42_05.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "村から脱出して、\nどこかに落ち着くまで、と\nいう契約だったはずだけど？",
-  "en": ""
+  "en": "I believe our contract was\nonly until we'd fled the village\nand settled somewhere."
  },
  {
   "id": "cv42_05.003",
@@ -31,13 +31,13 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "料金外だな。\nだが、まあサービスとしておこう",
-  "en": ""
+  "en": "This falls outside my fee.\nBut very well. Consider it\na complimentary service."
  },
  {
   "id": "cv42_05.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "あら、親切な事ね。\nまあいいわ",
-  "en": ""
+  "en": "My, how kind of you.\nWell, never mind."
  }
 ]

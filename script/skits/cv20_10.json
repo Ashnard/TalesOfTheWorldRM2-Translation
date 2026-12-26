@@ -4,222 +4,222 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "いやあ、とうとうこの船は\nこんな高く飛べるようになりました",
-  "en": ""
+  "en": "My, my. At long last, this\nship can fly as high as this!"
  },
  {
   "id": "cv20_10.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "ご先祖様の航海日誌に、そんな記述が\nあったのですが、まさか本当に\n飛べるだなんて思いもしませんでした",
-  "en": ""
+  "en": "My ancestor's logbook did\nmention it, but I never dreamed\nthat it could really fly."
  },
  {
   "id": "cv20_10.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "とにかく、これでもう\n怖いもの無しですね",
-  "en": ""
+  "en": "In any case, there is now\nnothing left for me to fear!"
  },
  {
   "id": "cv20_10.003",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "おい、船長。\n糧秣が不足気味だぞ",
-  "en": ""
+  "en": "Hey, Captain. We're\nrunning low on provisions."
  },
  {
   "id": "cv20_10.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "わわっ！",
-  "en": ""
+  "en": "Waaah!"
  },
  {
   "id": "cv20_10.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "っと…、驚かさないで下さい！",
-  "en": ""
+  "en": "Ahem... Please don't\nstartle me like that!"
  },
  {
   "id": "cv20_10.006",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…いい加減に、\n俺に慣れてもらえないものか？",
-  "en": ""
+  "en": "...Isn't it about time\nyou got used to me?"
  },
  {
   "id": "cv20_10.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "だ、大丈夫です！\nさすがにっ、もうっ、へっちゃらです！",
-  "en": ""
+  "en": "I-I'm fine! By now I'm, I'm\ncompletely, totally fine!"
  },
  {
   "id": "cv20_10.008",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "そうは見えんがな…",
-  "en": ""
+  "en": "You don't look it..."
  },
  {
   "id": "cv20_10.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "平気ですったら！",
-  "en": ""
+  "en": "I said I'm perfectly all right!"
  },
  {
   "id": "cv20_10.010",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "では先ほどの「怖いもの無し」\nという言葉に嘘はない、という事だな？",
-  "en": ""
+  "en": "Then you meant it when you said\nthere was \"nothing left to fear\"?"
  },
  {
   "id": "cv20_10.011",
   "speaker": "チャット",
   "box": "line",
   "jp": "当然で…って、うわわわわ！\n寄ってこないで下さい！",
-  "en": ""
+  "en": "But of cour... W-W-Waaah!\nPlease don't come any closer!"
  },
  {
   "id": "cv20_10.012",
   "speaker": "カイウス",
   "box": "line",
   "jp": "何してんの？",
-  "en": ""
+  "en": "What're you guys doing?"
  },
  {
   "id": "cv20_10.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "うわぁぁあ！",
-  "en": ""
+  "en": "Waaaaaah!"
  },
  {
   "id": "cv20_10.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "カイウスさん、なぜ獣人化してるんですか！",
-  "en": ""
+  "en": "Caius, why are you\nin your beast form!?"
  },
  {
   "id": "cv20_10.015",
   "speaker": "カイウス",
   "box": "line",
   "jp": "たまには毛づくろいしなきゃ\nなんないだろ！",
-  "en": ""
+  "en": "I've gotta groom my fur\nonce in a while, don't I!?"
  },
  {
   "id": "cv20_10.016",
   "speaker": "カイウス",
   "box": "line",
   "jp": "んで、船長。\n何かあったのか？\n顔色悪いぜ？",
-  "en": ""
+  "en": "So, Captain, did something\nhappen? You look kinda pale."
  },
  {
   "id": "cv20_10.017",
   "speaker": "チャット",
   "box": "line",
   "jp": "よ、寄らないで下さい〜〜〜…",
-  "en": ""
+  "en": "P-Please stay awaaay..."
  },
  {
   "id": "cv20_10.018",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "ほう、やはり平気ではないようだな",
-  "en": ""
+  "en": "Hmm. So you're not\nall right after all."
  },
  {
   "id": "cv20_10.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "そ、そんな事は…っ！",
-  "en": ""
+  "en": "Th-That's not true...!"
  },
  {
   "id": "cv20_10.020",
   "speaker": "カイウス",
   "box": "line",
   "jp": "だからどうしたんだって？",
-  "en": ""
+  "en": "C'mon, what's going on?"
  },
  {
   "id": "cv20_10.021",
   "box": "other",
   "jp": "う…ぐ………！！",
-  "en": ""
+  "en": "Urk... Ngh......!!"
  },
  {
   "id": "cv20_10.022",
   "speaker": "パニール",
   "box": "line",
   "jp": "あの〜、船長さん？\n今日の晩御飯ですけど…",
-  "en": ""
+  "en": "Um, Captain dear?\nAbout tonight's dinner..."
  },
  {
   "id": "cv20_10.023",
   "speaker": "チャット",
   "box": "line",
   "jp": "ひぃぃぃぃぃ〜〜〜っ！\nダメだ！　やっぱり\n毛むくじゃらは無理だよおおっ！",
-  "en": ""
+  "en": "Eeeeeeek! It's no good! I just\ncan't handle furry things after all!"
  },
  {
   "id": "cv20_10.024",
   "speaker": "チャット",
   "box": "line",
   "jp": "わ〜〜〜〜ん！",
-  "en": ""
+  "en": "Waaaaaaah!"
  },
  {
   "id": "cv20_10.025",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…ちょっと無理させ過ぎたか",
-  "en": ""
+  "en": "...Perhaps I pushed the\ncaptain a little too hard."
  },
  {
   "id": "cv20_10.026",
   "speaker": "カイウス",
   "box": "line",
   "jp": "でも仕方ないだろ？\nたまには毛づくろいしないと…",
-  "en": ""
+  "en": "But what else can I do? I've gotta\ngroom myself once in a while..."
  },
  {
   "id": "cv20_10.027",
   "speaker": "パニール",
   "box": "line",
   "jp": "まあ！　なんて事でしょう！\n駄目ですよ、カイウスさん！",
-  "en": ""
+  "en": "Goodness! What a thing to say!\nThat simply won't do, Caius!"
  },
  {
   "id": "cv20_10.028",
   "speaker": "カイウス",
   "box": "line",
   "jp": "えっ？　何が？",
-  "en": ""
+  "en": "Huh? What won't?"
  },
  {
   "id": "cv20_10.029",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "毛づくろいは「たまに」じゃなく\n毎日やれ！",
-  "en": ""
+  "en": "You don't groom \"once in a while\".\nYou do it every single day!"
  },
  {
   "id": "cv20_10.030",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうですよ！\n皮膚炎になってしまいますよ？",
-  "en": ""
+  "en": "That's right! You'll end up\nwith a nasty rash, you know!"
  },
  {
   "id": "cv20_10.031",
   "speaker": "カイウス",
   "box": "line",
   "jp": "き、気をつけるよ…",
-  "en": ""
+  "en": "I-I'll be careful..."
  }
 ]

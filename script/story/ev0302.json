@@ -4,7 +4,7 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "クラトス・アウリオンだ。\nリフィルの傭兵として雇われている。\nしばらくここで世話になる",
-  "en": ""
+  "en": "I am Kratos Aurion, a\nmercenary in Raine's employ. I\nwill be staying here for a time."
  },
  {
   "id": "ev0302.001",
@@ -24,32 +24,32 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "どうした？\n何か言いたいようだな",
-  "en": ""
+  "en": "What is it? You seem to\nhave something to say."
  },
  {
   "id": "ev0302.004",
   "box": "choice",
   "jp": "自己紹介、それだけ？",
-  "en": ""
+  "en": "That's your whole introduction?"
  },
  {
   "id": "ev0302.005",
   "box": "choice",
   "jp": "別に…",
-  "en": ""
+  "en": "Not really..."
  },
  {
   "id": "ev0302.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "他に話せるような事は\n何も無いんでな…",
-  "en": ""
+  "en": "There is nothing\nelse for me to tell..."
  },
  {
   "id": "ev0302.007",
   "speaker": "クラトス",
   "box": "line",
   "jp": "そうか。\nならばいい…",
-  "en": ""
+  "en": "I see. Very well, then..."
  }
 ]

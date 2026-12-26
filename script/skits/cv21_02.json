@@ -4,180 +4,180 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "ちょっと耳に入ったんだけどよぉ、\nあのファラって子が\nこのギルドを立ち上げたんだって？",
-  "en": ""
+  "en": "So, I heard something.\nThat Farah girl's the one\nwho started this guild?"
  },
  {
   "id": "cv21_02.001",
   "speaker": "リッド",
   "box": "line",
   "jp": "ん、ああ。\nまぁ、そういうこったな",
-  "en": ""
+  "en": "Hm? Yeah. That's pretty\nmuch how it went."
  },
  {
   "id": "cv21_02.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "まだ十代だろ？　あの子。\n自分で事業を興そうだなんて、\nよっぽどしっかりした子なんだな",
-  "en": ""
+  "en": "She's still in her teens, right?\nStarting her own business...\nShe must be really responsible."
  },
  {
   "id": "cv21_02.003",
   "speaker": "キール",
   "box": "line",
   "jp": "しっかりなんてしてるもんか。\nファラは先の事を\n何も考えていないだけさ",
-  "en": ""
+  "en": "Responsible? Hardly. Farah\nsimply doesn't give any\nthought to what comes next."
  },
  {
   "id": "cv21_02.004",
   "speaker": "リッド",
   "box": "line",
   "jp": "…考えてないってわけじゃねぇよ",
-  "en": ""
+  "en": "...It's not like she doesn't think."
  },
  {
   "id": "cv21_02.005",
   "speaker": "リッド",
   "box": "line",
   "jp": "あいつは、人の為になるには\nどうすればいいのか、ちゃんと考えた\n結果が、この「ギルド立ち上げ」なんだぜ",
-  "en": ""
+  "en": "She thought hard about how she\ncould help people, and starting a\nguild is what she came up with."
  },
  {
   "id": "cv21_02.006",
   "speaker": "ルーク",
   "box": "line",
   "jp": "まあ、確かに、個人で人助けするより、\nずっと効率はいいんだろうけどな",
-  "en": ""
+  "en": "Well, yeah, I guess it\nbeats going around helping\npeople all by yourself."
  },
  {
   "id": "cv21_02.007",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ああ、立派だと思う。\nその志は評価してもいいんじゃないか",
-  "en": ""
+  "en": "Yeah, I think it's admirable.\nYou've got to give her\ncredit for her ideals."
  },
  {
   "id": "cv21_02.008",
   "speaker": "キール",
   "box": "line",
   "jp": "そ、それぐらいちゃんと\nわかってるさ！",
-  "en": ""
+  "en": "I-I'm perfectly aware of that!"
  },
  {
   "id": "cv21_02.009",
   "speaker": "キール",
   "box": "line",
   "jp": "ただ、事業を興すなら役所に届けて\n登記簿に登録したり、収益を申告して\n税金を払ったりしないといけない",
-  "en": ""
+  "en": "But starting a business means\nregistering it, reporting your\nincome, paying taxes..."
  },
  {
   "id": "cv21_02.010",
   "speaker": "リッド",
   "box": "line",
   "jp": "…まあ、確かにそういう面倒くさい事を\n考えてなかったんだろうけどよ",
-  "en": ""
+  "en": "...Yeah, okay, she prob'ly didn't\nthink about all that annoying stuff."
  },
  {
   "id": "cv21_02.011",
   "speaker": "リッド",
   "box": "line",
   "jp": "元々が非合法な海賊船だったって事が\n好都合だったのかもな",
-  "en": ""
+  "en": "Maybe it was lucky this was an\nillegal pirate ship to begin with."
  },
  {
   "id": "cv21_02.012",
   "speaker": "キール",
   "box": "line",
   "jp": "どこが好都合だ！\nぼく達は犯罪者の一歩手前だったんだぞ。\nルーク達のお陰で事無きを得たけど…",
-  "en": ""
+  "en": "What's lucky about that!? We\nwere one step short of criminals!\nIf not for Luke and the others..."
  },
  {
   "id": "cv21_02.013",
   "speaker": "ファラ",
   "box": "line",
   "jp": "ねえ、リッド！\nあ、キールでもいいや",
-  "en": ""
+  "en": "Hey, Reid! Oh, or you'll do, Keele!"
  },
  {
   "id": "cv21_02.014",
   "speaker": "ファラ",
   "box": "line",
   "jp": "魚を捕まえようと思うの。\n千匹ぐらい",
-  "en": ""
+  "en": "I'm thinking of catching some\nfish. About a thousand of them!"
  },
  {
   "id": "cv21_02.015",
   "speaker": "リッド",
   "box": "line",
   "jp": "いくら俺でも、そんなに\nたくさん食わねぇぜ？",
-  "en": ""
+  "en": "Even I can't eat\nthat many, ya know."
  },
  {
   "id": "cv21_02.016",
   "speaker": "ファラ",
   "box": "line",
   "jp": "違うってば！\n保存食があればいざって時に\n困らないでしょ？",
-  "en": ""
+  "en": "That's not what I mean! If we\nhave preserved food, we'll be\nokay in a pinch, right?"
  },
  {
   "id": "cv21_02.017",
   "speaker": "ファラ",
   "box": "line",
   "jp": "それに食べ物が無くて困ってる人に\n分けてあげられるじゃない！\nだから干物を作ろうと思って",
-  "en": ""
+  "en": "And we can share it with people\nwho don't have enough to eat!\nSo I want to make dried fish."
  },
  {
   "id": "cv21_02.018",
   "speaker": "キール",
   "box": "line",
   "jp": "千匹も釣りをするのに、どれぐらい\n時間がかかると思ってるんだ？\n網を使った漁をしないと",
-  "en": ""
+  "en": "Do you know how long it takes\nto catch a thousand fish with a\nrod? You'd need to use nets."
  },
  {
   "id": "cv21_02.019",
   "speaker": "キール",
   "box": "line",
   "jp": "それに干物は、\nファラが思ってるより日持ちしないぞ",
-  "en": ""
+  "en": "Besides, dried fish doesn't keep\nas long as you think, Farah."
  },
  {
   "id": "cv21_02.020",
   "speaker": "ファラ",
   "box": "line",
   "jp": "いいからいいから、手伝ってよ！",
-  "en": ""
+  "en": "Never mind that,\njust come and help!"
  },
  {
   "id": "cv21_02.021",
   "speaker": "キール",
   "box": "line",
   "jp": "まったく…",
-  "en": ""
+  "en": "Good grief..."
  },
  {
   "id": "cv21_02.022",
   "speaker": "リッド",
   "box": "line",
   "jp": "へいへい…",
-  "en": ""
+  "en": "Yeah, yeah..."
  },
  {
   "id": "cv21_02.023",
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんだよ、ファラの言いなりじゃんか",
-  "en": ""
+  "en": "What the heck? They do\nwhatever Farah tells them."
  },
  {
   "id": "cv21_02.024",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あれは、仲が良いんだよ。\nお前も上流階級の紳士っていうなら\nレディファーストぐらい意識しろよな",
-  "en": ""
+  "en": "That's called being close. If you're\nsuch an upper-class gentleman, try\nlearning \"ladies first\"."
  },
  {
   "id": "cv21_02.025",
   "box": "other",
   "jp": "ぐっ………",
-  "en": ""
+  "en": "Urk........."
  }
 ]

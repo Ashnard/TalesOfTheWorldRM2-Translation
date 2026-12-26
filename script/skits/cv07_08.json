@@ -4,82 +4,82 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "よお、スタンにコレット。\n何やってるんだ？",
-  "en": ""
+  "en": "Hey, Stahn, Colette.\nWhat are you up to?"
  },
  {
   "id": "cv07_08.001",
   "speaker": "スタン",
   "box": "line",
   "jp": "俺、一人でじーっとしてると\n居眠りしてしまうから、\nちょっと雑談の相手してもらってたのさ",
-  "en": ""
+  "en": "I nod off if I sit still by myself,\nso Colette's been keeping me\ncompany with a little chat."
  },
  {
   "id": "cv07_08.002",
   "speaker": "コレット",
   "box": "line",
   "jp": "あ、そういえば、私達三人、\nみんな金髪だよ",
-  "en": ""
+  "en": "Oh, that reminds me! All\nthree of us have blond hair!"
  },
  {
   "id": "cv07_08.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ、ホントだ！\nやった！",
-  "en": ""
+  "en": "Oh, you're right! Hooray!"
  },
  {
   "id": "cv07_08.004",
   "box": "other",
   "jp": "（何が「やった」んだか…）",
-  "en": ""
+  "en": "(What's there to \"hooray\" about...?)"
  },
  {
   "id": "cv07_08.005",
   "speaker": "ガイ",
   "box": "line",
   "jp": "他に金髪って誰がいたっけ？",
-  "en": ""
+  "en": "Who else here is blond?"
  },
  {
   "id": "cv07_08.006",
   "speaker": "コレット",
   "box": "line",
   "jp": "えーっと、カイルと、\nミントと…、あ、クレアもだね",
-  "en": ""
+  "en": "Umm, there's Kyle, and\nMint... Oh, and Claire too!"
  },
  {
   "id": "cv07_08.007",
   "speaker": "スタン",
   "box": "line",
   "jp": "そういや、船長も金髪だな",
-  "en": ""
+  "en": "Come to think of it, the\ncaptain's blond too."
  },
  {
   "id": "cv07_08.008",
   "speaker": "ガイ",
   "box": "line",
   "jp": "そうか…、全員でダンジョン探索って\nわけにはいかなさそうだな",
-  "en": ""
+  "en": "I see... Then I guess we couldn't all\ngo exploring a dungeon together."
  },
  {
   "id": "cv07_08.009",
   "speaker": "コレット",
   "box": "line",
   "jp": "目立っちゃうもんね",
-  "en": ""
+  "en": "We'd really stand out, wouldn't we?"
  },
  {
   "id": "cv07_08.010",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ…、そうかも…。\n敵が寄ってくるかもしれない",
-  "en": ""
+  "en": "Oh... You might be right...\nIt could attract enemies."
  },
  {
   "id": "cv07_08.011",
   "speaker": "ガイ",
   "box": "line",
   "jp": "いや、人数的な意味だったんだが…。\nまあいいか",
-  "en": ""
+  "en": "I meant there'd be too many\nof us... Oh, never mind."
  }
 ]

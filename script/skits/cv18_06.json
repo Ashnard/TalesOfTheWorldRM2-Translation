@@ -4,56 +4,56 @@
   "speaker": "クレス",
   "box": "line",
   "jp": "船の改造が始まったようだね",
-  "en": ""
+  "en": "It looks like they've started\nremodeling the ship."
  },
  {
   "id": "cv18_06.001",
   "speaker": "ロイド",
   "box": "line",
   "jp": "そうだな",
-  "en": ""
+  "en": "Looks like it."
  },
  {
   "id": "cv18_06.002",
   "speaker": "アニス",
   "box": "line",
   "jp": "うーん、退屈ぅ…",
-  "en": ""
+  "en": "Mmm, I'm booored..."
  },
  {
   "id": "cv18_06.003",
   "speaker": "ファラ",
   "box": "line",
   "jp": "前の改造は、全員総出で船内に\nくまなく手を入れないといけなかったけど、\n今回は艦橋と機関部中心だもんね",
-  "en": ""
+  "en": "Last time all of us had to work on\nevery inch of the ship, but this time\nit's mostly bridge and engines."
  },
  {
   "id": "cv18_06.004",
   "speaker": "アニス",
   "box": "line",
   "jp": "前回は人手が足りなかったけど、\n今じゃ学者チームの人が増えちゃったから\n私達、邪魔者っぽいもんね〜",
-  "en": ""
+  "en": "We were short on hands last time,\nbut now there are so many scholars\nthat we're just in the way!"
  },
  {
   "id": "cv18_06.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "だったら、僕らもすべき事をしよう。\nこういう時こそ自己鍛錬だ",
-  "en": ""
+  "en": "Then let's do what we should\nbe doing, too. It's times like\nthese that call for training."
  },
  {
   "id": "cv18_06.006",
   "speaker": "クレス",
   "box": "line",
   "jp": "ロイド、模擬戦でもしようか！",
-  "en": ""
+  "en": "Lloyd, how about a practice match?"
  },
  {
   "id": "cv18_06.007",
   "speaker": "ロイド",
   "box": "line",
   "jp": "あ…、悪ィ…。\nオレ、実は作業に呼ばれてんだ。\nもう行かないとな",
-  "en": ""
+  "en": "Oh... sorry... Actually, they\nasked me to help with the\nwork. I've gotta get going."
  },
  {
   "id": "cv18_06.008",
@@ -66,49 +66,49 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "…まあ、ロイドは手先がすっごい\n器用なんだもん",
-  "en": ""
+  "en": "...Well, Lloyd IS amazingly\ngood with his hands."
  },
  {
   "id": "cv18_06.010",
   "speaker": "ファラ",
   "box": "line",
   "jp": "自己鍛錬もいいけど、\n私はもっと作業している人達に\n役立つ事がしたいな",
-  "en": ""
+  "en": "Training's fine, too, but I'd\nrather do something useful for\nthe people doing the work."
  },
  {
   "id": "cv18_06.011",
   "speaker": "アニス",
   "box": "line",
   "jp": "ええ〜？\n何するの",
-  "en": ""
+  "en": "Whaaat? Like what?"
  },
  {
   "id": "cv18_06.012",
   "speaker": "クレス",
   "box": "line",
   "jp": "そうだ！\n船体の傷をふさいでいこうよ",
-  "en": ""
+  "en": "I know! Let's go around patching\nup the scratches on the hull!"
  },
  {
   "id": "cv18_06.013",
   "speaker": "クレス",
   "box": "line",
   "jp": "湿布（ｓｈｉｐ！）\n…なんちゃって",
-  "en": ""
+  "en": "That'll get her into tip-top\nSHIP-shape! ...Get it?"
  },
  {
   "id": "cv18_06.014",
   "speaker": "アニス",
   "box": "line",
   "jp": "あ、あのファラ！\nひらめいちゃった！\n大掃除でもしようよ",
-  "en": ""
+  "en": "U-Um, Farah! I've got a great\nidea! Let's do a big cleanup!"
  },
  {
   "id": "cv18_06.015",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そ、そうだね。\nうん、それがいいよ！",
-  "en": ""
+  "en": "Y-Yeah. Yes, let's do that!"
  },
  {
   "id": "cv18_06.016",
@@ -121,6 +121,6 @@
   "speaker": "クレス",
   "box": "line",
   "jp": "会心の出来だと思ったのになぁ…",
-  "en": ""
+  "en": "And I thought that\nwas one of my best..."
  }
 ]

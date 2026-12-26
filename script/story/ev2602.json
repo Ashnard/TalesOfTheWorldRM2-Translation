@@ -4,54 +4,54 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…ガレット以外で\n穢れ流しがあったとはな",
-  "en": ""
+  "en": "...So the Cleansing was\ndone outside Galette, too."
  },
  {
   "id": "ev2602.002",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "ここは…、ガレットと随分違う。\n花が多いな",
-  "en": ""
+  "en": "This place... is nothing like\nGalette. So many flowers."
  },
  {
   "id": "ev2602.003",
   "box": "choice",
   "jp": "キレイだね",
-  "en": ""
+  "en": "They're pretty."
  },
  {
   "id": "ev2602.004",
   "box": "choice",
   "jp": "寒い方が好き？",
-  "en": ""
+  "en": "Do you prefer the cold?"
  },
  {
   "id": "ev2602.005",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "ああ。\nガレットは年中雪に覆われている",
-  "en": ""
+  "en": "Yeah. Galette is covered\nin snow all year round."
  },
  {
   "id": "ev2602.006",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "俺はこれまで村を出た事が\nほとんど無かったから…、新鮮だ",
-  "en": ""
+  "en": "I'd hardly ever left the village\nbefore... so this is new to me."
  },
  {
   "id": "ev2602.007",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…まあな。\nだが、花を見るのは悪くない…",
-  "en": ""
+  "en": "...I suppose. But looking\nat flowers isn't bad..."
  },
  {
   "id": "ev2602.008",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "クレアにも見せてやりたい…",
-  "en": ""
+  "en": "I wish I could show Claire..."
  },
  {
   "id": "ev2602.009",
@@ -65,6 +65,6 @@
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…さあ、いこう",
-  "en": ""
+  "en": "...Come on, let's go."
  }
 ]

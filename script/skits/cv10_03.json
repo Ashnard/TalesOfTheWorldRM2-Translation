@@ -4,77 +4,77 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ねえ、ルーク。\n髪が少し不ぞろいになってるわ",
-  "en": ""
+  "en": "Say, Luke, your hair\nis a little uneven."
  },
  {
   "id": "cv10_03.001",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そういや、少し伸びてきたな。\nまた散髪しねーと",
-  "en": ""
+  "en": "Now that you mention it,\nit's grown out a bit. Guess\nI need another haircut."
  },
  {
   "id": "cv10_03.002",
   "speaker": "ティア",
   "box": "line",
   "jp": "以前、自分で切ったせいじゃないの？\nパニールに頼んで切りそろえて\nもらったらいいわ",
-  "en": ""
+  "en": "Isn't that because you cut it\nyourself last time? You should\nask Panille to even it out."
  },
  {
   "id": "cv10_03.003",
   "speaker": "ルーク",
   "box": "line",
   "jp": "いや、いいよ",
-  "en": ""
+  "en": "Nah, I'm good."
  },
  {
   "id": "cv10_03.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "でも、それ、自分で切ったんだ。\nなんでそんな事したの？",
-  "en": ""
+  "en": "Oh, so you cut it yourself?\nWhat made you do that?"
  },
  {
   "id": "cv10_03.005",
   "speaker": "ルーク",
   "box": "line",
   "jp": "いや、まあ…、親善大使に命じられて\n長期の旅に出る事になったからな、\nサッパリしとこうかなって思ってさ",
-  "en": ""
+  "en": "Well, I mean... I got named goodwill\nambassador and had a long trip\ncoming, so I wanted a fresh start."
  },
  {
   "id": "cv10_03.006",
   "speaker": "ティア",
   "box": "line",
   "jp": "かなりの長髪だったものね。\n散髪して\nまるで別人になったみたいだわ",
-  "en": ""
+  "en": "It was very long, after all.\nWith it cut, you seem like a\ncompletely different person."
  },
  {
   "id": "cv10_03.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "理由ってそれだけ？\n何かの決意表明とか…",
-  "en": ""
+  "en": "Was that the only reason?\nIt wasn't to show your\nresolve, or something?"
  },
  {
   "id": "cv10_03.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "いや？\n別にそんなんじゃねーけど",
-  "en": ""
+  "en": "Nah. It wasn't really\nanything like that."
  },
  {
   "id": "cv10_03.009",
   "speaker": "ティア",
   "box": "line",
   "jp": "でも髪切って、多少は変わったんじゃない？\n仕事の自覚や責任感が\nちゃんと出てきたような気がするもの",
-  "en": ""
+  "en": "But I think cutting it did change\nyou. You seem to have gained some\nsense of duty and responsibility."
  },
  {
   "id": "cv10_03.010",
   "speaker": "ルーク",
   "box": "line",
   "jp": "じゃあ、やっぱ以前の俺は\n無責任でいーかげんな\n馬鹿野郎だったのか…",
-  "en": ""
+  "en": "So I really was an irresponsible,\nhalf-assed moron before, huh...?"
  },
  {
   "id": "cv10_03.011",
@@ -87,28 +87,28 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "…ま。\nそーだったかもしんねぇけど",
-  "en": ""
+  "en": "...Well, yeah, maybe I was."
  },
  {
   "id": "cv10_03.013",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "でも髪を切ると別人になれるよね。\nそれで良い結果になったのなら\n素敵な事だわ",
-  "en": ""
+  "en": "But cutting your hair can make\nyou a new person, can't it? If it\nturned out well, that's wonderful."
  },
  {
   "id": "cv10_03.014",
   "speaker": "ティア",
   "box": "line",
   "jp": "そうね。\n側にいるのが随分楽になったもの",
-  "en": ""
+  "en": "Yes. It's become much\neasier to be around him."
  },
  {
   "id": "cv10_03.015",
   "speaker": "ルーク",
   "box": "line",
   "jp": "相変わらず冷てーなー。\nティアもばっさり切っちまえば\n可愛げの一つでも…",
-  "en": ""
+  "en": "Cold as ever, huh? Maybe if you\nchopped yours off too, Tear,\nyou'd actually be a little cu-..."
  },
  {
   "id": "cv10_03.016",
@@ -121,6 +121,6 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "にらむなよ！\nおっかねぇって…",
-  "en": ""
+  "en": "Don't glare at me! You're\nscary, you know..."
  }
 ]

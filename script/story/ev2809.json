@@ -4,27 +4,27 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "フィリア、準備はいい？",
-  "en": ""
+  "en": "Philia, you ready?"
  },
  {
   "id": "ev2809.001",
   "speaker": "フィリア",
   "box": "line",
   "jp": "はい。\nいつでも",
-  "en": ""
+  "en": "Yes. Whenever you are."
  },
  {
   "id": "ev2809.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "それじゃ、精霊界と人間界との\nチューニングをあわせるわよ！",
-  "en": ""
+  "en": "Okay, let's get the spirit world\nand the human world in tune!"
  },
  {
   "id": "ev2809.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "これで、解決だわ。\n不可能だと思われていた事を\n私達はやってのけたのね",
-  "en": ""
+  "en": "This will settle it. We've\nactually done what everyone\nthought was impossible."
  }
 ]

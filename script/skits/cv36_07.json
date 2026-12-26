@@ -4,14 +4,14 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "この船って、ホント子どもばっかだネ",
-  "en": ""
+  "en": "Wow, this ship is just\nfull of kids, huh?"
  },
  {
   "id": "cv36_07.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "そういうあなたが子どもではありませんか",
-  "en": ""
+  "en": "You're a child yourself, aren't you?"
  },
  {
   "id": "cv36_07.002",
@@ -24,56 +24,56 @@
   "speaker": "プレセア",
   "box": "line",
   "jp": "…みなさん。\n仲良くしましょう",
-  "en": ""
+  "en": "...Everyone. Let us get along."
  },
  {
   "id": "cv36_07.004",
   "speaker": "マオ",
   "box": "line",
   "jp": "急にどーしちゃったの？",
-  "en": ""
+  "en": "What's gotten into\nyou all of a sudden?"
  },
  {
   "id": "cv36_07.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたが仕切るなんて、意外ですね",
-  "en": ""
+  "en": "I'm surprised to see\nyou taking charge."
  },
  {
   "id": "cv36_07.006",
   "speaker": "プレセア",
   "box": "line",
   "jp": "お二人は子どもですから…",
-  "en": ""
+  "en": "That is because you\ntwo are children..."
  },
  {
   "id": "cv36_07.007",
   "speaker": "マオ",
   "box": "line",
   "jp": "だったらボクに仕切らせてヨ！\nなんてったって１３歳なんだからネ",
-  "en": ""
+  "en": "Then let ME take charge!\nI'm 13 years old, after all!"
  },
  {
   "id": "cv36_07.008",
   "speaker": "プレセア",
   "box": "line",
   "jp": "いえ、でしたら私が…",
-  "en": ""
+  "en": "No. In that case, I should..."
  },
  {
   "id": "cv36_07.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "何を言うんです。\nボクは船長ですよ？\n船長の言う事を優先して下さい！",
-  "en": ""
+  "en": "What are you saying?\nI'm the captain! What the\ncaptain says comes first!"
  },
  {
   "id": "cv36_07.010",
   "speaker": "プレセア",
   "box": "line",
   "jp": "はい…、船長…",
-  "en": ""
+  "en": "Yes... Captain..."
  },
  {
   "id": "cv36_07.011",
@@ -86,6 +86,6 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "あれ？　なんだか\nプレセアが落ち込んでるような…？",
-  "en": ""
+  "en": "Huh? Is it just me, or does\nPresea look kinda down...?"
  }
 ]

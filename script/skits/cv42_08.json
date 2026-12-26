@@ -4,14 +4,14 @@
   "speaker": "リアラ",
   "box": "line",
   "jp": "さあ、気をつけましょう。\nジュ…いえ、リオン",
-  "en": ""
+  "en": "Come on, let's be careful.\nJu... I mean, Leon."
  },
  {
   "id": "cv42_08.001",
   "speaker": "リオン",
   "box": "line",
   "jp": "当たり前だ。\nおまえに言われるまでもない",
-  "en": ""
+  "en": "Obviously. I don't need\nyou to tell me that."
  },
  {
   "id": "cv42_08.002",
@@ -24,69 +24,69 @@
   "speaker": "リオン",
   "box": "line",
   "jp": "どうかしたか、リフィル",
-  "en": ""
+  "en": "Is something the matter, Raine?"
  },
  {
   "id": "cv42_08.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "いえ、気になる事があってね",
-  "en": ""
+  "en": "No, there's just something\nthat's been on my mind."
  },
  {
   "id": "cv42_08.005",
   "speaker": "リアラ",
   "box": "line",
   "jp": "それは、わたし達に関係する事？",
-  "en": ""
+  "en": "Is it something to do with us?"
  },
  {
   "id": "cv42_08.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "cv42_08.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "みんな名前に「リ」が付くなぁ…とね",
-  "en": ""
+  "en": "I was just thinking... all our\nnames start with an R or an L."
  },
  {
   "id": "cv42_08.008",
   "speaker": "リオン",
   "box": "line",
   "jp": "なんだ、そんな事か。\nフン、つまらん",
-  "en": ""
+  "en": "Oh, is that all? Hmph. How trivial."
  },
  {
   "id": "cv42_08.009",
   "speaker": "リアラ",
   "box": "line",
   "jp": "あとは…、リッドとリリスさんかしら",
-  "en": ""
+  "en": "Then there's also... Reid\nand Lilith, I suppose."
  },
  {
   "id": "cv42_08.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "流石に全員一緒に\n連れて来られないものね",
-  "en": ""
+  "en": "We couldn't very well bring\neveryone along at once, though."
  },
  {
   "id": "cv42_08.011",
   "speaker": "リオン",
   "box": "line",
   "jp": "おい、どうでもいい事を\nしゃべっている暇があるなら、\nとっとと先に進むぞ",
-  "en": ""
+  "en": "Hey, if you have time to\nprattle about nonsense,\nthen hurry up and move on."
  },
  {
   "id": "cv42_08.012",
   "speaker": "リフィル",
   "box": "line",
   "jp": "そうね、そうしましょう",
-  "en": ""
+  "en": "Yes, you're right. Let's."
  }
 ]

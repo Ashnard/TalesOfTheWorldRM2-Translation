@@ -83,7 +83,7 @@ Status: style and names approved with the pilot (D11). Rows marked ? are our own
 | パスカ・カノンノ | Pasca Kanonno |  |  |  |
 | エコー・フラワー | Echo Flower |  |  |  |
 | ショー・コーロン | Show Colon |  |  |  |
-| シロップ | Syrup |  |  |  |
+| シロップ | Syrup/Panille |  |  |  |
 | ナディ構成員 | Nadi Member |  |  |  |
 | 傷ついた兵士 | Wounded Soldier |  |  |  |
 | 受付お姉さん | Receptionist |  |  |  |

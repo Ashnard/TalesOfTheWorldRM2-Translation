@@ -4,111 +4,111 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "アッシュさん、洗濯物干すの\n手伝ってくれませんか？\n最近、身体が上手く動いてくれなくてねぇ…",
-  "en": ""
+  "en": "Asch, could you help me hang out\nthe laundry? This old body of mine\njust won't do what I tell it lately..."
  },
  {
   "id": "cv08_04.001",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "何だ…、この山のような量は",
-  "en": ""
+  "en": "What... is this mountain of laundry?"
  },
  {
   "id": "cv08_04.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "そりゃ、あなたを含めて全員分\nあるんですもの〜",
-  "en": ""
+  "en": "Well, it's everybody's,\nyou know. Yours included!"
  },
  {
   "id": "cv08_04.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "ハイ、こっちが男衆の。\nこっちは女モノだから、私が干します",
-  "en": ""
+  "en": "Here you are, this is the\nmenfolk's. These are the ladies'\nthings, so I'll hang them up."
  },
  {
   "id": "cv08_04.004",
   "box": "other",
   "jp": "………。\n（…チッ、何でこんな事を）",
-  "en": ""
+  "en": "......... (...Tch. Why am I doing this?)"
  },
  {
   "id": "cv08_04.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "あらぁ、お上手ね〜。\n大体男に任せると、シワも伸ばさないで\nいきなり干しちゃうんだけど",
-  "en": ""
+  "en": "Oh my, aren't you good at this!\nMost men just hang things straight\nup without smoothing the wrinkles."
  },
  {
   "id": "cv08_04.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうやって、形を整えて干してくれると\n助かるわ〜。\nたたむ時、ラクなんですもの",
-  "en": ""
+  "en": "It's such a help when you hang\nthem in shape like that. It makes\nthe folding so much easier."
  },
  {
   "id": "cv08_04.007",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "まったく、ここの連中はまともに\n家事も出来ないのか？",
-  "en": ""
+  "en": "Honestly, can't anyone here do a\nsimple household chore properly?"
  },
  {
   "id": "cv08_04.008",
   "speaker": "パニール",
   "box": "line",
   "jp": "そりゃあ、大変だけど。\nでも、子どもが出来たみたいで\n楽しいわ〜",
-  "en": ""
+  "en": "Well, it is hard work. But it\nfeels as if I have children\nof my own, and that's fun!"
  },
  {
   "id": "cv08_04.009",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "家族はいないのか？",
-  "en": ""
+  "en": "Don't you have a family?"
  },
  {
   "id": "cv08_04.010",
   "speaker": "パニール",
   "box": "line",
   "jp": "…災害で、故郷も家族も\nみんな失ってしまったわ",
-  "en": ""
+  "en": "...I lost my home and my\nfamily, all of it, in a disaster."
  },
  {
   "id": "cv08_04.011",
   "speaker": "パニール",
   "box": "line",
   "jp": "でも、カノンノとは\n血が繋がっていないけど家族かしらね。\nけど、ここのみんなも家族同然よォ",
-  "en": ""
+  "en": "But I suppose Kanonno is family,\neven if we're not related by blood.\nAnd so is everyone here, really!"
  },
  {
   "id": "cv08_04.012",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "…俺も、そうだと言うのか？",
-  "en": ""
+  "en": "...Are you saying that includes me?"
  },
  {
   "id": "cv08_04.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうよ♪",
-  "en": ""
+  "en": "Of course♪"
  },
  {
   "id": "cv08_04.014",
   "speaker": "アッシュ",
   "box": "line",
   "jp": "俺は、ここの連中と\n馴れ合うつもりは無い",
-  "en": ""
+  "en": "I have no intention of getting\nchummy with the people here."
  },
  {
   "id": "cv08_04.015",
   "speaker": "パニール",
   "box": "line",
   "jp": "でも、あなたは家族よ。\n少なくとも、私はそう思っているから",
-  "en": ""
+  "en": "But you are family. At least,\nI think of you that way."
  },
  {
   "id": "cv08_04.016",
@@ -121,6 +121,6 @@
   "speaker": "アッシュ",
   "box": "line",
   "jp": "……勝手にしろ",
-  "en": ""
+  "en": "......Suit yourself."
  }
 ]

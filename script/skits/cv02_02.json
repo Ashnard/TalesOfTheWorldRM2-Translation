@@ -4,124 +4,124 @@
   "speaker": "カイル",
   "box": "line",
   "jp": "ねえ、聞いていい？",
-  "en": ""
+  "en": "Hey, can I ask you something?"
  },
  {
   "id": "cv02_02.001",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "なんだ？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "cv02_02.002",
   "speaker": "クレア",
   "box": "line",
   "jp": "どうかしたの？",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "cv02_02.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "英雄って知ってる？",
-  "en": ""
+  "en": "Do you know about heroes?"
  },
  {
   "id": "cv02_02.004",
   "speaker": "クレア",
   "box": "line",
   "jp": "…それって神話か何かの話？",
-  "en": ""
+  "en": "...You mean like in myths?"
  },
  {
   "id": "cv02_02.005",
   "speaker": "カイル",
   "box": "line",
   "jp": "そうじゃなくってさ、\n世界の危機を救うような活躍をした\n英雄と呼ばれるような人だよ",
-  "en": ""
+  "en": "No, I mean the kind of people who\nget called heroes for things like\nsaving the world from a crisis!"
  },
  {
   "id": "cv02_02.006",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "…知らないな。\n世界の危機が起こったのは\nかれこれ数百年昔の事だ",
-  "en": ""
+  "en": "...Can't say I do. The last\ntime the world was in crisis\nwas hundreds of years ago."
  },
  {
   "id": "cv02_02.007",
   "speaker": "クレア",
   "box": "line",
   "jp": "○○が…、ディセンダーが\nかつていた過去の時代よね？",
-  "en": ""
+  "en": "Back in the days when\n○○... when the Descender\nwas here before, right?"
  },
  {
   "id": "cv02_02.008",
   "box": "choice",
   "jp": "覚えていない",
-  "en": ""
+  "en": "I don't remember"
  },
  {
   "id": "cv02_02.009",
   "box": "choice",
   "jp": "その通りだ",
-  "en": ""
+  "en": "That's right"
  },
  {
   "id": "cv02_02.010",
   "speaker": "クレア",
   "box": "line",
   "jp": "そう…だったわね",
-  "en": ""
+  "en": "Oh... Of course you don't."
  },
  {
   "id": "cv02_02.011",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "といってもその記憶が\n残っているわけじゃないんだろ？",
-  "en": ""
+  "en": "But it's not as if you still\nhave memories of it, right?"
  },
  {
   "id": "cv02_02.012",
   "speaker": "カイル",
   "box": "line",
   "jp": "そうか…、やっぱり英雄はいないのか",
-  "en": ""
+  "en": "I see... So there really\naren't any heroes here."
  },
  {
   "id": "cv02_02.013",
   "speaker": "カイル",
   "box": "line",
   "jp": "まあ、父さん母さんはともかく、\nウッドロウさんぐらいは有名でも\nおかしくないのにな…",
-  "en": ""
+  "en": "Well, never mind Dad and\nMom, but you'd think at least\nWoodrow would be famous..."
  },
  {
   "id": "cv02_02.014",
   "speaker": "アニス",
   "box": "line",
   "jp": "でもでもっ！\nウッドロウさんはすっごいお金持ちみたい！",
-  "en": ""
+  "en": "But, but! That Woodrow guy\nsounds super-duper rich!"
  },
  {
   "id": "cv02_02.015",
   "speaker": "アニス",
   "box": "line",
   "jp": "私の情報によると、\n自費でいくつものギルドを立ち上げたって\n話だよ",
-  "en": ""
+  "en": "According to my sources,\nhe's started a whole bunch of\nguilds with his own money!"
  },
  {
   "id": "cv02_02.016",
   "speaker": "カイル",
   "box": "line",
   "jp": "あの人なら、市民の生活の為に\nそれぐらいやっちゃうよ",
-  "en": ""
+  "en": "That sounds like him. He'd\ndo that much if it helped\npeople live better lives."
  },
  {
   "id": "cv02_02.017",
   "speaker": "アニス",
   "box": "line",
   "jp": "つまり、よっぽどの金余りって事じゃん！☆\nはわぁ〜〜〜〜！\nすっごい！　こりゃ狙い目っ",
-  "en": ""
+  "en": "In other words, he's got\ncash to burn! Eeeee! That's\namazing! Target acquired!"
  },
  {
   "id": "cv02_02.018",
@@ -134,13 +134,13 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "すごい熱意ね。\nあれを別の事に向ければ、\nアニスだって英雄になれるかも",
-  "en": ""
+  "en": "What incredible passion. If she\nput it to some other use, even\nAnise could become a hero."
  },
  {
   "id": "cv02_02.020",
   "speaker": "カイル",
   "box": "line",
   "jp": "有名人にはなれるかも…",
-  "en": ""
+  "en": "She could become\nfamous, at least..."
  }
 ]

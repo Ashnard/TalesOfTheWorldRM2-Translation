@@ -4,143 +4,143 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "大陸へ渡って、幾つかの情報を掴んできた。\nラルヴァを開発したのは、\n「ジャニス・カーン」という男らしい",
-  "en": ""
+  "en": "I crossed to the continent and\nlearned a few things. A man\nnamed Janis Kahn developed ralva."
  },
  {
   "id": "ev0120.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はて、聞き覚えのある名ですね",
-  "en": ""
+  "en": "Hm, that name rings a bell."
  },
  {
   "id": "ev0120.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "たしか学会から異端視されて、\nつま弾きにされている、\nあのジャニスですか？",
-  "en": ""
+  "en": "Would that be the same Janis\nthe academic world has\nbranded a heretic and shunned?"
  },
  {
   "id": "ev0120.003",
   "speaker": "クラトス",
   "box": "line",
   "jp": "…そこまではわからん。\nだが、その名に間違いはない",
-  "en": ""
+  "en": "...That I do not know. But there\nis no mistake about the name."
  },
  {
   "id": "ev0120.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ほう。\n彼がラルヴァをねぇ",
-  "en": ""
+  "en": "Oh? So he's the one behind ralva."
  },
  {
   "id": "ev0120.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "なるほど、ラルヴァが有名ではないのも\nうなづけます。\nその提唱者自身が無名ですからね",
-  "en": ""
+  "en": "I see. No wonder ralva isn't well\nknown. The man championing it\nis a nobody himself."
  },
  {
   "id": "ev0120.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "だが、今後はわからん。\nラルヴァのデモンストレーション実験が\n大々的に行われるらしいからな",
-  "en": ""
+  "en": "That may soon change. I hear\na demonstration of ralva will\nbe held on a grand scale."
  },
  {
   "id": "ev0120.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "なんて事！\nまだラルヴァの安全性も保証されて\nいないというのに…",
-  "en": ""
+  "en": "How could they!? There's still no\nguarantee that ralva is even safe..."
  },
  {
   "id": "ev0120.008",
   "speaker": "クラトス",
   "box": "line",
   "jp": "実験の場所はペリー鉱山だ",
-  "en": ""
+  "en": "The experiment will take\nplace at Perry Mine."
  },
  {
   "id": "ev0120.009",
   "speaker": "リフィル",
   "box": "line",
   "jp": "遠い…、間に合うかしら。\n内陸だから、馬車を乗り継いで\n数週間かかる距離だわ",
-  "en": ""
+  "en": "So far away... Will we make\nit? It's inland, several\nweeks' journey by coach."
  },
  {
   "id": "ev0120.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "見ておきたいけれど、\n私自身の研究を\n放っておくわけにもいかないし…",
-  "en": ""
+  "en": "I'd like to see it for myself,\nbut I can't very well neglect\nmy own research, either..."
  },
  {
   "id": "ev0120.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "なに、大丈夫ですよ。\nこの船ごと乗り付けましょう。\nそれなら手間はない",
-  "en": ""
+  "en": "Oh, there's no need to worry. We'll\nsimply take the whole ship there.\nThat will save us the trouble."
  },
  {
   "id": "ev0120.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "リフィル、あなたには\n船内のあちこちに散りばめられた\n古代文字を解読していただきたい",
-  "en": ""
+  "en": "Raine, I'd like you to\ndecipher the ancient writing\nscattered all around the ship."
  },
  {
   "id": "ev0120.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まだ機能が明らかにされていない\n機関部分があるようですし。\n解読出来れば機能が解放されるはずです",
-  "en": ""
+  "en": "Some of the engine's functions\nseem to be still unknown. Decipher\nthat, and we should unlock them."
  },
  {
   "id": "ev0120.014",
   "speaker": "リフィル",
   "box": "line",
   "jp": "あら、面白そうね。\nよくってよ",
-  "en": ""
+  "en": "Oh, that sounds\nfascinating. I'd be glad to."
  },
  {
   "id": "ev0120.015",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さあ、ではバンエルティア号の方を\n先に片付けましょうか",
-  "en": ""
+  "en": "Now then, let's deal with the\nVan Eltia first, shall we?"
  },
  {
   "id": "ev0120.016",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "デモンストレーションの期日まであまり\n時間がありませんし",
-  "en": ""
+  "en": "There isn't much time left until the\nday of the demonstration, after all."
  },
  {
   "id": "ev0120.017",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ。\nそれじゃ早速取り掛かりましょう",
-  "en": ""
+  "en": "Yes. Let's get started right away."
  },
  {
   "id": "ev0120.018",
   "box": "notice",
   "jp": "ジーニアスがギルドに加わりました。",
-  "en": ""
+  "en": "Genis joined the guild."
  },
  {
   "id": "ev0120.019",
   "box": "notice",
   "jp": "プレセアがギルドに加わりました。",
-  "en": ""
+  "en": "Presea joined the guild."
  },
  {
   "id": "ev0120.020",
   "box": "notice",
   "jp": "クラトスがギルドに加わりました。",
-  "en": ""
+  "en": "Kratos joined the guild."
  }
 ]

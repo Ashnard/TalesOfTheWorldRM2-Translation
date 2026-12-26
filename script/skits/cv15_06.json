@@ -4,62 +4,62 @@
   "speaker": "ユージーン",
   "box": "line",
   "jp": "ウッドロウ殿下…",
-  "en": ""
+  "en": "Prince Woodrow..."
  },
  {
   "id": "cv15_06.001",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ユージーン殿、君は私の臣下ではないだろう？\n父の命令で軍から独立した以上、\nもう、そういった縁故を引きずる必要はない",
-  "en": ""
+  "en": "Eugene, you are not my vassal.\nYou left the army on my father's\norders. Those ties are past."
  },
  {
   "id": "cv15_06.002",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "はっ、ですが…、\n染み付いた想いは取れません",
-  "en": ""
+  "en": "Yes, sir. But... feelings that\nrun this deep do not wash out."
  },
  {
   "id": "cv15_06.003",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "私は今でもハイデルベルグ王家に\n忠誠を誓っております",
-  "en": ""
+  "en": "Even now, I am sworn in loyalty\nto the royal house of Heidelberg."
  },
  {
   "id": "cv15_06.004",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "私が身分を隠している事は、\n説明したはずだ",
-  "en": ""
+  "en": "I believe I explained that I\nam keeping my rank a secret."
  },
  {
   "id": "cv15_06.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "船ほど人目は多くないものの、\nこんな場所でも\n誰が聞きつけているかわからんよ",
-  "en": ""
+  "en": "There may be fewer eyes aboard\na ship, but even here, one never\nknows who might be listening."
  },
  {
   "id": "cv15_06.006",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "はっ、失礼いたしました。\nでは通常の態度に戻ります",
-  "en": ""
+  "en": "Yes, sir. My apologies. I shall\nreturn to my usual manner."
  },
  {
   "id": "cv15_06.007",
   "speaker": "ユージーン",
   "box": "line",
   "jp": "…では、参ろう。\nウッドロウ殿",
-  "en": ""
+  "en": "...Well then, shall we go, Woodrow?"
  },
  {
   "id": "cv15_06.008",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "うむ、そうしよう。\nユージーン殿",
-  "en": ""
+  "en": "Yes, let us be off, Eugene."
  }
 ]

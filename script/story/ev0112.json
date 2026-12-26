@@ -4,39 +4,39 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ガイ、それからティア。\nあなた達にはこれから\nナパージュへ向かってもらいます",
-  "en": ""
+  "en": "Guy, and you too, Tear.\nI'm going to have the two\nof you head for Nappage."
  },
  {
   "id": "ev0112.001",
   "speaker": "ティア",
   "box": "line",
   "jp": "ラルヴァというエネルギーについての\n調査ですか？",
-  "en": ""
+  "en": "To investigate this\nenergy called ralva, sir?"
  },
  {
   "id": "ev0112.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "はい。\n幸いここから近いですしね",
-  "en": ""
+  "en": "Yes. Fortunately, it's close to here."
  },
  {
   "id": "ev0112.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "まあ、ラルヴァに詳しい学者も\nいるだろうからな。\n接触してみるか",
-  "en": ""
+  "en": "Well, there's bound to be a\nscholar who knows about ralva.\nLet's try to make contact."
  },
  {
   "id": "ev0112.004",
   "box": "notice",
   "jp": "ガイがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Guy has temporarily left the guild."
  },
  {
   "id": "ev0112.005",
   "box": "notice",
   "jp": "ティアがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Tear has temporarily left the guild."
  }
 ]

@@ -4,27 +4,27 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "やあ、帰ってきたのか…",
-  "en": ""
+  "en": "Ah, so you have returned..."
  },
  {
   "id": "ev3119.001",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ほんの一月会ってないだけなのに\nひどく懐かしいね",
-  "en": ""
+  "en": "It has only been a month, and\nyet it feels terribly long ago."
  },
  {
   "id": "ev3119.002",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ディセンダーであろうと、\nどうだろうと君は我々の仲間だよ",
-  "en": ""
+  "en": "Whether you are the Descender\nor not, you are one of us."
  },
  {
   "id": "ev3119.003",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "では、今後ともよろしく",
-  "en": ""
+  "en": "Well then, I look forward\nto our future together."
  }
 ]

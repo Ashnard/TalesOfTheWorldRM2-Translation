@@ -4,55 +4,55 @@
   "speaker": "リリス",
   "box": "line",
   "jp": "お兄ちゃん！\n家に手紙出すから、\nお兄ちゃんの書いた手紙、早くちょうだい",
-  "en": ""
+  "en": "Stahn! I'm sending a letter\nhome, so hurry up and give\nme the one you wrote!"
  },
  {
   "id": "cv12_03.001",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ、ごめん。\nまだ書いてないんだ。\nじいちゃんに謝っといてくれよ",
-  "en": ""
+  "en": "Oh, sorry. I haven't written it\nyet. Tell Gramps I'm sorry, okay?"
  },
  {
   "id": "cv12_03.002",
   "speaker": "リリス",
   "box": "line",
   "jp": "もう、またぁ？",
-  "en": ""
+  "en": "Geez, again?"
  },
  {
   "id": "cv12_03.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "スタンのおじいさんって\nどんな人なんだ？",
-  "en": ""
+  "en": "What's your grandfather\nlike, Stahn?"
  },
  {
   "id": "cv12_03.004",
   "speaker": "スタン",
   "box": "line",
   "jp": "ああ、若い頃から兵士をしてたんだ。\n剣の腕前は結構なもんでさ、\nそこそこ出世したみたいだな",
-  "en": ""
+  "en": "He's been a soldier since he was\nyoung. He's great with a sword,\nso I think he rose pretty high."
  },
  {
   "id": "cv12_03.005",
   "speaker": "ガイ",
   "box": "line",
   "jp": "スタンの剣は、おじいさん直伝か。\nまさか、リリスもそうなのか？",
-  "en": ""
+  "en": "So Stahn's swordsmanship\ncomes straight from him. Don't\ntell me yours does too, Lilith?"
  },
  {
   "id": "cv12_03.006",
   "speaker": "リリス",
   "box": "line",
   "jp": "そうですよ。\nそれが何か？",
-  "en": ""
+  "en": "That's right. What about it?"
  },
  {
   "id": "cv12_03.007",
   "speaker": "ガイ",
   "box": "line",
   "jp": "…名トレーナーになれると思うぜ。\nキミんちのおじいさんは",
-  "en": ""
+  "en": "...I think he'd make a legendary\ntrainer, that grandfather of yours."
  }
 ]

@@ -4,105 +4,105 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ねえ、チャット",
-  "en": ""
+  "en": "Say, Chat."
  },
  {
   "id": "cv42_04.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "はい、なんでしょう？",
-  "en": ""
+  "en": "Yes, what is it?"
  },
  {
   "id": "cv42_04.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "あなたのご先祖が、\nこのバンエルティア号で\n活躍し始めたのは何年前？",
-  "en": ""
+  "en": "How many years ago did your\nancestor begin his exploits\naboard the Van Eltia?"
  },
  {
   "id": "cv42_04.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "えっと…、今の年号と、航海日誌の記述の\n年を引き算すると…。\nえっと…",
-  "en": ""
+  "en": "Umm... If I take this year, and\nsubtract the year written in\nthe ship's log... Umm..."
  },
  {
   "id": "cv42_04.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "ちょ、ちょっとメモないですか？\nメモ！\nメモと鉛筆を探してきます！",
-  "en": ""
+  "en": "H-Have you got anything to\nwrite on? Paper! I'll go and\nfind paper and a pencil!"
  },
  {
   "id": "cv42_04.005",
   "speaker": "フィリア",
   "box": "line",
   "jp": "おおよそ百年前ですね",
-  "en": ""
+  "en": "That would be roughly\na hundred years ago."
  },
  {
   "id": "cv42_04.006",
   "speaker": "リオン",
   "box": "line",
   "jp": "フン…、とんだ老朽艦だな",
-  "en": ""
+  "en": "Hmph... What a decrepit old tub."
  },
  {
   "id": "cv42_04.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "でも、それだけで\n片付く問題かしら？",
-  "en": ""
+  "en": "But is it really as simple as that?"
  },
  {
   "id": "cv42_04.008",
   "speaker": "リオン",
   "box": "line",
   "jp": "どういう事だ？",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "cv42_04.009",
   "speaker": "リフィル",
   "box": "line",
   "jp": "古文書にも記載されてる船よ？\nたかだか百年やそこらの昔が\n「古代」に分類されると思う？",
-  "en": ""
+  "en": "This ship appears in ancient\ntexts. Would a mere century\nor so count as \"ancient\"?"
  },
  {
   "id": "cv42_04.010",
   "speaker": "フィリア",
   "box": "line",
   "jp": "…そういえば、そうですね。\n船の随所で古代文字を見ますし",
-  "en": ""
+  "en": "...Now that you mention it,\nyou're right. There's ancient\nscript all over the ship."
  },
  {
   "id": "cv42_04.011",
   "speaker": "リオン",
   "box": "line",
   "jp": "内装をした人間が\nただの古代語マニアという可能性は？",
-  "en": ""
+  "en": "Couldn't whoever did the interior\nsimply have been obsessed with\nthe ancient language?"
  },
  {
   "id": "cv42_04.012",
   "speaker": "リフィル",
   "box": "line",
   "jp": "…そうね、\nそう考えると楽だけれど",
-  "en": ""
+  "en": "...Yes, it would be easy to think so."
  },
  {
   "id": "cv42_04.013",
   "speaker": "フィリア",
   "box": "line",
   "jp": "ですが、船の持ち主は、\nあのアイフリードでしょう？",
-  "en": ""
+  "en": "But the ship's owner was\nTHE Aifread, wasn't he?"
  },
  {
   "id": "cv42_04.014",
   "speaker": "フィリア",
   "box": "line",
   "jp": "とても古代文字マニアとは\nそぐわない人物像だと思いますが…",
-  "en": ""
+  "en": "He hardly strikes me as the\nsort of person who'd be\nobsessed with ancient script..."
  },
  {
   "id": "cv42_04.015",
@@ -115,48 +115,48 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "…まだまだこの船には\n謎が尽きないわね",
-  "en": ""
+  "en": "...This ship still holds\nno end of mysteries."
  },
  {
   "id": "cv42_04.017",
   "speaker": "リフィル",
   "box": "line",
   "jp": "まだまだこの船から\n離れるわけにはいかないわ",
-  "en": ""
+  "en": "I can't possibly leave it yet."
  },
  {
   "id": "cv42_04.018",
   "speaker": "チャット",
   "box": "line",
   "jp": "わかりました！\n１０６年前です",
-  "en": ""
+  "en": "I've got it! It was 106 years ago!"
  },
  {
   "id": "cv42_04.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "ホラ、この年数と今の年数を\n引いた数です",
-  "en": ""
+  "en": "See? This is that year\nsubtracted from this year!"
  },
  {
   "id": "cv42_04.020",
   "speaker": "リオン",
   "box": "line",
   "jp": "…計算を間違っている。\n９６年前だぞ",
-  "en": ""
+  "en": "...Your sum is wrong.\nIt was 96 years ago."
  },
  {
   "id": "cv42_04.021",
   "speaker": "チャット",
   "box": "line",
   "jp": "あれ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "cv42_04.022",
   "speaker": "リフィル",
   "box": "line",
   "jp": "船の研究より、\n先にすべき事があるようね…",
-  "en": ""
+  "en": "It seems there's something I should\nsee to before I study the ship..."
  }
 ]

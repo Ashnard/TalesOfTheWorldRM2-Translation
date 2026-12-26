@@ -4,34 +4,34 @@
   "speaker": "すず",
   "box": "line",
   "jp": "しばらく船を出たいので、\n許可をいただきたいのですが",
-  "en": ""
+  "en": "I wish to leave the ship for a\nwhile. May I have your permission?"
  },
  {
   "id": "ev0506_1.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "どこへ行くのですか？",
-  "en": ""
+  "en": "Where will you be going?"
  },
  {
   "id": "ev0506_1.002",
   "speaker": "すず",
   "box": "line",
   "jp": "ナディについて、偵察を。\n今回のロゼット村の件で、\n何か動きがあるかもしれません",
-  "en": ""
+  "en": "To scout out Nadi. After what\nhappened in Rosette, they may\nbe making some kind of move."
  },
  {
   "id": "ev0506_1.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "その可能性はありますね。\n今やナディにとって、ロゼットの民はマナを\n排除しようとする危険分子ですから",
-  "en": ""
+  "en": "Quite possible. To Nadi, the\npeople of Rosette are now a\nmenace bent on abolishing mana."
  },
  {
   "id": "ev0506_1.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "そういう事なら、外出を許可します。\nどうぞ、お気をつけて",
-  "en": ""
+  "en": "In that case, you have my\npermission to go. Please take care."
  }
 ]

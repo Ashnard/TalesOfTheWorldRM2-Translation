@@ -4,60 +4,60 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "そう言えば、アメールの洞窟の南西にある\n「闘技場」はご存知ですか？",
-  "en": ""
+  "en": "By the way, do you know\nof the \"Arena\" to the\nsouthwest of Amer Cave?"
  },
  {
   "id": "sq009_09_031.001",
   "box": "choice",
   "jp": "知らない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_09_031.002",
   "box": "choice",
   "jp": "知ってる",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_09_031.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "まあ、記憶を失くしているのですから\n当然でしょうね",
-  "en": ""
+  "en": "Well, you have lost your\nmemory, so that's only natural."
  },
  {
   "id": "sq009_09_031.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "「闘技場」とは、鍛え上げられた体と体、\n技と技をぶつけ合って、真のツワモノを決める\n漢達の殿堂です！",
-  "en": ""
+  "en": "The \"Arena\" is a hall of heroes\nwhere body meets body and arte\nmeets arte to find the strongest!"
  },
  {
   "id": "sq009_09_031.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクは、現チャンピオンの大ファンなんです！\n彼の底知れぬ強さと言ったらもうっ！\n戦う者全てが憧れる存在ですね",
-  "en": ""
+  "en": "I'm a huge fan of the current\nchampion! Oh, that bottomless\nstrength! He's every fighter's idol!"
  },
  {
   "id": "sq009_09_031.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "…ただ、現チャンプが強すぎて勝負にならず\n大会が盛り上がりに欠けるのも事実…",
-  "en": ""
+  "en": "...Although, it's also true that he's\ntoo strong for anyone to match, so\nthe tournaments fall a little flat..."
  },
  {
   "id": "sq009_09_031.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "彼に匹敵する強さを持ったチャレンジャーが\n現れれば、また盛り上がるのでしょうけどね…",
-  "en": ""
+  "en": "If a challenger as strong as\nhim came along, I'm sure\nthings would liven up again..."
  },
  {
   "id": "sq009_09_031.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "ほっほ〜、ご存知でしたか。\n少し記憶が戻ってきましたか？\n気になるようでしたら足を運んでも結構ですよ",
-  "en": ""
+  "en": "Oho, so you do know it. Is your\nmemory starting to return? If you're\ncurious, feel free to pay it a visit."
  }
 ]

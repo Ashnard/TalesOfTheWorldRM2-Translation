@@ -4,137 +4,137 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "やあ、本格的にこっちのギルドに\nお世話になる事になったよ",
-  "en": ""
+  "en": "Hey there! Looks like I'm\njoining your guild for real now."
  },
  {
   "id": "cv05_01.001",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ええっと、アドリビトムだっけ？\n長くて覚え難い名前だねぇ。\nまあいいや、よろしくしとくれよ",
-  "en": ""
+  "en": "Umm, Ad Libitum, was it? That's\na mouthful. Hard to remember,\ntoo. Oh well, good to be here!"
  },
  {
   "id": "cv05_01.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "わあ、よろしくね。\nナナリー",
-  "en": ""
+  "en": "Wow, welcome aboard, Nanaly!"
  },
  {
   "id": "cv05_01.003",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あなたって、弓が得意なんだっけ？",
-  "en": ""
+  "en": "You're good with a\nbow, aren't you?"
  },
  {
   "id": "cv05_01.004",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ああ、ちょっとしたもんだよ",
-  "en": ""
+  "en": "Yeah, I'm a pretty decent shot."
  },
  {
   "id": "cv05_01.005",
   "speaker": "キール",
   "box": "line",
   "jp": "…なんでそんなに肌を出してるんだ？",
-  "en": ""
+  "en": "...Why do you show so much skin?"
  },
  {
   "id": "cv05_01.006",
   "box": "choice",
   "jp": "セクシーだね",
-  "en": ""
+  "en": "It's sexy"
  },
  {
   "id": "cv05_01.007",
   "box": "choice",
   "jp": "そういう趣味？",
-  "en": ""
+  "en": "Are you into that?"
  },
  {
   "id": "cv05_01.008",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "そうかい？\nそう言われるのは初めてかも。\nま、でも気にしないでおくれよ",
-  "en": ""
+  "en": "You think so? Might be the first\ntime anyone's told me that.\nWell, don't let it bother you."
  },
  {
   "id": "cv05_01.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "動きやすいからってだけだからさ",
-  "en": ""
+  "en": "It's just because it's\neasy to move in."
  },
  {
   "id": "cv05_01.010",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "こら、あんた。\n失礼だね。\nこれは動きやすいからだよ！",
-  "en": ""
+  "en": "Hey, you! That's rude! I wear this\nbecause it's easy to move in!"
  },
  {
   "id": "cv05_01.011",
   "speaker": "キール",
   "box": "line",
   "jp": "ふん…、だったらいいけどさ",
-  "en": ""
+  "en": "Hmph... If you say so."
  },
  {
   "id": "cv05_01.012",
   "speaker": "ルビア",
   "box": "line",
   "jp": "キールって、色っぽい女性苦手みたいね",
-  "en": ""
+  "en": "Looks like Keele can't\nhandle sexy women."
  },
  {
   "id": "cv05_01.013",
   "speaker": "ルビア",
   "box": "line",
   "jp": "ま、それはそれとして、\n仲良くしましょうね、ナナリー",
-  "en": ""
+  "en": "Anyway, putting that aside,\nlet's be friends, Nanaly."
  },
  {
   "id": "cv05_01.014",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "…ああ、まあ、そりゃ願ったりだけどさ。\nあたしより、あの子達。\nカイルとリアラの事もよろしくね",
-  "en": ""
+  "en": "...Yeah, sure, I'd love that. But\nnever mind me. Look after those\ntwo for me, Kyle and Reala."
  },
  {
   "id": "cv05_01.015",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "…ちょっと何言ってるのか\nわかんない所があるんだけどさ、\n多分、いい子達だからさ",
-  "en": ""
+  "en": "...I can't always make out what\nthey're talking about, but I'm\npretty sure they're good kids."
  },
  {
   "id": "cv05_01.016",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "きっと、彼らにも事情があると思うの。\n一緒に解決していければいいなぁって\n私は考えてるわ",
-  "en": ""
+  "en": "I'm sure they have their own\nreasons. I hope we can help\nthem sort it out together."
  },
  {
   "id": "cv05_01.017",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "そうかい？\nだったら、力を貸してやっておくれよ",
-  "en": ""
+  "en": "Yeah? Then lend them\na hand, will you?"
  },
  {
   "id": "cv05_01.018",
   "speaker": "ルビア",
   "box": "line",
   "jp": "自分の事より、人の事か",
-  "en": ""
+  "en": "Others before herself, huh?"
  },
  {
   "id": "cv05_01.019",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "いい人みたいね、ナナリーって",
-  "en": ""
+  "en": "Nanaly seems like a really\nnice person, doesn't she?"
  }
 ]

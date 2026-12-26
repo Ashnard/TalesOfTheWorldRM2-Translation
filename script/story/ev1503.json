@@ -4,54 +4,54 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "そこへ\nルチルブライトを置くがいい",
-  "en": ""
+  "en": "Place the Rutile Bright there."
  },
  {
   "id": "ev1503.003",
   "speaker": "クラトス",
   "box": "line",
   "jp": "ここの住人にとって、\nこの場所は特別な意味を持っていた",
-  "en": ""
+  "en": "To those who lived here, this\nplace held special meaning."
  },
  {
   "id": "ev1503.004",
   "speaker": "クラトス",
   "box": "line",
   "jp": "先代のディセンダーはここから現れ、\n人々がマナを奪い合う戦乱を終結に導き、\nそして、ここで消えた",
-  "en": ""
+  "en": "The last Descender appeared\nhere, ended the wars over\nmana, and here vanished."
  },
  {
   "id": "ev1503.005",
   "speaker": "クラトス",
   "box": "line",
   "jp": "この地の民は、その時ディセンダーが\n用いた武具を作り出し、そして戦乱が\n過ぎた後には武具を預かる役を担った",
-  "en": ""
+  "en": "The people here forged the arms\nthat Descender used, and when the\nwars were over, they kept them."
  },
  {
   "id": "ev1503.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "再びディセンダーが\n世界へ舞い降りるその時の為に",
-  "en": ""
+  "en": "For the day when the\nDescender would come down\nto the world once more."
  },
  {
   "id": "ev1503.007",
   "speaker": "クラトス",
   "box": "line",
   "jp": "それらの武具は「レディアント」と呼ばれ、\nこのグラニデ各地の時空のひずみに\n隠された",
-  "en": ""
+  "en": "Those arms are called Radiant.\nThey were hidden in rifts in\nspace-time all over Granide."
  },
  {
   "id": "ev1503.008",
   "box": "choice",
   "jp": "詳しいね",
-  "en": ""
+  "en": "You know a lot"
  },
  {
   "id": "ev1503.009",
   "box": "choice",
   "jp": "一体どこまで知ってるの！",
-  "en": ""
+  "en": "Just how much do you know!?"
  },
  {
   "id": "ev1503.010",
@@ -64,14 +64,14 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "好きで詳しくなったわけでは\nないのだがな…",
-  "en": ""
+  "en": "It is not by choice that I\ncame to know so much..."
  },
  {
   "id": "ev1503.012",
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえが忘れている以上の事は知らん",
-  "en": ""
+  "en": "I know nothing beyond\nwhat you have forgotten."
  },
  {
   "id": "ev1503.013",
@@ -85,41 +85,41 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "ここにおまえを連れてこられた。\n私の役目は無事に果たせたようだな",
-  "en": ""
+  "en": "I have brought you here. It\nseems my role is now fulfilled."
  },
  {
   "id": "ev1503.015",
   "speaker": "クラトス",
   "box": "line",
   "jp": "レディアント…。\nそれは光をまとい、世界樹から舞い降りし者、\nディセンダーの異名でもある",
-  "en": ""
+  "en": "Radiant... It is also another name\nfor the Descender, who comes\nfrom the World Tree clad in light."
  },
  {
   "id": "ev1503.016",
   "speaker": "クラトス",
   "box": "line",
   "jp": "この街は、おまえのマナを認識した。\nそれがレディアントへの道を開く鍵",
-  "en": ""
+  "en": "This city has recognized your\nmana. That is the key that opens\nthe way to the Radiant arms."
  },
  {
   "id": "ev1503.017",
   "speaker": "クラトス",
   "box": "line",
   "jp": "じきに、レディアントは\n時空の向こうから現れるだろう",
-  "en": ""
+  "en": "Before long, the Radiant arms will\nappear from beyond space and time."
  },
  {
   "id": "ev1503.018",
   "speaker": "クラトス",
   "box": "line",
   "jp": "そして、おまえが持ち主として\nふさわしいかどうかを試す。\n…その時まで、しばし待つがいい",
-  "en": ""
+  "en": "And they will test whether you\nare worthy to be their owner.\n...Until then, wait a while."
  },
  {
   "id": "ev1503.019",
   "speaker": "クラトス",
   "box": "line",
   "jp": "これで用事は済んだ。\n戻るぞ",
-  "en": ""
+  "en": "Our business here is\ndone. We are going back."
  }
 ]

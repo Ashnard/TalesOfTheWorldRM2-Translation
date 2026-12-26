@@ -4,70 +4,70 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "何を拾って来たんだい？\nカイル",
-  "en": ""
+  "en": "What's that you've picked up, Kyle?"
  },
  {
   "id": "cv02_06.001",
   "speaker": "カイル",
   "box": "line",
   "jp": "…多分、なんかの動物の頭蓋骨だね。\n随分大きいや。\n頭に被れそうだもん",
-  "en": ""
+  "en": "...I think it's some animal's\nskull. It's huge. I bet you\ncould wear it on your head."
  },
  {
   "id": "cv02_06.002",
   "speaker": "リオン",
   "box": "line",
   "jp": "そんなものどうだっていいだろう。\nとっとと捨てて来い",
-  "en": ""
+  "en": "Who cares about that thing?\nGo and throw it away."
  },
  {
   "id": "cv02_06.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "待ってよ、リオン。\n…これ、リオンに似合うんじゃないかな",
-  "en": ""
+  "en": "Wait a sec, Leon. ...You know, I\nthink this would look good on you."
  },
  {
   "id": "cv02_06.004",
   "speaker": "リオン",
   "box": "line",
   "jp": "な…、何を馬鹿な事を…",
-  "en": ""
+  "en": "Wh... What idiocy is this...?"
  },
  {
   "id": "cv02_06.005",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あはは！　そりゃいいねぇ。\nねえ、ちょっと被ってごらんよ！",
-  "en": ""
+  "en": "Ahaha! Now that's a good one!\nC'mon, try it on for a second!"
  },
  {
   "id": "cv02_06.006",
   "speaker": "リオン",
   "box": "line",
   "jp": "お断りだ！",
-  "en": ""
+  "en": "I refuse!"
  },
  {
   "id": "cv02_06.007",
   "speaker": "カイル",
   "box": "line",
   "jp": "ねえ、いいじゃないか。\nちょっとだけだからさぁ",
-  "en": ""
+  "en": "Aw, why not? Just for a little bit!"
  },
  {
   "id": "cv02_06.008",
   "speaker": "リオン",
   "box": "line",
   "jp": "断ると言っただろう",
-  "en": ""
+  "en": "I said I refuse."
  },
  {
   "id": "cv02_06.009",
   "speaker": "カイル",
   "box": "line",
   "jp": "ほら！　ちょっと持ってみてよ",
-  "en": ""
+  "en": "Here! Just try holding it!"
  },
  {
   "id": "cv02_06.010",
@@ -80,14 +80,14 @@
   "speaker": "リオン",
   "box": "line",
   "jp": "馬鹿馬鹿しい。\nいい加減にしろ",
-  "en": ""
+  "en": "This is ridiculous. Enough already."
  },
  {
   "id": "cv02_06.012",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "付き合い悪いねぇ",
-  "en": ""
+  "en": "You're no fun, are you?"
  },
  {
   "id": "cv02_06.013",
@@ -100,20 +100,20 @@
   "speaker": "リオン",
   "box": "line",
   "jp": "悪くない…かもな…",
-  "en": ""
+  "en": "...It's not... half bad..."
  },
  {
   "id": "cv02_06.015",
   "speaker": "カイル",
   "box": "line",
   "jp": "あれ？　リオン。\nどうしたの？",
-  "en": ""
+  "en": "Huh? Leon, what's the matter?"
  },
  {
   "id": "cv02_06.016",
   "speaker": "リオン",
   "box": "line",
   "jp": "な、なんでもないっ！",
-  "en": ""
+  "en": "N-Nothing!"
  }
 ]

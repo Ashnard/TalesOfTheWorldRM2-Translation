@@ -4,74 +4,74 @@
   "speaker": "#78",
   "box": "line",
   "jp": "力を追い求める者達の殿堂\n「闘技場」へようこそですぅ。\n「闘技場」のルールをご説明いたしますぅ",
-  "en": ""
+  "en": "Welcome to the \"Arena\", the hall\nof all who seek powerrr! Let me\nexplain the rules for youuu!"
  },
  {
   "id": "sq009_09_032.001",
   "box": "choice",
   "jp": "お願いしますぅ",
-  "en": ""
+  "en": "Yes, pleeease"
  },
  {
   "id": "sq009_09_032.002",
   "box": "choice",
   "jp": "遠慮しますぅ",
-  "en": ""
+  "en": "No, thank youuu"
  },
  {
   "id": "sq009_09_032.003",
   "speaker": "#78",
   "box": "line",
   "jp": "かしこまりましたぁ。\nそれでは、説明させていただきますぅ",
-  "en": ""
+  "en": "Certainlyyy! Then\nallow me to explaaain!"
  },
  {
   "id": "sq009_09_032.004",
   "speaker": "#78",
   "box": "line",
   "jp": "と言っても簡単でしてぇ、「ミッション」\nと呼ばれる戦闘に挑戦してぇ、勝ったら\n次のミッションに挑戦、これの繰り返しですぅ",
-  "en": ""
+  "en": "It's simple! You take on battles\ncalled \"Missions\". Win one, go\non to the next, and repeeeat!"
  },
  {
   "id": "sq009_09_032.005",
   "speaker": "#78",
   "box": "line",
   "jp": "「ミッション」に勝ち続けると、\n思わぬ対戦者が現れるかも知れませんよぉ？\nドキドキワクワクの趣向もご用意ですぅ",
-  "en": ""
+  "en": "Keep winning \"Missions\" and a\nsurprise opponent just might\nappear! Ooh, I've got goosebumps!"
  },
  {
   "id": "sq009_09_032.006",
   "speaker": "#78",
   "box": "line",
   "jp": "「ミッション」ではぁ、経験値は\n入りませんがぁ、ドロップアイテムは\n入手可能でぇ、これが挑戦者への報酬ですぅ",
-  "en": ""
+  "en": "You don't get any EXP in \"Missions\",\nbut you do get to keep the items\nthat drop. That's your rewarrrd!"
  },
  {
   "id": "sq009_09_032.007",
   "speaker": "#78",
   "box": "line",
   "jp": "それとぉ、「戦闘ＢＧＭを変更する」ではぁ\n好きな戦闘ＢＧＭに変更してぇ、\n「ミッション」することが出来るんですぅ",
-  "en": ""
+  "en": "Oh, and with \"Change Battle Music\",\nyou can pick your favorite battle\nmusic to play during \"Missions\"!"
  },
  {
   "id": "sq009_09_032.008",
   "speaker": "#78",
   "box": "line",
   "jp": "一度でも聴いたことがある戦闘ＢＧＭならぁ\nなんでも選べるんですよぅ",
-  "en": ""
+  "en": "You can choose any battle music\nyou've heard at least onnnce!"
  },
  {
   "id": "sq009_09_032.009",
   "speaker": "#78",
   "box": "line",
   "jp": "目指せ、次代のチャンプ！\n腕に自信がお有りでしたらぁ、\n是非是非、挑戦してくださいですぅ",
-  "en": ""
+  "en": "Aim to be our next champ! If you're\nsure of your skills, then please,\npleeease take the challenge!"
  },
  {
   "id": "sq009_09_032.010",
   "speaker": "#78",
   "box": "line",
   "jp": "はわわっ、もうご存知なのですね！\nこれはこれは、失礼しましたぁ。\nそれでは「闘技場」をお楽しみくださいですぅ",
-  "en": ""
+  "en": "Eeep, you already know! Oh dear,\ndo excuse meee! Then please\nenjoy your time at the \"Arena\"!"
  }
 ]

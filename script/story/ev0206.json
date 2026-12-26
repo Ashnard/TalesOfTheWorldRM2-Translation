@@ -4,62 +4,62 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ここはギルドなんですってね？\nねえ、私達もここで働かせて\nもらえないかしら",
-  "en": ""
+  "en": "I'm told this is a guild. Say,\ncould we work here as well?"
  },
  {
   "id": "ev0206.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "おや、いいんですか？\nあなたはゲストなのに",
-  "en": ""
+  "en": "Oh, are you sure? You're\na guest, after all."
  },
  {
   "id": "ev0206.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "いえ、やる気があるのなら\n大歓迎ですけど？",
-  "en": ""
+  "en": "Not that I mind. If you're motivated,\nyou're more than welcome."
  },
  {
   "id": "ev0206.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ここで、ラルヴァの研究をさせて\nもらえるのだもの。\n役に立たせてちょうだい",
-  "en": ""
+  "en": "You're letting me do my\nralva research here. Please,\nlet us make ourselves useful."
  },
  {
   "id": "ev0206.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "じゃあ、「私達」って事は、\nお連れさんも働くって事ですね",
-  "en": ""
+  "en": "By \"us\", you mean that\nyour companions will be\nworking too, correct?"
  },
  {
   "id": "ev0206.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ。\n元々、私達はナパージュのギルドに\n所属していたの",
-  "en": ""
+  "en": "Yes. We used to belong\nto the guild in Nappage."
  },
  {
   "id": "ev0206.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "だから、仕事のノウハウは\nわかっていてよ",
-  "en": ""
+  "en": "So we already know\nhow the work is done."
  },
  {
   "id": "ev0206.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "それならば！\n喜んで我々の一員として迎えましょう",
-  "en": ""
+  "en": "In that case, I shall gladly\nwelcome you into our ranks!"
  },
  {
   "id": "ev0206.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "ふっふっふ、いいですね。\n人員が増えて\n海賊らしくなってきました！",
-  "en": ""
+  "en": "Heh heh heh, excellent. More\nhands on board! We're starting\nto look like proper pirates!"
  }
 ]

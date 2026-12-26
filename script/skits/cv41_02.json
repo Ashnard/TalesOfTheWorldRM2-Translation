@@ -4,129 +4,129 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "あら…、失敗しちゃったわ",
-  "en": ""
+  "en": "Oh... I've made a mess of it."
  },
  {
   "id": "cv41_02.001",
   "box": "other",
   "jp": "んん〜…？",
-  "en": ""
+  "en": "Mmm...?"
  },
  {
   "id": "cv41_02.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ああ、いつもの味とちょっと違うね。\nでもおいしいよ？",
-  "en": ""
+  "en": "You're right, it does\ntaste a bit different from\nusual. But it's still good!"
  },
  {
   "id": "cv41_02.003",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "やっぱり、いっぺんに\nたくさんの料理を作るのは\n難しいよね",
-  "en": ""
+  "en": "I guess it's hard to cook that\nmuch food all at once, isn't it?"
  },
  {
   "id": "cv41_02.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "突然人が増えちゃったんですもの。\n仕方ないわねぇ〜",
-  "en": ""
+  "en": "Well, we've had so many\nnew people all of a\nsudden. It can't be helped."
  },
  {
   "id": "cv41_02.005",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "あ、ボクも手伝うよ",
-  "en": ""
+  "en": "Oh, I'll help too!"
  },
  {
   "id": "cv41_02.006",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ジーニアス。\nそういえば、\nあなたは料理が得意だったのよね",
-  "en": ""
+  "en": "Genis! That's right, you're\ngood at cooking, aren't you?"
  },
  {
   "id": "cv41_02.007",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "まあね。\nさっきこれを作ったんだけど、\n食べてみる？",
-  "en": ""
+  "en": "I guess so. I just made\nthis. Want to try it?"
  },
  {
   "id": "cv41_02.008",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "食べる！\n○○も食べよ！",
-  "en": ""
+  "en": "Yes, please! You have\nsome too, ○○!"
  },
  {
   "id": "cv41_02.009",
   "box": "choice",
   "jp": "見事だ",
-  "en": ""
+  "en": "Superb."
  },
  {
   "id": "cv41_02.010",
   "box": "choice",
   "jp": "まあまあだ",
-  "en": ""
+  "en": "Not bad."
  },
  {
   "id": "cv41_02.011",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "ボクの本気はまだまだ\nこんなものじゃないんだけどね",
-  "en": ""
+  "en": "And that's nowhere near what\nI can do when I'm serious!"
  },
  {
   "id": "cv41_02.012",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "ま、今日のはまだ本気じゃないからね。\nでもいずれボクの全力を\n尽くした料理、食べさせてあげるよ",
-  "en": ""
+  "en": "Well, I wasn't serious today.\nOne of these days I'll let you\ntaste my cooking at full power!"
  },
  {
   "id": "cv41_02.013",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ジーニアスの料理のコツは？",
-  "en": ""
+  "en": "What's the secret to\nyour cooking, Genis?"
  },
  {
   "id": "cv41_02.014",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "下味をしっかりつけて、\n火加減さえ守れば、\n大抵美味しくなるもんだよ",
-  "en": ""
+  "en": "Season it properly beforehand\nand watch the heat, and most\nthings turn out tasty."
  },
  {
   "id": "cv41_02.015",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "なーるほど。\n…メモメモっと",
-  "en": ""
+  "en": "I seeee. ...Jot, jot, jot."
  },
  {
   "id": "cv41_02.016",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "簡単じゃん！",
-  "en": ""
+  "en": "That's easy!"
  },
  {
   "id": "cv41_02.017",
   "speaker": "パニール",
   "box": "line",
   "jp": "さっきの…なんですの？\nアーチェさん",
-  "en": ""
+  "en": "What was... that just\nnow? Was it Arche?"
  },
  {
   "id": "cv41_02.018",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "…さあ",
-  "en": ""
+  "en": "...Who knows."
  }
 ]

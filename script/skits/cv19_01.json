@@ -4,153 +4,153 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "キールさんて不満ばかりねぇ",
-  "en": ""
+  "en": "Keele does nothing but\ncomplain, doesn't he?"
  },
  {
   "id": "cv19_01.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "人に優しくするのが\n下手なだけだと思うよ",
-  "en": ""
+  "en": "I think he's just not very\ngood at being kind to people."
  },
  {
   "id": "cv19_01.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうねぇ。\n悪い子じゃないものね",
-  "en": ""
+  "en": "I suppose so. He isn't\na bad boy, after all."
  },
  {
   "id": "cv19_01.003",
   "speaker": "キール",
   "box": "line",
   "jp": "…この位置から見ると、\nあの星の衛星軌道に少しだけ\nブレがあるように見えるな",
-  "en": ""
+  "en": "...Seen from this position,\nthat star's satellite seems to\nwobble slightly in its orbit."
  },
  {
   "id": "cv19_01.004",
   "speaker": "キール",
   "box": "line",
   "jp": "これは、恒星への引力の影響が一定ではない\nという要素が計算に入ってないのか…、\nそれともぼくの観測モデルに問題があるのか？",
-  "en": ""
+  "en": "Did I fail to factor in that the\npull on the star varies? Or is\nthere a problem with my model?"
  },
  {
   "id": "cv19_01.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "なあ、キール。\nもやい結びってどうやるんだっけ？",
-  "en": ""
+  "en": "Hey, Keele. How do you\ntie a bowline knot again?"
  },
  {
   "id": "cv19_01.006",
   "speaker": "キール",
   "box": "line",
   "jp": "前に教えただろ？\n縄を貸せ",
-  "en": ""
+  "en": "I showed you before,\ndidn't I? Give me the rope."
  },
  {
   "id": "cv19_01.007",
   "speaker": "キール",
   "box": "line",
   "jp": "輪っかを作って、この部分に紐を通して…、\nホラ、こうするんだ",
-  "en": ""
+  "en": "You make a loop, pass the end\nthrough this part... There, like so."
  },
  {
   "id": "cv19_01.008",
   "speaker": "カイウス",
   "box": "line",
   "jp": "あ、そうだっけ、そうだっけ。\nこれでマストを固定出来るよ",
-  "en": ""
+  "en": "Oh, right, right, that's it!\nNow I can secure the mast."
  },
  {
   "id": "cv19_01.009",
   "speaker": "キール",
   "box": "line",
   "jp": "だったらもやい結びより\nマスト結びで固定した方がいい。\n結び方は…",
-  "en": ""
+  "en": "Then you'd be better off using\na mast knot than a bowline.\nThe way you tie it is..."
  },
  {
   "id": "cv19_01.010",
   "speaker": "キール",
   "box": "line",
   "jp": "ああ、もう！\nぼくがマニュアルを作っておいてやる",
-  "en": ""
+  "en": "Oh, for goodness' sake! I'll\njust write you a manual!"
  },
  {
   "id": "cv19_01.011",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、あの…、キール。\n予定航路となんだか位置がずれている\nような気がするんだけど…",
-  "en": ""
+  "en": "U-Um... Keele? I think our\nposition might be a little\noff from the planned route..."
  },
  {
   "id": "cv19_01.012",
   "speaker": "キール",
   "box": "line",
   "jp": "どれ、見せてみろ",
-  "en": ""
+  "en": "Here, let me see."
  },
  {
   "id": "cv19_01.013",
   "speaker": "キール",
   "box": "line",
   "jp": "…海流の計算は入ってるけど、\n風はその日その日で向きも強さも違う",
-  "en": ""
+  "en": "...The current's been factored in,\nbut the wind changes direction\nand strength from day to day."
  },
  {
   "id": "cv19_01.014",
   "speaker": "キール",
   "box": "line",
   "jp": "この程度のズレは簡単に修正出来るから\n心配なんていらないぞ",
-  "en": ""
+  "en": "A deviation this small is\neasy to correct, so\nthere's no need to worry."
  },
  {
   "id": "cv19_01.015",
   "speaker": "カイウス",
   "box": "line",
   "jp": "へへ、キールってなんだかんだで\n頼りになるよなぁ",
-  "en": ""
+  "en": "Heheh. When all's said\nand done, you're a guy\nwe can count on, Keele."
  },
  {
   "id": "cv19_01.016",
   "speaker": "キール",
   "box": "line",
   "jp": "ぼくは忙しいんだって！\nあまり頼りにするな",
-  "en": ""
+  "en": "I'm busy, I tell you! Don't\ncount on me too much!"
  },
  {
   "id": "cv19_01.017",
   "speaker": "ルカ",
   "box": "line",
   "jp": "う、うん。\nあの、教えてくれてありがとう",
-  "en": ""
+  "en": "O-Okay. Um, thank you\nfor explaining it to me."
  },
  {
   "id": "cv19_01.018",
   "speaker": "キール",
   "box": "line",
   "jp": "…まったく、世話のかかる奴らだ",
-  "en": ""
+  "en": "...Good grief, what\na handful they are."
  },
  {
   "id": "cv19_01.019",
   "speaker": "キール",
   "box": "line",
   "jp": "さて、やはり手持ちの望遠鏡じゃあ\n観測に限界があるな。\nでも反射望遠鏡は高いし…",
-  "en": ""
+  "en": "Now then, there's only so much I\ncan observe with a hand telescope.\nBut a reflector's expensive..."
  },
  {
   "id": "cv19_01.020",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ね？\nキール、いい人でしょ？",
-  "en": ""
+  "en": "See? Keele's a nice\nperson, isn't he?"
  },
  {
   "id": "cv19_01.021",
   "speaker": "パニール",
   "box": "line",
   "jp": "ホント。\n母性くすぐっちゃうわね",
-  "en": ""
+  "en": "He really is. He does bring\nout the mother in me!"
  }
 ]

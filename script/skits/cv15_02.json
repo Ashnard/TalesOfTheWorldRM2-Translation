@@ -16,83 +16,83 @@
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "クラトス殿か。\nこれは失敬しました",
-  "en": ""
+  "en": "Ah, Kratos. Please\nforgive my manners."
  },
  {
   "id": "cv15_02.003",
   "speaker": "クラトス",
   "box": "line",
   "jp": "考え事をしていたようだな。\n邪魔をした…",
-  "en": ""
+  "en": "You seem to have been deep in\nthought. I have disturbed you..."
  },
  {
   "id": "cv15_02.004",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "いや、大した事ではありません。\n剣をいかに上手く使うかを考えていました",
-  "en": ""
+  "en": "Not at all. I was merely considering\nhow best to use my sword."
  },
  {
   "id": "cv15_02.005",
   "speaker": "クラトス",
   "box": "line",
   "jp": "光明は見えたか？",
-  "en": ""
+  "en": "Did you find an answer?"
  },
  {
   "id": "cv15_02.006",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "僅かながら。\nですが、私の技量ではまだまだです",
-  "en": ""
+  "en": "A glimmer of one. But my\nskill still falls far short."
  },
  {
   "id": "cv15_02.007",
   "speaker": "アニス",
   "box": "line",
   "jp": "ウッドロウ様〜☆\nお疲れとかじゃないですかぁ？\n肩、おもみしま〜す",
-  "en": ""
+  "en": "Woodrow, dearest! Aren't you\ntired? Let me rub your shoulders!"
  },
  {
   "id": "cv15_02.008",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ははは、いや、気持ちだけ頂いておくよ、\nアニス君",
-  "en": ""
+  "en": "Hahaha, no, but thank you\nfor the thought, Anise."
  },
  {
   "id": "cv15_02.009",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "これからもう少し剣の稽古を\nしようと思ってるからね。\nでは、クラトス殿、失礼します",
-  "en": ""
+  "en": "I mean to train with my\nsword a little longer. If\nyou'll excuse me, Kratos."
  },
  {
   "id": "cv15_02.010",
   "speaker": "アニス",
   "box": "line",
   "jp": "ぶ〜…、また逃げられた…。\nアニスちゃんの勘では、絶対いい所の\nボンボンなのになぁ",
-  "en": ""
+  "en": "Boo... He got away again...\nAnise's instincts say he's\nDEFINITELY a rich man's son!"
  },
  {
   "id": "cv15_02.011",
   "speaker": "すず",
   "box": "line",
   "jp": "…さすがアニスさんの嗅覚です。\n私の調べによると、\nウッドロウさんは某国の皇太子かと…",
-  "en": ""
+  "en": "...Your nose is keen, Anise. My\ninquiries suggest Woodrow is the\ncrown prince of a certain land."
  },
  {
   "id": "cv15_02.012",
   "speaker": "クラトス",
   "box": "line",
   "jp": "…あの言葉使いからして、\n本人はその事を隠しているのだろう。\nその話は言いふらすべきではないな、すずよ",
-  "en": ""
+  "en": "...From the way he speaks, he\nmust be hiding it. You should\nnot spread that around, Suzu."
  },
  {
   "id": "cv15_02.013",
   "speaker": "すず",
   "box": "line",
   "jp": "はい、心得ております",
-  "en": ""
+  "en": "Yes. I understand."
  }
 ]

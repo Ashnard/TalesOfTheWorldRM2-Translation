@@ -4,172 +4,172 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "なあ、坊主。\n船長に挨拶したいんだけど、\nどこいるのか知らないか？",
-  "en": ""
+  "en": "Hey, boy. I wanna say hello to the\ncaptain. Know where I can find him?"
  },
  {
   "id": "cv10_01.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "へぇ、船長をお探しなんですか。\nだったらもう少し礼儀正しくした方が\nよろしいかと思いますよ",
-  "en": ""
+  "en": "Oh, you're looking for the captain?\nIn that case, I think a few more\nmanners would serve you well."
  },
  {
   "id": "cv10_01.002",
   "box": "other",
   "jp": "（………？\n　なんだぁ、この感じは…？）",
-  "en": ""
+  "en": "(.........? What is this feeling...?)"
  },
  {
   "id": "cv10_01.003",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そ、そっちこそ年長者に対する態度ってのが\n全然なってねーよ",
-  "en": ""
+  "en": "Y-You're one to talk. That's\nno way to treat your elders!"
  },
  {
   "id": "cv10_01.004",
   "speaker": "ルーク",
   "box": "line",
   "jp": "んで、船長はどこいるんだ？",
-  "en": ""
+  "en": "So, where's the captain?"
  },
  {
   "id": "cv10_01.005",
   "box": "choice",
   "jp": "チャットを指差す",
-  "en": ""
+  "en": "Point at Chat"
  },
  {
   "id": "cv10_01.006",
   "box": "choice",
   "jp": "肩をすくめる",
-  "en": ""
+  "en": "Shrug"
  },
  {
   "id": "cv10_01.007",
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんだ？\nこの坊主がどうかしたのか？",
-  "en": ""
+  "en": "What? What about this boy?"
  },
  {
   "id": "cv10_01.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "○○、\n余計な事は教えなくて結構ですよ",
-  "en": ""
+  "en": "○○, there's no need to tell him\nanything he doesn't have to know."
  },
  {
   "id": "cv10_01.009",
   "speaker": "ルーク",
   "box": "line",
   "jp": "なんだよ、○○。\nなんで半笑いなんだ？",
-  "en": ""
+  "en": "What, ○○? What's\nwith that half-smile?"
  },
  {
   "id": "cv10_01.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "さあ？\n呆れてるんじゃないですか？",
-  "en": ""
+  "en": "Who can say? Perhaps it's disbelief."
  },
  {
   "id": "cv10_01.011",
   "speaker": "ガイ",
   "box": "line",
   "jp": "な、なあ、ちょっといいか？",
-  "en": ""
+  "en": "S-Say, can I ask you something?"
  },
  {
   "id": "cv10_01.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "なんでしょう",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "cv10_01.013",
   "speaker": "ガイ",
   "box": "line",
   "jp": "おまえ…",
-  "en": ""
+  "en": "Are you..."
  },
  {
   "id": "cv10_01.014",
   "speaker": "ガイ",
   "box": "line",
   "jp": "いや、キミは、ひょっとして\n女の子なのか？",
-  "en": ""
+  "en": "I mean, could it be\nthat you're a girl?"
  },
  {
   "id": "cv10_01.015",
   "speaker": "ルーク",
   "box": "line",
   "jp": "は？　マジで？",
-  "en": ""
+  "en": "Huh? Seriously?"
  },
  {
   "id": "cv10_01.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "その通りですよ。\nボクは女性ですし、\n見ての通りまだ子どもです",
-  "en": ""
+  "en": "That's right. I'm a girl, and\nas you can see, still a child."
  },
  {
   "id": "cv10_01.017",
   "speaker": "チャット",
   "box": "line",
   "jp": "ですが、この船の持ち主にして\n船長です。\nそれが何か？",
-  "en": ""
+  "en": "However, I'm also the\nowner and captain of this\nship. Is there a problem?"
  },
  {
   "id": "cv10_01.018",
   "speaker": "ガイ",
   "box": "line",
   "jp": "そ、それは失礼したね。\nうん、本当に連れが失礼した。\nじゃあ俺はこれで…",
-  "en": ""
+  "en": "P-Pardon me. Yes, my\nfriend here was really rude.\nWell, I'll just be going..."
  },
  {
   "id": "cv10_01.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "？？\n慌ててどうされたんですか？",
-  "en": ""
+  "en": "?? What's his hurry?"
  },
  {
   "id": "cv10_01.020",
   "speaker": "ルーク",
   "box": "line",
   "jp": "…まあ、あいつにも\n事情ってもんがあんのさ",
-  "en": ""
+  "en": "...Well, he's got his reasons."
  },
  {
   "id": "cv10_01.021",
   "speaker": "ルーク",
   "box": "line",
   "jp": "んで、誰が船長だって？",
-  "en": ""
+  "en": "So, who's the captain, did you say?"
  },
  {
   "id": "cv10_01.022",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクが、です！",
-  "en": ""
+  "en": "I am!"
  },
  {
   "id": "cv10_01.023",
   "speaker": "ルーク",
   "box": "line",
   "jp": "あ、そ。\nまあいいや…",
-  "en": ""
+  "en": "Uh-huh. Well, whatever..."
  },
  {
   "id": "cv10_01.024",
   "speaker": "ルーク",
   "box": "line",
   "jp": "お〜い船長〜、どこだ〜？",
-  "en": ""
+  "en": "Heeey, Captaaain!\nWhere are youuu?"
  },
  {
   "id": "cv10_01.025",

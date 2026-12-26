@@ -4,40 +4,40 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "アニスの故郷は、\nここを越えた先なんですよ",
-  "en": ""
+  "en": "Anise's hometown lies just past\nthese mountains, you know."
  },
  {
   "id": "ev2702.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まだ、彼女は幼い。\n家を嫌っているなんて事を言ってますが\n親が恋しくないわけがありませんよ",
-  "en": ""
+  "en": "She is still young. She may say\nshe hates her home, but she can't\npossibly not miss her parents."
  },
  {
   "id": "ev2702.002",
   "box": "choice",
   "jp": "うなずく",
-  "en": ""
+  "en": "Nod"
  },
  {
   "id": "ev2702.003",
   "box": "choice",
   "jp": "首をかしげる",
-  "en": ""
+  "en": "Tilt your head"
  },
  {
   "id": "ev2702.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ふむ。\nあなたもそう思いますか",
-  "en": ""
+  "en": "Hmm. So you think so, too."
  },
  {
   "id": "ev2702.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあ、かくいう私には\nピンとこない感情ですが",
-  "en": ""
+  "en": "Mind you, it's a feeling that\ndoesn't quite click with me, either."
  },
  {
   "id": "ev2702.006",
@@ -51,27 +51,27 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "といったところで、\nディセンダーたるあなたに\nそういう人の情がどこまで通じるのか…",
-  "en": ""
+  "en": "Then again, I do wonder how far\nsuch human feelings get through\nto a Descender like you..."
  },
  {
   "id": "ev2702.008",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあいいでしょう",
-  "en": ""
+  "en": "Well, no matter."
  },
  {
   "id": "ev2702.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "彼女は優秀な人形士とはいえ、\n一人でこの道は危険です",
-  "en": ""
+  "en": "She may be a gifted puppeteer, but\nthis road is dangerous for her alone."
  },
  {
   "id": "ev2702.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "急ぎましょう",
-  "en": ""
+  "en": "Let's hurry."
  }
 ]

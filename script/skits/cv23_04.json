@@ -4,124 +4,124 @@
   "speaker": "イリア",
   "box": "line",
   "jp": "ちょーっと、セネル！\n釣りって何？\n釣れなくてちっとも面白くないじゃん！",
-  "en": ""
+  "en": "Hey, Senel! What's the deal\nwith fishing? I'm not catching\nanything, and it's sooo boring!"
  },
  {
   "id": "cv23_04.001",
   "speaker": "セネル",
   "box": "line",
   "jp": "…おまえみたいな\nせっかちな性格だと楽しめないだろう",
-  "en": ""
+  "en": "...Someone as impatient as\nyou isn't going to enjoy it."
  },
  {
   "id": "cv23_04.002",
   "box": "other",
   "jp": "むかっ！",
-  "en": ""
+  "en": "Grrr!"
  },
  {
   "id": "cv23_04.003",
   "speaker": "セネル",
   "box": "line",
   "jp": "素もぐりならどうだ？\n泳ぎながらモリを使って、\n魚を捕まえるんだ",
-  "en": ""
+  "en": "How about free diving?\nYou swim around and\ncatch fish with a harpoon."
  },
  {
   "id": "cv23_04.004",
   "speaker": "セネル",
   "box": "line",
   "jp": "おまえはこっちの方が\n向いてる気がするんだが",
-  "en": ""
+  "en": "I get the feeling\nthat'd suit you better."
  },
  {
   "id": "cv23_04.005",
   "speaker": "イリア",
   "box": "line",
   "jp": "なーるほど。\nよっし、ルカ誘ってやってみるかな",
-  "en": ""
+  "en": "Ohhh, gotcha. All right! Maybe I'll\ndrag Ruca along and give it a try."
  },
  {
   "id": "cv23_04.006",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あ、あたしも潜りたい！\nアワビとか海老とか、\n高く売れるんでしょ？",
-  "en": ""
+  "en": "Oh, I wanna dive too!\nAbalone, lobster... that\nstuff sells for a lot, right?"
  },
  {
   "id": "cv23_04.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "まあ、それなりにな。\nだが素もぐりで取れる量なんて\nしれたものだぞ",
-  "en": ""
+  "en": "Well, a fair amount. But\nthere's only so much you\ncan catch by free diving."
  },
  {
   "id": "cv23_04.008",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "商売ベースにするには\nどうすればいいのかしら？",
-  "en": ""
+  "en": "So what would I have to do\nto make a business out of it?"
  },
  {
   "id": "cv23_04.009",
   "speaker": "セネル",
   "box": "line",
   "jp": "だったら漁だろう",
-  "en": ""
+  "en": "Then you'd want commercial fishing."
  },
  {
   "id": "cv23_04.010",
   "speaker": "セネル",
   "box": "line",
   "jp": "仕掛けを大規模に設置するんだ。\n回収には手間が掛かるが、\n遠洋まで出ればかなり獲れるはずだ",
-  "en": ""
+  "en": "You set traps on a large scale.\nHauling them in is work, but far\nout at sea you'd catch plenty."
  },
  {
   "id": "cv23_04.011",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あら、それはいいわね☆\nギルドで依頼出してみようかな。\n「漁師仲間募集」ってね",
-  "en": ""
+  "en": "Ooh, I like it! Maybe I'll post\na request with the guild.\n\"Fishing crew wanted\"!"
  },
  {
   "id": "cv23_04.012",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ、俺、釣り好きだな。\n一匹もつれないけど",
-  "en": ""
+  "en": "Oh, I love fishing! Never\ncaught a single one, though."
  },
  {
   "id": "cv23_04.013",
   "speaker": "セネル",
   "box": "line",
   "jp": "ルアーの問題か？\nいや、ポイントをこまめに変えて\n糸を垂らせば釣れなくはないと思うが…",
-  "en": ""
+  "en": "Is it your lure? No, if you keep\nchanging spots and dropping your\nline, you should get something..."
  },
  {
   "id": "cv23_04.014",
   "speaker": "スタン",
   "box": "line",
   "jp": "いや、そういう意味じゃなくて、\nいつも俺寝ちゃうんだ。\n釣りしながら…",
-  "en": ""
+  "en": "No, that's not what I mean. I always\nfall asleep. While I'm fishing..."
  },
  {
   "id": "cv23_04.015",
   "speaker": "セネル",
   "box": "line",
   "jp": "…釣り仲間と一緒に行けばいい。\n起こしてもらえる",
-  "en": ""
+  "en": "...Go with a fishing buddy.\nThey'll wake you up."
  },
  {
   "id": "cv23_04.016",
   "speaker": "スタン",
   "box": "line",
   "jp": "なーるほど！\nさすがマリントルーパーだな！\nありがとう、参考にするよ",
-  "en": ""
+  "en": "Oh, I get it! That's a marine trooper\nfor you! Thanks, I'll remember that!"
  },
  {
   "id": "cv23_04.017",
   "speaker": "セネル",
   "box": "line",
   "jp": "…俺はこんなアドバイスの為に\nこの船に来たのか？",
-  "en": ""
+  "en": "...Did I come aboard this ship\njust to give advice like this?"
  }
 ]

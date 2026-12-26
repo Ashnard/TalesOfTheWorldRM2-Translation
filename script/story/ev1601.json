@@ -4,76 +4,76 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "さて、今回の依頼は\n「トライライト・モス」の入手です",
-  "en": ""
+  "en": "Now then, this request is to\nobtain some trilight moss."
  },
  {
   "id": "ev1601.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "サンゴの森に行けば手に入るそうですが、\nかなり奥まで行かないと\n駄目みたいですね",
-  "en": ""
+  "en": "I'm told you can get it in\nthe Coral Woods, but you'll\nhave to go in quite deep."
  },
  {
   "id": "ev1601.002",
   "speaker": "フィリア",
   "box": "line",
   "jp": "今年は「泡吹きサンゴ」が異常繁殖して\n奥への道が塞がっています",
-  "en": ""
+  "en": "The bubble coral has spread\nout of control this year and\nis blocking the way further in."
  },
  {
   "id": "ev1601.003",
   "speaker": "フィリア",
   "box": "line",
   "jp": "トライライト・モス採取の為には、\nその向こう側に行かないといけません",
-  "en": ""
+  "en": "To collect the trilight moss, we'll\nhave to get to the other side of it."
  },
  {
   "id": "ev1601.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "何とか手前で見つかればいいですけど\n念の為、フィリアさんとウッドロウさんが\n同行します",
-  "en": ""
+  "en": "I hope you find some before\nthen, but just in case, Philia\nand Woodrow will go with you."
  },
  {
   "id": "ev1601.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "本来は、貴重な種だから\n破壊するのはしのびないが、\n今はなりふり構っている場合ではない",
-  "en": ""
+  "en": "It pains me to destroy so rare a\nspecies, but this is no time to\nbe particular about our methods."
  },
  {
   "id": "ev1601.006",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "是非とも協力させてもらいたい",
-  "en": ""
+  "en": "By all means, allow me\nto lend you my aid."
  },
  {
   "id": "ev1601.007",
   "speaker": "フィリア",
   "box": "line",
   "jp": "泡吹きサンゴは、\nちょっとやそっとでは除去出来ません",
-  "en": ""
+  "en": "Bubble coral can't be removed\nby any ordinary means."
  },
  {
   "id": "ev1601.008",
   "speaker": "フィリア",
   "box": "line",
   "jp": "私は、その除去方法を知っていますので\nお役に立てるかと思います",
-  "en": ""
+  "en": "I know how to remove it, so\nI believe I can be of help."
  },
  {
   "id": "ev1601.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "以上で説明は終わります。\nでは、お気をつけて",
-  "en": ""
+  "en": "That concludes the\nexplanation. Do take care."
  },
  {
   "id": "ev1601.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "私はここに残って、\n「人の真似事をする花」について調べておくわ。\nそれじゃ、気をつけてね",
-  "en": ""
+  "en": "I'll stay here and look into\nthe flower that mimics\npeople. Be careful out there."
  }
 ]

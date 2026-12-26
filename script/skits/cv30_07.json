@@ -22,35 +22,35 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "ナニ？\n二人とも、喋るの嫌いなの？\nそれともボクがキライ？",
-  "en": ""
+  "en": "What's up? Do you two hate\ntalking? Or is it ME you hate?"
  },
  {
   "id": "cv30_07.004",
   "speaker": "ティア",
   "box": "line",
   "jp": "いえ、そんな事ないわ",
-  "en": ""
+  "en": "No, it's nothing like that."
  },
  {
   "id": "cv30_07.005",
   "speaker": "セネル",
   "box": "line",
   "jp": "…ただ、口下手なだけだ",
-  "en": ""
+  "en": "...We're just not good\nwith words, that's all."
  },
  {
   "id": "cv30_07.006",
   "speaker": "マオ",
   "box": "line",
   "jp": "ええ〜？　だからって\n黙らなくたっていいじゃない！\n何かお話しよ〜ヨ",
-  "en": ""
+  "en": "Whaaat? That doesn't mean\nyou have to go silent! C'mon,\nlet's chat about something!"
  },
  {
   "id": "cv30_07.007",
   "speaker": "セネル",
   "box": "line",
   "jp": "あ、ああ………",
-  "en": ""
+  "en": "Y-Yeah, sure........."
  },
  {
   "id": "cv30_07.008",
@@ -63,27 +63,27 @@
   "speaker": "マオ",
   "box": "line",
   "jp": "いきなり聞く態勢に入らないでヨ！",
-  "en": ""
+  "en": "Don't just switch straight\nto listening mode!"
  },
  {
   "id": "cv30_07.010",
   "speaker": "マオ",
   "box": "line",
   "jp": "ティアは、何か話ないの？",
-  "en": ""
+  "en": "Tear, don't you have\nanything to talk about?"
  },
  {
   "id": "cv30_07.011",
   "speaker": "ティア",
   "box": "line",
   "jp": "無いわ。\nごめんなさい",
-  "en": ""
+  "en": "No, I don't. I'm sorry."
  },
  {
   "id": "cv30_07.012",
   "speaker": "マオ",
   "box": "line",
   "jp": "…ガッカリだよ",
-  "en": ""
+  "en": "...What a letdown."
  }
 ]

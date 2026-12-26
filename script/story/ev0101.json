@@ -4,41 +4,41 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "この依頼を受けてくれるんですってね？\nでは、簡単に説明しておきます",
-  "en": ""
+  "en": "So you're taking on this\nrequest? Then let me give\nyou a brief explanation."
  },
  {
   "id": "ev0101.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "グランマニエの船が、\n所属不明の何者かに襲撃されたのは\n知っての通り",
-  "en": ""
+  "en": "As you know, a ship from\nGrandmanier was attacked by\nassailants of unknown affiliation."
  },
  {
   "id": "ev0101.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "グランマニエの要人らしき者が船を捨て\nアメールの洞窟へ向かったのを\n確認しました",
-  "en": ""
+  "en": "We saw what appeared to be\nGrandmanier dignitaries abandon\nship and head for Amer Cave."
  },
  {
   "id": "ev0101.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたにはアメールの洞窟に向かって\nグランマニエの要人を保護してきて\nもらいます",
-  "en": ""
+  "en": "You are to go to Amer Cave, find\nthe dignitaries from Grandmanier,\nand bring them to safety."
  },
  {
   "id": "ev0101.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "よろしいですか？",
-  "en": ""
+  "en": "Is that clear?"
  },
  {
   "id": "ev0101.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、早速救助に向かってください",
-  "en": ""
+  "en": "Then please set out on\nthe rescue at once."
  }
 ]

@@ -4,75 +4,75 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "○○さん、いいところに！",
-  "en": ""
+  "en": "○○, you're just\nthe person I need!"
  },
  {
   "id": "ev2109.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "クロエさんとアニスさんとファラさんが\nいないんです",
-  "en": ""
+  "en": "Chloe, Anise and\nFarah are all missing!"
  },
  {
   "id": "ev2109.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "無断で船を下りたようなんですが、\nあなたのその顔だと、\nやっぱり、心当たりはないみたいですね",
-  "en": ""
+  "en": "They seem to have left the ship\nwithout permission. And from your\nface, I see you have no idea either."
  },
  {
   "id": "ev2109.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "ああ、もう！　こんな時に！！\n船長に無断で船から離れるなんて！\nこれはもう反逆罪ですよ！",
-  "en": ""
+  "en": "Argh, honestly! At a time like\nthis!! Leaving the ship without\ntelling the captain! This is mutiny!"
  },
  {
   "id": "ev2109.004",
   "box": "choice",
   "jp": "本気？",
-  "en": ""
+  "en": "Are you serious?"
  },
  {
   "id": "ev2109.005",
   "box": "choice",
   "jp": "バカな事を！",
-  "en": ""
+  "en": "Don't be ridiculous!"
  },
  {
   "id": "ev2109.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "…もちろん本気じゃありませんよ",
-  "en": ""
+  "en": "...Of course I'm not serious."
  },
  {
   "id": "ev2109.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "苦楽を共にした子分がただの一度の\n気まぐれで船を出たからって、\n板を渡らせるような事をするもんですか",
-  "en": ""
+  "en": "As if I'd make underlings who've\nshared my joys and hardships walk\nthe plank over one little whim."
  },
  {
   "id": "ev2109.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "ひいおじいさんなら、\nそういうことはしないでしょうからね",
-  "en": ""
+  "en": "I'm sure my great-grandfather would\nnever have done such a thing."
  },
  {
   "id": "ev2109.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "お、怒らないで下さい！",
-  "en": ""
+  "en": "D-Don't get angry!"
  },
  {
   "id": "ev2109.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "海賊頭目への命令違反は、\n板を渡らせて海へ落っことす\nしきたりなんですから…",
-  "en": ""
+  "en": "By tradition, anyone who disobeys\nthe pirate chief walks the plank\nand gets dropped into the sea..."
  },
  {
   "id": "ev2109.011",
@@ -86,34 +86,34 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクだって苦楽を共にした子分を\n処刑したくなんてありません",
-  "en": ""
+  "en": "I don't want to execute\nunderlings who've shared my\njoys and hardships, either."
  },
  {
   "id": "ev2109.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "今の発言は…、その…、\nキャプテンとしての見栄みたいなものです。\n本気なんかじゃありませんてば…",
-  "en": ""
+  "en": "What I said just now... was, well...\na captain keeping up appearances.\nI didn't really mean it..."
  },
  {
   "id": "ev2109.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "とにかく、一人ならともかく、\n三人同時というのは、\nただ事じゃありません",
-  "en": ""
+  "en": "Anyway, one of them would\nbe one thing, but three at the\nsame time is no small matter."
  },
  {
   "id": "ev2109.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "これはボクのキャプテンとしての\n器量を試されているのかもしれない…",
-  "en": ""
+  "en": "Perhaps this is a test of\nmy worth as a captain..."
  },
  {
   "id": "ev2109.016",
   "speaker": "セネル",
   "box": "line",
   "jp": "クロエ…。\nまさか、あいつ…",
-  "en": ""
+  "en": "Chloe... Don't tell me she's..."
  }
 ]

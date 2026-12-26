@@ -4,89 +4,89 @@
   "speaker": "カイウス",
   "box": "line",
   "jp": "そういえば記憶喪失…だって？\n大変だよなぁ、大丈夫か？",
-  "en": ""
+  "en": "Hey, I heard you lost your memory.\nThat's rough. Are you okay?"
  },
  {
   "id": "ev0016.001",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうそう、記憶がないなんて、\nどれほど辛い事かあたしにはわからないけど、\n元気出してね！",
-  "en": ""
+  "en": "That's right. I can't imagine\nhow hard it must be to have\nno memories, but cheer up!"
  },
  {
   "id": "ev0016.002",
   "box": "choice",
   "jp": "笑顔で返す",
-  "en": ""
+  "en": "Smile back"
  },
  {
   "id": "ev0016.003",
   "box": "choice",
   "jp": "うつむく",
-  "en": ""
+  "en": "Look down"
  },
  {
   "id": "ev0016.004",
   "speaker": "カイウス",
   "box": "line",
   "jp": "何だか笑顔が固いな。\nおまえ、無理してるんじゃないか？\n無神経な事言わない方がよかったな",
-  "en": ""
+  "en": "That smile looks kinda stiff. You're\nforcing it, aren't you? Guess we\nshouldn't have been so tactless."
  },
  {
   "id": "ev0016.005",
   "speaker": "カイウス",
   "box": "line",
   "jp": "ほら、ルビア、\nおまえが変な事を言うから！",
-  "en": ""
+  "en": "See, Rubia? This is because\nyou said something weird!"
  },
  {
   "id": "ev0016.006",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あら、あたしの言葉が\n無神経だったって言うつもり？",
-  "en": ""
+  "en": "Oh? Are you trying to say\nthat my words were tactless?"
  },
  {
   "id": "ev0016.007",
   "speaker": "カイウス",
   "box": "line",
   "jp": "そんな事言ってないだろ！",
-  "en": ""
+  "en": "I never said that!"
  },
  {
   "id": "ev0016.008",
   "speaker": "ルビア",
   "box": "line",
   "jp": "言ったようなものじゃない！",
-  "en": ""
+  "en": "You as good as said it!"
  },
  {
   "id": "ev0016.009",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あれ…？　下手な慰めなんて\nしない方がよかったかしら。\nねえ、カイウス？",
-  "en": ""
+  "en": "Oh...? Maybe clumsy\ncomforting was a mistake.\nDon't you think so, Caius?"
  },
  {
   "id": "ev0016.010",
   "speaker": "カイウス",
   "box": "line",
   "jp": "オレのせいだってのかよ！",
-  "en": ""
+  "en": "So you're saying it's my fault!?"
  },
  {
   "id": "ev0016.011",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうは言ってないけど、\nでも、そう言おうかなぁとは\n思っていたわよ",
-  "en": ""
+  "en": "I'm not saying that. Although I\nwas thinking that I might say it."
  },
  {
   "id": "ev0016.012",
   "speaker": "カイウス",
   "box": "line",
   "jp": "何だよ、それは！\nおまえの慰めより、オレの方が\nずっとマシだって！",
-  "en": ""
+  "en": "What's that supposed to mean!?\nI'm way better at cheering\npeople up than you are!"
  },
  {
   "id": "ev0016.013",
@@ -100,20 +100,20 @@
   "speaker": "ルビア",
   "box": "line",
   "jp": "…あ、ごめんなさい。\nカイウスって、\n見ての通りとっても口が悪いの",
-  "en": ""
+  "en": "...Oh, I'm sorry. As you can see,\nCaius has a terribly foul mouth."
  },
  {
   "id": "ev0016.015",
   "speaker": "カイウス",
   "box": "line",
   "jp": "幼馴染じゃなかったら、\n誰が護衛なんかしてやるかってんだ",
-  "en": ""
+  "en": "If we weren't childhood friends, no\nway would I be your bodyguard."
  },
  {
   "id": "ev0016.016",
   "speaker": "ルビア",
   "box": "line",
   "jp": "カイウスが、勝手に付いて\n来たんじゃないの…",
-  "en": ""
+  "en": "You're the one who decided\nto tag along, Caius..."
  }
 ]

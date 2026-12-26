@@ -4,151 +4,151 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "はいはい、なーんか集まってるわねぇ。\nいいわよ〜、質問があるなら\n挙手にてどうぞ",
-  "en": ""
+  "en": "All right, all right, quite a crowd\nwe've got here. If you have a\nquestion, raise your hand!"
  },
  {
   "id": "cv04_01.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "はい。\nではまず私から",
-  "en": ""
+  "en": "Yes. I'll go first, then."
  },
  {
   "id": "cv04_01.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "なぜ男の名前を名乗っているの？",
-  "en": ""
+  "en": "Why do you go by a man's name?"
  },
  {
   "id": "cv04_01.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "面白いからよ。\n男と誤解されてね。\n以上！　はい、次！",
-  "en": ""
+  "en": "Because it's fun. People take me\nfor a man. That's all! Okay, next!"
  },
  {
   "id": "cv04_01.004",
   "speaker": "キール",
   "box": "line",
   "jp": "はい、次はぼくだ",
-  "en": ""
+  "en": "Yes, I'm next."
  },
  {
   "id": "cv04_01.005",
   "speaker": "キール",
   "box": "line",
   "jp": "あんたの科学的業績は結構なものだが、\nなぜ以前のギルドでは疎まれてた？",
-  "en": ""
+  "en": "Your scientific achievements\nare impressive, so why did\nyour last guild shun you?"
  },
  {
   "id": "cv04_01.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "さあ？　私の事、ギルドの長が\n嫌ってたからじゃない？",
-  "en": ""
+  "en": "Who knows? Maybe because the\nhead of the guild hated me?"
  },
  {
   "id": "cv04_01.007",
   "speaker": "ルビア",
   "box": "line",
   "jp": "はい、次、あたし！\nなぜギルドで働くの？",
-  "en": ""
+  "en": "Ooh, me next! Why do\nyou work at a guild?"
  },
  {
   "id": "cv04_01.008",
   "speaker": "ルビア",
   "box": "line",
   "jp": "有名な学者さんだったら、\nギルドで働かず、もっと別の所で\n働けばいいんじゃないかしら？",
-  "en": ""
+  "en": "If you're such a famous scholar,\ncouldn't you work somewhere\nbetter than a guild?"
  },
  {
   "id": "cv04_01.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "軍の研究施設で働いた事あったけど、\n好き勝手しちゃあ怒られるのよね。\nそんなの面白くないじゃない",
-  "en": ""
+  "en": "I did work at a military lab once,\nbut they get mad when you do as\nyou please. Where's the fun in that?"
  },
  {
   "id": "cv04_01.010",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ほい、次",
-  "en": ""
+  "en": "Okay, next."
  },
  {
   "id": "cv04_01.011",
   "speaker": "コレット",
   "box": "line",
   "jp": "はい、私もいいかなぁ？",
-  "en": ""
+  "en": "Um, can I ask one too?"
  },
  {
   "id": "cv04_01.012",
   "speaker": "コレット",
   "box": "line",
   "jp": "犬派？　猫派？",
-  "en": ""
+  "en": "Are you a dog person?\nOr a cat person?"
  },
  {
   "id": "cv04_01.013",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あら、二択じゃないと駄目？\n好きな生き物は研究対象全般\nなんだけどね",
-  "en": ""
+  "en": "Oh, do I have to pick one?\nThe creatures I like are\nresearch subjects in general."
  },
  {
   "id": "cv04_01.014",
   "box": "choice",
   "jp": "世界樹をどう思う？",
-  "en": ""
+  "en": "Thoughts on the World Tree?"
  },
  {
   "id": "cv04_01.015",
   "box": "choice",
   "jp": "やる気はあるのか？",
-  "en": ""
+  "en": "Are you even motivated?"
  },
  {
   "id": "cv04_01.016",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "どうとも思わないわね。\nま、必要な人には必要なんでしょう",
-  "en": ""
+  "en": "I don't think anything of\nit. I suppose it matters to\nthe people it matters to."
  },
  {
   "id": "cv04_01.017",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "具体性に欠く質問ね",
-  "en": ""
+  "en": "That question lacks specifics."
  },
  {
   "id": "cv04_01.018",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "何に対してなのか、そして\n「ある」「なし」の二元論的で\n答えていいものかしら",
-  "en": ""
+  "en": "Motivated for what? And can\nit really be answered with a\nsimple binary of \"yes\" or \"no\"?"
  },
  {
   "id": "cv04_01.019",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "もっと条件を限定して\nもらいたいものね",
-  "en": ""
+  "en": "I'd like you to narrow down\nthe conditions a little more."
  },
  {
   "id": "cv04_01.020",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "他に質問は？",
-  "en": ""
+  "en": "Any other questions?"
  },
  {
   "id": "cv04_01.021",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ありゃりゃ、\nまだまだあるみたいね〜…",
-  "en": ""
+  "en": "Yikes, looks like there\nare plenty more to go..."
  }
 ]

@@ -4,47 +4,47 @@
   "speaker": "ミント",
   "box": "line",
   "jp": "クレスさん、後は任せておいて下さいね。\n何かあったら、すぐ法術でお助けしますから",
-  "en": ""
+  "en": "Leave the rear to me, Cress. If\nanything happens, I'll help you\nright away with my healing arts."
  },
  {
   "id": "cv27_05.001",
   "speaker": "クレス",
   "box": "line",
   "jp": "ありがとう、ミント。\n僕も君に敵を近寄らせないよ",
-  "en": ""
+  "en": "Thank you, Mint. And I won't\nlet any enemies get near you."
  },
  {
   "id": "cv27_05.002",
   "speaker": "ミント",
   "box": "line",
   "jp": "ありがとうございます、クレスさん",
-  "en": ""
+  "en": "Thank you very much, Cress."
  },
  {
   "id": "cv27_05.003",
   "box": "other",
   "jp": "（でも……お互い様、ですか……）",
-  "en": ""
+  "en": "(But...... we're just helping\neach other out, are we......?)"
  },
  {
   "id": "cv27_05.004",
   "speaker": "クレス",
   "box": "line",
   "jp": "ん？\nミント、どうかしたかい？",
-  "en": ""
+  "en": "Hm? Is something wrong, Mint?"
  },
  {
   "id": "cv27_05.005",
   "speaker": "ミント",
   "box": "line",
   "jp": "いいえ、なんでもありません",
-  "en": ""
+  "en": "No, it's nothing at all."
  },
  {
   "id": "cv27_05.006",
   "speaker": "クレス",
   "box": "line",
   "jp": "そうかい？\nよし、じゃあ、行こう！",
-  "en": ""
+  "en": "Is that so? All right, then let's go!"
  }
 ]

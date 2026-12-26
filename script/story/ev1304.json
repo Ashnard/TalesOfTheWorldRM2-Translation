@@ -4,27 +4,27 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "お帰りなさいませ…？",
-  "en": ""
+  "en": "Welcome back...?"
  },
  {
   "id": "ev1304.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "カノンノ。\n泣いてるの？",
-  "en": ""
+  "en": "Kanonno. Are you crying?"
  },
  {
   "id": "ev1304.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "ev1304.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "カノンノ…",
-  "en": ""
+  "en": "Kanonno..."
  }
 ]

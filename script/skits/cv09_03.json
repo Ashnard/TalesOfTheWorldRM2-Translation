@@ -4,77 +4,77 @@
   "speaker": "スパーダ",
   "box": "line",
   "jp": "…なーんか腹減らねェ？",
-  "en": ""
+  "en": "...Man, is anybody else hungry?"
  },
  {
   "id": "cv09_03.001",
   "speaker": "リオン",
   "box": "line",
   "jp": "減っていない。\n食事の時間まで我慢するんだな",
-  "en": ""
+  "en": "No. Wait until mealtime."
  },
  {
   "id": "cv09_03.002",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あたしが何か作ってあげようか？\nちょうど手も空いてるし",
-  "en": ""
+  "en": "Want me to make you\nsomething? I've got nothing\nelse to do right now."
  },
  {
   "id": "cv09_03.003",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "マージで？\nじゃ、頼もっかな",
-  "en": ""
+  "en": "For real? Then maybe\nI'll take you up on that."
  },
  {
   "id": "cv09_03.004",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "って、アレ？\nいい匂いがすんぜ？",
-  "en": ""
+  "en": "Wait, huh? Something smells good."
  },
  {
   "id": "cv09_03.005",
   "speaker": "アニス",
   "box": "line",
   "jp": "じゃじゃ〜〜〜ん♪\nと、ここでアニスちゃん登場！",
-  "en": ""
+  "en": "Ta-daaa♪ And now,\nenter little Anise!"
  },
  {
   "id": "cv09_03.006",
   "speaker": "アニス",
   "box": "line",
   "jp": "はい、スパーダ様〜☆\n私のお手製の料理ですよ〜",
-  "en": ""
+  "en": "Here you go, Spada, dear! It's a\nhomemade dish, by yours truly!"
  },
  {
   "id": "cv09_03.007",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "オレ名指し…、\nって事ぁオレの為？\nうっそ、マジで？",
-  "en": ""
+  "en": "You called me by name... So this\nis for me? No way, seriously?"
  },
  {
   "id": "cv09_03.008",
   "speaker": "アニス",
   "box": "line",
   "jp": "もっちろんですとも☆\n自信作ですよー。\nよかったら皆さんもどうぞ",
-  "en": ""
+  "en": "But of course! It's my pride\nand joy! Everyone else can\nhave some too, if you like."
  },
  {
   "id": "cv09_03.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ふ〜ん、もらっとこうかね",
-  "en": ""
+  "en": "Huh, don't mind if I do."
  },
  {
   "id": "cv09_03.010",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "…うん、アニスって見かけによらず\n上手だね",
-  "en": ""
+  "en": "...Mm, you're a better\ncook than you look, Anise."
  },
  {
   "id": "cv09_03.011",
@@ -87,116 +87,116 @@
   "speaker": "リオン",
   "box": "line",
   "jp": "にんじんを除けてくれ",
-  "en": ""
+  "en": "Take out the carrots."
  },
  {
   "id": "cv09_03.013",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "リオン、おまえェ、\n腹減ってねェつってたろ？",
-  "en": ""
+  "en": "Leon, didn't you just say\nyou weren't hungry?"
  },
  {
   "id": "cv09_03.014",
   "speaker": "リオン",
   "box": "line",
   "jp": "気が変わったんだ。\n黙って食べてろ",
-  "en": ""
+  "en": "I changed my mind. Shut up and eat."
  },
  {
   "id": "cv09_03.015",
   "box": "choice",
   "jp": "意外だ",
-  "en": ""
+  "en": "I'm surprised"
  },
  {
   "id": "cv09_03.016",
   "box": "choice",
   "jp": "上手だ",
-  "en": ""
+  "en": "You're good"
  },
  {
   "id": "cv09_03.017",
   "speaker": "アニス",
   "box": "line",
   "jp": "ふっふ〜ん、男を落とすには\nまず胃袋からってね☆",
-  "en": ""
+  "en": "Hee hee, the way to a man's\nheart is through his stomach!"
  },
  {
   "id": "cv09_03.018",
   "speaker": "アニス",
   "box": "line",
   "jp": "でっしょ〜？\n私、頑張ったもんね",
-  "en": ""
+  "en": "I know, right? I worked\nreally hard on it!"
  },
  {
   "id": "cv09_03.019",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "へへ、美味かったぜ。\nアニス、サンキューなっ",
-  "en": ""
+  "en": "Heh, that was great. Thanks, Anise."
  },
  {
   "id": "cv09_03.020",
   "speaker": "リオン",
   "box": "line",
   "jp": "まあまあだったな",
-  "en": ""
+  "en": "It was passable."
  },
  {
   "id": "cv09_03.021",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "ケッ、なんだよその上から目線はよっ",
-  "en": ""
+  "en": "Hah! What's with that\nhigh-and-mighty attitude?"
  },
  {
   "id": "cv09_03.022",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕は正直な感想を言っただけだ",
-  "en": ""
+  "en": "I merely gave my honest opinion."
  },
  {
   "id": "cv09_03.023",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "ンだよ、あの野郎…",
-  "en": ""
+  "en": "Man, that jerk..."
  },
  {
   "id": "cv09_03.024",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "…今度は、スパーダ狙いって\nわけかい？",
-  "en": ""
+  "en": "...So it's Spada you're\nafter this time, huh?"
  },
  {
   "id": "cv09_03.025",
   "speaker": "アニス",
   "box": "line",
   "jp": "どっきんっ",
-  "en": ""
+  "en": "Gulp!"
  },
  {
   "id": "cv09_03.026",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "イリアから聞いたけど、\nかなり家柄がいいみたいだもんね",
-  "en": ""
+  "en": "I heard from Illia. Sounds like he\ncomes from a pretty good family."
  },
  {
   "id": "cv09_03.027",
   "speaker": "アニス",
   "box": "line",
   "jp": "あは、あはははは。\nえっと、あ、お皿洗ってこよっと…",
-  "en": ""
+  "en": "Aha, ahahaha! Umm, oh, I'd\nbetter go wash the dishes..."
  },
  {
   "id": "cv09_03.028",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "やれやれ、ホントちゃっかりしてるよ。\nあの娘…",
-  "en": ""
+  "en": "Good grief, that girl really\ndoesn't miss a trick..."
  }
 ]

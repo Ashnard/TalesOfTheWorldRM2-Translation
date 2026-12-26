@@ -4,137 +4,137 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "やあ、ファラさんが戻ってきてくれて\n本当に助かりました",
-  "en": ""
+  "en": "Ah, it's such a relief to have\nyou back with us, Farah."
  },
  {
   "id": "cv18_08.001",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうよね。\nやっぱりアドリビトムの\nオリジナルメンバーなんですもの",
-  "en": ""
+  "en": "It really is. You're one of Ad\nLibitum's original members, after all."
  },
  {
   "id": "cv18_08.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "まったくだわ〜",
-  "en": ""
+  "en": "Oh, quite so!"
  },
  {
   "id": "cv18_08.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "ファラさんの励ましがないと、\n皆さんイマイチ張り合いがなくて、\n調子が狂ってしまってましたのよ〜？",
-  "en": ""
+  "en": "Without your encouragement, Farah,\neveryone has been lacking spirit\nand quite out of sorts, you know!"
  },
  {
   "id": "cv18_08.004",
   "speaker": "ファラ",
   "box": "line",
   "jp": "うん…、みんな迷惑かけちゃって\nゴメンね？\nもう私、大丈夫だから",
-  "en": ""
+  "en": "Yeah... I'm sorry for all the\ntrouble I caused, everyone.\nBut I'm all right now."
  },
  {
   "id": "cv18_08.005",
   "box": "choice",
   "jp": "微笑む",
-  "en": ""
+  "en": "Smile"
  },
  {
   "id": "cv18_08.006",
   "box": "choice",
   "jp": "怒る",
-  "en": ""
+  "en": "Get angry"
  },
  {
   "id": "cv18_08.007",
   "speaker": "パニール",
   "box": "line",
   "jp": "もう、○○さんったら\nお優しいのねぇ",
-  "en": ""
+  "en": "Oh, ○○, you really\nare so very kind."
  },
  {
   "id": "cv18_08.008",
   "speaker": "ルビア",
   "box": "line",
   "jp": "そうよ。\n少しぐらい怒っても\nいいと思うよ？",
-  "en": ""
+  "en": "Yeah. I think you could stand\nto get a little mad, you know?"
  },
  {
   "id": "cv18_08.009",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら、○○さんが\n怒るなんて珍しいわね〜",
-  "en": ""
+  "en": "Oh my, it isn't often\nwe see ○○ angry."
  },
  {
   "id": "cv18_08.010",
   "speaker": "ルビア",
   "box": "line",
   "jp": "でも、その気持ち\nちょっとわかるなぁ…",
-  "en": ""
+  "en": "But I think I know\nthat feeling a little..."
  },
  {
   "id": "cv18_08.011",
   "speaker": "ファラ",
   "box": "line",
   "jp": "ほんと、ごめんなさい…。\nやっぱり迷惑だったよね、私…",
-  "en": ""
+  "en": "I really am sorry... So I did cause\neveryone trouble, didn't I...?"
  },
  {
   "id": "cv18_08.012",
   "speaker": "ルビア",
   "box": "line",
   "jp": "じゃなくってぇ！\n迷惑かけられた、なんて思われてるのが\n悔しいんだってば",
-  "en": ""
+  "en": "That's not it! What's\nfrustrating is that you think\nwe feel troubled by you!"
  },
  {
   "id": "cv18_08.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "ですよぉ。\n皆さん、ちゃ〜んと事情あっての事と\n理解しておられますとも",
-  "en": ""
+  "en": "Exactly! Everyone\nunderstands perfectly well\nthat you had your reasons."
  },
  {
   "id": "cv18_08.014",
   "speaker": "ファラ",
   "box": "line",
   "jp": "そ、そっか…。\nごめんなさい…",
-  "en": ""
+  "en": "O-Oh... I'm sorry..."
  },
  {
   "id": "cv18_08.015",
   "speaker": "ルビア",
   "box": "line",
   "jp": "また謝ってる",
-  "en": ""
+  "en": "There you go, apologizing again."
  },
  {
   "id": "cv18_08.016",
   "speaker": "パニール",
   "box": "line",
   "jp": "ええ、謝られても困ります。\nいつもの調子で結構ですのよ？",
-  "en": ""
+  "en": "Yes, all these apologies\nput us in a bind. Just be\nyour usual self, won't you?"
  },
  {
   "id": "cv18_08.017",
   "speaker": "ファラ",
   "box": "line",
   "jp": "わかった！\nじゃ、これから倍ぐらい頑張るっ！",
-  "en": ""
+  "en": "Got it! Then from now\non, I'll try twice as hard!"
  },
  {
   "id": "cv18_08.018",
   "speaker": "ルビア",
   "box": "line",
   "jp": "うん、イケる♪",
-  "en": ""
+  "en": "Yep, you can do it!♪"
  },
  {
   "id": "cv18_08.019",
   "speaker": "パニール",
   "box": "line",
   "jp": "イケますよ〜",
-  "en": ""
+  "en": "You can do it, dear!"
  }
 ]

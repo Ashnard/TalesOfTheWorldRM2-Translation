@@ -4,69 +4,69 @@
   "speaker": "フィリア",
   "box": "line",
   "jp": "ルチルブライトは手に入ったものの…",
-  "en": ""
+  "en": "We have the Rutile\nBright now, but..."
  },
  {
   "id": "ev1408.001",
   "speaker": "フィリア",
   "box": "line",
   "jp": "暗くて、深い所にあって、\nしかも乾いた「街」…。\n全く見当がつきませんね",
-  "en": ""
+  "en": "A dark city, somewhere\ndeep, and dry as well... I\ncan't even begin to guess."
  },
  {
   "id": "ev1408.002",
   "speaker": "フィリア",
   "box": "line",
   "jp": "ハロルドさんも、心当たりはありませんか？",
-  "en": ""
+  "en": "Harold, does nothing come\nto mind for you, either?"
  },
  {
   "id": "ev1408.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "さぁ",
-  "en": ""
+  "en": "Nope."
  },
  {
   "id": "ev1408.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "この船、ドリルでもつけて\n地下潜行用に改造して、\n掘り進んで行けば見つかるんじゃない？",
-  "en": ""
+  "en": "Why not stick a drill on this\nship, refit it to go underground,\nand dig till we find it?"
  },
  {
   "id": "ev1408.005",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "穴だらけにして地盤沈下\n引き起こしそうだけど",
-  "en": ""
+  "en": "We'd probably riddle the\nplace with holes and make\nthe ground cave in, though."
  },
  {
   "id": "ev1408.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "でも、ニアタから受け取った情報は\n確かに「街」だったのよ",
-  "en": ""
+  "en": "But the information I got from\nNiata definitely said \"city\"."
  },
  {
   "id": "ev1408.007",
   "speaker": "クラトス",
   "box": "line",
   "jp": "○○、知りたいか。\nその場所を",
-  "en": ""
+  "en": "○○, do you wish to\nknow where that place is?"
  },
  {
   "id": "ev1408.008",
   "speaker": "リフィル",
   "box": "line",
   "jp": "クラトス、知っているの？",
-  "en": ""
+  "en": "Kratos, do you know?"
  },
  {
   "id": "ev1408.009",
   "speaker": "クラトス",
   "box": "line",
   "jp": "船長に依頼を届けておくがいい。\n私が○○に同行しよう",
-  "en": ""
+  "en": "Leave a request with the captain.\nI will accompany ○○."
  }
 ]

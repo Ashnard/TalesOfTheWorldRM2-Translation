@@ -4,41 +4,41 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "大丈夫か、ルーク",
-  "en": ""
+  "en": "Luke, are you all right?"
  },
  {
   "id": "ev0103.001",
   "speaker": "ルーク",
   "box": "line",
   "jp": "岸にたどり着くまでに\n右肩を外しちまったみたいだ。\nけど、利き手じゃねーし、大丈夫だって",
-  "en": ""
+  "en": "I think I put my right shoulder\nout getting to shore. It's not my\ngood arm, though, so I'm fine."
  },
  {
   "id": "ev0103.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "いや、おまえは動かない方がいい",
-  "en": ""
+  "en": "No, you'd better not move."
  },
  {
   "id": "ev0103.003",
   "speaker": "ガイ",
   "box": "line",
   "jp": "全く、ジェイドもティアも\nどこにいるんだ",
-  "en": ""
+  "en": "Honestly, where have\nJade and Tear gotten to?"
  },
  {
   "id": "ev0103.004",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ガイ、心配だ。\n探しにいってやってくれないか？",
-  "en": ""
+  "en": "I'm worried about them, Guy.\nCan't you go look for them?"
  },
  {
   "id": "ev0103.005",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ここにおまえを置いていったら、\nヤバイだろ。\n何とかしてやるから、もうちょっと寝てろ",
-  "en": ""
+  "en": "And leave you here? That'd be\nasking for trouble. I'll figure\nsomething out, so rest a bit longer."
  }
 ]

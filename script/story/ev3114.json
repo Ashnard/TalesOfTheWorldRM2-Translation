@@ -4,34 +4,34 @@
   "speaker": "ルカ",
   "box": "line",
   "jp": "おかえり、○○",
-  "en": ""
+  "en": "Welcome back, ○○."
  },
  {
   "id": "ev3114.001",
   "speaker": "イリア",
   "box": "line",
   "jp": "もう帰ってこないと思ってたけど。\nなに、ディセンダーって\n相当ヒマだとか？",
-  "en": ""
+  "en": "And here I thought you were gone\nfor good. What, do Descenders\nhave THAT much free time?"
  },
  {
   "id": "ev3114.002",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "あのなぁ…。\nダチのところに行くのに\n理屈なんかあるわけねーじゃん",
-  "en": ""
+  "en": "Oh, come on... Since when d'you\nneed a reason to go see your pals?"
  },
  {
   "id": "ev3114.003",
   "speaker": "イリア",
   "box": "line",
   "jp": "ふーん、まあいっか。\n特に何が変わったかって\nわけでもなさそうだし",
-  "en": ""
+  "en": "Hmm, well, whatever.\nDoesn't look like anything's\nreally changed, anyway."
  },
  {
   "id": "ev3114.004",
   "speaker": "ルカ",
   "box": "line",
   "jp": "これからもよろしくね。\nこれからも…",
-  "en": ""
+  "en": "I hope we can keep working\ntogether. From now on, too..."
  }
 ]

@@ -51,20 +51,20 @@
   "speaker": "――――",
   "box": "line",
   "jp": "「精霊台石」に「精霊の欠片」を揃えて\n「緑の宝箱」に触れると、宝箱を開ける為の\nパズルが起動します",
-  "en": ""
+  "en": "With every \"Spirit Shard\" set in\nthe \"Spirit Tablet\", touch the\n\"green chest\" to start its puzzle."
  },
  {
   "id": "sq009_09_030.008",
   "speaker": "――――",
   "box": "line",
   "jp": "このパズルを解くと、「緑の宝箱」が開錠され\n中の宝が入手可能となります",
-  "en": ""
+  "en": "Solve the puzzle to unlock\nthe \"green chest\" and\nclaim the treasure inside."
  },
  {
   "id": "sq009_09_030.009",
   "speaker": "――――",
   "box": "line",
   "jp": "どのダンジョンのどの欠片が揃っているか\nメニューの「ライブラリ」の「精霊台石」で\n確認出来ます",
-  "en": ""
+  "en": "To see which shards you have for\neach dungeon, go to the menu and\ncheck \"Spirit Tablet\" in the \"Library\"."
  }
 ]

@@ -4,49 +4,49 @@
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "あ〜、ダンジョン探索に行きたいな。\nちょっと退屈しのぎにさぁ",
-  "en": ""
+  "en": "Man, I want to go explore\na dungeon. You know,\njust to kill some time."
  },
  {
   "id": "cv41_06.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ダンジョンは危険な所なのよ。\nそんな気軽に行っていい所では\nないでしょ？",
-  "en": ""
+  "en": "Dungeons are dangerous\nplaces. They aren't somewhere\nyou go on a whim, are they?"
  },
  {
   "id": "cv41_06.002",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "大丈夫だって。\nボクさえいればなんとでもなるってば",
-  "en": ""
+  "en": "It'll be fine. As long as I'm\nthere, we can handle anything!"
  },
  {
   "id": "cv41_06.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "近くに身内がいると、\n気が大きくなるようですね。\n随分傲慢な発言に聞こえますが",
-  "en": ""
+  "en": "Having family close by seems\nto make you bold. That\nsounded rather arrogant to me."
  },
  {
   "id": "cv41_06.004",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "傲慢じゃないさ！\nボクは自分の魔法に自信あるもん",
-  "en": ""
+  "en": "It's not arrogance! I'm just\nconfident in my magic!"
  },
  {
   "id": "cv41_06.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "なるほど、失礼しました。\n私程度の魔法では到底そのような\n態度に出られませんからね",
-  "en": ""
+  "en": "I see. My apologies. With magic\nas modest as mine, I could\nnever take such an attitude."
  },
  {
   "id": "cv41_06.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "あなたの実力を弁えず\n失礼しました",
-  "en": ""
+  "en": "Do forgive me for failing\nto grasp your true ability."
  },
  {
   "id": "cv41_06.007",
@@ -59,13 +59,13 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ジェイドは皮肉を言う事で、\nあなたの注意を喚起しているのよ",
-  "en": ""
+  "en": "Jade is being sarcastic to make you\nthink about being careful, you know."
  },
  {
   "id": "cv41_06.009",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "わかってるよ、そんな事！\nもう黙っててよ、姉さんったら…！",
-  "en": ""
+  "en": "I know that! Just stay\nout of it, Raine...!"
  }
 ]
