@@ -120,6 +120,25 @@ def needs_english(entry):
     return not TOKEN.sub("", entry.get("jp") or "").isascii() and not entry.get("en")
 
 
+def same_line(entry):
+    """Lines alike in this are translated once; merge gives the others the same English."""
+    return entry.get("speaker", ""), box_of(entry), entry["jp"]
+
+
+def with_twins(new):
+    """new and what follows from it: repeats of a line (unless they have English of their own) and item sort readings."""
+    entries, out, by = index(), dict(new), {}
+    for k, en in new.items():
+        by[same_line(entries[k])] = en, entries[k].get("en")
+    for k, e in entries.items():
+        if k not in out and same_line(e) in by:
+            en, old = by[same_line(e)]
+            if not e.get("en") or e["en"] == old:
+                out[k] = en
+    out.update({r: out[name] for r, name in boxfit.readings().items() if name in out})
+    return out
+
+
 def group_of(entry):
     """Entries with the same value stay in one batch: fragments of one sentence, split around a drawn number."""
     return entry.get("dup") or entry["id"]
@@ -351,8 +370,12 @@ def split(size):
         for e in entries:
             if needs_english(e) and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
-    batches, cur, chars = [], [], 0
+    batches, cur, chars, seen = [], [], 0, set()
     for group in groups.values():
+        group = [e for e in group if e["id"] not in boxfit.readings() and same_line(e) not in seen]
+        seen |= {same_line(e) for e in group}
+        if not group:
+            continue
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
         if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
             batches.append(cur)
@@ -416,7 +439,7 @@ def merge(new, overwrite):
             for e in entries:
                 if entry_key(e) in new and e.get("en") and e["en"] != new[entry_key(e)]:
                     sys.exit(f"{e['id']} would lose {e['en']!r}: pass --overwrite if that is meant")
-    changed = 0
+    changed, new = 0, with_twins(new)
     for path, doc, entries in docs():
         touched = False
         for e in entries:

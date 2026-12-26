@@ -27,6 +27,7 @@ BOXES, FIELDS, SHOTS = ROOT / "docs/boxes.tsv", ROOT / "docs/fields.tsv", ROOT /
 JUMP = ROOT / "work/qa/jump"
 WIDTHS_AT, WIDTHS = 0x4A8B4C, 473        # { u16 character, u8, u8 width }, sorted
 TITLES = 0x318F5C, 0x319138
+ITEMS = 0x2F9400, 0x30F220               # the item table
 SPEAKERS = 0x4261E8, 0x4264B0            # names shown over the dialogue
 ENEMIES = 0x413000                       # the first name after the effects' texts
 SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
@@ -61,12 +62,29 @@ def page_lines(s):
 
 @functools.cache
 def second_columns():
-    """Addresses of strings whose pointer directly follows another string's pointer: descriptions after names."""
+    """Addresses of descriptions: the string pointed to right after a name, or after an item's name and reading."""
     e = text.parsed(text.sources()[0][1])
-    at = {p for va, ps in e.words.items() if text.POOL[0] <= va < text.POOL[1] for p in ps}
+    at = pointers()
     # titles are { name, text, effect } rows with nothing in between
     return {va for va, ps in e.words.items()
-            if any((p - TITLES[0]) % 12 if TITLES[0] <= p <= TITLES[1] else p - 4 in at for p in ps)}
+            if any((p - TITLES[0]) % 12 if TITLES[0] <= p <= TITLES[1] else p - 4 in at and p + 4 not in at for p in ps)}
+
+
+@functools.cache
+def pointers():
+    """{address of a pointer: the string of the executable's text it points to}"""
+    e = text.parsed(text.sources()[0][1])
+    return {p: va for va, ps in e.words.items() if text.POOL[0] <= va < text.POOL[1] for p in ps}
+
+
+@functools.cache
+def readings():
+    """{id: id of its name}: items are { name, name in katakana (to sort by), text }. A reading gets its name's English."""
+    at = pointers()
+    rows = [(at[p], at[p + 4]) for p in at if ITEMS[0] <= p < ITEMS[1] and p + 4 in at and p + 8 in at
+            and p - 4 not in at and p + 12 not in at]
+    names = {name for name, _ in rows}
+    return {f"boot.{r:x}": f"boot.{name:x}" for name, r in rows if r not in names}
 
 
 @functools.cache

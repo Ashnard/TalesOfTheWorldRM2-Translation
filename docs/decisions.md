@@ -17,3 +17,4 @@ to change them before the pilot, so confirm there.
 | D9 | 2026-12-26 | Commit identity | GitHub account Ashnard with its no-reply address, set for this repo only |
 | D10 | 2026-12-26 | Opening song (`title.pmf`) | No subtitles; leave the movie as it is. The six movies with speech still follow D6 |
 | D11 | 2026-12-26 | Pilot | Approved ("Approve the pilot"): style, voices and name spellings as in `docs/pilot/`; bulk translation may start |
+| D12 | 2026-12-26 | Bulk translation | Parallel translator agents ("Use parallel agents"); the main session checks, reviews and merges |

@@ -31,3 +31,19 @@ translation yourself; no subagents. Read long files in parts.
 
 ## Consistency
 Never edit `glossary.md`. Report recurring names it lacks as `NEW TERM: jp -> en`, doubts as `UNSURE: id - note`.
+
+## Items, artes and menus (b158-b214)
+- Names Tales of already has in English keep that English: artes (魔神剣 Demon Fang, 虎牙破斬 Tiger Blade, ファイアボール
+  Fireball, ファーストエイド First Aid), gels, bottles, food, weapons (エターナルソード Eternal Sword). Use the version of the
+  character's own game. Not sure of one: translate it plainly and report `UNSURE`.
+- Katakana gear is the English word behind it (スタデッドナックル Studded Knuckles). A kanji name gets a short fantasy name of
+  the same meaning. Series keep one pattern: `＋1` as `+1`, `Ａ` as `A`, `１` as `1`. No two different items share a name.
+- Name boxes hold about 20 letters, description boxes about 44, one line. Descriptions are phrases or short sentences with no
+  final full stop when the Japanese has none. （ＴＯＡ...） names a game: `(TotA only)` style: TotD, TotE, TotS, TotA, ToR...
+- Menu labels in Title Case, prompts as sentences. ATK/DEF style shortening only where the Japanese is already short and
+  nothing else fits; then report `LONG: id`.
+- Credits: real people's names in Western order, given name first, usual Hepburn without long marks; job titles translated.
+
+## Files
+Write only your own `work/tl/<batch>.out.tsv` files (use the file-writing tool; helper scripts go in your scratch folder). Never edit
+`script/`, `tools/`, `docs/` or `glossary.md`, never run `split`, `merge` or `fix`, no git commands.

@@ -12,11 +12,12 @@
   - 6, started: pilot approved (D11); names, places, enemies and titles in English; glossary, `docs/synopsis.md`,
     `docs/style-reference.md`, `docs/translator-brief.md` written.
 - **Next:**
-  1. Translate batches b002-b254 (`work/tl/`, made by `tools/batches.py split`; about 30,700 lines): items and artes
+  1. Translate batches b002-b214 (`work/tl/`, made by `tools/batches.py split`; repeats and item sort readings are
+     filled in by `merge`) with parallel agents (D12): items and artes
      first, then story, skits, side scenes, quests, menus. Review each, then the story pass.
   2. Setup leftovers from `doctor.py`: a `tests/` run in the check, Build and Release lines in AGENTS.md.
 - **Open bugs:** crash after a jump to chapter 28, hall to deck; loading race with one monster on entering the forest, on the
   original too (`docs/re/debug.md`).
-- **Waiting on the user:** whether to use parallel translator agents.
+- **Waiting on the user:** nothing.
 - **Noted:** room names at boot.41e4d0-41e4e8 are on no screen seen yet, so still Japanese; the picture book
   (ev0013) and the ship battle (ev0012) are voiced movies whose subtitles come later (D6).
