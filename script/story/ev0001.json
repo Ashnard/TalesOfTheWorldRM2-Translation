@@ -4,55 +4,55 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "気がついたんだ、よかった…",
-  "en": ""
+  "en": "You're awake. I'm so glad..."
  },
  {
   "id": "ev0001.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "カノンノ、どう？\nお目覚めになったの？",
-  "en": ""
+  "en": "How are things, Kanonno?\nIs our guest awake?"
  },
  {
   "id": "ev0001.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら、あれ、んまー。\nりりしいお坊っちゃまだことー",
-  "en": ""
+  "en": "Oh! Oh my! Well, aren't\nyou a dashing young man!"
  },
  {
   "id": "ev0001.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら、あれ、んまー。\n可愛らしいお嬢さまだことー",
-  "en": ""
+  "en": "Oh! Oh my! Well, aren't\nyou a lovely young lady!"
  },
  {
   "id": "ev0001.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "ご無事で何よりだわ。\nここは、バンエルティア号という\n船の中なの",
-  "en": ""
+  "en": "I'm so relieved you're safe. You're\naboard a ship called the Van Eltia."
  },
  {
   "id": "ev0001.005",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "私、カノンノ。\nあなたは？",
-  "en": ""
+  "en": "I'm Kanonno. What's your name?"
  },
  {
   "id": "ev0001.006",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "○○…、いい名前ね",
-  "en": ""
+  "en": "○○... That's a nice name."
  },
  {
   "id": "ev0001.007",
   "speaker": "パニール",
   "box": "line",
   "jp": "無事で何よりだわ〜。\nあなた空から降ってきたの。\nここの甲板にね",
-  "en": ""
+  "en": "I'm so relieved you're safe! You\ncame falling out of the sky, you\nknow. Right onto our deck!"
  }
 ]

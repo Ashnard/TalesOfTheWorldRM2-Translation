@@ -213,7 +213,7 @@
   "id": "boot.42728c",
   "box": "menu2",
   "jp": "ワールドマップ",
-  "en": ""
+  "en": "World Map"
  },
  {
   "id": "boot.42729c",
@@ -225,19 +225,19 @@
   "id": "boot.4272ac",
   "box": "menu2",
   "jp": "２Ｆ：操舵室",
-  "en": ""
+  "en": "2F: Bridge"
  },
  {
   "id": "boot.4272bc",
   "box": "menu2",
   "jp": "１Ｆ：ホール",
-  "en": ""
+  "en": "1F: Hall"
  },
  {
   "id": "boot.4272cc",
   "box": "menu2",
   "jp": "ＢＦ：機関室",
-  "en": ""
+  "en": "B1: Engine Room"
  },
  {
   "id": "boot.42752c",
@@ -5634,7 +5634,7 @@
   "id": "boot.42cc28",
   "box": "menu2",
   "jp": "ワールドマップ",
-  "en": ""
+  "en": "World Map"
  },
  {
   "id": "boot.42cc38",

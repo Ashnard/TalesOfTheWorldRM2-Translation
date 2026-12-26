@@ -4,168 +4,168 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "お目覚めのようですね",
-  "en": ""
+  "en": "Awake at last, I see."
  },
  {
   "id": "ev0002.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "ようこそ、バンエルティア号へ。\nボクはチャット。\nこの船の船長です",
-  "en": ""
+  "en": "Welcome aboard the Van Eltia.\nI'm Chat, the captain of this ship."
  },
  {
   "id": "ev0002.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "まあ、くつろいでください。\n我々は海賊ですが、なに、漂着者から\n奪ったりなどはいたしません",
-  "en": ""
+  "en": "Please, make yourself at\nhome. We may be pirates, but\nwe'd never rob a castaway."
  },
  {
   "id": "ev0002.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "それにしても、空から降ってきたとか。\n海上で、竜巻にでも遭われたんですかね",
-  "en": ""
+  "en": "Still, falling out of the\nsky? Did you get caught in\na waterspout out at sea?"
  },
  {
   "id": "ev0002.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ねえ、チャット。\nこれから最寄の港へ送って\nあげたいのだけど…",
-  "en": ""
+  "en": "Say, Chat, I was hoping we could\ntake our guest to the nearest port..."
  },
  {
   "id": "ev0002.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうですね。\nそうしてあげた方が、いいでしょう",
-  "en": ""
+  "en": "I agree. That would be for the best."
  },
  {
   "id": "ev0002.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "で、あなたの国はどこですか？",
-  "en": ""
+  "en": "So, which country are you from?"
  },
  {
   "id": "ev0002.007",
   "box": "choice",
   "jp": "…何も思い出せない",
-  "en": ""
+  "en": "...I can't remember anything."
  },
  {
   "id": "ev0002.008",
   "box": "choice",
   "jp": "…君は？",
-  "en": ""
+  "en": "...And who are you?"
  },
  {
   "id": "ev0002.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "…それは、本気で言ってるんですか？",
-  "en": ""
+  "en": "...Are you being serious?"
  },
  {
   "id": "ev0002.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "こっちの質問に答えてもらいたいですね。\nさあ、あなたの国は？",
-  "en": ""
+  "en": "I'm the one asking the\nquestions here. Now then,\nwhich country are you from?"
  },
  {
   "id": "ev0002.011",
   "speaker": "#129",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "ev0002.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "まさか…",
-  "en": ""
+  "en": "You don't mean..."
  },
  {
   "id": "ev0002.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "どうやら、本当に自分の名前以外、\n記憶が無いみたいですが…。\n落下した時のショックですかね",
-  "en": ""
+  "en": "It seems you really don't remember\nanything but your own name. Could\nit be the shock of the fall?"
  },
  {
   "id": "ev0002.014",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "記憶が、無い？",
-  "en": ""
+  "en": "No memories at all?"
  },
  {
   "id": "ev0002.015",
   "speaker": "パニール",
   "box": "line",
   "jp": "それじゃ、この方ここにいても\nいいんじゃないんでしょうか。\n船長さん？",
-  "en": ""
+  "en": "In that case, couldn't our\nguest stay here with us?\nWhat do you say, Captain?"
  },
  {
   "id": "ev0002.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "構いませんよ",
-  "en": ""
+  "en": "I don't mind."
  },
  {
   "id": "ev0002.017",
   "speaker": "チャット",
   "box": "line",
   "jp": "ただし、働かざるもの食うべからず、です。\nボクの子分として、立派に働いて頂く事が\n条件ですけどね",
-  "en": ""
+  "en": "But no work, no food. My one\ncondition is that you serve me\nwell as one of my underlings."
  },
  {
   "id": "ev0002.018",
   "speaker": "チャット",
   "box": "line",
   "jp": "じゃあ、…っと。\nこれよりバンエルティア号の一員として\nあなたを迎えます",
-  "en": ""
+  "en": "Now then... ahem. I hereby\nwelcome you as a member\nof the Van Eltia's crew."
  },
  {
   "id": "ev0002.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "カノンノさん、この船について\n簡単に説明をお願いしますね",
-  "en": ""
+  "en": "Kanonno, please give our new\nrecruit a quick rundown of the ship."
  },
  {
   "id": "ev0002.020",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "はい",
-  "en": ""
+  "en": "Sure!"
  },
  {
   "id": "ev0002.021",
   "box": "notice",
   "jp": "カノンノがパーティに加わりました。",
-  "en": ""
+  "en": "Kanonno joined the party."
  },
  {
   "id": "ev0002.022",
   "box": "notice",
   "jp": "「海賊見習い」の称号を得ました。",
-  "en": ""
+  "en": "You earned the title \"Novice Pirate\"."
  },
  {
   "id": "ev0002.023",
   "box": "notice",
   "jp": "カノンノがパーティに加わりました。",
-  "en": ""
+  "en": "Kanonno joined the party."
  },
  {
   "id": "ev0002.024",
   "box": "notice",
   "jp": "「海賊見習い」の称号を得ました。",
-  "en": ""
+  "en": "You earned the title \"Novice Pirate\"."
  }
 ]

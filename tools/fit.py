@@ -27,7 +27,9 @@ BOXES, FIELDS, SHOTS = ROOT / "docs/boxes.tsv", ROOT / "docs/fields.tsv", ROOT /
 JUMP = ROOT / "work/qa/jump"
 WIDTHS_AT, WIDTHS = 0x4A8B4C, 473        # { u16 character, u8, u8 width }, sorted
 TITLES = 0x318F5C, 0x319138
+SPEAKERS = 0x4261E8, 0x4264B0            # names shown over the dialogue
 ENEMIES = 0x413000                       # the first name after the effects' texts
+SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
 CODES = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$[A-Za-z]")
 NAME = "プレイヤー"                       # stands in for ○○, the player's name (5 characters at most by default)
 BY_BOX = {"line": "dialogue", "other": "dialogue", "qtext": "window", "label": "label", "row": "own"}
@@ -84,6 +86,8 @@ def group(e, folder):
     if top != "system" or box == "label":
         return BY_BOX.get(box, box)
     va = int(e["id"].split(".")[1], 16)
+    if SPEAKERS[0] <= va < SPEAKERS[1]:
+        return "speaker"
     if stem in PAIRS:
         return PAIRS[stem] + ("_text" if va in second_columns() else "_name")
     if stem == "enemies" and va < ENEMIES:   # the rest of the effects
@@ -92,7 +96,7 @@ def group(e, folder):
         return "tactic_text" if e["jp"].endswith("。") else "tactic_name"
     if stem in PLAIN:
         return PLAIN[stem]
-    return fields().get(e["id"], "own")
+    return fields().get(SAME.get(e["id"], e["id"]), "own")
 
 
 def entries():
@@ -126,6 +130,27 @@ def problems(e, g, en):
     if "bytes" in e and len(en.encode("euc_jp", "replace")) > e["bytes"]:
         out.append(f"over {e['bytes']} bytes: the game copies this string into a fixed place")
     return out
+
+
+def wrap(s, units, count):
+    """Break English at spaces into as few lines as fit, then as even as possible (no lone last word)."""
+    def fill(room):
+        out = [""]
+        for word in s.split(" "):
+            joined = f"{out[-1]} {word}" if out[-1] else word
+            if width(joined) <= room or not out[-1]:
+                out[-1] = joined
+            else:
+                out.append(word)
+        return out
+    best = fill(units)
+    if len(best) <= count:
+        for room in range(units - 5, 0, -5):
+            tried = fill(room)
+            if len(tried) > len(best) or max(map(width, tried)) > units:
+                break
+            best = tried
+    return "\n".join(best)
 
 
 def measure():

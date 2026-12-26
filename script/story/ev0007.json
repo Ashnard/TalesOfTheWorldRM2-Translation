@@ -4,102 +4,102 @@
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、こんにちは。\n僕はルカ・ミルダと申します",
-  "en": ""
+  "en": "Oh, hello. My name is Ruca Milda.\nIt's a pleasure to meet you."
  },
  {
   "id": "ev0007.001",
   "speaker": "イリア",
   "box": "line",
   "jp": "ああ〜、もうっ。\n相変わらず堅っ苦しい挨拶ね",
-  "en": ""
+  "en": "Ugh, seriously? You're\nas stiff as ever."
  },
  {
   "id": "ev0007.002",
   "speaker": "ルカ",
   "box": "line",
   "jp": "で、でも…、初対面の挨拶って\n大事だと思うよ？\nやっぱり丁寧にしといた方が…",
-  "en": ""
+  "en": "B-But... first impressions are\nimportant, aren't they? I\nthought I should be polite..."
  },
  {
   "id": "ev0007.003",
   "speaker": "イリア",
   "box": "line",
   "jp": "ふふん、あんた海賊の掟を\n知らないんじゃないの？\n「後輩は先輩に絶対服従」！",
-  "en": ""
+  "en": "Heh, don't tell me you don't know\nthe pirate code! \"Rookies must obey\ntheir seniors without question\"!"
  },
  {
   "id": "ev0007.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "○○は、今日から\n働くってワケでしょ？\nじゃあ、あたし達先輩じゃん！",
-  "en": ""
+  "en": "○○ starts work today, right?\nSo that makes us the seniors!"
  },
  {
   "id": "ev0007.005",
   "speaker": "ルカ",
   "box": "line",
   "jp": "その掟、\n今イリアが作ったんじゃないの…？",
-  "en": ""
+  "en": "Illia, didn't you just\nmake that rule up...?"
  },
  {
   "id": "ev0007.006",
   "speaker": "イリア",
   "box": "line",
   "jp": "あらン、鋭いわねぇルカ君ったら♪",
-  "en": ""
+  "en": "Ooh, aren't you sharp, little Ruca♪"
  },
  {
   "id": "ev0007.007",
   "box": "choice",
   "jp": "丁寧に挨拶をする",
-  "en": ""
+  "en": "Greet them politely"
  },
  {
   "id": "ev0007.008",
   "box": "choice",
   "jp": "敬語は不要だと言う",
-  "en": ""
+  "en": "Tell them to skip the formalities"
  },
  {
   "id": "ev0007.009",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ほら、イリア。\n君も挨拶しないと",
-  "en": ""
+  "en": "See, Illia? You should say hello too."
  },
  {
   "id": "ev0007.010",
   "speaker": "イリア",
   "box": "line",
   "jp": "あ〜、もう、わかったっての！",
-  "en": ""
+  "en": "Ugh, okay, okay, I get it!"
  },
  {
   "id": "ev0007.011",
   "speaker": "イリア",
   "box": "line",
   "jp": "えーっと、あたしはイリア・アニーミよ。\nま、とりあえず仲良くやりましょ！\nとーぜん、敬語は不要だからね",
-  "en": ""
+  "en": "Umm, I'm Illia Animi. Anyway,\nlet's get along! And no need\nto be polite, obviously."
  },
  {
   "id": "ev0007.012",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、うん…でも…",
-  "en": ""
+  "en": "Oh, y-yeah... But..."
  },
  {
   "id": "ev0007.013",
   "speaker": "イリア",
   "box": "line",
   "jp": "ほーら、そんなんだから、\nあんたいつまでたっても\n友達が出来ないってのよ！",
-  "en": ""
+  "en": "See? This is exactly why\nyou never make any friends!"
  },
  {
   "id": "ev0007.014",
   "speaker": "イリア",
   "box": "line",
   "jp": "あ、あたしはイリア・アニーミね。\nよろしくぅ！",
-  "en": ""
+  "en": "Oh, and I'm Illia Animi.\nNice to meetcha!"
  }
 ]

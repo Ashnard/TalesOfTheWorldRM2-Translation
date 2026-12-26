@@ -81,7 +81,8 @@ ship1.arc for a crash; the real cause was this table.)
 The game spaces letters with its own table, not the font's: 473 rows { u16 character, u8, u8 width } at vaddr 0x4A8B4C.
 One unit is 1/20 of the text size (378 units at size 14 = 265 pixels, measured). The original draws nothing narrower than
 8 units, which spreads i and l; `patch()` in `tools/build.py` lowers that to 6 and keeps spaces at 8. Dialogue wraps in
-the middle of a word past 380 units; other fields cut off at their texture's edge. `tools/fit.py` has the arithmetic,
+the middle of a word past 380 units, and the line break counts too: a line of 372 units or more that is not the last
+gets an empty row after it, so the top row of a full box is lost (369 is fine; both measured); other fields cut off at their texture's edge. `tools/fit.py` has the arithmetic,
 `docs/boxes.tsv` the limit of every box with a shot.
 
 ## Font (verified in PPSSPP: work/qa/font)

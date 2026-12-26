@@ -1,6 +1,6 @@
 # One row per text box (tools/fit.py assigns strings to boxes). line_max: 1/20 of the text size; pixels = units * size / 20.
 # group	wrap	line_max	shot	lines	note
-dialogue	px	380	docs/boxes/choice--f000515.png	3	size 14, 3 lines shown, more scroll; wraps by itself at ~390, mid-word: store the breaks
+dialogue	px	366	docs/boxes/choice--f000515.png	3	size 14, 3 lines shown, more scroll; wraps by itself mid-word: store the breaks; a line of 372 or more with another after it adds an empty row and pushes the first out of sight
 choice	px	380	docs/boxes/choice--f000515.png	1	size 14, centred, one row per choice
 notice	px	400	docs/boxes/script_notice--f000515.png	1	window of a scene, centred, clipped at the frame
 window	px	420	docs/boxes/npc_talk--f000405.png	3	size 12, NPC talk and quest talk; no wrapping, runs out of the frame; $p = next page
@@ -51,3 +51,4 @@ field_512x24_12	px	490	docs/boxes/arena--f000320.png	1	one-line descriptions
 field_512x24_13	px	490	docs/boxes/menu_quests--f000310.png	1	main menu, help line on top; pieces are joined
 field_512x24_14	px	500	docs/boxes/game_clear--f000400.png	8	page after the credits
 field_512x32_12	px	490	docs/boxes/evaluation--f000505.png	3	message windows
+speaker	px	300	docs/boxes/ending_1--f000375.png	1	name over the dialogue
