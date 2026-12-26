@@ -3,7 +3,9 @@
 ## `.ppt` texture (verified: 3,103 unique textures decode, spot-checked by eye). Code: `tools/ppt.py`
 u16 buffer width/height at 0x04, u8 format at 0x08 (0/1/2 = 16-bit, 3 = 32-bit, 5 = 8-bit palette), u16 image
 width/height at 0x0C, u32 palette offset at 0x18 (colours start 16 bytes later, and may be fewer than 256),
-pixels from 0x20, swizzled in 16x8-byte blocks. The encoder is not written yet.
+pixels from 0x20, swizzled in 16x8-byte blocks. `tools/ppt.py` decodes and re-encodes (`encode(img, orig)`); `tools/gfx.py`
+redraws the survey images into `gfx/`; `tools/build.py` writes every copy back through `disc.rebuild` (common.ppt inside
+BOOT.BIN's embedded EZBIND is patched before signing).
 
 ## Images containing Japanese
 | Image | Where | Text | Plan |
@@ -13,12 +15,16 @@ pixels from 0x20, swizzled in 16x8-byte blocks. The encoder is not written yet.
 | `telop1.ppt` | `facechat/ev0807.arc` | "Meanwhile" card | redraw |
 | `gv1.ppt`, `gv2.ppt` | `facechat/gv*.arc` | "Tales of Golden Victory" banner | redraw |
 | `mercenary_bg14.ppt` | `common/network.arc` | Same banner, small | redraw |
-| `cutin_003`, `cutin_004` | `facechat/ev0606`, `ev0707` | Handwritten scribbles | ask at graphics stage |
+| `cutin_003`, `cutin_004` | `facechat/ev0606`, `ev0707` | Handwritten scribbles | kept: illegible decorative notes, not dialogue |
 | `lisence.ppt` | `title/title.arc` | Artists' copyright line | keep |
 | Alfa System logo | `title/title.arc` | Logo | keep |
 | `hiougi_ninja_0..8`, `t_07_gokumon_24` and similar | battle, dungeon | Decorative kanji in effects and scenery | keep |
 
 Already English: title menu, battle atlas (`battle/common.bin/common.ppt`), "Now loading", save-side icons.
+
+**Redrawn (2026-12-26):** `gfx/common.png` (14 menu headers), `gfx/hex_help_0/1.png`, `gfx/telop1.png` (five copies:
+ev0807, ev1112_1, ev1709, ev2011, ev2108_1), `gfx/gv1.png` (four copies: gv0102, gv0206, gv0306, gv0507),
+`gfx/gv2.png`, `gfx/mercenary_bg14.png`; `cutin_003/004` kept as illegible handwriting.
 
 **Limits of this survey:** contact sheets were read at thumbnail size. Not viewed: 299 of the 659 character-costume
 textures, all face/eye/mouth frames, `model/` and `pc_wear/` (3D skins), and the save icons (PNG).

@@ -18,6 +18,7 @@ import pyeboot
 import check_rom
 import disc
 import fit
+import gfx
 import text
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,13 +68,13 @@ def changed_files(sub):
     new = {}
     with open(disc.original()[0], "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
         for path, lba, size, _ in disc.listing(m):
-            if path != text.BOOT and not text.textual(path):
+            if path != text.BOOT and not text.textual(path) and not gfx.has_archive(path):
                 continue
             b = m[lba * disc.SECTOR:lba * disc.SECTOR + size]
             if path == text.BOOT:
-                new[EBOOT] = sign(patch(text.executable(b, "boot", sub)))
+                new[EBOOT] = sign(patch(gfx.patch_boot(text.executable(b, "boot", sub))))
             else:
-                n = disc.rebuild(path, b, lambda p, g: text.visit(p, g, sub))
+                n = disc.rebuild(path, b, lambda p, g: text.visit(p, g, sub) or gfx.visit(p, g))
                 if n != b:
                     new[path] = n
     return new
