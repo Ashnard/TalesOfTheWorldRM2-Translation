@@ -4,7 +4,7 @@ Skill: translate-retro-game, project-local; `python tools/skill.py` prints its f
 text or QA work. Run a skill script with `python -X utf8 tools/skill.py <script.py> ...`.
 
 ## Commands (run from repo root)
-- Check: `python -X utf8 tools/check.py` (original disc rebuilds byte for byte; the pre-commit hook runs this, ~5 s)
+- Check: `python -X utf8 tools/check.py` (original disc rebuilds byte for byte, lint, widths, tests; the pre-commit hook runs this, ~17 s)
 - Smoke: `python -X utf8 tools/smoke.py [ISO]` (boots to the first text box, ~7 s)
 - Textures: `python -X utf8 tools/ppt.py <archive> <outdir>`
 - Warp: `python -X utf8 tools/debug/warp.py room` (~30 s, after each build), then `... warp.py chapter N` (~6 s)

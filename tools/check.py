@@ -30,9 +30,10 @@ def main():
     check_rom.check()
     text = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__).with_name("text.py")), "test"])
     fit = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__).with_name("fit.py")), "check"])
+    lint = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__).with_name("batches.py")), "lint"])
     ok, seen, _ = disc.identity()
     print(f"identity {'ok' if ok else 'FAILED'}; {seen}")
-    if text.wait() | fit.wait() or not ok or seen["script"] != 1653 or not tests():
+    if text.wait() | fit.wait() | lint.wait() or not ok or seen["script"] != 1653 or not tests():
         sys.exit(1)
 
 
