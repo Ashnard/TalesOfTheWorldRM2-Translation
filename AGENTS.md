@@ -10,7 +10,10 @@ text or QA work. Run a skill script with `python -X utf8 tools/skill.py <script.
 - Warp: `python -X utf8 tools/debug/warp.py room` (~30 s, after each build), then `... warp.py chapter N` (~6 s)
 - Movie sound: `python -X utf8 tools/pmf_audio.py <pmf> <at3>`
 - Movie speech: `tools/whisper/venv/Scripts/python -X utf8 tools/movie_speech.py <out.json> <wav...>` (offline Whisper)
-- Build, release: not written yet (phases 3-9)
+- Build: `python -X utf8 tools/build.py` (English), `... --marker` (every line shows its id)
+- Text: `python -X utf8 tools/text.py test`; widths: `python -X utf8 tools/fit.py check` (`docs/boxes.tsv`)
+- Jump: `python -X utf8 tools/debug/jump.py setup --rom ISO`, then `regen`, `go SCENE` or `view "text"` (docs/re/debug.md)
+- Release: not written yet (phase 9)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
 ## Paths

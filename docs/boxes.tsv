@@ -1,0 +1,53 @@
+# One row per text box (tools/fit.py assigns strings to boxes). line_max: 1/20 of the text size; pixels = units * size / 20.
+# group	wrap	line_max	shot	lines	note
+dialogue	px	380	docs/boxes/choice--f000515.png	3	size 14, 3 lines shown, more scroll; wraps by itself at ~390, mid-word: store the breaks
+choice	px	380	docs/boxes/choice--f000515.png	1	size 14, centred, one row per choice
+notice	px	400	docs/boxes/script_notice--f000515.png	1	window of a scene, centred, clipped at the frame
+window	px	420	docs/boxes/npc_talk--f000405.png	3	size 12, NPC talk and quest talk; no wrapping, runs out of the frame; $p = next page
+place	px	330	docs/boxes/u_enter--f001656.png	1	name of the floor on arrival, 384 wide texture, banner
+label	px	180	docs/boxes/ship_deck--f000305.png	1	where the door leads, bottom right corner
+item_name	px	230	docs/boxes/menu_items--f000305.png	1	two columns, the count follows at 146 px
+item_text	px	490	docs/boxes/menu_items--f000305.png	1	size 12 in a 512 texture: cut at 307 px
+arte_name	px	230	docs/boxes/menu_arts--f000285.png	1	list on the right; also the battle banner (384, size 16)
+arte_text	px	490	docs/boxes/menu_arts--f000285.png	1	as item_text
+enemy_name	px	180	docs/boxes/battle--f000765.png	1	monster book, arena list and battle target
+tactic_name	px	240	docs/boxes/tactics_list--f000430.png	1	list of tactics
+tactic_text	px	490	docs/boxes/tactics_list--f000430.png	1	as item_text
+title_name	px	185	docs/boxes/menu_status--f000430.png	1	status page and list of titles, 192 texture
+title_text	px	490	docs/boxes/menu_status--f000430.png	1	as item_text
+name	px	126	docs/boxes/menu_main--f000125.png	1	character and class names, 128 texture
+credits	px	270	docs/boxes/credits--f002200.png	1	two columns
+guide_title	px	230	docs/boxes/guide_page--f000615.png	1	list, an arrow follows
+guide_body	px	470	docs/boxes/guide_page--f000720.png	13	size 12
+recap_title	px	400	docs/boxes/menu_synopsis--f000425.png	1	title bar
+recap	px	470	docs/boxes/menu_synopsis--f000425.png	200	size 12, scrolls
+qsummary	px	420	docs/boxes/quest_board--f000395.png	8	quest details, page 1
+quest_title	px	310	docs/boxes/quest_board--f000395.png	1	title bar, NEW mark on the right
+quest_category	px	140	docs/boxes/quest_board--f000395.png	1	list of quests on the left
+quest_client	px	180	docs/boxes/quest_board--f000460.png	1	quest details, pages 1 and 2
+quest_place	px	300	docs/boxes/quest_board--f000460.png	1	quest details, page 2
+own	px	0	docs/boxes/menu_spirits--f000465.png	1	on no screen we toured (this shot: one of the kinds in it): as wide as its own Japanese, no wider
+field_64x24_12	px	60	docs/boxes/shop_item--f000255.png	1	column heads
+field_128x24_10	px	120	docs/boxes/shop_item--f000255.png	1	count
+field_128x24_12	px	120	docs/boxes/class_change--f000160.png	1	column heads, tabs, yes / no
+field_128x24_14	px	120	docs/boxes/battle_win--f000999.png	1	battle results, heading
+field_192x24_10	px	165	docs/boxes/menu_main--f000125.png	1	main menu, money and fame
+field_192x24_12	px	185	docs/boxes/quest_board--f000460.png	1	labels
+field_192x24_14	px	180	docs/boxes/battle_win--f000999.png	1	battle results
+field_192x32_8	px	180	docs/boxes/menu_main--f000125.png	1	main menu, next level
+field_192x32_12	px	185	docs/boxes/dungeon_menu--f000155.png	1	small menus
+field_192x40_12	px	130	docs/boxes/menu_main--f000125.png	1	main menu buttons, frame is 85 px
+field_256x24_12	px	160	docs/boxes/menu_items--f000305.png	1	button hints: up to five share the top row
+field_256x24_14	px	180	docs/boxes/battle_win--f000999.png	1	battle results
+field_256x32_12	px	235	docs/boxes/shop_weapon--f000160.png	1	menus of choices, 150 px frame
+field_320x24_12	px	250	docs/boxes/quest_board--f000460.png	1	values, category bar
+field_320x24_14	px	300	docs/boxes/ending_1--f000375.png	1	speaker names
+field_384x24_14	px	380	docs/boxes/battle_win--f000999.png	1	item found, after its icon
+field_384x32_11	px	380	docs/boxes/battle_win--f000999.png	1	battle results, window heading
+field_384x32_12	px	380	docs/boxes/ex_attack--f000400.png	1	title screen menus, clipped at the frame
+field_448x24_12	px	440	docs/boxes/battle--f000765.png	1	battle menu, help line on top
+field_448x24_16	px	380	docs/boxes/menu_quests--f000405.png	1	message bar
+field_512x24_12	px	490	docs/boxes/arena--f000320.png	1	one-line descriptions
+field_512x24_13	px	490	docs/boxes/menu_quests--f000310.png	1	main menu, help line on top; pieces are joined
+field_512x24_14	px	500	docs/boxes/game_clear--f000400.png	8	page after the credits
+field_512x32_12	px	490	docs/boxes/evaluation--f000505.png	3	message windows

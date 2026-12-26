@@ -17,6 +17,9 @@ import formats as f
 
 ROOT = Path(__file__).resolve().parents[1]
 SECTOR = 2048
+TABLE, TABLE_AT, TABLE_ROWS = "/PSP_GAME/USRDIR/module/libfile.prx", 644, 10806
+UNLISTED = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/SYSDIR/BOOT.BIN", "/PSP_GAME/PARAM.SFO", "/PSP_GAME/ICON0.PNG",
+            "/PSP_GAME/PIC1.PNG", "/PSP_GAME/USRDIR/browser.prx"}  # opened by the PSP itself
 
 
 def original():
@@ -80,19 +83,34 @@ def packed(path):
     return "/USRDIR/" in path and path.endswith((".arc", ".bin"))
 
 
+def file_table(b):
+    """{(first sector, size): position} of libfile.prx: the game finds its files here, not in the disc's directory.
+    { u32 hash of the name, u32 sector, u32 size } rows sorted by hash, for everything the game opens itself."""
+    rows = {struct.unpack_from("<II", b, i): i for i in range(TABLE_AT + 4, TABLE_AT + 12 * TABLE_ROWS, 12)}
+    assert len(rows) == TABLE_ROWS
+    return rows
+
+
 def image(m, new):
     """Yield the whole image in order. new: {path: bytes}; a file that outgrows its sectors moves to the end."""
     files, end, extra, recs = listing(m), len(m), [], {}
     assert end % SECTOR == 0
+    if new:
+        assert TABLE not in new
+        at, size = next((lba * SECTOR, size) for path, lba, size, _ in files if path == TABLE)
+        table = file_table(m[at:at + size])
     for path, lba, size, rec in files:
         if path in new:
-            d = new[path]
+            d, row = new[path], table.get((lba, size))
+            assert row or path in UNLISTED, f"{path} is not in the game's file table"
             if -(-len(d) // SECTOR) > -(-size // SECTOR):
                 lba = end // SECTOR
                 extra.append(d)
                 end += -(-len(d) // SECTOR) * SECTOR
             both = [struct.pack("<I", v) + struct.pack(">I", v) for v in (lba, len(d))]
             recs[rec + 2] = both[0] + both[1]
+            if row:
+                recs[at + row] = struct.pack("<II", lba, len(d))
     recs[16 * SECTOR + 80] = struct.pack("<I", end // SECTOR) + struct.pack(">I", end // SECTOR)
 
     def original_part(a, b):
@@ -135,6 +153,15 @@ def write(new, out):
             if o:
                 o.close()
     return sha.hexdigest()
+
+
+def verify(iso):
+    """The game's file table and the disc's directory name the same places."""
+    with open(iso, "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
+        files = {path: (lba, size) for path, lba, size, _ in listing(m)}
+        lba, size = files[TABLE]
+        rows = file_table(m[lba * SECTOR:lba * SECTOR + size])
+        assert not rows.keys() - set(files.values()), "file table and directory differ"
 
 
 def identity(out=None):

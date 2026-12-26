@@ -4,10 +4,10 @@ Code: `tools/debug/jump.py` (scenes, menus, shops, battles, endings, viewer) on 
 Scene list: `tools/debug/scenes.tsv`. Addresses are vaddr; add 0x08804000 for the running game. Data starts at 0x46DE00.
 The disc is not changed: everything is done in RAM through the emulator's debugger.
 
-After each build: `jump.py setup` (~40 s, cold boot), then `jump.py regen` (~60 s, 56 scenes, a sheet to look at).
+After each build: `jump.py setup` (~40 s, cold boot), then `jump.py regen` (~60 s, 64 scenes, a sheet to look at).
 
 ## Proof (2026-12-26, original disc)
-- `setup` then `regen`: 56/56 reached; every shot was looked at and shows the screen its row names.
+- `setup` then `regen`: 64/64 reached. The shots of the first 56 scenes were looked at one by one, the other 8 on the marker disc.
 - "Reached" in the script means: the game's own mode, script name, talk call or fighter list says so, and no shot is
   blank. It does not know whether the picture is right: look at the sheet.
 - `warp.py chapter N`: all 27 chapters ran without a memory error.
@@ -53,6 +53,11 @@ The room table 0x3231B0 (0x23 rows {s16 area, s16 room, u32 script name}, area 0
   it a new `--out`.
 - Dungeons: only the first, from chapter 4. Other dungeons are not tried.
 - Crafting lists, monster book, equipment and recipes are empty: nothing fills them yet.
-- Two crashes after a chapter jump, cause unknown, may come from the jump: chapter 28 hall -> deck (0x216688), and
-  chapter 9 world map -> forest (0x24C524, called from `bst020`). Chapters 4, 12 and 20 entered the forest without one.
+- Crash after a chapter jump, chapter 28 hall -> deck (0x216688): cause unknown, may come from the jump.
+- Crash on entering the forest (0x24C524, called from `bst020`), original and marker disc: when that monster is placed,
+  its model is sometimes read before its end (from 0x6FC4) is in memory. Changes with timing, so a loading race; whether
+  the game, the jump or PPSSPP is to blame is not known. `setup` tries again with other timing. Try it on a PSP.
 - Chapters 2, 3 and 25 are not in the developers' menu.
+- `--texts` with `go` or `regen` writes every string drawn, with field size and text size, to `texts.json` per scene.
+- States hold the code and text of the build they were made on: run `setup --rom X` before `regen --rom X`.
+- With four emulators at once, one now and then fails with "debugger port never opened"; run that scene again.

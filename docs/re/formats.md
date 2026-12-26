@@ -64,6 +64,26 @@ The executable has printf-style strings; their conversions must be kept.
   file, next to archive names such as `DGadgetArchive/...` that must stay. Verified on the ship; other dungeons only
   for the label offset.
 
+## Where the game finds its files
+`module/libfile.prx` holds 10,806 rows { u32 name hash, u32 sector, u32 size } from file offset 644, sorted by hash. The
+game opens files through it, never through the disc's directory. A file that moves must be updated there, or it loads as
+zeros. `tools/disc.py` does that and `verify()` compares table and directory after each build. Not in the table: EBOOT,
+BOOT, PARAM.SFO, ICON0, PIC1, browser.prx, the UPDATE files. (The message of commit 65ffd0c blames a size limit on
+ship1.arc for a crash; the real cause was this table.)
+
+## Codes in the text
+- Quests: `$S $D $M $I $N $C $f $g $h $T $H $P $R` are filled in by the game. `$p` in qtext is a page break.
+- `#`: line break in the arena texts (from the data, not seen in the game). `○○`: the player's name.
+- Menus: C formats (`%s %d %x %02d %4d %2d %3.2f`). `%` in dialogue is also read as a format: never write one there.
+- `￥` is drawn as a heart, `￣` as nothing. EUC-JP has no em dash: use `―` (U+2015).
+
+## Character widths
+The game spaces letters with its own table, not the font's: 473 rows { u16 character, u8, u8 width } at vaddr 0x4A8B4C.
+One unit is 1/20 of the text size (378 units at size 14 = 265 pixels, measured). The original draws nothing narrower than
+8 units, which spreads i and l; `patch()` in `tools/build.py` lowers that to 6 and keeps spaces at 8. Dialogue wraps in
+the middle of a word past 380 units; other fields cut off at their texture's edge. `tools/fit.py` has the arithmetic,
+`docs/boxes.tsv` the limit of every box with a shot.
+
 ## Font (verified in PPSSPP: work/qa/font)
 Text goes through Sony's libfont. ASCII is drawn proportionally with no code change: 26 narrow and wide test letters
 spaced correctly in the NOTICE box, and the box advanced normally.

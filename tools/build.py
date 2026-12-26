@@ -8,6 +8,7 @@ the PSP never runs, stays as it is."""
 import argparse
 import mmap
 import re
+import struct
 import sys
 import tempfile
 from pathlib import Path
@@ -16,19 +17,18 @@ import pyeboot
 
 import check_rom
 import disc
+import fit
 import text
 
 ROOT = Path(__file__).resolve().parents[1]
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
-KEEP = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$M|○○")  # filled in by the game: a marker keeps them, in order
+KEEP = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$[A-Za-z]|○○")  # filled in by the game; markers keep them
 FILLER = "The quick brown fox jumps over the lazy dog. " * 40
 
 
 def marker(e):
     """[id] and filler: as many lines as the Japanese, each a quarter longer in bytes, what the game fills in kept."""
     tag = e["id"].replace("boot.", "")
-    if e["box"] == "label":  # little room: see text.labels
-        return f"[{tag[6:9]}]"
     if "bytes" in e:
         return ("[" + tag)[:e["bytes"]] if not KEEP.search(e["jp"]) else None
     out = []
@@ -49,6 +49,19 @@ def sign(plain):
         return dst.read_bytes()
 
 
+def patch(b):
+    """Letter spacing: the game makes no character narrower than 8 units, so i and l (3) stand apart. 6 looks right;
+    the two spaces, 0 in the width table, keep the 8 they had. tools/fit.py counts the same way."""
+    b = bytearray(b)
+    for at, old, new in ((0x258900, 0x24020008, 0x24020006), (0x258904, 0x28830008, 0x28830006),
+                         (0x258930, 0x24020008, 0x24020006), (0x258938, 0x28830008, 0x28830006),
+                         (0x2589AC, 0x28830008, 0x28830006), (0x2589B0, 0x24020008, 0x24020006),
+                         (fit.WIDTHS_AT, 0x00000020, 0x08000020), (0x4A8E14,0x00003000, 0x08003000)):
+        assert struct.unpack_from("<I", b, at + 0xC0)[0] == old, hex(at)
+        struct.pack_into("<I", b, at + 0xC0, new)
+    return bytes(b)
+
+
 def changed_files(sub):
     """{disc path: new bytes} for every file sub changes."""
     new = {}
@@ -58,9 +71,7 @@ def changed_files(sub):
                 continue
             b = m[lba * disc.SECTOR:lba * disc.SECTOR + size]
             if path == text.BOOT:
-                n = text.executable(b, "boot", sub)
-                if n != b:
-                    new[EBOOT] = sign(n)
+                new[EBOOT] = sign(patch(text.executable(b, "boot", sub)))
             else:
                 n = disc.rebuild(path, b, lambda p, g: text.visit(p, g, sub))
                 if n != b:
@@ -84,6 +95,7 @@ def main():
     out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else "tow_rm2_en.iso"))
     out.parent.mkdir(exist_ok=True)
     sha = disc.write(new, out)
+    disc.verify(out)
     print(f"{out}: {len(sub.used)} strings in {len(new)} files, {out.stat().st_size} bytes, sha1 {sha}")
 
 

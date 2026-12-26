@@ -53,5 +53,13 @@ battle	arena	-	! triangle:60 ! right:40 ! right:40 ! right:40 !	battle and its m
 battle_win	win	-	.180 ! circle:60 ! circle:120 !	battle won: results
 battle_lose	lose	-	.180 ! .200 ! circle:90 !	battle lost: game over
 dungeon	dungeon	-	.60 !	coral forest
+quest_board	talk	0x11	! circle:75 ! circle:150 ! rtrigger:60 ! rtrigger:60 ! circle:75 ! circle:200 ! circle:120 !	captain: quest list, details, accept
+guide_page	hall	-	.30 triangle:90 down*6:15 circle:60 down*4:15 circle:90 circle:60 circle:60 ! down*2:15 circle:60 !	library: guide book page
+choice	scene	sq002_05_004	circle:60 circle:60 circle:60 circle:60 circle:60 circle:60 ! circle:60 !	a choice in a scene
+script_notice	scene	sq009_02_011	circle:60 circle:60 circle:60 circle:60 circle:60 circle:60 !	notice window in a scene
+monster_page	hall	-	.30 triangle:90 down*6:15 circle:60 down*2:15 circle:90 circle:60 ! down*3:15 circle:60 !	library: one monster
+tactics_list	hall	-	.30 triangle:90 down*3:15 circle:90 circle:60 down:15 circle:60 ! down*3:15 circle:60 !	tactics: choosing one
+dungeon_menu	dungeon	-	.60 start:90 !	dungeon: START menu
+npc_talk	talk	1	.150 ! circle:90 !	talk to somebody on the ship
 view_dialogue	view	English text in the dialogue box.\nSecond line	-	text viewer: dialogue box
 view_window	window	English text in the window box.\nSecond line	-	text viewer: window box

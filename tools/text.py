@@ -125,8 +125,7 @@ def recap(g, stem, sub):
 
 def labels(g, doc, sub):
     """Dungeon rooms: 0x38-byte records from 0x10, each with three string offsets, the label first; the strings end the
-    file and nothing else points at them. The original repeats equal strings; here each is stored once, because the
-    archive may not grow: one 64-byte block more in ship1.arc and a new game crashes (docs/re/formats.md)."""
+    file and nothing else points at them. The original repeats equal strings; here each is stored once."""
     first, end = struct.unpack_from("<II", g, 0)
     if first != 0x10 or not g[12] or end != 0x10 + 0x38 * g[12]:
         return g
@@ -146,9 +145,6 @@ def labels(g, doc, sub):
             place[s] = len(b)
             b += s + b"\0"
         struct.pack_into("<I", b, pos, place[s])
-    room = -(-len(g) // 64) * 64  # the archive pads its members to this anyway
-    if len(b) > room:
-        raise ValueError(f"{doc}: labels {len(b) - room} bytes too long for the room file")
     return bytes(b).ljust(len(g), b"\0")
 
 
@@ -365,8 +361,7 @@ def test():
     have, want = load(), {i: e for d in docs.values() for i, e in d.items()}
     stale = [i for i in want.keys() | have.keys() if have.get(i, {}).get("jp") != want.get(i, {}).get("jp")]
     left = leftovers(docs)
-    marker = Insert(want, lambda e: "あ" + e["id"][6:8] if e["box"] == "label"
-                    else ("%s %s" % (e["id"], e["jp"]))[:e.get("bytes", 9999) // 2])
+    marker = Insert(want, lambda e: ("%s %s" % (e["id"], e["jp"]))[:e.get("bytes", 9999) // 2])
     wrong, names = 0, ["?"] * SPEAKER_COUNT
     for path, g in sources():
         got = {}

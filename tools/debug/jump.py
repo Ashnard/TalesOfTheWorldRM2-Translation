@@ -27,6 +27,7 @@ STATES = ROOT / "work/states"
 OUT = ROOT / "work/qa/jump"
 TSV = ROOT / "tools/debug/scenes.tsv"
 JOBS = 4
+TEXTS = "--texts" in sys.argv   # also write NAME/texts.json: each string drawn, [texture width, height, size]
 
 # --- addresses, relative to the load address
 DATA = 0x46DE00
@@ -41,7 +42,8 @@ SCENE_NAMED = 0x1654B8                      # after id -> name: s1 = name buffer
 SCENE_ALLOC, SCENE_READ = 0x165668, 0x1656A0  # a0 = script size; script loaded at *(s3 + 0xf0)
 TALK = 0x16C980                             # talk to somebody, a2 = character id
 WINDOW_TEXT = 0x1F7A1C                      # (window, string)
-SCRATCH = 0x00013000                        # scratchpad RAM, for the window viewer's string
+DRAW_TEXT = 0x25C60C                        # s2 = text object (string +0x78, size +0x80), s1 = its texture (width +0xC)
+SCRATCH = 0x00013000                     # scratchpad RAM, for the window viewer's string
 SERVICES = {"weapon": 0x18AF1C, "item": 0x18AAD0, "grade": 0x1ED4C4,
             "class": 0x187E90}   # called instead of TALK
 
@@ -60,6 +62,17 @@ class Jump(warp.Driver):
     def hook(self, addr, fn):
         self.hooks[addr] = fn
         self.run.ws.call("cpu.breakpoint.add", address=BASE + addr, enabled=True)
+
+    def log_texts(self):
+        """Note every string the game draws from now on, with the width and height of its texture and its size."""
+        self.texts = {}
+
+        def drawn():
+            obj, tex = self.reg("s2"), self.reg("s1")
+            s = self.read(self.word(obj + 0x78), 400).split(b"\0")[0]
+            self.texts[s.decode("euc_jp", "replace")] = (*struct.unpack("<HH", self.read(tex + 0xC, 4)),
+                                                         self.word(obj + 0x80))
+        self.hook(DRAW_TEXT, drawn)
 
     def unhook(self, addr):
         del self.hooks[addr]
@@ -327,6 +340,8 @@ def play(row, rom):
     d, kind, arg = None, row["kind"], row["arg"]
     try:
         d = Jump(ROOT / rom, out, state=str(STATES / f"{state}.ppst") if state else None)
+        if TEXTS:
+            d.log_texts()
         if kind == "mode":
             cold_mode(d, int(arg))
         elif kind == "chapter":
@@ -348,6 +363,8 @@ def play(row, rom):
         d.route(row["route"])
         if not d.shots:
             d.shot()
+        if TEXTS:
+            (out / "texts.json").write_text(json.dumps(d.texts, ensure_ascii=False, indent=0), encoding="utf-8")
         d.run.save_state(str(out / "end.ppst"))
         bad = [Path(p).name for p in d.shots if blank(p)]
         return f"blank shot {bad}" if bad else None
@@ -410,10 +427,30 @@ def setup(rom):
             d.run.close()
 
     def dungeon():
+        """The forest's monster bst020 is sometimes read before it has finished loading and the game crashes, on the
+        original too (docs/re/debug.md): try again with other timing."""
         warp_run("chapter", "4")
-        d = Jump(ROOT / rom, OUT / "setup_dungeon", state=str(ROOT / "work/qa/warp/ch04/end.ppst"))
+        for wait in (200, 207, 213, 221):
+            try:
+                return enter_dungeon(wait)
+            except (EOFError, OSError) as e:
+                print(f"dungeon: game crashed on entry (wait {wait}: {type(e).__name__}), trying again")
+        raise RuntimeError("the game crashed on entering the dungeon four times")
+
+    def enter_dungeon(wait):
+        d = Jump(ROOT / rom, OUT / f"setup_dungeon_{wait}", state=str(ROOT / "work/qa/warp/ch04/end.ppst"))
+        d.run.ws.s.settimeout(20)
         try:
-            d.route("start:90 circle:200 circle*26:55 .400 !")
+            d.route(f"start:90 circle:{wait}")
+            seen = set()
+            for _ in range(60):           # world map, Chat's lesson, the first dungeon
+                d.tap("circle", 55)
+                mode = d.word(BASE + MODE)
+                seen.add(mode)
+                if mode == 2 and 4 in seen:
+                    break
+            assert mode == 2 and 4 in seen, f"no dungeon: modes {seen}"
+            d.route(".400 !")
             d.run.save_state(str(STATES / "dungeon.ppst"))
         finally:
             d.run.close()
@@ -431,6 +468,7 @@ def main():
     ap.add_argument("--rom", default=default_rom())
     ap.add_argument("--pages", type=int, default=6, help="scene: presses of circle, a shot before each")
     ap.add_argument("--window", action="store_true", help="view: the NPC window box")
+    ap.add_argument("--texts", action="store_true", help="also log every string drawn, to NAME/texts.json")
     a = ap.parse_args()
     if a.what == "setup":
         return setup(a.rom)

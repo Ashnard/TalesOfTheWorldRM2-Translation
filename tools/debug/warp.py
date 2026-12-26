@@ -56,9 +56,10 @@ class Driver:
             if self.every and nxt % self.every == 0:
                 self.shot()
 
-    def step_to(self, frames, dest, keys=(), addr=GO_ROOM):
+    def step_to(self, frames, dest, keys=(), addr=GO_ROOM, goto=None):
         """Like step(), but a door used meanwhile leads to dest. Returns True if one was used.
-        With addr: whether that function, whose third argument is a destination or a person, was called."""
+        With addr: whether that function, whose third argument is a destination or a person, was called;
+        goto: run this function in its place."""
         ws, at, end = self.run.ws, BASE + addr, self.f + frames
         until, used = self.run.base + round(end * psp.FRAME_US), False
         self.run.press(set(keys))
@@ -70,6 +71,8 @@ class Driver:
             if st["stepping"] and st.get("pc") == at and not used:
                 if dest is not None:
                     ws.call("cpu.setReg", name="a2", value=dest)
+                if goto is not None:
+                    ws.call("cpu.setReg", name="pc", value=BASE + goto)
                 ws.call("cpu.breakpoint.remove", address=at)
                 used = True
             ws.call("cpu.runUntilTime", us=until)
@@ -158,8 +161,10 @@ def to_debug_room(d):
 def choose_chapter(d, n, old):
     """Pick chapter n, put the normal rooms back and go inside, where the story carries on."""
     d.tap("circle", 60)
-    for _ in range(CHAPTERS.index(n)):
-        d.step(4, ["down"])
+    down = CHAPTERS.index(n)  # the menu wraps; after ~22 presses it may jump back to the top, so go the short way
+    key, times = ("down", down) if down <= len(CHAPTERS) // 2 else ("up", len(CHAPTERS) - down)
+    for _ in range(times):
+        d.step(4, [key])
         d.step(12)
     d.step(20)
     d.shot()
@@ -168,19 +173,13 @@ def choose_chapter(d, n, old):
     d.tap("circle", 60)
     if n == 30:               # starts its first scene at once
         return
-    d.step(22, ["up"])        # Colette stands to the right
-    d.step(27, ["right"])
-    for i in range(20):
-        if i > 3 and i % 4 == 0:  # loading times differ between builds: step back, a little to the right, try again
-            d.step(40, ["down"])
-            d.step(12, ["right"])
-        d.step(12, ["up"])
-        if d.step_to(5, HALL, ["circle"]) or d.step_to(40, HALL):
+    for _ in range(6):        # talking to Anise again uses the door instead: no walking, whose timing differs by build
+        if d.step_to(5, HALL, ["circle"], TALK, GO_ROOM) or d.step_to(40, HALL, (), TALK, GO_ROOM):
             break
     else:
         d.shot()
-        raise SystemExit("the door to the hall was never used: see the last shot")
-    d.step(200)
+        raise SystemExit("Anise was not talked to again: see the last shot")
+    d.step(400)
 
 
 def main():
