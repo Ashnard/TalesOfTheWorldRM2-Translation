@@ -28,7 +28,13 @@ The executable has printf-style strings; their conversions must be kept.
 | then | u16 offset per string, relative to the end of this table; then the text |
 
 - 1 to 3 lines per string in the original. Text limit 64 KB per file; the largest is 19,566 bytes.
-- Command meanings (speaker, voice clip, choices) are **not mapped yet**. Phase 4 needs the speaker command.
+- Commands, as u16 words (found by matching arguments to strings; seen to fit, not traced in the code):
+  `3e 0 char string` line and its speaker; `72 first last jump jump` choice; `12e string target ffff` menu row;
+  `2f1 string` system notice; `4f`/`52` portrait and expression; `7e char marker` put a character on a map;
+  `296` play a movie; `2a3` object name. **Guess:** `66 0 char a b c` is the voice clip.
+- By use: 18,264 lines, 306 choices, 862 others (408 of those not tied to a command, such as floor names).
+- **Not text, never translate:** `Bip01 ...`, `Bone_koshi`, `evobj_NNN`, `NN_object_NN`, `*.ppt`, `*.pmf`.
+  Debug-only maps: `facetest_*`, `mapShip_x1`.
 - Files: `ev` story, `cv` skits, `sq` sidequests, `gv` game show, `map` NPCs on maps.
 
 ## Quest files
@@ -36,8 +42,8 @@ The executable has printf-style strings; their conversions must be kept.
 - `guide.bin` (verified: 186 rows read, titles match): u32 count, rows of 0x20 bytes from 0x20;
   u32 title offset at +0x18, u32 body offset at +0x1C.
 - `oldata.bin/epNN.bin`: story recap per chapter, plain text (seen in ep00, ep01).
-- `qdata.bin`: `VFS\0`, u32 0x10, u32 text pool start (0x14428), u32 file size, records, pool. About 2,000 strings.
-  **Guess:** records hold pool-relative u32 offsets; that accounts for 1,313 strings, the rest are unexplained.
+- `qdata.bin`: `VFS\0`, u32 0x10, u32 text pool start (0x14428), u32 file size, records, pool (0x71A0 bytes).
+  Records hold pool-relative u32 offsets at 2-byte-aligned positions; all 2,008 strings are accounted for.
 
 ## Executable
 - `EBOOT.BIN` decrypts (pyeboot) to exactly `BOOT.BIN` (verified: 0 bytes differ). Re-signed builds boot in PPSSPP.
@@ -47,7 +53,10 @@ The executable has printf-style strings; their conversions must be kept.
   13,079 addresses, so tables can be repointed. `lui`/`addiu` references are not counted yet.
 - 0x332874: an EZBIND with the menu graphics, see graphics.md.
 - `puzzle.prx` has a few menu strings. `battle_prx/*.prx` hits looked like code read as text; not checked one by one.
-- `dungeon/*.arc` `.bin` members hold short labels (exits, room names). Record layout **not mapped yet**.
+- `dungeon/*.arc` `.bin` members hold the exits: 0x38-byte records from 0x10, u32 label offset (from the file start) at
+  +0x00, destination (room << 16 | entrance) at +0x18, room it stands in at +0x35. Strings are packed at the end of the
+  file, next to archive names such as `DGadgetArchive/...` that must stay. Verified on the ship; other dungeons only
+  for the label offset.
 
 ## Font (verified in PPSSPP: work/qa/font)
 Text goes through Sony's libfont. ASCII is drawn proportionally with no code change: 26 narrow and wide test letters

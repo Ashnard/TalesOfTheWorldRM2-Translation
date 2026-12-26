@@ -27,4 +27,5 @@ Copies: the build must replace every copy of an image, not just the one listed.
 
 ## Movies
 13 `.pmf`, 480x272, about 14 minutes in total. Eight frames from each show no text except the title logo.
-Whether they contain speech is **unknown**: ffmpeg cannot see PSP movie audio, so it must be captured from PPSSPP.
+`tools/pmf_audio.py` extracts the sound (ATRAC3+); all 13 decode. Whether they contain speech is still **unknown**:
+someone has to listen, or a speech-recognition model has to be downloaded.
