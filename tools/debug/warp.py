@@ -26,7 +26,8 @@ TABLE = 0x3231B0        # 0x23 rows of {s16 area, s16 room, u32 script name}
 ROWS, SHIP = 0x23, 0x11
 DEBUG_NAME = 0x426AD0   # vaddr of "mapShip_x1"
 GO_ROOM = 0x16D614      # room change: a2 = room << 16 | entrance, as in the door table
-HALL = 0x2005A          # what the deck's door leads to
+TALK = 0x16C980         # talk to somebody: a2 = character id
+HALL = 0x2005A         # what the deck's door leads to
 DECK = 0x1005A          # the debug characters stand at marker 10010, on the deck
 CHAPTERS = [1, *range(4, 25), *range(26, 31)]   # rows of the debug menu
 
@@ -55,9 +56,10 @@ class Driver:
             if self.every and nxt % self.every == 0:
                 self.shot()
 
-    def step_to(self, frames, dest, keys=()):
-        """Like step(), but a door used meanwhile leads to dest. Returns True if one was used."""
-        ws, at, end = self.run.ws, BASE + GO_ROOM, self.f + frames
+    def step_to(self, frames, dest, keys=(), addr=GO_ROOM):
+        """Like step(), but a door used meanwhile leads to dest. Returns True if one was used.
+        With addr: whether that function, whose third argument is a destination or a person, was called."""
+        ws, at, end = self.run.ws, BASE + addr, self.f + frames
         until, used = self.run.base + round(end * psp.FRAME_US), False
         self.run.press(set(keys))
         ws.call("cpu.breakpoint.add", address=at, enabled=True)
@@ -66,7 +68,8 @@ class Driver:
             if st["us"] >= until - 100:
                 break
             if st["stepping"] and st.get("pc") == at and not used:
-                ws.call("cpu.setReg", name="a2", value=dest)
+                if dest is not None:
+                    ws.call("cpu.setReg", name="a2", value=dest)
                 ws.call("cpu.breakpoint.remove", address=at)
                 used = True
             ws.call("cpu.runUntilTime", us=until)
@@ -142,10 +145,14 @@ def to_debug_room(d):
     for _ in range(22):       # her introduction event
         d.tap("circle", 75)
     d.step(60)
-    d.step(8, ["left"])       # face her again
-    d.step(10)
-    d.tap("circle", 160)      # "I decide the starting point"
-    return old
+    for key in ("left", "left", "left", "right", "right", "right"):   # face her again
+        d.step(8, [key])
+        d.step(10)
+        if d.step_to(5, None, ["circle"], TALK) or d.step_to(20, None, (), TALK):
+            d.step(300)       # "I decide the starting point"
+            return old
+    d.shot()
+    raise SystemExit("Anise was not talked to: see the last shot")
 
 
 def choose_chapter(d, n, old):
@@ -163,7 +170,10 @@ def choose_chapter(d, n, old):
         return
     d.step(22, ["up"])        # Colette stands to the right
     d.step(27, ["right"])
-    for _ in range(12):
+    for i in range(20):
+        if i > 3 and i % 4 == 0:  # loading times differ between builds: step back, a little to the right, try again
+            d.step(40, ["down"])
+            d.step(12, ["right"])
         d.step(12, ["up"])
         if d.step_to(5, HALL, ["circle"]) or d.step_to(40, HALL):
             break

@@ -124,17 +124,32 @@ def recap(g, stem, sub):
 
 
 def labels(g, doc, sub):
-    """Dungeon rooms: 0x38-byte records from 0x10 up to the next section, a label's offset first."""
+    """Dungeon rooms: 0x38-byte records from 0x10, each with three string offsets, the label first; the strings end the
+    file and nothing else points at them. The original repeats equal strings; here each is stored once, because the
+    archive may not grow: one 64-byte block more in ship1.arc and a new game crashes (docs/re/formats.md)."""
     first, end = struct.unpack_from("<II", g, 0)
-    if first != 0x10 or not 0x10 <= end <= len(g) or (end - 0x10) % 0x38:
+    if first != 0x10 or not g[12] or end != 0x10 + 0x38 * g[12]:
         return g
-    refs = []
+    refs, changed = [], False
     for p in range(0x10, end, 0x38):
-        at = struct.unpack_from("<I", g, p)[0]
-        s = g[at:g.index(b"\0", at)] if end <= at < len(g) else b""
-        if japanese(s) and elf.TEXT.fullmatch(s):
-            refs.append((p, 0, "label." + hashlib.md5(s).hexdigest()[:6], {"box": "label"}))
-    return repoint(g, refs, sub) if refs else g
+        for k in range(3):
+            at = struct.unpack_from("<I", g, p + 4 * k)[0]
+            s = g[at:g.index(b"\0", at)]
+            new = sub("label." + hashlib.md5(s).hexdigest()[:6], s, box="label") if k == 0 and japanese(s) else s
+            changed |= new != s
+            refs.append((p + 4 * k, at, new))
+    if not changed:
+        return g
+    b, place = bytearray(g[:min(at for _, at, _ in refs)]), {}
+    for pos, _, s in refs:
+        if s not in place:
+            place[s] = len(b)
+            b += s + b"\0"
+        struct.pack_into("<I", b, pos, place[s])
+    room = -(-len(g) // 64) * 64  # the archive pads its members to this anyway
+    if len(b) > room:
+        raise ValueError(f"{doc}: labels {len(b) - room} bytes too long for the room file")
+    return bytes(b).ljust(len(g), b"\0")
 
 
 @functools.lru_cache(4)
@@ -350,7 +365,8 @@ def test():
     have, want = load(), {i: e for d in docs.values() for i, e in d.items()}
     stale = [i for i in want.keys() | have.keys() if have.get(i, {}).get("jp") != want.get(i, {}).get("jp")]
     left = leftovers(docs)
-    marker = Insert(want, lambda e: ("%s %s" % (e["id"], e["jp"]))[:e.get("bytes", 9999) // 2])
+    marker = Insert(want, lambda e: "あ" + e["id"][6:8] if e["box"] == "label"
+                    else ("%s %s" % (e["id"], e["jp"]))[:e.get("bytes", 9999) // 2])
     wrong, names = 0, ["?"] * SPEAKER_COUNT
     for path, g in sources():
         got = {}
