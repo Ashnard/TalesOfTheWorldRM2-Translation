@@ -3,19 +3,19 @@
   "id": "boot.41e4d0",
   "box": "rooms",
   "jp": "操舵室",
-  "en": ""
+  "en": "Bridge"
  },
  {
   "id": "boot.41e4d8",
   "box": "rooms",
   "jp": "甲板",
-  "en": ""
+  "en": "Deck"
  },
  {
   "id": "boot.41e4e0",
   "box": "rooms",
   "jp": "ホール",
-  "en": ""
+  "en": "Hall"
  },
  {
   "id": "boot.41e4e8",
@@ -27,7 +27,7 @@
   "id": "boot.41e4f0",
   "box": "rooms",
   "jp": "１Ｆ通路１",
-  "en": ""
+  "en": "1F Path 1"
  },
  {
   "id": "boot.41e4fc",
@@ -39,13 +39,13 @@
   "id": "boot.41e504",
   "box": "rooms",
   "jp": "ショップ",
-  "en": ""
+  "en": "Shop"
  },
  {
   "id": "boot.41e510",
   "box": "rooms",
   "jp": "Ｂ１Ｆ通路１",
-  "en": ""
+  "en": "B1 Path 1"
  },
  {
   "id": "boot.41e520",
@@ -69,19 +69,19 @@
   "id": "boot.41e550",
   "box": "rooms",
   "jp": "展望室",
-  "en": ""
+  "en": "Lookout"
  },
  {
   "id": "boot.41e558",
   "box": "rooms",
   "jp": "１Ｆ通路２",
-  "en": ""
+  "en": "1F Path 2"
  },
  {
   "id": "boot.41e564",
   "box": "rooms",
   "jp": "医務室",
-  "en": ""
+  "en": "Infirmary"
  },
  {
   "id": "boot.41e56c",
@@ -93,7 +93,7 @@
   "id": "boot.41e578",
   "box": "rooms",
   "jp": "Ｂ１Ｆ通路２",
-  "en": ""
+  "en": "B1 Path 2"
  },
  {
   "id": "boot.41e588",
@@ -146,7 +146,7 @@
   "box": "rooms",
   "bytes": 2,
   "jp": "４",
-  "en": ""
+  "en": "4"
  },
  {
   "id": "boot.41e5e0",
@@ -188,26 +188,26 @@
   "box": "rooms",
   "bytes": 2,
   "jp": "　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "boot.41e5f8",
   "box": "rooms",
   "bytes": 20,
   "jp": "　　　　　　　　　　",
-  "en": ""
+  "en": "          "
  },
  {
   "id": "boot.41e610",
   "box": "rooms",
   "jp": "周回プレイ開始",
-  "en": ""
+  "en": "New Game+"
  },
  {
   "id": "boot.41e620",
   "box": "rooms",
   "jp": "継続プレイ開始",
-  "en": ""
+  "en": "Continue"
  },
  {
   "id": "boot.41e630",
@@ -219,19 +219,19 @@
   "id": "boot.41e640",
   "box": "rooms",
   "jp": "%s　経過時間%s：%s",
-  "en": ""
+  "en": "%s  Time %s:%s"
  },
  {
   "id": "boot.41e654",
   "box": "rooms",
   "bytes": 12,
   "jp": "　　　　　　",
-  "en": ""
+  "en": "      "
  },
  {
   "id": "boot.41e664",
   "box": "rooms",
   "jp": "%s　ＬＶ%s　ＨＰ%s　ＴＰ%s\n",
-  "en": ""
+  "en": "%s LV%s HP%s TP%s\n"
  }
 ]

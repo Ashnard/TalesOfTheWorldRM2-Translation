@@ -10,235 +10,235 @@
   "id": "boot.42edb0",
   "box": "saves",
   "jp": "ネットワーク接続をするにはダウンロード用の\nフォルダを作る必要があります",
-  "en": ""
+  "en": "To connect to the network, you\nmust create a download folder."
  },
  {
   "id": "boot.42edf8",
   "box": "saves",
   "jp": "メモリースティック[TM]を検出できませんでした。\n",
-  "en": ""
+  "en": "No Memory Stick Duo was detected.\n"
  },
  {
   "id": "boot.42ee4c",
   "box": "saves",
   "jp": "破損したインポートフォルダを検出しました。\n",
-  "en": ""
+  "en": "Found a corrupted import folder.\n"
  },
  {
   "id": "boot.42ee78",
   "box": "saves",
   "jp": "「データの削除」よりフォルダを削除して\nやり直してください。",
-  "en": ""
+  "en": "Delete the folder with\n\"Delete Data\" and try again."
  },
  {
   "id": "boot.42eeb4",
   "box": "saves",
   "jp": "作成しますか？",
-  "en": ""
+  "en": "Create it?"
  },
  {
   "id": "boot.42eec4",
   "box": "saves",
   "jp": "テイルズ　オブ　ザ　ワールド\nレディアントマイソロジー２の\n連動サイト用データです。",
-  "en": ""
+  "en": "Tales of the World:\nRadiant Mythology 2\nlinked site data."
  },
  {
   "id": "boot.42ef2c",
   "box": "saves",
   "jp": "連動サイト用インポートフォルダ",
-  "en": ""
+  "en": "Linked Site Import Folder"
  },
  {
   "id": "boot.42ef4c",
   "box": "saves",
   "jp": "フォルダを作成できませんでした。",
-  "en": ""
+  "en": "Couldn't create folder."
  },
  {
   "id": "boot.42ef70",
   "box": "saves",
   "jp": "フォルダを作成しました。",
-  "en": ""
+  "en": "Folder created."
  },
  {
   "id": "boot.42ef98",
   "box": "saves",
   "jp": "認証データを読み込みます。",
-  "en": ""
+  "en": "Loading the ID data."
  },
  {
   "id": "boot.42efb4",
   "box": "saves",
   "jp": "認証データを読み込みませんでした。",
-  "en": ""
+  "en": "The ID data was not loaded."
  },
  {
   "id": "boot.42f004",
   "box": "saves",
   "jp": "ブラウザを起動しています…\nネットワーク接続中はメモリースティック[TM]を\n抜かないでください。",
-  "en": ""
+  "en": "Starting the browser... Do not\nremove the Memory Stick Duo\nduring the network connection."
  },
  {
   "id": "boot.42f0ac",
   "box": "saves",
   "jp": "タイムアウトが発生しました。",
-  "en": ""
+  "en": "Connection timed out."
  },
  {
   "id": "boot.42f0e4",
   "box": "saves",
   "jp": "メモリースティック[TM]を検出できませんでした。",
-  "en": ""
+  "en": "No Memory Stick Duo was detected."
  },
  {
   "id": "boot.42f114",
   "box": "saves",
   "jp": "ＥＸアタック用のデータがありません。",
-  "en": ""
+  "en": "There is no EX Attack data."
  },
  {
   "id": "boot.42f150",
   "box": "saves",
   "jp": "ＥＸアタック用のデータの\n読み込みに失敗しました。",
-  "en": ""
+  "en": "Could not load the\nEX Attack data."
  },
  {
   "id": "boot.42f258",
   "box": "saves",
   "jp": "ＥＸアタック用のデータを読み込みました。\n「%s」",
-  "en": ""
+  "en": "EX Attack data loaded.\n\"%s\""
  },
  {
   "id": "boot.42f2a4",
   "box": "saves",
   "jp": "ネットワーク接続",
-  "en": ""
+  "en": "Network Connection"
  },
  {
   "id": "boot.42f2b8",
   "box": "saves",
   "jp": "ワイヤレスLANを使用して、インターネットへの接続を行います。",
-  "en": ""
+  "en": "Connect to the Internet using wireless LAN."
  },
  {
   "id": "boot.42f2f4",
   "box": "saves",
   "jp": "エクスポート",
-  "en": ""
+  "en": "Export"
  },
  {
   "id": "boot.42f304",
   "box": "saves",
   "jp": "サイトへアップロードするデータを作ります。",
-  "en": ""
+  "en": "Create data to upload to the site."
  },
  {
   "id": "boot.42f330",
   "box": "saves",
   "jp": "インポート",
-  "en": ""
+  "en": "Import"
  },
  {
   "id": "boot.42f33c",
   "box": "saves",
   "jp": "前作セーブデータやサイトからダウンロードしたデータを\n本作セーブデータに反映させます。",
-  "en": ""
+  "en": "Apply save data from the previous\ngame, or data downloaded from the\nsite, to save data for this game."
  },
  {
   "id": "boot.42f394",
   "box": "saves",
   "jp": "データの削除",
-  "en": ""
+  "en": "Delete Data"
  },
  {
   "id": "boot.42f3a4",
   "box": "saves",
   "jp": "メモリースティック[TM]に保存されているデータを削除します。",
-  "en": ""
+  "en": "Delete data stored on the Memory Stick Duo."
  },
  {
   "id": "boot.42f3e0",
   "box": "saves",
   "jp": "傭兵データをインポートする",
-  "en": ""
+  "en": "Import Mercenary"
  },
  {
   "id": "boot.42f3fc",
   "box": "saves",
   "jp": "ダウンロードした傭兵データを\nセーブデータに反映させます。",
-  "en": ""
+  "en": "Add the downloaded\nmercenary to a save."
  },
  {
   "id": "boot.42f438",
   "box": "saves",
   "jp": "アイテムデータをインポートする",
-  "en": ""
+  "en": "Import Item Data"
  },
  {
   "id": "boot.42f458",
   "box": "saves",
   "jp": "ダウンロードしたアイテムデータを\nセーブデータに反映させます。",
-  "en": ""
+  "en": "Apply downloaded item\ndata to save data."
  },
  {
   "id": "boot.42f498",
   "box": "saves",
   "jp": "前作セーブデータ特典をインポートする",
-  "en": ""
+  "en": "Import Previous Game Bonuses"
  },
  {
   "id": "boot.42f4c0",
   "box": "saves",
   "jp": "前作（レディアントマイソロジー）のセーブデータ特典を\nセーブデータに反映させます。",
-  "en": ""
+  "en": "Apply bonuses from previous game\n(Radiant Mythology) saves to save data."
  },
  {
   "id": "boot.42f514",
   "box": "saves",
   "jp": "傭兵データをエクスポートする",
-  "en": ""
+  "en": "Export Mercenary"
  },
  {
   "id": "boot.42f534",
   "box": "saves",
   "jp": "サイトへアップロードする傭兵データを作成します。",
-  "en": ""
+  "en": "Create mercenary data to upload."
  },
  {
   "id": "boot.42f568",
   "box": "saves",
   "jp": "認証データをエクスポートする",
-  "en": ""
+  "en": "Export ID Data"
  },
  {
   "id": "boot.42f588",
   "box": "saves",
   "jp": "認証データを作成します。\nすでに認証データがある場合は上書きします。",
-  "en": ""
+  "en": "Create ID data. If ID data already\nexists, it will be overwritten."
  },
  {
   "id": "boot.42f5cc",
   "box": "saves",
   "jp": "通常接続",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.42f5d8",
   "box": "saves",
   "jp": "メモリースティック[TM]に保存されているデータを読み込んで、\nワイヤレスLANを使用してインターネットへの接続を行います。",
-  "en": ""
+  "en": "Load the data stored on the Memory Stick Duo\nand connect to the Internet using wireless LAN."
  },
  {
   "id": "boot.42f650",
   "box": "saves",
   "jp": "初回接続",
-  "en": ""
+  "en": "Initial"
  },
  {
   "id": "boot.42f65c",
   "box": "saves",
   "jp": "サイトへアクセスする為に必要なデータを新規作成してから、\nワイヤレスLANを使用してインターネットへの接続を行います。",
-  "en": ""
+  "en": "Create the data needed to access the site, then\nconnect to the Internet using wireless LAN."
  },
  {
   "id": "boot.42f710",
@@ -250,13 +250,13 @@
   "id": "boot.42f77c",
   "box": "saves",
   "jp": "インポートを中断しますか？",
-  "en": ""
+  "en": "Cancel the import?"
  },
  {
   "id": "boot.42f7a4",
   "box": "saves",
   "jp": "前作セーブデータが読み込めませんでした。\nインポートを中断しました。",
-  "en": ""
+  "en": "Couldn't load the previous\nsave data. Import canceled."
  },
  {
   "id": "boot.42f7e8",
@@ -268,43 +268,43 @@
   "id": "boot.42f810",
   "box": "saves",
   "jp": "このセーブデータにはすでにインポート済み\nです。",
-  "en": ""
+  "en": "This save data has\nalready been imported."
  },
  {
   "id": "boot.42f840",
   "box": "saves",
   "jp": "このセーブデータには\n未取得のインポートデータがあります。\nインポートを実行する前に\nパニールからアイテムを取得してください。",
-  "en": ""
+  "en": "This save data has imported\ndata you have not collected.\nBefore importing, collect\nyour items from Panille."
  },
  {
   "id": "boot.42f8bc",
   "box": "saves",
   "jp": "以下の特典が追加されました。\n  ・武器「セブンスサマー」\n  ・称号「テレジアの救世主」\n  ・闘技場「ビバトル！テイルズ　オブ」\n",
-  "en": ""
+  "en": "These bonuses were added:\n  Weapon: Seventh Summer\n  Title: Terresia's Savior\n  Arena: Vivattle! Tales Of\n"
  },
  {
   "id": "boot.42f93c",
   "box": "saves",
   "jp": "セーブデータを更新しました。",
-  "en": ""
+  "en": "Save data updated."
  },
  {
   "id": "boot.42f95c",
   "box": "saves",
   "jp": "インポートを中断しました。",
-  "en": ""
+  "en": "Import canceled."
  },
  {
   "id": "boot.42f984",
   "box": "saves",
   "jp": "認証データを読み込みます。",
-  "en": ""
+  "en": "Loading the ID data."
  },
  {
   "id": "boot.42f9a0",
   "box": "saves",
   "jp": "認証データを読み込みました。",
-  "en": ""
+  "en": "ID data loaded."
  },
  {
   "id": "boot.42f9cc",
@@ -316,19 +316,19 @@
   "id": "boot.42fa10",
   "box": "saves",
   "jp": "データを保存せずに終了しますか？",
-  "en": ""
+  "en": "Quit without saving data?"
  },
  {
   "id": "boot.42fa34",
   "box": "saves",
   "jp": "メモリースティック[TM]に既にデータが存在します。\n上書きしますか？",
-  "en": ""
+  "en": "Data already exists on the\nMemory Stick Duo. Overwrite it?"
  },
  {
   "id": "boot.42fa78",
   "box": "saves",
   "jp": "スリープモードに移行したためデータの作成を中断しました。\nもう一度作成を行いますか？",
-  "en": ""
+  "en": "Data creation was canceled because the\nsystem entered sleep mode. Create it again?"
  },
  {
   "id": "boot.42fb14",
@@ -340,277 +340,277 @@
   "id": "boot.42fb44",
   "box": "saves",
   "jp": "作成する認証データの\n元になるセーブデータを選んで下さい。",
-  "en": ""
+  "en": "Choose the save data\nto base the ID data on."
  },
  {
   "id": "boot.42fb80",
   "box": "saves",
   "jp": "認証データ",
-  "en": ""
+  "en": "ID Data"
  },
  {
   "id": "boot.42fb8c",
   "box": "saves",
   "jp": "テイルズ　オブ　ザ　ワールド\nレディアントマイソロジー２の\n連動サイト用認証データです。",
-  "en": ""
+  "en": "Tales of the World:\nRadiant Mythology 2\nlinked site ID data."
  },
  {
   "id": "boot.42fbfc",
   "box": "saves",
   "jp": "傭兵の元になるセーブデータを\n選んでください。",
-  "en": ""
+  "en": "Choose save data\nfor the mercenary."
  },
  {
   "id": "boot.42fc2c",
   "box": "saves",
   "jp": "傭兵データを作成中です。\n□□□□",
-  "en": ""
+  "en": "Creating mercenary.\n□□□□"
  },
  {
   "id": "boot.42fc98",
   "box": "saves",
   "jp": "傭兵データを作成中です。\n■□□□",
-  "en": ""
+  "en": "Creating mercenary.\n■□□□"
  },
  {
   "id": "boot.42fd60",
   "box": "saves",
   "jp": "傭兵データを作成中です。\n■■□□",
-  "en": ""
+  "en": "Creating mercenary.\n■■□□"
  },
  {
   "id": "boot.42fdc4",
   "box": "saves",
   "jp": "傭兵データを作成中です。\n■■■□",
-  "en": ""
+  "en": "Creating mercenary.\n■■■□"
  },
  {
   "id": "boot.42fde8",
   "box": "saves",
   "jp": "傭兵データを作成中です。\n■■■■",
-  "en": ""
+  "en": "Creating mercenary.\n■■■■"
  },
  {
   "id": "boot.42fe0c",
   "box": "saves",
   "jp": "%sを作成中です。 3",
-  "en": ""
+  "en": "Creating %s. 3"
  },
  {
   "id": "boot.42fe20",
   "box": "saves",
   "jp": "%sを作成中です。 4",
-  "en": ""
+  "en": "Creating %s. 4"
  },
  {
   "id": "boot.42fe34",
   "box": "saves",
   "jp": "テイルズ　オブ　ザ　ワールド\nレディアントマイソロジー２の\n連動サイト用データです。",
-  "en": ""
+  "en": "Tales of the World:\nRadiant Mythology 2\nlinked site data."
  },
  {
   "id": "boot.42fe88",
   "box": "saves",
   "jp": "連動サイト用データ",
-  "en": ""
+  "en": "Link Site Data"
  },
  {
   "id": "boot.42fe9c",
   "box": "saves",
   "jp": "傭兵データをエクスポートしました。",
-  "en": ""
+  "en": "Mercenary data exported."
  },
  {
   "id": "boot.42fec0",
   "box": "saves",
   "jp": "傭兵データを作成しませんでした。",
-  "en": ""
+  "en": "No mercenary data made."
  },
  {
   "id": "boot.42fee4",
   "box": "saves",
   "jp": "認証データを読み込みませんでした。",
-  "en": ""
+  "en": "The ID data was not loaded."
  },
  {
   "id": "boot.42ff08",
   "box": "saves",
   "jp": "認証データが存在しない場合は\n先に認証データを作成してください。",
-  "en": ""
+  "en": "If you have no ID data,\ncreate the ID data first."
  },
  {
   "id": "boot.42ff48",
   "box": "saves",
   "jp": "既存のデータがあります。\n上書きすると、登録アカウントに\nアクセスできなくなる可能性があります。",
-  "en": ""
+  "en": "Data already exists.\nOverwriting it may cut access\nto your registered account."
  },
  {
   "id": "boot.42ffa8",
   "box": "saves",
   "jp": "上書きしますか？",
-  "en": ""
+  "en": "Overwrite it?"
  },
  {
   "id": "boot.42ffbc",
   "box": "saves",
   "jp": "「初回接続」は、\n認証データ作成→傭兵データ作成→\nインポートフォルダ作成\nの順番で進めます。\n",
-  "en": ""
+  "en": "\"Initial\" goes in this order:\ncreate ID data, then\ncreate mercenary data, then\ncreate the import folder.\n"
  },
  {
   "id": "boot.43001c",
   "box": "saves",
   "jp": "認証データを作成します。",
-  "en": ""
+  "en": "Creating ID data."
  },
  {
   "id": "boot.430038",
   "box": "saves",
   "jp": "すでにある認証データを使用しますか？",
-  "en": ""
+  "en": "Use the existing ID data?"
  },
  {
   "id": "boot.430060",
   "box": "saves",
   "jp": "接続を中断しますか？",
-  "en": ""
+  "en": "Stop connecting?"
  },
  {
   "id": "boot.430078",
   "box": "saves",
   "jp": "認証データが作成できませんでした。",
-  "en": ""
+  "en": "Couldn't create the ID data."
  },
  {
   "id": "boot.43009c",
   "box": "saves",
   "jp": "傭兵データを作成します。",
-  "en": ""
+  "en": "Making mercenary."
  },
  {
   "id": "boot.4300b8",
   "box": "saves",
   "jp": "ワイヤレスLANを使用して、\nインターネットへの接続を行います。",
-  "en": ""
+  "en": "Connecting to the Internet\nusing wireless LAN."
  },
  {
   "id": "boot.4300f8",
   "box": "saves",
   "jp": "接続処理を中断しました。",
-  "en": ""
+  "en": "Connection stopped."
  },
  {
   "id": "boot.430150",
   "box": "saves",
   "jp": "アイテムデータが読み込めませんでした。\nインポートを中断しました。",
-  "en": ""
+  "en": "Could not load the item\ndata. Import canceled."
  },
  {
   "id": "boot.430194",
   "box": "saves",
   "jp": "アイテムデータを読み込みました。\nインポートするセーブデータを選択して\nください。",
-  "en": ""
+  "en": "Item data loaded. Choose the\nsave data to import it into."
  },
  {
   "id": "boot.4301e8",
   "box": "saves",
   "jp": "アイテムデータをインポートしています…",
-  "en": ""
+  "en": "Importing item data..."
  },
  {
   "id": "boot.430210",
   "box": "saves",
   "jp": "アイテムデータの読み込みに失敗しました。",
-  "en": ""
+  "en": "Failed to load the item data."
  },
  {
   "id": "boot.43023c",
   "box": "saves",
   "jp": "アイテムデータが破損しています。",
-  "en": ""
+  "en": "The item data is corrupt."
  },
  {
   "id": "boot.430298",
   "box": "saves",
   "jp": "アイテムデータに問題があります。\nインポートすることはできません。",
-  "en": ""
+  "en": "Item data problem. It\ncannot be imported."
  },
  {
   "id": "boot.4302dc",
   "box": "saves",
   "jp": "このデータは既にインポート済みです。",
-  "en": ""
+  "en": "This was already imported."
  },
  {
   "id": "boot.430304",
   "box": "saves",
   "jp": "ダウンロードしたデータとセーブデータが\n適合していません。",
-  "en": ""
+  "en": "The downloaded data and\nthe save data do not match."
  },
  {
   "id": "boot.43034c",
   "box": "saves",
   "jp": "傭兵データが読み込めませんでした。\nインポートを中断しました。",
-  "en": ""
+  "en": "Couldn't load mercenary\ndata. Import canceled."
  },
  {
   "id": "boot.43038c",
   "box": "saves",
   "jp": "傭兵データが読み込めません。\nインポートを中断しました。",
-  "en": ""
+  "en": "Can't load mercenary\ndata. Import canceled."
  },
  {
   "id": "boot.4303c4",
   "box": "saves",
   "jp": "傭兵データを読み込みました。",
-  "en": ""
+  "en": "Mercenary loaded."
  },
  {
   "id": "boot.4303e4",
   "box": "saves",
   "jp": "以前に傭兵データをインポートしたセーブ\nデータに、新しい傭兵データをインポート\nした場合、前回の傭兵は消えてしまいます。",
-  "en": ""
+  "en": "Importing new mercenary data\ninto save data that has some\nerases the previous mercenary."
  },
  {
   "id": "boot.43045c",
   "box": "saves",
   "jp": "インポートするセーブデータを\n選択してください。",
-  "en": ""
+  "en": "Choose the save\ndata to import into."
  },
  {
   "id": "boot.43048c",
   "box": "saves",
   "jp": "傭兵データの読み込みに失敗しました。",
-  "en": ""
+  "en": "Couldn't load mercenary data."
  },
  {
   "id": "boot.4304b4",
   "box": "saves",
   "jp": "傭兵データが破損しています。",
-  "en": ""
+  "en": "Bad mercenary data."
  },
  {
   "id": "boot.4304d4",
   "box": "saves",
   "jp": "傭兵データに問題があります。\nインポートすることはできません。",
-  "en": ""
+  "en": "Mercenary data problem.\nIt cannot be imported."
  },
  {
   "id": "boot.430514",
   "box": "saves",
   "jp": "データのインポートに失敗しました。",
-  "en": ""
+  "en": "Failed to import the data."
  },
  {
   "id": "boot.430544",
   "box": "saves",
   "jp": "ダウンロードしたデータと\nセーブデータが適合していません。",
-  "en": ""
+  "en": "Downloaded data and\nsave data do not match."
  },
  {
   "id": "boot.430580",
   "box": "saves",
   "jp": "ＷＬＡＮスイッチをＯＮにしてください。",
-  "en": ""
+  "en": "Turn on the WLAN switch."
  },
  {
   "id": "boot.4305a8",
@@ -628,79 +628,79 @@
   "id": "boot.4305f4",
   "box": "saves",
   "jp": "データを保存しませんでした。",
-  "en": ""
+  "en": "Data was not saved."
  },
  {
   "id": "boot.430628",
   "box": "saves",
   "jp": "ゲームクリアおめでとうございます！\n\nこのあと、クリア特典付きのセーブデータを作成する事ができます。\nまた、以下の２つのうち、いずれかのセーブデータを作成します。\n\n・最初からストーリークエストをやり直す【周回プレイ】\n・クリア後の状態を継続してプレイする【継続プレイ】\n",
-  "en": ""
+  "en": "Congratulations on clearing the game!\n\nYou can now create save data with clear bonuses.\nChoose one of these two kinds of save data:\n\n- Redo the story quests from the top [New Game+]\n- Keep playing from after the ending [Continue]\n"
  },
  {
   "id": "boot.430734",
   "box": "saves",
   "jp": "【クリア特典】\n\nクリア後に作成したセーブデータでゲームを再開すると、\n次の特典が追加されます。\n\n",
-  "en": ""
+  "en": "[Clear Bonuses]\n\nIf you resume from save data created\nafter clearing, you get these bonuses.\n\n"
  },
  {
   "id": "boot.430794",
   "box": "saves",
   "jp": "・各職業のレベルや経験値などのステータスの引継ぎ\n・装備、ガルド、アイテム類の引継ぎ\n",
-  "en": ""
+  "en": "- Class levels, EXP and stats carry over\n- Equipment, Gald and items carry over\n"
  },
  {
   "id": "boot.4307ec",
   "box": "saves",
   "jp": "・各職業のレベルや経験値などのステータスの引継ぎ\n・称号「グラニデの救世主」を追加\n・装備、ガルド、アイテム類の引継ぎ\n・「ハード」「マニア」（難易度）の開放\n・世界樹の洞（ダンジョン）の開放\n・キャラクターメイク時に肌色・髪色・目色の\n　細かい設定が可能になります。※周回プレイ開始時\n",
-  "en": ""
+  "en": "- Class levels, EXP and stats carry over\n- Title \"Granide's Savior\" added\n- Equipment, Gald and items carry over\n- \"Hard\" and \"Mania\" difficulty unlocked\n- World Tree Hollow (dungeon) unlocked\n- Finer skin, hair and eye color settings\n  in character creation (New Game+ start)\n"
  },
  {
   "id": "boot.430908",
   "box": "saves",
   "jp": "【周回プレイ】と【継続プレイ】の選択\n\n【周回プレイ】を選択したセーブデータで再開する場合\nストーリークエストを最初からやり直します。\n\n【継続プレイ】を選択したセーブデータで再開する場合\nストーリークエスト【ネガティブ・ネストを討て】から再開します。\nまた、ゴールデンビクトリー（クエスト）が進行することがあります。\n",
-  "en": ""
+  "en": "Choosing [New Game+] or [Continue]\n\nResuming from [New Game+] save data has you\nredo the story quests from the beginning.\n\nResuming from [Continue] save data puts you\nat the story quest [Defeat the Negative Nest].\nThe quest Golden Victory may also progress.\n"
  },
  {
   "id": "boot.430a44",
   "box": "saves",
   "jp": "【周回プレイ】用のセーブデータを作成する",
-  "en": ""
+  "en": "Create [New Game+] save data"
  },
  {
   "id": "boot.430a70",
   "box": "saves",
   "jp": "【継続プレイ】用のセーブデータを作成する",
-  "en": ""
+  "en": "Create [Continue] save data"
  },
  {
   "id": "boot.430a9c",
   "box": "saves",
   "jp": "        セーブデータを作成しない",
-  "en": ""
+  "en": "        Make no save data"
  },
  {
   "id": "boot.430ac0",
   "box": "saves",
   "jp": "        セーブデータを削除する",
-  "en": ""
+  "en": "        Delete save data"
  },
  {
   "id": "boot.430ae0",
   "box": "saves",
   "jp": "セーブデータを作成しない場合、\nデータの引継ぎとクリア特典の追加は行われません。\n\nよろしいですか？\n",
-  "en": ""
+  "en": "Without save data, nothing carries over\nand no clear bonuses are added.\n\nIs this OK?\n"
  },
  {
   "id": "boot.430b44",
   "box": "saves",
   "jp": "セーブデータを作成する",
-  "en": ""
+  "en": "Create save data"
  },
  {
   "id": "boot.430b5c",
   "box": "saves",
   "jp": "セーブデータを作成しない",
-  "en": ""
+  "en": "Make no save data"
  },
  {
   "id": "boot.430b78",
@@ -718,12 +718,12 @@
   "id": "boot.430b88",
   "box": "saves",
   "jp": "メモリースティック[TM]の空き容量が不足しています。\n\nテイルズ オブ ザ ワールド レディアント マイソロジー２の\nクリアデータを保存するためには\nあと%dKB以上の空き容量が必要です。\n\n\n既存のセーブデータを削除しますか？",
-  "en": ""
+  "en": "There is not enough free space on the\nMemory Stick Duo.\n\nTo save clear data for Tales of the World:\nRadiant Mythology 2, you need at least\n%dKB more free space.\n\nDelete existing save data?"
  },
  {
   "id": "boot.430c5c",
   "box": "saves",
   "jp": "メモリースティック[TM]を検出できませんでした。\n\nテイルズ オブ ザ ワールド レディアント マイソロジー２の\nクリアデータを保存するためには\n%dKB以上の空き容量があるメモリースティック[TM]が\n必要です。\n\n",
-  "en": ""
+  "en": "No Memory Stick Duo was detected.\n\nTo save clear data for Tales of the World:\nRadiant Mythology 2, you need\na Memory Stick Duo with at least\n%dKB of free space.\n\n"
  }
 ]

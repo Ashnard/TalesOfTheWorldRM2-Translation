@@ -27,49 +27,49 @@
   "id": "boot.426d60",
   "box": "menu2",
   "jp": "ダンジョンを出ますか？",
-  "en": ""
+  "en": "Exit the dungeon?"
  },
  {
   "id": "boot.426d78",
   "box": "menu2",
   "jp": "闘技場を出ますか？",
-  "en": ""
+  "en": "Exit the arena?"
  },
  {
   "id": "boot.426d8c",
   "box": "menu2",
   "jp": "拠点を出ますか？",
-  "en": ""
+  "en": "Leave base?"
  },
  {
   "id": "boot.426da0",
   "box": "menu2",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.426da8",
   "box": "menu2",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "boot.426db0",
   "box": "menu2",
   "jp": "ここから後戻りすることはできません。",
-  "en": ""
+  "en": "No turning back from here."
  },
  {
   "id": "boot.426dd8",
   "box": "menu2",
   "jp": "ここから外へ出ることはできません。",
-  "en": ""
+  "en": "You can't exit from here."
  },
  {
   "id": "boot.426dfc",
   "box": "menu2",
   "jp": "イベント",
-  "en": ""
+  "en": "Event"
  },
  {
   "id": "boot.426e24",
@@ -153,31 +153,31 @@
   "id": "boot.4270a0",
   "box": "menu2",
   "jp": "闘技場",
-  "en": ""
+  "en": "Arena"
  },
  {
   "id": "boot.4270c4",
   "box": "menu2",
   "jp": "次の層へ",
-  "en": ""
+  "en": "Onward"
  },
  {
   "id": "boot.4270d0",
   "box": "menu2",
   "jp": "外へ",
-  "en": ""
+  "en": "Out"
  },
  {
   "id": "boot.427128",
   "box": "menu2",
   "jp": "ワープポイント",
-  "en": ""
+  "en": "Warp Point"
  },
  {
   "id": "boot.42715c",
   "box": "menu2",
   "jp": "出入り口",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "boot.4271a0",
@@ -201,13 +201,13 @@
   "id": "boot.427258",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "■ Information"
  },
  {
   "id": "boot.427268",
   "box": "menu2",
   "jp": "移動したい場所を選んでください。",
-  "en": ""
+  "en": "Choose where you want to go."
  },
  {
   "id": "boot.42728c",
@@ -219,7 +219,7 @@
   "id": "boot.42729c",
   "box": "menu2",
   "jp": "３Ｆ：展望室",
-  "en": ""
+  "en": "3F: Lookout"
  },
  {
   "id": "boot.4272ac",
@@ -243,43 +243,43 @@
   "id": "boot.42752c",
   "box": "menu2",
   "jp": "宝箱を解錠するには鍵が必要です。\n(鍵は道具屋で購入可能です)",
-  "en": ""
+  "en": "Chests need a key to open.\n(Sold at the item shop)"
  },
  {
   "id": "boot.427568",
   "box": "menu2",
   "jp": "解錠に使用する道具を選択してください。",
-  "en": ""
+  "en": "Choose a tool for unlocking."
  },
  {
   "id": "boot.427590",
   "box": "menu2",
   "jp": "やっぱりやめる",
-  "en": ""
+  "en": "Never Mind"
  },
  {
   "id": "boot.4275a0",
   "box": "menu2",
   "jp": "を手に入れた。",
-  "en": ""
+  "en": " obtained."
  },
  {
   "id": "boot.4275b0",
   "box": "menu2",
   "jp": "はアイテムがいっぱいで\n手に入れることができなかった。",
-  "en": ""
+  "en": " could not be obtained:\nyour items are full."
  },
  {
   "id": "boot.4275e8",
   "box": "menu2",
   "jp": "装備がいっぱいで\n手に入れることができなかった。",
-  "en": ""
+  "en": "Not obtained: your\nequipment is full."
  },
  {
   "id": "boot.427618",
   "box": "menu2",
   "jp": "何も手に入れることができなかった。",
-  "en": ""
+  "en": "You obtained nothing."
  },
  {
   "id": "boot.427674",
@@ -291,307 +291,307 @@
   "id": "boot.427684",
   "box": "menu2",
   "jp": "ＥＸアタック終了",
-  "en": ""
+  "en": "EX Finished"
  },
  {
   "id": "boot.427698",
   "box": "menu2",
   "jp": "制限時間を越えたので\nＥＸアタック終了となります。\nお疲れ様でした",
-  "en": ""
+  "en": "EX Attack is over:\ntime has run out.\nWell done!"
  },
  {
   "id": "boot.4276dc",
   "box": "menu2",
   "jp": "これからセーブするデータも\nＥＸアタック用のセーブデータとして\n連動サイトへアップデートすることができます",
-  "en": ""
+  "en": "The data you save next can\nalso go to the linked site\nas EX Attack save data."
  },
  {
   "id": "boot.427748",
   "box": "menu2",
   "jp": "また、このデータを使って\n引き続きプレイすることも可能です。\nどうぞ、お楽しみください！",
-  "en": ""
+  "en": "You can also use this\ndata to keep playing.\nPlease enjoy!"
  },
  {
   "id": "boot.4277a0",
   "box": "menu2",
   "jp": "宝箱を解錠するには専用の欠片を\n揃える必要があります。\n(欠片はグレードショップでも交換可能です)",
-  "en": ""
+  "en": "To open this chest, gather\nits special fragments. (Also\ntraded at the Grade Shop)"
  },
  {
   "id": "boot.427800",
   "box": "menu2",
   "jp": "採掘にはマトックが必要です。\n(マトックは道具屋で購入可能です)",
-  "en": ""
+  "en": "Mining takes a mattock.\n(Sold at the item shop)"
  },
  {
   "id": "boot.427840",
   "box": "menu2",
   "jp": "採取には草刈鎌が必要です。\n(草刈鎌は道具屋で購入可能です)",
-  "en": ""
+  "en": "Gathering takes a sickle.\n(Sold at the item shop)"
  },
  {
   "id": "boot.42787c",
   "box": "menu2",
   "jp": "%sに使用する道具を選択してください。",
-  "en": ""
+  "en": "Choose the tool to use for %s."
  },
  {
   "id": "boot.4278a4",
   "box": "menu2",
   "jp": "自動生成チェック",
-  "en": ""
+  "en": "Auto Test"
  },
  {
   "id": "boot.4278b8",
   "box": "menu2",
   "jp": "抜ける",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "boot.4278c0",
   "box": "menu2",
   "jp": "ランダム設定",
-  "en": ""
+  "en": "Random"
  },
  {
   "id": "boot.4278d0",
   "box": "menu2",
   "jp": "固定ダンジョン",
-  "en": ""
+  "en": "Fixed Map"
  },
  {
   "id": "boot.4278e0",
   "box": "menu2",
   "jp": "部屋数:%d",
-  "en": ""
+  "en": "Room:%d"
  },
  {
   "id": "boot.4278ec",
   "box": "menu2",
   "jp": "種:%x",
-  "en": ""
+  "en": "S:%x"
  },
  {
   "id": "boot.4278f4",
   "box": "menu2",
   "jp": "ビューワID:%d",
-  "en": ""
+  "en": "View ID:%d"
  },
  {
   "id": "boot.427958",
   "box": "menu2",
   "jp": "WLANスイッチを入れてください",
-  "en": ""
+  "en": "Turn on the WLAN switch."
  },
  {
   "id": "boot.427978",
   "box": "menu2",
   "jp": "接続中です 1:%d",
-  "en": ""
+  "en": "Linking 1:%d"
  },
  {
   "id": "boot.427988",
   "box": "menu2",
   "jp": "接続中です 2:%d",
-  "en": ""
+  "en": "Linking 2:%d"
  },
  {
   "id": "boot.427998",
   "box": "menu2",
   "jp": "接続中です 3:%d",
-  "en": ""
+  "en": "Linking 3:%d"
  },
  {
   "id": "boot.4279a8",
   "box": "menu2",
   "jp": "接続中です 4:%d",
-  "en": ""
+  "en": "Linking 4:%d"
  },
  {
   "id": "boot.4279b8",
   "box": "menu2",
   "jp": "接続中です 5:%d",
-  "en": ""
+  "en": "Linking 5:%d"
  },
  {
   "id": "boot.4279c8",
   "box": "menu2",
   "jp": "接続中です 6:%d",
-  "en": ""
+  "en": "Linking 6:%d"
  },
  {
   "id": "boot.4279d8",
   "box": "menu2",
   "jp": "接続中です %d:%d",
-  "en": ""
+  "en": "Linking %d:%d"
  },
  {
   "id": "boot.4279ec",
   "box": "menu2",
   "jp": "接続中です 10:%d",
-  "en": ""
+  "en": "Linking 10:%d"
  },
  {
   "id": "boot.427a10",
   "box": "menu2",
   "jp": "IDを取得しています。",
-  "en": ""
+  "en": "Getting the ID."
  },
  {
   "id": "boot.427a28",
   "box": "menu2",
   "jp": "応答待ちです",
-  "en": ""
+  "en": "Waiting..."
  },
  {
   "id": "boot.427a60",
   "box": "menu2",
   "jp": "この依頼を受けますか？",
-  "en": ""
+  "en": "Accept request?"
  },
  {
   "id": "boot.427a78",
   "box": "menu2",
   "jp": "クエスト管理番号を指定して下さい。",
-  "en": ""
+  "en": "Enter the quest control ID."
  },
  {
   "id": "boot.427a9c",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": ""
+  "en": "Quit Request"
  },
  {
   "id": "boot.427aac",
   "box": "menu2",
   "jp": "依頼を受諾する",
-  "en": ""
+  "en": "Accept a Request"
  },
  {
   "id": "boot.427abc",
   "box": "menu2",
   "jp": "パーティ編成",
-  "en": ""
+  "en": "Party Setup"
  },
  {
   "id": "boot.427acc",
   "box": "menu2",
   "jp": "パーティ解散",
-  "en": ""
+  "en": "Disband Party"
  },
  {
   "id": "boot.427adc",
   "box": "menu2",
   "jp": "評価を確認する",
-  "en": ""
+  "en": "Check Standing"
  },
  {
   "id": "boot.427aec",
   "box": "menu2",
   "jp": "転職する",
-  "en": ""
+  "en": "Change Class"
  },
  {
   "id": "boot.427af8",
   "box": "menu2",
   "jp": "…評価が下がっていますね。\nやはり仕事を頑張って、信頼を挽回するしか\nないですね",
-  "en": ""
+  "en": "...Your standing has dropped.\nYou'll simply have to work\nhard and win back that trust."
  },
  {
   "id": "boot.427b48",
   "box": "menu2",
   "jp": "まだ距離感がありますね。\n一緒にクエストをやってみてはどうですか？",
-  "en": ""
+  "en": "There's still some distance there.\nWhy not try a quest together?"
  },
  {
   "id": "boot.427b8c",
   "box": "menu2",
   "jp": "%sさんを信頼してくれている様ですね。\nこれからも、この調子で頑張ってください！",
-  "en": ""
+  "en": "You have their trust, %s. Please\nkeep up the good work!"
  },
  {
   "id": "boot.427bdc",
   "box": "menu2",
   "jp": "%sさん無しでは\n%sさんは生きられない！\nと言ってもいいほどの信頼を得てますよ",
-  "en": ""
+  "en": "Without %s, %s simply couldn't\ngo on living! That's how\ndeep the trust runs."
  },
  {
   "id": "boot.427c28",
   "box": "menu2",
   "jp": "まだ距離感がありますね。\nどんどん仕事をすれば\n評価が上がるかもしれません",
-  "en": ""
+  "en": "Still some distance.\nDo more work and\nit may improve."
  },
  {
   "id": "boot.427c74",
   "box": "menu2",
   "jp": "えと…%sさんは…",
-  "en": ""
+  "en": "Um... %s is..."
  },
  {
   "id": "boot.427c88",
   "box": "menu2",
   "jp": "えと…　聞きたいですか？\nお話しするのはちょっと酷な気も…",
-  "en": ""
+  "en": "Um... Want to hear it?\nIt may be a bit cruel..."
  },
  {
   "id": "boot.427cc4",
   "box": "menu2",
   "jp": "あなたには、たくさん働いてもらわないと\nいけませんからね。\n期待してますよ",
-  "en": ""
+  "en": "I need you to do a great\ndeal of work for me, after\nall. I'm counting on you."
  },
  {
   "id": "boot.427d10",
   "box": "menu2",
   "jp": "ええ、信頼してますよ。\nこれからも、この調子で頑張ってください！",
-  "en": ""
+  "en": "Yes, I do trust you. Please\nkeep up the good work!"
  },
  {
   "id": "boot.427d50",
   "box": "menu2",
   "jp": "その…これからもボクと…\n%sさんと一緒でないと…ね？いいですよね？",
-  "en": ""
+  "en": "Um... From now on, too... I need\nyou with me, %s... All right?"
  },
  {
   "id": "boot.427d94",
   "box": "menu2",
   "jp": "え？ボクからの？",
-  "en": ""
+  "en": "Huh? Mine?"
  },
  {
   "id": "boot.427da8",
   "box": "menu2",
   "jp": "ほほぅ、感心ですね。\n船長といえば組織のカナメ！\nなんだって教えて、さしあげますよ！",
-  "en": ""
+  "en": "Oho, how admirable. The captain is\nthe linchpin of any crew! I'll gladly\ntell you anything you want to know!"
  },
  {
   "id": "boot.427dfc",
   "box": "menu2",
   "jp": "評価を確認したいキャラクターを選択してください。",
-  "en": ""
+  "en": "Choose the character whose\nstanding you want to check."
  },
  {
   "id": "boot.427e30",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "■ Information"
  },
  {
   "id": "boot.427e40",
   "box": "menu2",
   "jp": "チャット",
-  "en": ""
+  "en": "Chat"
  },
  {
   "id": "boot.427e58",
   "box": "menu2",
   "jp": "%sを引き出しました。",
-  "en": ""
+  "en": "%s withdrawn."
  },
  {
   "id": "boot.427e70",
   "box": "menu2",
   "jp": "手持ちのアイテムがいっぱいです。\n整理してから受託を行ってください。",
-  "en": ""
+  "en": "Your items are full. Sort\nthem before accepting."
  },
  {
   "id": "boot.427eb4",
@@ -603,7 +603,7 @@
   "id": "boot.427ec4",
   "box": "menu2",
   "jp": "%sに転職しました。",
-  "en": ""
+  "en": "New class: %s"
  },
  {
   "id": "boot.427ed8",
@@ -615,97 +615,97 @@
   "id": "boot.427ee8",
   "box": "menu2",
   "jp": "%sだけが知る\nＥＸ%sの入り口へ\n現在のメンバーを案内してもらいます。",
-  "en": ""
+  "en": "%s alone knows the way\ninto EX %s, and will lead\nyour current party there."
  },
  {
   "id": "boot.427f2c",
   "box": "menu2",
   "jp": "案内してもらう",
-  "en": ""
+  "en": "Be Guided"
  },
  {
   "id": "boot.427f3c",
   "box": "menu2",
   "jp": "キャンセル",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "boot.427f4c",
   "box": "menu2",
   "jp": "既に%sから案内してもらっています。\n他の傭兵をあたってください。",
-  "en": ""
+  "en": "%s is already your guide.\nTry other mercenaries."
  },
  {
   "id": "boot.427f8c",
   "box": "menu2",
   "jp": "傭兵とレベル差がありすぎて、\n案内してもらうことが出来ません。",
-  "en": ""
+  "en": "The level gap is too big\nfor you to be guided."
  },
  {
   "id": "boot.427fcc",
   "box": "menu2",
   "jp": "依頼受諾中は、\n案内してもらうことが出来ません。",
-  "en": ""
+  "en": "You can't be guided while\nyou have a request."
  },
  {
   "id": "boot.427ffc",
   "box": "menu2",
   "jp": "パーティに空きがありません。\n案内してもらうには、パーティに空きを作ってください。",
-  "en": ""
+  "en": "Your party is full. To be guided,\nplease make room in your party."
  },
  {
   "id": "boot.428050",
   "box": "menu2",
   "jp": "依頼を聞く",
-  "en": ""
+  "en": "Request"
  },
  {
   "id": "boot.42805c",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": ""
+  "en": "Quit Request"
  },
  {
   "id": "boot.42806c",
   "box": "menu2",
   "jp": "装備を預ける",
-  "en": ""
+  "en": "Store Equipment"
  },
  {
   "id": "boot.42807c",
   "box": "menu2",
   "jp": "装備を取り出す",
-  "en": ""
+  "en": "Take Out Equipment"
  },
  {
   "id": "boot.42808c",
   "box": "menu2",
   "jp": "アイテムを引き取る",
-  "en": ""
+  "en": "Collect Items"
  },
  {
   "id": "boot.4280a0",
   "box": "menu2",
   "jp": "貴重品",
-  "en": ""
+  "en": "Key Items"
  },
  {
   "id": "boot.4280a8",
   "box": "menu2",
   "jp": "依頼に必要なキャラクターが\nいるので解散出来ません。",
-  "en": ""
+  "en": "Can't disband: request\nneeds a member."
  },
  {
   "id": "boot.4280dc",
   "box": "menu2",
   "jp": "パーティを解散しますか？",
-  "en": ""
+  "en": "Disband the party?"
  },
  {
   "id": "boot.4280f8",
   "box": "menu2",
   "jp": "パーティを解散しました。",
-  "en": ""
+  "en": "Party disbanded."
  },
  {
   "id": "boot.428114",
@@ -717,49 +717,49 @@
   "id": "boot.428134",
   "box": "menu2",
   "jp": "%sと%sを入れ替えますか？",
-  "en": ""
+  "en": "Swap %s and %s?"
  },
  {
   "id": "boot.428150",
   "box": "menu2",
   "jp": "%sを雇用しますか？",
-  "en": ""
+  "en": "Hire %s?"
  },
  {
   "id": "boot.428164",
   "box": "menu2",
   "jp": "パーティに加えたいメンバーを選択してください。",
-  "en": ""
+  "en": "Choose the member you\nwant to add to your party."
  },
  {
   "id": "boot.428194",
   "box": "menu2",
   "jp": "雇用中・・・・・・",
-  "en": ""
+  "en": "Hiring......"
  },
  {
   "id": "boot.4281a8",
   "box": "menu2",
   "jp": "入れ替え、または解雇するメンバーを\n選択してください。",
-  "en": ""
+  "en": "Choose the member to swap out or dismiss."
  },
  {
   "id": "boot.4281e0",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "■ Information"
  },
  {
   "id": "boot.4281f0",
   "box": "menu2",
   "jp": "依頼を破棄しますか？",
-  "en": ""
+  "en": "Quit request?"
  },
  {
   "id": "boot.428208",
   "box": "menu2",
   "jp": "手続き中・・・・・・",
-  "en": ""
+  "en": "Working..."
  },
  {
   "id": "boot.428220",
@@ -831,31 +831,31 @@
   "id": "boot.428290",
   "box": "menu2",
   "jp": "体装備",
-  "en": ""
+  "en": "Body"
  },
  {
   "id": "boot.428298",
   "box": "menu2",
   "jp": "頭装備",
-  "en": ""
+  "en": "Head"
  },
  {
   "id": "boot.4282a0",
   "box": "menu2",
   "jp": "顔装備",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.4282a8",
   "box": "menu2",
   "jp": "手装備",
-  "en": ""
+  "en": "Hands"
  },
  {
   "id": "boot.4282b0",
   "box": "menu2",
   "jp": "足装備",
-  "en": ""
+  "en": "Feet"
  },
  {
   "id": "boot.4282b8",
@@ -867,871 +867,871 @@
   "id": "boot.4282bc",
   "box": "menu2",
   "jp": "なんでもない",
-  "en": ""
+  "en": "Nothing"
  },
  {
   "id": "boot.4282cc",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": ""
+  "en": "Quit Request"
  },
  {
   "id": "boot.4282dc",
   "box": "menu2",
   "jp": "依頼を聞く",
-  "en": ""
+  "en": "Request"
  },
  {
   "id": "boot.4282e8",
   "box": "menu2",
   "jp": "すべて",
-  "en": ""
+  "en": "All"
  },
  {
   "id": "boot.4282f0",
   "box": "menu2",
   "jp": "テイルズ　オブ　ファンタジア",
-  "en": ""
+  "en": "Tales of Phantasia"
  },
  {
   "id": "boot.428310",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー",
-  "en": ""
+  "en": "Tales of Destiny"
  },
  {
   "id": "boot.428330",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア",
-  "en": ""
+  "en": "Tales of Eternia"
  },
  {
   "id": "boot.42834c",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２",
-  "en": ""
+  "en": "Tales of Destiny 2"
  },
  {
   "id": "boot.42836c",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア",
-  "en": ""
+  "en": "Tales of Symphonia"
  },
  {
   "id": "boot.42838c",
   "box": "menu2",
   "jp": "テイルズ　オブ　リバース",
-  "en": ""
+  "en": "Tales of Rebirth"
  },
  {
   "id": "boot.4283a8",
   "box": "menu2",
   "jp": "テイルズ　オブ　レジェンディア",
-  "en": ""
+  "en": "Tales of Legendia"
  },
  {
   "id": "boot.4283c8",
   "box": "menu2",
   "jp": "テイルズ　オブ　ジ　アビス",
-  "en": ""
+  "en": "Tales of the Abyss"
  },
  {
   "id": "boot.4283e4",
   "box": "menu2",
   "jp": "テイルズ　オブ　ザ　テンペスト",
-  "en": ""
+  "en": "Tales of the Tempest"
  },
  {
   "id": "boot.428404",
   "box": "menu2",
   "jp": "テイルズ　オブ　イノセンス",
-  "en": ""
+  "en": "Tales of Innocence"
  },
  {
   "id": "boot.428420",
   "box": "menu2",
   "jp": "テイルズ　オブ　ヴェスペリア",
-  "en": ""
+  "en": "Tales of Vesperia"
  },
  {
   "id": "boot.428440",
   "box": "menu2",
   "jp": "その他",
-  "en": ""
+  "en": "Other"
  },
  {
   "id": "boot.428448",
   "box": "menu2",
   "jp": "レベルが低い順",
-  "en": ""
+  "en": "Low Level"
  },
  {
   "id": "boot.428458",
   "box": "menu2",
   "jp": "レベルが高い順",
-  "en": ""
+  "en": "High Level"
  },
  {
   "id": "boot.428468",
   "box": "menu2",
   "jp": "クレス",
-  "en": ""
+  "en": "Cress"
  },
  {
   "id": "boot.428470",
   "box": "menu2",
   "jp": "チェスター",
-  "en": ""
+  "en": "Chester"
  },
  {
   "id": "boot.42847c",
   "box": "menu2",
   "jp": "ミント",
-  "en": ""
+  "en": "Mint"
  },
  {
   "id": "boot.428484",
   "box": "menu2",
   "jp": "アーチェ",
-  "en": ""
+  "en": "Arche"
  },
  {
   "id": "boot.428490",
   "box": "menu2",
   "jp": "すず",
-  "en": ""
+  "en": "Suzu"
  },
  {
   "id": "boot.428498",
   "box": "menu2",
   "jp": "ダオス",
-  "en": ""
+  "en": "Dhaos"
  },
  {
   "id": "boot.4284a0",
   "box": "menu2",
   "jp": "スタン",
-  "en": ""
+  "en": "Stahn"
  },
  {
   "id": "boot.4284a8",
   "box": "menu2",
   "jp": "ルーティ",
-  "en": ""
+  "en": "Rutee"
  },
  {
   "id": "boot.4284b4",
   "box": "menu2",
   "jp": "リオン",
-  "en": ""
+  "en": "Leon"
  },
  {
   "id": "boot.4284bc",
   "box": "menu2",
   "jp": "フィリア",
-  "en": ""
+  "en": "Philia"
  },
  {
   "id": "boot.4284c8",
   "box": "menu2",
   "jp": "ウッドロウ",
-  "en": ""
+  "en": "Woodrow"
  },
  {
   "id": "boot.4284d4",
   "box": "menu2",
   "jp": "リリス",
-  "en": ""
+  "en": "Lilith"
  },
  {
   "id": "boot.4284dc",
   "box": "menu2",
   "jp": "コングマン",
-  "en": ""
+  "en": "Kongman"
  },
  {
   "id": "boot.4284e8",
   "box": "menu2",
   "jp": "リッド",
-  "en": ""
+  "en": "Reid"
  },
  {
   "id": "boot.4284f0",
   "box": "menu2",
   "jp": "ファラ",
-  "en": ""
+  "en": "Farah"
  },
  {
   "id": "boot.4284f8",
   "box": "menu2",
   "jp": "キール",
-  "en": ""
+  "en": "Keele"
  },
  {
   "id": "boot.428500",
   "box": "menu2",
   "jp": "チャット",
-  "en": ""
+  "en": "Chat"
  },
  {
   "id": "boot.42850c",
   "box": "menu2",
   "jp": "カイル",
-  "en": ""
+  "en": "Kyle"
  },
  {
   "id": "boot.428514",
   "box": "menu2",
   "jp": "リアラ",
-  "en": ""
+  "en": "Reala"
  },
  {
   "id": "boot.42851c",
   "box": "menu2",
   "jp": "ナナリー",
-  "en": ""
+  "en": "Nanaly"
  },
  {
   "id": "boot.428528",
   "box": "menu2",
   "jp": "ハロルド",
-  "en": ""
+  "en": "Harold"
  },
  {
   "id": "boot.428534",
   "box": "menu2",
   "jp": "バルバトス",
-  "en": ""
+  "en": "Barbatos"
  },
  {
   "id": "boot.428540",
   "box": "menu2",
   "jp": "ロイド",
-  "en": ""
+  "en": "Lloyd"
  },
  {
   "id": "boot.428548",
   "box": "menu2",
   "jp": "コレット",
-  "en": ""
+  "en": "Colette"
  },
  {
   "id": "boot.428554",
   "box": "menu2",
   "jp": "ジーニアス",
-  "en": ""
+  "en": "Genis"
  },
  {
   "id": "boot.428560",
   "box": "menu2",
   "jp": "リフィル",
-  "en": ""
+  "en": "Raine"
  },
  {
   "id": "boot.42856c",
   "box": "menu2",
   "jp": "クラトス",
-  "en": ""
+  "en": "Kratos"
  },
  {
   "id": "boot.428578",
   "box": "menu2",
   "jp": "ゼロス",
-  "en": ""
+  "en": "Zelos"
  },
  {
   "id": "boot.428580",
   "box": "menu2",
   "jp": "プレセア",
-  "en": ""
+  "en": "Presea"
  },
  {
   "id": "boot.42858c",
   "box": "menu2",
   "jp": "セルシウス",
-  "en": ""
+  "en": "Celsius"
  },
  {
   "id": "boot.428598",
   "box": "menu2",
   "jp": "ヴェイグ",
-  "en": ""
+  "en": "Veigue"
  },
  {
   "id": "boot.4285a4",
   "box": "menu2",
   "jp": "クレア",
-  "en": ""
+  "en": "Claire"
  },
  {
   "id": "boot.4285ac",
   "box": "menu2",
   "jp": "ユージーン",
-  "en": ""
+  "en": "Eugene"
  },
  {
   "id": "boot.4285b8",
   "box": "menu2",
   "jp": "マオ",
-  "en": ""
+  "en": "Mao"
  },
  {
   "id": "boot.4285c0",
   "box": "menu2",
   "jp": "アニー",
-  "en": ""
+  "en": "Annie"
  },
  {
   "id": "boot.4285c8",
   "box": "menu2",
   "jp": "セネル",
-  "en": ""
+  "en": "Senel"
  },
  {
   "id": "boot.4285d0",
   "box": "menu2",
   "jp": "クロエ",
-  "en": ""
+  "en": "Chloe"
  },
  {
   "id": "boot.4285d8",
   "box": "menu2",
   "jp": "ルーク",
-  "en": ""
+  "en": "Luke"
  },
  {
   "id": "boot.4285e0",
   "box": "menu2",
   "jp": "ティア",
-  "en": ""
+  "en": "Tear"
  },
  {
   "id": "boot.4285e8",
   "box": "menu2",
   "jp": "ガイ",
-  "en": ""
+  "en": "Guy"
  },
  {
   "id": "boot.4285f0",
   "box": "menu2",
   "jp": "ジェイド",
-  "en": ""
+  "en": "Jade"
  },
  {
   "id": "boot.4285fc",
   "box": "menu2",
   "jp": "アニス",
-  "en": ""
+  "en": "Anise"
  },
  {
   "id": "boot.428604",
   "box": "menu2",
   "jp": "アッシュ",
-  "en": ""
+  "en": "Asch"
  },
  {
   "id": "boot.428610",
   "box": "menu2",
   "jp": "カイウス",
-  "en": ""
+  "en": "Caius"
  },
  {
   "id": "boot.42861c",
   "box": "menu2",
   "jp": "ルビア",
-  "en": ""
+  "en": "Rubia"
  },
  {
   "id": "boot.428624",
   "box": "menu2",
   "jp": "ルカ",
-  "en": ""
+  "en": "Ruca"
  },
  {
   "id": "boot.42862c",
   "box": "menu2",
   "jp": "イリア",
-  "en": ""
+  "en": "Illia"
  },
  {
   "id": "boot.428634",
   "box": "menu2",
   "jp": "スパーダ",
-  "en": ""
+  "en": "Spada"
  },
  {
   "id": "boot.428640",
   "box": "menu2",
   "jp": "カノンノ",
-  "en": ""
+  "en": "Kanonno"
  },
  {
   "id": "boot.42864c",
   "box": "menu2",
   "jp": "ユーリ",
-  "en": ""
+  "en": "Yuri"
  },
  {
   "id": "boot.428654",
   "box": "menu2",
   "jp": "エステル",
-  "en": ""
+  "en": "Estelle"
  },
  {
   "id": "boot.428660",
   "box": "menu2",
   "jp": "未定義",
-  "en": ""
+  "en": "Unset"
  },
  {
   "id": "boot.428668",
   "box": "menu2",
   "jp": "？？？？？",
-  "en": ""
+  "en": "?????"
  },
  {
   "id": "boot.428674",
   "box": "menu2",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.42867c",
   "box": "menu2",
   "jp": "？？？？ GP",
-  "en": ""
+  "en": "???? GP"
  },
  {
   "id": "boot.428694",
   "box": "menu2",
   "jp": "体力とパワーが高く接近戦向き。",
-  "en": ""
+  "en": "Tough, strong in melee."
  },
  {
   "id": "boot.4286b4",
   "box": "menu2",
   "jp": "剣技に優れた戦士。技が豊富。",
-  "en": ""
+  "en": "Sword ace, many artes."
  },
  {
   "id": "boot.4286d4",
   "box": "menu2",
   "jp": "魔法を使える剣士。万能だが扱いが難しい。",
-  "en": ""
+  "en": "Swords, spells. Versatile, tricky."
  },
  {
   "id": "boot.428700",
   "box": "menu2",
   "jp": "接近戦向き。素早い打撃と投げ技が得意。",
-  "en": ""
+  "en": "Melee. Quick blows, good throws."
  },
  {
   "id": "boot.428728",
   "box": "menu2",
   "jp": "離れた敵に弓矢で攻撃。接近戦には向かない。",
-  "en": ""
+  "en": "Bow for far foes. Weak up close."
  },
  {
   "id": "boot.428754",
   "box": "menu2",
   "jp": "素早い攻撃で反撃のスキを与えない。",
-  "en": ""
+  "en": "Quick attacks, no openings."
  },
  {
   "id": "boot.428778",
   "box": "menu2",
   "jp": "トリッキーな動きで敵を攪乱する。",
-  "en": ""
+  "en": "Tricky moves baffle foes."
  },
  {
   "id": "boot.42879c",
   "box": "menu2",
   "jp": "攻撃魔法が得意。打たれ弱く接近戦は苦手。",
-  "en": ""
+  "en": "Attack magic. Frail, weak up close."
  },
  {
   "id": "boot.4287c8",
   "box": "menu2",
   "jp": "回復、サポート魔法が得意。",
-  "en": ""
+  "en": "Heals and supports."
  },
  {
   "id": "boot.4287e4",
   "box": "menu2",
   "jp": "攻撃、回復サポートに万能な魔法使い。",
-  "en": ""
+  "en": "Versatile attack/healing mage."
  },
  {
   "id": "boot.42880c",
   "box": "menu2",
   "jp": "左右の手で剣を駆使する亜流の剣士。",
-  "en": ""
+  "en": "Offbeat fighter, two swords."
  },
  {
   "id": "boot.428830",
   "box": "menu2",
   "jp": "身の丈程の大剣を駆使するパワーファイター。",
-  "en": ""
+  "en": "Powerhouse, person-sized sword."
  },
  {
   "id": "boot.42885c",
   "box": "menu2",
   "jp": "気の力による回復の技を兼ね備えた格闘職。",
-  "en": ""
+  "en": "Martial artist who heals with chi."
  },
  {
   "id": "boot.428888",
   "box": "menu2",
   "jp": "銃による遠隔攻撃と短剣による近接攻撃を併せ持つ。",
-  "en": ""
+  "en": "Guns from afar and daggers up close."
  },
  {
   "id": "boot.4288bc",
   "box": "menu2",
   "jp": "大剣による攻撃力と回復術とを兼ね備えた騎士。",
-  "en": ""
+  "en": "Greatsword knight with healing spells."
  },
  {
   "id": "boot.4288ec",
   "box": "menu2",
   "jp": "転職を行う職業を選択してください。",
-  "en": ""
+  "en": "Choose the class you want to change to."
  },
  {
   "id": "boot.428918",
   "box": "menu2",
   "jp": "現在の職業です。",
-  "en": ""
+  "en": "Current class."
  },
  {
   "id": "boot.42892c",
   "box": "menu2",
   "jp": "依頼を受けている状態で転職することは\nできません。",
-  "en": ""
+  "en": "You can't change class\nwhile on a request."
  },
  {
   "id": "boot.428960",
   "box": "menu2",
   "jp": "転職に必要なグレードポイントが足りません。",
-  "en": ""
+  "en": "Not enough Grade Points."
  },
  {
   "id": "boot.42898c",
   "box": "menu2",
   "jp": "パーティを組んでいる状態で転職することは\nできません。",
-  "en": ""
+  "en": "You can't change class while you are in a party."
  },
  {
   "id": "boot.4289c4",
   "box": "menu2",
   "jp": "■ 転職不可",
-  "en": ""
+  "en": "■ Can't Change"
  },
  {
   "id": "boot.4289d0",
   "box": "menu2",
   "jp": "転職を行いますか？",
-  "en": ""
+  "en": "Change class?"
  },
  {
   "id": "boot.4289e4",
   "box": "menu2",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.4289ec",
   "box": "menu2",
   "jp": "レベル",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.4289f4",
   "box": "menu2",
   "jp": "必要グレード",
-  "en": ""
+  "en": "Grade Needed"
  },
  {
   "id": "boot.428a04",
   "box": "menu2",
   "jp": "所持グレード",
-  "en": ""
+  "en": "Grade Owned"
  },
  {
   "id": "boot.428a14",
   "box": "menu2",
   "jp": "■ Information",
-  "en": ""
+  "en": "■ Information"
  },
  {
   "id": "boot.428a24",
   "box": "menu2",
   "jp": "転職",
-  "en": ""
+  "en": "Change Class"
  },
  {
   "id": "boot.428a2c",
   "box": "menu2",
   "jp": "転職の説明",
-  "en": ""
+  "en": "Details"
  },
  {
   "id": "boot.428a38",
   "box": "menu2",
   "jp": "やめる",
-  "en": ""
+  "en": "Quit"
  },
  {
   "id": "boot.428a40",
   "box": "menu2",
   "jp": "クエストの対象となっているため、誘うことが出来ません。",
-  "en": ""
+  "en": "A quest target can't be invited."
  },
  {
   "id": "boot.428a78",
   "box": "menu2",
   "jp": "レベル差が大きいため、誘うことが出来ません。",
-  "en": ""
+  "en": "Level gap too big to invite."
  },
  {
   "id": "boot.428aa8",
   "box": "menu2",
   "jp": "名前",
-  "en": ""
+  "en": "Name"
  },
  {
   "id": "boot.428ab0",
   "box": "menu2",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.428ab8",
   "box": "menu2",
   "jp": "レベル",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.428ac0",
   "box": "menu2",
   "jp": "プレイヤーを\nパーティから外すことはできません。",
-  "en": ""
+  "en": "You can't remove the\nplayer from the party."
  },
  {
   "id": "boot.428af0",
   "box": "menu2",
   "jp": "依頼の人数制限を超えての雇用はできません。",
-  "en": ""
+  "en": "That's over the request's hiring limit."
  },
  {
   "id": "boot.428b1c",
   "box": "menu2",
   "jp": "依頼に必要なキャラクターを\nパーティから外すことはできません。",
-  "en": ""
+  "en": "You can't remove someone\nthe request needs."
  },
  {
   "id": "boot.428b5c",
   "box": "menu2",
   "jp": "%sの装備を全て外しますか？",
-  "en": ""
+  "en": "Remove all %s's gear?"
  },
  {
   "id": "boot.428b78",
   "box": "menu2",
   "jp": "%sの装備を全て外しました。",
-  "en": ""
+  "en": "%s's gear removed."
  },
  {
   "id": "boot.428b94",
   "box": "menu2",
   "jp": "アイテムが一杯なので、\n装備を解除することが出来ませんでした。",
-  "en": ""
+  "en": "Your items are full, so gear\ncould not be removed."
  },
  {
   "id": "boot.428bd4",
   "box": "menu2",
   "jp": "%sをパーティから外しますか？",
-  "en": ""
+  "en": "Drop %s from party?"
  },
  {
   "id": "boot.428bf4",
   "box": "menu2",
   "jp": "名前",
-  "en": ""
+  "en": "Name"
  },
  {
   "id": "boot.428bfc",
   "box": "menu2",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.428c04",
   "box": "menu2",
   "jp": "レベル",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.428c10",
   "box": "menu2",
   "jp": "購入する",
-  "en": ""
+  "en": "Buy"
  },
  {
   "id": "boot.428c1c",
   "box": "menu2",
   "jp": "カテゴリから購入する",
-  "en": ""
+  "en": "Buy by Category"
  },
  {
   "id": "boot.428c34",
   "box": "menu2",
   "jp": "売却する",
-  "en": ""
+  "en": "Sell"
  },
  {
   "id": "boot.428c40",
   "box": "menu2",
   "jp": "武器を購入する",
-  "en": ""
+  "en": "Buy Weapons"
  },
  {
   "id": "boot.428c50",
   "box": "menu2",
   "jp": "防具を購入する",
-  "en": ""
+  "en": "Buy Armor"
  },
  {
   "id": "boot.428c60",
   "box": "menu2",
   "jp": "カテゴリから武器を購入する",
-  "en": ""
+  "en": "Weapons by Category"
  },
  {
   "id": "boot.428c7c",
   "box": "menu2",
   "jp": "カテゴリから防具を購入する",
-  "en": ""
+  "en": "Armor by Category"
  },
  {
   "id": "boot.428c98",
   "box": "menu2",
   "jp": "売却する",
-  "en": ""
+  "en": "Sell"
  },
  {
   "id": "boot.428cb0",
   "box": "menu2",
   "jp": "所持金",
-  "en": ""
+  "en": "Gald"
  },
  {
   "id": "boot.428cb8",
   "box": "menu2",
   "jp": "グレードポイント",
-  "en": ""
+  "en": "Grade Points"
  },
  {
   "id": "boot.428ccc",
   "box": "menu2",
   "jp": "名声",
-  "en": ""
+  "en": "Fame"
  },
  {
   "id": "boot.428cd4",
   "box": "menu2",
   "jp": "経過時間",
-  "en": ""
+  "en": "Play Time"
  },
  {
   "id": "boot.428ce0",
   "box": "menu2",
   "jp": "■ %s",
-  "en": ""
+  "en": "■ %s"
  },
  {
   "id": "boot.428ce8",
   "box": "menu2",
   "jp": "■ %s",
-  "en": ""
+  "en": "■ %s"
  },
  {
   "id": "boot.428d18",
   "box": "menu2",
   "jp": "クエスト",
-  "en": ""
+  "en": "Quests"
  },
  {
   "id": "boot.428d24",
   "box": "menu2",
   "jp": "再発クエスト",
-  "en": ""
+  "en": "Repeat Quests"
  },
  {
   "id": "boot.428d34",
   "box": "menu2",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.428d3c",
   "box": "menu2",
   "jp": "依頼選択",
-  "en": ""
+  "en": "Select Request"
  },
  {
   "id": "boot.428d48",
   "box": "menu2",
   "jp": "経験率",
-  "en": ""
+  "en": "Quests Tried"
  },
  {
   "id": "boot.428d50",
   "box": "menu2",
   "jp": "達成数",
-  "en": ""
+  "en": "Completed"
  },
  {
   "id": "boot.428d58",
   "box": "menu2",
   "jp": "%d.%02d％",
-  "en": ""
+  "en": "%d.%02d％"
  },
  {
   "id": "boot.428d68",
   "box": "menu2",
   "jp": "パーティの中に、この依頼のターゲットがいます。\nターゲットをパーティから外してから受けてください。",
-  "en": ""
+  "en": "This request's target is in your party.\nRemove them from the party first."
  },
  {
   "id": "boot.428dcc",
   "box": "menu2",
   "jp": "定員をオーバーしています。\nこの依頼を受けるには、パーティから\n同行者以外のメンバーを%d人外してください。",
-  "en": ""
+  "en": "Over the member limit. To\naccept, remove %d members\nwho are not companions."
  },
  {
   "id": "boot.428e38",
   "box": "menu2",
   "jp": "パーティを解散してこの依頼を受けますか？",
-  "en": ""
+  "en": "Disband the party and accept?"
  },
  {
   "id": "boot.428e64",
   "box": "menu2",
   "jp": "受ける",
-  "en": ""
+  "en": "Accept"
  },
  {
   "id": "boot.428e6c",
   "box": "menu2",
   "jp": "キャンセル",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "boot.428e78",
   "box": "menu2",
   "jp": "パーティを解散しました。",
-  "en": ""
+  "en": "Party disbanded."
  },
  {
   "id": "boot.428e94",
@@ -1743,55 +1743,55 @@
   "id": "boot.428eb4",
   "box": "menu2",
   "jp": "この依頼を受けますか？",
-  "en": ""
+  "en": "Accept this request?"
  },
  {
   "id": "boot.428ecc",
   "box": "menu2",
   "jp": "手続き中・・・・・・",
-  "en": ""
+  "en": "Working..."
  },
  {
   "id": "boot.428ee4",
   "box": "menu2",
   "jp": "−−−−−−",
-  "en": ""
+  "en": "------"
  },
  {
   "id": "boot.428ef8",
   "box": "menu2",
   "jp": "%d（現在　%d）",
-  "en": ""
+  "en": "%d (at %d)"
  },
  {
   "id": "boot.428f0c",
   "box": "menu2",
   "jp": "%d人",
-  "en": ""
+  "en": "%d"
  },
  {
   "id": "boot.428f14",
   "box": "menu2",
   "jp": "難易度",
-  "en": ""
+  "en": "Difficulty"
  },
  {
   "id": "boot.428f1c",
   "box": "menu2",
   "jp": "種別",
-  "en": ""
+  "en": "Type"
  },
  {
   "id": "boot.428f24",
   "box": "menu2",
   "jp": "依頼人",
-  "en": ""
+  "en": "Client"
  },
  {
   "id": "boot.428f2c",
   "box": "menu2",
   "jp": "目的地",
-  "en": ""
+  "en": "Destination"
  },
  {
   "id": "boot.428f34",
@@ -1803,61 +1803,61 @@
   "id": "boot.428f40",
   "box": "menu2",
   "jp": "目標数",
-  "en": ""
+  "en": "Goal"
  },
  {
   "id": "boot.428f48",
   "box": "menu2",
   "jp": "パーティ",
-  "en": ""
+  "en": "Party"
  },
  {
   "id": "boot.428f54",
   "box": "menu2",
   "jp": "−−−−−−",
-  "en": ""
+  "en": "------"
  },
  {
   "id": "boot.428f68",
   "box": "menu2",
   "jp": "%dガルド",
-  "en": ""
+  "en": "%d Gald"
  },
  {
   "id": "boot.428f7c",
   "box": "menu2",
   "jp": "%s × %d",
-  "en": ""
+  "en": "%s x %d"
  },
  {
   "id": "boot.428f88",
   "box": "menu2",
   "jp": "報酬",
-  "en": ""
+  "en": "Reward"
  },
  {
   "id": "boot.428f90",
   "box": "menu2",
   "jp": "名声",
-  "en": ""
+  "en": "Fame"
  },
  {
   "id": "boot.428f98",
   "box": "menu2",
   "jp": "同行者",
-  "en": ""
+  "en": "Companion"
  },
  {
   "id": "boot.428fa0",
   "box": "menu2",
   "jp": "依頼人",
-  "en": ""
+  "en": "Client"
  },
  {
   "id": "boot.428fa8",
   "box": "menu2",
   "jp": "クエスト",
-  "en": ""
+  "en": "Quests"
  },
  {
   "id": "boot.428fb4",
@@ -1869,163 +1869,163 @@
   "id": "boot.428fc4",
   "box": "menu2",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.428fd4",
   "box": "menu2",
   "jp": "情報切替",
-  "en": ""
+  "en": "Switch Info"
  },
  {
   "id": "boot.428fe0",
   "box": "menu2",
   "jp": "ノーマル",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.428fec",
   "box": "menu2",
   "jp": "ハード",
-  "en": ""
+  "en": "Hard"
  },
  {
   "id": "boot.428ff4",
   "box": "menu2",
   "jp": "マニア",
-  "en": ""
+  "en": "Mania"
  },
  {
   "id": "boot.428ffc",
   "box": "menu2",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.429004",
   "box": "menu2",
   "jp": "メッセージスピード",
-  "en": ""
+  "en": "Message Speed"
  },
  {
   "id": "boot.429018",
   "box": "menu2",
   "jp": "ゲーム難易度",
-  "en": ""
+  "en": "Difficulty"
  },
  {
   "id": "boot.429028",
   "box": "menu2",
   "jp": "サウンドテスト",
-  "en": ""
+  "en": "Sound Test"
  },
  {
   "id": "boot.429038",
   "box": "menu2",
   "jp": "サウンドセレクト",
-  "en": ""
+  "en": "Sound Select"
  },
  {
   "id": "boot.42904c",
   "box": "menu2",
   "jp": "戦闘ボイス",
-  "en": ""
+  "en": "Battle Voices"
  },
  {
   "id": "boot.429058",
   "box": "menu2",
   "jp": "イベントボイス",
-  "en": ""
+  "en": "Event Voices"
  },
  {
   "id": "boot.429068",
   "box": "menu2",
   "jp": "戦闘エンカウント確認",
-  "en": ""
+  "en": "Battle Camera"
  },
  {
   "id": "boot.429080",
   "box": "menu2",
   "jp": "ダンジョンマップ設定",
-  "en": ""
+  "en": "Dungeon Map"
  },
  {
   "id": "boot.429098",
   "box": "menu2",
   "jp": "プレイヤーネーム設定",
-  "en": ""
+  "en": "Player Name"
  },
  {
   "id": "boot.4290b0",
   "box": "menu2",
   "jp": "？？？？？？？？",
-  "en": ""
+  "en": "????????"
  },
  {
   "id": "boot.4290c4",
   "box": "menu2",
   "jp": "開放されていない項目です。",
-  "en": ""
+  "en": "Not unlocked yet."
  },
  {
   "id": "boot.4290e0",
   "box": "menu2",
   "jp": "広範囲",
-  "en": ""
+  "en": "Large"
  },
  {
   "id": "boot.4290e8",
   "box": "menu2",
   "jp": "中範囲",
-  "en": ""
+  "en": "Medium"
  },
  {
   "id": "boot.4290f0",
   "box": "menu2",
   "jp": "非表示",
-  "en": ""
+  "en": "Hidden"
  },
  {
   "id": "boot.4290f8",
   "box": "menu2",
   "jp": "遅い",
-  "en": ""
+  "en": "Slow"
  },
  {
   "id": "boot.429100",
   "box": "menu2",
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.429108",
   "box": "menu2",
   "jp": "速い",
-  "en": ""
+  "en": "Fast"
  },
  {
   "id": "boot.429110",
   "box": "menu2",
   "jp": "一括",
-  "en": ""
+  "en": "Instant"
  },
  {
   "id": "boot.429120",
   "box": "menu2",
   "jp": "プレイヤー名を入力してください",
-  "en": ""
+  "en": "Enter a player name."
  },
  {
   "id": "boot.429140",
   "box": "menu2",
   "jp": "開放されていない項目です。",
-  "en": ""
+  "en": "Not unlocked yet."
  },
  {
   "id": "boot.42915c",
   "box": "menu2",
   "jp": "？？？？？？",
-  "en": ""
+  "en": "??????"
  },
  {
   "id": "boot.42916c",
@@ -2037,7 +2037,7 @@
   "id": "boot.429178",
   "box": "menu2",
   "jp": "ストーリー戦闘曲",
-  "en": ""
+  "en": "Story Battle"
  },
  {
   "id": "boot.42918c",
@@ -2049,19 +2049,19 @@
   "id": "boot.429198",
   "box": "menu2",
   "jp": "最終戦闘曲１",
-  "en": ""
+  "en": "Final 1"
  },
  {
   "id": "boot.4291a8",
   "box": "menu2",
   "jp": "最終戦闘曲２",
-  "en": ""
+  "en": "Final 2"
  },
  {
   "id": "boot.4291b8",
   "box": "menu2",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.4291c0",
@@ -2073,49 +2073,49 @@
   "id": "boot.4291c8",
   "box": "menu2",
   "jp": "未設定の項目があります。",
-  "en": ""
+  "en": "Some are not set."
  },
  {
   "id": "boot.4291ec",
   "box": "menu2",
   "jp": "標準",
-  "en": ""
+  "en": "Standard"
  },
  {
   "id": "boot.4291f4",
   "box": "menu2",
   "jp": "防御力順",
-  "en": ""
+  "en": "Defense"
  },
  {
   "id": "boot.429200",
   "box": "menu2",
   "jp": "五十音昇順",
-  "en": ""
+  "en": "A to Z"
  },
  {
   "id": "boot.42920c",
   "box": "menu2",
   "jp": "五十音降順",
-  "en": ""
+  "en": "Z to A"
  },
  {
   "id": "boot.429218",
   "box": "menu2",
   "jp": "要求レベル順",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.429228",
   "box": "menu2",
   "jp": "攻撃力順",
-  "en": ""
+  "en": "Attack"
  },
  {
   "id": "boot.42923c",
   "box": "menu2",
   "jp": "■ %s",
-  "en": ""
+  "en": "■ %s"
  },
  {
   "id": "boot.429244",
@@ -2127,19 +2127,19 @@
   "id": "boot.429250",
   "box": "menu2",
   "jp": "要求レベル",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.42925c",
   "box": "menu2",
   "jp": "変更前",
-  "en": ""
+  "en": "Old"
  },
  {
   "id": "boot.429264",
   "box": "menu2",
   "jp": "変更後",
-  "en": ""
+  "en": "New"
  },
  {
   "id": "boot.429270",
@@ -2169,25 +2169,25 @@
   "id": "boot.4292a0",
   "box": "menu2",
   "jp": "%4d →",
-  "en": ""
+  "en": "%4d →"
  },
  {
   "id": "boot.4292a8",
   "box": "menu2",
   "jp": "▲",
-  "en": ""
+  "en": "▲"
  },
  {
   "id": "boot.4292ac",
   "box": "menu2",
   "jp": "▼",
-  "en": ""
+  "en": "▼"
  },
  {
   "id": "boot.4292b4",
   "box": "menu2",
   "jp": "左手装備",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "boot.4292c0",
@@ -2205,19 +2205,19 @@
   "id": "boot.4292dc",
   "box": "menu2",
   "jp": "装備可能クラス",
-  "en": ""
+  "en": "For Classes"
  },
  {
   "id": "boot.4292f0",
   "box": "menu2",
   "jp": "装備可能キャラクター",
-  "en": ""
+  "en": "For Characters"
  },
  {
   "id": "boot.429308",
   "box": "menu2",
   "jp": "使用切替",
-  "en": ""
+  "en": "Toggle"
  },
  {
   "id": "boot.429314",
@@ -2229,73 +2229,73 @@
   "id": "boot.429320",
   "box": "menu2",
   "jp": "ＨＰ回復優先",
-  "en": ""
+  "en": "HP First"
  },
  {
   "id": "boot.429330",
   "box": "menu2",
   "jp": "ＴＰ回復優先",
-  "en": ""
+  "en": "TP First"
  },
  {
   "id": "boot.429340",
   "box": "menu2",
   "jp": "状態回復優先",
-  "en": ""
+  "en": "Cure First"
  },
  {
   "id": "boot.429354",
   "box": "menu2",
   "jp": "Ａｕｔｏ設定",
-  "en": ""
+  "en": "AutoSet"
  },
  {
   "id": "boot.429364",
   "box": "menu2",
   "jp": "○",
-  "en": ""
+  "en": "○"
  },
  {
   "id": "boot.429368",
   "box": "menu2",
   "jp": "×",
-  "en": ""
+  "en": "x"
  },
  {
   "id": "boot.42936c",
   "box": "menu2",
   "jp": "スロット１",
-  "en": ""
+  "en": "Slot 1"
  },
  {
   "id": "boot.429378",
   "box": "menu2",
   "jp": "スロット２",
-  "en": ""
+  "en": "Slot 2"
  },
  {
   "id": "boot.429384",
   "box": "menu2",
   "jp": "スロット３",
-  "en": ""
+  "en": "Slot 3"
  },
  {
   "id": "boot.429390",
   "box": "menu2",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "boot.429398",
   "box": "menu2",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "boot.4293a0",
   "box": "menu2",
   "jp": "■ 装備",
-  "en": ""
+  "en": "■Gear"
  },
  {
   "id": "boot.4293a8",
@@ -2307,25 +2307,25 @@
   "id": "boot.4293b4",
   "box": "menu2",
   "jp": "レシピ：",
-  "en": ""
+  "en": "Recipe:"
  },
  {
   "id": "boot.4293c8",
   "box": "menu2",
   "jp": "%sスキル：",
-  "en": ""
+  "en": "%s Skill:"
  },
  {
   "id": "boot.4293d4",
   "box": "menu2",
   "jp": "■ レシピ",
-  "en": ""
+  "en": "■ Recipe"
  },
  {
   "id": "boot.4293e0",
   "box": "menu2",
   "jp": "■ 完成品",
-  "en": ""
+  "en": "■Result"
  },
  {
   "id": "boot.4293ec",
@@ -2337,55 +2337,55 @@
   "id": "boot.429404",
   "box": "menu2",
   "jp": "■ 数値入力",
-  "en": ""
+  "en": "■ Number"
  },
  {
   "id": "boot.429410",
   "box": "menu2",
   "jp": "数値を入力して下さい",
-  "en": ""
+  "en": "Enter a number."
  },
  {
   "id": "boot.42943c",
   "box": "menu2",
   "jp": "−−−−−−",
-  "en": ""
+  "en": "------"
  },
  {
   "id": "boot.42944c",
   "box": "menu2",
   "jp": "アイテムが一杯なので、\n装備を解除することが出来ませんでした。",
-  "en": ""
+  "en": "Your items are full, so gear\ncould not be removed."
  },
  {
   "id": "boot.42948c",
   "box": "menu2",
   "jp": "■ ステータス",
-  "en": ""
+  "en": "■ Status"
  },
  {
   "id": "boot.4294a0",
   "box": "menu2",
   "jp": "▲",
-  "en": ""
+  "en": "▲"
  },
  {
   "id": "boot.4294a4",
   "box": "menu2",
   "jp": "▼",
-  "en": ""
+  "en": "▼"
  },
  {
   "id": "boot.4294a8",
   "box": "menu2",
   "jp": "→",
-  "en": ""
+  "en": "→"
  },
  {
   "id": "boot.4294ac",
   "box": "menu2",
   "jp": "要求レベル%d",
-  "en": ""
+  "en": "Level %d+"
  },
  {
   "id": "boot.4294bc",
@@ -2403,7 +2403,7 @@
   "id": "boot.4294d4",
   "box": "menu2",
   "jp": "■ スキル確認",
-  "en": ""
+  "en": "■ Skills"
  },
  {
   "id": "boot.4294e4",
@@ -2415,61 +2415,61 @@
   "id": "boot.4294ec",
   "box": "menu2",
   "jp": "道具",
-  "en": ""
+  "en": "Tools"
  },
  {
   "id": "boot.4294f4",
   "box": "menu2",
   "jp": "料理",
-  "en": ""
+  "en": "Dishes"
  },
  {
   "id": "boot.4294fc",
   "box": "menu2",
   "jp": "食材",
-  "en": ""
+  "en": "Ingredients"
  },
  {
   "id": "boot.429504",
   "box": "menu2",
   "jp": "資材",
-  "en": ""
+  "en": "Materials"
  },
  {
   "id": "boot.42950c",
   "box": "menu2",
   "jp": "武器",
-  "en": ""
+  "en": "Weapons"
  },
  {
   "id": "boot.429514",
   "box": "menu2",
   "jp": "体装備",
-  "en": ""
+  "en": "Body"
  },
  {
   "id": "boot.42951c",
   "box": "menu2",
   "jp": "頭装備",
-  "en": ""
+  "en": "Head"
  },
  {
   "id": "boot.429524",
   "box": "menu2",
   "jp": "顔装備",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.42952c",
   "box": "menu2",
   "jp": "手装備",
-  "en": ""
+  "en": "Hands"
  },
  {
   "id": "boot.429534",
   "box": "menu2",
   "jp": "足装備",
-  "en": ""
+  "en": "Feet"
  },
  {
   "id": "boot.42953c",
@@ -2487,69 +2487,69 @@
   "id": "boot.429548",
   "box": "menu2",
   "jp": "地図",
-  "en": ""
+  "en": "Map"
  },
  {
   "id": "boot.429550",
   "box": "menu2",
   "jp": "貴重品",
-  "en": ""
+  "en": "Key Items"
  },
  {
   "id": "boot.429558",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": ""
+  "en": "Category: %s"
  },
  {
   "id": "boot.429568",
   "box": "menu2",
   "jp": "最新獲得",
-  "en": ""
+  "en": "Newest"
  },
  {
   "id": "boot.429578",
   "box": "menu2",
   "jp": "討伐数",
-  "en": ""
+  "en": "Defeated"
  },
  {
   "id": "boot.429584",
   "box": "menu2",
   "jp": "？？？？",
-  "en": ""
+  "en": "????"
  },
  {
   "id": "boot.429594",
   "box": "menu2",
   "jp": "モンスター名",
-  "en": ""
+  "en": "Monster Name"
  },
  {
   "id": "boot.4296b8",
   "box": "menu2",
   "jp": "−−−−−−",
-  "en": ""
+  "en": "------"
  },
  {
   "id": "boot.4296c8",
   "box": "menu2",
   "jp": "？？？？",
-  "en": ""
+  "en": "????"
  },
  {
   "id": "boot.4296d8",
   "box": "menu2",
   "bytes": 6,
   "jp": "軽量級",
-  "en": ""
+  "en": "Light"
  },
  {
   "id": "boot.4296e0",
   "box": "menu2",
   "bytes": 6,
   "jp": "中量級",
-  "en": ""
+  "en": "Mid"
  },
  {
   "id": "boot.4296e8",
@@ -2562,109 +2562,109 @@
   "id": "boot.4296f8",
   "box": "menu2",
   "jp": "ＬＶ",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.429700",
   "box": "menu2",
   "jp": "ＨＰ",
-  "en": ""
+  "en": "HP"
  },
  {
   "id": "boot.429708",
   "box": "menu2",
   "jp": "物理攻撃",
-  "en": ""
+  "en": "P. Attack"
  },
  {
   "id": "boot.429714",
   "box": "menu2",
   "jp": "物理防御",
-  "en": ""
+  "en": "P. Defense"
  },
  {
   "id": "boot.429720",
   "box": "menu2",
   "jp": "術攻撃",
-  "en": ""
+  "en": "M. Attack"
  },
  {
   "id": "boot.429728",
   "box": "menu2",
   "jp": "術防御",
-  "en": ""
+  "en": "M. Defense"
  },
  {
   "id": "boot.429730",
   "box": "menu2",
   "jp": "弱点属性",
-  "en": ""
+  "en": "Weakness"
  },
  {
   "id": "boot.42973c",
   "box": "menu2",
   "jp": "得意属性",
-  "en": ""
+  "en": "Affinity"
  },
  {
   "id": "boot.429748",
   "box": "menu2",
   "jp": "重さ",
-  "en": ""
+  "en": "Weight"
  },
  {
   "id": "boot.429750",
   "box": "menu2",
   "jp": "基本ＥＸＰ",
-  "en": ""
+  "en": "Base EXP"
  },
  {
   "id": "boot.42975c",
   "box": "menu2",
   "jp": "ガルド",
-  "en": ""
+  "en": "Gald"
  },
  {
   "id": "boot.429764",
   "box": "menu2",
   "jp": "持っているアイテム",
-  "en": ""
+  "en": "Items Held"
  },
  {
   "id": "boot.429778",
   "box": "menu2",
   "jp": "盗めるアイテム",
-  "en": ""
+  "en": "Items to Steal"
  },
  {
   "id": "boot.429788",
   "box": "menu2",
   "jp": "情報獲得率",
-  "en": ""
+  "en": "Info"
  },
  {
   "id": "boot.429794",
   "box": "menu2",
   "jp": "%3.2f％",
-  "en": ""
+  "en": "%3.2f％"
  },
  {
   "id": "boot.42979c",
   "box": "menu2",
   "jp": "累積エンカウント数",
-  "en": ""
+  "en": "Encounters"
  },
  {
   "id": "boot.4297bc",
   "box": "menu2",
   "jp": "次のレベルまで",
-  "en": ""
+  "en": "To Next Level"
  },
  {
   "id": "boot.4297cc",
   "box": "menu2",
   "jp": "あらすじ%d",
-  "en": ""
+  "en": "Synopsis %d"
  },
  {
   "id": "boot.4297d8",
@@ -2676,97 +2676,97 @@
   "id": "boot.4297e0",
   "box": "menu2",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.4297e8",
   "box": "menu2",
   "jp": "ＬＶ",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.4297f0",
   "box": "menu2",
   "jp": "ＨＰ",
-  "en": ""
+  "en": "HP"
  },
  {
   "id": "boot.4297f8",
   "box": "menu2",
   "jp": "ＴＰ",
-  "en": ""
+  "en": "TP"
  },
  {
   "id": "boot.429800",
   "box": "menu2",
   "jp": "経験値",
-  "en": ""
+  "en": "EXP"
  },
  {
   "id": "boot.429808",
   "box": "menu2",
   "jp": "次のレベルまで",
-  "en": ""
+  "en": "To Next Level"
  },
  {
   "id": "boot.429824",
   "box": "menu2",
   "jp": "物理攻撃力",
-  "en": ""
+  "en": "Phys. Attack"
  },
  {
   "id": "boot.429830",
   "box": "menu2",
   "jp": "物理防御力",
-  "en": ""
+  "en": "Phys. Defense"
  },
  {
   "id": "boot.42983c",
   "box": "menu2",
   "jp": "術攻撃力",
-  "en": ""
+  "en": "Magic Attack"
  },
  {
   "id": "boot.429848",
   "box": "menu2",
   "jp": "術防御力",
-  "en": ""
+  "en": "Magic Defense"
  },
  {
   "id": "boot.429854",
   "box": "menu2",
   "jp": "敏捷",
-  "en": ""
+  "en": "Agility"
  },
  {
   "id": "boot.42985c",
   "box": "menu2",
   "jp": "運",
-  "en": ""
+  "en": "Luck"
  },
  {
   "id": "boot.42986c",
   "box": "menu2",
   "jp": "生産",
-  "en": ""
+  "en": "Craft"
  },
  {
   "id": "boot.429874",
   "box": "menu2",
   "jp": "料理",
-  "en": ""
+  "en": "Cooking"
  },
  {
   "id": "boot.42987c",
   "box": "menu2",
   "jp": "鍛冶",
-  "en": ""
+  "en": "Smithing"
  },
  {
   "id": "boot.429884",
   "box": "menu2",
   "jp": "服飾",
-  "en": ""
+  "en": "Tailoring"
  },
  {
   "id": "boot.42988c",
@@ -2778,187 +2778,187 @@
   "id": "boot.429894",
   "box": "menu2",
   "jp": "熟練度",
-  "en": ""
+  "en": "Skill"
  },
  {
   "id": "boot.42989c",
   "box": "menu2",
   "jp": "ランク",
-  "en": ""
+  "en": "Rank"
  },
  {
   "id": "boot.4298ac",
   "box": "menu2",
   "jp": "■ 称号一覧",
-  "en": ""
+  "en": "■ Titles"
  },
  {
   "id": "boot.4298bc",
   "box": "menu2",
   "jp": "値段",
-  "en": ""
+  "en": "Price"
  },
  {
   "id": "boot.4298c4",
   "box": "menu2",
   "jp": "購入数",
-  "en": ""
+  "en": "Buying"
  },
  {
   "id": "boot.4298cc",
   "box": "menu2",
   "jp": "売却数",
-  "en": ""
+  "en": "Sales"
  },
  {
   "id": "boot.4298d4",
   "box": "menu2",
   "jp": "所持数",
-  "en": ""
+  "en": "Have"
  },
  {
   "id": "boot.4298dc",
   "box": "menu2",
   "jp": "テイルズ オブ専用装備なので、試着できません。",
-  "en": ""
+  "en": "Tales characters only: can't try on."
  },
  {
   "id": "boot.42990c",
   "box": "menu2",
   "jp": "装備可能な職業ではないので、試着できません。",
-  "en": ""
+  "en": "Wrong class, so you can't try it on."
  },
  {
   "id": "boot.42993c",
   "box": "menu2",
   "jp": "装備品をこれ以上持つことはできません。",
-  "en": ""
+  "en": "You can't hold any more gear."
  },
  {
   "id": "boot.429964",
   "box": "menu2",
   "jp": "レベルが足りないので、試着できません。",
-  "en": ""
+  "en": "Level too low to try this on."
  },
  {
   "id": "boot.42998c",
   "box": "menu2",
   "jp": "購入しますか？",
-  "en": ""
+  "en": "Buy this?"
  },
  {
   "id": "boot.42999c",
   "box": "menu2",
   "jp": "%sが装備不可のアイテムが\n含まれています。購入しますか？",
-  "en": ""
+  "en": "Includes items %s can't\nequip. Buy them?"
  },
  {
   "id": "boot.4299d4",
   "box": "menu2",
   "jp": "装備しますか？",
-  "en": ""
+  "en": "Equip this?"
  },
  {
   "id": "boot.4299e4",
   "box": "menu2",
   "jp": "購入しますか？",
-  "en": ""
+  "en": "Buy this?"
  },
  {
   "id": "boot.4299f4",
   "box": "menu2",
   "jp": "所持金",
-  "en": ""
+  "en": "Gald"
  },
  {
   "id": "boot.429a04",
   "box": "menu2",
   "jp": "所持グレード",
-  "en": ""
+  "en": "Grade"
  },
  {
   "id": "boot.429a1c",
   "box": "menu2",
   "jp": "合計",
-  "en": ""
+  "en": "Total"
  },
  {
   "id": "boot.429a34",
   "box": "menu2",
   "jp": "× %2d",
-  "en": ""
+  "en": "x %2d"
  },
  {
   "id": "boot.429a40",
   "box": "menu2",
   "jp": "レディアント装備とユニーク装備が\n含まれています。売却しますか？",
-  "en": ""
+  "en": "Includes Radiant and\nunique gear. Sell?"
  },
  {
   "id": "boot.429a80",
   "box": "menu2",
   "jp": "ユニーク装備が含まれています。\n売却しますか？",
-  "en": ""
+  "en": "Includes unique\ngear. Sell anyway?"
  },
  {
   "id": "boot.429ab0",
   "box": "menu2",
   "jp": "レディアント装備が含まれています。\n売却しますか？",
-  "en": ""
+  "en": "Includes Radiant\ngear. Sell anyway?"
  },
  {
   "id": "boot.429ae4",
   "box": "menu2",
   "jp": "売却しますか？",
-  "en": ""
+  "en": "Sell this?"
  },
  {
   "id": "boot.429af4",
   "box": "menu2",
   "jp": "交換しますか？",
-  "en": ""
+  "en": "Trade this?"
  },
  {
   "id": "boot.429b04",
   "box": "menu2",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessories"
  },
  {
   "id": "boot.429b0c",
   "box": "menu2",
   "jp": "素材",
-  "en": ""
+  "en": "Materials"
  },
  {
   "id": "boot.429b14",
   "box": "menu2",
   "jp": "レシピ",
-  "en": ""
+  "en": "Recipe"
  },
  {
   "id": "boot.429b1c",
   "box": "menu2",
   "jp": "思考",
-  "en": ""
+  "en": "AI"
  },
  {
   "id": "boot.429b24",
   "box": "menu2",
   "jp": "石版の欠片",
-  "en": ""
+  "en": "Tablet"
  },
  {
   "id": "boot.429b30",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": ""
+  "en": "Category: %s"
  },
  {
   "id": "boot.429b40",
   "box": "menu2",
   "jp": "片手剣",
-  "en": ""
+  "en": "One-Handed Sword"
  },
  {
   "id": "boot.429b48",
@@ -3000,49 +3000,49 @@
   "id": "boot.429b68",
   "box": "menu2",
   "jp": "槍",
-  "en": ""
+  "en": "Spear"
  },
  {
   "id": "boot.429b6c",
   "box": "menu2",
   "jp": "バッグ",
-  "en": ""
+  "en": "Bag"
  },
  {
   "id": "boot.429b74",
   "box": "menu2",
   "jp": "剣玉",
-  "en": ""
+  "en": "Kendama"
  },
  {
   "id": "boot.429b7c",
   "box": "menu2",
   "jp": "トンファ",
-  "en": ""
+  "en": "Tonfa"
  },
  {
   "id": "boot.429b88",
   "box": "menu2",
   "jp": "戦輪",
-  "en": ""
+  "en": "Chakram"
  },
  {
   "id": "boot.429b90",
   "box": "menu2",
   "jp": "清掃具",
-  "en": ""
+  "en": "Cleaner"
  },
  {
   "id": "boot.429b98",
   "box": "menu2",
   "jp": "拳銃",
-  "en": ""
+  "en": "Gun"
  },
  {
   "id": "boot.429ba0",
   "box": "menu2",
   "jp": "おたま",
-  "en": ""
+  "en": "Ladle"
  },
  {
   "id": "boot.429ba8",
@@ -3054,91 +3054,91 @@
   "id": "boot.429bb0",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": ""
+  "en": "Category: %s"
  },
  {
   "id": "boot.429bc0",
   "box": "menu2",
   "jp": "○",
-  "en": ""
+  "en": "○"
  },
  {
   "id": "boot.429bc4",
   "box": "menu2",
   "jp": "×",
-  "en": ""
+  "en": "x"
  },
  {
   "id": "boot.429bc8",
   "box": "menu2",
   "jp": "オート",
-  "en": ""
+  "en": "Auto"
  },
  {
   "id": "boot.429bd0",
   "box": "menu2",
   "jp": "セミオート",
-  "en": ""
+  "en": "Semi-Auto"
  },
  {
   "id": "boot.429bdc",
   "box": "menu2",
   "jp": "マニュアル",
-  "en": ""
+  "en": "Manual"
  },
  {
   "id": "boot.429be8",
   "box": "menu2",
   "jp": "ＳＬＯＴ１",
-  "en": ""
+  "en": "Slot 1"
  },
  {
   "id": "boot.429bf4",
   "box": "menu2",
   "jp": "ＳＬＯＴ２",
-  "en": ""
+  "en": "Slot 2"
  },
  {
   "id": "boot.429c00",
   "box": "menu2",
   "jp": "ＳＬＯＴ３",
-  "en": ""
+  "en": "Slot 3"
  },
  {
   "id": "boot.429c0c",
   "box": "menu2",
   "jp": "作戦名",
-  "en": ""
+  "en": "Plan"
  },
  {
   "id": "boot.429c14",
   "box": "menu2",
   "jp": "■ 変更確認",
-  "en": ""
+  "en": "■Changes"
  },
  {
   "id": "boot.429c20",
   "box": "menu2",
   "jp": "反映しない",
-  "en": ""
+  "en": "Discard"
  },
  {
   "id": "boot.429c2c",
   "box": "menu2",
   "jp": "反映する",
-  "en": ""
+  "en": "Apply"
  },
  {
   "id": "boot.429c38",
   "box": "menu2",
   "jp": "再設定する",
-  "en": ""
+  "en": "Redo"
  },
  {
   "id": "boot.429c44",
   "box": "menu2",
   "jp": "■ 変更不可",
-  "en": ""
+  "en": "■ Locked"
  },
  {
   "id": "boot.429c50",
@@ -3150,7 +3150,7 @@
   "id": "boot.429c5c",
   "box": "menu2",
   "jp": "ハード",
-  "en": ""
+  "en": "Hard"
  },
  {
   "id": "boot.429c64",
@@ -3162,403 +3162,403 @@
   "id": "boot.429c6c",
   "box": "menu2",
   "jp": "ダンジョン内では難易度を変更できません。\n（現在の難易度：%s）",
-  "en": ""
+  "en": "Difficulty is locked in dungeons.\n(Now: %s)"
  },
  {
   "id": "boot.429cd4",
   "box": "menu2",
   "jp": "%sスキルが上昇しました",
-  "en": ""
+  "en": "%s skill went up!"
  },
  {
   "id": "boot.429cec",
   "box": "menu2",
   "jp": "%sを作成しました",
-  "en": ""
+  "en": "Made %s."
  },
  {
   "id": "boot.429d00",
   "box": "menu2",
   "jp": "失敗して%sが出来ました…",
-  "en": ""
+  "en": "Failed and made %s..."
  },
  {
   "id": "boot.429d1c",
   "box": "menu2",
   "jp": "%sの作成に失敗しました…",
-  "en": ""
+  "en": "Failed to make %s..."
  },
  {
   "id": "boot.429d38",
   "box": "menu2",
   "jp": "%sを%sで強化します",
-  "en": ""
+  "en": "Boost %s via %s"
  },
  {
   "id": "boot.429d4c",
   "box": "menu2",
   "jp": "%sを強化しました",
-  "en": ""
+  "en": "Boosted %s."
  },
  {
   "id": "boot.429d60",
   "box": "menu2",
   "jp": "%sの強化に失敗しました",
-  "en": ""
+  "en": "Boosting %s failed."
  },
  {
   "id": "boot.429d78",
   "box": "menu2",
   "jp": "%sを作りますか？",
-  "en": ""
+  "en": "Make %s?"
  },
  {
   "id": "boot.429d8c",
   "box": "menu2",
   "jp": "設定しました",
-  "en": ""
+  "en": "All set."
  },
  {
   "id": "boot.429d9c",
   "box": "menu2",
   "jp": "所持金を設定します",
-  "en": ""
+  "en": "Set your Gald"
  },
  {
   "id": "boot.429db0",
   "box": "menu2",
   "jp": "名声を設定します",
-  "en": ""
+  "en": "Set your fame"
  },
  {
   "id": "boot.429dc4",
   "box": "menu2",
   "jp": "グレードポイントを設定します",
-  "en": ""
+  "en": "Set your Grade Points"
  },
  {
   "id": "boot.429de4",
   "box": "menu2",
   "jp": "■ デバッグ",
-  "en": ""
+  "en": "■ Debug"
  },
  {
   "id": "boot.429df0",
   "box": "menu2",
   "jp": "メモリフラグメント状況を出力する（コンソール専用）",
-  "en": ""
+  "en": "Print memory fragments (console only)"
  },
  {
   "id": "boot.429e24",
   "box": "menu2",
   "jp": "スキル使用回数を全て４９回に設定する",
-  "en": ""
+  "en": "Set all skill use counts to 49"
  },
  {
   "id": "boot.429e4c",
   "box": "menu2",
   "jp": "スキル使用回数を全てマスターに設定する",
-  "en": ""
+  "en": "Set all skill use counts to master"
  },
  {
   "id": "boot.429e74",
   "box": "menu2",
   "jp": "全ての術技を取得する",
-  "en": ""
+  "en": "Get all artes"
  },
  {
   "id": "boot.429e8c",
   "box": "menu2",
   "jp": "全ての称号を取得する",
-  "en": ""
+  "en": "Get all titles"
  },
  {
   "id": "boot.429ea4",
   "box": "menu2",
   "jp": "全てのレシピを取得する",
-  "en": ""
+  "en": "Get all recipes"
  },
  {
   "id": "boot.429ebc",
   "box": "menu2",
   "jp": "全ての生産スキルを最大にする",
-  "en": ""
+  "en": "Max all crafting skills"
  },
  {
   "id": "boot.429edc",
   "box": "menu2",
   "jp": "全ての上級職への紹介状を取得する",
-  "en": ""
+  "en": "Get all top class letters"
  },
  {
   "id": "boot.429f00",
   "box": "menu2",
   "jp": "道具系アイテムを１個追加する",
-  "en": ""
+  "en": "Add 1 of each tool"
  },
  {
   "id": "boot.429f20",
   "box": "menu2",
   "jp": "道具系アイテムを満杯にする",
-  "en": ""
+  "en": "Fill up on tools"
  },
  {
   "id": "boot.429f3c",
   "box": "menu2",
   "jp": "素材系アイテムを満杯にする",
-  "en": ""
+  "en": "Fill up on materials"
  },
  {
   "id": "boot.429f58",
   "box": "menu2",
   "jp": "装備系アイテムを満杯にする",
-  "en": ""
+  "en": "Fill up on equipment"
  },
  {
   "id": "boot.429f74",
   "box": "menu2",
   "jp": "装備系アイテムを削除する",
-  "en": ""
+  "en": "Delete equipment"
  },
  {
   "id": "boot.429f90",
   "box": "menu2",
   "jp": "全てのユニーク装備を追加する",
-  "en": ""
+  "en": "Add all unique gear"
  },
  {
   "id": "boot.429fb0",
   "box": "menu2",
   "jp": "全てのレディアント装備を追加する（１００こ）",
-  "en": ""
+  "en": "Add all Radiant gear (100)"
  },
  {
   "id": "boot.429fe0",
   "box": "menu2",
   "jp": "全てのレディアント装備を追加する（のこり）",
-  "en": ""
+  "en": "Add all Radiant gear (rest)"
  },
  {
   "id": "boot.42a00c",
   "box": "menu2",
   "jp": "装備系アイテムの空きスロットをレイピアで埋める",
-  "en": ""
+  "en": "Fill empty equipment slots with rapiers"
  },
  {
   "id": "boot.42a03c",
   "box": "menu2",
   "jp": "全員からの評価を最大にする",
-  "en": ""
+  "en": "Max standing with all"
  },
  {
   "id": "boot.42a058",
   "box": "menu2",
   "jp": "所持金の設定",
-  "en": ""
+  "en": "Set Gald"
  },
  {
   "id": "boot.42a068",
   "box": "menu2",
   "jp": "名声の設定",
-  "en": ""
+  "en": "Set Fame"
  },
  {
   "id": "boot.42a074",
   "box": "menu2",
   "jp": "グレードポイントの設定",
-  "en": ""
+  "en": "Set Grade Points"
  },
  {
   "id": "boot.42a08c",
   "box": "menu2",
   "jp": "貴重品の入手",
-  "en": ""
+  "en": "Key Items"
  },
  {
   "id": "boot.42a09c",
   "box": "menu2",
   "jp": "全ての優先行動を取得する",
-  "en": ""
+  "en": "Get all priority acts"
  },
  {
   "id": "boot.42a0b8",
   "box": "menu2",
   "jp": "装備アイテムの入手（片手剣）",
-  "en": ""
+  "en": "Get Gear (1H Sword)"
  },
  {
   "id": "boot.42a0d8",
   "box": "menu2",
   "jp": "装備アイテムの入手（両手剣）",
-  "en": ""
+  "en": "Get Gear (2H Sword)"
  },
  {
   "id": "boot.42a0f8",
   "box": "menu2",
   "jp": "装備アイテムの入手（短剣）",
-  "en": ""
+  "en": "Get Gear (Dagger)"
  },
  {
   "id": "boot.42a114",
   "box": "menu2",
   "jp": "装備アイテムの入手（斧）",
-  "en": ""
+  "en": "Get Gear (Axe)"
  },
  {
   "id": "boot.42a130",
   "box": "menu2",
   "jp": "装備アイテムの入手（杖）",
-  "en": ""
+  "en": "Get Gear (Staff)"
  },
  {
   "id": "boot.42a14c",
   "box": "menu2",
   "jp": "装備アイテムの入手（拳）",
-  "en": ""
+  "en": "Get Gear (Fist)"
  },
  {
   "id": "boot.42a168",
   "box": "menu2",
   "jp": "装備アイテムの入手（弓）",
-  "en": ""
+  "en": "Get Gear (Bow)"
  },
  {
   "id": "boot.42a184",
   "box": "menu2",
   "jp": "装備アイテムの入手（槍）",
-  "en": ""
+  "en": "Get Gear (Spear)"
  },
  {
   "id": "boot.42a1a0",
   "box": "menu2",
   "jp": "装備アイテムの入手（バッグ）",
-  "en": ""
+  "en": "Get Gear (Bag)"
  },
  {
   "id": "boot.42a1c0",
   "box": "menu2",
   "jp": "装備アイテムの入手（剣玉）",
-  "en": ""
+  "en": "Get Gear (Kendama)"
  },
  {
   "id": "boot.42a1dc",
   "box": "menu2",
   "jp": "装備アイテムの入手（トンファ）",
-  "en": ""
+  "en": "Get Gear (Tonfa)"
  },
  {
   "id": "boot.42a1fc",
   "box": "menu2",
   "jp": "装備アイテムの入手（戦輪）",
-  "en": ""
+  "en": "Get Gear (Chakram)"
  },
  {
   "id": "boot.42a218",
   "box": "menu2",
   "jp": "装備アイテムの入手（清掃具）",
-  "en": ""
+  "en": "Get Gear (Cleaner)"
  },
  {
   "id": "boot.42a238",
   "box": "menu2",
   "jp": "装備アイテムの入手（拳銃）",
-  "en": ""
+  "en": "Get Gear (Gun)"
  },
  {
   "id": "boot.42a254",
   "box": "menu2",
   "jp": "装備アイテムの入手（おたま）",
-  "en": ""
+  "en": "Get Gear (Ladle)"
  },
  {
   "id": "boot.42a274",
   "box": "menu2",
   "jp": "装備アイテムの入手（鎧）",
-  "en": ""
+  "en": "Get Gear (Armor)"
  },
  {
   "id": "boot.42a290",
   "box": "menu2",
   "jp": "装備アイテムの入手（服）",
-  "en": ""
+  "en": "Get Gear (Clothes)"
  },
  {
   "id": "boot.42a2ac",
   "box": "menu2",
   "jp": "装備アイテムの入手（ローブ）",
-  "en": ""
+  "en": "Get Gear (Robe)"
  },
  {
   "id": "boot.42a2cc",
   "box": "menu2",
   "jp": "装備アイテムの入手（兜）",
-  "en": ""
+  "en": "Get Gear (Helmet)"
  },
  {
   "id": "boot.42a2e8",
   "box": "menu2",
   "jp": "装備アイテムの入手（帽子）",
-  "en": ""
+  "en": "Get Gear (Hat)"
  },
  {
   "id": "boot.42a304",
   "box": "menu2",
   "jp": "装備アイテムの入手（顔装備）",
-  "en": ""
+  "en": "Get Gear (Face)"
  },
  {
   "id": "boot.42a324",
   "box": "menu2",
   "jp": "装備アイテムの入手（籠手）",
-  "en": ""
+  "en": "Get Gear (Gauntlet)"
  },
  {
   "id": "boot.42a340",
   "box": "menu2",
   "jp": "装備アイテムの入手（ブーツ）",
-  "en": ""
+  "en": "Get Gear (Boots)"
  },
  {
   "id": "boot.42a360",
   "box": "menu2",
   "jp": "装備アイテムの入手（盾）",
-  "en": ""
+  "en": "Get Gear (Shield)"
  },
  {
   "id": "boot.42a37c",
   "box": "menu2",
   "jp": "プレイ時間カンスト３分前",
-  "en": ""
+  "en": "Playtime max -3 min"
  },
  {
   "id": "boot.42a398",
   "box": "menu2",
   "jp": "敵遭遇総数MAX−３",
-  "en": ""
+  "en": "All Met MAX-3"
  },
  {
   "id": "boot.42a3ac",
   "box": "menu2",
   "jp": "全敵討伐数MAX−３",
-  "en": ""
+  "en": "All Kills MAX-3"
  },
  {
   "id": "boot.42a3c0",
   "box": "menu2",
   "jp": "を使った",
-  "en": ""
+  "en": " used."
  },
  {
   "id": "boot.42a3cc",
   "box": "menu2",
   "jp": "ここでは使えません",
-  "en": ""
+  "en": "Can't use here."
  },
  {
   "id": "boot.42a3e0",
   "box": "menu2",
   "jp": "組み合わせのできない装備は解除されました",
-  "en": ""
+  "en": "Incompatible gear was removed."
  },
  {
   "id": "boot.42a40c",
@@ -3570,151 +3570,151 @@
   "id": "boot.42a410",
   "box": "menu2",
   "jp": "項目「%s」%sを見終りましたので、\n「%s」を獲得しました。",
-  "en": ""
+  "en": "Viewed \"%s\"%s.\nObtained \"%s\"."
  },
  {
   "id": "boot.42a448",
   "box": "menu2",
   "jp": "項目「%s」%sを見終りましたので\n%dガルド獲得しました。",
-  "en": ""
+  "en": "Viewed \"%s\"%s.\nObtained %d Gald."
  },
  {
   "id": "boot.42a480",
   "box": "menu2",
   "jp": "項目「%s」%sを見終りましたので\nグレードを%d獲得しました。",
-  "en": ""
+  "en": "Viewed \"%s\"%s.\nEarned %d Grade."
  },
  {
   "id": "boot.42a4bc",
   "box": "menu2",
   "jp": "項目「%s」%sを見終りましたので\n優先行動「%s」を獲得しました。",
-  "en": ""
+  "en": "Viewed \"%s\"%s.\nGot priority action \"%s\"."
  },
  {
   "id": "boot.42a4fc",
   "box": "menu2",
   "jp": "項目「%s」%sを見終りましたので\nレシピ「%s」を獲得しました。",
-  "en": ""
+  "en": "Viewed \"%s\"%s.\nObtained recipe \"%s\"."
  },
  {
   "id": "boot.42a538",
   "box": "menu2",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.42a550",
   "box": "menu2",
   "jp": "使用切替",
-  "en": ""
+  "en": "Toggle Use"
  },
  {
   "id": "boot.42a55c",
   "box": "menu2",
   "jp": "術技発動",
-  "en": ""
+  "en": "Use Arte"
  },
  {
   "id": "boot.42a568",
   "box": "menu2",
   "jp": "決定",
-  "en": ""
+  "en": "Confirm"
  },
  {
   "id": "boot.42a570",
   "box": "menu2",
   "jp": "戻る",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "boot.42a578",
   "box": "menu2",
   "jp": "操作切替",
-  "en": ""
+  "en": "Switch Control"
  },
  {
   "id": "boot.42a584",
   "box": "menu2",
   "jp": "外す",
-  "en": ""
+  "en": "Remove"
  },
  {
   "id": "boot.42a58c",
   "box": "menu2",
   "jp": "設定",
-  "en": ""
+  "en": "Set"
  },
  {
   "id": "boot.42a594",
   "box": "menu2",
   "jp": "術・技スロット選択",
-  "en": ""
+  "en": "Pick Arte Slot"
  },
  {
   "id": "boot.42a5a8",
   "box": "menu2",
   "jp": "＋",
-  "en": ""
+  "en": "+"
  },
  {
   "id": "boot.42a5ac",
   "box": "menu2",
   "jp": "ページ送り",
-  "en": ""
+  "en": "Page"
  },
  {
   "id": "boot.42a5b8",
   "box": "menu2",
   "jp": "並べ替え",
-  "en": ""
+  "en": "Sort"
  },
  {
   "id": "boot.42a5c4",
   "box": "menu2",
   "jp": "捨てる",
-  "en": ""
+  "en": "Discard"
  },
  {
   "id": "boot.42a5cc",
   "box": "menu2",
   "jp": "スキル確認",
-  "en": ""
+  "en": "Check Skills"
  },
  {
   "id": "boot.42a5d8",
   "box": "menu2",
   "jp": "隊列確認",
-  "en": ""
+  "en": "View Formation"
  },
  {
   "id": "boot.42a5e4",
   "box": "menu2",
   "jp": "優先行動を削除",
-  "en": ""
+  "en": "Delete Priority"
  },
  {
   "id": "boot.42a5f4",
   "box": "menu2",
   "jp": "系統切替",
-  "en": ""
+  "en": "Switch Type"
  },
  {
   "id": "boot.42a600",
   "box": "menu2",
   "jp": "項目選択",
-  "en": ""
+  "en": "Select Item"
  },
  {
   "id": "boot.42a60c",
   "box": "menu2",
   "jp": "項目スキップ",
-  "en": ""
+  "en": "Skip Item"
  },
  {
   "id": "boot.42a61c",
   "box": "menu2",
   "jp": "メニュー非表示",
-  "en": ""
+  "en": "Hide Menu"
  },
  {
   "id": "boot.42a62c",
@@ -3744,109 +3744,109 @@
   "id": "boot.42a64c",
   "box": "menu2",
   "jp": "ステータス",
-  "en": ""
+  "en": "Status"
  },
  {
   "id": "boot.42a658",
   "box": "menu2",
   "jp": "情報切替",
-  "en": ""
+  "en": "Switch Info"
  },
  {
   "id": "boot.42a664",
   "box": "menu2",
   "jp": "称号変更",
-  "en": ""
+  "en": "Change Title"
  },
  {
   "id": "boot.42a670",
   "box": "menu2",
   "jp": "装備確認",
-  "en": ""
+  "en": "Gear"
  },
  {
   "id": "boot.42a67c",
   "box": "menu2",
   "jp": "選択",
-  "en": ""
+  "en": "Select"
  },
  {
   "id": "boot.42a684",
   "box": "menu2",
   "jp": "スキップ",
-  "en": ""
+  "en": "Skip"
  },
  {
   "id": "boot.42a690",
   "box": "menu2",
   "jp": "前あらすじ",
-  "en": ""
+  "en": "Prev."
  },
  {
   "id": "boot.42a69c",
   "box": "menu2",
   "jp": "次あらすじ",
-  "en": ""
+  "en": "Next"
  },
  {
   "id": "boot.42a6a8",
   "box": "menu2",
   "jp": "スクロール",
-  "en": ""
+  "en": "Scroll"
  },
  {
   "id": "boot.42a6b4",
   "box": "menu2",
   "jp": "前モンスター",
-  "en": ""
+  "en": "Prev. Monster"
  },
  {
   "id": "boot.42a6c4",
   "box": "menu2",
   "jp": "次モンスター",
-  "en": ""
+  "en": "Next Monster"
  },
  {
   "id": "boot.42a6d4",
   "box": "menu2",
   "jp": "詳細閲覧",
-  "en": ""
+  "en": "View Details"
  },
  {
   "id": "boot.42a6e0",
   "box": "menu2",
   "jp": "キャンセル",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "boot.42a6ec",
   "box": "menu2",
   "jp": "リスト切替",
-  "en": ""
+  "en": "Switch List"
  },
  {
   "id": "boot.42a6f8",
   "box": "menu2",
   "jp": "入れ替え",
-  "en": ""
+  "en": "Swap"
  },
  {
   "id": "boot.42a704",
   "box": "menu2",
   "jp": "別れる",
-  "en": ""
+  "en": "Part Ways"
  },
  {
   "id": "boot.42a70c",
   "box": "menu2",
   "jp": "雇用",
-  "en": ""
+  "en": "Hire"
  },
  {
   "id": "boot.42a714",
   "box": "menu2",
   "jp": "デフォルト",
-  "en": ""
+  "en": "Default"
  },
  {
   "id": "boot.42a720",
@@ -3858,49 +3858,49 @@
   "id": "boot.42a728",
   "box": "menu2",
   "jp": "曲切替",
-  "en": ""
+  "en": "Track"
  },
  {
   "id": "boot.42a730",
   "box": "menu2",
   "jp": "アイテム選択",
-  "en": ""
+  "en": "Select Item"
  },
  {
   "id": "boot.42a740",
   "box": "menu2",
   "jp": "購入数増減",
-  "en": ""
+  "en": "Change Amount"
  },
  {
   "id": "boot.42a74c",
   "box": "menu2",
   "jp": "試着",
-  "en": ""
+  "en": "Try On"
  },
  {
   "id": "boot.42a754",
   "box": "menu2",
   "jp": "売却数増減",
-  "en": ""
+  "en": "Amount"
  },
  {
   "id": "boot.42a760",
   "box": "menu2",
   "jp": "引き取る",
-  "en": ""
+  "en": "Collect"
  },
  {
   "id": "boot.42a76c",
   "box": "menu2",
   "jp": "アイテム",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "boot.42a778",
   "box": "menu2",
   "jp": "確定切替",
-  "en": ""
+  "en": "Lock In"
  },
  {
   "id": "boot.42a784",
@@ -3912,109 +3912,109 @@
   "id": "boot.42a78c",
   "box": "menu2",
   "jp": "預ける",
-  "en": ""
+  "en": "Store"
  },
  {
   "id": "boot.42a794",
   "box": "menu2",
   "jp": "取り出す",
-  "en": ""
+  "en": "Take"
  },
  {
   "id": "boot.42a7a0",
   "box": "menu2",
   "jp": "展開する",
-  "en": ""
+  "en": "Unpack"
  },
  {
   "id": "boot.42a7ac",
   "box": "menu2",
   "jp": "モデルの回転",
-  "en": ""
+  "en": "Turn Model"
  },
  {
   "id": "boot.42a7bc",
   "box": "menu2",
   "jp": "未知の見出し",
-  "en": ""
+  "en": "New Title"
  },
  {
   "id": "boot.42a7d8",
   "box": "menu2",
   "jp": "倉庫が一杯です。装備を預けられませんでした。",
-  "en": ""
+  "en": "Storage is full. Gear was not stored."
  },
  {
   "id": "boot.42a808",
   "box": "menu2",
   "jp": "%sが装備中です。\n装備を預けられませんでした。",
-  "en": ""
+  "en": "%s is wearing it. The\ngear wasn't stored."
  },
  {
   "id": "boot.42a838",
   "box": "menu2",
   "jp": "を預けました。",
-  "en": ""
+  "en": " stored."
  },
  {
   "id": "boot.42a848",
   "box": "menu2",
   "jp": "を取り出しました。",
-  "en": ""
+  "en": " taken out."
  },
  {
   "id": "boot.42a85c",
   "box": "menu2",
   "jp": "所持品が一杯です。装備を取り出せませんでした。",
-  "en": ""
+  "en": "Your bag is full. Gear not taken out."
  },
  {
   "id": "boot.42a88c",
   "box": "menu2",
   "jp": "を展開しました。",
-  "en": ""
+  "en": " unpacked."
  },
  {
   "id": "boot.42a8a0",
   "box": "menu2",
   "jp": "アイテムがいっぱいで展開することが出来ません。\nアイテムを引き取って、アイテムの数を減らしてください。",
-  "en": ""
+  "en": "Items are full, so it can't be unpacked.\nCollect items to reduce their number."
  },
  {
   "id": "boot.42a908",
   "box": "menu2",
   "jp": "%sの装備を外しますか？",
-  "en": ""
+  "en": "Remove %s's gear?"
  },
  {
   "id": "boot.42a920",
   "box": "menu2",
   "jp": "所持アイテムが一杯なので\n装備を外すことができません。",
-  "en": ""
+  "en": "Items are full. Can't\nremove the gear."
  },
  {
   "id": "boot.42a958",
   "box": "menu2",
   "jp": "でよろしいですか？",
-  "en": ""
+  "en": ": is this OK?"
  },
  {
   "id": "boot.42a96c",
   "box": "menu2",
   "jp": "を捨てますか？",
-  "en": ""
+  "en": ": discard?"
  },
  {
   "id": "boot.42a97c",
   "box": "menu2",
   "jp": "貴重品なので捨てることはできません。",
-  "en": ""
+  "en": "Key items can't be discarded."
  },
  {
   "id": "boot.42a9a4",
   "box": "menu2",
   "jp": "ここではセーブできません。",
-  "en": ""
+  "en": "Can't save here."
  },
  {
   "id": "boot.42aa04",
@@ -4026,37 +4026,37 @@
   "id": "boot.42aa58",
   "box": "menu2",
   "jp": "現在請け負っている依頼はありません。",
-  "en": ""
+  "en": "You have no requests right now."
  },
  {
   "id": "boot.42aa80",
   "box": "menu2",
   "jp": "セーブを行わずにゲームを終了すると",
-  "en": ""
+  "en": "If you quit without saving,"
  },
  {
   "id": "boot.42aaa4",
   "box": "menu2",
   "jp": "現在のゲーム進行は失われますが",
-  "en": ""
+  "en": "current progress is lost."
  },
  {
   "id": "boot.42aac4",
   "box": "menu2",
   "jp": "よろしいですか？",
-  "en": ""
+  "en": "Is this OK?"
  },
  {
   "id": "boot.42aad8",
   "box": "menu2",
   "jp": "交換する",
-  "en": ""
+  "en": "Trade"
  },
  {
   "id": "boot.42aae4",
   "box": "menu2",
   "jp": "カテゴリから交換する",
-  "en": ""
+  "en": "Trade by Category"
  },
  {
   "id": "boot.42aafc",
@@ -4080,349 +4080,349 @@
   "id": "boot.42ab14",
   "box": "menu2",
   "jp": "思考",
-  "en": ""
+  "en": "AI"
  },
  {
   "id": "boot.42ab1c",
   "box": "menu2",
   "jp": "石版の欠片",
-  "en": ""
+  "en": "Tablet"
  },
  {
   "id": "boot.42ab28",
   "box": "menu2",
   "jp": "鉄人",
-  "en": ""
+  "en": "Iron"
  },
  {
   "id": "boot.42ab30",
   "box": "menu2",
   "jp": "名匠",
-  "en": ""
+  "en": "Top"
  },
  {
   "id": "boot.42ab38",
   "box": "menu2",
   "jp": "達人",
-  "en": ""
+  "en": "Ace"
  },
  {
   "id": "boot.42ab40",
   "box": "menu2",
   "jp": "名工",
-  "en": ""
+  "en": "Pro"
  },
  {
   "id": "boot.42ab48",
   "box": "menu2",
   "jp": "素人",
-  "en": ""
+  "en": "Novice"
  },
  {
   "id": "boot.42ab50",
   "box": "menu2",
   "jp": "見習い",
-  "en": ""
+  "en": "Pupil"
  },
  {
   "id": "boot.42ab58",
   "box": "menu2",
   "jp": "半人前",
-  "en": ""
+  "en": "Junior"
  },
  {
   "id": "boot.42ab60",
   "box": "menu2",
   "jp": "一人前",
-  "en": ""
+  "en": "Adept"
  },
  {
   "id": "boot.42ab68",
   "box": "menu2",
   "jp": "料理",
-  "en": ""
+  "en": "Cooking"
  },
  {
   "id": "boot.42ab70",
   "box": "menu2",
   "jp": "鍛冶",
-  "en": ""
+  "en": "Smithing"
  },
  {
   "id": "boot.42ab78",
   "box": "menu2",
   "jp": "服飾",
-  "en": ""
+  "en": "Tailoring"
  },
  {
   "id": "boot.42ab80",
   "box": "menu2",
   "jp": "道具",
-  "en": ""
+  "en": "Tools"
  },
  {
   "id": "boot.42abb8",
   "box": "menu2",
   "jp": "術・技",
-  "en": ""
+  "en": "Artes"
  },
  {
   "id": "boot.42abc0",
   "box": "menu2",
   "jp": "装備",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "boot.42abc8",
   "box": "menu2",
   "jp": "アイテム",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "boot.42abd4",
   "box": "menu2",
   "jp": "作戦・隊列",
-  "en": ""
+  "en": "Strategy"
  },
  {
   "id": "boot.42abe0",
   "box": "menu2",
   "jp": "ステータス",
-  "en": ""
+  "en": "Status"
  },
  {
   "id": "boot.42abec",
   "box": "menu2",
   "jp": "生産",
-  "en": ""
+  "en": "Crafting"
  },
  {
   "id": "boot.42abf4",
   "box": "menu2",
   "jp": "ライブラリ",
-  "en": ""
+  "en": "Library"
  },
  {
   "id": "boot.42ac00",
   "box": "menu2",
   "jp": "システム",
-  "en": ""
+  "en": "System"
  },
  {
   "id": "boot.42ac0c",
   "box": "menu2",
   "jp": "クエスト",
-  "en": ""
+  "en": "Quests"
  },
  {
   "id": "boot.42ac18",
   "box": "menu2",
   "jp": "あらすじ",
-  "en": ""
+  "en": "Synopsis"
  },
  {
   "id": "boot.42ac24",
   "box": "menu2",
   "jp": "モンスター図鑑",
-  "en": ""
+  "en": "Monster List"
  },
  {
   "id": "boot.42ac34",
   "box": "menu2",
   "jp": "精霊台石",
-  "en": ""
+  "en": "Spirit Tablet"
  },
  {
   "id": "boot.42ac40",
   "box": "menu2",
   "jp": "ガイドブック",
-  "en": ""
+  "en": "Guidebook"
  },
  {
   "id": "boot.42ac50",
   "box": "menu2",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "boot.42ac58",
   "box": "menu2",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "boot.42ac60",
   "box": "menu2",
   "jp": "データ削除",
-  "en": ""
+  "en": "Delete Data"
  },
  {
   "id": "boot.42ac6c",
   "box": "menu2",
   "jp": "オプション",
-  "en": ""
+  "en": "Options"
  },
  {
   "id": "boot.42ac78",
   "box": "menu2",
   "jp": "タイトルに戻る",
-  "en": ""
+  "en": "Quit to Title"
  },
  {
   "id": "boot.42ac88",
   "box": "menu2",
   "jp": "術や技に関する設定を行えます。",
-  "en": ""
+  "en": "Change settings for artes and spells."
  },
  {
   "id": "boot.42aca8",
   "box": "menu2",
   "jp": "武器、防具などの装備の確認、変更を行えます。",
-  "en": ""
+  "en": "View or change weapons, armor and other gear."
  },
  {
   "id": "boot.42acd8",
   "box": "menu2",
   "jp": "アイテムの使用、確認を行えます。",
-  "en": ""
+  "en": "Use or view items."
  },
  {
   "id": "boot.42acfc",
   "box": "menu2",
   "jp": "作戦や隊列の確認、変更を行えます。",
-  "en": ""
+  "en": "View or change tactics and formation."
  },
  {
   "id": "boot.42ad20",
   "box": "menu2",
   "jp": "ステータスの確認を行えます。",
-  "en": ""
+  "en": "View status."
  },
  {
   "id": "boot.42ad40",
   "box": "menu2",
   "jp": "料理、鍛冶、服飾、道具の生産を行えます。",
-  "en": ""
+  "en": "Craft dishes, metalwork, clothing and tools."
  },
  {
   "id": "boot.42ad6c",
   "box": "menu2",
   "jp": "クエスト、あらすじ、モンスター図鑑、精霊台石、ガイドブックを確認できます。",
-  "en": ""
+  "en": "View quests, synopsis, monster list, spirit tablet, guide."
  },
  {
   "id": "boot.42adb8",
   "box": "menu2",
   "jp": "セーブ、ロード、オプションの設定を行えます。",
-  "en": ""
+  "en": "Save, load and set options."
  },
  {
   "id": "boot.42ade8",
   "box": "menu2",
   "jp": "素材から料理の生産を行えます。",
-  "en": ""
+  "en": "Cook dishes from ingredients."
  },
  {
   "id": "boot.42ae08",
   "box": "menu2",
   "jp": "鉱石の精錬や武器の強化を行えます。",
-  "en": ""
+  "en": "Refine ores and strengthen weapons."
  },
  {
   "id": "boot.42ae2c",
   "box": "menu2",
   "jp": "宝石の加工や防具の強化を行えます。",
-  "en": ""
+  "en": "Cut gems and strengthen armor."
  },
  {
   "id": "boot.42ae50",
   "box": "menu2",
   "jp": "素材から道具の生産を行えます。",
-  "en": ""
+  "en": "Craft tools from materials."
  },
  {
   "id": "boot.42ae70",
   "box": "menu2",
   "jp": "現在、請け負っているクエストの確認を行えます。",
-  "en": ""
+  "en": "View the quests you have accepted."
  },
  {
   "id": "boot.42aea0",
   "box": "menu2",
   "jp": "今までに見たストーリーのあらすじの確認を行えます。",
-  "en": ""
+  "en": "View a synopsis of the story you have seen."
  },
  {
   "id": "boot.42aed4",
   "box": "menu2",
   "jp": "遭遇、調査を行ったモンスターの図鑑の確認を行えます。",
-  "en": ""
+  "en": "View monsters you have met or researched."
  },
  {
   "id": "boot.42af0c",
   "box": "menu2",
   "jp": "集めた精霊の欠片と絵柄の確認を行えます。",
-  "en": ""
+  "en": "View the spirit fragments and pictures."
  },
  {
   "id": "boot.42af38",
   "box": "menu2",
   "jp": "ゲームの説明や操作の仕方の確認を行えます。",
-  "en": ""
+  "en": "Read about the game and its controls."
  },
  {
   "id": "boot.42af64",
   "box": "menu2",
   "jp": "セーブデータのセーブを行えます。",
-  "en": ""
+  "en": "Save your data."
  },
  {
   "id": "boot.42af88",
   "box": "menu2",
   "jp": "セーブデータのロードを行えます。",
-  "en": ""
+  "en": "Load saved data."
  },
  {
   "id": "boot.42afac",
   "box": "menu2",
   "jp": "セーブデータ等の各種データの削除を行えます。",
-  "en": ""
+  "en": "Delete save data and other data."
  },
  {
   "id": "boot.42afdc",
   "box": "menu2",
   "jp": "ゲームの各種設定を行えます。",
-  "en": ""
+  "en": "Change the game's settings."
  },
  {
   "id": "boot.42affc",
   "box": "menu2",
   "jp": "ゲームを終了し、タイトルへ戻ります。",
-  "en": ""
+  "en": "Quit and return to the title."
  },
  {
   "id": "boot.42b024",
   "box": "menu2",
   "jp": "ＨＰ",
-  "en": ""
+  "en": "HP"
  },
  {
   "id": "boot.42b02c",
   "box": "menu2",
   "jp": "最大ＨＰ",
-  "en": ""
+  "en": "Max HP"
  },
  {
   "id": "boot.42b038",
   "box": "menu2",
   "jp": "ＴＰ",
-  "en": ""
+  "en": "TP"
  },
  {
   "id": "boot.42b040",
   "box": "menu2",
   "jp": "最大ＴＰ",
-  "en": ""
+  "en": "Max TP"
  },
  {
   "id": "boot.42b04c",
@@ -4440,43 +4440,43 @@
   "id": "boot.42b064",
   "box": "menu2",
   "jp": "術攻撃力",
-  "en": ""
+  "en": "Magic Attack"
  },
  {
   "id": "boot.42b070",
   "box": "menu2",
   "jp": "術防御力",
-  "en": ""
+  "en": "Magic Defense"
  },
  {
   "id": "boot.42b07c",
   "box": "menu2",
   "jp": "敏捷",
-  "en": ""
+  "en": "Agility"
  },
  {
   "id": "boot.42b084",
   "box": "menu2",
   "jp": "運",
-  "en": ""
+  "en": "Luck"
  },
  {
   "id": "boot.42b088",
   "box": "menu2",
   "jp": "レベル",
-  "en": ""
+  "en": "Level"
  },
  {
   "id": "boot.42b090",
   "box": "menu2",
   "jp": "経験値",
-  "en": ""
+  "en": "EXP"
  },
  {
   "id": "boot.42b098",
   "box": "menu2",
   "jp": "オーバーリミッツ",
-  "en": ""
+  "en": "Over Limit"
  },
  {
   "id": "boot.42b0ac",
@@ -4524,55 +4524,55 @@
   "id": "boot.42b0d4",
   "box": "menu2",
   "jp": "槍",
-  "en": ""
+  "en": "Spear"
  },
  {
   "id": "boot.42b0d8",
   "box": "menu2",
   "jp": "バッグ",
-  "en": ""
+  "en": "Bag"
  },
  {
   "id": "boot.42b0e0",
   "box": "menu2",
   "jp": "剣玉",
-  "en": ""
+  "en": "Kendama"
  },
  {
   "id": "boot.42b0e8",
   "box": "menu2",
   "jp": "トンファ",
-  "en": ""
+  "en": "Tonfa"
  },
  {
   "id": "boot.42b0f4",
   "box": "menu2",
   "jp": "戦輪",
-  "en": ""
+  "en": "Chakram"
  },
  {
   "id": "boot.42b0fc",
   "box": "menu2",
   "jp": "清掃具",
-  "en": ""
+  "en": "Cleaner"
  },
  {
   "id": "boot.42b104",
   "box": "menu2",
   "jp": "拳銃",
-  "en": ""
+  "en": "Gun"
  },
  {
   "id": "boot.42b10c",
   "box": "menu2",
   "jp": "おたま",
-  "en": ""
+  "en": "Ladle"
  },
  {
   "id": "boot.42b114",
   "box": "menu2",
   "jp": "無効",
-  "en": ""
+  "en": "Null"
  },
  {
   "id": "boot.42b11c",
@@ -4590,13 +4590,13 @@
   "id": "boot.42b124",
   "box": "menu2",
   "jp": "腕",
-  "en": ""
+  "en": "Arm"
  },
  {
   "id": "boot.42b128",
   "box": "menu2",
   "jp": "脚",
-  "en": ""
+  "en": "Leg"
  },
  {
   "id": "boot.42b12c",
@@ -4620,7 +4620,7 @@
   "id": "boot.42b13c",
   "box": "menu2",
   "jp": "戦士",
-  "en": ""
+  "en": "Warrior"
  },
  {
   "id": "boot.42b144",
@@ -4638,43 +4638,43 @@
   "id": "boot.42b158",
   "box": "menu2",
   "jp": "格闘家",
-  "en": ""
+  "en": "Fighter"
  },
  {
   "id": "boot.42b160",
   "box": "menu2",
   "jp": "狩人",
-  "en": ""
+  "en": "Hunter"
  },
  {
   "id": "boot.42b168",
   "box": "menu2",
   "jp": "盗賊",
-  "en": ""
+  "en": "Thief"
  },
  {
   "id": "boot.42b170",
   "box": "menu2",
   "jp": "忍者",
-  "en": ""
+  "en": "Ninja"
  },
  {
   "id": "boot.42b178",
   "box": "menu2",
   "jp": "魔術師",
-  "en": ""
+  "en": "Mage"
  },
  {
   "id": "boot.42b180",
   "box": "menu2",
   "jp": "僧侶",
-  "en": ""
+  "en": "Priest"
  },
  {
   "id": "boot.42b188",
   "box": "menu2",
   "jp": "ビショップ",
-  "en": ""
+  "en": "Bishop"
  },
  {
   "id": "boot.42b194",
@@ -4692,55 +4692,55 @@
   "id": "boot.42b1a4",
   "box": "menu2",
   "jp": "モンク",
-  "en": ""
+  "en": "Monk"
  },
  {
   "id": "boot.42b1ac",
   "box": "menu2",
   "jp": "海賊",
-  "en": ""
+  "en": "Pirate"
  },
  {
   "id": "boot.42b1b4",
   "box": "menu2",
   "jp": "聖騎士",
-  "en": ""
+  "en": "Paladin"
  },
  {
   "id": "boot.42b1bc",
   "box": "menu2",
   "jp": "攻撃系",
-  "en": ""
+  "en": "Attack"
  },
  {
   "id": "boot.42b1c4",
   "box": "menu2",
   "jp": "防御系",
-  "en": ""
+  "en": "Defense"
  },
  {
   "id": "boot.42b1cc",
   "box": "menu2",
   "jp": "回復系",
-  "en": ""
+  "en": "Healing"
  },
  {
   "id": "boot.42b1d4",
   "box": "menu2",
   "jp": "補助系",
-  "en": ""
+  "en": "Support"
  },
  {
   "id": "boot.42b1dc",
   "box": "menu2",
   "jp": "その他",
-  "en": ""
+  "en": "Other"
  },
  {
   "id": "boot.42b2e4",
   "box": "menu2",
   "jp": "バトル・アーティスト",
-  "en": ""
+  "en": "Battle Artist"
  },
  {
   "id": "boot.42b2fc",
@@ -4770,7 +4770,7 @@
   "id": "boot.42b560",
   "box": "menu2",
   "jp": "サンゴの森",
-  "en": ""
+  "en": "Coral Woods"
  },
  {
   "id": "boot.42b56c",
@@ -4824,7 +4824,7 @@
   "id": "boot.42b5f0",
   "box": "menu2",
   "jp": "粘菌の巣",
-  "en": ""
+  "en": "Den of Mycetozoan"
  },
  {
   "id": "boot.42b5fc",
@@ -4842,13 +4842,13 @@
   "id": "boot.42b618",
   "box": "menu2",
   "jp": "ネガティブネスト",
-  "en": ""
+  "en": "Negative Nest"
  },
  {
   "id": "boot.42b62c",
   "box": "menu2",
   "jp": "世界樹の洞",
-  "en": ""
+  "en": "World Tree"
  },
  {
   "id": "boot.42b638",
@@ -4866,409 +4866,409 @@
   "id": "boot.42b77c",
   "box": "menu2",
   "jp": "テイルズ　オブ　ジ　アビス\n終盤戦闘",
-  "en": ""
+  "en": "Tales of the Abyss\nLate Battle"
  },
  {
   "id": "boot.42b7a0",
   "box": "menu2",
   "jp": "テイルズ　オブ　ジ　アビス\n通常戦闘",
-  "en": ""
+  "en": "Tales of the Abyss\nBattle"
  },
  {
   "id": "boot.42b7c4",
   "box": "menu2",
   "jp": "テイルズ　オブ　ジ　アビス\n中盤戦闘",
-  "en": ""
+  "en": "Tales of the Abyss\nMid Battle"
  },
  {
   "id": "boot.42b7e8",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー\n通常戦闘",
-  "en": ""
+  "en": "Tales of Destiny\nBattle"
  },
  {
   "id": "boot.42b810",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー\nリオン戦",
-  "en": ""
+  "en": "Tales of Destiny\nLeon Battle"
  },
  {
   "id": "boot.42b838",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\nバルバトス戦",
-  "en": ""
+  "en": "Tales of Destiny 2\nBarbatos Battle"
  },
  {
   "id": "boot.42b864",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\n中ボス戦",
-  "en": ""
+  "en": "Tales of Destiny 2\nMidboss Battle"
  },
  {
   "id": "boot.42b88c",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\n通常戦闘",
-  "en": ""
+  "en": "Tales of Destiny 2\nBattle"
  },
  {
   "id": "boot.42b8b4",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\n過去戦闘",
-  "en": ""
+  "en": "Tales of Destiny 2\nPast Battle"
  },
  {
   "id": "boot.42b8dc",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\nフォルトゥナ戦序盤",
-  "en": ""
+  "en": "Tales of Destiny 2\nFortuna, Opening"
  },
  {
   "id": "boot.42b910",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nTOP通常戦闘アレンジ",
-  "en": ""
+  "en": "Tales of Eternia\nToP Battle Remix"
  },
  {
   "id": "boot.42b940",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nセレスティア通常戦闘",
-  "en": ""
+  "en": "Tales of Eternia\nCelestia Battle"
  },
  {
   "id": "boot.42b970",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nインフェリア、セレスティア分断時",
-  "en": ""
+  "en": "Tales of Eternia\nInferia/Celestia Split"
  },
  {
   "id": "boot.42b9ac",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nインフェリア通常戦闘",
-  "en": ""
+  "en": "Tales of Eternia\nInferia Battle"
  },
  {
   "id": "boot.42b9dc",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nTOPダオス戦アレンジ",
-  "en": ""
+  "en": "Tales of Eternia\nToP Dhaos Remix"
  },
  {
   "id": "boot.42ba0c",
   "box": "menu2",
   "jp": "テイルズ　オブ　レジェンディア　通常戦闘\n編曲：椎名豪",
-  "en": ""
+  "en": "Tales of Legendia Battle\nArranger: Go Shiina"
  },
  {
   "id": "boot.42ba44",
   "box": "menu2",
   "jp": "テイルズ　オブ　レジェンディア　中ボス戦\n編曲：椎名豪",
-  "en": ""
+  "en": "Tales of Legendia Midboss\nArranger: Go Shiina"
  },
  {
   "id": "boot.42ba7c",
   "box": "menu2",
   "jp": "テイルズ　オブ　ファンタジア\n精霊戦",
-  "en": ""
+  "en": "Tales of Phantasia\nSpirit Battle"
  },
  {
   "id": "boot.42baa0",
   "box": "menu2",
   "jp": "テイルズ　オブ　ファンタジア\n中ボス戦",
-  "en": ""
+  "en": "Tales of Phantasia\nMidboss Battle"
  },
  {
   "id": "boot.42bac8",
   "box": "menu2",
   "jp": "テイルズ　オブ　ファンタジア\n通常戦闘",
-  "en": ""
+  "en": "Tales of Phantasia\nBattle"
  },
  {
   "id": "boot.42baf0",
   "box": "menu2",
   "jp": "テイルズ　オブ　リバース\n第１部通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth\nPart 1 Battle"
  },
  {
   "id": "boot.42bb18",
   "box": "menu2",
   "jp": "テイルズ　オブ　リバース\n第２部通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth\nPart 2 Battle"
  },
  {
   "id": "boot.42bb40",
   "box": "menu2",
   "jp": "テイルズ　オブ　リバース\nユリスの領域通常戦闘",
-  "en": ""
+  "en": "Tales of Rebirth\nYuris Domain"
  },
  {
   "id": "boot.42bb70",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\n天使戦",
-  "en": ""
+  "en": "Tales of Symphonia\nAngel Battle"
  },
  {
   "id": "boot.42bb94",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\n対人ボス戦",
-  "en": ""
+  "en": "Tales of Symphonia\nHuman Boss Battle"
  },
  {
   "id": "boot.42bbbc",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\n通常戦闘",
-  "en": ""
+  "en": "Tales of Symphonia\nBattle"
  },
  {
   "id": "boot.42bbe4",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\nテセアラ通常戦闘",
-  "en": ""
+  "en": "Tales of Symphonia\nTethe'alla Battle"
  },
  {
   "id": "boot.42bc14",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\nクラトス戦",
-  "en": ""
+  "en": "Tales of Symphonia\nKratos Battle"
  },
  {
   "id": "boot.42bc3c",
   "box": "menu2",
   "jp": "テイルズ　オブ　ザ　テンペスト\n通常戦闘",
-  "en": ""
+  "en": "Tales of the Tempest\nBattle"
  },
  {
   "id": "boot.42bc64",
   "box": "menu2",
   "jp": "テイルズ　オブ　ヴェスペリア\n通常戦闘",
-  "en": ""
+  "en": "Tales of Vesperia\nBattle"
  },
  {
   "id": "boot.42bc8c",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\n中継基地",
-  "en": ""
+  "en": "Tales of Eternia\nRelay Base"
  },
  {
   "id": "boot.42bcb0",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nチャットの小屋",
-  "en": ""
+  "en": "Tales of Eternia\nChat's Hut"
  },
  {
   "id": "boot.42bcdc",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nバンエルティア号移動時",
-  "en": ""
+  "en": "Tales of Eternia\nVan Eltia Travel"
  },
  {
   "id": "boot.42bd10",
   "box": "menu2",
   "jp": "テイルズ　オブ　エターニア\nバンエルティア号船内",
-  "en": ""
+  "en": "Tales of Eternia\nInside the Van Eltia"
  },
  {
   "id": "boot.42bd40",
   "box": "menu2",
   "jp": "テイルズ　オブ　リバース\nイベント曲",
-  "en": ""
+  "en": "Tales of Rebirth\nEvent Song"
  },
  {
   "id": "boot.42bd64",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー２\nバルバトステーマ曲",
-  "en": ""
+  "en": "Tales of Destiny 2\nBarbatos's Theme"
  },
  {
   "id": "boot.42bd98",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\nリフィルテーマ曲",
-  "en": ""
+  "en": "Tales of Symphonia\nRaine's Theme"
  },
  {
   "id": "boot.42bdc8",
   "box": "menu2",
   "jp": "テイルズ　オブ　シンフォニア\nゼロステーマ曲",
-  "en": ""
+  "en": "Tales of Symphonia\nZelos's Theme"
  },
  {
   "id": "boot.42bdf4",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nゲーデテーマ曲１",
-  "en": ""
+  "en": "Radiant Mythology 2\nGede's Theme 1"
  },
  {
   "id": "boot.42be20",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nゲーデテーマ曲２",
-  "en": ""
+  "en": "Radiant Mythology 2\nGede's Theme 2"
  },
  {
   "id": "boot.42be4c",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nパニールのテーマ",
-  "en": ""
+  "en": "Radiant Mythology 2\nPanille's Theme"
  },
  {
   "id": "boot.42be78",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nイベント曲",
-  "en": ""
+  "en": "Radiant Mythology 2\nEvent Song"
  },
  {
   "id": "boot.42bea0",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nカノンノのテーマ１",
-  "en": ""
+  "en": "Radiant Mythology 2\nKanonno's Theme 1"
  },
  {
   "id": "boot.42bed0",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nカノンノのテーマ２",
-  "en": ""
+  "en": "Radiant Mythology 2\nKanonno's Theme 2"
  },
  {
   "id": "boot.42bf00",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nカノンノのテーマ３",
-  "en": ""
+  "en": "Radiant Mythology 2\nKanonno's Theme 3"
  },
  {
   "id": "boot.42bf30",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nタイトル画面",
-  "en": ""
+  "en": "Radiant Mythology 2\nTitle Screen"
  },
  {
   "id": "boot.42bf58",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nキャラメイク画面",
-  "en": ""
+  "en": "Radiant Mythology 2\nCharacter Creation"
  },
  {
   "id": "boot.42bf84",
   "box": "menu2",
   "jp": "レディアントマイソロジー２\nエクストラモード画面",
-  "en": ""
+  "en": "Radiant Mythology 2\nExtra Mode"
  },
  {
   "id": "boot.42bfb4",
   "box": "menu2",
   "jp": "テイルズ　オブ　イノセンス　通常戦闘\n編曲：中村和宏",
-  "en": ""
+  "en": "Tales of Innocence Battle\nArranger: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42bfe8",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　ダンジョン曲\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Dungeon\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c028",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲１\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c068",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲２\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c0a8",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　中ボス戦闘\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c0e4",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲１\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 1\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c124",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲２\n作曲/編曲：中村和宏",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 2\nMusic: Kazuhiro Nakamura"
  },
  {
   "id": "boot.42c164",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲１\n作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1\nMusic: Go Shiina"
  },
  {
   "id": "boot.42c1a0",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲２\n作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2\nMusic: Go Shiina"
  },
  {
   "id": "boot.42c1dc",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　中ボス戦闘\n作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss\nMusic: Go Shiina"
  },
  {
   "id": "boot.42c218",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲１\n作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 1\nMusic: Go Shiina"
  },
  {
   "id": "boot.42c254",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲２\n作曲/編曲：椎名豪",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 2\nMusic: Go Shiina"
  },
  {
   "id": "boot.42c290",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲１\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 1\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c2cc",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　通常戦闘曲２\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Battle 2\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c308",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　中ボス戦闘\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Midboss\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c344",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲１\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 1\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c380",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　最終戦闘曲２\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Final 2\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c3bc",
   "box": "menu2",
   "jp": "レディアントマイソロジー２　レディアント戦\n作曲/編曲：桜庭統",
-  "en": ""
+  "en": "Radiant Mythology 2 Radiant\nMusic: Motoi Sakuraba"
  },
  {
   "id": "boot.42c3fc",
   "box": "menu2",
   "jp": "テイルズ　オブ　デスティニー\n闘技場",
-  "en": ""
+  "en": "Tales of Destiny\nArena"
  },
  {
   "id": "boot.42c420",
   "box": "menu2",
   "jp": "鎧",
-  "en": ""
+  "en": "Armor"
  },
  {
   "id": "boot.42c424",
@@ -5280,7 +5280,7 @@
   "id": "boot.42c428",
   "box": "menu2",
   "jp": "ローブ",
-  "en": ""
+  "en": "Robe"
  },
  {
   "id": "boot.42c430",
@@ -5292,13 +5292,13 @@
   "id": "boot.42c434",
   "box": "menu2",
   "jp": "帽子",
-  "en": ""
+  "en": "Hat"
  },
  {
   "id": "boot.42c43c",
   "box": "menu2",
   "jp": "顔装備",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.42c444",
@@ -5310,7 +5310,7 @@
   "id": "boot.42c44c",
   "box": "menu2",
   "jp": "ブーツ",
-  "en": ""
+  "en": "Boots"
  },
  {
   "id": "boot.42c454",
@@ -5334,55 +5334,55 @@
   "id": "boot.42c488",
   "box": "menu2",
   "jp": "闘技場",
-  "en": ""
+  "en": "Arena"
  },
  {
   "id": "boot.42c490",
   "box": "menu2",
   "jp": "装備できません。レベルがあと%d必要です",
-  "en": ""
+  "en": "Can't equip: %d levels short"
  },
  {
   "id": "boot.42c4bc",
   "box": "menu2",
   "jp": "消費TP:%d",
-  "en": ""
+  "en": "TP Cost: %d"
  },
  {
   "id": "boot.42c4c8",
   "box": "menu2",
   "jp": "基本行動・%s",
-  "en": ""
+  "en": "Basic Action: %s"
  },
  {
   "id": "boot.42c508",
   "box": "menu2",
   "jp": "パーティ全員の",
-  "en": ""
+  "en": "Whole party: "
  },
  {
   "id": "boot.42c518",
   "box": "menu2",
   "jp": "HP、TP%d％回復",
-  "en": ""
+  "en": "HP, TP+%d％"
  },
  {
   "id": "boot.42c528",
   "box": "menu2",
   "jp": "HP%d％、TP%d％回復",
-  "en": ""
+  "en": "HP+%d％, TP+%d％"
  },
  {
   "id": "boot.42c53c",
   "box": "menu2",
   "jp": "HP%d％回復",
-  "en": ""
+  "en": "HP+%d％"
  },
  {
   "id": "boot.42c548",
   "box": "menu2",
   "jp": "TP%d％回復",
-  "en": ""
+  "en": "TP+%d％"
  },
  {
   "id": "boot.42c554",
@@ -5394,19 +5394,19 @@
   "id": "boot.42c55c",
   "box": "menu2",
   "jp": "虚弱状態",
-  "en": ""
+  "en": "Weak"
  },
  {
   "id": "boot.42c568",
   "box": "menu2",
   "jp": "気絶状態",
-  "en": ""
+  "en": "Stun"
  },
  {
   "id": "boot.42c574",
   "box": "menu2",
   "jp": "封印状態",
-  "en": ""
+  "en": "Seal"
  },
  {
   "id": "boot.42c580",
@@ -5418,19 +5418,19 @@
   "id": "boot.42c58c",
   "box": "menu2",
   "jp": "凍結状態",
-  "en": ""
+  "en": "Freeze"
  },
  {
   "id": "boot.42c598",
   "box": "menu2",
   "jp": "石化状態",
-  "en": ""
+  "en": "Stone"
  },
  {
   "id": "boot.42c5a4",
   "box": "menu2",
   "jp": "。",
-  "en": ""
+  "en": "."
  },
  {
   "id": "boot.42c5a8",
@@ -5442,139 +5442,139 @@
   "id": "boot.42c5b0",
   "box": "menu2",
   "jp": "戦闘不能",
-  "en": ""
+  "en": "KO"
  },
  {
   "id": "boot.42c5bc",
   "box": "menu2",
   "jp": "適正スキル：%d",
-  "en": ""
+  "en": "Skill: %d"
  },
  {
   "id": "boot.42c5cc",
   "box": "menu2",
   "jp": "ゆっくりメッセージを表示します。",
-  "en": ""
+  "en": "Shows messages slowly."
  },
  {
   "id": "boot.42c5f0",
   "box": "menu2",
   "jp": "通常の速度でメッセージを表示します。",
-  "en": ""
+  "en": "Shows messages at normal speed."
  },
  {
   "id": "boot.42c618",
   "box": "menu2",
   "jp": "速くメッセージを表示します。",
-  "en": ""
+  "en": "Shows messages fast."
  },
  {
   "id": "boot.42c638",
   "box": "menu2",
   "jp": "一括でメッセージを表示します。",
-  "en": ""
+  "en": "Shows whole messages."
  },
  {
   "id": "boot.42c658",
   "box": "menu2",
   "jp": "通常の難易度です。",
-  "en": ""
+  "en": "Normal setting."
  },
  {
   "id": "boot.42c66c",
   "box": "menu2",
   "jp": "戦闘時の難易度及びアイテムの取得率に変化があります。",
-  "en": ""
+  "en": "Changes battle difficulty and item drop rates."
  },
  {
   "id": "boot.42c6a4",
   "box": "menu2",
   "jp": "戦闘時に流す曲を変更します。",
-  "en": ""
+  "en": "Change battle music."
  },
  {
   "id": "boot.42c6c4",
   "box": "menu2",
   "jp": "通常戦闘時に流す曲を変更します。",
-  "en": ""
+  "en": "Change normal battle music."
  },
  {
   "id": "boot.42c6e8",
   "box": "menu2",
   "jp": "メインクエスト進行中の\n通常戦闘時に流す曲を変更します。",
-  "en": ""
+  "en": "Change normal battle\nmusic during main quests."
  },
  {
   "id": "boot.42c720",
   "box": "menu2",
   "jp": "ボス戦闘時に流す曲を変更します。",
-  "en": ""
+  "en": "Change boss battle music."
  },
  {
   "id": "boot.42c744",
   "box": "menu2",
   "jp": "最終戦闘時に流す曲を変更します。",
-  "en": ""
+  "en": "Change final battle music."
  },
  {
   "id": "boot.42c768",
   "box": "menu2",
   "jp": "戦闘時にキャラクターのボイスを再生します。",
-  "en": ""
+  "en": "Plays character voices in battle."
  },
  {
   "id": "boot.42c794",
   "box": "menu2",
   "jp": "戦闘時にキャラクターのボイスを再生しません。",
-  "en": ""
+  "en": "No character voices in battle."
  },
  {
   "id": "boot.42c7c4",
   "box": "menu2",
   "jp": "イベント時にキャラクターのボイスを\n再生します。",
-  "en": ""
+  "en": "Plays character\nvoices in events."
  },
  {
   "id": "boot.42c7f4",
   "box": "menu2",
   "jp": "イベント時にキャラクターのボイスを\n再生しません。",
-  "en": ""
+  "en": "No character\nvoices in events."
  },
  {
   "id": "boot.42c828",
   "box": "menu2",
   "jp": "エンカウント時にカメラ演出を行います。",
-  "en": ""
+  "en": "Camera effect on encounters."
  },
  {
   "id": "boot.42c850",
   "box": "menu2",
   "jp": "エンカウント時にカメラ演出を行いません。",
-  "en": ""
+  "en": "No camera effect on encounters."
  },
  {
   "id": "boot.42c87c",
   "box": "menu2",
   "jp": "ダンジョンマップのデフォルト設定を\n広範囲マップに設定します。",
-  "en": ""
+  "en": "Sets the default\ndungeon map to large."
  },
  {
   "id": "boot.42c8bc",
   "box": "menu2",
   "jp": "ダンジョンマップのデフォルト設定を\n中範囲マップに設定します。",
-  "en": ""
+  "en": "Sets the default\ndungeon map to medium."
  },
  {
   "id": "boot.42c8fc",
   "box": "menu2",
   "jp": "ダンジョンマップのデフォルト設定を\nマップ非表示に設定します。",
-  "en": ""
+  "en": "Sets the default\ndungeon map to hidden."
  },
  {
   "id": "boot.42c93c",
   "box": "menu2",
   "jp": "プレイヤーネームの変更を行います。",
-  "en": ""
+  "en": "Change the player name."
  },
  {
   "id": "boot.42caf8",
@@ -5604,31 +5604,31 @@
   "id": "boot.42cbe4",
   "box": "menu2",
   "jp": "ショートカット",
-  "en": ""
+  "en": "Shortcuts"
  },
  {
   "id": "boot.42cbf4",
   "box": "menu2",
   "jp": "バンエルティア号へ",
-  "en": ""
+  "en": "To Van Eltia"
  },
  {
   "id": "boot.42cc08",
   "box": "menu2",
   "jp": "選択",
-  "en": ""
+  "en": "Select"
  },
  {
   "id": "boot.42cc10",
   "box": "menu2",
   "jp": "決定",
-  "en": ""
+  "en": "Confirm"
  },
  {
   "id": "boot.42cc18",
   "box": "menu2",
   "jp": "船内階層移動",
-  "en": ""
+  "en": "Change Deck"
  },
  {
   "id": "boot.42cc28",
@@ -5640,13 +5640,13 @@
   "id": "boot.42cc38",
   "box": "menu2",
   "jp": "%s\nへの移動が可能となりました。",
-  "en": ""
+  "en": "You can now travel to\n%s."
  },
  {
   "id": "boot.42cc58",
   "box": "menu2",
   "jp": "バンエルティア号へ",
-  "en": ""
+  "en": "To Van Eltia"
  },
  {
   "id": "boot.42cc6c",
@@ -5658,25 +5658,25 @@
   "id": "boot.42cc7c",
   "box": "menu2",
   "jp": "移動したいダンジョンを選んでください。",
-  "en": ""
+  "en": "Choose a dungeon to go to."
  },
  {
   "id": "boot.42cca4",
   "box": "menu2",
   "jp": "バンエルティア号へ戻りますか？",
-  "en": ""
+  "en": "Return to the Van Eltia?"
  },
  {
   "id": "boot.42ccc4",
   "box": "menu2",
   "jp": "%s\nに入りますか？",
-  "en": ""
+  "en": "Enter\n%s?"
  },
  {
   "id": "boot.42ccd8",
   "box": "menu2",
   "jp": "入る",
-  "en": ""
+  "en": "Enter"
  },
  {
   "id": "boot.42dce0",

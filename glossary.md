@@ -114,7 +114,8 @@ Status: style and names approved with the pilot (D11). Rows marked ? are our own
 | アラニス | Alanis |  |  |  |
 | パイパー | Piper |  |  |  |
 | ペール | Pere |  |  |  |
-| マオ/ガイ | Mao/Guy |  |  |  |
+| マオ | Mao |  |  |  |
+| ガイ | Guy |  |  |  |
 | ジャニス・カーン | Janis Kahn |  |  |  |
 | アイフリード | Aifread |  | Chat's pirate ancestor |  |
 

@@ -133,7 +133,7 @@ def with_twins(new):
     for k, e in entries.items():
         if k not in out and same_line(e) in by:
             en, old = by[same_line(e)]
-            if not e.get("en") or e["en"] == old:
+            if (not e.get("en") or e["en"] == old) and not boxfit.problems(e, box_of(e), en):  # the box may be narrower
                 out[k] = en
     out.update({r: out[name] for r, name in boxfit.readings().items() if name in out})
     return out

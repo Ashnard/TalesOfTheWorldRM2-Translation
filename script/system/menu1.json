@@ -178,19 +178,19 @@
   "id": "boot.41f784",
   "box": "menu1",
   "jp": "なし",
-  "en": ""
+  "en": "Nil"
  },
  {
   "id": "boot.41f78c",
   "box": "menu1",
   "jp": "退治",
-  "en": ""
+  "en": "Slay"
  },
  {
   "id": "boot.41f794",
   "box": "menu1",
   "jp": "複数退治",
-  "en": ""
+  "en": "Multi-Slay"
  },
  {
   "id": "boot.41f7a0",
@@ -202,55 +202,55 @@
   "id": "boot.41f7b0",
   "box": "menu1",
   "jp": "ボス退治",
-  "en": ""
+  "en": "Slay Boss"
  },
  {
   "id": "boot.41f7bc",
   "box": "menu1",
   "jp": "採取",
-  "en": ""
+  "en": "Gather"
  },
  {
   "id": "boot.41f7c4",
   "box": "menu1",
   "jp": "採掘",
-  "en": ""
+  "en": "Mine"
  },
  {
   "id": "boot.41f7cc",
   "box": "menu1",
   "jp": "調査",
-  "en": ""
+  "en": "Survey"
  },
  {
   "id": "boot.41f7d4",
   "box": "menu1",
   "jp": "対決",
-  "en": ""
+  "en": "Duel"
  },
  {
   "id": "boot.41f7dc",
   "box": "menu1",
   "jp": "修行",
-  "en": ""
+  "en": "Train"
  },
  {
   "id": "boot.41f7e4",
   "box": "menu1",
   "jp": "狩り",
-  "en": ""
+  "en": "Hunt"
  },
  {
   "id": "boot.41f7ec",
   "box": "menu1",
   "jp": "生産",
-  "en": ""
+  "en": "Craft"
  },
  {
   "id": "boot.41f7f4",
   "box": "menu1",
   "jp": "配達",
-  "en": ""
+  "en": "Deliver"
  },
  {
   "id": "boot.41f7fc",
@@ -262,25 +262,25 @@
   "id": "boot.41f820",
   "box": "menu1",
   "jp": "救出",
-  "en": ""
+  "en": "Rescue"
  },
  {
   "id": "boot.41f828",
   "box": "menu1",
   "jp": "調査・場所",
-  "en": ""
+  "en": "Survey Site"
  },
  {
   "id": "boot.41f834",
   "box": "menu1",
   "jp": "護衛",
-  "en": ""
+  "en": "Escort"
  },
  {
   "id": "boot.41f83c",
   "box": "menu1",
   "jp": "捜索",
-  "en": ""
+  "en": "Search"
  },
  {
   "id": "boot.41f844",
@@ -292,31 +292,31 @@
   "id": "boot.41f84c",
   "box": "menu1",
   "jp": "同行",
-  "en": ""
+  "en": "Join"
  },
  {
   "id": "boot.41f854",
   "box": "menu1",
   "jp": "探索",
-  "en": ""
+  "en": "Explore"
  },
  {
   "id": "boot.41f85c",
   "box": "menu1",
   "jp": "設置",
-  "en": ""
+  "en": "Set Up"
  },
  {
   "id": "boot.41f864",
   "box": "menu1",
   "jp": "要請",
-  "en": ""
+  "en": "Request"
  },
  {
   "id": "boot.41f86c",
   "box": "menu1",
   "jp": "退治",
-  "en": ""
+  "en": "Slay"
  },
  {
   "id": "boot.41fbd0",
@@ -460,86 +460,86 @@
   "id": "boot.420820",
   "box": "menu1",
   "jp": "武器：斧",
-  "en": ""
+  "en": "Weapon: Axe"
  },
  {
   "id": "boot.42082c",
   "box": "menu1",
   "jp": "武器：杖",
-  "en": ""
+  "en": "Weapon: Staff"
  },
  {
   "id": "boot.420838",
   "box": "menu1",
   "jp": "武器：拳",
-  "en": ""
+  "en": "Weapon: Fists"
  },
  {
   "id": "boot.420844",
   "box": "menu1",
   "jp": "武器：弓",
-  "en": ""
+  "en": "Weapon: Bow"
  },
  {
   "id": "boot.420850",
   "box": "menu1",
   "jp": "武器：槍",
-  "en": ""
+  "en": "Weapon: Spear"
  },
  {
   "id": "boot.42085c",
   "box": "menu1",
   "jp": "武器：バッグ",
-  "en": ""
+  "en": "Weapon: Bag"
  },
  {
   "id": "boot.42086c",
   "box": "menu1",
   "jp": "武器：剣玉",
-  "en": ""
+  "en": "Kendama"
  },
  {
   "id": "boot.420878",
   "box": "menu1",
   "jp": "武器：トンファ",
-  "en": ""
+  "en": "Tonfa"
  },
  {
   "id": "boot.420888",
   "box": "menu1",
   "jp": "武器：戦輪",
-  "en": ""
+  "en": "Chakram"
  },
  {
   "id": "boot.420894",
   "box": "menu1",
   "jp": "武器：清掃具",
-  "en": ""
+  "en": "Cleaner"
  },
  {
   "id": "boot.4208a4",
   "box": "menu1",
   "jp": "武器：拳銃",
-  "en": ""
+  "en": "Handgun"
  },
  {
   "id": "boot.4208b0",
   "box": "menu1",
   "jp": "武器：おたま",
-  "en": ""
+  "en": "Ladle"
  },
  {
   "id": "boot.421158",
   "box": "menu1",
   "bytes": 22,
   "jp": "よろしくお願いします。",
-  "en": ""
+  "en": "A pleasure."
  },
  {
   "id": "boot.4212d8",
   "box": "menu1",
   "jp": "名も無きアイテム",
-  "en": ""
+  "en": "Unnamed Item"
  },
  {
   "id": "boot.4212ec",
@@ -551,367 +551,367 @@
   "id": "boot.421300",
   "box": "menu1",
   "jp": "道具",
-  "en": ""
+  "en": "Tools"
  },
  {
   "id": "boot.421308",
   "box": "menu1",
   "jp": "料理",
-  "en": ""
+  "en": "Dishes"
  },
  {
   "id": "boot.421310",
   "box": "menu1",
   "jp": "食材",
-  "en": ""
+  "en": "Ingredients"
  },
  {
   "id": "boot.421318",
   "box": "menu1",
   "jp": "資材",
-  "en": ""
+  "en": "Materials"
  },
  {
   "id": "boot.421320",
   "box": "menu1",
   "jp": "防具：体",
-  "en": ""
+  "en": "Body"
  },
  {
   "id": "boot.42132c",
   "box": "menu1",
   "jp": "防具：頭",
-  "en": ""
+  "en": "Head"
  },
  {
   "id": "boot.421338",
   "box": "menu1",
   "jp": "防具：顔",
-  "en": ""
+  "en": "Face"
  },
  {
   "id": "boot.421344",
   "box": "menu1",
   "jp": "防具：手",
-  "en": ""
+  "en": "Hands"
  },
  {
   "id": "boot.421350",
   "box": "menu1",
   "jp": "防具：足",
-  "en": ""
+  "en": "Feet"
  },
  {
   "id": "boot.42135c",
   "box": "menu1",
   "jp": "防具：盾",
-  "en": ""
+  "en": "Shield"
  },
  {
   "id": "boot.421368",
   "box": "menu1",
   "jp": "装飾品",
-  "en": ""
+  "en": "Accessories"
  },
  {
   "id": "boot.421370",
   "box": "menu1",
   "jp": "地図",
-  "en": ""
+  "en": "Map"
  },
  {
   "id": "boot.421378",
   "box": "menu1",
   "jp": "貴重品",
-  "en": ""
+  "en": "Key Items"
  },
  {
   "id": "boot.421394",
   "box": "menu1",
   "jp": "当たり判定表示",
-  "en": ""
+  "en": "Show Hits"
  },
  {
   "id": "boot.4213a4",
   "box": "menu1",
   "jp": "操作キャラ設定",
-  "en": ""
+  "en": "Set Control"
  },
  {
   "id": "boot.4213b4",
   "box": "menu1",
   "jp": "思考",
-  "en": ""
+  "en": "AI"
  },
  {
   "id": "boot.4213bc",
   "box": "menu1",
   "jp": "技割り当て",
-  "en": ""
+  "en": "Arte Set"
  },
  {
   "id": "boot.4213c8",
   "box": "menu1",
   "jp": "無敵モード",
-  "en": ""
+  "en": "God"
  },
  {
   "id": "boot.4213d4",
   "box": "menu1",
   "jp": "全回復",
-  "en": ""
+  "en": "Heal"
  },
  {
   "id": "boot.4213dc",
   "box": "menu1",
   "jp": "全瀕死",
-  "en": ""
+  "en": "Dying"
  },
  {
   "id": "boot.4213e4",
   "box": "menu1",
   "jp": "思考設定",
-  "en": ""
+  "en": "Set AI"
  },
  {
   "id": "boot.4213f0",
   "box": "menu1",
   "jp": "味ＰＴ組み直し",
-  "en": ""
+  "en": "Redo Allies"
  },
  {
   "id": "boot.421400",
   "box": "menu1",
   "jp": "敵ＰＴ組み直し",
-  "en": ""
+  "en": "Redo Foes"
  },
  {
   "id": "boot.421410",
   "box": "menu1",
   "jp": "マップ切り替え",
-  "en": ""
+  "en": "Swap Map"
  },
  {
   "id": "boot.421420",
   "box": "menu1",
   "jp": "敵フォーメーション",
-  "en": ""
+  "en": "Foe Formation"
  },
  {
   "id": "boot.421434",
   "box": "menu1",
   "jp": "状態異常追加",
-  "en": ""
+  "en": "Add Status"
  },
  {
   "id": "boot.421444",
   "box": "menu1",
   "jp": "技つながる",
-  "en": ""
+  "en": "Combo"
  },
  {
   "id": "boot.421450",
   "box": "menu1",
   "jp": "威力表示",
-  "en": ""
+  "en": "Power"
  },
  {
   "id": "boot.42145c",
   "box": "menu1",
   "jp": "メッシュ表示",
-  "en": ""
+  "en": "See Mesh"
  },
  {
   "id": "boot.42146c",
   "box": "menu1",
   "jp": "BGMセレクト",
-  "en": ""
+  "en": "BGM Pick"
  },
  {
   "id": "boot.421478",
   "box": "menu1",
   "jp": "オート振り向き",
-  "en": ""
+  "en": "Auto Turn"
  },
  {
   "id": "boot.421488",
   "box": "menu1",
   "jp": "メモリ破棄",
-  "en": ""
+  "en": "Purge"
  },
  {
   "id": "boot.421494",
   "box": "menu1",
   "jp": "秘奥義許可",
-  "en": ""
+  "en": "Mystic OK"
  },
  {
   "id": "boot.4214a0",
   "box": "menu1",
   "jp": "秘奥義顔待間変更",
-  "en": ""
+  "en": "Cut-In Delay"
  },
  {
   "id": "boot.4214b4",
   "box": "menu1",
   "jp": "秘奥義構築部屋",
-  "en": ""
+  "en": "Mystic Room"
  },
  {
   "id": "boot.4214c4",
   "box": "menu1",
   "jp": "戦闘終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "boot.4214d0",
   "box": "menu1",
   "jp": "オン",
-  "en": ""
+  "en": "On"
  },
  {
   "id": "boot.4214d8",
   "box": "menu1",
   "jp": "オフ",
-  "en": ""
+  "en": "Off"
  },
  {
   "id": "boot.4214e0",
   "box": "menu1",
   "jp": "無",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "boot.4214e4",
   "box": "menu1",
   "jp": "特技",
-  "en": ""
+  "en": "Base Arte"
  },
  {
   "id": "boot.4214ec",
   "box": "menu1",
   "jp": "秘技",
-  "en": ""
+  "en": "Secret Arte"
  },
  {
   "id": "boot.4214f4",
   "box": "menu1",
   "jp": "奥義",
-  "en": ""
+  "en": "Arcane Arte"
  },
  {
   "id": "boot.4214fc",
   "box": "menu1",
   "jp": "秘奥義",
-  "en": ""
+  "en": "Mystic Arte"
  },
  {
   "id": "boot.421504",
   "box": "menu1",
   "jp": "術",
-  "en": ""
+  "en": "Spell"
  },
  {
   "id": "boot.421508",
   "box": "menu1",
   "jp": "術（秘奥義）",
-  "en": ""
+  "en": "Spell (Mystic)"
  },
  {
   "id": "boot.421518",
   "box": "menu1",
   "jp": "%s：%s",
-  "en": ""
+  "en": "%s:%s"
  },
  {
   "id": "boot.421520",
   "box": "menu1",
   "jp": "＿＿＿",
-  "en": ""
+  "en": "___"
  },
  {
   "id": "boot.421528",
   "box": "menu1",
   "jp": "＿上＿",
-  "en": ""
+  "en": "_Up_"
  },
  {
   "id": "boot.421530",
   "box": "menu1",
   "jp": "左＿右",
-  "en": ""
+  "en": "L_R"
  },
  {
   "id": "boot.421538",
   "box": "menu1",
   "jp": "＿下＿",
-  "en": ""
+  "en": "_Dn_"
  },
  {
   "id": "boot.421540",
   "box": "menu1",
   "jp": "ストップ",
-  "en": ""
+  "en": "Stop"
  },
  {
   "id": "boot.42154c",
   "box": "menu1",
   "jp": "マニュアル ",
-  "en": ""
+  "en": "Manual "
  },
  {
   "id": "boot.421558",
   "box": "menu1",
   "jp": "セミオート",
-  "en": ""
+  "en": "Semi-Auto"
  },
  {
   "id": "boot.421564",
   "box": "menu1",
   "jp": "オート",
-  "en": ""
+  "en": "Auto"
  },
  {
   "id": "boot.42156c",
   "box": "menu1",
   "jp": "スタート",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "boot.421578",
   "box": "menu1",
   "jp": "無敵（HP・TP減らない）",
-  "en": ""
+  "en": "God (HP/TP Kept)"
  },
  {
   "id": "boot.421590",
   "box": "menu1",
   "jp": "無敵（HP・TP減る）",
-  "en": ""
+  "en": "God, HP Drops"
  },
  {
   "id": "boot.4215a4",
   "box": "menu1",
   "jp": "無敵ＯＦＦ",
-  "en": ""
+  "en": "No God"
  },
  {
   "id": "boot.4215b0",
   "box": "menu1",
   "jp": "全回復をしない",
-  "en": ""
+  "en": "No Full Heal"
  },
  {
   "id": "boot.4215c0",
   "box": "menu1",
   "jp": "全味方瀕死 ",
-  "en": ""
+  "en": "Ally Low "
  },
  {
   "id": "boot.4215cc",
   "box": "menu1",
   "jp": "全敵瀕死",
-  "en": ""
+  "en": "Foes Low"
  },
  {
   "id": "boot.4215d8",
@@ -929,19 +929,19 @@
   "id": "boot.4215e8",
   "box": "menu1",
   "jp": "逃避",
-  "en": ""
+  "en": "Run"
  },
  {
   "id": "boot.4215f0",
   "box": "menu1",
   "jp": "戦闘から抜ける",
-  "en": ""
+  "en": "Exit Battle"
  },
  {
   "id": "boot.421600",
   "box": "menu1",
   "jp": "テイルズ",
-  "en": ""
+  "en": "Tales"
  },
  {
   "id": "boot.42160c",
@@ -953,13 +953,13 @@
   "id": "boot.421614",
   "box": "menu1",
   "jp": "敵",
-  "en": ""
+  "en": "Foe"
  },
  {
   "id": "boot.421618",
   "box": "menu1",
   "jp": "テイルズ闘技場",
-  "en": ""
+  "en": "Tales Arena"
  },
  {
   "id": "boot.421628",
@@ -971,61 +971,61 @@
   "id": "boot.421630",
   "box": "menu1",
   "jp": "敵１",
-  "en": ""
+  "en": "Foe 1"
  },
  {
   "id": "boot.421638",
   "box": "menu1",
   "jp": "敵２",
-  "en": ""
+  "en": "Foe 2"
  },
  {
   "id": "boot.421640",
   "box": "menu1",
   "jp": "敵３",
-  "en": ""
+  "en": "Foe 3"
  },
  {
   "id": "boot.421648",
   "box": "menu1",
   "jp": "敵４",
-  "en": ""
+  "en": "Foe 4"
  },
  {
   "id": "boot.421650",
   "box": "menu1",
   "jp": "味方１",
-  "en": ""
+  "en": "Ally 1"
  },
  {
   "id": "boot.421658",
   "box": "menu1",
   "jp": "味方２",
-  "en": ""
+  "en": "Ally 2"
  },
  {
   "id": "boot.421660",
   "box": "menu1",
   "jp": "味方３",
-  "en": ""
+  "en": "Ally 3"
  },
  {
   "id": "boot.421668",
   "box": "menu1",
   "jp": "味方４",
-  "en": ""
+  "en": "Ally 4"
  },
  {
   "id": "boot.421670",
   "box": "menu1",
   "jp": "テスト",
-  "en": ""
+  "en": "Test"
  },
  {
   "id": "boot.421678",
   "box": "menu1",
   "jp": "サンゴの森・前半",
-  "en": ""
+  "en": "Coral Woods"
  },
  {
   "id": "boot.42168c",
@@ -1073,7 +1073,7 @@
   "id": "boot.4216ec",
   "box": "menu1",
   "jp": "チュロス海底通路",
-  "en": ""
+  "en": "Churros Path"
  },
  {
   "id": "boot.421700",
@@ -1085,7 +1085,7 @@
   "id": "boot.421710",
   "box": "menu1",
   "jp": "マンダージ巨大都市跡",
-  "en": ""
+  "en": "Maandazi Ruins"
  },
  {
   "id": "boot.421728",
@@ -1097,877 +1097,877 @@
   "id": "boot.421738",
   "box": "menu1",
   "jp": "ネガティブネスト",
-  "en": ""
+  "en": "Negative Nest"
  },
  {
   "id": "boot.42174c",
   "box": "menu1",
   "jp": "隠しダンジョン",
-  "en": ""
+  "en": "Secret Lair"
  },
  {
   "id": "boot.42175c",
   "box": "menu1",
   "jp": "サンゴの森・後半",
-  "en": ""
+  "en": "Coral Woods"
  },
  {
   "id": "boot.421770",
   "box": "menu1",
   "jp": "ボス部屋：サンゴの森・前半",
-  "en": ""
+  "en": "Boss: Coral Woods 1"
  },
  {
   "id": "boot.42178c",
   "box": "menu1",
   "jp": "ボス部屋：アメール洞窟",
-  "en": ""
+  "en": "Boss: Amer Cave"
  },
  {
   "id": "boot.4217a4",
   "box": "menu1",
   "jp": "ボス部屋：粘菌の巣",
-  "en": ""
+  "en": "Den of Mycetozoan"
  },
  {
   "id": "boot.4217b8",
   "box": "menu1",
   "jp": "ボス部屋：ペリー鉱山",
-  "en": ""
+  "en": "Boss: Perry Mine"
  },
  {
   "id": "boot.4217d0",
   "box": "menu1",
   "jp": "ボス部屋：レーズン火山",
-  "en": ""
+  "en": "B: Raisin Volcano"
  },
  {
   "id": "boot.4217e8",
   "box": "menu1",
   "jp": "ボス部屋：ガレット森林区",
-  "en": ""
+  "en": "B: Galette Forest"
  },
  {
   "id": "boot.421804",
   "box": "menu1",
   "jp": "ボス部屋：獄門洞",
-  "en": ""
+  "en": "Gokumondou"
  },
  {
   "id": "boot.421818",
   "box": "menu1",
   "jp": "ボス部屋：ニアタモナド",
-  "en": ""
+  "en": "B: Niata Monad"
  },
  {
   "id": "boot.421830",
   "box": "menu1",
   "jp": "ボス部屋：チュロス海底通路",
-  "en": ""
+  "en": "Boss: Churros Path"
  },
  {
   "id": "boot.42184c",
   "box": "menu1",
   "jp": "ボス部屋：モスコビー砂漠",
-  "en": ""
+  "en": "B: Moscobe Desert"
  },
  {
   "id": "boot.421868",
   "box": "menu1",
   "jp": "ボス部屋：マンダージ巨大都市跡",
-  "en": ""
+  "en": "Boss: Maandazi City Ruins"
  },
  {
   "id": "boot.421888",
   "box": "menu1",
   "jp": "ボス部屋：メスカル山脈",
-  "en": ""
+  "en": "Mezcal Mountains"
  },
  {
   "id": "boot.4218a0",
   "box": "menu1",
   "jp": "ボス部屋：ネガティブネスト１",
-  "en": ""
+  "en": "B: Negative Nest 1"
  },
  {
   "id": "boot.4218c0",
   "box": "menu1",
   "jp": "ボス部屋：ネガティブネスト２",
-  "en": ""
+  "en": "B: Negative Nest 2"
  },
  {
   "id": "boot.4218e0",
   "box": "menu1",
   "jp": "ボス部屋：隠しダンジョン",
-  "en": ""
+  "en": "B: Hidden Dungeon"
  },
  {
   "id": "boot.4218fc",
   "box": "menu1",
   "jp": "ボス部屋：サンゴの森・後半",
-  "en": ""
+  "en": "Boss: Coral Woods 2"
  },
  {
   "id": "boot.421918",
   "box": "menu1",
   "jp": "闘技場",
-  "en": ""
+  "en": "Arena"
  },
  {
   "id": "boot.421920",
   "box": "menu1",
   "jp": "通常",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.421928",
   "box": "menu1",
   "jp": "バックアタック",
-  "en": ""
+  "en": "Back Attack"
  },
  {
   "id": "boot.421938",
   "box": "menu1",
   "jp": "状態異常全部",
-  "en": ""
+  "en": "All Status"
  },
  {
   "id": "boot.421948",
   "box": "menu1",
   "jp": "毒",
-  "en": ""
+  "en": "Poison"
  },
  {
   "id": "boot.42194c",
   "box": "menu1",
   "jp": "衰弱",
-  "en": ""
+  "en": "Weak"
  },
  {
   "id": "boot.421954",
   "box": "menu1",
   "jp": "封印",
-  "en": ""
+  "en": "Sealed"
  },
  {
   "id": "boot.42195c",
   "box": "menu1",
   "jp": "麻痺",
-  "en": ""
+  "en": "Paralysis"
  },
  {
   "id": "boot.421964",
   "box": "menu1",
   "jp": "石化",
-  "en": ""
+  "en": "Stone"
  },
  {
   "id": "boot.42196c",
   "box": "menu1",
   "jp": "気絶",
-  "en": ""
+  "en": "Stun"
  },
  {
   "id": "boot.421974",
   "box": "menu1",
   "jp": "体力５０％",
-  "en": ""
+  "en": "HP 50％"
  },
  {
   "id": "boot.421980",
   "box": "menu1",
   "jp": "体力２５％",
-  "en": ""
+  "en": "HP 25％"
  },
  {
   "id": "boot.42198c",
   "box": "menu1",
   "jp": "死亡",
-  "en": ""
+  "en": "Dead"
  },
  {
   "id": "boot.421994",
   "box": "menu1",
   "jp": "物理攻撃１０％減",
-  "en": ""
+  "en": "P.Atk -10％"
  },
  {
   "id": "boot.4219a8",
   "box": "menu1",
   "jp": "物理防御１０％減",
-  "en": ""
+  "en": "P.Def -10％"
  },
  {
   "id": "boot.4219bc",
   "box": "menu1",
   "jp": "魔法攻撃１０％減",
-  "en": ""
+  "en": "M.Atk -10％"
  },
  {
   "id": "boot.4219d0",
   "box": "menu1",
   "jp": "魔法防御１０％減",
-  "en": ""
+  "en": "M.Def -10％"
  },
  {
   "id": "boot.4219e4",
   "box": "menu1",
   "jp": "クリティカル禁止",
-  "en": ""
+  "en": "No Criticals"
  },
  {
   "id": "boot.4219f8",
   "box": "menu1",
   "jp": "味方",
-  "en": ""
+  "en": "Ally"
  },
  {
   "id": "boot.421a00",
   "box": "menu1",
   "jp": "威力を表示",
-  "en": ""
+  "en": "Power"
  },
  {
   "id": "boot.421a0c",
   "box": "menu1",
   "jp": "ダメージを表示",
-  "en": ""
+  "en": "Damage"
  },
  {
   "id": "boot.421a1c",
   "box": "menu1",
   "jp": "全ての技がつながる",
-  "en": ""
+  "en": "All Artes Link"
  },
  {
   "id": "boot.421a30",
   "box": "menu1",
   "jp": "通常モード",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "boot.421a3c",
   "box": "menu1",
   "jp": "ルームを探して入る",
-  "en": ""
+  "en": "Find a Room"
  },
  {
   "id": "boot.421a50",
   "box": "menu1",
   "jp": "２人用のルーム作成",
-  "en": ""
+  "en": "Host for 2"
  },
  {
   "id": "boot.421a64",
   "box": "menu1",
   "jp": "３人用のルーム作成",
-  "en": ""
+  "en": "Host for 3"
  },
  {
   "id": "boot.421a78",
   "box": "menu1",
   "jp": "４人用のルーム作成",
-  "en": ""
+  "en": "Host for 4"
  },
  {
   "id": "boot.421ab8",
   "box": "menu1",
   "jp": "ロードリクエスト時に待つ",
-  "en": ""
+  "en": "Wait on Loading"
  },
  {
   "id": "boot.421ad4",
   "box": "menu1",
   "jp": "顔グラを出す時に待つ",
-  "en": ""
+  "en": "Wait on Faces"
  },
  {
   "id": "boot.421af8",
   "box": "menu1",
   "jp": "攻撃に専念しろ",
-  "en": ""
+  "en": "Just Attack"
  },
  {
   "id": "boot.421b08",
   "box": "menu1",
   "jp": "術を盛大に使え",
-  "en": ""
+  "en": "Cast Freely"
  },
  {
   "id": "boot.421b18",
   "box": "menu1",
   "jp": "術を使って戦え",
-  "en": ""
+  "en": "Use Spells"
  },
  {
   "id": "boot.421b28",
   "box": "menu1",
   "jp": "弱い術を使え",
-  "en": ""
+  "en": "Low Spells"
  },
  {
   "id": "boot.421b38",
   "box": "menu1",
   "jp": "後衛を攻撃しろ",
-  "en": ""
+  "en": "Hit the Rear"
  },
  {
   "id": "boot.421b48",
   "box": "menu1",
   "jp": "秘奥義は積極的に",
-  "en": ""
+  "en": "Mystics Often"
  },
  {
   "id": "boot.421b5c",
   "box": "menu1",
   "jp": "秘奥義は消極的に",
-  "en": ""
+  "en": "Mystics Rarely"
  },
  {
   "id": "boot.421b70",
   "box": "menu1",
   "jp": "詠唱を阻止しろ",
-  "en": ""
+  "en": "Stop Spells"
  },
  {
   "id": "boot.421b80",
   "box": "menu1",
   "jp": "同じ敵を狙え",
-  "en": ""
+  "en": "Same Foe"
  },
  {
   "id": "boot.421b90",
   "box": "menu1",
   "jp": "違う敵を狙え",
-  "en": ""
+  "en": "Other Foe"
  },
  {
   "id": "boot.421ba0",
   "box": "menu1",
   "jp": "守りを固めろ",
-  "en": ""
+  "en": "Guard Up"
  },
  {
   "id": "boot.421bb0",
   "box": "menu1",
   "jp": "回避行動を優先",
-  "en": ""
+  "en": "Evade First"
  },
  {
   "id": "boot.421bc0",
   "box": "menu1",
   "jp": "消極的な行動で",
-  "en": ""
+  "en": "Be Passive"
  },
  {
   "id": "boot.421bd0",
   "box": "menu1",
   "jp": "弱ったときは待機",
-  "en": ""
+  "en": "Wait if Weak"
  },
  {
   "id": "boot.421be4",
   "box": "menu1",
   "jp": "敵から離れろ",
-  "en": ""
+  "en": "Back Off"
  },
  {
   "id": "boot.421bf4",
   "box": "menu1",
   "jp": "HPを小回復しろ",
-  "en": ""
+  "en": "Small Heal"
  },
  {
   "id": "boot.421c04",
   "box": "menu1",
   "jp": "味方を蘇生しろ",
-  "en": ""
+  "en": "Revive Ally"
  },
  {
   "id": "boot.421c14",
   "box": "menu1",
   "jp": "HPを中回復しろ",
-  "en": ""
+  "en": "Medium Heal"
  },
  {
   "id": "boot.421c24",
   "box": "menu1",
   "jp": "HPを大回復しろ",
-  "en": ""
+  "en": "Large Heal"
  },
  {
   "id": "boot.421c34",
   "box": "menu1",
   "jp": "状態異常回復優先",
-  "en": ""
+  "en": "Ailments First"
  },
  {
   "id": "boot.421c48",
   "box": "menu1",
   "jp": "HP回復は自力で",
-  "en": ""
+  "en": "Heal Yourself"
  },
  {
   "id": "boot.421c58",
   "box": "menu1",
   "jp": "アップルグミ使え",
-  "en": ""
+  "en": "Apple Gel"
  },
  {
   "id": "boot.421c6c",
   "box": "menu1",
   "jp": "オレンジグミ使え",
-  "en": ""
+  "en": "Orange Gel"
  },
  {
   "id": "boot.421c80",
   "box": "menu1",
   "jp": "レモングミ使え",
-  "en": ""
+  "en": "Lemon Gel"
  },
  {
   "id": "boot.421c90",
   "box": "menu1",
   "jp": "ライフボトル使え",
-  "en": ""
+  "en": "Life Bottle"
  },
  {
   "id": "boot.421ca4",
   "box": "menu1",
   "jp": "敵を分析しろ",
-  "en": ""
+  "en": "Scan Foes"
  },
  {
   "id": "boot.421cb4",
   "box": "menu1",
   "jp": "回復アイテム使え",
-  "en": ""
+  "en": "Healing Items"
  },
  {
   "id": "boot.421cc8",
   "box": "menu1",
   "jp": "パイングミ使え",
-  "en": ""
+  "en": "Pine Gel"
  },
  {
   "id": "boot.421cd8",
   "box": "menu1",
   "jp": "ミックスグミ使え",
-  "en": ""
+  "en": "Mix Gel"
  },
  {
   "id": "boot.421cec",
   "box": "menu1",
   "jp": "ミラクルグミ使え",
-  "en": ""
+  "en": "Miracle Gel"
  },
  {
   "id": "boot.421d00",
   "box": "menu1",
   "jp": "ボトルで石化治療",
-  "en": ""
+  "en": "Cure Stone"
  },
  {
   "id": "boot.421d14",
   "box": "menu1",
   "jp": "ボトルで毒治療",
-  "en": ""
+  "en": "Cure Poison"
  },
  {
   "id": "boot.421d24",
   "box": "menu1",
   "jp": "ボトルでマヒ治療",
-  "en": ""
+  "en": "Cure Paralysis"
  },
  {
   "id": "boot.421d38",
   "box": "menu1",
   "jp": "ボトルで封印治療",
-  "en": ""
+  "en": "Cure Seal"
  },
  {
   "id": "boot.421d4c",
   "box": "menu1",
   "jp": "ボトルで衰弱治療",
-  "en": ""
+  "en": "Cure Weak"
  },
  {
   "id": "boot.421d60",
   "box": "menu1",
   "jp": "ボトルで防御ダウン治療",
-  "en": ""
+  "en": "Cure Defense Down"
  },
  {
   "id": "boot.421d78",
   "box": "menu1",
   "jp": "ボトルで術防御ダウン治療",
-  "en": ""
+  "en": "Cure Magic Def Down"
  },
  {
   "id": "boot.421d94",
   "box": "menu1",
   "jp": "ボトルで攻撃ダウン治療",
-  "en": ""
+  "en": "Cure Attack Down"
  },
  {
   "id": "boot.421dac",
   "box": "menu1",
   "jp": "ボトルで術攻撃ダウン治療",
-  "en": ""
+  "en": "Cure Magic Atk Down"
  },
  {
   "id": "boot.421dc8",
   "box": "menu1",
   "jp": "ボトルで状態回復",
-  "en": ""
+  "en": "Cure Ailments"
  },
  {
   "id": "boot.421ddc",
   "box": "menu1",
   "jp": "薬で全員HP回復",
-  "en": ""
+  "en": "Heal All HP"
  },
  {
   "id": "boot.421dec",
   "box": "menu1",
   "jp": "薬で全員TP回復",
-  "en": ""
+  "en": "Heal All TP"
  },
  {
   "id": "boot.421dfc",
   "box": "menu1",
   "jp": "アイテムを奪え",
-  "en": ""
+  "en": "Steal Items"
  },
  {
   "id": "boot.421e0c",
   "box": "menu1",
   "jp": "待機しろ",
-  "en": ""
+  "en": "Wait"
  },
  {
   "id": "boot.421e18",
   "box": "menu1",
   "jp": "お金を奪え",
-  "en": ""
+  "en": "Rob Gald"
  },
  {
   "id": "boot.421e24",
   "box": "menu1",
   "jp": "試し",
-  "en": ""
+  "en": "Test"
  },
  {
   "id": "boot.421e2c",
   "box": "menu1",
   "jp": "自由",
-  "en": ""
+  "en": "Free"
  },
  {
   "id": "boot.421e34",
   "box": "menu1",
   "jp": "全力",
-  "en": ""
+  "en": "All Out"
  },
  {
   "id": "boot.421e3c",
   "box": "menu1",
   "jp": "近接",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "boot.421e44",
   "box": "menu1",
   "jp": "後方",
-  "en": ""
+  "en": "Rear"
  },
  {
   "id": "boot.421e4c",
   "box": "menu1",
   "jp": "支援",
-  "en": ""
+  "en": "Support"
  },
  {
   "id": "boot.421e54",
   "box": "menu1",
   "jp": "防御",
-  "en": ""
+  "en": "Defend"
  },
  {
   "id": "boot.421e5c",
   "box": "menu1",
   "jp": "節約",
-  "en": ""
+  "en": "Save TP"
  },
  {
   "id": "boot.421e64",
   "box": "menu1",
   "jp": "スロット１",
-  "en": ""
+  "en": "Slot 1"
  },
  {
   "id": "boot.421e70",
   "box": "menu1",
   "jp": "スロット２",
-  "en": ""
+  "en": "Slot 2"
  },
  {
   "id": "boot.421e7c",
   "box": "menu1",
   "jp": "スロット３",
-  "en": ""
+  "en": "Slot 3"
  },
  {
   "id": "boot.421e88",
   "box": "menu1",
   "jp": "スロット４",
-  "en": ""
+  "en": "Slot 4"
  },
  {
   "id": "boot.421e94",
   "box": "menu1",
   "jp": "スロット５",
-  "en": ""
+  "en": "Slot 5"
  },
  {
   "id": "boot.421ea0",
   "box": "menu1",
   "jp": "基本思考　",
-  "en": ""
+  "en": "Base AI "
  },
  {
   "id": "boot.421eac",
   "box": "menu1",
   "jp": "許可",
-  "en": ""
+  "en": "Allow"
  },
  {
   "id": "boot.421eb4",
   "box": "menu1",
   "jp": "不許可",
-  "en": ""
+  "en": "Deny"
  },
  {
   "id": "boot.421ebc",
   "box": "menu1",
   "jp": "ToA :中盤戦闘",
-  "en": ""
+  "en": "ToA: Mid"
  },
  {
   "id": "boot.421ecc",
   "box": "menu1",
   "jp": "ToA :通常戦闘",
-  "en": ""
+  "en": "ToA: Battle"
  },
  {
   "id": "boot.421edc",
   "box": "menu1",
   "jp": "ToA :終盤戦闘",
-  "en": ""
+  "en": "ToA: Late"
  },
  {
   "id": "boot.421eec",
   "box": "menu1",
   "jp": "ToD :通常戦闘",
-  "en": ""
+  "en": "ToD: Battle"
  },
  {
   "id": "boot.421efc",
   "box": "menu1",
   "jp": "ToD :リオン戦",
-  "en": ""
+  "en": "ToD: Leon"
  },
  {
   "id": "boot.421f0c",
   "box": "menu1",
   "jp": "ToD2:バルバトス戦",
-  "en": ""
+  "en": "ToD2: Barbatos"
  },
  {
   "id": "boot.421f20",
   "box": "menu1",
   "jp": "ToD2:中ボス戦",
-  "en": ""
+  "en": "ToD2: Boss"
  },
  {
   "id": "boot.421f30",
   "box": "menu1",
   "jp": "ToD2:通常戦闘",
-  "en": ""
+  "en": "ToD2: Battle"
  },
  {
   "id": "boot.421f40",
   "box": "menu1",
   "jp": "ToD2:過去戦闘",
-  "en": ""
+  "en": "ToD2: Past"
  },
  {
   "id": "boot.421f50",
   "box": "menu1",
   "jp": "ToD2:フォルトゥナ戦",
-  "en": ""
+  "en": "ToD2: Fortuna"
  },
  {
   "id": "boot.421f64",
   "box": "menu1",
   "jp": "ToE :クレス戦",
-  "en": ""
+  "en": "ToE: Cress"
  },
  {
   "id": "boot.421f74",
   "box": "menu1",
   "jp": "ToE :セレスティア通常戦闘",
-  "en": ""
+  "en": "ToE: Celestia Battle"
  },
  {
   "id": "boot.421f90",
   "box": "menu1",
   "jp": "ToE :ラスボス戦終了時、アビス闘技場",
-  "en": ""
+  "en": "ToE: Boss End, ToA Arena"
  },
  {
   "id": "boot.421fb4",
   "box": "menu1",
   "jp": "ToE :インフェリア通常戦闘",
-  "en": ""
+  "en": "ToE: Inferia Battle"
  },
  {
   "id": "boot.421fd0",
   "box": "menu1",
   "jp": "ToE :ダオス戦",
-  "en": ""
+  "en": "ToE: Dhaos"
  },
  {
   "id": "boot.421fe0",
   "box": "menu1",
   "jp": "ToL :通常戦闘",
-  "en": ""
+  "en": "ToL: Battle"
  },
  {
   "id": "boot.421ff0",
   "box": "menu1",
   "jp": "ToL :中ボス戦",
-  "en": ""
+  "en": "ToL: Boss"
  },
  {
   "id": "boot.422000",
   "box": "menu1",
   "jp": "ToP :精霊戦",
-  "en": ""
+  "en": "ToP:Spirit"
  },
  {
   "id": "boot.42200c",
   "box": "menu1",
   "jp": "ToP :ボス戦",
-  "en": ""
+  "en": "ToP:Boss"
  },
  {
   "id": "boot.422018",
   "box": "menu1",
   "jp": "ToP :通常戦闘",
-  "en": ""
+  "en": "ToP: Battle"
  },
  {
   "id": "boot.422028",
   "box": "menu1",
   "jp": "ToR :通常戦闘",
-  "en": ""
+  "en": "ToR: Battle"
  },
  {
   "id": "boot.422038",
   "box": "menu1",
   "jp": "ToR :通常戦闘２",
-  "en": ""
+  "en": "ToR: Battle 2"
  },
  {
   "id": "boot.422048",
   "box": "menu1",
   "jp": "ToR :通常戦闘３",
-  "en": ""
+  "en": "ToR: Battle 3"
  },
  {
   "id": "boot.422058",
   "box": "menu1",
   "jp": "ToS :ゼロス戦",
-  "en": ""
+  "en": "ToS: Zelos"
  },
  {
   "id": "boot.422068",
   "box": "menu1",
   "jp": "ToS :戦闘",
-  "en": ""
+  "en": "ToS: Fight"
  },
  {
   "id": "boot.422074",
   "box": "menu1",
   "jp": "ToS :通常戦闘",
-  "en": ""
+  "en": "ToS: Battle"
  },
  {
   "id": "boot.422084",
   "box": "menu1",
   "jp": "ToS :テセアラ通常戦闘",
-  "en": ""
+  "en": "ToS: Tethe'alla"
  },
  {
   "id": "boot.42209c",
   "box": "menu1",
   "jp": "ToS :クラトス戦",
-  "en": ""
+  "en": "ToS: Kratos"
  },
  {
   "id": "boot.4220ac",
   "box": "menu1",
   "jp": "ToT :通常戦闘",
-  "en": ""
+  "en": "ToT: Battle"
  },
  {
   "id": "boot.4220bc",
   "box": "menu1",
   "jp": "ToV :通常戦闘",
-  "en": ""
+  "en": "ToV: Battle"
  },
  {
   "id": "boot.4220cc",
   "box": "menu1",
   "jp": "通常戦闘",
-  "en": ""
+  "en": "Battle"
  },
  {
   "id": "boot.4220d8",
   "box": "menu1",
   "jp": "通常曲1",
-  "en": ""
+  "en": "Song 1"
  },
  {
   "id": "boot.4220e0",
   "box": "menu1",
   "jp": "通常曲2",
-  "en": ""
+  "en": "Song 2"
  },
  {
   "id": "boot.4220e8",
   "box": "menu1",
   "jp": "中ボス曲",
-  "en": ""
+  "en": "Boss"
  },
  {
   "id": "boot.4220f4",
   "box": "menu1",
   "jp": "ラスボス曲１",
-  "en": ""
+  "en": "Final 1"
  },
  {
   "id": "boot.422104",
   "box": "menu1",
   "jp": "ラスボス曲２",
-  "en": ""
+  "en": "Final 2"
  },
  {
   "id": "boot.422114",
   "box": "menu1",
   "jp": "レディアントボス",
-  "en": ""
+  "en": "Radiant Foe"
  },
  {
   "id": "boot.42245c",
@@ -1979,7 +1979,7 @@
   "id": "boot.4224c4",
   "box": "menu1",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "boot.42255c",
@@ -2003,180 +2003,180 @@
   "id": "boot.422710",
   "box": "menu1",
   "jp": "アイテムの選択",
-  "en": ""
+  "en": "Pick an Item"
  },
  {
   "id": "boot.422720",
   "box": "menu1",
   "jp": "キャラを選択してください。",
-  "en": ""
+  "en": "Select a character."
  },
  {
   "id": "boot.42273c",
   "box": "menu1",
   "jp": "術技の設定、及び術技の使用を行います。",
-  "en": ""
+  "en": "Set or use artes."
  },
  {
   "id": "boot.422764",
   "box": "menu1",
   "jp": "基本行動、及び優先行動の設定を行います。",
-  "en": ""
+  "en": "Set basic and priority actions."
  },
  {
   "id": "boot.422790",
   "box": "menu1",
   "jp": "アイテムの使用を行います。",
-  "en": ""
+  "en": "Use items."
  },
  {
   "id": "boot.4227ac",
   "box": "menu1",
   "jp": "戦闘からの逃走を解除します。",
-  "en": ""
+  "en": "Stop running away."
  },
  {
   "id": "boot.4227cc",
   "box": "menu1",
   "jp": "戦闘からの逃走を行います。",
-  "en": ""
+  "en": "Run from battle."
  },
  {
   "id": "boot.4227e8",
   "box": "menu1",
   "jp": "術技の設定",
-  "en": ""
+  "en": "Set Artes"
  },
  {
   "id": "boot.4227f4",
   "box": "menu1",
   "jp": "キャラを選択してください。",
-  "en": ""
+  "en": "Select a character."
  },
  {
   "id": "boot.422810",
   "box": "menu1",
   "jp": "キャラを選択してください。",
-  "en": ""
+  "en": "Select a character."
  },
  {
   "id": "boot.42282c",
   "box": "menu1",
   "jp": "作戦の設定",
-  "en": ""
+  "en": "Tactics"
  },
  {
   "id": "boot.422838",
   "box": "menu1",
   "jp": "ターゲット選択",
-  "en": ""
+  "en": "Pick Target"
  },
  {
   "id": "boot.4228fc",
   "box": "menu1",
   "jp": "■戦績",
-  "en": ""
+  "en": "■Results"
  },
  {
   "id": "boot.422910",
   "box": "menu1",
   "jp": "グレード",
-  "en": ""
+  "en": "Grade"
  },
  {
   "id": "boot.42292c",
   "box": "menu1",
   "jp": "戦闘時間",
-  "en": ""
+  "en": "Battle Time"
  },
  {
   "id": "boot.42293c",
   "box": "menu1",
   "jp": "獲得ガルド",
-  "en": ""
+  "en": "Gald Earned"
  },
  {
   "id": "boot.422948",
   "box": "menu1",
   "jp": "最大ヒット数",
-  "en": ""
+  "en": "Max Hits"
  },
  {
   "id": "boot.422958",
   "box": "menu1",
   "jp": "ボーナス経験値",
-  "en": ""
+  "en": "Bonus EXP"
  },
  {
   "id": "boot.422968",
   "box": "menu1",
   "jp": "獲得経験値",
-  "en": ""
+  "en": "EXP Gain"
  },
  {
   "id": "boot.422974",
   "box": "menu1",
   "jp": "ヒットダメージ",
-  "en": ""
+  "en": "Hit Damage"
  },
  {
   "id": "boot.422984",
   "box": "menu1",
   "jp": "を拾った。",
-  "en": ""
+  "en": " found."
  },
  {
   "id": "boot.422990",
   "box": "menu1",
   "jp": "拾ったアイテムは、これ以上持てません。",
-  "en": ""
+  "en": "You can't hold any more of it."
  },
  {
   "id": "boot.4229b8",
   "box": "menu1",
   "jp": "装備品は、これ以上持てません。",
-  "en": ""
+  "en": "Your gear slots are full."
  },
  {
   "id": "boot.4229d8",
   "box": "menu1",
   "jp": "%sはレベルが上がった。",
-  "en": ""
+  "en": "%s leveled up."
  },
  {
   "id": "boot.4229f0",
   "box": "menu1",
   "jp": "秘奥義：%sを習得した。",
-  "en": ""
+  "en": "Mystic: %s gained."
  },
  {
   "id": "boot.422a08",
   "box": "menu1",
   "jp": "%sを習得した。",
-  "en": ""
+  "en": "%s learned."
  },
  {
   "id": "boot.422a18",
   "box": "menu1",
   "jp": "%sに転職できるようになりました。",
-  "en": ""
+  "en": "You can now become: %s"
  },
  {
   "id": "boot.422a3c",
   "box": "menu1",
   "jp": "■Information",
-  "en": ""
+  "en": "■Information"
  },
  {
   "id": "boot.422bd8",
   "box": "menu1",
   "jp": "逃げ切りました。",
-  "en": ""
+  "en": "Got away."
  },
  {
   "id": "boot.422bec",
   "box": "menu1",
   "jp": "%d人の挑戦者があらわれた！",
-  "en": ""
+  "en": "%d challengers appear!"
  }
 ]

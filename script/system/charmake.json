@@ -3,91 +3,91 @@
   "id": "boot.42de34",
   "box": "charmake",
   "jp": "ボイスパターン１",
-  "en": ""
+  "en": "Voice 1"
  },
  {
   "id": "boot.42de48",
   "box": "charmake",
   "jp": "ボイスパターン２",
-  "en": ""
+  "en": "Voice 2"
  },
  {
   "id": "boot.42de5c",
   "box": "charmake",
   "jp": "ボイスパターン３",
-  "en": ""
+  "en": "Voice 3"
  },
  {
   "id": "boot.42de70",
   "box": "charmake",
   "jp": "ボイスパターン４",
-  "en": ""
+  "en": "Voice 4"
  },
  {
   "id": "boot.42de84",
   "box": "charmake",
   "jp": "ボイスパターン５",
-  "en": ""
+  "en": "Voice 5"
  },
  {
   "id": "boot.42de98",
   "box": "charmake",
   "jp": "ボイスパターン６",
-  "en": ""
+  "en": "Voice 6"
  },
  {
   "id": "boot.42deac",
   "box": "charmake",
   "jp": "ボイスパターン７",
-  "en": ""
+  "en": "Voice 7"
  },
  {
   "id": "boot.42dec0",
   "box": "charmake",
   "jp": "ボイスパターン８",
-  "en": ""
+  "en": "Voice 8"
  },
  {
   "id": "boot.42ded4",
   "box": "charmake",
   "jp": "ボイスパターン９",
-  "en": ""
+  "en": "Voice 9"
  },
  {
   "id": "boot.42dee8",
   "box": "charmake",
   "jp": "ボイスパターン１０",
-  "en": ""
+  "en": "Voice 10"
  },
  {
   "id": "boot.42defc",
   "box": "charmake",
   "jp": "ボイスパターン１１",
-  "en": ""
+  "en": "Voice 11"
  },
  {
   "id": "boot.42df10",
   "box": "charmake",
   "jp": "男",
-  "en": ""
+  "en": "Male"
  },
  {
   "id": "boot.42df14",
   "box": "charmake",
   "jp": "女",
-  "en": ""
+  "en": "Female"
  },
  {
   "id": "boot.42df18",
   "box": "charmake",
   "jp": "戦士",
-  "en": ""
+  "en": "Warrior"
  },
  {
   "id": "boot.42df20",
   "box": "charmake",
   "jp": "様々な武器を使いこなすパワークラス。（初心者向け）",
-  "en": ""
+  "en": "Power class, many weapons. (Beginner)"
  },
  {
   "id": "boot.42df54",
@@ -99,7 +99,7 @@
   "id": "boot.42df5c",
   "box": "charmake",
   "jp": "華麗な剣技を使いこなすクラス。（初心者向け）",
-  "en": ""
+  "en": "Splendid sword artes. (Beginner)"
  },
  {
   "id": "boot.42df8c",
@@ -111,91 +111,91 @@
   "id": "boot.42df98",
   "box": "charmake",
   "jp": "剣術と術の両方を使いこなすマルチクラス。",
-  "en": ""
+  "en": "Multi-class: sword and spells."
  },
  {
   "id": "boot.42dfc4",
   "box": "charmake",
   "jp": "格闘家",
-  "en": ""
+  "en": "Fighter"
  },
  {
   "id": "boot.42dfcc",
   "box": "charmake",
   "jp": "己の拳に命をかける素早さと力強さをもったクラス。（中級者向け）",
-  "en": ""
+  "en": "Fast, strong, lives by the fists. (Intermediate)"
  },
  {
   "id": "boot.42e00c",
   "box": "charmake",
   "jp": "狩人",
-  "en": ""
+  "en": "Hunter"
  },
  {
   "id": "boot.42e014",
   "box": "charmake",
   "jp": "遠距離からの攻撃を得意とするテクニカルクラス。（中級者向け）",
-  "en": ""
+  "en": "Technical class, skilled at range. (Intermediate)"
  },
  {
   "id": "boot.42e054",
   "box": "charmake",
   "jp": "盗賊",
-  "en": ""
+  "en": "Thief"
  },
  {
   "id": "boot.42e05c",
   "box": "charmake",
   "jp": "短剣から繰り出される素早い攻撃と盗みが得意なクラス。\n（中級者向け）",
-  "en": ""
+  "en": "Class for quick dagger attacks and stealing.\n(Intermediate)"
  },
  {
   "id": "boot.42e0a0",
   "box": "charmake",
   "jp": "忍者",
-  "en": ""
+  "en": "Ninja"
  },
  {
   "id": "boot.42e0a8",
   "box": "charmake",
   "jp": "忍術と呼ばれる特殊な体術を使いこなすクラス。",
-  "en": ""
+  "en": "Uses special moves called ninjutsu."
  },
  {
   "id": "boot.42e0d8",
   "box": "charmake",
   "jp": "魔術師",
-  "en": ""
+  "en": "Mage"
  },
  {
   "id": "boot.42e0e0",
   "box": "charmake",
   "jp": "攻撃魔法による遠隔攻撃を得意とするクラス。\n（中級〜上級者向け）",
-  "en": ""
+  "en": "Skilled at ranged attack magic.\n(Intermediate/Advanced)"
  },
  {
   "id": "boot.42e120",
   "box": "charmake",
   "jp": "僧侶",
-  "en": ""
+  "en": "Priest"
  },
  {
   "id": "boot.42e128",
   "box": "charmake",
   "jp": "味方の回復と補助を得意とする援護クラス。（中級〜上級者向け）",
-  "en": ""
+  "en": "Heals and aids allies. (Intermediate/Advanced)"
  },
  {
   "id": "boot.42e168",
   "box": "charmake",
   "jp": "ビショップ",
-  "en": ""
+  "en": "Bishop"
  },
  {
   "id": "boot.42e174",
   "box": "charmake",
   "jp": "攻撃と回復の術両方を使いこなすマルチクラス。",
-  "en": ""
+  "en": "Multi-class: attack and healing spells."
  },
  {
   "id": "boot.42e1a4",
@@ -207,7 +207,7 @@
   "id": "boot.42e1ac",
   "box": "charmake",
   "jp": "防御を捨て、各々の手に剣をもった攻撃特化クラス。",
-  "en": ""
+  "en": "All attack, no guard: a sword per hand."
  },
  {
   "id": "boot.42e1e0",
@@ -219,601 +219,601 @@
   "id": "boot.42e1e8",
   "box": "charmake",
   "jp": "両手持ちの大剣による剣技を得意とするクラス。",
-  "en": ""
+  "en": "Class skilled with two-handed swords."
  },
  {
   "id": "boot.42e218",
   "box": "charmake",
   "jp": "モンク",
-  "en": ""
+  "en": "Monk"
  },
  {
   "id": "boot.42e220",
   "box": "charmake",
   "jp": "格闘術と回復系の気功術の両方を使えるマルチクラス。",
-  "en": ""
+  "en": "Multi-class: martial arts and healing chi."
  },
  {
   "id": "boot.42e254",
   "box": "charmake",
   "jp": "海賊",
-  "en": ""
+  "en": "Pirate"
  },
  {
   "id": "boot.42e25c",
   "box": "charmake",
   "jp": "ナイフと銃による中〜近距離での闘いを得意とするクラス。",
-  "en": ""
+  "en": "Fights at mid to close range: knife and gun."
  },
  {
   "id": "boot.42e294",
   "box": "charmake",
   "jp": "聖騎士",
-  "en": ""
+  "en": "Paladin"
  },
  {
   "id": "boot.42e29c",
   "box": "charmake",
   "jp": "大剣による切り込みと補助魔法を得意とするマルチクラス。",
-  "en": ""
+  "en": "Multi: greatsword charges, support magic."
  },
  {
   "id": "boot.42e2d4",
   "box": "charmake",
   "jp": "名前",
-  "en": ""
+  "en": "Name"
  },
  {
   "id": "boot.42e2dc",
   "box": "charmake",
   "jp": "キャラクターの名前を設定します。",
-  "en": ""
+  "en": "Set the character's name."
  },
  {
   "id": "boot.42e300",
   "box": "charmake",
   "jp": "性別",
-  "en": ""
+  "en": "Sex"
  },
  {
   "id": "boot.42e308",
   "box": "charmake",
   "jp": "キャラクターの性別を設定します。",
-  "en": ""
+  "en": "Set the character's sex."
  },
  {
   "id": "boot.42e32c",
   "box": "charmake",
   "jp": "職業",
-  "en": ""
+  "en": "Class"
  },
  {
   "id": "boot.42e334",
   "box": "charmake",
   "jp": "ゲーム開始時の職業を設定します。",
-  "en": ""
+  "en": "Set your starting class."
  },
  {
   "id": "boot.42e358",
   "box": "charmake",
   "jp": "髪",
-  "en": ""
+  "en": "Hair"
  },
  {
   "id": "boot.42e35c",
   "box": "charmake",
   "jp": "キャラクターの髪に関する変更を行います。",
-  "en": ""
+  "en": "Change the character's hair."
  },
  {
   "id": "boot.42e388",
   "box": "charmake",
   "jp": "目",
-  "en": ""
+  "en": "Eyes"
  },
  {
   "id": "boot.42e38c",
   "box": "charmake",
   "jp": "キャラクターの目に関する変更を行います。",
-  "en": ""
+  "en": "Change the character's eyes."
  },
  {
   "id": "boot.42e3b8",
   "box": "charmake",
   "jp": "口",
-  "en": ""
+  "en": "Mouth"
  },
  {
   "id": "boot.42e3bc",
   "box": "charmake",
   "jp": "キャラクターの口のパターンを変更します。",
-  "en": ""
+  "en": "Change the character's mouth."
  },
  {
   "id": "boot.42e3e8",
   "box": "charmake",
   "jp": "肌",
-  "en": ""
+  "en": "Skin"
  },
  {
   "id": "boot.42e3ec",
   "box": "charmake",
   "jp": "キャラクターの肌の色を変更します。",
-  "en": ""
+  "en": "Change the skin color."
  },
  {
   "id": "boot.42e410",
   "box": "charmake",
   "jp": "勝利ポーズ",
-  "en": ""
+  "en": "Win Pose"
  },
  {
   "id": "boot.42e41c",
   "box": "charmake",
   "jp": "戦闘勝利時のポーズを設定します。",
-  "en": ""
+  "en": "Set your battle win pose."
  },
  {
   "id": "boot.42e440",
   "box": "charmake",
   "jp": "ボイスタイプ",
-  "en": ""
+  "en": "Voice"
  },
  {
   "id": "boot.42e450",
   "box": "charmake",
   "jp": "戦闘時のボイスを設定します。",
-  "en": ""
+  "en": "Set your battle voice."
  },
  {
   "id": "boot.42e470",
   "box": "charmake",
   "jp": "ランダムで選ぶ",
-  "en": ""
+  "en": "Randomize"
  },
  {
   "id": "boot.42e480",
   "box": "charmake",
   "jp": "ランダムでキャラクターを作成します。",
-  "en": ""
+  "en": "Create a random character."
  },
  {
   "id": "boot.42e4a8",
   "box": "charmake",
   "jp": "決定",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "boot.42e4b0",
   "box": "charmake",
   "jp": "キャラクターを決定し、ゲームを開始します。",
-  "en": ""
+  "en": "Finish up and start the game."
  },
  {
   "id": "boot.42e4dc",
   "box": "charmake",
   "jp": "パターン１",
-  "en": ""
+  "en": "Type 1"
  },
  {
   "id": "boot.42e4e8",
   "box": "charmake",
   "jp": "パターン２",
-  "en": ""
+  "en": "Type 2"
  },
  {
   "id": "boot.42e4f4",
   "box": "charmake",
   "jp": "パターン３",
-  "en": ""
+  "en": "Type 3"
  },
  {
   "id": "boot.42e500",
   "box": "charmake",
   "jp": "パターン４",
-  "en": ""
+  "en": "Type 4"
  },
  {
   "id": "boot.42e50c",
   "box": "charmake",
   "jp": "パターン５",
-  "en": ""
+  "en": "Type 5"
  },
  {
   "id": "boot.42e518",
   "box": "charmake",
   "jp": "パターン６",
-  "en": ""
+  "en": "Type 6"
  },
  {
   "id": "boot.42e524",
   "box": "charmake",
   "jp": "口パターン１",
-  "en": ""
+  "en": "Mouth 1"
  },
  {
   "id": "boot.42e534",
   "box": "charmake",
   "jp": "口パターン２",
-  "en": ""
+  "en": "Mouth 2"
  },
  {
   "id": "boot.42e544",
   "box": "charmake",
   "jp": "口パターン３",
-  "en": ""
+  "en": "Mouth 3"
  },
  {
   "id": "boot.42e554",
   "box": "charmake",
   "jp": "口パターン４",
-  "en": ""
+  "en": "Mouth 4"
  },
  {
   "id": "boot.42e564",
   "box": "charmake",
   "jp": "口パターン５",
-  "en": ""
+  "en": "Mouth 5"
  },
  {
   "id": "boot.42e574",
   "box": "charmake",
   "jp": "口パターン６",
-  "en": ""
+  "en": "Mouth 6"
  },
  {
   "id": "boot.42e584",
   "box": "charmake",
   "jp": "口パターン７",
-  "en": ""
+  "en": "Mouth 7"
  },
  {
   "id": "boot.42e594",
   "box": "charmake",
   "jp": "口パターン８",
-  "en": ""
+  "en": "Mouth 8"
  },
  {
   "id": "boot.42e5a4",
   "box": "charmake",
   "jp": "口パターン９",
-  "en": ""
+  "en": "Mouth 9"
  },
  {
   "id": "boot.42e5b4",
   "box": "charmake",
   "jp": "口パターン１０",
-  "en": ""
+  "en": "Mouth 10"
  },
  {
   "id": "boot.42e5c4",
   "box": "charmake",
   "jp": "目タイプ",
-  "en": ""
+  "en": "Shape"
  },
  {
   "id": "boot.42e5d0",
   "box": "charmake",
   "jp": "キャラクターの目のパターンを変更します。",
-  "en": ""
+  "en": "Change the eye shape."
  },
  {
   "id": "boot.42e5fc",
   "box": "charmake",
   "jp": "目の色",
-  "en": ""
+  "en": "Color"
  },
  {
   "id": "boot.42e604",
   "box": "charmake",
   "jp": "キャラクターの目の色を変更します。",
-  "en": ""
+  "en": "Change the eye color."
  },
  {
   "id": "boot.42e628",
   "box": "charmake",
   "jp": "両目",
-  "en": ""
+  "en": "Both"
  },
  {
   "id": "boot.42e630",
   "box": "charmake",
   "jp": "両目の色を変更します。",
-  "en": ""
+  "en": "Color both eyes."
  },
  {
   "id": "boot.42e648",
   "box": "charmake",
   "jp": "右目",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "boot.42e650",
   "box": "charmake",
   "jp": "右目の色を変更します。",
-  "en": ""
+  "en": "Color right eye."
  },
  {
   "id": "boot.42e668",
   "box": "charmake",
   "jp": "左目",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "boot.42e670",
   "box": "charmake",
   "jp": "左目の色を変更します。",
-  "en": ""
+  "en": "Color left eye."
  },
  {
   "id": "boot.42e688",
   "box": "charmake",
   "jp": "目パターン１",
-  "en": ""
+  "en": "Eyes 1"
  },
  {
   "id": "boot.42e698",
   "box": "charmake",
   "jp": "目パターン２",
-  "en": ""
+  "en": "Eyes 2"
  },
  {
   "id": "boot.42e6a8",
   "box": "charmake",
   "jp": "目パターン３",
-  "en": ""
+  "en": "Eyes 3"
  },
  {
   "id": "boot.42e6b8",
   "box": "charmake",
   "jp": "目パターン４",
-  "en": ""
+  "en": "Eyes 4"
  },
  {
   "id": "boot.42e6c8",
   "box": "charmake",
   "jp": "目パターン５",
-  "en": ""
+  "en": "Eyes 5"
  },
  {
   "id": "boot.42e6d8",
   "box": "charmake",
   "jp": "目パターン６",
-  "en": ""
+  "en": "Eyes 6"
  },
  {
   "id": "boot.42e6e8",
   "box": "charmake",
   "jp": "目パターン７",
-  "en": ""
+  "en": "Eyes 7"
  },
  {
   "id": "boot.42e6f8",
   "box": "charmake",
   "jp": "目パターン８",
-  "en": ""
+  "en": "Eyes 8"
  },
  {
   "id": "boot.42e708",
   "box": "charmake",
   "jp": "目パターン９",
-  "en": ""
+  "en": "Eyes 9"
  },
  {
   "id": "boot.42e718",
   "box": "charmake",
   "jp": "目パターン１０",
-  "en": ""
+  "en": "Eyes 10"
  },
  {
   "id": "boot.42e728",
   "box": "charmake",
   "jp": "目パターン１１",
-  "en": ""
+  "en": "Eyes 11"
  },
  {
   "id": "boot.42e738",
   "box": "charmake",
   "jp": "目パターン１２",
-  "en": ""
+  "en": "Eyes 12"
  },
  {
   "id": "boot.42e748",
   "box": "charmake",
   "jp": "目パターン１３",
-  "en": ""
+  "en": "Eyes 13"
  },
  {
   "id": "boot.42e758",
   "box": "charmake",
   "jp": "目パターン１４",
-  "en": ""
+  "en": "Eyes 14"
  },
  {
   "id": "boot.42e768",
   "box": "charmake",
   "jp": "目パターン１５",
-  "en": ""
+  "en": "Eyes 15"
  },
  {
   "id": "boot.42e778",
   "box": "charmake",
   "jp": "目パターン１６",
-  "en": ""
+  "en": "Eyes 16"
  },
  {
   "id": "boot.42e788",
   "box": "charmake",
   "jp": "目パターン１７",
-  "en": ""
+  "en": "Eyes 17"
  },
  {
   "id": "boot.42e798",
   "box": "charmake",
   "jp": "目パターン１８",
-  "en": ""
+  "en": "Eyes 18"
  },
  {
   "id": "boot.42e7a8",
   "box": "charmake",
   "jp": "目パターン１９",
-  "en": ""
+  "en": "Eyes 19"
  },
  {
   "id": "boot.42e7b8",
   "box": "charmake",
   "jp": "目パターン２０",
-  "en": ""
+  "en": "Eyes 20"
  },
  {
   "id": "boot.42e7c8",
   "box": "charmake",
   "jp": "髪型選択",
-  "en": ""
+  "en": "Style"
  },
  {
   "id": "boot.42e7d4",
   "box": "charmake",
   "jp": "キャラクターの髪型を変更します。",
-  "en": ""
+  "en": "Change the hairstyle."
  },
  {
   "id": "boot.42e7f8",
   "box": "charmake",
   "jp": "オプション",
-  "en": ""
+  "en": "Options"
  },
  {
   "id": "boot.42e804",
   "box": "charmake",
   "jp": "キャラクターの髪にオプションを設定します。",
-  "en": ""
+  "en": "Set a hair option."
  },
  {
   "id": "boot.42e830",
   "box": "charmake",
   "jp": "髪色",
-  "en": ""
+  "en": "Color"
  },
  {
   "id": "boot.42e838",
   "box": "charmake",
   "jp": "キャラクターの髪色を変更します。",
-  "en": ""
+  "en": "Change the hair color."
  },
  {
   "id": "boot.42e85c",
   "box": "charmake",
   "jp": "ノーオプション",
-  "en": ""
+  "en": "No Option"
  },
  {
   "id": "boot.42e86c",
   "box": "charmake",
   "jp": "オプション１",
-  "en": ""
+  "en": "Option 1"
  },
  {
   "id": "boot.42e87c",
   "box": "charmake",
   "jp": "オプション２",
-  "en": ""
+  "en": "Option 2"
  },
  {
   "id": "boot.42e88c",
   "box": "charmake",
   "jp": "オプション３",
-  "en": ""
+  "en": "Option 3"
  },
  {
   "id": "boot.42e89c",
   "box": "charmake",
   "jp": "オプション４",
-  "en": ""
+  "en": "Option 4"
  },
  {
   "id": "boot.42e8ac",
   "box": "charmake",
   "jp": "オプション５",
-  "en": ""
+  "en": "Option 5"
  },
  {
   "id": "boot.42e8bc",
   "box": "charmake",
   "jp": "髪パターン１",
-  "en": ""
+  "en": "Hair 1"
  },
  {
   "id": "boot.42e8cc",
   "box": "charmake",
   "jp": "髪パターン２",
-  "en": ""
+  "en": "Hair 2"
  },
  {
   "id": "boot.42e8dc",
   "box": "charmake",
   "jp": "髪パターン３",
-  "en": ""
+  "en": "Hair 3"
  },
  {
   "id": "boot.42e8ec",
   "box": "charmake",
   "jp": "髪パターン４",
-  "en": ""
+  "en": "Hair 4"
  },
  {
   "id": "boot.42e8fc",
   "box": "charmake",
   "jp": "髪パターン５",
-  "en": ""
+  "en": "Hair 5"
  },
  {
   "id": "boot.42e90c",
   "box": "charmake",
   "jp": "髪パターン６",
-  "en": ""
+  "en": "Hair 6"
  },
  {
   "id": "boot.42e91c",
   "box": "charmake",
   "jp": "髪パターン７",
-  "en": ""
+  "en": "Hair 7"
  },
  {
   "id": "boot.42e92c",
   "box": "charmake",
   "jp": "髪パターン８",
-  "en": ""
+  "en": "Hair 8"
  },
  {
   "id": "boot.42e93c",
   "box": "charmake",
   "jp": "髪パターン９",
-  "en": ""
+  "en": "Hair 9"
  },
  {
   "id": "boot.42e94c",
   "box": "charmake",
   "jp": "髪パターン１０",
-  "en": ""
+  "en": "Hair 10"
  },
  {
   "id": "boot.42e980",
   "box": "charmake",
   "jp": "キャラクター名を入力してください",
-  "en": ""
+  "en": "Enter a character name."
  },
  {
   "id": "boot.42e9c0",
   "box": "charmake",
   "jp": "テイルズ オブ ザ ワールド\nレディアントマイソロジー２の世界へようこそ",
-  "en": ""
+  "en": "Welcome to the world of\nTales of the World: Radiant Mythology 2!"
  },
  {
   "id": "boot.42ea08",
   "box": "charmake",
   "jp": "ここで冒険に旅立つ、あなたの分身\nとなるキャラクターの作成を行います。",
-  "en": ""
+  "en": "Here you will create your other self: the\ncharacter who will set out on this adventure."
  },
  {
   "id": "boot.42ea5c",
@@ -837,18 +837,18 @@
   "id": "boot.42ea80",
   "box": "charmake",
   "jp": "タイトルへ戻りますか？",
-  "en": ""
+  "en": "Back to the title?"
  },
  {
   "id": "boot.42ea98",
   "box": "charmake",
   "jp": "キャラクターを決定しますか？",
-  "en": ""
+  "en": "Use this character?"
  },
  {
   "id": "boot.42eab8",
   "box": "charmake",
   "jp": "ランダムで作成しますか？",
-  "en": ""
+  "en": "Create at random?"
  }
 ]

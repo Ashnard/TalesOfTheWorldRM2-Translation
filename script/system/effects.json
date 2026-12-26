@@ -81,85 +81,85 @@
   "id": "boot.412034",
   "box": "effects",
   "jp": "世界樹の洞",
-  "en": ""
+  "en": "World Tree"
  },
  {
   "id": "boot.412040",
   "box": "effects",
   "jp": "闘技場",
-  "en": ""
+  "en": "Arena"
  },
  {
   "id": "boot.412048",
   "box": "effects",
   "jp": "なし",
-  "en": ""
+  "en": "Nil"
  },
  {
   "id": "boot.412050",
   "box": "effects",
   "jp": "HP増加Lv1",
-  "en": ""
+  "en": "HP+ Lv1"
  },
  {
   "id": "boot.41205c",
   "box": "effects",
   "jp": "最大ＨＰ%d％増加",
-  "en": ""
+  "en": "Max HP +%d％"
  },
  {
   "id": "boot.412070",
   "box": "effects",
   "jp": "HPが上昇します",
-  "en": ""
+  "en": "Raises HP"
  },
  {
   "id": "boot.412080",
   "box": "effects",
   "jp": "HP増加Lv2",
-  "en": ""
+  "en": "HP+ Lv2"
  },
  {
   "id": "boot.41208c",
   "box": "effects",
   "jp": "HP増加Lv3",
-  "en": ""
+  "en": "HP+ Lv3"
  },
  {
   "id": "boot.412098",
   "box": "effects",
   "jp": "HP増加Lv4",
-  "en": ""
+  "en": "HP+ Lv4"
  },
  {
   "id": "boot.4120a4",
   "box": "effects",
   "jp": "HP増加Lv5",
-  "en": ""
+  "en": "HP+ Lv5"
  },
  {
   "id": "boot.4120b0",
   "box": "effects",
   "jp": "TP増加Lv1",
-  "en": ""
+  "en": "TP+ Lv1"
  },
  {
   "id": "boot.4120bc",
   "box": "effects",
   "jp": "最大ＴＰ%d％増加",
-  "en": ""
+  "en": "Max TP +%d％"
  },
  {
   "id": "boot.4120d0",
   "box": "effects",
   "jp": "TPが上昇します",
-  "en": ""
+  "en": "Raises TP"
  },
  {
   "id": "boot.4120e0",
   "box": "effects",
   "jp": "TP増加Lv2",
-  "en": ""
+  "en": "TP+ Lv2"
  },
  {
   "id": "boot.4120ec",

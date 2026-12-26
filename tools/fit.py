@@ -30,6 +30,7 @@ TITLES = 0x318F5C, 0x319138
 ITEMS = 0x2F9400, 0x30F220               # the item table
 SPEAKERS = 0x4261E8, 0x4264B0            # names shown over the dialogue
 ARENA = 0x366D00, 0x3689A0               # the arena's missions: { name, text } rows of 36 bytes
+PEERS = 230                              # no more than this from the rest of a table: see peers()
 MUSIC = 0x434BB8, 0x4353C1                # battle music: game#track
 ENEMIES = 0x413000                       # the first name after the effects' texts
 SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
@@ -147,9 +148,37 @@ def boxes():
     return {r[0]: dict(limit=int(r[2]), shot=r[3], lines=int(r[4]), note=r[5]) for r in rows}
 
 
+@functools.cache
+def peers():
+    """{address: units} for text on no toured screen: the widest Japanese (at most PEERS) or the measured field of the
+    rows around it in the same table (pointers at one even distance), since a table is drawn in one kind of box."""
+    jp = {int(e["id"][5:], 16): max(map(width, lines(e["jp"]))) for e, _ in entries() if e["id"].startswith("boot.")}
+    seen = {int(i[5:], 16): boxes()[b]["limit"] for i, b in fields().items() if b in boxes()}
+    ps, out = sorted(p for p, va in pointers().items() if va in jp), {}
+    for step in (4, 8, 12, 16, 32, 48):
+        at, done = set(ps), set()
+        for p in ps:
+            if p in done or p - step in at:
+                continue
+            run = [p]
+            while run[-1] + step in at:
+                run.append(run[-1] + step)
+            done |= set(run)
+            if len(run) < 4:
+                continue
+            rows = [pointers()[q] for q in run]
+            known = [seen[v] for v in rows if v in seen]
+            units = min(PEERS, max(min(known, default=0), max(jp[v] for v in rows)))
+            for v in rows:
+                out.setdefault(v, units)
+    return out
+
+
 def limit(e, g):
     """(units per line, lines) an entry may use."""
     jp = 0 if g == "dialogue" else max(map(width, lines(e["jp"])))   # it wraps there: the original's 386 did too
+    if g == "own" and e["id"].startswith("boot."):
+        jp = max(jp, peers().get(int(e["id"][5:], 16), 0))
     return max(boxes()[g]["limit"], jp), max(boxes()[g]["lines"], page_lines(e["jp"]))
 
 
