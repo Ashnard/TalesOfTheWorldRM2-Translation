@@ -17,7 +17,7 @@
     - Setup: doctor passes; tests/ run in the check.
     - English ISO `build/tow_rm2_en.iso` builds, `tools/smoke.py` passes, and `tools/debug/jump.py` reaches 64/64
       scenes with English UI (screenshots in `work/qa/jump/`).
-    - Reviewer pass started: b001 approved (no Critical/Important; minor style notes only); b050 review running.
+    - Reviewer pass started: b001 and b050 approved (no Critical/Important; minor style notes filed in `docs/polish.md`).
     - Polish: hearts (qsummary.064cc), Science Lab consistency, held labels ticked in `docs/polish.md`.
 - **Next:**
   1. Finish the reviewer pass over the remaining batches (pairs files: `tools/batches.py pairs bNNN.. --out work/review/...`;
