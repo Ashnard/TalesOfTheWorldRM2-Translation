@@ -4,88 +4,88 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「術・技」について説明しておこうか？\nちょっと長くなっちゃうけど…",
-  "en": ""
+  "en": "Should I explain about \"Artes\"?\nIt'll take a little while, though..."
  },
  {
   "id": "sq009_09_015.001",
   "box": "choice",
   "jp": "説明をお願い",
-  "en": ""
+  "en": "Yes, please"
  },
  {
   "id": "sq009_09_015.002",
   "box": "choice",
   "jp": "説明はいい",
-  "en": ""
+  "en": "No, I'm fine"
  },
  {
   "id": "sq009_09_015.003",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "じゃあ、説明するね",
-  "en": ""
+  "en": "Okay, I'll explain."
  },
  {
   "id": "sq009_09_015.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "△ボタンを押して開くメニューの\n一番上にある「術・技」で○ボタン。\nこれで「術・技」の画面に移るわ",
-  "en": ""
+  "en": "Press Triangle for the menu, then\nCircle on \"Artes\" at the very top.\nThat opens the \"Artes\" screen."
  },
  {
   "id": "sq009_09_015.005",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "左には登録された術や技が、\n右には覚えた術や技が表示されるの",
-  "en": ""
+  "en": "The artes you've set are shown\non the left, and the artes\nyou've learned are on the right."
  },
  {
   "id": "sq009_09_015.006",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "覚えた術や技の中には、このメニュー画面上で\n使う事が出来るものもあるわ。\n使いたい時には、△ボタンね",
-  "en": ""
+  "en": "Some of the artes you've learned\ncan be used right on this menu\nscreen. To use one, press Triangle."
  },
  {
   "id": "sq009_09_015.007",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「登録された術や技」というのは、\n各方向キーと×ボタンとの組み合わせで\n設定された術や技のことで…",
-  "en": ""
+  "en": "The \"artes you've set\" are the\nones matched to the Cross\nbutton plus a direction..."
  },
  {
   "id": "sq009_09_015.008",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "戦闘中に設定された操作を実行すると\nその術や技が発動する仕組みなの。\nよく使う術や技をあてると便利なんだよ",
-  "en": ""
+  "en": "Do the same move in battle, and\nthat arte comes out! It's handy\nto set the ones you use a lot."
  },
  {
   "id": "sq009_09_015.009",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "術や技は、三つのスロット分設定出来て\n戦闘中にＬボタンを押す事で、スロットの\n切り替えが行えるの",
-  "en": ""
+  "en": "You can set three slots' worth of\nartes, and press the L button in\nbattle to switch between slots."
  },
  {
   "id": "sq009_09_015.010",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "局面局面で、使いたい術や技は変わるでしょ？\n三つのスロットを使い分けられたら、\nより優位に戦闘が運べると思うわ",
-  "en": ""
+  "en": "The artes you want change with the\nsituation, right? Use all three slots\nwell, and you'll have the edge."
  },
  {
   "id": "sq009_09_015.011",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "長くなっちゃったけど、「術・技」について\nこれでおしまい。　あなたなら、大丈夫だよ。\nきっと使いこなせるわ",
-  "en": ""
+  "en": "That was long, but that's all\nthere is to \"Artes\". You'll be\nfine. I'm sure you'll master them."
  },
  {
   "id": "sq009_09_015.012",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "あ、もう知ってたんだね。\n少しずつ、記憶が回復して来たのかな？\n早く、全部思い出せるといいね",
-  "en": ""
+  "en": "Oh, you already knew. Is your\nmemory slowly coming back? I\nhope you remember it all soon."
  }
 ]

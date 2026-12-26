@@ -3,26 +3,26 @@
   "id": "sq001_02_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq001_02_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq001_02_007.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "えっ？　本当に持ってたんだ。\n言ってみるものね〜。\nで、もちろん私にくれるんでしょ",
-  "en": ""
+  "en": "What, you really do? Never\nhurts to ask! And of course\nyou'll let me have it?"
  },
  {
   "id": "sq001_02_007.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ありがたくちょうだいするわ。\nそれじゃ、早速実験に使おうかしらね",
-  "en": ""
+  "en": "Why, thank you! I think\nI'll try it out right away."
  }
 ]

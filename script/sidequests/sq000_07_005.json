@@ -3,26 +3,26 @@
   "id": "sq000_07_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_07_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_07_005.002",
   "speaker": "リリス",
   "box": "line",
   "jp": "おかげさまで\n無事、食事の準備に\n間に合いました",
-  "en": ""
+  "en": "Thanks to you, we were in\ntime to get dinner ready."
  },
  {
   "id": "sq000_07_005.003",
   "speaker": "リリス",
   "box": "line",
   "jp": "今日は本当に\nありがとうございました。\nそれじゃ、失礼します",
-  "en": ""
+  "en": "Thank you so much for today.\nWell, please excuse me!"
  }
 ]

@@ -4,81 +4,81 @@
   "speaker": "クレス",
   "box": "line",
   "jp": "もっと、僕達に出来る事って\nあるかな？",
-  "en": ""
+  "en": "Is there anything else we can do?"
  },
  {
   "id": "sq000_00_004.001",
   "speaker": "ミント",
   "box": "line",
   "jp": "今回のように薬だけじゃなく、\n他にも出来る事はありますよ",
-  "en": ""
+  "en": "I'm sure there are other ways to\nhelp besides sending medicine."
  },
  {
   "id": "sq000_00_004.002",
   "speaker": "クレス",
   "box": "line",
   "jp": "薬以外には、やっぱり食料とかかな",
-  "en": ""
+  "en": "Besides medicine? Food, I suppose."
  },
  {
   "id": "sq000_00_004.003",
   "speaker": "ミント",
   "box": "line",
   "jp": "毛布なんかもいいかもしれませんね",
-  "en": ""
+  "en": "Blankets might be welcome, too."
  },
  {
   "id": "sq000_00_004.004",
   "speaker": "クレス",
   "box": "line",
   "jp": "ハハ、まだ出来る事はありそうだ",
-  "en": ""
+  "en": "Ha ha! Sounds like\nthere's plenty we can do."
  },
  {
   "id": "sq000_00_004.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "ミント、やる事は増えるけど\n手伝ってくれるかな？",
-  "en": ""
+  "en": "Mint, I know it'll mean more\nwork, but will you help?"
  },
  {
   "id": "sq000_00_004.006",
   "speaker": "ミント",
   "box": "line",
   "jp": "はい、もちろんです",
-  "en": ""
+  "en": "Yes, of course."
  },
  {
   "id": "sq000_00_004.007",
   "speaker": "クレス",
   "box": "line",
   "jp": "○○も、\nその時はまた\n手伝ってもらってもいいかな？",
-  "en": ""
+  "en": "○○, could we count on you to\nhelp again when the time comes?"
  },
  {
   "id": "sq000_00_004.008",
   "box": "choice",
   "jp": "オッケー！",
-  "en": ""
+  "en": "Sure!"
  },
  {
   "id": "sq000_00_004.009",
   "box": "choice",
   "jp": "うーん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "sq000_00_004.010",
   "speaker": "クレス",
   "box": "line",
   "jp": "ありがとう。\n君がいると心強いよ",
-  "en": ""
+  "en": "Thanks. I feel better\nknowing you're with us."
  },
  {
   "id": "sq000_00_004.011",
   "speaker": "クレス",
   "box": "line",
   "jp": "無理は言わないよ。\nだって、○○は○○で\nいつもがんばっているからさ",
-  "en": ""
+  "en": "No pressure, ○○. I\nknow how hard you work\nat your own jobs, ○○."
  }
 ]

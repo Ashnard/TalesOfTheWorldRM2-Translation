@@ -3,40 +3,40 @@
   "id": "sq000_15_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_15_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_15_007.002",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "譲ってくれるのか…",
-  "en": ""
+  "en": "You'll let me have it...?"
  },
  {
   "id": "sq000_15_007.003",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "そうか、すまない。\nクレアもきっと喜ぶ",
-  "en": ""
+  "en": "I see. I appreciate it.\nClaire will be happy, too."
  },
  {
   "id": "sq000_15_007.004",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "これは、ガレットにいた時に\n世話になっていた人へ\n贈ろうと思っていたものだ",
-  "en": ""
+  "en": "This is for someone who took\ncare of us back in Galette."
  },
  {
   "id": "sq000_15_007.005",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "ありがとう",
-  "en": ""
+  "en": "Thank you."
  }
 ]

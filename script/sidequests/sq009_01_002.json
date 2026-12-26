@@ -4,33 +4,33 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "まず、仕事の前に、この船の皆さんに\n挨拶をしてきてはどうですか？",
-  "en": ""
+  "en": "Before you start work,\nwhy don't you go and say\nhello to everyone aboard?"
  },
  {
   "id": "sq009_01_002.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "これから一緒に働く仲間になるんですし、\n顔合わせくらいはしておいた方が\n良いでしょう",
-  "en": ""
+  "en": "You'll all be working together\nfrom now on, so you really\nought to get acquainted."
  },
  {
   "id": "sq009_01_002.002",
   "box": "choice",
   "jp": "そうしようかな",
-  "en": ""
+  "en": "Maybe I'll do that"
  },
  {
   "id": "sq009_01_002.003",
   "box": "choice",
   "jp": "挨拶は、そのうち…",
-  "en": ""
+  "en": "I'll say hello some other time..."
  },
  {
   "id": "sq009_01_002.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、カノンノさん。\n案内をしてあげてください",
-  "en": ""
+  "en": "Then, Kanonno, please show\nour new recruit around."
  },
  {
   "id": "sq009_01_002.005",
@@ -44,14 +44,14 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "じゃ、○○、行こう！\nこれから、船を案内するね",
-  "en": ""
+  "en": "Okay, ○○, let's go! I'll\nshow you around the ship."
  },
  {
   "id": "sq009_01_002.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "さっそく、仕事に取り掛かるんですか。\nいい心がけです",
-  "en": ""
+  "en": "Off to work already, are\nyou? I like that attitude."
  },
  {
   "id": "sq009_01_002.008",

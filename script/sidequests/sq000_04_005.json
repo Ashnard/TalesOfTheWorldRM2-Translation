@@ -3,26 +3,26 @@
   "id": "sq000_04_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_04_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_04_005.002",
   "speaker": "アニス",
   "box": "line",
   "jp": "じゃあ、採って来たものを\nラッピングしようっと。\nそして、実家に送るんだ♪",
-  "en": ""
+  "en": "Okay, time to gift wrap the stuff\nwe got. And then I'll send it home♪"
  },
  {
   "id": "sq000_04_005.003",
   "speaker": "アニス",
   "box": "line",
   "jp": "じゃあ、ありがと○○。\nまた、困った時は協力してよ？\n約束だからね",
-  "en": ""
+  "en": "Well, thanks, ○○! Next\ntime I'm in trouble, you'll help\nme again, right? It's a promise!"
  }
 ]

@@ -10,27 +10,27 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapCaveAmer_2.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapCaveAmer_2.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  },
  {
   "id": "npc_mapCaveAmer_2.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  }
 ]

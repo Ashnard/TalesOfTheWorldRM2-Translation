@@ -4,141 +4,141 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "そうそう、手持ちの装備がいっぱいになったら\n私が預かりますので。\nエンリョなく声をかけてくださいな",
-  "en": ""
+  "en": "Oh, yes! If you're carrying too\nmuch equipment, I'll look after\nit. Don't be shy, just ask me!"
  },
  {
   "id": "sq009_02_011.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "ダウンロードしてきたアイテムがあったら、\n私が管理しておきますから。\n好きな時に受け取りに来てくださいね",
-  "en": ""
+  "en": "If you've downloaded any items, I'll\ntake care of those, too. Come and\ncollect them whenever you like."
  },
  {
   "id": "sq009_02_011.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "それから、あなたにプレゼントがあるわ。\nお仕事の中には「生産」というものがあるの。\nそれに必要なのが、このレシピよ",
-  "en": ""
+  "en": "And I have a present for you! Some\nof your work is called \"Crafting\",\nand it takes these recipes."
  },
  {
   "id": "sq009_02_011.003",
   "box": "notice",
   "jp": "「鉱石精錬・基礎レシピ」を得ました。",
-  "en": ""
+  "en": "You got \"Smelting: Basics\"."
  },
  {
   "id": "sq009_02_011.004",
   "box": "notice",
   "jp": "「原石研磨・基礎レシピ」を得ました。",
-  "en": ""
+  "en": "You got \"Gem Cutting: Basics\"."
  },
  {
   "id": "sq009_02_011.005",
   "box": "notice",
   "jp": "「道具作成・基の書」を得ました。",
-  "en": ""
+  "en": "You got \"Toolmaking: Basics\"."
  },
  {
   "id": "sq009_02_011.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "このレシピがあれば、\n「生産」を行なう事が出来るの",
-  "en": ""
+  "en": "With these recipes, you'll be\nable to do some \"Crafting\"."
  },
  {
   "id": "sq009_02_011.007",
   "speaker": "パニール",
   "box": "line",
   "jp": "「生産」というのは、\n自分で料理や道具などを\n作ったりする事なのよ",
-  "en": ""
+  "en": "\"Crafting\" means making things like\ndishes and tools yourself, you know."
  },
  {
   "id": "sq009_02_011.008",
   "speaker": "パニール",
   "box": "line",
   "jp": "生産について、\nもっと詳しく説明しましょうか？",
-  "en": ""
+  "en": "Shall I tell you more\nabout crafting?"
  },
  {
   "id": "sq009_02_011.009",
   "box": "choice",
   "jp": "説明を聞く",
-  "en": ""
+  "en": "Yes, please"
  },
  {
   "id": "sq009_02_011.010",
   "box": "choice",
   "jp": "説明を聞かない",
-  "en": ""
+  "en": "No, thank you"
  },
  {
   "id": "sq009_02_011.011",
   "speaker": "パニール",
   "box": "line",
   "jp": "方法はまず「メニュー」を開いて\n「生産」を選ぶの",
-  "en": ""
+  "en": "First of all, you open the\n\"Menu\" and choose \"Crafting\"."
  },
  {
   "id": "sq009_02_011.012",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうすれば、「料理」「鍛冶」「服飾」「道具」\nの項目が表示されるから、\n作りたいものを選択するの",
-  "en": ""
+  "en": "You'll see \"Cooking\", \"Smithing\",\n\"Tailoring\" and \"Tools\". Choose the\nkind of thing you want to make."
  },
  {
   "id": "sq009_02_011.013",
   "speaker": "パニール",
   "box": "line",
   "jp": "レシピに書いてある材料を揃えて、\n作りたいものを選んで○ボタンをポン！\nそれで大丈夫よ",
-  "en": ""
+  "en": "Gather the materials in the recipe,\nchoose what to make, and pop!\nPress the Circle button. That's all!"
  },
  {
   "id": "sq009_02_011.014",
   "speaker": "パニール",
   "box": "line",
   "jp": "「生産」を繰り返すと「スキル」が上がるわ。\n「生産」には「適正スキル」があるの。\n自分と作りたい物のスキルの確認は忘れずにね",
-  "en": ""
+  "en": "\"Crafting\" raises your \"Skill\".\nEvery item has a \"Required Skill\",\nso do compare it with your own!"
  },
  {
   "id": "sq009_02_011.015",
   "speaker": "パニール",
   "box": "line",
   "jp": "「適正レベル」が高いものほど作るのが難しく\n失敗して失敗作が出来やすいけど大丈夫。\nちゃんと上達してるから怖がらずおやりなさい",
-  "en": ""
+  "en": "A high \"Required Level\" is hard and\noften ends in failure. But you're\nstill learning, so don't be afraid!"
  },
  {
   "id": "sq009_02_011.016",
   "speaker": "パニール",
   "box": "line",
   "jp": "レシピは、今渡した他にもまだあるから。\n仕事をしているうちに、\n色々見つかっていくわよ",
-  "en": ""
+  "en": "There are more recipes besides\nthe ones I gave you. You'll find\nall sorts of them as you work."
  },
  {
   "id": "sq009_02_011.017",
   "speaker": "パニール",
   "box": "line",
   "jp": "それじゃあ、お仕事頑張ってくださいね",
-  "en": ""
+  "en": "Well then, do your best at work!"
  },
  {
   "id": "sq009_02_011.018",
   "speaker": "パニール",
   "box": "line",
   "jp": "そうそう、あなたには\nもうひとつ贈り物がありましたの！\n喜んで使ってもらえたら嬉しいわ",
-  "en": ""
+  "en": "Oh, that's right! I had one\nmore gift for you! I'd be so\nhappy if you enjoyed using it."
  },
  {
   "id": "sq009_02_011.019",
   "speaker": "パニール",
   "box": "line",
   "jp": "「装備を取り出す」を選んでくださいな。\nその中に入れてあるから、○ボタンを押して\n取り出してくださいませ",
-  "en": ""
+  "en": "Choose \"Take Out Equipment\",\ndear. I've put it in there, so press\nthe Circle button to take it out."
  },
  {
   "id": "sq009_02_011.020",
   "speaker": "パニール",
   "box": "line",
   "jp": "「装備」が一杯になった時、預けた「装備」を\n引き出したい時など、いつでも\n私にお声を掛けてくださいませね",
-  "en": ""
+  "en": "When your \"Equipment\" is full, or\nyou want back what you left\nwith me, just call on me anytime!"
  }
 ]

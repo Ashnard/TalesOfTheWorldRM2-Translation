@@ -4,32 +4,32 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『ユニーク装備』について説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout \"Unique Equipment\"?"
  },
  {
   "id": "sq009_03_002.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_03_002.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_03_002.003",
   "speaker": "――――",
   "box": "line",
   "jp": "緑の文字で表示される装備を\n『ユニーク装備』といい、『レア装備』よりも、\n多くのスキルが秘められています",
-  "en": ""
+  "en": "Equipment shown in green letters\nis \"Unique Equipment\". It holds\nmore skills than \"Rare Equipment\"."
  },
  {
   "id": "sq009_03_002.004",
   "speaker": "――――",
   "box": "line",
   "jp": "ただし、使いこなすには\n白い文字の装備よりも高い実力（レベル）が\n必要になる場合があります",
-  "en": ""
+  "en": "However, it may take more ability\n(a higher level) to use than\nequipment shown in white letters."
  }
 ]

@@ -60,7 +60,7 @@
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あらまぁ、大変な事してくれたわねぇ。\n弁償してくれる￥",
-  "en": "Oh my, now look what\nyou've done. You'll be\npaying for that, won't you?♪"
+  "en": "Oh my, now look what\nyou've done. You'll be\npaying for that, won't you?￥"
  },
  {
   "id": "cv16_02.009",
@@ -150,6 +150,6 @@
   "id": "cv16_02.021",
   "box": "other",
   "jp": "………",
-  "en": ""
+  "en": "........."
  }
 ]

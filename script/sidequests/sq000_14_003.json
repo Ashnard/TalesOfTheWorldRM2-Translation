@@ -3,76 +3,76 @@
   "id": "sq000_14_003.000",
   "box": "other",
   "jp": "遣いの男",
-  "en": ""
+  "en": "Messenger"
  },
  {
   "id": "sq000_14_003.001",
   "speaker": "#130",
   "box": "line",
   "jp": "ウッドロウさま。\nお待ちしておりました。\n道中お怪我などはありませんでしたか？",
-  "en": ""
+  "en": "Lord Woodrow, I have been\nawaiting you. I trust you\nwere not hurt on the way?"
  },
  {
   "id": "sq000_14_003.002",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "心強い友が手助けをしてくれたのでね。\nこの通りだ。\nそれより、頼みたい事がある",
-  "en": ""
+  "en": "I had a dependable friend to\nhelp me, so I am quite well, as\nyou see. Now, I have a request."
  },
  {
   "id": "sq000_14_003.003",
   "speaker": "#130",
   "box": "line",
   "jp": "ははっ、なんなりと",
-  "en": ""
+  "en": "Yes, my lord! Anything you ask."
  },
  {
   "id": "sq000_14_003.004",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "この袋の中身のものを全て換金して\n他国で薬品と食料を集めてきてくれ。\nそして被災者に配ってきて欲しい",
-  "en": ""
+  "en": "Sell all that is in this bag, then\nbuy medicine and food in other\ncountries for the victims."
  },
  {
   "id": "sq000_14_003.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "今、本国の状況では硬貨で人が動かない。\n硬貨ではなく、モノが必要なんだ。\n頼む",
-  "en": ""
+  "en": "As things stand at home, coin\nwill not move people. They\nneed goods, not money. Please."
  },
  {
   "id": "sq000_14_003.006",
   "speaker": "#130",
   "box": "line",
   "jp": "仰せの通りに。\nしかし、ウッドロウさまもご一緒に…",
-  "en": ""
+  "en": "As you command. But,\nLord Woodrow, will you\nnot come with me...?"
  },
  {
   "id": "sq000_14_003.007",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "出来ればそうしたいが、戻れば、\n私一人の為に国民の税金を使わせてしまう。\nこんな時だからこそ、な",
-  "en": ""
+  "en": "I wish I could, but my return would\ncost the people their taxes. For\none man, at a time like this."
  },
  {
   "id": "sq000_14_003.008",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "さあ、行ってくれ。\n全てはおまえに任せたよ",
-  "en": ""
+  "en": "Now, go. I leave\neverything in your hands."
  },
  {
   "id": "sq000_14_003.009",
   "speaker": "#130",
   "box": "line",
   "jp": "…わかりました。\nでは、ウッドロウさまもお元気で",
-  "en": ""
+  "en": "...Understood. Then please take\ncare of yourself, Lord Woodrow."
  },
  {
   "id": "sq000_14_003.010",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "これでいい。\nでは、○○。\n我々も戻ろう",
-  "en": ""
+  "en": "That will do. Well, ○○,\nlet us return as well."
  }
 ]

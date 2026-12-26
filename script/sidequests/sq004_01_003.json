@@ -4,117 +4,117 @@
   "speaker": "セルシウス",
   "box": "line",
   "jp": "どうだ、ここにいて何か感じぬか？",
-  "en": ""
+  "en": "Well? Do you feel\nanything, standing here?"
  },
  {
   "id": "sq004_01_003.001",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "いや…。\nここが、その例の場所だと言うのか",
-  "en": ""
+  "en": "No... Are you saying\nthis is that place?"
  },
  {
   "id": "sq004_01_003.002",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "おまえは心を閉ざしすぎる。\n致し方ない。\n私が魔神の魂と同調させてやる",
-  "en": ""
+  "en": "You close off your heart too much.\nIt cannot be helped. I will attune\nyou to the demon god's soul."
  },
  {
   "id": "sq004_01_003.003",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "さあ、剣を取れ。\n目を閉じろ",
-  "en": ""
+  "en": "Now, take up your\nsword. Close your eyes."
  },
  {
   "id": "sq004_01_003.004",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "……う…",
-  "en": ""
+  "en": "......Ugh..."
  },
  {
   "id": "sq004_01_003.005",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "おまえに死が触れようとしているぞ。\n何かにしがみつく暇も、\n閉じこもる場所も、おまえにはない",
-  "en": ""
+  "en": "Death is reaching out to touch\nyou. You have no time to cling to\nanything, and nowhere to hide."
  },
  {
   "id": "sq004_01_003.006",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "魔神の魂を力にするのも\n命を差し出すのかもおまえ自身だ！",
-  "en": ""
+  "en": "Make the demon god's soul\nyour power, or offer it your life.\nYou alone will decide which!"
  },
  {
   "id": "sq004_01_003.007",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "祝福か？　呪いか？\n選ぶがいい。\n逃げる事は許されぬ！！",
-  "en": ""
+  "en": "A blessing? Or a curse? Choose.\nYou will not be allowed to run!!"
  },
  {
   "id": "sq004_01_003.008",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "………う…ッ…！？",
-  "en": ""
+  "en": ".........Ngh...!?"
  },
  {
   "id": "sq004_01_003.009",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "耐えぬともよい、ヴェイグ。\nその痛みは、おまえの魂が殻を破る痛みだ。\nさあ、魔神の手を取れ！！",
-  "en": ""
+  "en": "You need not endure it, Veigue.\nThat pain is your soul breaking its\nshell. Take the demon god's hand!!"
  },
  {
   "id": "sq004_01_003.010",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "う、うぉぉぉぉぉおおお！！！",
-  "en": ""
+  "en": "Ngh, uoooooooooooh!!!"
  },
  {
   "id": "sq004_01_003.011",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "　　　　　魔…　　　神剣ッ！！",
-  "en": ""
+  "en": "　　　　　Demon...   FANG!!"
  },
  {
   "id": "sq004_01_003.012",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "魔神の魂に触れたようだな。\nヴェイグ、その力はおまえのものだ",
-  "en": ""
+  "en": "It seems you have touched\nthe soul of the demon god.\nVeigue, that power is yours."
  },
  {
   "id": "sq004_01_003.013",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "あ…、オレは…、魔神剣を…？",
-  "en": ""
+  "en": "Ah... Did I... use Demon Fang...?"
  },
  {
   "id": "sq004_01_003.014",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "戻ってクレアに見せてやれ。\n依頼は果たした。\n帰るぞ",
-  "en": ""
+  "en": "Go back and show Claire. The\nrequest is fulfilled. We are leaving."
  },
  {
   "id": "sq004_01_003.015",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "sq004_01_003.016",
   "box": "notice",
   "jp": "ヴェイグが魔神剣を習得しました。",
-  "en": ""
+  "en": "Veigue learned Demon Fang."
  }
 ]

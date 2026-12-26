@@ -3,82 +3,82 @@
   "id": "sq000_08_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_08_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_08_005.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "ちょっと、いいモン持ってるじゃ〜ん…。\nニ〜〜〜ク〜〜〜",
-  "en": ""
+  "en": "Well, well, look what YOU'VE\ngot there... Meeeeeat..."
  },
  {
   "id": "sq000_08_005.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そ、そうだよ。\nイリアが、た、食べたいだろうと\n思ってさ…",
-  "en": ""
+  "en": "Th-That's right. I thought you'd\nw-want to eat some, Illia..."
  },
  {
   "id": "sq000_08_005.004",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "ルカ、何震えてんだ？",
-  "en": ""
+  "en": "Ruca, what are you shakin' for?"
  },
  {
   "id": "sq000_08_005.005",
   "speaker": "イリア",
   "box": "line",
   "jp": "あんまり肉不足で\nルカにかぶりつこうかと\n思ってたところよ",
-  "en": ""
+  "en": "I've been so starved for\nmeat, I was just thinking of\nsinking my teeth into Ruca."
  },
  {
   "id": "sq000_08_005.006",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ヒィィ！！",
-  "en": ""
+  "en": "Eeeeek!!"
  },
  {
   "id": "sq000_08_005.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "ジョーダンよ、ジョーダン。\nそれよか、肉焼いて食べようっと！\nグィヒヒヒヒヒヒ〜",
-  "en": ""
+  "en": "Kidding, I'm KIDDING. Anyway,\ntime to grill me some meat!\nGwehehehehehehe!"
  },
  {
   "id": "sq000_08_005.008",
   "speaker": "イリア",
   "box": "line",
   "jp": "じゃ、三人ともありがと〜",
-  "en": ""
+  "en": "Okay, thanks, you three!"
  },
  {
   "id": "sq000_08_005.009",
   "speaker": "ルカ",
   "box": "line",
   "jp": "…ま、まあ結果オーライなのかな",
-  "en": ""
+  "en": "...W-Well, I guess all's\nwell that ends well?"
  },
  {
   "id": "sq000_08_005.010",
   "speaker": "ルカ",
   "box": "line",
   "jp": "○○、ごめんね。\n付き合わせちゃって",
-  "en": ""
+  "en": "Sorry for dragging\nyou along, ○○."
  },
  {
   "id": "sq000_08_005.011",
   "speaker": "ルカ",
   "box": "line",
   "jp": "イリアの機嫌もよくなったし、\n協力してくれたの、感謝するよ。\nありがとう",
-  "en": ""
+  "en": "Illia's in a good mood again,\nand I'm really grateful that\nyou helped. Thank you."
  }
 ]

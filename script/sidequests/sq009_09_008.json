@@ -4,27 +4,27 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ここが「ショップ」よ。\n「武器・防具屋」や「道具屋」の前で\n○ボタンを押すと、メニューが開くの",
-  "en": ""
+  "en": "This is the \"Shop\". Press Circle\nat the \"Weapon and Armor Shop\"\nor \"Item Shop\" to open a menu."
  },
  {
   "id": "sq009_09_008.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "貯めたガルドを使って、欲しい物を\n購入出来るし、ガルドが心もとない時は\nいらなくなった物を売却すればいいわ",
-  "en": ""
+  "en": "You can use the Gald you've saved\nto buy things. If you're low on Gald,\njust sell what you don't need."
  },
  {
   "id": "sq009_09_008.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「購入する」も「売却する」も基本は一緒。\n上下で売買したい品を選んで、\n左右で売買したい個数を決めて○ボタン",
-  "en": ""
+  "en": "\"Buy\" and \"Sell\" work the same way.\nUp and down pick the item, left and\nright the amount, then Circle."
  },
  {
   "id": "sq009_09_008.003",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "同じリストの中だったら、複数の装備品や\nアイテムに個数設定すれば、まとめ買いや\nまとめ売りが出来て、とっても便利よ",
-  "en": ""
+  "en": "Set amounts for several things\non the same list to buy or sell\nthem all at once. It's so handy!"
  }
 ]

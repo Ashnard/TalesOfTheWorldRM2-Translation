@@ -10,41 +10,41 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapRaisinVolcano_4.002",
   "speaker": "#72",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  },
  {
   "id": "npc_mapRaisinVolcano_4.003",
   "speaker": "ゲーデ",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  },
  {
   "id": "npc_mapRaisinVolcano_4.004",
   "speaker": "#95",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  },
  {
   "id": "npc_mapRaisinVolcano_4.005",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  },
  {
   "id": "npc_mapRaisinVolcano_4.006",
   "speaker": "フィリア",
   "box": "line",
   "jp": "会話データなし",
-  "en": ""
+  "en": "No conversation data"
  }
 ]

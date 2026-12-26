@@ -4,27 +4,27 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "おかえりなさい、ヴェイグ。\nどうだったかしら？",
-  "en": ""
+  "en": "Welcome back, Veigue.\nHow did it go?"
  },
  {
   "id": "sq004_01_005.001",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "あ、ああ。\n何とか…",
-  "en": ""
+  "en": "Y-Yeah. I managed, somehow..."
  },
  {
   "id": "sq004_01_005.002",
   "speaker": "クレア",
   "box": "line",
   "jp": "そう、よかったわ。\n今日は、私がお祝いに\nピーチパイを焼くわね",
-  "en": ""
+  "en": "Oh, I'm so glad. I'll bake a\npeach pie today to celebrate."
  },
  {
   "id": "sq004_01_005.003",
   "speaker": "クレア",
   "box": "line",
   "jp": "○○、セルシウス。\n今日はヴェイグに力を貸してくれて、\nありがとう",
-  "en": ""
+  "en": "○○, Celsius, thank you for\nlending Veigue your strength today."
  }
 ]

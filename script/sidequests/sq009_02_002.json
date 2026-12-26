@@ -4,39 +4,39 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『採取』ポイントに近づきました。\n『採取』について説明を聞きますか？",
-  "en": ""
+  "en": "You are near a \"Gathering\nPoint\". Would you like to\nhear about \"Gathering\"?"
  },
  {
   "id": "sq009_02_002.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_02_002.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_02_002.003",
   "speaker": "――――",
   "box": "line",
   "jp": "マップ上にある、光る場所では\n色々な素材を取る『採取』という\n行動が出来ます",
-  "en": ""
+  "en": "At the glowing spots on the\nmap, you can collect all kinds\nof materials by \"Gathering\"."
  },
  {
   "id": "sq009_02_002.004",
   "speaker": "――――",
   "box": "line",
   "jp": "ただし、草なら『草刈鎌』\n石などの鉱石なら『マトック』が必要です。\nこの様に、必要な道具が無いと採取出来ません",
-  "en": ""
+  "en": "But plants take a \"Sickle\", and\nores and stones take a \"Mattock\".\nYou can't gather without the tool."
  },
  {
   "id": "sq009_02_002.005",
   "speaker": "――――",
   "box": "line",
   "jp": "採取に必要な道具は、船内のショップでも\n売っているので、持っておく事を勧めます",
-  "en": ""
+  "en": "The tools for gathering are\nsold in the ship's shop, so it's\na good idea to carry some."
  }
 ]

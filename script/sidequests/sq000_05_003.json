@@ -4,26 +4,26 @@
   "speaker": "リアラ",
   "box": "line",
   "jp": "何とか手に入れられたみたいね。\n早く、ハロルドさんに届けましょう",
-  "en": ""
+  "en": "It looks like we managed to get it.\nLet's take it to Harold right away."
  },
  {
   "id": "sq000_05_003.001",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "sq000_05_003.002",
   "box": "other",
   "jp": "（成功するのかは、\n　あまり期待はしないけれど…）",
-  "en": ""
+  "en": "(Whether it will work or not... I\nwon't get my hopes up too much.)"
  },
  {
   "id": "sq000_05_003.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "それじゃ、船へ帰ろう！",
-  "en": ""
+  "en": "All right, let's go back to the ship!"
  }
 ]

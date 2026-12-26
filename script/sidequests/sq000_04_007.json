@@ -3,33 +3,33 @@
   "id": "sq000_04_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_04_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_04_007.002",
   "speaker": "アニス",
   "box": "line",
   "jp": "わあー、もらってもいいの？\n○○って、優しいじゃん",
-  "en": ""
+  "en": "Wooow, I can really have\nthem? You're so nice, ○○!"
  },
  {
   "id": "sq000_04_007.003",
   "speaker": "アニス",
   "box": "line",
   "jp": "これさ、パパとママに送ろうと思って。\n何て言うか、\n親孝行した方がいいかな〜なんて",
-  "en": ""
+  "en": "I'm going to send these to Mama\nand Papa. It's like, maybe I ought\nto be a good daughter, y'know?"
  },
  {
   "id": "sq000_04_007.004",
   "speaker": "アニス",
   "box": "line",
   "jp": "だから、これ、欲しかったんだ。\nありがと、○○。\nさあ、ラッピングして送ってあげようっと",
-  "en": ""
+  "en": "So that's why I wanted these.\nThanks, ○○! Now to gift\nwrap them and send them off!"
  }
 ]

@@ -3,47 +3,47 @@
   "id": "sq000_01_022.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_01_022.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_01_022.002",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "前に採ったギンモクセイの花と\nベチバーの根を合わせて…っと",
-  "en": ""
+  "en": "Let's see, I put the silver\nosmanthus we got before together\nwith the vetiver root, and..."
  },
  {
   "id": "sq000_01_022.003",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…胃薬の匂いみたいだな",
-  "en": ""
+  "en": "...Smells like stomach medicine."
  },
  {
   "id": "sq000_01_022.004",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "胃薬〜！？",
-  "en": ""
+  "en": "Stomach medicine!?"
  },
  {
   "id": "sq000_01_022.005",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "でも、まだ材料が足りないんだな…",
-  "en": ""
+  "en": "So it still needs something more..."
  },
  {
   "id": "sq000_01_022.006",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "こんなんじゃなくって、\nもっと…、甘くて、落ち着くような香りが\n欲しいなぁ…",
-  "en": ""
+  "en": "Not like this. I want a scent that's\nmore... sweet, and kind of calming..."
  }
 ]

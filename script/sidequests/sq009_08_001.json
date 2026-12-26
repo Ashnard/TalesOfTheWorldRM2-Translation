@@ -4,33 +4,33 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "今回の仕事は、\n「小麦」を加工して「小麦粉」を作って\nその「小麦粉」を納品することよ",
-  "en": ""
+  "en": "This job is to turn \"Wheat\" into\n\"Flour\", and then deliver that \"Flour\"."
  },
  {
   "id": "sq009_08_001.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「小麦」を「小麦粉」にするには\n「家庭料理・基礎」というレシピを使って、\n加工するの",
-  "en": ""
+  "en": "To turn \"Wheat\" into \"Flour\",\nyou use a recipe called\n\"Family Meals: Basics\"."
  },
  {
   "id": "sq009_08_001.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「メニュー」を開いて、「生産」の「料理」を\n選んだら、レシピ一覧が出てくるから、\n「家庭料理・基礎」を選んで加工してみて",
-  "en": ""
+  "en": "In the \"Menu\", choose \"Crafting\",\nthen \"Cooking\". Then pick \"Family\nMeals: Basics\" from the recipe list."
  },
  {
   "id": "sq009_08_001.003",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "もし材料の「小麦」が足りなかったら\n「粘菌の巣」の「1層目」で手に入るから\n「銅の草刈鎌」を持って採取するといいわ",
-  "en": ""
+  "en": "If you need more \"Wheat\", gather it\non \"level 1\" of the \"Den of\nMycetozoan\" with a \"Copper Sickle\"."
  },
  {
   "id": "sq009_08_001.004",
   "box": "notice",
   "jp": "銅の草刈鎌を３個手に入れた。",
-  "en": ""
+  "en": "You got 3 Copper Sickles."
  }
 ]

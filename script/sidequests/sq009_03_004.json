@@ -4,39 +4,39 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『秘奥義』について説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout \"Mystic Artes\"?"
  },
  {
   "id": "sq009_03_004.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_03_004.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_03_004.003",
   "speaker": "――――",
   "box": "line",
   "jp": "全ての職業において、ＬＶ４５以上で、\n『秘奥義』が使用可能となります",
-  "en": ""
+  "en": "In every class, you can use a\n\"Mystic Arte\" from level 45 on."
  },
  {
   "id": "sq009_03_004.004",
   "speaker": "――――",
   "box": "line",
   "jp": "『秘奥義』は、オーバーリミッツ中に奥義、\nもしくは術を使っている最中に\n○ボタンを押し続けると発動出来ます",
-  "en": ""
+  "en": "To use a \"Mystic Arte\", hold the\nCircle button while using an arcane\narte or spell during Over Limit."
  },
  {
   "id": "sq009_03_004.005",
   "speaker": "――――",
   "box": "line",
   "jp": "なお、テイルズキャラクターや傭兵も、\nＬＶ４５以上で『秘奥義』が使えるように\nなります",
-  "en": ""
+  "en": "Tales characters and\nmercenaries can also use\n\"Mystic Artes\" from level 45 on."
  }
 ]

@@ -4,39 +4,39 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『インフィニティジャム』について\n説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout the \"Infinity Jam\"?"
  },
  {
   "id": "sq009_03_003.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_03_003.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_03_003.003",
   "speaker": "――――",
   "box": "line",
   "jp": "オーバーリミッツ中、Ｌ＋Ｒボタンを押すと\n『連携攻撃』を発動出来ます。\nこれを『インフィニティジャム』といいます",
-  "en": ""
+  "en": "Press L+R during Over Limit to\nlaunch a \"linked attack\". This\nis called an \"Infinity Jam\"."
  },
  {
   "id": "sq009_03_003.004",
   "speaker": "――――",
   "box": "line",
   "jp": "『インフィニティジャム』中には、Ｒボタンで\n操作する人を変更出来、ゲージがなくなるまで、\nずっと攻撃を続けられます",
-  "en": ""
+  "en": "In an \"Infinity Jam\", press R to\nchange who you control. Attack all\nyou like until the gauge is empty."
  },
  {
   "id": "sq009_03_003.005",
   "speaker": "――――",
   "box": "line",
   "jp": "うまく攻撃をつなぐ事が出来れば、\nゲージが増えて、より長く攻撃する事が\n可能です",
-  "en": ""
+  "en": "If you link your attacks well,\nthe gauge will fill, and you\ncan keep attacking for longer."
  }
 ]

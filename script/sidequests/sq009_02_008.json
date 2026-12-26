@@ -4,53 +4,53 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『優先行動』について説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout \"Priority Actions\"?"
  },
  {
   "id": "sq009_02_008.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_02_008.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_02_008.003",
   "speaker": "――――",
   "box": "line",
   "jp": "作戦だけでは、細かく動く事がなかったり\n出来ない行動があったりします",
-  "en": ""
+  "en": "With tactics alone, members\nmay not act in detail, and there\nare some things they can't do."
  },
  {
   "id": "sq009_02_008.004",
   "speaker": "――――",
   "box": "line",
   "jp": "そんな時には、『優先行動』に『思考』を\n設定してあげるといいでしょう",
-  "en": ""
+  "en": "At times like that, try setting\nan \"AI\" as a \"Priority Action\"."
  },
  {
   "id": "sq009_02_008.005",
   "speaker": "――――",
   "box": "line",
   "jp": "例えば『アップルグミを使え』なら\n普段は道具は使わないメンバーが、\n道具を使って回復してくれたりします",
-  "en": ""
+  "en": "With \"Use Apple Gels\", for example,\na member who doesn't normally use\nitems will heal with them."
  },
  {
   "id": "sq009_02_008.006",
   "speaker": "――――",
   "box": "line",
   "jp": "『同じ敵を狙え』なら、\nターゲットしている敵を\n攻撃してくれたりします",
-  "en": ""
+  "en": "With \"Target the Same Foe\", a\nmember will attack the enemy\nthat you are targeting."
  },
  {
   "id": "sq009_02_008.007",
   "speaker": "――――",
   "box": "line",
   "jp": "『優先行動』に設定出来る『思考』は、\nグレードショップで入手する事が出来ます",
-  "en": ""
+  "en": "You can get \"AI\" to set as \"Priority\nActions\" at the Grade Shop."
  }
 ]

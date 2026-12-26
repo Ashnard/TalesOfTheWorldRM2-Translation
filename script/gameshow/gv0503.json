@@ -4,28 +4,28 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "よぉ、待ってたぜ",
-  "en": ""
+  "en": "Hey there! Been waiting for you."
  },
  {
   "id": "gv0503.001",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おっと、何処に行かれるのですか？",
-  "en": ""
+  "en": "Oh my. Going somewhere?"
  },
  {
   "id": "gv0503.002",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ま、ここまでご足労願ったのは\n他でもねーんだけどよ",
-  "en": ""
+  "en": "Now, we didn't drag you\nout here for nothing."
  },
  {
   "id": "gv0503.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ええ、大した用事ではありません",
-  "en": ""
+  "en": "Indeed. It is a trifling matter."
  },
  {
   "id": "gv0503.004",
@@ -39,14 +39,14 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "「私をどうするつもりだ？」\nとか言いたげだな",
-  "en": ""
+  "en": "You've got that look. \"What\nare you going to do with me?\""
  },
  {
   "id": "gv0503.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうですか？\n「なぜＧＶをドタキャンしたのか？」\nと問うた表情のように見えます",
-  "en": ""
+  "en": "Really? I read it as \"Why did you\nbail on GV at the last minute?\""
  },
  {
   "id": "gv0503.007",
@@ -60,56 +60,56 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "…まあ、どっちでもいいけどさ",
-  "en": ""
+  "en": "Eh, close enough."
  },
  {
   "id": "gv0503.009",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "こうなりゃ、俺さま達でこの作品を\n乗っ取っちまえばいいじゃん？\nそうすりゃ、毎日「ＧＶ」日和だぜ",
-  "en": ""
+  "en": "How about we take over this\ngame? Then every day's a GV day!"
  },
  {
   "id": "gv0503.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "幸い、世界樹の危機は去りました。\nつまりディセンダーたるあなたの役目は\nもう無いと見て問題ありません",
-  "en": ""
+  "en": "The World Tree is safe. We\nmay safely conclude your\nduties as Descender are over."
  },
  {
   "id": "gv0503.011",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "「負」の影響もなさそうだしな",
-  "en": ""
+  "en": "No sign of negativity\nat work, either."
  },
  {
   "id": "gv0503.012",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "…ときどき忘れちまいそうになるけど\nほら、一応あのＧＶってさぁ\n「負」の影響かどうか調査だったのよね",
-  "en": ""
+  "en": "Even I forget sometimes, but\nGV was an investigation into\nthe effects of negativity."
  },
  {
   "id": "gv0503.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "調査の結果、\n「負」を要因にした行動ではないと\n我々は判断しました",
-  "en": ""
+  "en": "Our findings indicate\nthat negativity played\nno part in those actions."
  },
  {
   "id": "gv0503.014",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "だからさ、これからは\n俺さま達に主役の座を譲って、\nもうゆっくりすりゃいいんじゃないか？",
-  "en": ""
+  "en": "So pass us the starring role.\nYou've earned a nice long break!"
  },
  {
   "id": "gv0503.015",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "お話の盛り上がりとして、\nやはりここではこういう展開が\n王道かと思いまして",
-  "en": ""
+  "en": "At this point in the story,\ntradition practically\ndemands a dramatic twist."
  },
  {
   "id": "gv0503.016",
@@ -123,34 +123,34 @@
   "speaker": "ゼロス",
   "box": "line",
   "jp": "…って、自分の状況\nわかってんのかぁ？",
-  "en": ""
+  "en": "You DO get what's\ngoing on here, right?"
  },
  {
   "id": "gv0503.018",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "では慣例に則り、これから\nセーブや戦闘準備の時間を設けます",
-  "en": ""
+  "en": "As tradition dictates, we'll give you\ntime to save and prepare for battle."
  },
  {
   "id": "gv0503.019",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ここで待ってっから。\n始めたいなら、\n俺さま達の前まで来てちょーだいな",
-  "en": ""
+  "en": "We'll wait here. When\nyou're ready, step right up!"
  },
  {
   "id": "gv0503.020",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "あ、無視して帰ってもいいけど、\n…ソレ、ちょっと寂しいからなっ！\n後で絶対戻って来いよ！",
-  "en": ""
+  "en": "You can go home and ignore\nus, but... we'd get lonely!\nPromise you'll come back!"
  },
  {
   "id": "gv0503.021",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "では、後ほど",
-  "en": ""
+  "en": "Until then."
  }
 ]

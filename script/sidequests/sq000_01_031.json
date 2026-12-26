@@ -3,144 +3,144 @@
   "id": "sq000_01_031.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_01_031.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_01_031.002",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "やっぱり、○○が持ってるの\nレモン…だよね",
-  "en": ""
+  "en": "I knew it. That's a lemon you've\ngot there, ○○... right?"
  },
  {
   "id": "sq000_01_031.003",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "えっ、くれるの？\nラッキー☆",
-  "en": ""
+  "en": "Huh, you're giving it to me? Lucky!"
  },
  {
   "id": "sq000_01_031.004",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "じゃあ、今まで集めた材料の中に\nレモンの皮を入れて…っと\nチェスターってば、手伝ってよ",
-  "en": ""
+  "en": "Okay, I add the lemon peel to\neverything we've gathered, and...\nChester, come on, help me!"
  },
  {
   "id": "sq000_01_031.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "いい香りだな。\n今まで集めた素材の匂いが絡みあって",
-  "en": ""
+  "en": "That's a nice scent. All\nthe things we've gathered\nare blending together."
  },
  {
   "id": "sq000_01_031.006",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ふー。\nようやくポプリの完成ね。\nあとは、これをアミィちゃんに届けるだけ",
-  "en": ""
+  "en": "Whew. The potpourri's\nfinally done. Now all that's\nleft is to get it to Ami."
  },
  {
   "id": "sq000_01_031.007",
   "speaker": "チェスター",
   "box": "line",
   "jp": "えっ？",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "sq000_01_031.008",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "だから、これを妹のアミィちゃんに\nプレゼントしなさいよ",
-  "en": ""
+  "en": "I'm saying, give this to Ami.\nIt's a present for your sister."
  },
  {
   "id": "sq000_01_031.009",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "心配するのもいいけどさ、\nチェスターにもアミィちゃんの為に\nこうやって出来る事があるんだし…",
-  "en": ""
+  "en": "It's fine to worry, but there\nare things you can do for Ami\ntoo, Chester, just like this..."
  },
  {
   "id": "sq000_01_031.010",
   "box": "other",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "sq000_01_031.011",
   "speaker": "チェスター",
   "box": "line",
   "jp": "そっか、ありがとうアーチェ。\nアミィ、このプレゼント、喜ぶと思う",
-  "en": ""
+  "en": "I see... Thanks, Arche. I think\nAmi's going to love this present."
  },
  {
   "id": "sq000_01_031.012",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "そりゃ、喜ぶでしょ。\nあんたの手作りだもん",
-  "en": ""
+  "en": "Well, of course she will. You\nmade it with your own hands."
  },
  {
   "id": "sq000_01_031.013",
   "speaker": "チェスター",
   "box": "line",
   "jp": "だから、手伝わせてたのか。\n秘密にしておく事はなかったのによ",
-  "en": ""
+  "en": "So that's why you made me\nhelp. There was no need to\nkeep it a secret, you know."
  },
  {
   "id": "sq000_01_031.014",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あんたにも喜んでもらえればって\nちょっと思ったからさ…",
-  "en": ""
+  "en": "I just thought, you know, it\nmight make you happy too..."
  },
  {
   "id": "sq000_01_031.015",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ありがとう、アーチェ。\nオレより、アミィの事を思ってたのは\nおまえの方だったな",
-  "en": ""
+  "en": "Thank you, Arche. You\nwere the one really thinking\nof Ami, more than I was."
  },
  {
   "id": "sq000_01_031.016",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "んじゃ、協力した\n○○にもお礼ね",
-  "en": ""
+  "en": "Okay, now we should thank\n○○ for helping, too."
  },
  {
   "id": "sq000_01_031.017",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ああ、ありがとう○○",
-  "en": ""
+  "en": "Yeah. Thank you, ○○."
  },
  {
   "id": "sq000_01_031.018",
   "speaker": "チェスター",
   "box": "line",
   "jp": "妹と離れていても、\nこうして出来る事をやればいいんだな",
-  "en": ""
+  "en": "Even when I'm far from my\nsister, I just have to do\nwhat I can for her, like this."
  },
  {
   "id": "sq000_01_031.019",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ありがとう、○○。\nおかげで、チェスターも元気に\nなってくれそうだし",
-  "en": ""
+  "en": "Thank you, ○○. It looks\nlike Chester's going to\ncheer up, all thanks to you."
  },
  {
   "id": "sq000_01_031.020",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "色々付き合ってもらって、\n助かったよ。\nんじゃ、また何かあったらよろしくね☆",
-  "en": ""
+  "en": "Thanks for coming along for\nall sorts of things. You were\na big help. See you next time!"
  }
 ]

@@ -4,671 +4,671 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "そうそう。\n他の仲間とも、\n挨拶をしておいてくださいね",
-  "en": ""
+  "en": "Oh, yes. Be sure to introduce\nyourself to the rest of the crew."
  },
  {
   "id": "npc_mapShip_f0.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "さあ。\nこれから、バリバリ働いてくださいよ！",
-  "en": ""
+  "en": "Well, then. I look forward\nto seeing you hard at work!"
  },
  {
   "id": "npc_mapShip_f0.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "このチャンスを逃すべきではありません！\n早く、グランマニエの方々を救出して、\nこの船の名をあげましょう！",
-  "en": ""
+  "en": "We must seize this chance!\nRescue the people of Grandmanier\nand make our ship famous!"
  },
  {
   "id": "npc_mapShip_f0.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "全く、何です、あの人は！！\n助けてやったというのに、\n失礼にも程があります",
-  "en": ""
+  "en": "Honestly, what is WITH that person!?\nAfter we went to the trouble of a\nrescue! There are limits to rudeness."
  },
  {
   "id": "npc_mapShip_f0.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "うんうん。\nこのままギルドが大きくなれば\n海賊としての活動も夢じゃありません！",
-  "en": ""
+  "en": "Yes, yes! If the guild keeps growing,\nmy dream of piracy may yet come true!"
  },
  {
   "id": "npc_mapShip_f0.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "ガイさんとティアさんが、\n船を出ていることですか？\n知ってますよ…",
-  "en": ""
+  "en": "Guy and Tear leaving\nthe ship? Yes, I know..."
  },
  {
   "id": "npc_mapShip_f0.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "ジェイドさんたら、ボクに断りもなく！\n勝手にもうっ！！",
-  "en": ""
+  "en": "That Jade! Without so much as a word to\nme! Doing just as he pleases, honestly!!"
  },
  {
   "id": "npc_mapShip_f0.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "せわしいですねぇ…。\n急に人の出入りが増えて",
-  "en": ""
+  "en": "What a bustle... Suddenly there are\npeople coming and going at all hours."
  },
  {
   "id": "npc_mapShip_f0.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "手下が増えるのは結構ですけど。\n船長はボクだってこと、\n皆さん忘れないで下さいよ！",
-  "en": ""
+  "en": "More hands are always welcome.\nJust remember who the captain is!"
  },
  {
   "id": "npc_mapShip_f0.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "船が強化されるのはいいんですけど。\n…ちゃんと上手く扱ってくれるんでしょうかね。\nまあ、ここは手下を信じましょう",
-  "en": ""
+  "en": "Upgrading the ship is all very\nwell, but can they do it\nproperly? I must trust my crew."
  },
  {
   "id": "npc_mapShip_f0.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "船の改造が無事に済んで、\n行動範囲も広がりましたね",
-  "en": ""
+  "en": "The refit went smoothly. We\ncan sail farther afield now."
  },
  {
   "id": "npc_mapShip_f0.011",
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたが記憶を取り戻せば、\n故郷へ送ることは出来るんですが。\nそうですか、まだ戻りませんか…",
-  "en": ""
+  "en": "Once your memory returns, we can\ntake you home. Still no luck, I see..."
  },
  {
   "id": "npc_mapShip_f0.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "どうです、今の船の乗り心地は！\n快適でしょう。\nこれがアイフリードの遺産ですよ",
-  "en": ""
+  "en": "How do you like the ride now? Smooth\nsailing! That's Aifread's legacy for you."
  },
  {
   "id": "npc_mapShip_f0.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "うーん、今日の航海日誌には\nなんて書こうかなぁ…",
-  "en": ""
+  "en": "Hmm. What shall I put\nin today's ship's log?"
  },
  {
   "id": "npc_mapShip_f0.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "クレスさんの話、聞きました？\n「噂に聞いていた通りの\n　アドリビトム」だって",
-  "en": ""
+  "en": "Did you hear what Cress said? \"Ad\nLibitum is just what the rumors say it is\"!"
  },
  {
   "id": "npc_mapShip_f0.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "いやぁ、方々でこのギルドは\n有名になってるみたいですね",
-  "en": ""
+  "en": "Well, well! Our guild seems to be\nmaking a name for itself far and wide."
  },
  {
   "id": "npc_mapShip_f0.016",
   "speaker": "チャット",
   "box": "line",
   "jp": "機械って…崇高です",
-  "en": ""
+  "en": "Machines are... sublime."
  },
  {
   "id": "npc_mapShip_f0.017",
   "speaker": "チャット",
   "box": "line",
   "jp": "たまには、仲間からの評価でも\n確認してみませんか？\n気になったらボクに聞いてくださいね",
-  "en": ""
+  "en": "Curious what your companions\nthink of you? Ask me any time."
  },
  {
   "id": "npc_mapShip_f0.018",
   "speaker": "チャット",
   "box": "line",
   "jp": "そろそろ、新しい土地から\n依頼が来ないかなぁ",
-  "en": ""
+  "en": "I do hope a request comes in\nfrom somewhere new soon."
  },
  {
   "id": "npc_mapShip_f0.019",
   "speaker": "チャット",
   "box": "line",
   "jp": "まあ、その為にはもっと働いて\nアドリビトムの名を広めないと\nいけないんですけどね",
-  "en": ""
+  "en": "Well, for that, we'll have to work harder\nand spread the name of Ad Libitum."
  },
  {
   "id": "npc_mapShip_f0.020",
   "speaker": "チャット",
   "box": "line",
   "jp": "手下達の外出は、ボクは許可してないのに。\nまた勝手にジェイドさんが判断したんですね。\n越権行為ですよ、まったく！",
-  "en": ""
+  "en": "I never let my underlings go out. So\nJade decided it on his own again. That\noversteps his authority. Honestly!"
  },
  {
   "id": "npc_mapShip_f0.021",
   "speaker": "チャット",
   "box": "line",
   "jp": "パニールさん、何だか元気がない\nみたいですけれど…。\n様子を見に食堂へ行ってもらえませんか？",
-  "en": ""
+  "en": "Panille doesn't seem to be in very\ngood spirits... Would you go to the\nDining Room and see how she is?"
  },
  {
   "id": "npc_mapShip_f0.022",
   "speaker": "チャット",
   "box": "line",
   "jp": "ショー・コーロンさんからの人探しの依頼…。\n行き先は、カレンズ諸島ですけど、その地域の\n一体どこに行けばいいのやら",
-  "en": ""
+  "en": "Show Colon wants us to find\nsomeone in the Currants Islands.\nBut where in the islands?"
  },
  {
   "id": "npc_mapShip_f0.023",
   "speaker": "チャット",
   "box": "line",
   "jp": "捜索対象がいる場所が特定出来て、\n助かりました。\nでも、あそこは危険な場所なんですよ",
-  "en": ""
+  "en": "I'm glad we've pinned down where to\nlook. It's a dangerous place, though."
  },
  {
   "id": "npc_mapShip_f0.024",
   "speaker": "チャット",
   "box": "line",
   "jp": "なんだか、グッタリと疲れてしまいました。\nああ、ボクは判断を間違ったんじゃ…。\nあんな変な人を手下に引き取るなんて…",
-  "en": ""
+  "en": "I feel utterly drained. Oh, did I\nmake the wrong call? Taking on\nsuch an oddball as an underling..."
  },
  {
   "id": "npc_mapShip_f0.025",
   "speaker": "チャット",
   "box": "line",
   "jp": "持ち込まれたラルヴァが、\nここで暴発したりはしませんよね…",
-  "en": ""
+  "en": "The ralva they brought aboard\nwon't go off in here... will it?"
  },
  {
   "id": "npc_mapShip_f0.026",
   "speaker": "チャット",
   "box": "line",
   "jp": "扱うのが、あのハロルドさんだったら\n怖いんですけど…",
-  "en": ""
+  "en": "Knowing that Harold is the one\nhandling it is what scares me..."
  },
  {
   "id": "npc_mapShip_f0.027",
   "speaker": "チャット",
   "box": "line",
   "jp": "早くジャニスさんの狙いを阻止しなければ、\n取り返しのつかないことになります",
-  "en": ""
+  "en": "If we don't put a stop to\nJanis's scheme soon, it will be\ntoo late to undo the damage."
  },
  {
   "id": "npc_mapShip_f0.028",
   "speaker": "チャット",
   "box": "line",
   "jp": "世界樹の根は固く、人の手では\n傷つけられるものではないし、\n心配することではないのですが…",
-  "en": ""
+  "en": "The World Tree's roots are too\nhard for human hands to harm, so\nthere's no need to worry, but..."
  },
  {
   "id": "npc_mapShip_f0.029",
   "speaker": "チャット",
   "box": "line",
   "jp": "ラルヴァを発明したジャニスさんでしたら、\n万が一ということも考えられますね",
-  "en": ""
+  "en": "This is Janis, the man who invented\nralva. We can't rule out the worst."
  },
  {
   "id": "npc_mapShip_f0.030",
   "speaker": "チャット",
   "box": "line",
   "jp": "ハァ…、アドリビトムが有名になって\n依頼が増えたのはいいですけれど。\nなかなか全部の依頼をさばけませんね",
-  "en": ""
+  "en": "Sigh... It's nice that Ad Libitum's\nfame brings in more requests, but\nwe can hardly handle them all."
  },
  {
   "id": "npc_mapShip_f0.031",
   "speaker": "チャット",
   "box": "line",
   "jp": "もうっ！\n落ち込んでいてもしょうがありませんよ。\nほら、そういう時には仕事です！",
-  "en": ""
+  "en": "Oh, honestly! It's no use moping about.\nNow then, the best cure for that is work!"
  },
  {
   "id": "npc_mapShip_f0.032",
   "speaker": "チャット",
   "box": "line",
   "jp": "ハロルドさんも無断外出するし…、\n規律が乱れています。\nボクが船長だってこと、みんな忘れてませんか？",
-  "en": ""
+  "en": "Now Harold goes out without leave,\ntoo... Discipline is slipping. Has everyone\nforgotten that I'm the captain?"
  },
  {
   "id": "npc_mapShip_f0.033",
   "speaker": "チャット",
   "box": "line",
   "jp": "ディセンダーなんて、本当にいると思いますか？\nリフィルさんも、意外と子どもみたいな所が\nあるんですね",
-  "en": ""
+  "en": "Do you believe there's really such a\nthing as the Descender? Raine has a\nsurprisingly childish side, doesn't she?"
  },
  {
   "id": "npc_mapShip_f0.034",
   "speaker": "チャット",
   "box": "line",
   "jp": "ガレットは今、真冬の時期です。\nただでさえ寒い所なのに、\n一番厳しい気候でしょうね",
-  "en": ""
+  "en": "It's midwinter in Galette now. It's\na cold place to begin with, and\nthis must be the harshest season."
  },
  {
   "id": "npc_mapShip_f0.035",
   "speaker": "チャット",
   "box": "line",
   "jp": "まさか…、あなたがディセンダー？\n何かの間違いだと思いたいところですが…。\nどう見たって普通の人ですし…",
-  "en": ""
+  "en": "You, the Descender...? I'd like\nto think it's some mistake. You\nlook perfectly ordinary to me..."
  },
  {
   "id": "npc_mapShip_f0.036",
   "speaker": "チャット",
   "box": "line",
   "jp": "捜索対象になっているビクターさんの家は、\n大きな金融業をしてるそうです。\n報酬もさぞ、大きいでしょうね",
-  "en": ""
+  "en": "I hear Victor, the man we're to\nsearch for, is from a big banking\nfamily. The reward must be big too."
  },
  {
   "id": "npc_mapShip_f0.037",
   "speaker": "チャット",
   "box": "line",
   "jp": "世界中からの依頼で、あちこち\n飛ぶことになりますが、この船なら\nあっという間ですね",
-  "en": ""
+  "en": "With requests from all over the\nworld, we'll be flying everywhere.\nIn this ship, it takes no time at all."
  },
  {
   "id": "npc_mapShip_f0.038",
   "speaker": "チャット",
   "box": "line",
   "jp": "また改造が始まりましたね。\n船に尽くしてくれる従順な部下がいて\nボクは幸せです",
-  "en": ""
+  "en": "They're remodeling again, I see.\nWith obedient underlings so devoted\nto the ship, I'm a happy captain."
  },
  {
   "id": "npc_mapShip_f0.039",
   "speaker": "チャット",
   "box": "line",
   "jp": "改造が終わりました。\nこれで、この船で行けないところは\nありません！",
-  "en": ""
+  "en": "The remodeling is finished. Now\nthere's nowhere this ship can't go!"
  },
  {
   "id": "npc_mapShip_f0.040",
   "speaker": "チャット",
   "box": "line",
   "jp": "甲板へは\nもう行ってきたのですか？",
-  "en": ""
+  "en": "Have you been up to the deck yet?"
  },
  {
   "id": "npc_mapShip_f0.041",
   "speaker": "チャット",
   "box": "line",
   "jp": "カノンノさん、\n顔色が真っ青だったけれど\n大丈夫なんでしょうか…",
-  "en": ""
+  "en": "Kanonno was white as a sheet.\nI do hope she's all right..."
  },
  {
   "id": "npc_mapShip_f0.042",
   "speaker": "チャット",
   "box": "line",
   "jp": "あの海上に現れた遺跡みたいなの…。\nあれ？　遺跡でいいですっけ？\n実際は何なんでしょう？",
-  "en": ""
+  "en": "That ruin-like thing that rose\nfrom the sea... Wait, is \"ruin\"\neven right? What is it, really?"
  },
  {
   "id": "npc_mapShip_f0.043",
   "speaker": "チャット",
   "box": "line",
   "jp": "何だか、しんみりした顔をしていますね。\nまあ、その…、カノンノさんの事なんで\nしょうけど",
-  "en": ""
+  "en": "You're looking rather glum. Well, I,\ner... I suppose it's about Kanonno."
  },
  {
   "id": "npc_mapShip_f0.044",
   "speaker": "チャット",
   "box": "line",
   "jp": "海底にまで仕事に出向けるように\nなりましたね。\nふふふ、また一層依頼が増えるはずです",
-  "en": ""
+  "en": "Now we can even go to work on\nthe seafloor. Heh heh heh, that's\nsure to bring in still more requests."
  },
  {
   "id": "npc_mapShip_f0.045",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクはこの事を各国に通達する為に文書を\n書くので、海底には同行出来ません",
-  "en": ""
+  "en": "I have documents to write to\nnotify every country of this, so I\ncan't go with you to the sea floor."
  },
  {
   "id": "npc_mapShip_f0.046",
   "speaker": "チャット",
   "box": "line",
   "jp": "世界樹はどうなるんでしょう。\nけど、今は、学者チームの言うことを\n信じるしかないですよね",
-  "en": ""
+  "en": "What will become of the World\nTree? For now, I suppose we can\nonly trust what our scholars say."
  },
  {
   "id": "npc_mapShip_f0.047",
   "speaker": "チャット",
   "box": "line",
   "jp": "あのジャニス・カーンの力を\n借りることになるなんて。\n学者の考えることは、ボクにはわかりません",
-  "en": ""
+  "en": "To think we'd be borrowing the\nskills of Janis Kahn. I'll never\nunderstand how scholars think."
  },
  {
   "id": "npc_mapShip_f0.048",
   "speaker": "チャット",
   "box": "line",
   "jp": "世界樹を回復させるまで、\nあと一歩ですね。\nこうなったら、学者チームを信じましょう",
-  "en": ""
+  "en": "One more step and the World\nTree will recover. At this point,\nlet's put our faith in the scholars."
  },
  {
   "id": "npc_mapShip_f0.049",
   "speaker": "チャット",
   "box": "line",
   "jp": "ちゃんと休んでますか？\nディセンダーといえど、あなたはボクの手下\nなんですから、健康管理に気をつけて下さい",
-  "en": ""
+  "en": "Are you getting enough rest?\nDescender or not, you're my underling,\nso do look after your health."
  },
  {
   "id": "npc_mapShip_f0.050",
   "speaker": "チャット",
   "box": "line",
   "jp": "あなたの働きが、大きな成果をもたらしました。\nけど、まだ問題は残ってます。\n気を抜かないで頑張ってくださいね",
-  "en": ""
+  "en": "Your work has brought great\nresults. But there are still problems\nleft, so don't let your guard down."
  },
  {
   "id": "npc_mapShip_f0.051",
   "speaker": "チャット",
   "box": "line",
   "jp": "科学部屋で、話し合いが\n行われてるみたいですね。\nあなたも行ってみてはどうです？",
-  "en": ""
+  "en": "They seem to be holding a\ndiscussion in the Science Lab.\nWhy don't you go and join them?"
  },
  {
   "id": "npc_mapShip_f0.052",
   "speaker": "チャット",
   "box": "line",
   "jp": "精霊の世界へ接触するだなんて、\n本当に可能なんでしょうかね？",
-  "en": ""
+  "en": "Making contact with the\nworld of the spirits... Can that\nreally be done, I wonder?"
  },
  {
   "id": "npc_mapShip_f0.053",
   "speaker": "チャット",
   "box": "line",
   "jp": "あぁ…、船長としてのボクに\n落ち度があったんでしょうか。\n三人とも一体どこに行ったんでしょう",
-  "en": ""
+  "en": "Ohh... Was I at fault somehow,\nas captain? Where in the world\nhave the three of them gone?"
  },
  {
   "id": "npc_mapShip_f0.054",
   "speaker": "チャット",
   "box": "line",
   "jp": "まずは、クロエさんだけでも\n連れて帰ることが出来れば…",
-  "en": ""
+  "en": "If we could at least\nbring Chloe back first..."
  },
  {
   "id": "npc_mapShip_f0.055",
   "speaker": "チャット",
   "box": "line",
   "jp": "クロエさんが戻って来て、安心しました。\nその、ボクも何か気付いてやれば\nよかったと、今では思います",
-  "en": ""
+  "en": "I'm relieved Chloe is back. Um,\nlooking back now, I wish I'd\nnoticed something was wrong, too."
  },
  {
   "id": "npc_mapShip_f0.056",
   "speaker": "チャット",
   "box": "line",
   "jp": "あとの二人…。\nファラさんとアニスさんは\nどこにいるのでしょう…",
-  "en": ""
+  "en": "Two more to go... I wonder\nwhere Farah and Anise are..."
  },
  {
   "id": "npc_mapShip_f0.057",
   "speaker": "チャット",
   "box": "line",
   "jp": "誰か…、ファラさんの捜索を。\nお願いします！",
-  "en": ""
+  "en": "Somebody... Please, go\nand search for Farah!"
  },
  {
   "id": "npc_mapShip_f0.058",
   "speaker": "チャット",
   "box": "line",
   "jp": "ファラさん、無事でしょうか…",
-  "en": ""
+  "en": "I hope Farah is safe..."
  },
  {
   "id": "npc_mapShip_f0.059",
   "speaker": "チャット",
   "box": "line",
   "jp": "科学部屋で、ハロルドさんがお待ちですよ。\n何でも…、緊急を要するとか\n言ってましたっけ…",
-  "en": ""
+  "en": "Harold is waiting for you in the Science\nLab. She said it was... urgent, I believe..."
  },
  {
   "id": "npc_mapShip_f0.060",
   "speaker": "チャット",
   "box": "line",
   "jp": "ファラさんを連れて帰ってくれて、\nありがとうございます…。\nあとは、アニスさんですね",
-  "en": ""
+  "en": "Thank you for bringing Farah\nback... That just leaves Anise."
  },
  {
   "id": "npc_mapShip_f0.061",
   "speaker": "チャット",
   "box": "line",
   "jp": "カノンノさん、…うわ言で\nあなたの名を呼んでいました。\n医務室へ様子を見に行ってみてはどうですか？",
-  "en": ""
+  "en": "Kanonno was... calling your name\nin her sleep. Why don't you go to\nthe Infirmary and see how she is?"
  },
  {
   "id": "npc_mapShip_f0.062",
   "speaker": "チャット",
   "box": "line",
   "jp": "カノンノさんの様態はどうですか？\nだいぶ、自分のマナを消費して、\n弱っているみたいですから…",
-  "en": ""
+  "en": "How is Kanonno doing? She's\nused up so much of her own mana,\nand she seems very weak..."
  },
  {
   "id": "npc_mapShip_f0.063",
   "speaker": "チャット",
   "box": "line",
   "jp": "ようやく、アニスさんの居場所が\nわかったのですね。\nカノンノさんもよく頑張ってくれました",
-  "en": ""
+  "en": "So we finally know where Anise\nis. Kanonno did very well, too."
  },
  {
   "id": "npc_mapShip_f0.064",
   "speaker": "チャット",
   "box": "line",
   "jp": "とにかく、みんな戻ってきてくれて\nほっとしましたよ。\nまだ、問題は残っていますけれど…",
-  "en": ""
+  "en": "Anyway, I'm relieved that\neveryone's back. Though we\nstill have problems to solve..."
  },
  {
   "id": "npc_mapShip_f0.065",
   "speaker": "チャット",
   "box": "line",
   "jp": "ひょっとして、カノンノさんは自分がもう\n長くはないことを悟っているとか…。\nすみません、今のはボクの勝手な思い込みです",
-  "en": ""
+  "en": "Could it be that Kanonno knows\nshe doesn't have long left...? I'm\nsorry. That's just my imagination."
  },
  {
   "id": "npc_mapShip_f0.066",
   "speaker": "チャット",
   "box": "line",
   "jp": "早く甲板に向かいましょう",
-  "en": ""
+  "en": "Let's hurry to the deck."
  },
  {
   "id": "npc_mapShip_f0.067",
   "speaker": "チャット",
   "box": "line",
   "jp": "とうとう、この船があるべき姿になるんだ。\nご先祖様の航海日記にあるように、\n宇宙へも行けるようになるんですね…",
-  "en": ""
+  "en": "The ship will be as it was meant\nto be at last. We'll even reach\nspace, as in my ancestor's log..."
  },
  {
   "id": "npc_mapShip_f0.068",
   "speaker": "チャット",
   "box": "line",
   "jp": "これで、あのネガティブ・ネストへ\n赴くことが出来ますね",
-  "en": ""
+  "en": "Now we can set out\nfor the Negative Nest."
  },
  {
   "id": "npc_mapShip_f0.069",
   "speaker": "チャット",
   "box": "line",
   "jp": "ネガティブ・ネストを討つのが、\n最後の仕事じゃありませんからね！\nそこのところ、忘れないでくださいよ！",
-  "en": ""
+  "en": "Taking down the Negative\nNest is NOT your last job!\nSee that you don't forget it!"
  },
  {
   "id": "npc_mapShip_f0.070",
   "speaker": "チャット",
   "box": "line",
   "jp": "さあ、仕事に励んでください。\n今や、このアドリビトムを\n知らない人はいませんよ！",
-  "en": ""
+  "en": "Now then, off to work with you.\nThese days, there's nobody\nwho hasn't heard of Ad Libitum!"
  },
  {
   "id": "npc_mapShip_f0.071",
   "speaker": "コングマン",
   "box": "line",
   "jp": "○○！\nここで会ったが１００年目！\nさあ、俺様と勝負しろっ！！",
-  "en": ""
+  "en": "○○! Your luck's run out,\nnow that I've found ya! Come\non, fight the great Kongman!!"
  },
  {
   "id": "npc_mapShip_f0.072",
   "speaker": "コングマン",
   "box": "line",
   "jp": "…てえ行きてえトコだったがよ、\nここの連中が困ってるみてえだし、片ぁつくまで\nおめえとの再戦は待っといてやらあ！",
-  "en": ""
+  "en": "...is what I'd LIKE to say, but the\nfolks here are in a fix. Our rematch\ncan wait till that's settled!"
  },
  {
   "id": "npc_mapShip_f0.073",
   "speaker": "コングマン",
   "box": "line",
   "jp": "ふんっ、ふんっ！　よし、次は腕立てだ！\n鍛え上げられた肉体は、決して裏切らない！\n再戦が楽しみだなあ！　ガハハハハ！",
-  "en": ""
+  "en": "Hngh! Hngh! Right, push-ups next! A\nwell-trained body never betrays ya!\nCan't wait for our rematch! Gahahaha!"
  },
  {
   "id": "npc_mapShip_f0.074",
   "speaker": "コングマン",
   "box": "line",
   "jp": "フィリアさん…、なんと可憐で麗しいお方よ…。\n○○！　てめえは、フィリアさんを\n困らせるようなこたあ、してねえだろうな！？",
-  "en": ""
+  "en": "Miss Philia... So sweet, so lovely...\n○○! You ain't been giving\nMiss Philia any trouble, have ya!?"
  },
  {
   "id": "npc_mapShip_f0.075",
   "speaker": "コングマン",
   "box": "line",
   "jp": "スタンの妹なんだってな、あの嬢ちゃん。\nなんか見覚えがあるような気がすんだが…。\nまあ、気のせいだろうな！　ガハハハハ！",
-  "en": ""
+  "en": "I hear that little lady's Stahn's sister.\nFeels like I've seen her somewhere...\nEh, must be nothing! Gahahaha!"
  },
  {
   "id": "npc_mapShip_f0.076",
   "speaker": "コングマン",
   "box": "line",
   "jp": "おめえ、あのデケェのに\nビビッてんじゃねえだろな？",
-  "en": ""
+  "en": "Hey, you ain't getting cold feet over\nthat whopping big thing, are ya?"
  },
  {
   "id": "npc_mapShip_f0.077",
   "speaker": "コングマン",
   "box": "line",
   "jp": "いつなんどき、どんなところでも\nチャンピオンとして振舞う。\nそれが、真のチャンピオンの姿だっ！",
-  "en": ""
+  "en": "Any time, any place, carry\nyourself like a champion! That's\nwhat makes a TRUE champion!"
  },
  {
   "id": "npc_mapShip_f0.078",
   "speaker": "コングマン",
   "box": "line",
   "jp": "お、俺様の前のチャンピオン、だと…？\nお、おめえはそんなの知る必要ねえ！\n俺様との再戦の事だけ、考えとけってんだ！",
-  "en": ""
+  "en": "Th-The champion before me...? Y-You\ndon't need to know about that! Just\nthink about our rematch, got it!?"
  },
  {
   "id": "npc_mapShip_f0.079",
   "speaker": "コングマン",
   "box": "line",
   "jp": "俺様くれえにもなりゃあ、転職せずとも\nどんな武具でも使いこなせるがよ、\n一番頼りになんのは、鍛え抜いたこの肉体だな！",
-  "en": ""
+  "en": "The great Kongman can use any gear\nwithout changing class! But what I\ncount on most is this well-honed body!"
  },
  {
   "id": "npc_mapShip_f0.080",
   "speaker": "コングマン",
   "box": "line",
   "jp": "フィリアさんに色目つかう奴ぁ、\nこのコングマン様が黙っちゃいねえ！",
-  "en": ""
+  "en": "Anybody who makes eyes at\nMiss Philia will have the\ngreat Kongman to answer to!"
  },
  {
   "id": "npc_mapShip_f0.081",
   "speaker": "コングマン",
   "box": "line",
   "jp": "見よ、この美しく隆起する筋肉を！\n感じよ、この肉体が奏でるビートを！\n俺様をマネ出来る奴なんざあ、この世に居ねえ！",
-  "en": ""
+  "en": "Behold these beautiful, bulging muscles!\nFeel the beat of this body! No man alive\ncan copy the mighty Kongman!"
  },
  {
   "id": "npc_mapShip_f0.082",
   "speaker": "コングマン",
   "box": "line",
   "jp": "なんでえなんでえ！\nあんくれえで倒れるなんざ、\nおめえの鍛え方が足んねえんだよ！",
-  "en": ""
+  "en": "What's this, what's this!? Collapsing\nover a little thing like that? You\nain't trained enough, that's what!"
  },
  {
   "id": "npc_mapShip_f0.083",
   "speaker": "コングマン",
   "box": "line",
   "jp": "強さを追い求める気高き者！\nその名は、コングマン！　そう、俺様だっ！！\n俺様くれえの漢がいんなら、会ってみてえぜ！",
-  "en": ""
+  "en": "A noble soul in search of strength! His\nname is Kongman! Yeah, ME!! If there's\nanother man like me, bring him on!"
  },
  {
   "id": "npc_mapShip_f0.084",
   "speaker": "コングマン",
   "box": "line",
   "jp": "その、ジャニスって野郎は\nフィリアさんも認めてんのか？\nむむむ…い、一応、気をつけておくか",
-  "en": ""
+  "en": "This Janis fella... Does Miss Philia\nthink highly of him? Hmmm... M-Maybe\nI'd better keep an eye on him."
  },
  {
   "id": "npc_mapShip_f0.085",
   "speaker": "コングマン",
   "box": "line",
   "jp": "また覇気のねえツラしやがって。\nマグレとはいえ、俺様に一度でも勝った奴なら\n気力で乗り切ってみやがれってんでえ！",
-  "en": ""
+  "en": "There's that gutless look again. You\nbeat the great Kongman once, fluke or\nnot, so show some grit and tough it out!"
  },
  {
   "id": "npc_mapShip_f0.086",
   "speaker": "コングマン",
   "box": "line",
   "jp": "嬢ちゃんが三人も居なくなって、\nフィリアさんも心を痛めているようだ…。\nおめえ、さっさと嬢ちゃん達を探してこいよ！",
-  "en": ""
+  "en": "With three of the girls gone, even\nPhilia's heart is aching... Hey, you! Get\nout there and find those girls, pronto!"
  },
  {
   "id": "npc_mapShip_f0.087",
   "speaker": "コングマン",
   "box": "line",
   "jp": "クロエの嬢ちゃん、帰ってきて良かったな！\nフィリアさんも安心してたみてえで\n何よりだぜえ！",
-  "en": ""
+  "en": "Good thing little Chloe came back,\neh! Miss Philia looked relieved\ntoo, and that's what counts!"
  },
  {
   "id": "npc_mapShip_f0.088",
   "speaker": "コングマン",
   "box": "line",
   "jp": "俺様に怖えもんなんざ、何ひとつねえ！\nだから、おめえも変な策なんざ練らず\n真正面からぶつかってきなっ！",
-  "en": ""
+  "en": "The great Kongman ain't scared\nof nothing! So skip the fancy\ntricks and come at me head-on!"
  },
  {
   "id": "npc_mapShip_f0.089",
   "speaker": "コングマン",
   "box": "line",
   "jp": "これでまた、ファラの料理が味わえるんだな！\n嬢ちゃんの作る料理は、俺様の筋肉を\n奮い立たせる絶品だぜえ！",
-  "en": ""
+  "en": "So I get to taste Farah's cooking\nagain! That little lady's dishes are\nso good, they fire up my muscles!"
  },
  {
   "id": "npc_mapShip_f0.090",
   "speaker": "コングマン",
   "box": "line",
   "jp": "怖えもんなんざねえ！\n…と思ってたがよ、俺様の強さそのものと\nフィリアさんと出逢った運命は、怖くもなるなあ",
-  "en": ""
+  "en": "I ain't scared of nothing! ...Or so I\nthought. My own strength and my fated\nmeeting with Miss Philia scare me!"
  },
  {
   "id": "npc_mapShip_f0.091",
   "speaker": "コングマン",
   "box": "line",
   "jp": "アニス嬢ちゃんも無事で何よりだぜえ！\n嬢ちゃんもフィリアさんの慈しみに触れてりゃあ\nいつかきっと、素直に甘えるようになると思うぜ",
-  "en": ""
+  "en": "Glad little Anise is safe too! With\nMiss Philia's tender care, I bet she'll\nlearn to lean on folks someday."
  },
  {
   "id": "npc_mapShip_f0.092",
   "speaker": "コングマン",
   "box": "line",
   "jp": "ふんっ、ふんっ、ふんっ！\n奮える大胸筋！　いきり立つ広背筋！\n俺様の肉体も、この局面を感じ取ってるぜえ！",
-  "en": ""
+  "en": "Hngh! Hngh! Hngh! Rise up, pecs!\nRage, lats! Even my body can\nfeel that the big moment's here!"
  },
  {
   "id": "npc_mapShip_f0.093",
   "speaker": "コングマン",
   "box": "line",
   "jp": "俺様が、唯一ライバルと認めた奴なんだからよ\nまさか、ビビッたりなんかはしてねえよな？\nなあ、○○！",
-  "en": ""
+  "en": "You're the only one the great\nKongman ever called a rival. You ain't\nchickening out, are ya? Eh, ○○?"
  },
  {
   "id": "npc_mapShip_f0.094",
   "speaker": "コングマン",
   "box": "line",
   "jp": "フィリアさんも、ここに残るみてえだし\n運命の男である俺様が残んのは\n当然の話ってもんだろよ！",
-  "en": ""
+  "en": "Looks like Miss Philia's staying on\nhere, so of course the great Kongman,\nher man of destiny, is staying too!"
  },
  {
   "id": "npc_mapShip_f0.095",
   "speaker": "コングマン",
   "box": "line",
   "jp": "それによ、おめえとの再戦っていう\n俺様を最大に熱くする楽しみがあるしな！\nガハハハハ！",
-  "en": ""
+  "en": "Besides, there's my rematch with\nyou! Nothing fires up the mighty\nKongman like that! Gahahaha!"
  }
 ]

@@ -4,27 +4,27 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "あの、クラトスさん…",
-  "en": ""
+  "en": "Um, Kratos..."
  },
  {
   "id": "sq008_01_001.001",
   "speaker": "クラトス",
   "box": "line",
   "jp": "知っている。\n奴が現れたのだろう？",
-  "en": ""
+  "en": "I know. He has\nappeared, has he not?"
  },
  {
   "id": "sq008_01_001.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "はい…",
-  "en": ""
+  "en": "Yes..."
  },
  {
   "id": "sq008_01_001.003",
   "speaker": "クラトス",
   "box": "line",
   "jp": "どの道、奴に勝てるのは\n○○しかいない。\n任せておけ",
-  "en": ""
+  "en": "In any case, only ○○ can\ndefeat him. Leave it to us."
  }
 ]

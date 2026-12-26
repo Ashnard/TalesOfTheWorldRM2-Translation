@@ -111,10 +111,18 @@ def group(e, folder):
     if top in ("maps", "npc"):
         return {"line": "window", "other": "place", "notice": "window"}.get(box, "own")
     if top == "modules":
+        if box in ("barbatos", "daos", "ged000"):
+            return "arte_name"          # boss arte announcements in the battle banner
         return "own"
     if top != "system" or box == "label":
         return BY_BOX.get(box, box)
     va = int(e["id"].split(".")[1], 16)
+    if stem == "charmake":
+        # Character creation: each 16-byte class record starts with its name.
+        if va in {pointers()[p] for p in range(0x4995B0, 0x4996A0, 16)}:
+            return "creation_class"
+        if va in (0x42EA5C, 0x42EA68, 0x42EA74):
+            return "creation_label"
     if SPEAKERS[0] <= va < SPEAKERS[1]:
         return "speaker"
     if va in arena():

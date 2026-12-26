@@ -3,47 +3,47 @@
   "id": "sq000_00_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_00_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_00_007.002",
   "speaker": "クレス",
   "box": "line",
   "jp": "えっ、薬草をくれるって？",
-  "en": ""
+  "en": "What? You're giving us the herbs?"
  },
  {
   "id": "sq000_00_007.003",
   "speaker": "ミント",
   "box": "line",
   "jp": "助かります、○○さん",
-  "en": ""
+  "en": "That's a great help, ○○."
  },
  {
   "id": "sq000_00_007.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "内戦や紛争で、難民になった人達の為に、\n私とクレスさんで救援物資として薬を\n送ろうと思ったんです",
-  "en": ""
+  "en": "Cress and I plan to send\nmedicine to people driven\nfrom their homes by war."
  },
  {
   "id": "sq000_00_007.005",
   "speaker": "ミント",
   "box": "line",
   "jp": "これは、その薬の材料に\n必要だったんです",
-  "en": ""
+  "en": "We needed these to\nmake the medicine."
  },
  {
   "id": "sq000_00_007.006",
   "speaker": "クレス",
   "box": "line",
   "jp": "ありがとう。\n大事に使わせてもらうよ",
-  "en": ""
+  "en": "Thanks. We'll put them to good use."
  }
 ]

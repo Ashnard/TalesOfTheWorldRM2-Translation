@@ -3,47 +3,47 @@
   "id": "sq000_02_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_02_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_02_007.002",
   "speaker": "スタン",
   "box": "line",
   "jp": "えっ、ルチルクォーツを\n譲ってくれるって？",
-  "en": ""
+  "en": "Huh, you'll let me have\nyour rutile quartz?"
  },
  {
   "id": "sq000_02_007.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "ちょうど、\nこれが必要だったんだ",
-  "en": ""
+  "en": "This is just what I needed!"
  },
  {
   "id": "sq000_02_007.004",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あらっ？\nルチルクォーツじゃないの",
-  "en": ""
+  "en": "Oh? Isn't that rutile quartz?"
  },
  {
   "id": "sq000_02_007.005",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "二つも！？　助かるわ〜。\nあとは、これを持って\nあそこに行けばいいのよ♪",
-  "en": ""
+  "en": "And two of them!? What a\nlifesaver! Now I just need to\ntake them to you-know-where♪"
  },
  {
   "id": "sq000_02_007.006",
   "speaker": "スタン",
   "box": "line",
   "jp": "ありがとう、○○。\nルーティも喜んでくれてるし\n助かったよ",
-  "en": ""
+  "en": "Thanks, ○○! Rutee's happy\ntoo. You really helped us out!"
  }
 ]

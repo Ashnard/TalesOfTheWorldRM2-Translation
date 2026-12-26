@@ -3,33 +3,33 @@
   "id": "sq000_07_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_07_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_07_007.002",
   "speaker": "リリス",
   "box": "line",
   "jp": "本当に譲ってくれるんですか？\n助かります",
-  "en": ""
+  "en": "You'll really let us have\nthem? That's such a help!"
  },
  {
   "id": "sq000_07_007.003",
   "speaker": "リリス",
   "box": "line",
   "jp": "これを切らしたら大変だって、\nパニールさんと話していた\nところだったんです",
-  "en": ""
+  "en": "Panille and I were just\nsaying how awful it would\nbe if we ran out of these."
  },
  {
   "id": "sq000_07_007.004",
   "speaker": "リリス",
   "box": "line",
   "jp": "それじゃ、\n今夜の夕食で早速使いますね。\nありがとうございました",
-  "en": ""
+  "en": "Well then, I'll use them in tonight's\ndinner. Thank you very much!"
  }
 ]

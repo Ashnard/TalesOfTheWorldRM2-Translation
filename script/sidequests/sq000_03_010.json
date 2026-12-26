@@ -3,61 +3,61 @@
   "id": "sq000_03_010.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_03_010.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_03_010.002",
   "speaker": "ファラ",
   "box": "line",
   "jp": "ほら、メレンゲオムレツ。\n早速作ってみたよ！",
-  "en": ""
+  "en": "Look, a meringue omelette!\nI made one right away!"
  },
  {
   "id": "sq000_03_010.003",
   "speaker": "リッド",
   "box": "line",
   "jp": "すげぇ！\nフワンフワンだ。\nうん、うめぇ！",
-  "en": ""
+  "en": "Awesome! It's so fluffy!\nMmm, that's good!"
  },
  {
   "id": "sq000_03_010.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "ホント、お上手に出来たわねぇ。\n口当たりも軽くて、チーズの風味が\nクセになっちゃいそうよ",
-  "en": ""
+  "en": "My, you really did make it well!\nIt's so light, and that hint of\ncheese could be quite addictive."
  },
  {
   "id": "sq000_03_010.005",
   "speaker": "ファラ",
   "box": "line",
   "jp": "よかった、パニールが\nほめてくれたのなら成功だね",
-  "en": ""
+  "en": "I'm so glad! If you like it, Panille,\nthen it must be a success!"
  },
  {
   "id": "sq000_03_010.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "何より、リッドと○○が\n美味しくきれいに食べてくれたじゃないの",
-  "en": ""
+  "en": "Best of all, Reid and ○○\nenjoyed it so much that they\ncleaned their plates!"
  },
  {
   "id": "sq000_03_010.007",
   "speaker": "パニール",
   "box": "line",
   "jp": "タマゴとハードチーズで作るのね。\n私もおかげでレパートリーが増えたわ。\nありがとう、ファラさん",
-  "en": ""
+  "en": "So you use eggs and hard\ncheese. Now I have a new dish in\nmy repertoire! Thank you, Farah."
  },
  {
   "id": "sq000_03_010.008",
   "speaker": "リッド",
   "box": "line",
   "jp": "○○も、ありがとな。\nおかげでとびきり美味い\nオムレツが食えたよ",
-  "en": ""
+  "en": "Thanks to you too, ○○.\nI got to eat one heck of an\nomelette because of you."
  }
 ]

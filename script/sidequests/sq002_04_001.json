@@ -4,27 +4,27 @@
   "speaker": "ルビア",
   "box": "line",
   "jp": "せっかく届いた依頼なんだから\n解決してあげましょうよ",
-  "en": ""
+  "en": "They went to the trouble of sending\nus a request. Let's help them out!"
  },
  {
   "id": "sq002_04_001.001",
   "speaker": "カイウス",
   "box": "line",
   "jp": "オレだって、何とかしたいさ。\nでもな…",
-  "en": ""
+  "en": "I want to do something\nabout it too. But..."
  },
  {
   "id": "sq002_04_001.002",
   "speaker": "ルビア",
   "box": "line",
   "jp": "出来ないの？",
-  "en": ""
+  "en": "Can't you do it?"
  },
  {
   "id": "sq002_04_001.003",
   "speaker": "カイウス",
   "box": "line",
   "jp": "せめて、もう一人協力してもらえれば\n解決出来るかもな",
-  "en": ""
+  "en": "If we had even one more\nperson helping, we might\nbe able to pull it off."
  }
 ]

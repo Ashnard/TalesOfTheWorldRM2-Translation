@@ -4,48 +4,48 @@
   "speaker": "プレセア",
   "box": "line",
   "jp": "リフィルさんに、指示された場所は\nここです",
-  "en": ""
+  "en": "This is the place Raine indicated."
  },
  {
   "id": "sq001_05_003.001",
   "speaker": "プレセア",
   "box": "line",
   "jp": "ここの生物をスケッチするので、\nしばらく待っていてください",
-  "en": ""
+  "en": "I'm going to sketch the creatures\nhere. Please wait a moment."
  },
  {
   "id": "sq001_05_003.002",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "えっとね、この生物なら知ってるよ。\nこれの生態の一義的特長はね…",
-  "en": ""
+  "en": "Oh, I know this species! See,\nthe primary characteristic of\nits behavior is..."
  },
  {
   "id": "sq001_05_003.003",
   "speaker": "プレセア",
   "box": "line",
   "jp": "ジーニアスさん、\n私の課題ですから黙っていてください",
-  "en": ""
+  "en": "Genis. This is my\nassignment. Please be quiet."
  },
  {
   "id": "sq001_05_003.004",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "ご、ごめん…",
-  "en": ""
+  "en": "S-sorry..."
  },
  {
   "id": "sq001_05_003.005",
   "speaker": "プレセア",
   "box": "line",
   "jp": "………。\n終わりました。\n後は船に戻ってまとめます",
-  "en": ""
+  "en": "...Finished. I'll put it all\ntogether back on the ship."
  },
  {
   "id": "sq001_05_003.006",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "うん。\nそれじゃあ、船に戻ろう",
-  "en": ""
+  "en": "Okay. Let's head back to the ship."
  }
 ]

@@ -4,32 +4,32 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "おつかれさま。\nそれじゃ、「小麦粉」を2つ納品して\nこの仕事は終わりよ",
-  "en": ""
+  "en": "Good work! Now we just\ndeliver the 2 bags of\n\"Flour\", and this job is done."
  },
  {
   "id": "sq009_08_005.001",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq009_08_005.002",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq009_08_005.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、その「小麦粉」を2つ頂きますね。\nおつかれさまでした",
-  "en": ""
+  "en": "Then I'll take those 2\nbags of \"Flour\". Well done."
  },
  {
   "id": "sq009_08_005.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "生産は、ちょっと大変だけど。\nでも、慣れれば大丈夫。\nもしかしたら、あなたの得意分野になるかもね",
-  "en": ""
+  "en": "Crafting is a bit hard, but you'll be\nfine once you're used to it. It\nmight even be what you're best at!"
  }
 ]

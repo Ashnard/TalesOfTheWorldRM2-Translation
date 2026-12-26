@@ -4,13 +4,13 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "モンスターと接触したら戦闘に入るけど、\n接触する時に、背後を取られないように\n気をつけてね",
-  "en": ""
+  "en": "A battle starts when you touch a\nmonster. When you do, be careful\nnot to let it get behind you."
  },
  {
   "id": "sq009_09_016.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "背後を取られちゃうと、「隊列」が乱されて\n戦闘が不利になっちゃうの",
-  "en": ""
+  "en": "If it gets behind you, your\n\"Formation\" is thrown into disorder,\nand the battle turns against you."
  }
 ]

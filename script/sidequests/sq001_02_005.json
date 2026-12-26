@@ -3,33 +3,33 @@
   "id": "sq001_02_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq001_02_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq001_02_005.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "さて、これを使って\n試運転してみるわ",
-  "en": ""
+  "en": "Right, let's give the machine\na test run with this."
  },
  {
   "id": "sq001_02_005.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "もし、ダメだったら\nまたお願いするから。\nその時はよろしくね",
-  "en": ""
+  "en": "If it doesn't work, I'll be\nasking for your help again.\nI'm counting on you!"
  },
  {
   "id": "sq001_02_005.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "じゃあ、お疲れ様☆",
-  "en": ""
+  "en": "Thanks for the legwork!"
  }
 ]

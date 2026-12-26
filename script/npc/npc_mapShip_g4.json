@@ -4,860 +4,860 @@
   "speaker": "スタン",
   "box": "line",
   "jp": "ここで、役に立てるように頑張るよ。\nよろしくな",
-  "en": ""
+  "en": "I'll do my best to be of use\naround here. Nice to meet you!"
  },
  {
   "id": "npc_mapShip_g4.001",
   "speaker": "スタン",
   "box": "line",
   "jp": "船だと色んな所へ行けるから、いいね。\n前のギルドじゃ、ご近所の依頼しか\n扱った事なかったよ",
-  "en": ""
+  "en": "It's great how a ship can take you\nall over the place. At my old guild,\nwe only got jobs from the neighbors."
  },
  {
   "id": "npc_mapShip_g4.002",
   "speaker": "スタン",
   "box": "line",
   "jp": "俺、ディセンダーの話なんて知らなかったよ。\nうーん、小さい時にもっと\n本を読んどけば良かったなぁ",
-  "en": ""
+  "en": "I'd never even heard of the\nDescender. Hmm, I should've read\nmore books when I was little!"
  },
  {
   "id": "npc_mapShip_g4.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "なんか、カイルになつかれちゃってさ。\nでも、子どもが出来たら、こんな感じなのかな？",
-  "en": ""
+  "en": "Kyle's gotten kind of attached\nto me. But I wonder if this is\nwhat it's like to have a kid?"
  },
  {
   "id": "npc_mapShip_g4.004",
   "speaker": "スタン",
   "box": "line",
   "jp": "学者連中、改造頑張ってるなぁ。\n前のギルドでも、みんなフィリアや\nハロルドさんによく知恵を借りたもんだよ",
-  "en": ""
+  "en": "The scholars are working so hard on\nthe ship! At my old guild, we always\nwent to Philia and Harold for ideas too."
  },
  {
   "id": "npc_mapShip_g4.005",
   "speaker": "スタン",
   "box": "line",
   "jp": "また新しい所に行けるんだろ？\n何だかワクワクするなぁ",
-  "en": ""
+  "en": "We get to go somewhere new again,\nright? Wow, I'm getting all excited!"
  },
  {
   "id": "npc_mapShip_g4.006",
   "speaker": "スタン",
   "box": "line",
   "jp": "甲板に行ってごらん。\n見渡す限り、波も立たないくらい\n藻ばっかりの海だよ",
-  "en": ""
+  "en": "Go take a look from the deck! As\nfar as you can see, it's all\nseaweed. There's not even a wave!"
  },
  {
   "id": "npc_mapShip_g4.007",
   "speaker": "スタン",
   "box": "line",
   "jp": "なあ、あの海から出てきた建物、\nどこの国の？\nえっ、まだわからないって？",
-  "en": ""
+  "en": "Hey, that building that came out\nof the sea, what country's it\nfrom? Huh, they don't know yet?"
  },
  {
   "id": "npc_mapShip_g4.008",
   "speaker": "スタン",
   "box": "line",
   "jp": "カイルに剣を教えてるんだけど、\n筋がいいよ。\nすぐに教えた事を吸収するんだ",
-  "en": ""
+  "en": "I'm teaching Kyle the sword,\nand he's got real talent! He\nsoaks up whatever I show him."
  },
  {
   "id": "npc_mapShip_g4.009",
   "speaker": "スタン",
   "box": "line",
   "jp": "海底遺跡かぁ。\n水の中だよね。\nずっと、泳いでないといけないのかな？",
-  "en": ""
+  "en": "Undersea ruins, huh? That's\nunderwater, right? Do we have to\nkeep swimming the whole time?"
  },
  {
   "id": "npc_mapShip_g4.010",
   "speaker": "スタン",
   "box": "line",
   "jp": "海の中って、静かだなぁ。\n自分の呼吸と心臓の音しかしない。\n眠くなってくるよ",
-  "en": ""
+  "en": "It's so quiet under the sea. All\nyou hear is your own breath and\nheartbeat. It makes me sleepy..."
  },
  {
   "id": "npc_mapShip_g4.011",
   "speaker": "スタン",
   "box": "line",
   "jp": "海底は、なかなか楽しかったよ。\nまた機会があったら、行きたいな。\nルーティのやつも気に入ったみたいだし",
-  "en": ""
+  "en": "The seabed was a lot of fun! I'd\nlove to go again if I get the chance.\nRutee seemed to like it, too."
  },
  {
   "id": "npc_mapShip_g4.012",
   "speaker": "スタン",
   "box": "line",
   "jp": "リリスのやつ、すっかり馴染んでるなぁ。\nパニールが助かってるならいいけど、実家の\nじーちゃんも一人でやってけてるか心配だな",
-  "en": ""
+  "en": "Lilith's really settled in! It's good if\nit helps Panille, but I hope Grandpa's\nmanaging all alone at home..."
  },
  {
   "id": "npc_mapShip_g4.013",
   "speaker": "スタン",
   "box": "line",
   "jp": "ウッドロウさんは頼りになるよ。\n一緒に仕事をすると、\n色々学ぶ事があると思う",
-  "en": ""
+  "en": "You can count on Woodrow! I think\nyou'll learn a lot if you work with him."
  },
  {
   "id": "npc_mapShip_g4.014",
   "speaker": "スタン",
   "box": "line",
   "jp": "これだけ腕が立つ者がいると、\n模擬戦相手には困らないな。\n色んな人の戦い方が見れて、為になるし",
-  "en": ""
+  "en": "With so many skilled people here, I never\nrun out of sparring partners! I learn a lot\nfrom seeing how they all fight."
  },
  {
   "id": "npc_mapShip_g4.015",
   "speaker": "スタン",
   "box": "line",
   "jp": "ルーティのやつ、\n最近太ったような気がするなぁ？\nまあ、ここのメシはうまいからなぁ",
-  "en": ""
+  "en": "Hey, has Rutee gotten a bit\nfatter lately? Well, I guess\nthe food here IS really good."
  },
  {
   "id": "npc_mapShip_g4.016",
   "speaker": "スタン",
   "box": "line",
   "jp": "依頼って尽きないもんだなぁ。\n前のギルドじゃ、暇な時はとことん仕事が\nなかったんだけどね",
-  "en": ""
+  "en": "The jobs just never run out here!\nWhen things were slow at my old\nguild, there was nothing to do at all."
  },
  {
   "id": "npc_mapShip_g4.017",
   "speaker": "スタン",
   "box": "line",
   "jp": "俺は、あんまり物事は詳しくないけど、\nその分、剣でなら力になれるよ",
-  "en": ""
+  "en": "I don't know much about much, but if it's\na sword you need, you can count on me!"
  },
  {
   "id": "npc_mapShip_g4.018",
   "speaker": "スタン",
   "box": "line",
   "jp": "そうそう、リオンっていいヤツだったろ？\nあいつはいざという時には、ちゃんと\n力になってくれるんだよ",
-  "en": ""
+  "en": "Oh, right! Leon's a good guy,\nisn't he? When it really matters,\nhe always comes through for you."
  },
  {
   "id": "npc_mapShip_g4.019",
   "speaker": "スタン",
   "box": "line",
   "jp": "世界樹の回復が出来て、よかったね。\n俺の大切な人がいる世界なんだ。\n絶対に、この世界を守るんだ",
-  "en": ""
+  "en": "I'm so glad the World Tree got better!\nThis is the world where someone dear to\nme lives. I'll protect it, no matter what!"
  },
  {
   "id": "npc_mapShip_g4.020",
   "speaker": "スタン",
   "box": "line",
   "jp": "世界樹を回復させるだけじゃダメなんだなぁ。\nうん、でも頑張るよ、最後まで。\nここまでやって来れたんだしさ",
-  "en": ""
+  "en": "So healing the World Tree isn't\nenough, huh? Well, I'll keep at it to the\nend! We've made it this far, after all."
  },
  {
   "id": "npc_mapShip_g4.021",
   "speaker": "スタン",
   "box": "line",
   "jp": "なんかさ、カノンノの顔つき変わったよね。\n大人になったっていうか。\nカイルも、もう少し落ち着けたらいいけどな",
-  "en": ""
+  "en": "You know, Kanonno's face has\nchanged. She looks more grown-up. I\nwish Kyle would settle down a bit, too."
  },
  {
   "id": "npc_mapShip_g4.022",
   "speaker": "スタン",
   "box": "line",
   "jp": "三人が出て行ったなんて全く気付かなかった。\nごめん、もっと俺も周りに気を配って\nいればよかったな",
-  "en": ""
+  "en": "I had no idea the three of them had\nleft. Sorry! I should've paid more\nattention to the people around me."
  },
  {
   "id": "npc_mapShip_g4.023",
   "speaker": "スタン",
   "box": "line",
   "jp": "ファラとアニスも、早く見つかればいいな…。\nみんなも、外に出る時に探すって\n言ってくれてるし、きっと大丈夫さ",
-  "en": ""
+  "en": "I hope we find Farah and Anise soon,\ntoo... Everybody says they'll look when\nthey go out, so I'm sure it'll be fine!"
  },
  {
   "id": "npc_mapShip_g4.024",
   "speaker": "スタン",
   "box": "line",
   "jp": "こんな時だからさ、笑っていようぜ。\n俺達まで、負を抱えちゃダメだ",
-  "en": ""
+  "en": "It's times like this when we\nshould be smiling! We can't\ngo taking on negativity, too."
  },
  {
   "id": "npc_mapShip_g4.025",
   "speaker": "スタン",
   "box": "line",
   "jp": "なあ、実はハロルドさんってすごいの？\nいや…、ハロルドさんの発明って、\nトラブルになる事の方が多かったからさ…",
-  "en": ""
+  "en": "Hey, is Harold actually amazing?\nIt's just... her inventions usually\nended up causing trouble..."
  },
  {
   "id": "npc_mapShip_g4.026",
   "speaker": "スタン",
   "box": "line",
   "jp": "ルーティが、俺には負なんて縁がないって\n言うんだ。\n俺、結構繊細なつもりなんだけどなぁ",
-  "en": ""
+  "en": "Rutee says I'm a stranger to\nnegativity. And here I thought\nI was a pretty sensitive guy..."
  },
  {
   "id": "npc_mapShip_g4.027",
   "speaker": "スタン",
   "box": "line",
   "jp": "ん？　俺は大丈夫だって思ってる。\n仲間を信頼してるしさ。\n今は、ジェイドさん達の解答を待とうよ",
-  "en": ""
+  "en": "Hm? I think we'll be all right. I trust our\nfriends! For now, let's wait for Jade and\nthe others to work out the answer."
  },
  {
   "id": "npc_mapShip_g4.028",
   "speaker": "スタン",
   "box": "line",
   "jp": "次は、空を飛べるようになるのか…。\nジェイドさん達、学者の話では宇宙まで\n行けるとか言ってたな",
-  "en": ""
+  "en": "So next we'll be able to fly...! Jade\nand the other scholars were saying\nwe could even go into space."
  },
  {
   "id": "npc_mapShip_g4.029",
   "speaker": "スタン",
   "box": "line",
   "jp": "全部終わったら、ハロルドさんがカイル達を\n元の世界へ返すって言うんだ",
-  "en": ""
+  "en": "When it's all over, Harold says\nshe'll send Kyle and the others\nback to their own world."
  },
  {
   "id": "npc_mapShip_g4.030",
   "speaker": "スタン",
   "box": "line",
   "jp": "なんか、本当の子どもみたいに思ってたから、\nちょっと寂しいな…",
-  "en": ""
+  "en": "I'd started thinking of him as\nmy own kid, so I'm kind of sad..."
  },
  {
   "id": "npc_mapShip_g4.031",
   "speaker": "スタン",
   "box": "line",
   "jp": "もう、負による被害はないけれどさ。\nこれからは、人々に喜びを与えていく事を\nやっていければいいな",
-  "en": ""
+  "en": "Negativity won't hurt anyone\nanymore. So from now on, I hope we\ncan go around making people happy!"
  },
  {
   "id": "npc_mapShip_g4.032",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "そんなわけで、お金になりそうな所が\nあったら、喜んで行くわ♪\n儲け話は大歓迎よ",
-  "en": ""
+  "en": "So there you have it. If there's money\nto be made somewhere, I'm in♪ Always\nhappy to hear about a good deal!"
  },
  {
   "id": "npc_mapShip_g4.033",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ガレットね…、雪国はあんまり興味ないわ。\nこう、お宝が眠っていそうな\n遺跡とかってのはないのかしら？",
-  "en": ""
+  "en": "Galette, huh... Snow country's not\nmy thing. Aren't there any ruins\nwith treasure just lying around?"
  },
  {
   "id": "npc_mapShip_g4.034",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ねえ、あたしがまだ知らないお金持ちって、\nどの子？\n隠してたら、承知しないわよ〜…",
-  "en": ""
+  "en": "Hey, which one's the rich kid I\nhaven't met yet? You'd better\nnot be hiding anyone from me..."
  },
  {
   "id": "npc_mapShip_g4.035",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "フィリアに聞いたけれど、\n世界はとんでもない事になってるのね。\nかといって、私達に何が出来るのかしら…",
-  "en": ""
+  "en": "Philia told me the world's in a\nterrible state. But I wonder what\nthe likes of us can do about it..."
  },
  {
   "id": "npc_mapShip_g4.036",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "スタンってば、こんな所でまで\nリリスの世話になるなんてね。\nどれだけ家で心配かけてるんだか",
-  "en": ""
+  "en": "That Stahn, still getting looked after\nby Lilith, even out here. Just how\nmuch does he worry her at home?"
  },
  {
   "id": "npc_mapShip_g4.037",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "んっふっふ〜、今日もお金を拾ったわ。\n人が多いと、お金落とす可能性も高くなって\nいいわよね",
-  "en": ""
+  "en": "Heh heh heh, I found some money\nagain today! More people means\nmore dropped change. I love it!"
  },
  {
   "id": "npc_mapShip_g4.038",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "何か、金になりそうな所に行くんでしょ？\nちょっと、私も興味があるわねぇ〜",
-  "en": ""
+  "en": "You're off somewhere that smells\nlike money, aren't you? Well now,\nI might be interested myself..."
  },
  {
   "id": "npc_mapShip_g4.039",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あたしが孤児院作りたいっての、知ってたの？\nカノンノが言ったのね、うっかり話したから。\nあー…、それとこの事、スタンには内緒ね",
-  "en": ""
+  "en": "You knew I want to start an orphanage?\nKanonno told you, huh? I let it slip to\nher. Uh... and don't tell Stahn, okay?"
  },
  {
   "id": "npc_mapShip_g4.040",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "今回の仕事は、目的地までが命がけよね。\nでも、それだけにお宝は荒らされてないかも！\n楽しみだわ〜",
-  "en": ""
+  "en": "We're risking our necks just getting\nthere this time. But that means nobody's\nraided the treasure! I can't wait!"
  },
  {
   "id": "npc_mapShip_g4.041",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "チュロスは、まだ手付かずの遺跡だったわね。\nきっと、まだまだお宝があるはずだわ♪",
-  "en": ""
+  "en": "The Churros Ruins were still\nuntouched, weren't they? There's got\nto be loads more treasure down there♪"
  },
  {
   "id": "npc_mapShip_g4.042",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "カイルって、どこかで見た事があるかしら？\nというか、誰かに似てるような…",
-  "en": ""
+  "en": "Have I seen Kyle somewhere before?\nOr, well, he reminds me of someone..."
  },
  {
   "id": "npc_mapShip_g4.043",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "福利厚生ってやつが必要だと思うのよ。\nこのギルドも結構儲けてるんでしょ？\nマッサージ室とか、エステ室とか、ムリ？",
-  "en": ""
+  "en": "We need employee benefits. This guild\nmakes good money, right? How about\na massage room, or a beauty salon?"
  },
  {
   "id": "npc_mapShip_g4.044",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ちょっとは、パニールを\n手伝ってこようかしら。\n見てると、家事も辛そうな感じだしね",
-  "en": ""
+  "en": "Maybe I'll go give Panille a\nhand. The housework looks kinda\nhard on her when you watch her."
  },
  {
   "id": "npc_mapShip_g4.045",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "リオンと仕事をするんでしょ。\nま、一応だけど、和を乱さないようには\n釘刺しておいたわ",
-  "en": ""
+  "en": "You're working with Leon,\nright? Well, for what it's worth,\nI warned him to play nice."
  },
  {
   "id": "npc_mapShip_g4.046",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "リオンが認めるなんて、そうそうないわよ。\nでも、とりたてて何か変わるかっていったら、\n別に何もないんだけど",
-  "en": ""
+  "en": "Leon doesn't approve of people every\nday, you know. Not that it means\nanything in particular is going to change."
  },
  {
   "id": "npc_mapShip_g4.047",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ジャニス・カーンって…。\n確か、ゴーフレット・カーンっていう\nシャンソン歌手の息子よ",
-  "en": ""
+  "en": "Janis Kahn... If I remember\nright, he's the son of a chanson\nsinger named Gaufrette Kahn."
  },
  {
   "id": "npc_mapShip_g4.048",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "息子が歌手を継がずに学者になったとか、\n舞台で話していたのを聞いた事あるわ",
-  "en": ""
+  "en": "I once heard his folks say on\nstage that their son became\na scholar instead of a singer."
  },
  {
   "id": "npc_mapShip_g4.049",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "キメラ・クラスターって売ったら\nいくらするのかしら…？\nねえ、もう一個もらったりしなかった！？",
-  "en": ""
+  "en": "I wonder how much a Chimera Cluster\nwould sell for...? Say, you didn't\nhappen to get a spare one, did you!?"
  },
  {
   "id": "npc_mapShip_g4.050",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "まだ、気が抜けないわよね。\nこれからの未来がある子ども達が\n世界にはいっぱいいるんだから",
-  "en": ""
+  "en": "We can't let our guard down yet. The\nworld's full of kids who still have\ntheir whole future ahead of them."
  },
  {
   "id": "npc_mapShip_g4.051",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "何よ？\nあたしがそんな事言うの、ガラじゃないって？",
-  "en": ""
+  "en": "What? You think it's not like\nme to say things like that?"
  },
  {
   "id": "npc_mapShip_g4.052",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ハロルドもたまには役に立つじゃない？\nついでに、金が湧き出る機械とか\n発明してくれないかしら？",
-  "en": ""
+  "en": "So Harold's actually useful now and\nthen! While she's at it, could she\ninvent a machine that gushes money?"
  },
  {
   "id": "npc_mapShip_g4.053",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "世界は、良い方を向き始めているわね。\nでも、紛争や災害の傷跡はまだ残ってる。\nやる事はまだ、一杯あるわね",
-  "en": ""
+  "en": "The world's starting to turn around.\nBut the scars of war and disaster are\nstill there. We've got plenty left to do."
  },
  {
   "id": "npc_mapShip_g4.054",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "いなくなった三人もさ、そっとしておいたら、\nそのうち戻ってきたりしないかしら…。\nうーん、甘いか…",
-  "en": ""
+  "en": "If we just leave those three alone,\nmaybe they'll come back by\nthemselves... Hmm, no, too optimistic..."
  },
  {
   "id": "npc_mapShip_g4.055",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "自分を許したり、認めたり…。\nそれは自分自身にしか出来ないわよ。\nそれが生きて行くって事だもの…",
-  "en": ""
+  "en": "Forgiving yourself, accepting\nyourself... Nobody else can do that\nfor you. That's what living is..."
  },
  {
   "id": "npc_mapShip_g4.056",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "カイルがあんまり慕ってくるから、何だか\nほんとに自分の子みたいに思う時があるのよ。\n将来男を産んだらカイルって名付けようかしら",
-  "en": ""
+  "en": "Kyle's so attached to me, sometimes\nhe feels like my own kid. If I ever\nhave a boy, maybe I'll name him Kyle."
  },
  {
   "id": "npc_mapShip_g4.057",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "しっかし、ここだと依頼だけじゃなくって\n家事もフル回転だわ。\n孤児院経営前の、いい準備運動になるわね",
-  "en": ""
+  "en": "Man, it's not just jobs here, it's\nhousework at full throttle! Good\nwarm-up for running an orphanage."
  },
  {
   "id": "npc_mapShip_g4.058",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "子どもはヘソまげると厄介なのよね。\nゲーデの事よ、まるで子どものダダだわ",
-  "en": ""
+  "en": "Kids are a real pain once they get\nin a sulk. I mean Gede. He's just\nlike a kid throwing a tantrum."
  },
  {
   "id": "npc_mapShip_g4.059",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "けど、子どもの場合、それは助けてっていう\nサインなのよ",
-  "en": ""
+  "en": "But with kids, that's their\nway of saying \"help me\"."
  },
  {
   "id": "npc_mapShip_g4.060",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "わかってるわよ。\n最後の仕事は、あなたがするんでしょ？\n迷わず、好きなようにすればいいわ",
-  "en": ""
+  "en": "I know, I know. The last job's\nyours, right? Don't hesitate.\nJust do it however you like."
  },
  {
   "id": "npc_mapShip_g4.061",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "さあ、これから一緒にガンガン儲け…、\nじゃなくって、働いていきましょ☆",
-  "en": ""
+  "en": "All right, from now on let's rake in\nthe... I mean, let's work hard together♪"
  },
  {
   "id": "npc_mapShip_g4.062",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "世界樹に、傷か。\nこの事実は、各国に通達しているのかね？",
-  "en": ""
+  "en": "The World Tree, wounded? Have the\nother nations been informed of this?"
  },
  {
   "id": "npc_mapShip_g4.063",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "私もディセンダーの話を知っているよ。\n幼い頃に何度も本を読み返したものだ",
-  "en": ""
+  "en": "I know the tale of the Descender\nas well. I read that book over\nand over when I was a boy."
  },
  {
   "id": "npc_mapShip_g4.064",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "君がディセンダーだとすると、今の君は\nちょうど「小さなお手伝い」をしている\n時期にあたるのかな？",
-  "en": ""
+  "en": "If you are the Descender, then I\nsuppose you would be at the stage\nof \"small helping hands\" just now?"
  },
  {
   "id": "npc_mapShip_g4.065",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "家出したものを連れ戻すにしても、\n腕ずくというわけにはいかないな。\n説得に納得してもらわないと解決しないぞ",
-  "en": ""
+  "en": "One cannot bring a runaway back\nby force. Nothing will be resolved\nuntil they are truly persuaded."
  },
  {
   "id": "npc_mapShip_g4.066",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "一概に負のせいとは言えないが…。\n最近、各国で紛争が起こり始めているのだよ。\n私の故郷もそのひとつなんだ",
-  "en": ""
+  "en": "I can't say it is all due to negativity...\nBut conflicts are breaking out in many\nlands. My home is one of them."
  },
  {
   "id": "npc_mapShip_g4.067",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ニアタ・モナド…、あの中へ行くのか？\nでは、カノンノ君とリフィル君をしっかり\n護衛しなくてはな",
-  "en": ""
+  "en": "You are going inside Niata\nMonad? Then we must be sure to\nguard Kanonno and Raine well."
  },
  {
   "id": "npc_mapShip_g4.068",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "各国で、紛争による難民が増えているらしい。\nさらに、食糧を巡って難民同士が争う\n惨状だという…",
-  "en": ""
+  "en": "I hear conflict is driving more refugees\nfrom every country. Worse, they fight\neach other over food. It is a tragedy..."
  },
  {
   "id": "npc_mapShip_g4.069",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "私が幼い頃、クラトス殿によく似た剣士を\n見た事がある…。\n姿も剣の形もそっくりだ",
-  "en": ""
+  "en": "When I was a boy, I once saw a\nswordsman much like Kratos... The same\nbearing, even the same shape of sword."
  },
  {
   "id": "npc_mapShip_g4.070",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "だが、あれから長い年月が経っている。\n同一人物ではあるまいが、しかし…、\n時を止めていたかの様に似ているよ…",
-  "en": ""
+  "en": "But many long years have passed since\nthen. It can't be the same man, and\nyet... It's as if time stood still for him..."
  },
  {
   "id": "npc_mapShip_g4.071",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "フィリア君は、生物学や植物学に\n非常に精通している。\nきっと、頼りになるだろう",
-  "en": ""
+  "en": "Philia is extremely well versed\nin biology and botany. I am sure\nyou will find her a great help."
  },
  {
   "id": "npc_mapShip_g4.072",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "サンゴの森で見たものは、残留思念か…。\n我々の想いは、残るものなのだな…",
-  "en": ""
+  "en": "So what you saw in the Coral Woods\nwere lingering thoughts... Our\nfeelings do remain behind, then..."
  },
  {
   "id": "npc_mapShip_g4.073",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "パニール君を少し休ませてはどうだろうか。\n疲労の為かふらつく姿をよく見かけるよ。\nカノンノ君が家事を手伝っているが、心配だ",
-  "en": ""
+  "en": "Might we let Panille rest a while? I\noften see her sway from fatigue.\nKanonno helps her, but I am concerned."
  },
  {
   "id": "npc_mapShip_g4.074",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "リオン君は、少々気難しい所があるが\n剣の腕前は一流だ。\nメスカル山脈で、きっと君を支えてくれるよ",
-  "en": ""
+  "en": "Leon can be a little difficult, but his\nswordsmanship is first-rate. He will\nsupport you well in the Mezcal Mountains."
  },
  {
   "id": "npc_mapShip_g4.075",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "あまり無理をしてはいけない。\n君は、君が思っているよりも\n多くのものを背負っているのだから",
-  "en": ""
+  "en": "You mustn't push yourself too\nhard. You carry far more on\nyour shoulders than you realize."
  },
  {
   "id": "npc_mapShip_g4.076",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "自分の非を認める事はとても勇気がいる。\nだが、ジャニス君は非を認め、乗り越えて\n我々に希望を見せてくれた…",
-  "en": ""
+  "en": "It takes great courage to admit one's\nfaults. Yet Janis did so, overcame\nthem, and showed us hope..."
  },
  {
   "id": "npc_mapShip_g4.077",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ナディによるテロも収まったようだ。\nラルヴァの生産も止まり、あとは\n我々が踏ん張らなければ",
-  "en": ""
+  "en": "It seems Nadi's terrorism has died\ndown. Ralva production has stopped\nas well. The rest is up to us."
  },
  {
   "id": "npc_mapShip_g4.078",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "さて、世界樹が回復したものの、\nこれから我々に出来る事は\nどういった事だろうか",
-  "en": ""
+  "en": "Now then, the World Tree has\nrecovered. But what, I wonder,\ncan we do from here on?"
  },
  {
   "id": "npc_mapShip_g4.079",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "なるほど、ニアタ・モナドを修理か。\nこういう場合は賢人の知恵を請うのが\n一番かもしれないな",
-  "en": ""
+  "en": "I see, you mean to repair Niata\nMonad. In such cases, it may be best\nto seek the wisdom of the learned."
  },
  {
   "id": "npc_mapShip_g4.080",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ニアタ殿の世界の様に、いかに文明が進んでも\n世界の寿命というのは避けられないのだな。\nそれは摂理か…",
-  "en": ""
+  "en": "As in Niata's world, however far a\ncivilization advances, it cannot escape\nits world's end. Such is providence..."
  },
  {
   "id": "npc_mapShip_g4.081",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "クロエ君は、気負いし過ぎるところが\nあるようだ。\n何か思い悩んで、ここを出たのかもしれない",
-  "en": ""
+  "en": "Chloe does have a tendency to take\ntoo much upon herself. Perhaps\nsomething troubled her, and so she left."
  },
  {
   "id": "npc_mapShip_g4.082",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "負を持たない人間はいないよ。\nだから、彼女達が帰ったら、\n温かく迎えよう",
-  "en": ""
+  "en": "There is no one without negativity.\nSo when those girls return, let us\nwelcome them warmly."
  },
  {
   "id": "npc_mapShip_g4.083",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "各地の紛争が収束しつつある。\nナディの働きだろうか…？",
-  "en": ""
+  "en": "Conflicts are drawing to a close all\nover. Could this be Nadi's doing...?"
  },
  {
   "id": "npc_mapShip_g4.084",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "ナディの活躍は、多くの民衆の賛同を得て\n大きな平和へのムーブメントとなるだろう。\n彼らもまた、君の輝きを伝える者となったのだな",
-  "en": ""
+  "en": "Nadi's work will win many over and\nbecome a great movement for peace.\nThey, too, now pass on your radiance."
  },
  {
   "id": "npc_mapShip_g4.085",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "精霊界への道か。\n太古には、我々ヒトも行き来するような\n世界だったのだろうか…？",
-  "en": ""
+  "en": "A path to the spirit world... I wonder\nif, in ancient times, we humans came\nand went there freely...?"
  },
  {
   "id": "npc_mapShip_g4.086",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "カノンノ君の為に、何か出来る事があれば…。\nだが、彼女にとってはアニス君を無事に帰還\nさせる事が一番望むところなのかもしれんな",
-  "en": ""
+  "en": "If only I could do something for\nKanonno... But perhaps what she wants\nmost is to bring Anise safely home."
  },
  {
   "id": "npc_mapShip_g4.087",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "戻って来た子達の表情を見ると、\nとても穏やかだ。\nあれは、自分を信頼している表情だよ",
-  "en": ""
+  "en": "The girls who came back look so very\nmuch at peace. Those are the faces\nof people who trust themselves."
  },
  {
   "id": "npc_mapShip_g4.088",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "故郷へ戻れないのは辛い事だな。\nセルシウス君も、精霊の世界へ\n戻れるようになればいいが…",
-  "en": ""
+  "en": "It is painful, being unable to go\nhome. I hope Celsius will be able\nto return to the world of spirits..."
  },
  {
   "id": "npc_mapShip_g4.089",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "人の負がああやって、世界に影響を及ぼす\nのなら、逆の事もありえるだろう。\n負ではなく、喜びで世界を変えたいものだ",
-  "en": ""
+  "en": "If people's negativity can affect the\nworld so, the reverse must be possible.\nI would rather change it with joy."
  },
  {
   "id": "npc_mapShip_g4.090",
   "speaker": "ウッドロウ",
   "box": "line",
   "jp": "まだ全ての紛争が無くなった訳ではないが、\n人々は徐々に変わってきている。\nじきに、争いのない世になるよ",
-  "en": ""
+  "en": "Not every conflict has ended, but people\nare gradually changing. Before long, we\nshall have a world without strife."
  },
  {
   "id": "npc_mapShip_g4.091",
   "speaker": "リオン",
   "box": "line",
   "jp": "船が拠点のギルドだと？\n…フンッ。\n変わり者の集まりのようだな",
-  "en": ""
+  "en": "A guild based on a ship? ...Hmph. A\ngathering of oddballs, by the look of it."
  },
  {
   "id": "npc_mapShip_g4.092",
   "speaker": "リオン",
   "box": "line",
   "jp": "お前もディセンダーなのだったら\nディセンダーらしくしたらどうなんだ？\n…どうしたら良いかだって？　…僕に訊くな！",
-  "en": ""
+  "en": "If you're the Descender, why\ndon't you act like it? ...How,\nyou ask? ...Don't ask ME!"
  },
  {
   "id": "npc_mapShip_g4.093",
   "speaker": "リオン",
   "box": "line",
   "jp": "…スタンの妹まで来たのか。\nこれ以上騒がしいのは勘弁だと言うのに…。\n…まったく",
-  "en": ""
+  "en": "...So now Stahn's sister is here,\ntoo. I've had more than enough\nnoise as it is... ...Good grief."
  },
  {
   "id": "npc_mapShip_g4.094",
   "speaker": "リオン",
   "box": "line",
   "jp": "…少し気分が優れないだけだ。\nぼ、僕に構うな…。\nうぷ……",
-  "en": ""
+  "en": "...I just feel a little unwell, that's\nall. L-Leave me alone... Urp......"
  },
  {
   "id": "npc_mapShip_g4.095",
   "speaker": "リオン",
   "box": "line",
   "jp": "…お前が存在している時点で、\n既に世界は危険な状態なんだ。\nあんな物が現れたくらいで、いちいち騒ぐな！",
-  "en": ""
+  "en": "...Your very existence means the world\nis already in danger. Don't make a fuss\nevery time some object turns up!"
  },
  {
   "id": "npc_mapShip_g4.096",
   "speaker": "リオン",
   "box": "line",
   "jp": "…お前はスタンと同類のようだから言っておく。\n僕はお前やスタンのように、図々しくて、\n能天気で、馴れ馴れしい奴が大嫌いだ",
-  "en": ""
+  "en": "...You seem to be Stahn's type, so I'll\nsay this now. I hate brazen, carefree,\noverfamiliar people like you and him."
  },
  {
   "id": "npc_mapShip_g4.097",
   "speaker": "リオン",
   "box": "line",
   "jp": "スタンの寝起きの悪さや\n死者の目覚めの騒音に慣れてしまった\n僕自身に腹が立つ…",
-  "en": ""
+  "en": "Stahn's sleeping habits, the racket of\nWaking the Dead... I'm furious with\nmyself for getting used to it all..."
  },
  {
   "id": "npc_mapShip_g4.098",
   "speaker": "リオン",
   "box": "line",
   "jp": "能天気バカなお前にもわかり易く教えてやる。\n僕が剣技を磨いている間は、\n決して邪魔するなよ",
-  "en": ""
+  "en": "I'll put it simply, so even a carefree\nfool like you can follow. Never disturb\nme while I hone my swordsmanship."
  },
  {
   "id": "npc_mapShip_g4.099",
   "speaker": "リオン",
   "box": "line",
   "jp": "…船がギルドだなんて、非常識にも程がある。\n波音が心地いいだなんて、冗談じゃない！\n…うぷ……",
-  "en": ""
+  "en": "...A ship for a guild? How absurd can you\nget? The sound of the waves is\nsoothing? Don't make me laugh! ...Urp......"
  },
  {
   "id": "npc_mapShip_g4.100",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕には及ばないが、\nウッドロウやフィリアも腕が立つ方だ。\n少々の任務で音を上げる奴らじゃない",
-  "en": ""
+  "en": "They're no match for me, but Woodrow\nand Philia are capable. A little mission\nwon't have them whining."
  },
  {
   "id": "npc_mapShip_g4.101",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕は若干、体力で劣るかもしれないが\n野菜を食べない事との因果関係は無い！\n…だから、僕の皿にニンジンを入れるな",
-  "en": ""
+  "en": "My stamina may be slightly lacking, but\nnot because I don't eat vegetables!\n...So keep carrots off my plate."
  },
  {
   "id": "npc_mapShip_g4.102",
   "speaker": "リオン",
   "box": "line",
   "jp": "このギルドは子どもが多すぎるな。\n年齢的にも精神的にも。\n…お前もヘラヘラするんじゃない",
-  "en": ""
+  "en": "This guild has too many children,\nin both age and mind. ...And you,\nwipe that silly grin off your face."
  },
  {
   "id": "npc_mapShip_g4.103",
   "speaker": "リオン",
   "box": "line",
   "jp": "誰かを好きだとか愛してるだとか\nそんな事を話している時じゃないだろうに…。\n…そもそも僕の場合、そういうのじゃ…",
-  "en": ""
+  "en": "This is no time to be talking about\nwho likes or loves whom... ...Besides,\nin my case, it isn't like that..."
  },
  {
   "id": "npc_mapShip_g4.104",
   "speaker": "リオン",
   "box": "line",
   "jp": "目的地はメスカル山脈だ。\nグズグズするな。\nあと、くれぐれも足手まといにはなるなよ",
-  "en": ""
+  "en": "Our destination is the Mezcal\nMountains. Stop dawdling. And\nwhatever you do, don't slow me down."
  },
  {
   "id": "npc_mapShip_g4.105",
   "speaker": "リオン",
   "box": "line",
   "jp": "…ふん、もう顔色も戻ったようだな。\nお前がディセンダーだから連れ帰ったまでだ。\n礼には及ばん",
-  "en": ""
+  "en": "...Hmph. You have your color back, I see.\nI only brought you home because you're\nthe Descender. Don't bother thanking me."
  },
  {
   "id": "npc_mapShip_g4.106",
   "speaker": "リオン",
   "box": "line",
   "jp": "バルバトスみたいな輩につけ狙われるとは\nディセンダーも大変だな。\n…まあ、バカにはバカがお似合いだがな",
-  "en": ""
+  "en": "Hounded by the likes of Barbatos... It\nmust be hard being the Descender.\n...Well, fools deserve each other."
  },
  {
   "id": "npc_mapShip_g4.107",
   "speaker": "リオン",
   "box": "line",
   "jp": "もう倒れた影響は無いようだな。\n…だ、誰がお前を心配しているものか！\n何度も言うが、僕は能天気バカは嫌いだ",
-  "en": ""
+  "en": "You seem to have recovered.\n...W-Who would worry about you!?\nI told you, I hate carefree fools."
  },
  {
   "id": "npc_mapShip_g4.108",
   "speaker": "リオン",
   "box": "line",
   "jp": "ク、クレアが勧めるから食べただけであって\nピーチパイが好きだから食べたわけじゃない。\nそ、そもそも僕は甘い物が嫌いだ…",
-  "en": ""
+  "en": "I-I only ate the peach pie because\nClaire offered it, not because I\nlike it. B-Besides, I hate sweets..."
  },
  {
   "id": "npc_mapShip_g4.109",
   "speaker": "リオン",
   "box": "line",
   "jp": "何だ、その顔色は。\nお前の方が、僕よりよっぽど\n野菜が必要じゃないか",
-  "en": ""
+  "en": "What's with that pale face? You\nneed vegetables far more than I do."
  },
  {
   "id": "npc_mapShip_g4.110",
   "speaker": "リオン",
   "box": "line",
   "jp": "世界樹が回復してきたからと言って\nまだ問題は山積みなんだ。\n気を抜いてる場合じゃないぞ",
-  "en": ""
+  "en": "The World Tree may be recovering,\nbut we still have a mountain of\nproblems. This is no time to slack off."
  },
  {
   "id": "npc_mapShip_g4.111",
   "speaker": "リオン",
   "box": "line",
   "jp": "ふん、お前もそういう顔が出来るんだな。\n普段の能天気な顔よりは\nよっぽどマシだ",
-  "en": ""
+  "en": "Hmph, so you can make a face like\nthat, too. It's a great deal better\nthan your usual carefree one."
  },
  {
   "id": "npc_mapShip_g4.112",
   "speaker": "リオン",
   "box": "line",
   "jp": "ニアタによれば、かつてのディセンダーは\n恐怖という「負」に屈したそうだな。\nお前も他人事とは考えない事だ",
-  "en": ""
+  "en": "Niata says a past Descender gave in\nto the negativity called fear. Don't\nassume it has nothing to do with you."
  },
  {
   "id": "npc_mapShip_g4.113",
   "speaker": "リオン",
   "box": "line",
   "jp": "人間同士の紛争が減ったとしても\n「負」を流せない現状に変わりはない。\n気を抜くんじゃないぞ",
-  "en": ""
+  "en": "Fewer wars or not, we still\ncan't wash the negativity away.\nDon't let your guard down."
  },
  {
   "id": "npc_mapShip_g4.114",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕が剣技を磨く理由？\nそんな事お前には関係ないだろう。\n…お前はお前で、技を磨く事だな",
-  "en": ""
+  "en": "Why do I hone my swordsmanship?\nThat's none of your business. ...You\njust worry about honing your own skills."
  },
  {
   "id": "npc_mapShip_g4.115",
   "speaker": "リオン",
   "box": "line",
   "jp": "ここに腕が立つ者が居る事は、僕も認める。\n…かと言って、この狭いギルドの中で\n僕が遅れを取る事は、僕自身が許せない",
-  "en": ""
+  "en": "I admit there are skilled fighters\nhere. ...Even so, I won't allow myself\nto fall behind in this cramped guild."
  },
  {
   "id": "npc_mapShip_g4.116",
   "speaker": "リオン",
   "box": "line",
   "jp": "ハロルドはハロルドの。\n僕は僕の任務を遂行するだけだ。\nお前は、お前に出来る事をやれ",
-  "en": ""
+  "en": "Harold has her mission, and I\nhave mine. I'll simply carry it\nout. You do what you can do."
  },
  {
   "id": "npc_mapShip_g4.117",
   "speaker": "リオン",
   "box": "line",
   "jp": "また倒れるような失態は演じるなよ。\n…お前が倒れたら世界が終わる事を\nその肝に銘じておけ",
-  "en": ""
+  "en": "Don't disgrace yourself by collapsing\nagain. ...If you fall, the world ends.\nEngrave that on your heart."
  },
  {
   "id": "npc_mapShip_g4.118",
   "speaker": "リオン",
   "box": "line",
   "jp": "今度は無事のようだな。\n…ふん、だが、まだ問題は解決していない。\n再び全員そろったからといって安心するなよ",
-  "en": ""
+  "en": "You're unharmed this time, I see.\n...Hmph, but nothing's solved yet. Don't\nrelax just because everyone's back."
  },
  {
   "id": "npc_mapShip_g4.119",
   "speaker": "リオン",
   "box": "line",
   "jp": "…現れる時、記憶を持つも持たないも\nディセンダー次第だそうだな…。\n…お前は…、いや何でもない",
-  "en": ""
+  "en": "...I hear it's up to the Descender\nwhether to appear with memories or\nwithout... ...Will you... No, forget it."
  },
  {
   "id": "npc_mapShip_g4.120",
   "speaker": "リオン",
   "box": "line",
   "jp": "ゲーデめ…。\nヤツの思い通りにはさせない",
-  "en": ""
+  "en": "Curse that Gede... I won't\nlet him have his way."
  },
  {
   "id": "npc_mapShip_g4.121",
   "speaker": "リオン",
   "box": "line",
   "jp": "…お前が記憶を持ったまま\nまたここに帰ってきたら、その時は\nお前の事を、少しは認めてやってもいい",
-  "en": ""
+  "en": "...If you come back here with\nyour memories intact... then I\nmight acknowledge you. A little."
  },
  {
   "id": "npc_mapShip_g4.122",
   "speaker": "リオン",
   "box": "line",
   "jp": "僕はお前のように、図々しくて、\n能天気で、馴れ馴れしい奴が大嫌いだ。\n…忘れていないだろうな？",
-  "en": ""
+  "en": "I hate brazen, carefree,\noverfamiliar people like you. ...You\nhaven't forgotten that, have you?"
  }
 ]

@@ -4,21 +4,21 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あら、ここにも面白そうなものがある。\nちょっと、見ていっていい？",
-  "en": ""
+  "en": "Ooh, here's something interesting,\ntoo. Mind if I take a peek?"
  },
  {
   "id": "sq001_02_004.001",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "えーっと、虫メガネ、虫メガネ。\nん？　こっちにも面白そうなものが…",
-  "en": ""
+  "en": "Magnifying glass, magnifying\nglass... Hmm? Now THIS\nlooks interesting..."
  },
  {
   "id": "sq001_02_004.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "へー、コレなんか\n実際に見るのは初めてね。\nじっくり観察させてもらいましょ",
-  "en": ""
+  "en": "Well, well! I've never seen\none of these in person.\nLet's take a nice long look."
  },
  {
   "id": "sq001_02_004.003",
@@ -32,34 +32,34 @@
   "speaker": "#129",
   "box": "line",
   "jp": "………、………",
-  "en": ""
+  "en": "... ..."
  },
  {
   "id": "sq001_02_004.005",
   "speaker": "#129",
   "box": "line",
   "jp": "………、………、………",
-  "en": ""
+  "en": "... ... ..."
  },
  {
   "id": "sq001_02_004.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あ、気にしなくっていいのよ。\n放っておいてくれていいから",
-  "en": ""
+  "en": "Oh, don't mind me.\nJust leave me to it."
  },
  {
   "id": "sq001_02_004.007",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "え？　ダメ？\nけちー。\n面白いところなのに",
-  "en": ""
+  "en": "What? I can't? Spoilsport! It\nwas just getting interesting."
  },
  {
   "id": "sq001_02_004.008",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "はいはい、わかったわよ。\n行けばいいんでしょ、行けば。\nもー",
-  "en": ""
+  "en": "Yes, yes, I get it. You want\nme to go, I'll go. Sheesh."
  }
 ]

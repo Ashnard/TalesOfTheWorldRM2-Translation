@@ -4,1091 +4,1091 @@
   "speaker": "ルーク",
   "box": "line",
   "jp": "国には、しばらく戻れそうに無いな…",
-  "en": ""
+  "en": "Doesn't look like I'll be\ngoing home any time soon..."
  },
  {
   "id": "npc_mapShip_g3.001",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アニスのヤツ、仕事用の書類まで\n山ほど持ち込みやがって…。\nでも、親善大使の仕事も大事だしな",
-  "en": ""
+  "en": "Anise, that little... She even dragged\nalong a mountain of paperwork. Still,\nbeing goodwill ambassador matters too..."
  },
  {
   "id": "npc_mapShip_g3.002",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ティアとガイは偵察か…。\n俺はここで留守番だよ。\n親善大使の事務仕事があるしさ",
-  "en": ""
+  "en": "So Tear and Guy are off scouting...\nI'm stuck minding the place. I've got\nmy ambassador paperwork, after all."
  },
  {
   "id": "npc_mapShip_g3.003",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ジェイドって、俺には仕事くれないんだよな。\n外へ出るのはもっぱらガイとティア。\nそりゃ、俺はジェイドの部下じゃないけどさ…",
-  "en": ""
+  "en": "Jade never gives me any work. It's\nalways Guy and Tear who go out. I\nmean, sure, I'm not his soldier, but..."
  },
  {
   "id": "npc_mapShip_g3.004",
   "speaker": "ルーク",
   "box": "line",
   "jp": "グランマニエにもデモの告知案内はあったらしい。\nけど、誰も取り合わなかったってさ。\nうちの国の学者は、石頭ばかりだな…",
-  "en": ""
+  "en": "They announced the demonstration in\nGrandmanier too, but nobody cared.\nOur scholars are all so pigheaded..."
  },
  {
   "id": "npc_mapShip_g3.005",
   "speaker": "ルーク",
   "box": "line",
   "jp": "世界中、マナの利権を巡ってギスギスしてるんだ。\nラルヴァがマナに代わるエネルギーだったら、\nそれも解決するかもしれない",
-  "en": ""
+  "en": "The whole world's on edge, fighting\nover rights to mana. If ralva can\nreplace it, maybe that'll get solved too."
  },
  {
   "id": "npc_mapShip_g3.006",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そうだな。\nラルヴァの威力は魅力的だけど、\nまだその正体がわからないんだよな…",
-  "en": ""
+  "en": "Yeah. Ralva's power is tempting, but we\nstill don't know what the stuff really is..."
  },
  {
   "id": "npc_mapShip_g3.007",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ナディも、ジャニスを追ってるのか…",
-  "en": ""
+  "en": "So Nadi's after Janis too..."
  },
  {
   "id": "npc_mapShip_g3.008",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ギルドの仕事って、新鮮だな。\n今まで、こういう事はやってもらってばかりで、\n誰かの為に働くのはなかったからさ…",
-  "en": ""
+  "en": "Guild work's a real change for me. I\nalways had people do this stuff for\nme. I never worked for anybody else..."
  },
  {
   "id": "npc_mapShip_g3.009",
   "speaker": "ルーク",
   "box": "line",
   "jp": "どこにナディのシンパがいるかもわからないって、\n街へ外出するのを禁止されてんだ。\nつまんねー、街ブラも出来ないなんてなぁ",
-  "en": ""
+  "en": "There could be Nadi sympathizers\nanywhere, so I'm banned from town.\nNo strolls, no nothing. So boring."
  },
  {
   "id": "npc_mapShip_g3.010",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ジャニスって、何考えてるんだよ。\nさっぱり、わかんねえ…。\nやっぱ、単に変人なだけじゃないか",
-  "en": ""
+  "en": "What's that Janis guy thinking?\nI don't get him at all... Maybe\nhe really is just a weirdo."
  },
  {
   "id": "npc_mapShip_g3.011",
   "speaker": "ルーク",
   "box": "line",
   "jp": "グランマニエで、今までも代替エネルギーの\n研究はしてたんだけど、なかなか実現はしない。\n機材や工程にコストがかかりすぎるんだ",
-  "en": ""
+  "en": "Grandmanier's been working on new\nenergy all along, but it never pans out.\nThe gear and process cost too much."
  },
  {
   "id": "npc_mapShip_g3.012",
   "speaker": "ルーク",
   "box": "line",
   "jp": "これから、マナがどんどん減少していくのか。\n最悪だよ。\nマナを巡って戦争が起きたりしたら…",
-  "en": ""
+  "en": "So mana's just gonna keep\ndropping from here on? This is the\nworst. If a war breaks out over it..."
  },
  {
   "id": "npc_mapShip_g3.013",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ガレットか。\nほとんど地産地消で他所と交流が無い土地\nらしいけど…",
-  "en": ""
+  "en": "Galette, huh? I heard they live off\nwhat they grow and barely have\nany contact with other places..."
  },
  {
   "id": "npc_mapShip_g3.014",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ん…、ああ。\nガレットの難民は、グランマニエに届けたよ。\nちゃんとした保護を受けるから大丈夫だって",
-  "en": ""
+  "en": "Hm...? Oh, yeah. We got the Galette\nrefugees to Grandmanier. They'll be\nproperly looked after, so don't worry."
  },
  {
   "id": "npc_mapShip_g3.015",
   "speaker": "ルーク",
   "box": "line",
   "jp": "えっ…、あの建物に入るのか？\n得体も知れないんだろ？　本国の軍と学者を\n派遣させた方がいいんじゃないか？",
-  "en": ""
+  "en": "What...? You're going in there? Nobody\nknows what it is, right? Shouldn't our\narmy and scholars be sent in?"
  },
  {
   "id": "npc_mapShip_g3.016",
   "speaker": "ルーク",
   "box": "line",
   "jp": "リフィルの探究心って、すげーな。\nいや、まあ、俺も見習わないといけないけど",
-  "en": ""
+  "en": "Raine's curiosity is something\nelse. Well, I mean, I guess I should\ntake a page from her book..."
  },
  {
   "id": "npc_mapShip_g3.017",
   "speaker": "ルーク",
   "box": "line",
   "jp": "潜水服はなぁ…。\n一度、海中散歩に着た事あるけど、\n動きにくいわ息苦しいわで落ち着かなかったな",
-  "en": ""
+  "en": "Diving suits, huh... I wore one for an\nundersea stroll once. Hard to move,\nhard to breathe... I couldn't relax at all."
  },
  {
   "id": "npc_mapShip_g3.018",
   "speaker": "ルーク",
   "box": "line",
   "jp": "俺が今グランマニエに戻っても、\n出来る事って少ないんだろうな。\n何が、俺に出来るんだろう",
-  "en": ""
+  "en": "Even if I went back to Grandmanier\nnow, there's probably not much I\ncould do. What can I do, anyway...?"
  },
  {
   "id": "npc_mapShip_g3.019",
   "speaker": "ルーク",
   "box": "line",
   "jp": "マナは減少する一方で\n代替エネルギーも見つかりそうに無い。\nこれからどうなるんだ…",
-  "en": ""
+  "en": "Mana just keeps on dropping, and it\ndoesn't look like we'll find a replacement.\nWhat's gonna happen now...?"
  },
  {
   "id": "npc_mapShip_g3.020",
   "speaker": "ルーク",
   "box": "line",
   "jp": "マナが不足するだけで、こんな簡単に\n国は弱体化するのか…",
-  "en": ""
+  "en": "Just run short on mana, and\ncountries get weak this easily...?"
  },
  {
   "id": "npc_mapShip_g3.021",
   "speaker": "ルーク",
   "box": "line",
   "jp": "思い違いだと思うけど、かなり前に\nウッドロウを見た事があるような気がする。\n他国の王族の訪問があった中にいたような…？",
-  "en": ""
+  "en": "I'm probably wrong, but I feel like I saw\nWoodrow ages ago. Maybe with some\nforeign royals who came to visit...?"
  },
  {
   "id": "npc_mapShip_g3.022",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そのエコー・フラワーって誰も知らないんだ。\nフィリアやジェイドにもわからない生物が、\nこの世にまだ存在するんだなぁ…",
-  "en": ""
+  "en": "Nobody's heard of this Echo Flower. A\nliving thing even Philia and Jade don't\nknow... Guess there are still some left."
  },
  {
   "id": "npc_mapShip_g3.023",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ルカのおねしょって、丸聞こえだぜ…。\n花に袋でもかぶせときゃよかったのに。\n同情するよ…",
-  "en": ""
+  "en": "We can all hear about Ruca wetting\nthe bed... Should've stuck a bag\nover that flower. I feel for the guy..."
  },
  {
   "id": "npc_mapShip_g3.024",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ティアとリオンとの組み合わせで\n仕事に出るって？\n何か、ソレ、辛そうだな〜…",
-  "en": ""
+  "en": "You're going out on a job with Tear\nAND Leon? Man, that sounds rough..."
  },
  {
   "id": "npc_mapShip_g3.025",
   "speaker": "ルーク",
   "box": "line",
   "jp": "顔色悪いんじゃないか。\nたまには医務室で診てもらった方が\nいいと思うけど",
-  "en": ""
+  "en": "You're looking kinda pale. Maybe\nyou should get checked out in\nthe Infirmary once in a while."
  },
  {
   "id": "npc_mapShip_g3.026",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アッシュがあの時…、\nジャニスを見逃してくれていて、\nホントによかった…",
-  "en": ""
+  "en": "I'm really glad Asch let\nJanis go back then..."
  },
  {
   "id": "npc_mapShip_g3.027",
   "speaker": "ルーク",
   "box": "line",
   "jp": "火山はどんどん活発になってる\nらしいじゃないか。\n行って大丈夫なのかよ…",
-  "en": ""
+  "en": "I heard the volcano's getting\nmore and more active. Are\nyou sure it's safe to go...?"
  },
  {
   "id": "npc_mapShip_g3.028",
   "speaker": "ルーク",
   "box": "line",
   "jp": "世界樹が回復しても、マナの生産量は\nどうなるんだろう。\n以前ほど生産は出来ないんじゃないかな",
-  "en": ""
+  "en": "Even if the World Tree recovers,\nwhat about its mana output? I bet\nit can't make as much as it used to."
  },
  {
   "id": "npc_mapShip_g3.029",
   "speaker": "ルーク",
   "box": "line",
   "jp": "俺もやりたい事をやるよ。\n親善大使としてじゃなく、\n俺の意志で世界を良くしたい",
-  "en": ""
+  "en": "I'm gonna do what I want to do, too. Not\nas goodwill ambassador. I want to make\nthe world better by my own choice."
  },
  {
   "id": "npc_mapShip_g3.030",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アニス、あいつ何か悩んでいたっけ…。\n俺、何にも気付けなかった…",
-  "en": ""
+  "en": "Was something bothering\nAnise...? I didn't notice a thing..."
  },
  {
   "id": "npc_mapShip_g3.031",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アニスは、あの時伝令が済んだら\nグランマニエに帰すべきだったのかな…。\nアニスの両親に何て伝えればいいんだろう",
-  "en": ""
+  "en": "Maybe we should've sent Anise back\nto Grandmanier once she gave her\nmessage... What do I tell her parents?"
  },
  {
   "id": "npc_mapShip_g3.032",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アニスの事、今は何も出来ないし、カノンノに\n頼るしかないけど、戻ってきたらアニスにして\nあげれる事は…きっとたくさんあるよな",
-  "en": ""
+  "en": "All we can do for Anise now is count\non Kanonno. But when she's back...\nthere'll be lots we can do for her."
  },
  {
   "id": "npc_mapShip_g3.033",
   "speaker": "ルーク",
   "box": "line",
   "jp": "そうか。\nカノンノが見たアニスは、\nまだ無事な姿だったんだな…",
-  "en": ""
+  "en": "I see. So the Anise that\nKanonno saw was still all right..."
  },
  {
   "id": "npc_mapShip_g3.034",
   "speaker": "ルーク",
   "box": "line",
   "jp": "アニスが負に向き合えるって、\n俺は…信じてる",
-  "en": ""
+  "en": "Anise can face her\nnegativity. I... believe in her."
  },
  {
   "id": "npc_mapShip_g3.035",
   "speaker": "ルーク",
   "box": "line",
   "jp": "○○。\nアニスを助けてくれて、ありがとな",
-  "en": ""
+  "en": "○○. Thanks for saving Anise."
  },
  {
   "id": "npc_mapShip_g3.036",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ナディに追われる事も無くなったし、そろそろ\nグランマニエに帰らないといけないんだろうけど、\n負を解決させるまではアドリビトムでいるよ",
-  "en": ""
+  "en": "Nadi's off my back, so I should go\nhome to Grandmanier. But I'm with\nAd Libitum till the negativity's fixed."
  },
  {
   "id": "npc_mapShip_g3.037",
   "speaker": "ルーク",
   "box": "line",
   "jp": "ゲーデの気持ち、わからなくも無いんだ。\n俺も、勝手で、何でも他人のせいにして、\nひねくれて、全てから逃げてた時があったから",
-  "en": ""
+  "en": "I kinda get how Gede feels. I was selfish\nand bitter once too, blaming everyone\nelse and running away from everything."
  },
  {
   "id": "npc_mapShip_g3.038",
   "speaker": "ルーク",
   "box": "line",
   "jp": "辛いんだよな、きっと。\n今の自分自身を受け入れるのが…",
-  "en": ""
+  "en": "It's gotta be hard for him...\naccepting himself the way he is now."
  },
  {
   "id": "npc_mapShip_g3.039",
   "speaker": "ルーク",
   "box": "line",
   "jp": "便宜上、監査役としてここに据え置かれる\n事になったんだ。\n大丈夫、チャットの船は俺が守るよ",
-  "en": ""
+  "en": "Officially, I've been posted\nhere as an inspector. Don't\nworry, I'll protect Chat's ship."
  },
  {
   "id": "npc_mapShip_g3.040",
   "speaker": "ティア",
   "box": "line",
   "jp": "そう。\nあなたもここへ来て、間もないのね",
-  "en": ""
+  "en": "I see. So you haven't\nbeen here long either."
  },
  {
   "id": "npc_mapShip_g3.041",
   "speaker": "ティア",
   "box": "line",
   "jp": "ナパージュ村は、マナを対象とした信仰が\n盛んなのに、その土地ではあまりマナには\n恵まれていないらしいわ",
-  "en": ""
+  "en": "Worship of mana thrives in\nNappage, yet I hear the land itself\nisn't blessed with much of it."
  },
  {
   "id": "npc_mapShip_g3.042",
   "speaker": "ティア",
   "box": "line",
   "jp": "大佐もリフィルも、\nこの船に興味を持っているみたい。\n確かに変わっている船だと思うけど…",
-  "en": ""
+  "en": "The Colonel and Raine both\nseem interested in this ship. It\nis an unusual one, I suppose..."
  },
  {
   "id": "npc_mapShip_g3.043",
   "speaker": "ティア",
   "box": "line",
   "jp": "この船に居れば、ルークは安全かもしれない。\nけど、ギルドの仕事までやっていけるの\nかしら…",
-  "en": ""
+  "en": "Luke may be safe as long as he's\non this ship. But I wonder if he\ncan handle guild work as well..."
  },
  {
   "id": "npc_mapShip_g3.044",
   "speaker": "ティア",
   "box": "line",
   "jp": "私達は、ギルドに所属しながら、本国での\n本来の仕事もやらなければならないの。\n今回のラルヴァについての諜報活動とかね",
-  "en": ""
+  "en": "We belong to the guild, but we still have\nour real duties for our country. Gathering\nintelligence on ralva, for instance."
  },
  {
   "id": "npc_mapShip_g3.045",
   "speaker": "ティア",
   "box": "line",
   "jp": "ラルヴァが本当に安全なものだったとしたら、\nマナの豊かな土地を巡って、大国の争いも無くなる\nのかしらね…",
-  "en": ""
+  "en": "If ralva truly is safe, I wonder if\nthe great powers will stop\nfighting over lands rich in mana..."
  },
  {
   "id": "npc_mapShip_g3.046",
   "speaker": "ティア",
   "box": "line",
   "jp": "私も、何かパニールのお手伝いがしたいな…",
-  "en": ""
+  "en": "I'd like to help Panille\nwith something, too..."
  },
  {
   "id": "npc_mapShip_g3.047",
   "speaker": "ティア",
   "box": "line",
   "jp": "私達の国グランマニエでも、\nナディによるテロが激化してきているわ。\nルーク以外にも、人々が危険にさらされているの",
-  "en": ""
+  "en": "Nadi's terrorism is getting worse in\nour country, Grandmanier, as well.\nLuke isn't the only one in danger."
  },
  {
   "id": "npc_mapShip_g3.048",
   "speaker": "ティア",
   "box": "line",
   "jp": "私達、ここの仕事の役に立てているかしら…。\n私は本国の軍務、ルークは親善大使としての\n仕事もあるから…",
-  "en": ""
+  "en": "I wonder if we're being of any use here...\nI have my military duties, and Luke has\nhis work as goodwill ambassador..."
  },
  {
   "id": "npc_mapShip_g3.049",
   "speaker": "ティア",
   "box": "line",
   "jp": "世界樹に傷がつけば、マナの生産量も落ちるはず。\nそうなれば、マナに依存した大国は大混乱よ。\n都市は機能を失い、暴動が起きてしまう…",
-  "en": ""
+  "en": "If the World Tree is harmed, mana will\ndrop. The great powers rely on it. Cities\nwould shut down, and riots break out..."
  },
  {
   "id": "npc_mapShip_g3.050",
   "speaker": "ティア",
   "box": "line",
   "jp": "ジャニスをマークしておくべきだったわね。\nそうすれば、こんな事件は起こさせなかったのに。\n無名の学者だと侮っていたから…",
-  "en": ""
+  "en": "We should have kept watch on Janis.\nThen this would never have happened.\nWe took him for some nameless scholar..."
  },
  {
   "id": "npc_mapShip_g3.051",
   "speaker": "ティア",
   "box": "line",
   "jp": "落ち着いているのね。\nううん、悪い事じゃないわよ",
-  "en": ""
+  "en": "You're very calm. No,\nthat isn't a bad thing."
  },
  {
   "id": "npc_mapShip_g3.052",
   "speaker": "ティア",
   "box": "line",
   "jp": "精霊に会いに行くのね…。\nちっちゃくて、ふわふわもこもこで、\n肉球なんかがあったりするかしら…",
-  "en": ""
+  "en": "You're going to meet a spirit... I\nwonder if it's tiny, and all soft\nand fluffy, with little paw pads..."
  },
  {
   "id": "npc_mapShip_g3.053",
   "speaker": "ティア",
   "box": "line",
   "jp": "ディセンダーの話は知ってるわ。\nグランマニエでは歌劇もあるくらいだもの。\nけれど、やっぱりお話だけの存在じゃないかしら",
-  "en": ""
+  "en": "I know about the Descender.\nGrandmanier even has an opera of\nit. But surely it's only a story..."
  },
  {
   "id": "npc_mapShip_g3.054",
   "speaker": "ティア",
   "box": "line",
   "jp": "あなたはルークと似ているわね。\n顔じゃなくて、世界を見つめる目が。\n何を見るにも珍しそうだから",
-  "en": ""
+  "en": "You're a lot like Luke. Not your face,\nbut the way you look at the world.\nEverything you see seems new to you."
  },
  {
   "id": "npc_mapShip_g3.055",
   "speaker": "ティア",
   "box": "line",
   "jp": "世界樹をどうするかは、学者に任せましょう。\n私達が考えるにしても、限界があるわ。\n出来る限り、その支援はしていけばいいわ",
-  "en": ""
+  "en": "Let's leave the World Tree to the\nscholars. We can only work out so\nmuch. We'll support them all we can."
  },
  {
   "id": "npc_mapShip_g3.056",
   "speaker": "ティア",
   "box": "line",
   "jp": "あの海域は、グランマニエの科学の粋を\n集めた軍艦ですら、入れなかったのよ。\nまさか、あんな建造物が隠されていたなんて",
-  "en": ""
+  "en": "Not even a warship with the best of\nGrandmanier's science could enter those\nwaters. To think that was hidden there..."
  },
  {
   "id": "npc_mapShip_g3.057",
   "speaker": "ティア",
   "box": "line",
   "jp": "ニアタ・モナド。\n私も興味があるわ。\nこの世には無いような不思議な音がするもの",
-  "en": ""
+  "en": "Niata Monad. It interests me,\ntoo. It makes such a mysterious\nsound, like nothing in this world."
  },
  {
   "id": "npc_mapShip_g3.058",
   "speaker": "ティア",
   "box": "line",
   "jp": "深海仕様潜水服も万能じゃないわよ。\n身動き取れないし、引き上げたらサメに半分\n食いちぎられていたという事故もあったの",
-  "en": ""
+  "en": "Even deep-sea diving suits aren't\nperfect. You can barely move. One diver\nwas hauled up half eaten by a shark."
  },
  {
   "id": "npc_mapShip_g3.059",
   "speaker": "ティア",
   "box": "line",
   "jp": "パニールがいれるココア、美味しい…。\n毎日、これが楽しみでもあるわね",
-  "en": ""
+  "en": "Panille's cocoa is delicious... It's\nsomething I look forward to every day."
  },
  {
   "id": "npc_mapShip_g3.060",
   "speaker": "ティア",
   "box": "line",
   "jp": "カモメやウミネコと話している\nパニールって可愛い…。\nリスやウサギと話しているところも見たいな…",
-  "en": ""
+  "en": "Panille is so cute when she's talking\nto the seagulls... I'd like to see her\ntalk to squirrels and rabbits, too..."
  },
  {
   "id": "npc_mapShip_g3.061",
   "speaker": "ティア",
   "box": "line",
   "jp": "「風唄う地」って、思い当たる所があるの。\nひょっとしてあそこの事かしら…？",
-  "en": ""
+  "en": "\"Where the wind sings\"... I can\nthink of one place. I wonder if\nthat's what it means...?"
  },
  {
   "id": "npc_mapShip_g3.062",
   "speaker": "ティア",
   "box": "line",
   "jp": "あなたがメスカル山脈へ行くの？\nもし、そうなら同行してもいいわ",
-  "en": ""
+  "en": "Are you going to the Mezcal Mountains?\nIf so, I'm willing to come with you."
  },
  {
   "id": "npc_mapShip_g3.063",
   "speaker": "ティア",
   "box": "line",
   "jp": "あなたがシード・ベッドを持って行くの？\nそれじゃ、道中は任せるわ",
-  "en": ""
+  "en": "Are you the one taking the Seed Bed?\nThen I'll leave the journey in your hands."
  },
  {
   "id": "npc_mapShip_g3.064",
   "speaker": "ティア",
   "box": "line",
   "jp": "あの大男…、\nまだあそこにいるのかしら",
-  "en": ""
+  "en": "That huge man... I\nwonder if he's still there."
  },
  {
   "id": "npc_mapShip_g3.065",
   "speaker": "ティア",
   "box": "line",
   "jp": "早くシード・ベッドを持って行かないと。\n芽が出てしまうわよ",
-  "en": ""
+  "en": "We need to get the Seed Bed\nthere soon. It's going to sprout."
  },
  {
   "id": "npc_mapShip_g3.066",
   "speaker": "ティア",
   "box": "line",
   "jp": "身体はもういいの？\n私も以前、あそこで風に体力を削られて\n倒れた事があるの",
-  "en": ""
+  "en": "Are you all right now? The wind up there\nwore me down once, too, and I collapsed."
  },
  {
   "id": "npc_mapShip_g3.067",
   "speaker": "ティア",
   "box": "line",
   "jp": "世界樹を傷つけた張本人がジャニスと知って\nナディ達も彼を探しているそうよ。\n根を爆破した装置から足がついたらしいわ…",
-  "en": ""
+  "en": "Nadi knows Janis harmed the World\nTree, and is hunting him. The device\nthat blew up the root led them to him."
  },
  {
   "id": "npc_mapShip_g3.068",
   "speaker": "ティア",
   "box": "line",
   "jp": "ナディは、思想集団でもあるから、\n命令系統が無くても独自に活動も行うの",
-  "en": ""
+  "en": "Nadi is also a group bound by\nideology, so its members act on their\nown even without a chain of command."
  },
  {
   "id": "npc_mapShip_g3.069",
   "speaker": "ティア",
   "box": "line",
   "jp": "だから、活動家を捕らえても、\n本部のアジトはおろか、指導者すら\n知らなかったりするわ",
-  "en": ""
+  "en": "So even if we capture an activist, they\nmay not know who their leader is, let\nalone where to find the headquarters."
  },
  {
   "id": "npc_mapShip_g3.070",
   "speaker": "ティア",
   "box": "line",
   "jp": "ジャニスは、大佐の意向で\nグランマニエ軍の保護を受ける事に\nなるそうよ",
-  "en": ""
+  "en": "I hear Janis is to be placed under\nthe protection of the Grandmanier\narmy. It was the Colonel's wish."
  },
  {
   "id": "npc_mapShip_g3.071",
   "speaker": "ティア",
   "box": "line",
   "jp": "カノンノの剣の刃は、パニールの種族の羽なのね。\nたくさんのナツナッツ族の先祖達から\n守られているわよ、きっと",
-  "en": ""
+  "en": "Kanonno's blade is a wing of Panille's\npeople. I'm sure many Natsunut\nancestors are protecting her."
  },
  {
   "id": "npc_mapShip_g3.072",
   "speaker": "ティア",
   "box": "line",
   "jp": "アニスは、姿を見なくなるまで\n明るく振舞っていたわ。\nごめんなさい、何も気付かないで…",
-  "en": ""
+  "en": "Anise acted cheerful right up\nuntil she disappeared. I'm\nsorry. I didn't notice a thing..."
  },
  {
   "id": "npc_mapShip_g3.073",
   "speaker": "ティア",
   "box": "line",
   "jp": "アニスは…、まだ戻らないわ。\n大佐が何も行動しないところを見ると、\n本当に手掛かりは何も無いようね",
-  "en": ""
+  "en": "Anise... still isn't back. If even\nthe Colonel isn't making a move,\nthen there must truly be no leads."
  },
  {
   "id": "npc_mapShip_g3.074",
   "speaker": "ティア",
   "box": "line",
   "jp": "大佐が言っていたわ。\nカノンノの行為は、確実に寿命を削っていると。\nでも、今頼りなのは…カノンノしかいないの",
-  "en": ""
+  "en": "The Colonel said that what Kanonno\ndoes is surely shortening her life. But\nright now... we have only her to rely on."
  },
  {
   "id": "npc_mapShip_g3.075",
   "speaker": "ティア",
   "box": "line",
   "jp": "あなたがクロエもファラも連れて帰ったから。\nきっとアニスも戻ってくるはずよ。\nあなたを、信じるわ",
-  "en": ""
+  "en": "You brought both Chloe and\nFarah home. I'm sure Anise will\ncome back too. I believe in you."
  },
  {
   "id": "npc_mapShip_g3.076",
   "speaker": "ティア",
   "box": "line",
   "jp": "アニスの捜索には、大佐が行くそうよ",
-  "en": ""
+  "en": "I hear the Colonel will be\ngoing out to search for Anise."
  },
  {
   "id": "npc_mapShip_g3.077",
   "speaker": "ティア",
   "box": "line",
   "jp": "アニスを無事に連れ戻してくれて\nありがとう…",
-  "en": ""
+  "en": "Thank you for bringing\nAnise back safely..."
  },
  {
   "id": "npc_mapShip_g3.078",
   "speaker": "ティア",
   "box": "line",
   "jp": "アンテナの設置も済めば、\n私の任務もそろそろ終わりみたいね…",
-  "en": ""
+  "en": "Once the antennas are all in place,\nmy mission here will be nearly over..."
  },
  {
   "id": "npc_mapShip_g3.079",
   "speaker": "ティア",
   "box": "line",
   "jp": "すっかり忘れていたわ。\nあなたはディセンダーだったわね。\nでも、あなたはあなただけれど",
-  "en": ""
+  "en": "It had completely slipped my\nmind that you're the Descender.\nAlthough, you're still you."
  },
  {
   "id": "npc_mapShip_g3.080",
   "speaker": "ティア",
   "box": "line",
   "jp": "これが済んだら、世界樹へ帰るのね。\nでも、寂しくないわ。\nあなたとは、また会えると信じているから",
-  "en": ""
+  "en": "When this is over, you'll go home\nto the World Tree. But I'm not\nsad. I believe we'll meet again."
  },
  {
   "id": "npc_mapShip_g3.081",
   "speaker": "ティア",
   "box": "line",
   "jp": "ここで働く事が、正式な軍務として\n認められたの。\n船長の教育係とか、やる事は色々あるわ",
-  "en": ""
+  "en": "My work here is now an official\nmilitary duty. Educating the captain,\nfor one. There's plenty to do."
  },
  {
   "id": "npc_mapShip_g3.082",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あちこち自由に見てもいいんだよな？\nいや、珍しい機械ばかりだから、\n興味があってね",
-  "en": ""
+  "en": "I can look around wherever I like,\nright? It's just, there's so much\nrare machinery here. I'm curious."
  },
  {
   "id": "npc_mapShip_g3.083",
   "speaker": "ガイ",
   "box": "line",
   "jp": "留守中、ルークを見てくれてありがとう。\nこの際、どんどん使ってやってくれ。\nあいつも、そう望んでいるから",
-  "en": ""
+  "en": "Thanks for looking after Luke\nwhile I was out. Go on, put him to\nwork. That's what he wants, too."
  },
  {
   "id": "npc_mapShip_g3.084",
   "speaker": "ガイ",
   "box": "line",
   "jp": "この船は確かにすごいものらしいが、\n手入れが甘いようだな。\nそのうち船長には言っておかないと…",
-  "en": ""
+  "en": "This ship's an amazing thing, all right,\nbut the upkeep's a bit sloppy. I'll have\nto tell the captain sometime..."
  },
  {
   "id": "npc_mapShip_g3.085",
   "speaker": "ガイ",
   "box": "line",
   "jp": "船の改造かい？\nいや、ああいう作業は好きなんでね、\nちっとも苦ではなかったさ",
-  "en": ""
+  "en": "Remodeling the ship? No, I love that\nsort of work. It was no trouble at all."
  },
  {
   "id": "npc_mapShip_g3.086",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ナディの思想に感化されている者は、\n世界中どこにでもいるもんさ。\nまったく、いい迷惑だよ",
-  "en": ""
+  "en": "You'll find people taken in by\nNadi's ideas all over the world.\nHonestly, what a nuisance."
  },
  {
   "id": "npc_mapShip_g3.087",
   "speaker": "ガイ",
   "box": "line",
   "jp": "グランマニエの学者は、頭が固い連中でね。\n自分達が確立した説を守ろうとする輩ばかりさ。\n代替エネルギーの研究もなかなか進まない",
-  "en": ""
+  "en": "Grandmanier's scholars are a stubborn\nlot, busy guarding their own theories.\nNew energy research goes nowhere."
  },
  {
   "id": "npc_mapShip_g3.088",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ラルヴァの資料をじっくり見てみたけど、\n俺にはサッパリだな。\nジェイドの旦那なら、理解してくれるだろ",
-  "en": ""
+  "en": "I had a good long look at the ralva\npapers, but they're beyond me. I'm\nsure Jade can make sense of them."
  },
  {
   "id": "npc_mapShip_g3.089",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ペリー鉱山は、地下に世界樹の根が張っていて、\n穴を掘り進めないんだ",
-  "en": ""
+  "en": "The World Tree's roots run under Perry\nMine, so they can't dig any deeper there."
  },
  {
   "id": "npc_mapShip_g3.090",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あそこは資源があっても、\n世界樹保護の為に廃坑扱いになってるのさ",
-  "en": ""
+  "en": "There are still resources down there,\nbut it's treated as an abandoned\nmine to protect the World Tree."
  },
  {
   "id": "npc_mapShip_g3.091",
   "speaker": "ガイ",
   "box": "line",
   "jp": "レーズン火山か。\n火山活動の心配が無ければ、リゾート\n観光とでも洒落込みたかったんだが",
-  "en": ""
+  "en": "Raisin Volcano, huh? If we didn't have\nto worry about it erupting, I'd have\nliked to make it a fancy resort trip."
  },
  {
   "id": "npc_mapShip_g3.092",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ラルヴァの正体、見切ったり、か。\nまさか、負の感情が元になっていたなんて\nそこらの学者じゃ考えもしなかったろうな",
-  "en": ""
+  "en": "So ralva's secret is out, huh? Made\nfrom negative emotions... Your average\nscholar would never have guessed."
  },
  {
   "id": "npc_mapShip_g3.093",
   "speaker": "ガイ",
   "box": "line",
   "jp": "しかし、まあ…、代替エネルギーを\n求めるどころじゃなくなったな…",
-  "en": ""
+  "en": "Well, now... I guess this is no time to\nbe looking for alternative energy..."
  },
  {
   "id": "npc_mapShip_g3.094",
   "speaker": "ガイ",
   "box": "line",
   "jp": "科学の世界に身を置く者ってのは、\nどこか普通の人とズレがあるよな…。\n旦那といい、ハロルドといい、ジャニスといい…",
-  "en": ""
+  "en": "People who live in the world of\nscience are all a little off somehow...\nThe Colonel, Harold, Janis..."
  },
  {
   "id": "npc_mapShip_g3.095",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ガレット地方か。\nあそこはオーロラが見えるぞ。\nただ、今は白夜の時期だから見づらいかもな",
-  "en": ""
+  "en": "Galette, huh? You can see the aurora\nthere. Though with the midnight sun this\ntime of year, it may be hard to spot."
  },
  {
   "id": "npc_mapShip_g3.096",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ディセンダー、ねぇ。\nあ、いや、割と俺の中ではこんな感じだろうと\nイメージしてたから、まさかそのまんまとは…",
-  "en": ""
+  "en": "The Descender, huh? Oh, it's just,\nyou're pretty much how I'd pictured\nit. I never expected an exact match..."
  },
  {
   "id": "npc_mapShip_g3.097",
   "speaker": "ガイ",
   "box": "line",
   "jp": "獄門洞の近くに、すずの故郷があるのか。\n彼女の刀は、そこで作られたものかな？\nああ、あれはいい刀だぞ",
-  "en": ""
+  "en": "So Suzu's home is near Gokumondou?\nI wonder if her sword was made\nthere. Now, that is one fine blade."
  },
  {
   "id": "npc_mapShip_g3.098",
   "speaker": "ガイ",
   "box": "line",
   "jp": "せめて、この船の壁や配線に書かれた\n古代文字が読めれば、もうちっと俺が\nメンテナンスしてやれるんだがなあ",
-  "en": ""
+  "en": "If only I could read the ancient\nwriting on the ship's walls and wiring,\nI could take better care of her..."
  },
  {
   "id": "npc_mapShip_g3.099",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ああ、ここあたりの改造は俺が進めておくから。\nそうだな、ルークがヒマそうだから\n相手してやってくれるか？",
-  "en": ""
+  "en": "Oh, I'll handle the remodeling around\nhere. Let's see... Luke looks bored,\nso could you keep him company?"
  },
  {
   "id": "npc_mapShip_g3.100",
   "speaker": "ガイ",
   "box": "line",
   "jp": "改造してる間のリフィルの興奮しようには、\n恐れ入ったよ。\n本当に、遺跡が好きなんだな",
-  "en": ""
+  "en": "You should have seen how excited\nRaine got during the remodeling. I was\nin awe. She really does love ruins."
  },
  {
   "id": "npc_mapShip_g3.101",
   "speaker": "ガイ",
   "box": "line",
   "jp": "あの遺跡みたいなヤツの事を、ジェイドは\nまだ本国へ報告しないつもりらしい。\nあそこはグランマニエの領海じゃないしな",
-  "en": ""
+  "en": "Jade doesn't mean to report that\nruin-like thing back home yet. It's not\nin Grandmanier's waters, after all."
  },
  {
   "id": "npc_mapShip_g3.102",
   "speaker": "ガイ",
   "box": "line",
   "jp": "チュロス海底遺跡は、発見されたはいいが、\n調査が進んでいないんだ。\n海底へ降下して、辿り付くまでが危険だからな",
-  "en": ""
+  "en": "The Churros Ruins were discovered,\nsure, but barely surveyed. Just getting\ndown to the seabed is dangerous."
  },
  {
   "id": "npc_mapShip_g3.103",
   "speaker": "ガイ",
   "box": "line",
   "jp": "潜水服はどうだったか？\nよく落ち着いていられたもんだ。\n途中で引き返すんじゃないかと思っていたけどな",
-  "en": ""
+  "en": "How was the diving suit? I'm\nimpressed you kept your cool. I\nthought you might turn back halfway."
  },
  {
   "id": "npc_mapShip_g3.104",
   "speaker": "ガイ",
   "box": "line",
   "jp": "クラトスの旦那も何かと解せない\nところがあるな。\nまあ、単に無口なだけかもしれないが",
-  "en": ""
+  "en": "There's something about Kratos\nthat doesn't quite add up. Well,\nmaybe he's just the quiet type."
  },
  {
   "id": "npc_mapShip_g3.105",
   "speaker": "ガイ",
   "box": "line",
   "jp": "テロの標的はグランマニエだけじゃ\nないんだが…。\nしかし、本国の様子が気になるな…",
-  "en": ""
+  "en": "Grandmanier isn't the only target\nof the terrorism... Still, I'm worried\nabout how things are back home."
  },
  {
   "id": "npc_mapShip_g3.106",
   "speaker": "ガイ",
   "box": "line",
   "jp": "モスコビー砂漠辺りがイリアの故郷らしいな。\n実際、あそこらはグランマニエ国の領土で\n鉱物採取の拠点とした宿場町が多いんだ",
-  "en": ""
+  "en": "I hear Illia's from around the\nMoscobe Desert. It's Grandmanier\nland, with lots of mining post towns."
  },
  {
   "id": "npc_mapShip_g3.107",
   "speaker": "ガイ",
   "box": "line",
   "jp": "メスカル山脈にある風車はグランマニエの学者が\n風を利用したエネルギー研究の為に設置したんだ。\n実際はコストがかかりそうだと頓挫したんだが",
-  "en": ""
+  "en": "Our Grandmanier scholars put up the\nMezcal Mountains windmills to study\nwind energy. It got too costly, though."
  },
  {
   "id": "npc_mapShip_g3.108",
   "speaker": "ガイ",
   "box": "line",
   "jp": "しかし、洞窟や鉱山に住み着くなんて、\nジャニスもなかなかワイルドなヤツじゃないか",
-  "en": ""
+  "en": "You know, setting up house in caves and\nmines... That Janis is a pretty wild guy."
  },
  {
   "id": "npc_mapShip_g3.109",
   "speaker": "ガイ",
   "box": "line",
   "jp": "グランマニエの学者達も、ジャニスのような\n柔軟さがあればいいが、全部が全部ジャニスの\nようでも困るな…",
-  "en": ""
+  "en": "I wish Grandmanier's scholars were as\nflexible as Janis. Though if they were\nALL like him, we'd be in trouble..."
  },
  {
   "id": "npc_mapShip_g3.110",
   "speaker": "ガイ",
   "box": "line",
   "jp": "しばらくはご馳走が続くらしいぞ。\nおまえが精をつけるように、\nパニールが腕をふるうとさ",
-  "en": ""
+  "en": "I hear it's feasts for a while.\nPanille's going all out in the\nkitchen to build your strength up."
  },
  {
   "id": "npc_mapShip_g3.111",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ハロルドのネズミロボット、\nちょっと分解してみたいんだが。\n一体どういう仕組みで故障箇所を知らせるんだ？",
-  "en": ""
+  "en": "I'd love to take Harold's mouse\nrobot apart. How on earth does\nit tell us where the faults are?"
  },
  {
   "id": "npc_mapShip_g3.112",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ネズミロボを分解してみたら、ある鉱物の発する\n周波数の不協和音を察知する仕組みになってたよ。\n縮小化すれば、医療用に体内にも使えそうだ",
-  "en": ""
+  "en": "I took one apart. It senses discord in\na mineral's frequency. Shrink it, and\ndoctors could use it inside the body."
  },
  {
   "id": "npc_mapShip_g3.113",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ん…？\nアニスのヤツ、どこへ行ったんだ？",
-  "en": ""
+  "en": "Hm...? Where's Anise gotten to?"
  },
  {
   "id": "npc_mapShip_g3.114",
   "speaker": "ガイ",
   "box": "line",
   "jp": "まさか、アニスが船を出ていたなんてな。\nいつも外出する時は、必ずジェイドの旦那に\n言ってからだから安心していたんだが…",
-  "en": ""
+  "en": "I can't believe Anise left the ship.\nShe always tells Jade before she\ngoes out, so I wasn't worried..."
  },
  {
   "id": "npc_mapShip_g3.115",
   "speaker": "ガイ",
   "box": "line",
   "jp": "アニスの事は、あんまり言うな。\nもちろん、心配ではあるさ。\nけど、俺達以上にルークが不安がるからな",
-  "en": ""
+  "en": "Try not to bring up Anise too much.\nI'm worried too, of course. But Luke\ntakes it even harder than we do."
  },
  {
   "id": "npc_mapShip_g3.116",
   "speaker": "ガイ",
   "box": "line",
   "jp": "アニスが見つかってよかった。\nいや、まだ連れ戻したわけじゃないから\n安心は出来ないけどな…",
-  "en": ""
+  "en": "I'm glad they found Anise.\nWell, she isn't back with us\nyet, so I can't relax just now..."
  },
  {
   "id": "npc_mapShip_g3.117",
   "speaker": "ガイ",
   "box": "line",
   "jp": "アニスを連れ戻してくれて、ありがとう。\nカノンノにも礼を言いたいが、\n回復してからがいいかな…",
-  "en": ""
+  "en": "Thanks for bringing Anise back. I'd\nlike to thank Kanonno too, but maybe\nthat should wait until she's better..."
  },
  {
   "id": "npc_mapShip_g3.118",
   "speaker": "ガイ",
   "box": "line",
   "jp": "カノンノもガレットへ…？\n彼女は、心のどこかで自分はもう長くない\n事を悟っているのか…、まさかな",
-  "en": ""
+  "en": "Kanonno's going to Galette too...?\nDoes some part of her know she\ndoesn't have long...? No, it can't be..."
  },
  {
   "id": "npc_mapShip_g3.119",
   "speaker": "ガイ",
   "box": "line",
   "jp": "さあ、甲板へ行くんだ。\nみんな待ってるぞ",
-  "en": ""
+  "en": "Go on, get up on deck.\nEveryone's waiting for you."
  },
  {
   "id": "npc_mapShip_g3.120",
   "speaker": "ガイ",
   "box": "line",
   "jp": "まあ、学者連中の見解を待とう。\n心配するなって。\nいつもの事さ、…だろ？",
-  "en": ""
+  "en": "Well, let's wait and see what\nthe scholars say. Don't worry.\nIt's the same as always... right?"
  },
  {
   "id": "npc_mapShip_g3.121",
   "speaker": "ガイ",
   "box": "line",
   "jp": "この船、宇宙まで行けるかもしれないとさ。\nジェイドの旦那が言っていた。\nそんな船の改造作業に携われるとは、光栄だよ",
-  "en": ""
+  "en": "Jade says this ship might even\nmake it into space. It's an honor\nto get to work on a ship like that."
  },
  {
   "id": "npc_mapShip_g3.122",
   "speaker": "ガイ",
   "box": "line",
   "jp": "俺達は、この仕事が済んだら\nグランマニエに帰る事になると思う。\nけどさ、おまえは戻って来てやんな",
-  "en": ""
+  "en": "I think we'll be going home to\nGrandmanier once this job's done. But\nyou, you come back to them, okay?"
  },
  {
   "id": "npc_mapShip_g3.123",
   "speaker": "ガイ",
   "box": "line",
   "jp": "ここで働くのも、立派な公務なんだ。\n遠慮せずに俺やルークを使ってくれ",
-  "en": ""
+  "en": "Working here is a proper\nofficial duty now. So don't be\nshy, put me and Luke to work."
  },
  {
   "id": "npc_mapShip_g3.124",
   "speaker": "アニス",
   "box": "line",
   "jp": "アニスちゃんの活躍、期待しててよね。\nあ、でも毎回は辛いから、\nほどほどがいいんだけど〜",
-  "en": ""
+  "en": "Look forward to little Anise's big\nmoments, okay? Oh, but not every time,\nthat's hard work. Just now and then!"
  },
  {
   "id": "npc_mapShip_g3.125",
   "speaker": "アニス",
   "box": "line",
   "jp": "あんたも親で苦労すりゃ、\n不満のひとつも言いたくなるのが\nわかるようになるって…",
-  "en": ""
+  "en": "If you had parents who gave you\nas much grief as mine do, you'd\nwant to gripe a little too, y'know..."
  },
  {
   "id": "npc_mapShip_g3.126",
   "speaker": "アニス",
   "box": "line",
   "jp": "私もさ、ラルヴァってのが\nどんなものなのか\n実際見た事は無いんだよね",
-  "en": ""
+  "en": "You know, I've never actually seen\nwhat this ralva stuff is like, either."
  },
  {
   "id": "npc_mapShip_g3.127",
   "speaker": "アニス",
   "box": "line",
   "jp": "大佐も顔には出してないけど、\nラルヴァの事で本国へ戻らなくちゃ\nいけなくなるのかな…？",
-  "en": ""
+  "en": "The Colonel doesn't let it show, but\nI wonder if he'll have to go back\nhome over this ralva business...?"
  },
  {
   "id": "npc_mapShip_g3.128",
   "speaker": "アニス",
   "box": "line",
   "jp": "なーんか、人が増えてきちゃったー！\nライバルになりそうなのは早めに潰しとかないと。\nチェック、チェック！",
-  "en": ""
+  "en": "Ugh, there's more and more people\nhere! Gotta crush any potential\nrivals early. Check, check!"
  },
  {
   "id": "npc_mapShip_g3.129",
   "speaker": "アニス",
   "box": "line",
   "jp": "いい機会だから、リフィルに勉強を\n見てもらえって大佐に言われちゃったよ。\nあーぁ…",
-  "en": ""
+  "en": "The Colonel told me this is a\ngood chance to have Raine\nhelp me study. Haaah..."
  },
  {
   "id": "npc_mapShip_g3.130",
   "speaker": "アニス",
   "box": "line",
   "jp": "ねぇ、まだメンバー増えていくのかな？\nなかなかイイカンジでボンボン増えてるじゃん。\nライバルになりそうなのも増えてるけど…",
-  "en": ""
+  "en": "Hey, are we getting even more members?\nThe rich boys are piling up nicely! So are\nthe potential rivals, though..."
  },
  {
   "id": "npc_mapShip_g3.131",
   "speaker": "アニス",
   "box": "line",
   "jp": "ねね、何か記憶戻った？\nお屋敷に住んでたとか、毎日ご馳走食べてたとか\nそういう記憶は思い出さないのぉ？",
-  "en": ""
+  "en": "Hey, hey, did any memories come back?\nLike living in a mansion, or eating\nfeasts every day? Nothing like that?"
  },
  {
   "id": "npc_mapShip_g3.132",
   "speaker": "アニス",
   "box": "line",
   "jp": "大佐も大概ヘンだけど、\nそれを上回る人っているんだぁ〜。\nジャニスとかハロルドとか…",
-  "en": ""
+  "en": "The Colonel's plenty weird, but\nI guess some people have him\nbeat. Like Janis, or Harold..."
  },
  {
   "id": "npc_mapShip_g3.133",
   "speaker": "アニス",
   "box": "line",
   "jp": "ジャニスの服のセンスって変！\nしかも、白衣の下。\nあれって、パジャマだよねぇ…",
-  "en": ""
+  "en": "Janis has such weird taste in\nclothes! And under that lab coat...\nThose are pajamas, right...?"
  },
  {
   "id": "npc_mapShip_g3.134",
   "speaker": "アニス",
   "box": "line",
   "jp": "もっとさぁ、ぱーっと華やかな所とかには\n行かないのかなぁ？\n行く先々、人も通らないよーな田舎ばっかり！",
-  "en": ""
+  "en": "Can't we go somewhere all bright and\nglamorous for once? It's always the\nsticks, with nobody even passing by!"
  },
  {
   "id": "npc_mapShip_g3.135",
   "speaker": "アニス",
   "box": "line",
   "jp": "ねぇねぇ、アニスちゃん聞いちゃったもんね〜。\n救助の依頼が来てるのって、\n相手ボンボンなんでしょ！",
-  "en": ""
+  "en": "Hey, hey, little Anise heard aaall\nabout it! The one who needs\nrescuing is a rich boy, right!?"
  },
  {
   "id": "npc_mapShip_g3.136",
   "speaker": "アニス",
   "box": "line",
   "jp": "ところでさぁ、報酬どうだった？\nウッハウハ？\nボンボン助けて、それなりにもらったんでしょ",
-  "en": ""
+  "en": "So, how was the reward? Rolling in\nit? You saved a rich boy, so you\nmust've gotten a decent cut, right?"
  },
  {
   "id": "npc_mapShip_g3.137",
   "speaker": "アニス",
   "box": "line",
   "jp": "ぶー、ぶー、ギルドの仕事より\n自分磨きに専念したいよぉ。\n玉の輿のチャンス逃しちゃうじゃん",
-  "en": ""
+  "en": "Boo, boo! I wanna work on ME,\nnot on guild jobs! I'm gonna\nmiss my chance to marry rich!"
  },
  {
   "id": "npc_mapShip_g3.138",
   "speaker": "アニス",
   "box": "line",
   "jp": "事態が深刻なのは、わかってるよぉ。\n世界樹が枯れたら、玉の輿の夢も\nパーになっちゃうんだしさ〜",
-  "en": ""
+  "en": "I know things are serious, okay? If\nthe World Tree withers, my dream\nof marrying rich goes poof, too!"
  },
  {
   "id": "npc_mapShip_g3.139",
   "speaker": "アニス",
   "box": "line",
   "jp": "はぁ…、まさか軍に入ってまでお皿洗いの\n仕事が回ってくるとは思わなかった。\nギルドって軍で働くよりもハード〜…",
-  "en": ""
+  "en": "Haaah... I never thought I'd join the\narmy and end up washing dishes. The\nguild's even harder than the army..."
  },
  {
   "id": "npc_mapShip_g3.140",
   "speaker": "アニス",
   "box": "line",
   "jp": "あのさー、\nマジで親の事はもう言わないで。\nそもそもあんたになーんも関係ないでしょ！",
-  "en": ""
+  "en": "Look, seriously, don't talk about\nmy parents anymore. It's got\nnothing to do with you anyway!"
  },
  {
   "id": "npc_mapShip_g3.141",
   "speaker": "アニス",
   "box": "line",
   "jp": "あちこちに金目のモノってあるけど、\n採取したりするのが難しいしさ〜。\nその点、○○は器用だよね〜",
-  "en": ""
+  "en": "There's stuff worth money all over,\nbut it's sooo hard to gather. You're\nreally good with your hands, ○○!"
  },
  {
   "id": "npc_mapShip_g3.142",
   "speaker": "アニス",
   "box": "line",
   "jp": "なーんか、今の大佐って\nルークの護衛より大変そうだけど\n仕事は楽しそうにしてるっぽい",
-  "en": ""
+  "en": "The Colonel's got it tougher now\nthan when he was guarding Luke, but\nhe kinda looks like he's enjoying it."
  },
  {
   "id": "npc_mapShip_g3.143",
   "speaker": "アニス",
   "box": "line",
   "jp": "メスカル山脈、かぁ…。\nあ、ううん、何でもないってば！",
-  "en": ""
+  "en": "The Mezcal Mountains, huh...\nOh, no, I said it's nothing!"
  },
  {
   "id": "npc_mapShip_g3.144",
   "speaker": "アニス",
   "box": "line",
   "jp": "そーいや、ナディもジャニスを探してるし。\nアッシュもジャニスを許してないんでしょ？\n今回、すごい修羅場っぽいから私パス！",
-  "en": ""
+  "en": "Nadi's hunting for Janis too, and\nAsch hasn't forgiven him, right? This\none's gonna get ugly, so I pass!"
  },
  {
   "id": "npc_mapShip_g3.145",
   "speaker": "アニス",
   "box": "line",
   "jp": "ジャニスもナディに見つかっちゃってさ。\n今頃吊るし上げられて、大ピンチだよぉ。\n早く助けに行かないでいいワケ？",
-  "en": ""
+  "en": "Nadi went and found Janis! They're\nprobably stringing him up right now!\nShouldn't you hurry up and save him?"
  },
  {
   "id": "npc_mapShip_g3.146",
   "speaker": "アニス",
   "box": "line",
   "jp": "…っちゃあ〜。\nジャニスもキメラ・クラスターみたいなの\n作れるんなら、将来有望だったって事じゃん！！",
-  "en": ""
+  "en": "...Aw, maaan. If Janis can make stuff\nlike the Chimera Cluster, that means\nhe had a bright future after all!!"
  },
  {
   "id": "npc_mapShip_g3.147",
   "speaker": "アニス",
   "box": "line",
   "jp": "なーんか、最近顔色悪くない？\n私よりもゴハン食べてて、どういうことー？",
-  "en": ""
+  "en": "Aren't you looking kinda pale\nlately? You eat more than I\ndo, so what's up with that?"
  },
  {
   "id": "npc_mapShip_g3.148",
   "speaker": "アニス",
   "box": "line",
   "jp": "ここでの仕事も、いつか終わるのかなぁ。\n少なくとも、大佐とルークは\nここに居続けられないだろうし…",
-  "en": ""
+  "en": "I guess our work here's gonna end\nsomeday, too. The Colonel and\nLuke can't stay forever, at least..."
  },
  {
   "id": "npc_mapShip_g3.149",
   "speaker": "アニス",
   "box": "line",
   "jp": "浮かない顔してるって？\nぶー、そんな事ないもーんっだ！",
-  "en": ""
+  "en": "I look down? Boo! I do NOT!"
  },
  {
   "id": "npc_mapShip_g3.150",
   "speaker": "アニス",
   "box": "line",
   "jp": "えー、ちょっ、もういいってば！！\nあんたの「よしよし」って不意打ち！\nカノンノにしてあげりゃいいのに…",
-  "en": ""
+  "en": "Whoa, hey, enough already!! You and\nyour sneak-attack \"there, there\"! Go\ndo that to Kanonno instead..."
  },
  {
   "id": "npc_mapShip_g3.151",
   "speaker": "アニス",
   "box": "line",
   "jp": "もうすぐ、グランマニエに\n帰らなくちゃいけないのかも。\nここの仕事、好きになってきたのにな〜",
-  "en": ""
+  "en": "We might have to go back to\nGrandmanier soon. And just when I\nwas starting to like working here..."
  },
  {
   "id": "npc_mapShip_g3.152",
   "speaker": "アニス",
   "box": "line",
   "jp": "さ、私達の仕事もあと少しだね。\nなーんか、ちょっぴり寂しかったりだね",
-  "en": ""
+  "en": "Well, our work's almost done, too.\nIt kinda makes me a teensy bit sad."
  },
  {
   "id": "npc_mapShip_g3.153",
   "speaker": "アニス",
   "box": "line",
   "jp": "私なら、平気。\nあんたもいるんだし、乗り越えていけるよ",
-  "en": ""
+  "en": "I'm fine. I've got you here\ntoo, so I can get through this."
  },
  {
   "id": "npc_mapShip_g3.154",
   "speaker": "アニス",
   "box": "line",
   "jp": "この仕事すんでもさ、\nちゃんと帰ってきてね！\n絶対だよ",
-  "en": ""
+  "en": "Even when this job's over,\nyou've gotta come back,\nokay? You absolutely have to!"
  },
  {
   "id": "npc_mapShip_g3.155",
   "speaker": "アニス",
   "box": "line",
   "jp": "ホントは、私に会いに戻って来て\nくれたんでしょ￥\nわかってるんだよぉ〜！",
-  "en": ""
+  "en": "You really came back just to see me,\ndidn't you?￥ I know aaall about it!"
  }
 ]

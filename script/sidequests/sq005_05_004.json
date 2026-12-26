@@ -3,40 +3,40 @@
   "id": "sq005_05_004.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq005_05_004.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq005_05_004.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "まァ！！\n夕食に間にあったわ",
-  "en": ""
+  "en": "Goodness!! They're\nhere in time for dinner!"
  },
  {
   "id": "sq005_05_004.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "衣もいい具合に揚がっているし、\nいい出来ね☆",
-  "en": ""
+  "en": "And the batter is fried just right.\nThey've turned out beautifully!"
  },
  {
   "id": "sq005_05_004.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "それじゃ、今夜のお夕食に\nみんなでいただきます",
-  "en": ""
+  "en": "Then we'll all have\nthem at dinner tonight."
  },
  {
   "id": "sq005_05_004.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "どうも、ありがとうございます",
-  "en": ""
+  "en": "Thank you so very much."
  }
 ]

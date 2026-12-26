@@ -4,349 +4,349 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "で、結局ここは\nギルドと海賊のどっちなんだ？",
-  "en": ""
+  "en": "So, which is this place in the\nend? A guild or a pirate ship?"
  },
  {
   "id": "npc_mapShip_p1b.001",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "しっかし、こんなトコの\nやっかいになるなんて\n思いもしなかったぜ",
-  "en": ""
+  "en": "Man, I never thought I'd end\nup bunking in a place like this."
  },
  {
   "id": "npc_mapShip_p1b.002",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "船が拠点ってのも\n悪いもんじゃねえな",
-  "en": ""
+  "en": "Having a ship for a base isn't half bad."
  },
  {
   "id": "npc_mapShip_p1b.003",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "おかげで、ここにも\nだいぶ慣れてきたわ。\nありがとな",
-  "en": ""
+  "en": "Thanks to you, I've pretty much\nsettled in here. 'Preciate it."
  },
  {
   "id": "npc_mapShip_p1b.004",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "帝国の意に反するのもありゃ、\nここみたいに国に属してるのもある。\n…ギルドにも色々あんだな",
-  "en": ""
+  "en": "Some go against the Empire, and some\nanswer to a country, like this one.\n...Guess there's all kinds of guilds."
  },
  {
   "id": "npc_mapShip_p1b.005",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ここも、だいぶ賑やかになったな。\n別に嫌じゃねえよ。\n下町の雑踏みたいで、かえって落ち着くぜ",
-  "en": ""
+  "en": "It's gotten pretty lively around here. Not\nthat I mind. It's like the crowds in the\nLower Quarter. Kinda relaxing, really."
  },
  {
   "id": "npc_mapShip_p1b.006",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "また随分とデカイ代物だな、おい",
-  "en": ""
+  "en": "Now that is one big hunk\nof something. Sheesh."
  },
  {
   "id": "npc_mapShip_p1b.007",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "死者の目覚めってすげえのな。\n船まで揺れてたんじゃねえのか？",
-  "en": ""
+  "en": "That Waking the Dead is really\nsomething. Didn't it even shake the ship?"
  },
  {
   "id": "npc_mapShip_p1b.008",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ラピード、元気してっかなあ",
-  "en": ""
+  "en": "Wonder how Repede's doing."
  },
  {
   "id": "npc_mapShip_p1b.009",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "本読んでる最中のエステルに話しかけても\n無駄だと思うぜ。\n読み出したら止まらないみたいだし",
-  "en": ""
+  "en": "Wouldn't bother talking to Estelle when\nshe's in the middle of a book. Once she\nstarts, there's no stopping her."
  },
  {
   "id": "npc_mapShip_p1b.010",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "変なヤツってのは、\nどこにでも居るもんだよな。\n…なんで、オレの顔見てんだよ？",
-  "en": ""
+  "en": "You get oddballs wherever you go,\nhuh. ...Hey, why're you looking at me?"
  },
  {
   "id": "npc_mapShip_p1b.011",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "もう起きて大丈夫なのか？",
-  "en": ""
+  "en": "You sure you should be up already?"
  },
  {
   "id": "npc_mapShip_p1b.012",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "騎士ねえ。\nまあ、なりたい奴はなればいいんじゃねえの？\n…後悔しないんならな",
-  "en": ""
+  "en": "Knights, huh? Well, if somebody\nwants to be one, let 'em. ...As\nlong as they won't regret it."
  },
  {
   "id": "npc_mapShip_p1b.013",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "オレもラピードが相棒なわけだし、\nニアタみたいなのが父親だってのも\nいいんじゃないかね",
-  "en": ""
+  "en": "Hey, my partner's Repede, so I guess\nthere's nothing wrong with having\nsomething like Niata for a father."
  },
  {
   "id": "npc_mapShip_p1b.014",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "船から失踪者が出たのは聞いた。\nで、おまえはどうしたいんだ？\n○○先生",
-  "en": ""
+  "en": "I heard some people went missing\nfrom the ship. So, what do you want\nto do about it, Professor ○○?"
  },
  {
   "id": "npc_mapShip_p1b.015",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "先ずは一人目の帰艦か。\nみんな喜んでたし、\n良かったじゃねえか",
-  "en": ""
+  "en": "So that's the first one back\naboard. Everybody was\nhappy about it. Good for you."
  },
  {
   "id": "npc_mapShip_p1b.016",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "人間ってのは、弱気になると\n自分を守る為に、自分を裏切る。\n矛盾してっけど、そんなもんなんだよ…",
-  "en": ""
+  "en": "When people lose their nerve, they\nbetray themselves to protect themselves.\nMakes no sense, but that's how it goes..."
  },
  {
   "id": "npc_mapShip_p1b.017",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "他人の為に、わざわざ自分に負担を\n背負い込むなんて、面倒な性格してんだな。\n…おまえが、チャンと見てやれよ",
-  "en": ""
+  "en": "Going out of her way to shoulder other\npeople's loads... She makes life hard for\nherself. ...You look out for her, okay?"
  },
  {
   "id": "npc_mapShip_p1b.018",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "イケるイケるのお嬢さん、\n大した怪我もないみたいで\n何よりだ",
-  "en": ""
+  "en": "Our \"we can do it\" girl doesn't look\ntoo badly hurt. That's what matters."
  },
  {
   "id": "npc_mapShip_p1b.019",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "これで、やっと全員復帰か。\n…ったく、ガキはガキらしく\n大人に甘えとけってな",
-  "en": ""
+  "en": "So everybody's finally back.\n...Sheesh. Kids should act like\nkids and lean on the grown-ups."
  },
  {
   "id": "npc_mapShip_p1b.020",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "ま、何とかなるだろ。\n困難の壁が一枚増えたって、\nおまえには大して問題にならねえだろ",
-  "en": ""
+  "en": "Eh, it'll work out. What's one more\nwall in the way? It's not like\nthat's much of a problem for you."
  },
  {
   "id": "npc_mapShip_p1b.021",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "とりあえず、船長には挨拶しときな。\n溜まりまくった依頼の対処に\n泡食ってたみたいだぜ",
-  "en": ""
+  "en": "Better go say hi to the captain\nfirst. Looked pretty frantic, what\nwith all those requests piling up."
  },
  {
   "id": "npc_mapShip_p1b.022",
   "speaker": "エステル",
   "box": "line",
   "jp": "改めて、よろしくお願いします。\n…それで、こちらは\n本当に海賊じゃないんですよね？",
-  "en": ""
+  "en": "Allow me to say it again: I look\nforward to being here. ...And, um,\nyou really aren't pirates, are you?"
  },
  {
   "id": "npc_mapShip_p1b.023",
   "speaker": "エステル",
   "box": "line",
   "jp": "えと、こう言ってよいかわかりませんが…。\n逃げ込んだ先が、こちらのギルドで\n良かったと、少しだけ思いました",
-  "en": ""
+  "en": "Um, I'm not sure I should say this,\nbut... I'm just a little bit glad that\nthe place we fled to was your guild."
  },
  {
   "id": "npc_mapShip_p1b.024",
   "speaker": "エステル",
   "box": "line",
   "jp": "静かな夜、穏やかな波の音だけが\n心地よく響く中、本の世界に思いを馳せる…。\n…船の上って思ってた以上に素敵です",
-  "en": ""
+  "en": "A quiet night, with only the gentle sound\nof the waves, and my thoughts deep in a\nbook... Ships are lovelier than I imagined."
  },
  {
   "id": "npc_mapShip_p1b.025",
   "speaker": "エステル",
   "box": "line",
   "jp": "ディセンダーについての本は、\n世に数多あり、その解釈も諸説あります。\nディセンダーが多くの人を魅了する証拠ですね",
-  "en": ""
+  "en": "So many books on the Descender, so\nmany interpretations. It's a measure\nof how the tale fascinates us."
  },
  {
   "id": "npc_mapShip_p1b.026",
   "speaker": "エステル",
   "box": "line",
   "jp": "精霊について書かれた本は沢山読みましたけど\n本当に居るとは思っていませんでした…。\n触ってみたりしたら、怒られるかな？",
-  "en": ""
+  "en": "I've read many books about spirits, but I\nnever thought they really existed...\nWould Celsius be angry if I touched her?"
  },
  {
   "id": "npc_mapShip_p1b.027",
   "speaker": "エステル",
   "box": "line",
   "jp": "ユーリですか？\n確かに言葉遣いは良くはありませんけど、\nとても良い人です",
-  "en": ""
+  "en": "Yuri? It's true that he doesn't speak very\npolitely, but he's a very good person."
  },
  {
   "id": "npc_mapShip_p1b.028",
   "speaker": "エステル",
   "box": "line",
   "jp": "料理や洗濯ですか？\nいいえ、した事ありません。\n…おかしいです？",
-  "en": ""
+  "en": "Cooking and laundry? No, I've never\ndone either. ...Is that strange?"
  },
  {
   "id": "npc_mapShip_p1b.029",
   "speaker": "エステル",
   "box": "line",
   "jp": "世の中には、書物に載っていない事も\nまだまだ沢山あるのですね。\nあの巨大な物を見て、そう実感しました！",
-  "en": ""
+  "en": "There are still so many things in the\nworld that aren't in any book. Seeing\nthat enormous thing made me realize it!"
  },
  {
   "id": "npc_mapShip_p1b.030",
   "speaker": "エステル",
   "box": "line",
   "jp": "ここに来て、読書だけでは得られなかった\n沢山の事を経験出来ています。\n世界って、本当に広いんですね",
-  "en": ""
+  "en": "Since I came here, I've experienced so\nmany things I could never have learned\nfrom books alone. The world truly is vast."
  },
  {
   "id": "npc_mapShip_p1b.031",
   "speaker": "エステル",
   "box": "line",
   "jp": "ラピードはユーリの相棒で、とても賢くて\nでも、わたしには…。\nいえ、わたし、諦めてません",
-  "en": ""
+  "en": "Repede is Yuri's partner, and\nhe's very clever, but with me,\nhe... No, I haven't given up."
  },
  {
   "id": "npc_mapShip_p1b.032",
   "speaker": "エステル",
   "box": "line",
   "jp": "…………",
-  "en": ""
+  "en": "............"
  },
  {
   "id": "npc_mapShip_p1b.033",
   "speaker": "エステル",
   "box": "line",
   "jp": "あ、えと、ユーリがどうかしました？\n…違いましたか。\nごめんなさい",
-  "en": ""
+  "en": "Oh, um, is something the matter with\nYuri? ...You didn't mean him? I'm sorry."
  },
  {
   "id": "npc_mapShip_p1b.034",
   "speaker": "エステル",
   "box": "line",
   "jp": "ユーリは変な人じゃありません。\nちょっと、素直じゃないだけです。\nあれ？　ユーリの事じゃないんですか？",
-  "en": ""
+  "en": "Yuri isn't an oddball. He just isn't\nvery honest about his feelings. Oh?\nYou weren't talking about Yuri?"
  },
  {
   "id": "npc_mapShip_p1b.035",
   "speaker": "エステル",
   "box": "line",
   "jp": "だ、大丈夫ですか！？\n…ちょっと心配です。\nあまり無理しないでください",
-  "en": ""
+  "en": "A-Are you all right!? ...I'm a\nlittle worried. Please don't\npush yourself too hard."
  },
  {
   "id": "npc_mapShip_p1b.036",
   "speaker": "エステル",
   "box": "line",
   "jp": "ジャニスさんが書いた本ってあります？\nもしあるなら、読んでみたいです",
-  "en": ""
+  "en": "Are there any books written by Janis?\nIf there are, I'd love to read them."
  },
  {
   "id": "npc_mapShip_p1b.037",
   "speaker": "エステル",
   "box": "line",
   "jp": "人と人の関係って、不仲に見えて良好だったり\nその逆もあったり、色々ですね。\nわたしも人付き合い、頑張ります",
-  "en": ""
+  "en": "Some people seem to be on bad terms\nbut get along well, and some are the\nreverse. I'll do my best with people, too!"
  },
  {
   "id": "npc_mapShip_p1b.038",
   "speaker": "エステル",
   "box": "line",
   "jp": "わたしの服、どうですか？\nユーリは色気が足りないと言います…。\n…服じゃなくって、わたしですか？",
-  "en": ""
+  "en": "What do you think of my clothes? Yuri\nsays they need more sex appeal...\n...Or did he mean me, not the clothes?"
  },
  {
   "id": "npc_mapShip_p1b.039",
   "speaker": "エステル",
   "box": "line",
   "jp": "三人とも、大丈夫でしょうか…？",
-  "en": ""
+  "en": "Will all three of them be all right...?"
  },
  {
   "id": "npc_mapShip_p1b.040",
   "speaker": "エステル",
   "box": "line",
   "jp": "クロエが無事で良かったです！\nセネルも喜んでます",
-  "en": ""
+  "en": "I'm so glad Chloe is\nsafe! Senel is happy, too."
  },
  {
   "id": "npc_mapShip_p1b.041",
   "speaker": "エステル",
   "box": "line",
   "jp": "砂漠を進む時は、寒い寒いと言いながら\n行けば良いんです。\n暑いと言うと、温度が上がる気がしません？",
-  "en": ""
+  "en": "When you cross a desert, you should say\n\"I'm cold, I'm cold\" as you go. Doesn't\nsaying \"hot\" make it feel hotter?"
  },
  {
   "id": "npc_mapShip_p1b.042",
   "speaker": "エステル",
   "box": "line",
   "jp": "カノンノですか？\n今は、医務室で眠っていると思います",
-  "en": ""
+  "en": "Kanonno? I believe she's sleeping\nin the Infirmary right now."
  },
  {
   "id": "npc_mapShip_p1b.043",
   "speaker": "エステル",
   "box": "line",
   "jp": "ファラも無事で良かったです！\n…ひとりで色々悩んでたんだと思います。\nでも、頼れる仲間が居るからもう大丈夫ですね",
-  "en": ""
+  "en": "I'm glad Farah is safe, too! ...I think\na lot was troubling her. But she has\nfriends to rely on, so she's fine now."
  },
  {
   "id": "npc_mapShip_p1b.044",
   "speaker": "エステル",
   "box": "line",
   "jp": "アニスと同じ年代の頃、\nわたしは外の世界を、外の厳しさを\nまだ知りませんでした…",
-  "en": ""
+  "en": "When I was Anise's age, I\ndidn't yet know the outside\nworld, or how harsh it can be..."
  },
  {
   "id": "npc_mapShip_p1b.045",
   "speaker": "エステル",
   "box": "line",
   "jp": "アニスは強い子です。\nきっと、大丈夫です",
-  "en": ""
+  "en": "Anise is a strong girl. I'm\nsure she'll be all right."
  },
  {
   "id": "npc_mapShip_p1b.046",
   "speaker": "エステル",
   "box": "line",
   "jp": "わたし、アニスも大丈夫だって信じてました。\nだって、アニスも強い人ですから。\nこれでまた、みんなで進めますね",
-  "en": ""
+  "en": "I believed that Anise would be all right,\ntoo. She's a strong person, after all. Now\nwe can all move forward together again."
  },
  {
   "id": "npc_mapShip_p1b.047",
   "speaker": "エステル",
   "box": "line",
   "jp": "ここが正念場です！\n諦めずに、いきましょう！",
-  "en": ""
+  "en": "This is the moment that decides\neverything! Let's not give up!"
  },
  {
   "id": "npc_mapShip_p1b.048",
   "speaker": "エステル",
   "box": "line",
   "jp": "みんな本当に待ってたんですよ…。\nあなたが、いつ帰ってきても良いように\nこのギルドを、ずっと続けてたんです…",
-  "en": ""
+  "en": "Everyone was truly waiting for you...\nThey kept this guild going all this time,\nso you could come back whenever..."
  },
  {
   "id": "npc_mapShip_p1b.049",
   "speaker": "エステル",
   "box": "line",
   "jp": "さあ、ディセンダー・○○！\n次に片付ける依頼は何です？",
-  "en": ""
+  "en": "Now then, Descender ○○! Which\nrequest shall we take care of next?"
  }
 ]

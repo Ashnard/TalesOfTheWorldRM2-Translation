@@ -18,3 +18,4 @@ to change them before the pilot, so confirm there.
 | D10 | 2026-12-26 | Opening song (`title.pmf`) | No subtitles; leave the movie as it is. The six movies with speech still follow D6 |
 | D11 | 2026-12-26 | Pilot | Approved ("Approve the pilot"): style, voices and name spellings as in `docs/pilot/`; bulk translation may start |
 | D12 | 2026-12-26 | Bulk translation | Parallel translator agents ("Use parallel agents"); the main session checks, reviews and merges |
+| D13 | 2026-12-26 | ev0907.008 | Keep “GODDAMN!” as the user approved during the dialogue review. |

@@ -3,117 +3,117 @@
   "id": "sq000_02_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_02_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_02_005.002",
   "speaker": "スタン",
   "box": "line",
   "jp": "二人とも、今日はありがとう",
-  "en": ""
+  "en": "Thanks for today, you two!"
  },
  {
   "id": "sq000_02_005.003",
   "speaker": "フィリア",
   "box": "line",
   "jp": "いえ、力になれてよかったです",
-  "en": ""
+  "en": "Not at all. I'm glad\nI could be of help."
  },
  {
   "id": "sq000_02_005.004",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "どこに行ってたのよ、スタン",
-  "en": ""
+  "en": "Where have you been, Stahn?"
  },
  {
   "id": "sq000_02_005.005",
   "speaker": "スタン",
   "box": "line",
   "jp": "ああ、ほら。\nこいつを採りに行ってたんだ。\nルチルクォーツ",
-  "en": ""
+  "en": "Oh, here, look! We went to\nget this. It's rutile quartz!"
  },
  {
   "id": "sq000_02_005.006",
   "speaker": "スタン",
   "box": "line",
   "jp": "１個は、ルチルブライトにして\n将来の資金に使おう",
-  "en": ""
+  "en": "Let's turn one of them into\na Rutile Bright and put it\ntoward our future funds."
  },
  {
   "id": "sq000_02_005.007",
   "speaker": "スタン",
   "box": "line",
   "jp": "もう１個は、プレゼントだ。\nルーティが好きなように使えばいいよ",
-  "en": ""
+  "en": "And the other one's a present! You\ncan use it however you like, Rutee."
  },
  {
   "id": "sq000_02_005.008",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "スタンったら…",
-  "en": ""
+  "en": "Oh, Stahn..."
  },
  {
   "id": "sq000_02_005.009",
   "speaker": "フィリア",
   "box": "line",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "sq000_02_005.010",
   "speaker": "フィリア",
   "box": "line",
   "jp": "スタンさん、ルーティさんが\n喜ぶだろうと一生懸命探していたんですよ",
-  "en": ""
+  "en": "Stahn searched ever so hard\nfor it, Rutee. He thought it\nwould make you happy."
  },
  {
   "id": "sq000_02_005.011",
   "speaker": "フィリア",
   "box": "line",
   "jp": "それじゃ、私はこれで…",
-  "en": ""
+  "en": "Well, if you'll excuse me..."
  },
  {
   "id": "sq000_02_005.012",
   "speaker": "スタン",
   "box": "line",
   "jp": "あ…、フィリアは\n手に入れられなかったんだったな。\n俺ばっかりはしゃいでごめん",
-  "en": ""
+  "en": "Oh... You didn't manage to get\nany, did you, Philia? Sorry for\ngetting all excited by myself."
  },
  {
   "id": "sq000_02_005.013",
   "speaker": "スタン",
   "box": "line",
   "jp": "んじゃ、今度はフィリアの分も\n採りに行かなきゃ",
-  "en": ""
+  "en": "Okay, next time we've got to go\nand get some for you too, Philia!"
  },
  {
   "id": "sq000_02_005.014",
   "speaker": "フィリア",
   "box": "line",
   "jp": "機会があれば、でいいですよ。\nそのお気持ちだけで充分です",
-  "en": ""
+  "en": "Only if the chance comes\nup. The thought alone is\nmore than enough for me."
  },
  {
   "id": "sq000_02_005.015",
   "speaker": "スタン",
   "box": "line",
   "jp": "じゃあ、今度",
-  "en": ""
+  "en": "Next time, then!"
  },
  {
   "id": "sq000_02_005.016",
   "speaker": "フィリア",
   "box": "line",
   "jp": "はい",
-  "en": ""
+  "en": "Yes, let's."
  }
 ]

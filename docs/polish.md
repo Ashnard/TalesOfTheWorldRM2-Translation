@@ -16,7 +16,7 @@
 - [ ] Hearts: where the Japanese has ￥ (draws a heart) and the English ♪ or nothing, put ￥ back
 - [ ] Arena menu, shop and ship names must match in talk and menus
 - [ ] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room")
-- [ ] Niata's riddle: ev1306_1.003/.005/.007 = ev1504.006 = ev1809.000, word for word
+- [x] Niata's riddle repeats the seed instruction word for word in ev1306_1.005 and ev1504.006, and the volcano instruction in ev1306_1.007 and ev1809.000.
 - [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen
 - [ ] cv13_05.004-006: "a perfect gentleman": only for a male hero? cv18_04: the hurt person taken as Asch
 - [ ] Menu names in sq009_09_032/034 against the final menu labels (Weapon Boosting, Change Battle Music)
@@ -24,4 +24,5 @@
 - [ ] Names from memory: Leymon, Maxton, Albane style, Regulus style, Rutee Katrea, House Valens, Lower Quarter
 - [ ] Leftover debug text in ev2004.016/.017
 - [ ] Janis and his assistant: same tics everywhere (English words in capitals; "go and ...", "Nyah!"); Show Colon's "you hear"
-- [ ] ev0907.008 "GODDAMN!": the user's call. ev1003.017/.018: leftover debug text
+- [x] The user approved "GODDAMN!" in ev0907.008 (D13).
+- [ ] ev1003.017/.018: leftover debug text

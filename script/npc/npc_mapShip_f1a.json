@@ -4,1112 +4,1112 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "助かるわ。\nこれから、どうやって研究を続けていけば\nよいか、正直不安だったのよ",
-  "en": ""
+  "en": "This is a great help. To be\nhonest, I was worried about how\nI would continue my research."
  },
  {
   "id": "npc_mapShip_f1a.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "もうすぐ、私達の仲間が到着するの。\nここで世話になると思うから、\nよろしく頼むわ",
-  "en": ""
+  "en": "Some friends of ours will be arriving\nsoon. I expect they'll be staying\nhere, so please look after them."
  },
  {
   "id": "npc_mapShip_f1a.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "私は、ラルヴァというエネルギーを\n真っ向否定しているわけではないわ",
-  "en": ""
+  "en": "It's not that I reject this energy\ncalled ralva out of hand."
  },
  {
   "id": "npc_mapShip_f1a.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ただ、安全性の検証を\n無視するわけにはいかないのよ",
-  "en": ""
+  "en": "It's just that we cannot\nneglect to verify its safety."
  },
  {
   "id": "npc_mapShip_f1a.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "この船の機能についてのメモが、\n船内のあちこちに散りばめられているわ。\n早く解読して、それに沿った改造をしなくては",
-  "en": ""
+  "en": "Notes on this ship's functions are\nscattered all over it. I must decipher\nthem and remodel it to match."
  },
  {
   "id": "npc_mapShip_f1a.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "なに、充分くつろいでいますよ",
-  "en": ""
+  "en": "Oh, I'm making myself\nquite at home, thank you."
  },
  {
   "id": "npc_mapShip_f1a.006",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さて、我が国のお墨付きのギルドですから\n忙しくなりますよ？",
-  "en": ""
+  "en": "Well now, you're a guild with our\nnation's seal of approval. You're\ngoing to be busy, you know."
  },
  {
   "id": "npc_mapShip_f1a.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "文献では、バンエルティア号を操る者は肌が褐色、\nそして船長と同じく額にはエラーラと呼ばれる\n宝石があったと伝えられています",
-  "en": ""
+  "en": "Records say the Van Eltia's masters\nhad brown skin and, like our captain,\na gem called an Elara on the brow."
  },
  {
   "id": "npc_mapShip_f1a.008",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ラルヴァ、ですか。\n他に手柄を渡すつもりも無いですし、本国へは\n連絡せずにこちらで調査しましょうか",
-  "en": ""
+  "en": "Ralva, is it? I've no wish to give\nothers the credit, so let's look\ninto it without telling my country."
  },
  {
   "id": "npc_mapShip_f1a.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さて、ラルヴァとやらがマナに代わるものなのか。\nガイとティアが、何か探ってきてくれる\n事でしょう",
-  "en": ""
+  "en": "Now, can this ralva really replace\nmana? I'm sure Guy and Tear will\nfind something out for us."
  },
  {
   "id": "npc_mapShip_f1a.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さて、ナパージュの皆さんも\n荷解きも終わった頃でしょうかね。\nゲストルームへ向かいますか",
-  "en": ""
+  "en": "Well now, our guests from Nappage\nshould be about done unpacking.\nShall we head to the Guest Room?"
  },
  {
   "id": "npc_mapShip_f1a.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ラルヴァが国一つ救う代替エネルギーとなるか、\nあるいは、その逆の可能性も考えられます。\n国一つ滅ぼすものかもしれませんしね",
-  "en": ""
+  "en": "Ralva may be the substitute energy\nthat saves a nation. Or it may be\njust the opposite, and destroy one."
  },
  {
   "id": "npc_mapShip_f1a.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "さて、ラルヴァについて何かわかれば\nいいのですが。\nまずは、報告を聞きにゲストルームへ行きますか",
-  "en": ""
+  "en": "Now, I do hope we learn something\nabout ralva. First, let's go to the\nGuest Room and hear the report."
  },
  {
   "id": "npc_mapShip_f1a.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "伝説というのは、実際に人々に語り継がれてきた話。\nおとぎ話とは違いますよ。\nこの船も然り、陸を移動したと伝わっています",
-  "en": ""
+  "en": "A legend is an account handed down\nby real people, not a fairy tale. They\nsay this ship, too, crossed land."
  },
  {
   "id": "npc_mapShip_f1a.014",
   "speaker": "カイウス",
   "box": "line",
   "jp": "でも、少しヒマだな。\n依頼、来てないか、\n船長の所で確認してみろよ",
-  "en": ""
+  "en": "I'm kinda bored, though. Go ask the\ncaptain if any requests have come in."
  },
  {
   "id": "npc_mapShip_f1a.015",
   "speaker": "カイウス",
   "box": "line",
   "jp": "なんだ、今の音は？",
-  "en": ""
+  "en": "Hey, what was that noise?"
  },
  {
   "id": "npc_mapShip_f1a.016",
   "speaker": "カイウス",
   "box": "line",
   "jp": "グランマニエの人達、助けに行くんだろ？\n機関室で船長に話してみろよ。\nクエストの「重要任務」で選べるはずだぜ",
-  "en": ""
+  "en": "You're off to rescue the Grandmanier\npeople, right? Tell the captain in the\nEngine Room. It's the \"Key Mission\" quest."
  },
  {
   "id": "npc_mapShip_f1a.017",
   "speaker": "カイウス",
   "box": "line",
   "jp": "グランマニエの人達、助けられて良かったよ。\n…ただ、ルビアのテンションが\nやたら高いんだよな…",
-  "en": ""
+  "en": "I'm glad we could save those people\nfrom Grandmanier. ...But why does\nRubia have to be so worked up?"
  },
  {
   "id": "npc_mapShip_f1a.018",
   "speaker": "ルビア",
   "box": "line",
   "jp": "船長のチャットを頭に、\nファラ、リッド、キール。\nルカ、イリアに、カイウスとあたし",
-  "en": ""
+  "en": "There's Chat, our captain, then\nFarah, Reid and Keele. Ruca\nand Illia. And Caius and me."
  },
  {
   "id": "npc_mapShip_f1a.019",
   "speaker": "ルビア",
   "box": "line",
   "jp": "カノンノとパニールさん。\nそして、あなた。\nこの１１人が今のギルドメンバーよ",
-  "en": ""
+  "en": "Kanonno and Panille. And then\nthere's you. That makes eleven\nof us in the guild right now."
  },
  {
   "id": "npc_mapShip_f1a.020",
   "speaker": "ルビア",
   "box": "line",
   "jp": "何？\n今の音は！？",
-  "en": ""
+  "en": "What? What was that noise!?"
  },
  {
   "id": "npc_mapShip_f1a.021",
   "speaker": "ルビア",
   "box": "line",
   "jp": "救助に一人で乗り込むの？",
-  "en": ""
+  "en": "You're going on a rescue all by yourself?"
  },
  {
   "id": "npc_mapShip_f1a.022",
   "speaker": "ルビア",
   "box": "line",
   "jp": "あなたがその気なら止めないけど、\n不安なら「パーティ編成」で\n仲間に入れたい人を誘ってみるといいわよ",
-  "en": ""
+  "en": "I won't stop you if that's what you want,\nbut if you're nervous, use \"Party Setup\"\nto invite whoever you'd like along."
  },
  {
   "id": "npc_mapShip_f1a.023",
   "speaker": "ルビア",
   "box": "line",
   "jp": "グランマニエの人達って、\nみんな素敵よねー♪\nカイウスとは大違い！",
-  "en": ""
+  "en": "The people from Grandmanier are\nall so dreamy♪ Nothing like Caius!"
  },
  {
   "id": "npc_mapShip_f1a.024",
   "speaker": "ルビア",
   "box": "line",
   "jp": "…って、○○に言っても\nしょうがないわね…",
-  "en": ""
+  "en": "...Oh, what's the use of\ntelling you that, ○○..."
  },
  {
   "id": "npc_mapShip_f1a.025",
   "speaker": "ルビア",
   "box": "line",
   "jp": "さっき来たアニスって女の子、\n可愛いかったわね",
-  "en": ""
+  "en": "That girl who just came aboard,\nAnise... Wasn't she cute?"
  },
  {
   "id": "npc_mapShip_f1a.026",
   "speaker": "ルビア",
   "box": "line",
   "jp": "…何か含むモノがありそうだけど、\nまあ、そこはお姉さんの余裕で\n包み込んであげるわ♪",
-  "en": ""
+  "en": "...She seems to be hiding\nsomething, but I'll be the big sister\nand embrace her, secrets and all♪"
  },
  {
   "id": "npc_mapShip_f1a.027",
   "speaker": "ルビア",
   "box": "line",
   "jp": "人がいっぱい増えたね。\nみんなと仲良くやっていけるかな？",
-  "en": ""
+  "en": "We've got so many new people now. I\nwonder if I can get along with everyone."
  },
  {
   "id": "npc_mapShip_f1a.028",
   "speaker": "ルビア",
   "box": "line",
   "jp": "カイウスと言い合ってばかりだと、\nみんな、引いちゃうかな…？\n…気をつけなくっちゃ",
-  "en": ""
+  "en": "If all I do is bicker with Caius, will it put\npeople off...? ...I'd better watch myself."
  },
  {
   "id": "npc_mapShip_f1a.029",
   "speaker": "クレス",
   "box": "line",
   "jp": "アドリビトムは、ギルドなんだよね…？\nその、海賊とかじゃなくって…",
-  "en": ""
+  "en": "Ad Libitum is a guild, right...? You know,\nnot a band of pirates or anything..."
  },
  {
   "id": "npc_mapShip_f1a.030",
   "speaker": "クレス",
   "box": "line",
   "jp": "ラルヴァの情報入手の為に\nアメールの洞窟に潜入だね。\nよし、行こう！！",
-  "en": ""
+  "en": "So we sneak into Amer Cave to get\ninformation on ralva. All right, let's go!!"
  },
  {
   "id": "npc_mapShip_f1a.031",
   "speaker": "クレス",
   "box": "line",
   "jp": "とりあえず、お疲れさま。\n…ナディの連中を相手にしてわかったのは、\nラルヴァ推進派より性質が悪いって事かな",
-  "en": ""
+  "en": "Good work out there. ...If fighting\nNadi taught me one thing, it's that\nthey're worse than ralva's backers."
  },
  {
   "id": "npc_mapShip_f1a.032",
   "speaker": "クレス",
   "box": "line",
   "jp": "ジャニスはいったい、\n何をたくらんでいるんだろう？\n…最近、それが気になってるんだ",
-  "en": ""
+  "en": "What on earth is Janis plotting?\n...It's been on my mind lately."
  },
  {
   "id": "npc_mapShip_f1a.033",
   "speaker": "クレス",
   "box": "line",
   "jp": "ただいま。\nうん、情報収集して来て良かったかな。\nジャニスを半歩は出し抜けたと思うんだ",
-  "en": ""
+  "en": "I'm back. Yeah, I'm glad I went to\ngather information. I think we're at\nleast half a step ahead of Janis."
  },
  {
   "id": "npc_mapShip_f1a.034",
   "speaker": "クレス",
   "box": "line",
   "jp": "…僕が、もっと早く情報を掴めていたら…。\n…いや、後悔しても仕方がないよね。\n今、出来る事を考えないと",
-  "en": ""
+  "en": "...If only I'd found out sooner...\n...No, regrets won't help. We have\nto think about what we can do now."
  },
  {
   "id": "npc_mapShip_f1a.035",
   "speaker": "クレス",
   "box": "line",
   "jp": "ミントの法術でも治せないんだろうな…。\n…いや、大丈夫だよ！\nきっと、世界樹を治す術があるはずさ！",
-  "en": ""
+  "en": "I guess even Mint's healing arts can't\ncure it... ...No, it's okay! There must\nbe a way to heal the World Tree!"
  },
  {
   "id": "npc_mapShip_f1a.036",
   "speaker": "クレス",
   "box": "line",
   "jp": "フン、フン、フンッ！！\n新しい人達に負けてられないしね。\n日ごろから鍛えとかないと！",
-  "en": ""
+  "en": "Hah! Hah! Hyah!! I can't let the\nnew people outdo me. Got to\nkeep up my training every day!"
  },
  {
   "id": "npc_mapShip_f1a.037",
   "speaker": "クレス",
   "box": "line",
   "jp": "アドリビトムの面子は、みんな\n腕に覚えのある手練ばかりだ。\n僕も負けないように頑張らなきゃ！",
-  "en": ""
+  "en": "Everyone in Ad Libitum is a\nseasoned fighter with real skill.\nI'll have to work hard to keep up!"
  },
  {
   "id": "npc_mapShip_f1a.038",
   "speaker": "クレス",
   "box": "line",
   "jp": "剣を振って、心身共に鍛えれば\nきっと「負」にも負けないと思うんだ。\nあと、ダジャレで笑顔を絶やさないとかね",
-  "en": ""
+  "en": "If I swing my sword and train body\nand mind, I won't lose to negativity.\nAnd puns will keep us smiling!"
  },
  {
   "id": "npc_mapShip_f1a.039",
   "speaker": "クレス",
   "box": "line",
   "jp": "…ロゼット村はどうなってるかな…。\nいや、内戦のニュースを聞いて\nちょっと思い出したんだ…",
-  "en": ""
+  "en": "...I wonder how Rosette is doing...\nOh, it's just that the news of the\ncivil war reminded me..."
  },
  {
   "id": "npc_mapShip_f1a.040",
   "speaker": "クレス",
   "box": "line",
   "jp": "…何かする事ないかな？\n誰か稽古にでも誘ってみるか！",
-  "en": ""
+  "en": "...Isn't there something I can do? Maybe\nI'll ask someone to train with me!"
  },
  {
   "id": "npc_mapShip_f1a.041",
   "speaker": "クレス",
   "box": "line",
   "jp": "未踏の海域とやらに着いたみたいだね。\nデッキに、行っデッキたら？\n…いやぁ…、ハハハハハハ…",
-  "en": ""
+  "en": "Looks like we've reached the uncharted\nwaters. Shall we hit the deck? All\nhands on DECK! ...Aha... hahaha..."
  },
  {
   "id": "npc_mapShip_f1a.042",
   "speaker": "クレス",
   "box": "line",
   "jp": "あんなものが海から出てくるなんて…",
-  "en": ""
+  "en": "I can't believe something like\nthat came out of the sea..."
  },
  {
   "id": "npc_mapShip_f1a.043",
   "speaker": "クレス",
   "box": "line",
   "jp": "チェスターと親しくなったのは\nチェスターのご両親が亡くなってからかな。\nもう何年経つかな？",
-  "en": ""
+  "en": "Chester and I became close after\nhis parents passed away, I think.\nHow many years has it been now?"
  },
  {
   "id": "npc_mapShip_f1a.044",
   "speaker": "クレス",
   "box": "line",
   "jp": "ここ最近、\n誰かの視線を感じてたんだけど…。\nうん、きっと気のせいだ",
-  "en": ""
+  "en": "I've had this feeling lately that\nsomeone's watching me... Nah,\nI'm sure I'm just imagining it."
  },
  {
   "id": "npc_mapShip_f1a.045",
   "speaker": "クレス",
   "box": "line",
   "jp": "チェスターとアーチェ、仲良いと思うよ。\nぼ、僕とミント！？\n…う〜ん、深く考えた事なかったなぁ",
-  "en": ""
+  "en": "I think Chester and Arche get along\ngreat. M-Me and Mint!? ...Hmm, I\nnever really thought about it..."
  },
  {
   "id": "npc_mapShip_f1a.046",
   "speaker": "クレス",
   "box": "line",
   "jp": "アルベイン流には、体格の差を物ともしない\n奥義が数多くあるんだ！\n…でも、もう少しは身長が欲しいなぁ…",
-  "en": ""
+  "en": "The Albane style has lots of arcane\nartes that make light of a difference in\nbuild! ...Still, I wish I were a little taller..."
  },
  {
   "id": "npc_mapShip_f1a.047",
   "speaker": "クレス",
   "box": "line",
   "jp": "ルカは僕と同じくらいの体格なのに、\nあんなに大きな剣を振れるなんて凄いなぁ。\n例えおねしょをしてても、素直に尊敬するよ",
-  "en": ""
+  "en": "Ruca's about my size, yet he swings\nthat huge sword. Amazing. Even if\nhe wets the bed, I respect him."
  },
  {
   "id": "npc_mapShip_f1a.048",
   "speaker": "クレス",
   "box": "line",
   "jp": "寒い時は温泉に入ると体が温まるよ。\nそう言えば、前、チェスターが女湯を覗いてさ。\nアーチェからスケベ大魔王って言われてたっけ",
-  "en": ""
+  "en": "A hot spring's great in the cold. Chester\nonce peeped on the women's bath, and\nArche called him the Lecher King."
  },
  {
   "id": "npc_mapShip_f1a.049",
   "speaker": "クレス",
   "box": "line",
   "jp": "法術の性質だけじゃなくって、ミント自身が\n人を温かく癒す力を持ってると僕は思うんだ。\nそう感じるのは、僕だけかなぁ？",
-  "en": ""
+  "en": "It's not just her healing arts. I think\nMint herself has a warmth that\nheals people. Or is that just me?"
  },
  {
   "id": "npc_mapShip_f1a.050",
   "speaker": "クレス",
   "box": "line",
   "jp": "世界樹が回復してきて、ひとまず安心かな。\nまだまだ問題は山積みだけど大丈夫。\nきっと世界を救えるさ！",
-  "en": ""
+  "en": "The World Tree's recovering, so\nthat's a relief. We've still got piles\nof problems, but we'll save the world!"
  },
  {
   "id": "npc_mapShip_f1a.051",
   "speaker": "クレス",
   "box": "line",
   "jp": "なんだか、いい表情をしている。\nうん、決意した顔だ。\nそうだな、悩んでなんかいられないな！",
-  "en": ""
+  "en": "That's a good look on your face.\nYeah, you've made up your mind.\nYou're right, this is no time to waver!"
  },
  {
   "id": "npc_mapShip_f1a.052",
   "speaker": "クレス",
   "box": "line",
   "jp": "三人が居なくなった！？\n…ごめん、全然気付かなかったよ。\n…でも、どこに行ったんだろう？",
-  "en": ""
+  "en": "The three of them are gone!?\n...Sorry, I didn't notice at all. ...But\nwhere could they have gone?"
  },
  {
   "id": "npc_mapShip_f1a.053",
   "speaker": "クレス",
   "box": "line",
   "jp": "きっと残りの二人もすぐ見つかるよ。\n大丈夫、二人を信じよう！",
-  "en": ""
+  "en": "I'm sure we'll find the other two soon.\nDon't worry, let's believe in them!"
  },
  {
   "id": "npc_mapShip_f1a.054",
   "speaker": "クレス",
   "box": "line",
   "jp": "ナディが敵じゃなくなって、グランマニエに居る\n村の皆にも害が及ぶ恐れが無くなったんだよね。\nああ、安心したよ",
-  "en": ""
+  "en": "Nadi's not our enemy anymore, so\nthe villagers in Grandmanier are\nout of danger too. What a relief."
  },
  {
   "id": "npc_mapShip_f1a.055",
   "speaker": "クレス",
   "box": "line",
   "jp": "あとは、アニスか。\nきっと、大丈夫だよ。\nクロエやファラみたいに、すぐ見つかるさ",
-  "en": ""
+  "en": "That just leaves Anise. I'm sure\nit'll be okay. We'll find her\nsoon, just like Chloe and Farah."
  },
  {
   "id": "npc_mapShip_f1a.056",
   "speaker": "クレス",
   "box": "line",
   "jp": "もう、誰も「負」になんか負けやしない！\nああ、大丈夫だ！",
-  "en": ""
+  "en": "Nobody's going to lose to negativity\nanymore! Yeah, we'll be okay!"
  },
  {
   "id": "npc_mapShip_f1a.057",
   "speaker": "クレス",
   "box": "line",
   "jp": "全てが片付いたら村に戻るつもりだけど、\nここには顔を出すよ、必ず。\nだから、まず目の前の困難を越えよう",
-  "en": ""
+  "en": "When this is all over I'll go back to the\nvillage, but I'll visit, I promise. So first,\nlet's beat the trouble in front of us."
  },
  {
   "id": "npc_mapShip_f1a.058",
   "speaker": "クレス",
   "box": "line",
   "jp": "僕達を笑顔で送り出してくれた\nロゼット村のみんなの為にも、\nまたここで、頑張るよ",
-  "en": ""
+  "en": "Everyone in Rosette sent us\noff with a smile. For their sake\ntoo, I'll do my best here again."
  },
  {
   "id": "npc_mapShip_f1a.059",
   "speaker": "ミント",
   "box": "line",
   "jp": "船のギルドなんて、素敵ですね…。\n…でも、本当に海賊じゃないのですよね…？\n…クレスさんがとても気にされていたので…",
-  "en": ""
+  "en": "A guild on a ship is lovely... ...But\nyou truly aren't pirates, are you...?\n...Cress was so concerned..."
  },
  {
   "id": "npc_mapShip_f1a.060",
   "speaker": "ミント",
   "box": "line",
   "jp": "クレスさんとチェスターさんは、\n前のギルドでも、よく組まれていたのですよ。\n幼なじみですし、一番分かり合えるそうです",
-  "en": ""
+  "en": "Cress and Chester often teamed up in\nour old guild, too. As childhood friends,\nthey understand each other best."
  },
  {
   "id": "npc_mapShip_f1a.061",
   "speaker": "ミント",
   "box": "line",
   "jp": "世界樹を傷つけるなんて許しがたい行いです！\n…ですけど、それを止める理由も、権利も…\n今の私達にはないのですよね…",
-  "en": ""
+  "en": "Harming the World Tree is unforgivable!\n...And yet we have neither grounds nor\nany right to stop it now..."
  },
  {
   "id": "npc_mapShip_f1a.062",
   "speaker": "ミント",
   "box": "line",
   "jp": "クレスさんですか？\n今、情報収集に行っています。\n期待して、待ちましょう",
-  "en": ""
+  "en": "Cress? He's out gathering\ninformation. Let's look forward\nto what he brings back."
  },
  {
   "id": "npc_mapShip_f1a.063",
   "speaker": "ミント",
   "box": "line",
   "jp": "全ての生命を育むマナを生み出す世界樹…。\n仮にラルヴァが無害でも、世界樹を傷つける事で\n得られる力に、未来があるとは思えません…",
-  "en": ""
+  "en": "The World Tree's mana nurtures all\nlife. Even if ralva is harmless, power\nwon by hurting it has no future..."
  },
  {
   "id": "npc_mapShip_f1a.064",
   "speaker": "ミント",
   "box": "line",
   "jp": "ファラさんのご様子、\n少し伺ってきたのですけど…。\n…何か、悩み事でもあるのでしょうか…？",
-  "en": ""
+  "en": "I went to see how Farah was\ndoing... ...Could something be\ntroubling her, I wonder...?"
  },
  {
   "id": "npc_mapShip_f1a.065",
   "speaker": "ミント",
   "box": "line",
   "jp": "重要な情報が得られたのも確かですけど、\nクレスさんがご無事で、本当に良かったです。\n…ただ、もっと私達を頼ってくれても…",
-  "en": ""
+  "en": "We did gain vital information, but\nI'm just so glad Cress is safe. ...I\nonly wish he would rely on us more..."
  },
  {
   "id": "npc_mapShip_f1a.066",
   "speaker": "ミント",
   "box": "line",
   "jp": "…世界樹を守れなかった事は残念ですけど、\n決して誰かに責を問うべき問題ではありません。\nこれから私達に何が出来るのか、考えましょう",
-  "en": ""
+  "en": "...It's sad we couldn't protect the\nWorld Tree, but no one is to blame.\nLet's think about what we can do now."
  },
  {
   "id": "npc_mapShip_f1a.067",
   "speaker": "ミント",
   "box": "line",
   "jp": "…すみません…。\n…事が大き過ぎて、私の法術程度では\n世界樹の傷を癒すまでは…",
-  "en": ""
+  "en": "...I'm sorry... ...This is simply too\ngreat. My healing arts can't\nmend the World Tree's wounds..."
  },
  {
   "id": "npc_mapShip_f1a.068",
   "speaker": "ミント",
   "box": "line",
   "jp": "村に伝わる世界樹信仰の教義に、マナが穢れを\n浄化するとはありましたが、儀式として\n執り行う集落があるとは知りませんでした",
-  "en": ""
+  "en": "Our village faith teaches that mana\npurifies impurity, but I never knew a\nvillage performed it as a rite."
  },
  {
   "id": "npc_mapShip_f1a.069",
   "speaker": "ミント",
   "box": "line",
   "jp": "ロゼット村にもディセンダーの言い伝えは\nありましたが…、もし本当にあなたがそうなら、\nあなたが世界樹を救う光明なのかもしれませんね",
-  "en": ""
+  "en": "Rosette has tales of the Descender\ntoo... If that is truly you, you may be\nthe light that saves the World Tree."
  },
  {
   "id": "npc_mapShip_f1a.070",
   "speaker": "ミント",
   "box": "line",
   "jp": "こんな時こそ笑顔で過ごしましょう。\n…例えば、クレスさんのダジャレを聞くとか。\n…え、笑顔で受け入れられたら一歩前進かと…",
-  "en": ""
+  "en": "Now is the time to smile. ...We could\nlisten to Cress's puns. ...Um, smiling\nthrough them would be a first step..."
  },
  {
   "id": "npc_mapShip_f1a.071",
   "speaker": "ミント",
   "box": "line",
   "jp": "人が増えて、とても心強いのですが…。\n…少し視線が気になります…。\n…その、む、胸の辺り…に…",
-  "en": ""
+  "en": "Having more people is very\nreassuring, but... ...I notice them\nlooking... ...Um, at my ch-chest..."
  },
  {
   "id": "npc_mapShip_f1a.072",
   "speaker": "ミント",
   "box": "line",
   "jp": "…あの様な大きな建造物、\nみ、見た事ありません…。\n…ましてや、海の中から出てくるなんて…",
-  "en": ""
+  "en": "...I-I've never seen such an\nenormous structure... ...Let alone\none rising out of the sea..."
  },
  {
   "id": "npc_mapShip_f1a.073",
   "speaker": "ミント",
   "box": "line",
   "jp": "私の母とクレスさんのご両親は、\n昔からの知り合いだったそうです。\n…それを知った時、何だか嬉しく思いました",
-  "en": ""
+  "en": "My mother and Cress's parents had\nknown each other for years. ...It made\nme happy, somehow, to learn that."
  },
  {
   "id": "npc_mapShip_f1a.074",
   "speaker": "ミント",
   "box": "line",
   "jp": "世界樹を回復させる術がわかった事ですし、\n今まで通り、正しいと思った事を信じて\n頑張りましょう",
-  "en": ""
+  "en": "Now we know how to heal the World\nTree. Let's keep believing in what\nwe feel is right and do our best."
  },
  {
   "id": "npc_mapShip_f1a.075",
   "speaker": "ミント",
   "box": "line",
   "jp": "…半数近くが女性で…どんな対策を講じたら…。\n……え、あ、こ、こちらの話です。\nお、お気になさらないでください",
-  "en": ""
+  "en": "...Nearly half of them are women...\nWhat measures can I take... ...Oh!\nI-It's nothing. P-Please don't mind me."
  },
  {
   "id": "npc_mapShip_f1a.076",
   "speaker": "ミント",
   "box": "line",
   "jp": "…わ、私は、あまり男の方の背丈に\nこだわった事はありません…。\n…す、すみません、関係ないですね…",
-  "en": ""
+  "en": "...I-I've never been particular\nabout how tall a man is... ...I-I'm\nsorry, that's beside the point..."
  },
  {
   "id": "npc_mapShip_f1a.077",
   "speaker": "ミント",
   "box": "line",
   "jp": "もう、大丈夫なのですか？\nいくらディセンダーでも、\n無茶は禁物ですよ？",
-  "en": ""
+  "en": "Are you all right now? Even if\nyou are the Descender, you\nmustn't push yourself too hard."
  },
  {
   "id": "npc_mapShip_f1a.078",
   "speaker": "ミント",
   "box": "line",
   "jp": "レーズン火山のエネルギー採取ですね。\nこちらはいつでも大丈夫です。\n私も頑張ります",
-  "en": ""
+  "en": "We're collecting energy from Raisin\nVolcano, yes? I'm ready whenever\nyou are. I'll do my best, too."
  },
  {
   "id": "npc_mapShip_f1a.079",
   "speaker": "ミント",
   "box": "line",
   "jp": "はい、お疲れさまでした。\n…やはり顔色が優れませんね…。\n今は、ゆっくりしてください…",
-  "en": ""
+  "en": "Yes, thank you for your hard\nwork. ...You do still look pale...\nPlease, take it easy for now..."
  },
  {
   "id": "npc_mapShip_f1a.080",
   "speaker": "ミント",
   "box": "line",
   "jp": "世界樹が回復してきて、良かったですね！\n…ただ、ゲーデが気がかりです…",
-  "en": ""
+  "en": "I'm so glad the World Tree is recovering!\n...Only, I'm worried about Gede..."
  },
  {
   "id": "npc_mapShip_f1a.081",
   "speaker": "ミント",
   "box": "line",
   "jp": "法術といっても万能ではありません。\n…現に世界樹を回復出来なかった訳ですし…。\nマナが、世界樹があってこそ活用出来るのです",
-  "en": ""
+  "en": "Healing arts aren't all-powerful... They\ncouldn't heal the World Tree... Without\nthe World Tree, we can't even use mana."
  },
  {
   "id": "npc_mapShip_f1a.082",
   "speaker": "ミント",
   "box": "line",
   "jp": "そう言えば、クロエさんと一緒に出向いた時、\nとても悩んでいるようでした…。\n…あの時、もっと話を聞いてあげていたら…",
-  "en": ""
+  "en": "Come to think of it, Chloe seemed\nvery troubled when we went out\ntogether... ...If only I'd listened more..."
  },
  {
   "id": "npc_mapShip_f1a.083",
   "speaker": "ミント",
   "box": "line",
   "jp": "…クロエさん、戻ってきてくれて\n良かったですね！\nあとの二人も、きっと大丈夫ですよ",
-  "en": ""
+  "en": "...I'm so glad Chloe came\nback to us! I'm sure the other\ntwo will be all right as well."
  },
  {
   "id": "npc_mapShip_f1a.084",
   "speaker": "ミント",
   "box": "line",
   "jp": "人同士が分かり合え、互いに笑い合えれば\n生じる「負」も少なくなります。\n…世界はきっと大丈夫だと、改めて思います",
-  "en": ""
+  "en": "When people understand each other\nand laugh together, less negativity\nis born. ...The world will be all right."
  },
  {
   "id": "npc_mapShip_f1a.085",
   "speaker": "ミント",
   "box": "line",
   "jp": "リッドさんもキールさんも\nとても安心した顔をしていました…。\n大切な人を思う気持ち、私にもわかります…",
-  "en": ""
+  "en": "Reid and Keele both looked so\nrelieved... Caring for someone dear\nto you... I know that feeling too..."
  },
  {
   "id": "npc_mapShip_f1a.086",
   "speaker": "ミント",
   "box": "line",
   "jp": "決してバラバラになった訳ではありませんが、\nアドリビトムの結束が、また一段と\n強くなったかと思います",
-  "en": ""
+  "en": "It's not that we had ever drifted\napart, but I think the bonds of Ad\nLibitum have grown stronger still."
  },
  {
   "id": "npc_mapShip_f1a.087",
   "speaker": "ミント",
   "box": "line",
   "jp": "「負」によって生まれたゲーデをも救いたい。\nそう、その瞳が言っているように見えます。\n…私達は、あなたを信じています",
-  "en": ""
+  "en": "You wish to save even Gede, who\nwas born of negativity. Your eyes\ntell me so. ...We believe in you."
  },
  {
   "id": "npc_mapShip_f1a.088",
   "speaker": "ミント",
   "box": "line",
   "jp": "あなたや皆さんと一緒に\nまたここで働ける喜びで一杯です。\n…世界樹に感謝の祈りを捧げます",
-  "en": ""
+  "en": "I'm overjoyed that I can work here\nagain with you and everyone. ...I'll\noffer the World Tree my thanks."
  },
  {
   "id": "npc_mapShip_f1a.089",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…波の音は落ち着くし、慣れれば\nこの揺れも心地いいもんだぜ…。\nアーチェが騒がなきゃ文句ねえんだけどな",
-  "en": ""
+  "en": "...The sound of the waves is calming,\nand once you're used to it, the rocking's\nnice too... If only Arche would pipe down."
  },
  {
   "id": "npc_mapShip_f1a.090",
   "speaker": "チェスター",
   "box": "line",
   "jp": "アメールの洞窟に行くんだろ？\nこっちは準備万端だぜ",
-  "en": ""
+  "en": "We're going to Amer Cave,\nright? I'm all set to go."
  },
  {
   "id": "npc_mapShip_f1a.091",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ナディの奴らを目の当たりにしたら\n村からみんなを追い出した\nラルヴァ推進派の連中が可愛く見えるぜ…",
-  "en": ""
+  "en": "Now that I've seen Nadi up close, that\npro-ralva bunch who drove us all out\nof the village look downright cute..."
  },
  {
   "id": "npc_mapShip_f1a.092",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ジャニスの野郎が何考えてるかは知らねえ。\nけどよ、奴が作ったラルヴァが原因で\n村がバラバラになったのは許せねえ事実だ！",
-  "en": ""
+  "en": "I dunno what that bastard Janis is\nthinking. But the ralva he made tore our\nvillage apart, and I can't forgive that!"
  },
  {
   "id": "npc_mapShip_f1a.093",
   "speaker": "チェスター",
   "box": "line",
   "jp": "クレス一人で大丈夫かな…？\n俺もついて行けば良かったな…",
-  "en": ""
+  "en": "Is Cress gonna be okay on his\nown...? I should've gone with him..."
  },
  {
   "id": "npc_mapShip_f1a.094",
   "speaker": "チェスター",
   "box": "line",
   "jp": "他人の事言えた義理じゃねえけど、\nイリアとスパーダはハンパ無く口が悪りぃな。\n…アレに付き合わされるルカが可哀相だぜ…",
-  "en": ""
+  "en": "I'm not one to talk, but Illia and Spada\nhave got seriously foul mouths. ...I feel\nsorry for Ruca, stuck with those two..."
  },
  {
   "id": "npc_mapShip_f1a.095",
   "speaker": "チェスター",
   "box": "line",
   "jp": "クレスが無事でホッとしたぜ。\n…ガキん頃から、ずっと一緒だったから\nやっぱ心配だったんだ…これでもな",
-  "en": ""
+  "en": "I'm relieved Cress is safe. ...We've been\ntogether since we were kids, so yeah, I\nwas worried... Hard to believe, huh?"
  },
  {
   "id": "npc_mapShip_f1a.096",
   "speaker": "チェスター",
   "box": "line",
   "jp": "正直俺は世界樹やマナ、ラルヴァにナディも\n興味ねえけど、真面目に暮らしてる人達が\n苦しむ事だけは許せねえな",
-  "en": ""
+  "en": "Honestly, I don't care about the World\nTree, mana, ralva or Nadi. But I can't\nstand seeing honest folks suffer."
  },
  {
   "id": "npc_mapShip_f1a.097",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…弓を使う人間は、俺を入れて三人か…。\nサボっちゃいねえけど、気合入れ直して\n腕を磨かなきゃな",
-  "en": ""
+  "en": "...With me, that's three people who use\nbows, huh... I haven't been slacking, but\nI'd better buckle down and practice."
  },
  {
   "id": "npc_mapShip_f1a.098",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…ディセンダー、ディセンダー…。\n悪りぃ、ガキの頃に絵本では見たんだけど…。\nカノンノにでも聞いて、復習しとくよ",
-  "en": ""
+  "en": "...Descender, Descender... Sorry, I saw it\nin a picture book as a kid, but... I'll go\nask Kanonno or somebody for a refresher."
  },
  {
   "id": "npc_mapShip_f1a.099",
   "speaker": "チェスター",
   "box": "line",
   "jp": "俺のダジャレはおもしれぇ！\n…そう思ってた時期もあったんだけどな。\n…アーチェにクレスと同レベルと言われてよ…",
-  "en": ""
+  "en": "My puns are hilarious! ...Or so I\nused to think. ...Then Arche told me\nI was on the same level as Cress..."
  },
  {
   "id": "npc_mapShip_f1a.100",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…ったく、内戦とかつまんねえ事ばっかだな。\n人同士で傷つけ合ったところで、\n楽しい事なんか何もねえのによ…",
-  "en": ""
+  "en": "...Sheesh, civil wars and stuff, it's\nall so stupid. Nothing good ever\ncomes of people hurting each other..."
  },
  {
   "id": "npc_mapShip_f1a.101",
   "speaker": "チェスター",
   "box": "line",
   "jp": "しかし、アレだ…。\nここは、女の子のレベルが高くて困るな。\n…あ〜、いや、なんだ、ほら、アハハハハ！",
-  "en": ""
+  "en": "But, y'know... The girls here are\nso high-class, it's a problem. ...Uh,\nno, I mean, y'know, ahahahaha!"
  },
  {
   "id": "npc_mapShip_f1a.102",
   "speaker": "チェスター",
   "box": "line",
   "jp": "船の改造の間、邪魔なんだとさ…。\n何するかなぁ〜…。\n依頼でもこなしてりゃ、改造が終わるかな？",
-  "en": ""
+  "en": "They say I'm in the way while they\nremodel the ship... What to do... Maybe if\nI do some requests, it'll be done by then?"
  },
  {
   "id": "npc_mapShip_f1a.103",
   "speaker": "チェスター",
   "box": "line",
   "jp": "デッキに行っデッキてこいよ。\nダメだ、…多分クレスと同じレベルだ…。\nあ、いや、実際デッキに行っても何もねぇよ…",
-  "en": ""
+  "en": "Go hit the deck, all hands on DECK!\n...Nope, I'm... on Cress's level. Uh,\nthere's nothing up on deck, actually..."
  },
  {
   "id": "npc_mapShip_f1a.104",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ああ、見たぜ。\nデカイもんだな。\nあ、悪りぃ、あんまり興味ねえんだ",
-  "en": ""
+  "en": "Yeah, I saw it. Big, huh. Oh, sorry,\nI'm just not all that interested."
  },
  {
   "id": "npc_mapShip_f1a.105",
   "speaker": "チェスター",
   "box": "line",
   "jp": "アミィお手製のマーボーカレーは絶品だぜ！\n…え？　リリスも得意だって？\n…そんなにメジャーな料理だったのか…",
-  "en": ""
+  "en": "Ami's homemade mabo curry is out of\nthis world! ...Huh? Lilith's good at it,\ntoo? ...Is it really that common a dish...?"
  },
  {
   "id": "npc_mapShip_f1a.106",
   "speaker": "チェスター",
   "box": "line",
   "jp": "潮風は心地いいけど、ベタベタすんのがな〜。\n…でだ、風呂を覗くベストスポットは何処だ？\n…何？　スパーダも聞いてきただと！？",
-  "en": ""
+  "en": "I like the sea breeze, but it leaves you\nsticky... So, where's the best spot to\npeek at the baths? ...Spada asked, too!?"
  },
  {
   "id": "npc_mapShip_f1a.107",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…しかし、すげえ妹だな…。\n…アミィがああだったら…。\nい、いやいやいや、まさかまさか、アハハハハ…",
-  "en": ""
+  "en": "...Man, that's some little sister he's\ngot... ...If Ami were like that... N-No,\nno no no, no way, no way, ahahahaha..."
  },
  {
   "id": "npc_mapShip_f1a.108",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…ん？　ああ、アミィに手紙を書いてたんだ。\nグランマニエで保護されてるけど、\n寂しがってたら、兄として堪んねえしな…",
-  "en": ""
+  "en": "...Hm? Oh, I was writing to Ami.\nGrandmanier's looking after her, but as\nher brother, I'd hate for her to be lonely..."
  },
  {
   "id": "npc_mapShip_f1a.109",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…ビェーックショイっ！！\n…うぅ…、またアーチェが\n俺の悪口でも言ってやがんな…",
-  "en": ""
+  "en": "...Aaah-CHOO!! ...Ugh... Arche\nmust be bad-mouthing me again..."
  },
  {
   "id": "npc_mapShip_f1a.110",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…ったく、イリアも素直じゃねえよな。\nイビってばっかじゃ、ルカも離れるぞ。\n…なんで俺見て、笑ってんだよ…？",
-  "en": ""
+  "en": "...Sheesh, Illia's never honest. Keep\npicking on Ruca and he'll ditch her.\n...Why're you laughing at me...?"
  },
  {
   "id": "npc_mapShip_f1a.111",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…俺は、アミィが幸せならそれで良い。\n俺はあいつの、たった一人の肉親だからな。\n…アーチェ？　なんで、アーチェが出てくんだよ",
-  "en": ""
+  "en": "...As long as Ami's happy, that's\nenough for me. I'm the only family she's\ngot. ...Arche? Why bring up Arche?"
  },
  {
   "id": "npc_mapShip_f1a.112",
   "speaker": "チェスター",
   "box": "line",
   "jp": "よう、もう大丈夫なのか？\nああ、リオンには礼しとけよ？\n華奢な体で、お前を背負ってきたんだぜ",
-  "en": ""
+  "en": "Hey, you all right now? Oh, and make\nsure you thank Leon, okay? Skinny as he\nis, he carried you back here on his back."
  },
  {
   "id": "npc_mapShip_f1a.113",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ナディが改心ねぇ…。\n…口では何とでも言える。\nまた何かやらかしたら、ブッ倒してやる…！",
-  "en": ""
+  "en": "Nadi, turning over a new leaf,\nhuh... ...Talk is cheap. If they pull\nanything again, I'll flatten 'em...!"
  },
  {
   "id": "npc_mapShip_f1a.114",
   "speaker": "チェスター",
   "box": "line",
   "jp": "暑い時は、セルシウスにくっついてたら\nヘーキなんじゃねえのか？\n…ところで、セルシウスって「女」扱いなのか？",
-  "en": ""
+  "en": "When it's hot, you could just stick close\nto Celsius and be fine, right? ...By the\nway, does Celsius count as a \"woman\"?"
  },
  {
   "id": "npc_mapShip_f1a.115",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ここの飯は、ホントうめえよな。\nでもな、アミィの料理も絶品なんだぜ！\nアミィの爪のアカ、アーチェに飲ませてみるかな",
-  "en": ""
+  "en": "The food here's great. But Ami's\ncooking is amazing, too! Maybe some\nof her talent would rub off on Arche."
  },
  {
   "id": "npc_mapShip_f1a.116",
   "speaker": "チェスター",
   "box": "line",
   "jp": "俺は世界樹だのマナだのはどうでもいい。\nただ、腹を括ったお前について行くのも\nそう悪くねえかもな",
-  "en": ""
+  "en": "I couldn't care less about the World Tree\nor mana. But you've made up your mind,\nand following you might not be so bad."
  },
  {
   "id": "npc_mapShip_f1a.117",
   "speaker": "チェスター",
   "box": "line",
   "jp": "クロエの事は、\nセネルが一番わかってんだ。\n今は、セネルを信じて行こうぜ",
-  "en": ""
+  "en": "Senel's the one who understands\nChloe best. For now, let's trust\nhim and go with it."
  },
  {
   "id": "npc_mapShip_f1a.118",
   "speaker": "チェスター",
   "box": "line",
   "jp": "な？　セネルを信じて良かっただろ？\n…それで、あと二人か。\nなーに、すぐ見つかるさ",
-  "en": ""
+  "en": "See? Good thing we trusted Senel,\nright? ...So, two more to go. Hey,\nwe'll find them in no time."
  },
  {
   "id": "npc_mapShip_f1a.119",
   "speaker": "チェスター",
   "box": "line",
   "jp": "グランマニエが、もうテロに狙われないって事は\nアミィや村の連中も大丈夫って事だよな…。\n…ああ、かなりホッとしたぜ…",
-  "en": ""
+  "en": "If terrorists aren't after Grandmanier\nnow, then Ami and the villagers are safe\ntoo, right...? ...Yeah, what a relief..."
  },
  {
   "id": "npc_mapShip_f1a.120",
   "speaker": "チェスター",
   "box": "line",
   "jp": "残るはアニスか。\n大丈夫、すぐ見つかるさ",
-  "en": ""
+  "en": "That just leaves Anise. Don't\nworry, we'll find her in no time."
  },
  {
   "id": "npc_mapShip_f1a.121",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…こうして全ての勇者が揃ったアドリビトム。\nその精鋭の力を集結させ再び突き進んでゆく！",
-  "en": ""
+  "en": "...And so, all the heroes of Ad Libitum\nare assembled. The elite unite their\nstrength and forge ahead once more!"
  },
  {
   "id": "npc_mapShip_f1a.122",
   "speaker": "チェスター",
   "box": "line",
   "jp": "…なーんてな。\nま、いいから気にすんなよ",
-  "en": ""
+  "en": "...Just kidding. Eh, don't worry about it."
  },
  {
   "id": "npc_mapShip_f1a.123",
   "speaker": "チェスター",
   "box": "line",
   "jp": "いざ、自分の中にある負と向き合おうとすると、\n怖くなるもんだな。\nけどよ、越えられないわけじゃねぇんだよな",
-  "en": ""
+  "en": "When you try to face the negativity\ninside you, it gets scary. But it's\nnot like we can't get past it."
  },
  {
   "id": "npc_mapShip_f1a.124",
   "speaker": "チェスター",
   "box": "line",
   "jp": "俺は俺だからな。\nお前の記憶にある今までの俺と\nこれからの俺は何も変わらないから安心しな",
-  "en": ""
+  "en": "I'm still me. The me you remember\nand the me from here on are no\ndifferent, so don't worry."
  },
  {
   "id": "npc_mapShip_f1a.125",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "魔法攻撃ならお手の物よ。\nロゼットのラッキーウィッチといえば、\nちょっとは有名だったんだから♪",
-  "en": ""
+  "en": "Attack magic is my specialty.\nThe Lucky Witch of Rosette was\na bit of a celebrity, you know♪"
  },
  {
   "id": "npc_mapShip_f1a.126",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "なに？　ハーフエルフって、やっぱ珍しい…？\nあ〜、あたしが可愛いからだね〜。\nうんうん、よくわかってるじゃん♪",
-  "en": ""
+  "en": "What? Are half-elves really that rare...?\nOh, it's because I'm so cute, right? Yep,\nyep, you've got a good eye♪"
  },
  {
   "id": "npc_mapShip_f1a.127",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "チェスターとクレスのコンビって\nバランス取れててバッチリだよね♪\nま、チェスターが足引っ張ってなきゃだけどね〜",
-  "en": ""
+  "en": "Chester and Cress make a perfectly\nbalanced team♪ Well, as long as\nChester isn't dragging Cress down!"
  },
  {
   "id": "npc_mapShip_f1a.128",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "そう言えば、あたしが使う魔法なんかも\nマナを使ってるんだって。\nエルフの中での言い伝えなんだけどさ",
-  "en": ""
+  "en": "Oh yeah, they say the magic I use\nneeds mana, too. That's what the\nelves have always said, anyway."
  },
  {
   "id": "npc_mapShip_f1a.129",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "だいじょーぶ、ダイジョーブ！\nなんだかんだ言ったってさ、クレスって\n前のギルドで一番頼りになってたんだし〜♪",
-  "en": ""
+  "en": "It'll be fiiine! Say what you like,\nbut Cress was the one we counted\non most back in our old guild♪"
  },
  {
   "id": "npc_mapShip_f1a.130",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ねえねえ、あたし達もバカンス行こうよぉ〜！\n…でもな〜、ミントやティアが一緒だと\n見劣りしちゃいそうで、ヤなんだよねぇ〜…",
-  "en": ""
+  "en": "Hey, hey, let's go on a vacation, too!\n...But if Mint or Tear come along, I'll look\npretty sad next to them. No thanks..."
  },
  {
   "id": "npc_mapShip_f1a.131",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ね、言った通りでしょ？\nクレスならダイジョーブだってぇ〜♪",
-  "en": ""
+  "en": "See, what'd I tell you? With\nCress, everything's juuust fine♪"
  },
  {
   "id": "npc_mapShip_f1a.132",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…世界樹が傷ついて、マナがなくなっちゃうと\nあたし、魔法使えなくなっちゃうのかな…？\nそれは、ちょっと困るなぁ〜…",
-  "en": ""
+  "en": "...If the World Tree's hurt and the mana\ngoes away, will I not be able to use\nmagic...? That'd be kind of a problem..."
  },
  {
   "id": "npc_mapShip_f1a.133",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "アーチェちゃん、ピンっと来ちゃいました〜♪\nジャニスってさ、誰かに恋しちゃったと思うの！\nあたしかな？あんたかな？　…アッシュ…？",
-  "en": ""
+  "en": "Arche's got a hunch♪ I think\nJanis is in love with somebody!\nIs it me? Is it you? ...Asch...?"
  },
  {
   "id": "npc_mapShip_f1a.134",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…また、こそこそと修行なんかしちゃってさ…。\nスケベェなのに、努力家なんて\nチェスターのくせに生意気だってーのっ！",
-  "en": ""
+  "en": "...There he goes, sneaking off to\ntrain again... A pervert AND a hard\nworker? Chester's got some nerve!"
  },
  {
   "id": "npc_mapShip_f1a.135",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ディセンダーの事は、絵本でも読んでたし\n古くからエルフ族にも伝わってて知ってるよ。\n…でも、あんたがディセンダーねぇ〜…",
-  "en": ""
+  "en": "I know about the Descender from picture\nbooks, and the elves have old tales,\ntoo. ...But you, the Descender, huh..."
  },
  {
   "id": "npc_mapShip_f1a.136",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "クレス、イイ人なんだけどダジャレだけは…ね。\nあ、チェスターもヒドかったんだよぉ〜。\nまあ、あたしに突っ込まれて止めちゃったけどさ",
-  "en": ""
+  "en": "Cress is a nice guy, but those\npuns... Oh, Chester was awful, too!\nHe quit after I tore into him, though."
  },
  {
   "id": "npc_mapShip_f1a.137",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "アドリビトムの子達のレベルが高いのは\nあたしだって、認めてるわよぉ…。\n…あのスケベ男、また大きな胸の子見てる！",
-  "en": ""
+  "en": "Even I admit the girls in Ad Libitum\nare high-class... ...Ugh, that pervert's\nstaring at the busty ones again!"
  },
  {
   "id": "npc_mapShip_f1a.138",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "空も飛べて、お掃除にも重宝！\nあたしのホウキってスッゴイでしょ〜♪",
-  "en": ""
+  "en": "It can fly, AND it's great for\ncleaning! Isn't my broom amazing?♪"
  },
  {
   "id": "npc_mapShip_f1a.139",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…バカ男がバカな事言ってる気がして、\nゾクゾクするぅ〜…。\nちょっと魔法でブッ飛ばしてくるっ！",
-  "en": ""
+  "en": "...I've got the shivers, like some\nidiot's saying something idiotic... I'm\ngonna go blast him with a little magic!"
  },
  {
   "id": "npc_mapShip_f1a.140",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "スゴイ、スゴーイッ！\nあんなのが海の中にあったんだねぇ！\nねえねえ、どうなってんのかな！？",
-  "en": ""
+  "en": "Wow, wooow! That thing was in\nthe sea this whole time! Hey,\nhey, how do you think it works!?"
  },
  {
   "id": "npc_mapShip_f1a.141",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "アミィちゃんが可愛いのはわかるけどさ、\nあいつ、他に考える頭は無いのかしらねぇ…",
-  "en": ""
+  "en": "I get that Ami's cute and all,\nbut doesn't that guy have room\nin his head for anything else...?"
  },
  {
   "id": "npc_mapShip_f1a.142",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…最近お風呂入ってると、\nなーんか視線を感じるのよね…。\nまあ、あたしの魅力なら仕方ないかぁ〜♪",
-  "en": ""
+  "en": "...Lately in the bath, I kinda feel like\nI'm being watched... Oh well, can't be\nhelped when you're this gorgeous♪"
  },
  {
   "id": "npc_mapShip_f1a.143",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ハーフエルフのあたしでも\n古代エルフ語なら、ちょっとは読めるんだぁ〜♪\n…あたしをタダのアンポンタンって思ってない？",
-  "en": ""
+  "en": "I'm only a half-elf, but I can read a\nlittle Ancient Elvish♪ ...You didn't\nthink I was just an airhead, did you?"
  },
  {
   "id": "npc_mapShip_f1a.144",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…う〜ん…、チェスターの悪口ってなると\nどうしても口が止まんなくなるのよねぇ〜…。\nだってほら、チェスター、ホントにおバカだし♪",
-  "en": ""
+  "en": "...Hmm... Once I start bad-mouthing\nChester, I just can't seem to stop...\nI mean, c'mon, he really IS an idiot♪"
  },
  {
   "id": "npc_mapShip_f1a.145",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…まったく、いっつもいっつも\n「アミィ、アミィ」って…。\nお前は「エコー・フラワー」かってーのっ！",
-  "en": ""
+  "en": "...Honestly, it's always, always \"Ami, Ami\"\nwith him... What is he, an Echo Flower!?"
  },
  {
   "id": "npc_mapShip_f1a.146",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "へぇ〜、ディセンダーでも倒れたりするんだね。\nあ、ゴメン…深い意味は無いの。\nただ、そう思っただけなんだ",
-  "en": ""
+  "en": "Huh, so even the Descender can\ncollapse. Oh, sorry... I didn't mean\nanything by it. It just crossed my mind."
  },
  {
   "id": "npc_mapShip_f1a.147",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…もっとセクシーになれる道具って\n無いかなぁ〜…。\nあ〜、有ったとしてもハロルド作はお断りっ！",
-  "en": ""
+  "en": "...I wish there was some gadget to\nmake me sexier... Oh, but even if\nthere is, no thanks if Harold made it!"
  },
  {
   "id": "npc_mapShip_f1a.148",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "世界樹が回復してきてて良かったねぇ〜。\n「負」の方もだいじょーぶ、ダイジョーブ！\nラッキーウィッチと呼ばれたあたしを信じて♪",
-  "en": ""
+  "en": "I'm so glad the World Tree's getting\nbetter! And negativity'll be fiiine! Trust\nme, they call me the Lucky Witch♪"
  },
  {
   "id": "npc_mapShip_f1a.149",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "残りの二人も気になるけど、\n今は手がかりがあるクロエを先に\nどうにかしてあげよ！",
-  "en": ""
+  "en": "I'm worried about the other two as\nwell, but we've got a lead on Chloe,\nso let's do something for her first!"
  },
  {
   "id": "npc_mapShip_f1a.150",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ピッチリ服のクロエが帰ってきて\nヤロー共が喜ぶこと、喜ぶこと…。\nそりゃあ、あたしだって嬉しいけどさ…",
-  "en": ""
+  "en": "Chloe's back, skintight outfit and all,\nand boy, are the guys ever happy about\nit... I mean, sure, I'm glad too, but..."
  },
  {
   "id": "npc_mapShip_f1a.151",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "へぇ〜、ナディの連中、\n口だけじゃなかったんだ。\n人同士の争いが減るって、やっぱり嬉しいよね♪",
-  "en": ""
+  "en": "Huh, so Nadi weren't all talk.\nIt's nice when people fight\neach other less, isn't it♪"
  },
  {
   "id": "npc_mapShip_f1a.152",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ファラ、帰ってきて良かったね♪\nアニスも大丈夫、イケる、イケる！\n…あ、これファラのセリフだったわ…",
-  "en": ""
+  "en": "I'm glad Farah's back♪ Anise'll be\nfine, too. We can do it, we can do\nit! ...Oh, wait, that's Farah's line..."
  },
  {
   "id": "npc_mapShip_f1a.153",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…いっつも利己的で小生意気だけど、\n居なかったら居なかったで寂しかったし…。\nうん、帰ってきて良かったよね♪",
-  "en": ""
+  "en": "...She's always out for herself, and\ncheeky too, but it was lonely without\nher... Yep, I'm glad she's back♪"
  },
  {
   "id": "npc_mapShip_f1a.154",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "早く甲板に行ってきたら？\nディセンダーさんっ♪",
-  "en": ""
+  "en": "Shouldn't you hurry up and get out\non deck? Mister or Miss Descender♪"
  },
  {
   "id": "npc_mapShip_f1a.155",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…あたしのホウキでも\nあの高さはちょっと無理な感じぃ〜…",
-  "en": ""
+  "en": "...Even on my broom, I think going up\nthat high is kinda out of the question..."
  },
  {
   "id": "npc_mapShip_f1a.156",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "…へぇ〜、この船って\nこんなにスゴかったんだね",
-  "en": ""
+  "en": "...Wow, so this ship was\nthis amazing all along."
  },
  {
   "id": "npc_mapShip_f1a.157",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "きっと世界は救われるわ。\nこのラッキーウィッチが言うんだから\nダイジョーブだってばさ！",
-  "en": ""
+  "en": "The world's gonna be saved, for\nsure. The Lucky Witch says so,\nso it's totally gonna be okay!"
  },
  {
   "id": "npc_mapShip_f1a.158",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あたし達も相変わらずなんだけどさ、\nあんたの無口な所も変わってないんだね〜。\nま、変わってなくて嬉しいんだけどね、へへ♪",
-  "en": ""
+  "en": "We're all the same as ever, but you're\nstill the quiet type too, huh? Well, I'm\nglad you haven't changed. Heehee♪"
  }
 ]

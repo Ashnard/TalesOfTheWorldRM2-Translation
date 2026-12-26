@@ -4,27 +4,27 @@
   "speaker": "リッド",
   "box": "line",
   "jp": "さあ、早く作ってみてくれよ",
-  "en": ""
+  "en": "C'mon, hurry up and make one."
  },
  {
   "id": "sq000_03_005.001",
   "speaker": "ファラ",
   "box": "line",
   "jp": "うん。\nじゃあ、やってみる",
-  "en": ""
+  "en": "Okay. Here goes!"
  },
  {
   "id": "sq000_03_005.002",
   "speaker": "ファラ",
   "box": "line",
   "jp": "○○、\nタマゴ採りに付き合ってくれて\nありがとう",
-  "en": ""
+  "en": "○○, thanks for coming\nwith us to get the egg!"
  },
  {
   "id": "sq000_03_005.003",
   "speaker": "リッド",
   "box": "line",
   "jp": "ああ、オレからも。\nありがとな、○○",
-  "en": ""
+  "en": "Yeah, from me too.\nThanks, ○○."
  }
 ]

@@ -3,103 +3,103 @@
   "id": "sq000_02_021.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_02_021.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_02_021.002",
   "speaker": "スタン",
   "box": "line",
   "jp": "ルチルクォーツをくれるって？",
-  "en": ""
+  "en": "You'll give me your rutile quartz?"
  },
  {
   "id": "sq000_02_021.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "そうか。\nありがとう",
-  "en": ""
+  "en": "Wow. Thank you!"
  },
  {
   "id": "sq000_02_021.004",
   "speaker": "スタン",
   "box": "line",
   "jp": "ほら、前にフィリアの分も\n採りに行かなきゃって\n言ってただろ？",
-  "en": ""
+  "en": "Remember how I said before\nthat we had to go and get\nsome for Philia too?"
  },
  {
   "id": "sq000_02_021.005",
   "speaker": "スタン",
   "box": "line",
   "jp": "だから、また採掘しに行かなきゃって\n思ってたんだけど",
-  "en": ""
+  "en": "So I was just thinking I'd\nhave to go mining again."
  },
  {
   "id": "sq000_02_021.006",
   "speaker": "スタン",
   "box": "line",
   "jp": "あっ…、フィリアだ。\nちょうどよかった。\nおーい、フィリア",
-  "en": ""
+  "en": "Oh... There's Philia! Great\ntiming. Heeey, Philia!"
  },
  {
   "id": "sq000_02_021.007",
   "speaker": "フィリア",
   "box": "line",
   "jp": "はい、スタンさん。\n何でしょうか",
-  "en": ""
+  "en": "Yes, Stahn? What is it?"
  },
  {
   "id": "sq000_02_021.008",
   "speaker": "スタン",
   "box": "line",
   "jp": "これ、フィリアの分。\n約束してたから",
-  "en": ""
+  "en": "Here, this one's yours,\nPhilia. I promised, after all."
  },
  {
   "id": "sq000_02_021.009",
   "speaker": "フィリア",
   "box": "line",
   "jp": "これは、ルチルクォーツ…",
-  "en": ""
+  "en": "This is rutile quartz..."
  },
  {
   "id": "sq000_02_021.010",
   "speaker": "フィリア",
   "box": "line",
   "jp": "ありがとうございます。\n一生大事にします",
-  "en": ""
+  "en": "Thank you very much. I will\ntreasure it for the rest of my life."
  },
  {
   "id": "sq000_02_021.011",
   "speaker": "スタン",
   "box": "line",
   "jp": "えっ？\nやっぱ、標本が欠けるとそんなに\n困るものなのかな",
-  "en": ""
+  "en": "Huh? Wow, is it really that bad\nto have a gap in your specimens?"
  },
  {
   "id": "sq000_02_021.012",
   "speaker": "フィリア",
   "box": "line",
   "jp": "いえ、でも、これは…。\n私にとっては特別なものですから",
-  "en": ""
+  "en": "No, but this one is... It is\nsomething special to me."
  },
  {
   "id": "sq000_02_021.013",
   "speaker": "スタン",
   "box": "line",
   "jp": "…？？？\nそうか。\nまあ、でも喜んでくれてよかったよ",
-  "en": ""
+  "en": "...??? Oh, okay. Well,\nanyway, I'm glad you like it!"
  },
  {
   "id": "sq000_02_021.014",
   "speaker": "スタン",
   "box": "line",
   "jp": "○○、ありがとう。\nおかげで、フィリアとの約束が\n守れたよ",
-  "en": ""
+  "en": "Thank you, ○○! I\ngot to keep my promise\nto Philia because of you."
  }
 ]

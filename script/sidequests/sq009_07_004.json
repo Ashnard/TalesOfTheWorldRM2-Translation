@@ -4,32 +4,32 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "おつかれさま。\nそれじゃ、「小麦」を２つ納品しましょう",
-  "en": ""
+  "en": "Good work! Now let's deliver\nthe 2 bundles of \"Wheat\"."
  },
  {
   "id": "sq009_07_004.001",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq009_07_004.002",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq009_07_004.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、その「小麦」を2つ頂きますね。\nおつかれさまでした",
-  "en": ""
+  "en": "Then I'll take those 2 bundles\nof \"Wheat\". Well done."
  },
  {
   "id": "sq009_07_004.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "この仕事は、これで終わり！\n要領は、掴んでもらえたかな？\nどんな仕事も、少しずつ慣れていけばいいよ",
-  "en": ""
+  "en": "And that's this job finished! Did\nyou get the hang of it? You can\nget used to any job, little by little."
  }
 ]

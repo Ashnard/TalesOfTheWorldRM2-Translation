@@ -3,41 +3,41 @@
   "id": "sq005_02_003.000",
   "box": "other",
   "jp": "ギルドの男 ",
-  "en": ""
+  "en": "Guildsman "
  },
  {
   "id": "sq005_02_003.001",
   "speaker": "#130",
   "box": "line",
   "jp": "まいど！\nアドリビトムの方ッスね？",
-  "en": ""
+  "en": "Thanks for your business!\nYou're from Ad Libitum, yeah?"
  },
  {
   "id": "sq005_02_003.002",
   "speaker": "#130",
   "box": "line",
   "jp": "荷物を預かっていますよ",
-  "en": ""
+  "en": "Got a package here for ya."
  },
  {
   "id": "sq005_02_003.003",
   "speaker": "#130",
   "box": "line",
   "jp": "パニール様宛に、えーっと…本なのかな",
-  "en": ""
+  "en": "It's addressed to Ms. Panille,\nand it's, uhh... books, I guess?"
  },
  {
   "id": "sq005_02_003.004",
   "speaker": "#130",
   "box": "line",
   "jp": "「うそつきプラトニック」\n「イチゴの瞳にキスをして」\n…の２冊ですね",
-  "en": ""
+  "en": "That's two: \"Platonic Liar\" and...\n\"Kiss My Strawberry Eyes\"."
  },
  {
   "id": "sq005_02_003.005",
   "speaker": "#130",
   "box": "line",
   "jp": "あ、まとめて荷物一つにしてあります。\nそれじゃ、確かにお渡ししたんで。\nお疲れーっしたー！",
-  "en": ""
+  "en": "Oh, I put 'em both in one package.\nRight, that's you all delivered,\nthen. Cheers, have a good one!"
  }
 ]

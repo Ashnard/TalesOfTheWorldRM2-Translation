@@ -4,19 +4,19 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "今回の仕事は、「採取ポイント」で\n「銅の草刈鎌」を使って\n「小麦」を手に入れて納品すること！",
-  "en": ""
+  "en": "This job is to use a \"Copper\nSickle\" at a \"Gathering Point\" to\nget some \"Wheat\", and deliver it!"
  },
  {
   "id": "sq009_07_001.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「小麦」は、「粘菌の巣」の\n「採取ポイント」で手に入るわ。\nまずは、そこへ向かいましょう",
-  "en": ""
+  "en": "You can get \"Wheat\" from the\n\"Gathering Points\" in the \"Den of\nMycetozoan\". Let's go there first."
  },
  {
   "id": "sq009_07_001.002",
   "box": "notice",
   "jp": "銅の草刈鎌を３個手に入れた。",
-  "en": ""
+  "en": "You got 3 Copper Sickles."
  }
 ]

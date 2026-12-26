@@ -4,14 +4,14 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "大丈夫か、二人とも",
-  "en": ""
+  "en": "You two all right?"
  },
  {
   "id": "sq002_10_003.001",
   "speaker": "エステル",
   "box": "line",
   "jp": "はい、何とか…",
-  "en": ""
+  "en": "Yes, I think so..."
  },
  {
   "id": "sq002_10_003.002",
@@ -25,34 +25,34 @@
   "speaker": "ユーリ",
   "box": "line",
   "jp": "○○も、\n大丈夫みたいだな",
-  "en": ""
+  "en": "Looks like you're all\nright too, ○○."
  },
  {
   "id": "sq002_10_003.004",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "このぐらい狩れば\n近隣への被害も減るだろ",
-  "en": ""
+  "en": "We've hunted enough of 'em that\nthings should ease up around here."
  },
  {
   "id": "sq002_10_003.005",
   "speaker": "エステル",
   "box": "line",
   "jp": "はい。\n皆さんお疲れ様でした",
-  "en": ""
+  "en": "Yes. Well done, everyone!"
  },
  {
   "id": "sq002_10_003.006",
   "speaker": "ユーリ",
   "box": "line",
   "jp": "じゃあ、帰ろうぜ。\nパニールのスイーツでも食わなきゃ\nやってらんねぇよ",
-  "en": ""
+  "en": "Let's head back, then.\nAfter all that, I need\nsome of Panille's sweets."
  },
  {
   "id": "sq002_10_003.007",
   "speaker": "エステル",
   "box": "line",
   "jp": "そうですね。\n早く戻ってティータイムにしましょう",
-  "en": ""
+  "en": "Yes, let's! We should hurry\nback and have teatime!"
  }
 ]

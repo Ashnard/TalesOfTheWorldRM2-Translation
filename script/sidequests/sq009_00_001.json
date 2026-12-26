@@ -4,27 +4,27 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "こんにちは、○○。\n今日は私達に会いに来てくれて\nありがとう",
-  "en": ""
+  "en": "Hello, ○○. Thank you\nfor coming to see us today!"
  },
  {
   "id": "sq009_00_001.001",
   "speaker": "ファラ",
   "box": "line",
   "jp": "あなたとわたし達が活躍する\nテイルズ オブ ザ ワールド\nレディアント マイソロジー２の世界へようこそ",
-  "en": ""
+  "en": "Welcome to Tales of the World:\nRadiant Mythology 2, a world where\nyou and all of us are the stars!"
  },
  {
   "id": "sq009_00_001.002",
   "speaker": "クレス",
   "box": "line",
   "jp": "今日は、少しの間だけど\n僕達との冒険を楽しんでいってね！",
-  "en": ""
+  "en": "It's only for a little while today,\nbut enjoy your adventure with us!"
  },
  {
   "id": "sq009_00_001.003",
   "speaker": "ファラ",
   "box": "line",
   "jp": "それじゃ、さっそく行きましょう！",
-  "en": ""
+  "en": "Well then, let's get going!"
  }
 ]

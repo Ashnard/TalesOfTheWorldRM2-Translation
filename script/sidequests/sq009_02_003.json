@@ -4,39 +4,39 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『宝箱』に近づきました。\n『宝箱』について説明を聞きますか？",
-  "en": ""
+  "en": "You are near a \"chest\". Would\nyou like to hear about \"chests\"?"
  },
  {
   "id": "sq009_02_003.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_02_003.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_02_003.003",
   "speaker": "――――",
   "box": "line",
   "jp": "ダンジョンでは『宝箱』も見つかります。\n『宝箱』には様々なアイテムが入っていますが\n中には鍵のかかった『宝箱』があります",
-  "en": ""
+  "en": "You can also find \"chests\" in\ndungeons. They hold all sorts of\nitems, but some \"chests\" are locked."
  },
  {
   "id": "sq009_02_003.004",
   "speaker": "――――",
   "box": "line",
   "jp": "そのような宝箱を開けるには、\nアイテムの『鍵』が必要です",
-  "en": ""
+  "en": "To open a locked chest,\nyou need a \"Key\" item."
  },
  {
   "id": "sq009_02_003.005",
   "speaker": "――――",
   "box": "line",
   "jp": "『鍵』は、船内のショップでも\n売っているので、持っておく事を勧めます",
-  "en": ""
+  "en": "\"Keys\" are also sold in\nthe ship's shop, so it's a\ngood idea to carry some."
  }
 ]

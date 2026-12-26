@@ -3,41 +3,41 @@
   "id": "sq000_10_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_10_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_10_007.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "今日はつきあってくれて、\nアリガト！",
-  "en": ""
+  "en": "Thanks for coming with us today!"
  },
  {
   "id": "sq000_10_007.003",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "さあ、とっととパニールに渡して\nルカのチーズスープをつくって\nもらおうぜ",
-  "en": ""
+  "en": "Now let's hurry up and get\nthis to Panille, so she can\nmake Ruca his cheese soup."
  },
  {
   "id": "sq000_10_007.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "そーね。\nアイツには元気になってもらわないと",
-  "en": ""
+  "en": "Yeah. We need that\nguy to cheer up."
  },
  {
   "id": "sq000_10_007.005",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "まあ、元気になってもらうさ。\n意地でもな",
-  "en": ""
+  "en": "Oh, he'll cheer up, all right.\nWhether he likes it or not."
  },
  {
   "id": "sq000_10_007.006",

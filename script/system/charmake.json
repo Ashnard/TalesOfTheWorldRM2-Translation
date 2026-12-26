@@ -93,7 +93,7 @@
   "id": "boot.42df54",
   "box": "charmake",
   "jp": "剣士",
-  "en": ""
+  "en": "Swordsman"
  },
  {
   "id": "boot.42df5c",
@@ -105,7 +105,7 @@
   "id": "boot.42df8c",
   "box": "charmake",
   "jp": "魔法剣士",
-  "en": ""
+  "en": "Spellblade"
  },
  {
   "id": "boot.42df98",
@@ -201,7 +201,7 @@
   "id": "boot.42e1a4",
   "box": "charmake",
   "jp": "双剣士",
-  "en": ""
+  "en": "Dual Blade"
  },
  {
   "id": "boot.42e1ac",
@@ -213,7 +213,7 @@
   "id": "boot.42e1e0",
   "box": "charmake",
   "jp": "大剣士",
-  "en": ""
+  "en": "Great Blade"
  },
  {
   "id": "boot.42e1e8",
@@ -819,19 +819,19 @@
   "id": "boot.42ea5c",
   "box": "charmake",
   "jp": "名前：%s",
-  "en": ""
+  "en": "Name: %s"
  },
  {
   "id": "boot.42ea68",
   "box": "charmake",
   "jp": "職業：%s",
-  "en": ""
+  "en": "Class: %s"
  },
  {
   "id": "boot.42ea74",
   "box": "charmake",
   "jp": "性別：%s",
-  "en": ""
+  "en": "Sex: %s"
  },
  {
   "id": "boot.42ea80",

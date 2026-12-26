@@ -3,40 +3,40 @@
   "id": "sq000_05_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_05_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_05_007.002",
   "speaker": "カイル",
   "box": "line",
   "jp": "えっ、譲ってくれるんですか？",
-  "en": ""
+  "en": "Huh, you'll let us have it?"
  },
  {
   "id": "sq000_05_007.003",
   "speaker": "カイル",
   "box": "line",
   "jp": "ハロルドさんから実験に使うからって\n頼まれてたんです",
-  "en": ""
+  "en": "Harold asked us for one\nto use in an experiment."
  },
  {
   "id": "sq000_05_007.004",
   "speaker": "カイル",
   "box": "line",
   "jp": "採りに行かなくちゃって\n思ってたところだったんですけど",
-  "en": ""
+  "en": "I was just thinking we'd\nhave to go out and get one!"
  },
  {
   "id": "sq000_05_007.005",
   "speaker": "カイル",
   "box": "line",
   "jp": "じゃあ、これ、\n早速ハロルドさんに渡します。\nありがとうございました",
-  "en": ""
+  "en": "Okay, I'll go and give this to Harold\nright now. Thank you very much!"
  }
 ]

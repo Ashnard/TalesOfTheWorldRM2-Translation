@@ -3,47 +3,47 @@
   "id": "sq000_16_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_16_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_16_005.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "今日はありがとう。\n一緒にお仕事が出来て楽しかったよ",
-  "en": ""
+  "en": "Thank you for today. I\nhad fun working with you!"
  },
  {
   "id": "sq000_16_005.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "マー、お帰りなさい、カノンノ。\nよくやったわ、いい子ね…",
-  "en": ""
+  "en": "Oh my, welcome home, Kanonno!\nYou did so well. What a good girl..."
  },
  {
   "id": "sq000_16_005.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "えへへ",
-  "en": ""
+  "en": "Heehee."
  },
  {
   "id": "sq000_16_005.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "○○さん、\nこの子を守ってくれて\nありがとうございました",
-  "en": ""
+  "en": "○○, thank you so much\nfor keeping this child safe."
  },
  {
   "id": "sq000_16_005.006",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "うん、ありがとう",
-  "en": ""
+  "en": "Yes, thank you!"
  }
 ]

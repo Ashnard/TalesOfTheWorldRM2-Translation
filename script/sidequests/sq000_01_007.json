@@ -3,54 +3,54 @@
   "id": "sq000_01_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_01_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_01_007.002",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "うそ！\nギンモクセイの花をもらっていいの？",
-  "en": ""
+  "en": "No way! I can really have your\nsilver osmanthus flowers?"
  },
  {
   "id": "sq000_01_007.003",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "さすが、○○。\n太っ腹〜",
-  "en": ""
+  "en": "That's our ○○. So generous!"
  },
  {
   "id": "sq000_01_007.004",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ギンモクセイの花なんて、\n何にするんだ？",
-  "en": ""
+  "en": "What are you going to do with\nsilver osmanthus flowers?"
  },
  {
   "id": "sq000_01_007.005",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ヒミツ〜♪\nでも、これからやる事、\nチェスターには手伝ってもらうわよ",
-  "en": ""
+  "en": "It's a secret♪ But you're\ngoing to help me with\nwhat comes next, Chester."
  },
  {
   "id": "sq000_01_007.006",
   "speaker": "チェスター",
   "box": "line",
   "jp": "はあ？",
-  "en": ""
+  "en": "Say what?"
  },
  {
   "id": "sq000_01_007.007",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "んじゃ、○○。\nこれ、もらうね。\nありがとう☆",
-  "en": ""
+  "en": "Okay, ○○, I'll take\nthese, then. Thank you!"
  }
 ]

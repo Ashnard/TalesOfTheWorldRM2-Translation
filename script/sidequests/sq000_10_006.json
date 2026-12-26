@@ -3,54 +3,54 @@
   "id": "sq000_10_006.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_10_006.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_10_006.002",
   "speaker": "イリア",
   "box": "line",
   "jp": "そうそう、渡しゃいいのよ！\n…って、ジョーダンよ。\nこれが必要だったの",
-  "en": ""
+  "en": "That's right, just hand it over! ...I'm\nKIDDING. I needed this, that's all."
  },
  {
   "id": "sq000_10_006.003",
   "speaker": "イリア",
   "box": "line",
   "jp": "譲ってくれてありがとう。\nこれでルカの故郷の味が作れるハズ！",
-  "en": ""
+  "en": "Thanks for letting me have it. Now\nwe can make Ruca's taste of home!"
  },
  {
   "id": "sq000_10_006.004",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "そうは言うけどよ、\n誰が作るんだ？",
-  "en": ""
+  "en": "That's great and all, but\nwho's gonna cook it?"
  },
  {
   "id": "sq000_10_006.005",
   "speaker": "イリア",
   "box": "line",
   "jp": "パニールに作ってもらえばいいんじゃない？\n私、チーズスープなんて食べた事ないもん",
-  "en": ""
+  "en": "Can't we just get Panille\nto make it? I've never\neven eaten cheese soup."
  },
  {
   "id": "sq000_10_006.006",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "俺もねぇなぁ…。\nま、いいか。\n材料はあるんだから何とかなるだろ",
-  "en": ""
+  "en": "Me neither... Eh, whatever.\nWe've got the ingredients,\nit'll work out somehow."
  },
  {
   "id": "sq000_10_006.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "そうね。\nんじゃ、○○。\nハードチーズ、ありがと",
-  "en": ""
+  "en": "Yeah. Okay, ○○,\nthanks for the hard cheese!"
  }
 ]

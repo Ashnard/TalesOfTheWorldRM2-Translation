@@ -3,33 +3,33 @@
   "id": "sq000_15_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_15_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_15_005.002",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "今日は、付き合わせて\nすまなかった",
-  "en": ""
+  "en": "Sorry I made you come along today."
  },
  {
   "id": "sq000_15_005.003",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "このオパールの原石は、\nガレットにいた時に世話になっていた人へ\n贈ろうと思っていたものだ",
-  "en": ""
+  "en": "This rough opal is for someone who\ntook care of us back in Galette."
  },
  {
   "id": "sq000_15_005.004",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "ありがとう",
-  "en": ""
+  "en": "Thank you."
  }
 ]

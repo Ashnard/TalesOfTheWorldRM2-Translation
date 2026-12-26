@@ -3,47 +3,47 @@
   "id": "sq005_04_004.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq005_04_004.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq005_04_004.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ただいまパニール。\nほら、パイン！\nいい匂いだよ",
-  "en": ""
+  "en": "I'm back, Panille. Look, a\npineapple! It smells lovely."
  },
  {
   "id": "sq005_04_004.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "ンマー、本当に立派ね。\nそれじゃ、さっそく作り方を教えるわ",
-  "en": ""
+  "en": "Oh my, what a splendid\none! Then I'll teach you\nhow to make it right away."
  },
  {
   "id": "sq005_04_004.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "○○さん、\nありがとうございます",
-  "en": ""
+  "en": "○○, thank you so much."
  },
  {
   "id": "sq005_04_004.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "これで、奥様の味を…、\nカノンノの母親の味を\n伝えてあげられます",
-  "en": ""
+  "en": "Now I can pass on the\nmistress's cooking... the taste\nof Kanonno's own mother."
  },
  {
   "id": "sq005_04_004.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "それじゃ、お礼を差し上げます。\n今日は、どうもありがとうございました",
-  "en": ""
+  "en": "Now then, here's your thank-you.\nI'm so very grateful for today."
  }
 ]

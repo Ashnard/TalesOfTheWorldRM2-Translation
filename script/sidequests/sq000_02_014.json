@@ -3,34 +3,34 @@
   "id": "sq000_02_014.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_02_014.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_02_014.002",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あっ、ルチルブライト…！？",
-  "en": ""
+  "en": "Ah, a Rutile Bright...!?"
  },
  {
   "id": "sq000_02_014.003",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あげるって、ちょっと…。\n本当にもらってもいいの？",
-  "en": ""
+  "en": "You're giving it to me? Hold\non... Can I really have this?"
  },
  {
   "id": "sq000_02_014.004",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あたし…、ルチルブライトを売って\nお金に換えたかったの",
-  "en": ""
+  "en": "I... I wanted to sell a Rutile\nBright and turn it into cash."
  },
  {
   "id": "sq000_02_014.005",
@@ -44,48 +44,48 @@
   "speaker": "ルーティ",
   "box": "line",
   "jp": "あたしとスタンはね、故郷にある孤児院に\n協力していて、運営を維持する為に、\nお金が必要なの",
-  "en": ""
+  "en": "See, Stahn and I are helping out\nan orphanage back home, and it\nneeds money to keep running."
  },
  {
   "id": "sq000_02_014.007",
   "speaker": "スタン",
   "box": "line",
   "jp": "ゆくゆくは、俺達も故郷に戻って\nもっと大きな孤児院を建てようって\n思ってるんだ",
-  "en": ""
+  "en": "Someday, we want to go\nback home too, and build\nan even bigger orphanage!"
  },
  {
   "id": "sq000_02_014.008",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "まだ、資金繰りが大変で、満足に\n運営が成り立たなくてね",
-  "en": ""
+  "en": "It's still a struggle to scrape\nthe funds together, and they can\nbarely keep the place going."
  },
  {
   "id": "sq000_02_014.009",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "アドリビトムでしっかり稼がさせて\nもらってるってわけ",
-  "en": ""
+  "en": "So that's why we're earning\nall we can at Ad Libitum."
  },
  {
   "id": "sq000_02_014.010",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "もらったルチルブライトは、\n売る事になるけど…。\nちゃんと、子ども達の為に使うから",
-  "en": ""
+  "en": "I'll be selling the Rutile Bright\nyou gave me... But I promise\nit'll go to the children."
  },
  {
   "id": "sq000_02_014.011",
   "speaker": "ルーティ",
   "box": "line",
   "jp": "ありがとう",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "sq000_02_014.012",
   "speaker": "スタン",
   "box": "line",
   "jp": "ありがとう、○○",
-  "en": ""
+  "en": "Thank you, ○○!"
  }
 ]

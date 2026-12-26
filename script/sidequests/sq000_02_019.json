@@ -3,75 +3,75 @@
   "id": "sq000_02_019.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_02_019.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_02_019.002",
   "speaker": "フィリア",
   "box": "line",
   "jp": "お帰りなさい、スタンさん。\nお仕事でしたか？",
-  "en": ""
+  "en": "Welcome back, Stahn.\nWere you out on a job?"
  },
  {
   "id": "sq000_02_019.003",
   "speaker": "スタン",
   "box": "line",
   "jp": "ああ、ちょうどよかった。\nはい、これ。\n約束してたから",
-  "en": ""
+  "en": "Oh, great timing! Here, this is\nfor you. I promised, after all."
  },
  {
   "id": "sq000_02_019.004",
   "speaker": "フィリア",
   "box": "line",
   "jp": "これは、ルチルクォーツ…",
-  "en": ""
+  "en": "This is rutile quartz..."
  },
  {
   "id": "sq000_02_019.005",
   "speaker": "スタン",
   "box": "line",
   "jp": "約束しただろ",
-  "en": ""
+  "en": "I promised, didn't I?"
  },
  {
   "id": "sq000_02_019.006",
   "speaker": "フィリア",
   "box": "line",
   "jp": "ありがとうございます。\n一生大事にします",
-  "en": ""
+  "en": "Thank you very much. I will\ntreasure it for the rest of my life."
  },
  {
   "id": "sq000_02_019.007",
   "speaker": "スタン",
   "box": "line",
   "jp": "えっ？\nやっぱ、標本が欠けるとそんなに\n困るものなのかな",
-  "en": ""
+  "en": "Huh? Wow, is it really that bad\nto have a gap in your specimens?"
  },
  {
   "id": "sq000_02_019.008",
   "speaker": "フィリア",
   "box": "line",
   "jp": "いえ、でも、これは…。\n私にとっては特別なものですから",
-  "en": ""
+  "en": "No, but this one is... It is\nsomething special to me."
  },
  {
   "id": "sq000_02_019.009",
   "speaker": "スタン",
   "box": "line",
   "jp": "…？？？\nそうか。\nまあ、でも喜んでくれてよかったよ",
-  "en": ""
+  "en": "...??? Oh, okay. Well,\nanyway, I'm glad you like it!"
  },
  {
   "id": "sq000_02_019.010",
   "speaker": "スタン",
   "box": "line",
   "jp": "○○。\n今日は、付き合ってくれてありがとう。\nフィリアとの約束が守れてよかったよ",
-  "en": ""
+  "en": "○○, thanks for coming\nwith me today! I'm glad I could\nkeep my promise to Philia."
  }
 ]

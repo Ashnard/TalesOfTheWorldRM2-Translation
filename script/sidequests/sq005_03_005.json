@@ -3,40 +3,40 @@
   "id": "sq005_03_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq005_03_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq005_03_005.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら、あらあらあら…。\nこれ、いただけるんですか？",
-  "en": ""
+  "en": "Oh! Oh my, oh my... Are\nthese really for me?"
  },
  {
   "id": "sq005_03_005.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "んま〜、助かります。\nさっそく温湿布にして\n腰に貼っておきます",
-  "en": ""
+  "en": "Oh my, what a help! I'll make\na hot compress of it right\naway and put it on my back."
  },
  {
   "id": "sq005_03_005.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "まだまだいっぱい働かなくっちゃ\nならないんですから！",
-  "en": ""
+  "en": "After all, I still have\never so much work to do!"
  },
  {
   "id": "sq005_03_005.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "それじゃ、お礼を差し上げます。\n今日は、どうもありがとうございました",
-  "en": ""
+  "en": "Now then, here's your thank-you.\nI'm so very grateful for today."
  }
 ]

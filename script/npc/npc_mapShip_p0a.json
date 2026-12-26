@@ -4,454 +4,454 @@
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえは自分が何者か、\nまだ思い出せないようだが。\nその目は変わっていないようだな…",
-  "en": ""
+  "en": "It appears you still do not\nremember what you are. But those\neyes of yours have not changed..."
  },
  {
   "id": "npc_mapShip_p0a.001",
   "speaker": "クラトス",
   "box": "line",
   "jp": "敵の魔法攻撃には、マジックガードが有効だ。\n全てを防ぐ事は出来ないが、大幅にダメージを\n軽減する事が出来る",
-  "en": ""
+  "en": "Magic Guard is effective against enemy\nspells. It cannot block everything, but it\nwill greatly reduce the damage."
  },
  {
   "id": "npc_mapShip_p0a.002",
   "speaker": "クラトス",
   "box": "line",
   "jp": "戦い方はいずれ思い出す。\nおまえは、いずれ様々な姿を\n持つようになるだろう",
-  "en": ""
+  "en": "You will remember how to\nfight in time. One day, you will\ncome to take on many forms."
  },
  {
   "id": "npc_mapShip_p0a.003",
   "speaker": "クラトス",
   "box": "line",
   "jp": "私はただの傭兵だ。\nおまえは何も私について知らずともいい。\nただ、戦いの勘を思い出せ",
-  "en": ""
+  "en": "I am merely a mercenary. You\nneed not know anything about me.\nJust recall your instinct for battle."
  },
  {
   "id": "npc_mapShip_p0a.004",
   "speaker": "クラトス",
   "box": "line",
   "jp": "徐々に勘を取り戻しているな。\nだが、まだおまえが知らなければ\nならない事は山のようにある",
-  "en": ""
+  "en": "Little by little, your instincts are\nreturning. But there is still a\nmountain of things you must learn."
  },
  {
   "id": "npc_mapShip_p0a.005",
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえは自分自身になりさえすればいい。\n変化に抵抗するな。\nさあ、行くがいい…",
-  "en": ""
+  "en": "You need only become yourself.\nDo not resist change. Now, go..."
  },
  {
   "id": "npc_mapShip_p0a.006",
   "speaker": "クラトス",
   "box": "line",
   "jp": "後悔をするな。\n過去はもう過ぎ、死んだものだ。\n成すべき事だけを考えろ",
-  "en": ""
+  "en": "Have no regrets. The past is gone, and\ndead. Think only of what must be done."
  },
  {
   "id": "npc_mapShip_p0a.007",
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえは自由だ。\n全ての可能性を探求しろ。\nおまえにはその自由が与えられている",
-  "en": ""
+  "en": "You are free. Explore every possibility.\nThat freedom has been granted to you."
  },
  {
   "id": "npc_mapShip_p0a.008",
   "speaker": "クラトス",
   "box": "line",
   "jp": "ディセンダーだという自覚が\n必要なのではない。\nおまえは自由だという事を忘れるな…",
-  "en": ""
+  "en": "You do not need to be conscious\nof being the Descender. Only, do\nnot forget that you are free..."
  },
  {
   "id": "npc_mapShip_p0a.009",
   "speaker": "クラトス",
   "box": "line",
   "jp": "人々の心の束縛を打ち破る光、\n「自由の灯火」",
-  "en": ""
+  "en": "The light that breaks the\nbonds on people's hearts.\nThe \"Lantern of Freedom\"..."
  },
  {
   "id": "npc_mapShip_p0a.010",
   "speaker": "クラトス",
   "box": "line",
   "jp": "それこそがディセンダーの持つ力。\n自由というものを気付かせる",
-  "en": ""
+  "en": "That is the power the Descender\nholds. It awakens people to freedom."
  },
  {
   "id": "npc_mapShip_p0a.011",
   "speaker": "クラトス",
   "box": "line",
   "jp": "人は、自分が見たい様に世界を見る。\nそれが弱さにも強さにもなる事がある。\n中立的に世界を見ろ、それが強くなる道だ",
-  "en": ""
+  "en": "People see the world as they wish to.\nThat can be weakness or strength. See it\nimpartially. That is the path to strength."
  },
  {
   "id": "npc_mapShip_p0a.012",
   "speaker": "クラトス",
   "box": "line",
   "jp": "準備をしろ…。\nリフィルの言う、「街」へ\n行きたいのだろう？",
-  "en": ""
+  "en": "Make ready... You wish to go to the\n\"city\" Raine speaks of, do you not?"
  },
  {
   "id": "npc_mapShip_p0a.013",
   "speaker": "クラトス",
   "box": "line",
   "jp": "レディアントには、かつてのおまえの強さが\n記憶されている。\nおまえは、過去の自分を超えなければならない",
-  "en": ""
+  "en": "The Radiant arms hold the memory\nof the strength you once had. You\nmust surpass your past self."
  },
  {
   "id": "npc_mapShip_p0a.014",
   "speaker": "クラトス",
   "box": "line",
   "jp": "パニールの先祖のナツナッツ族は、\nマンダージの民と共に異世界より訪れ、\nグラニデへ定住した種族だ",
-  "en": ""
+  "en": "Panille's ancestors, the Natsunuts, came\nfrom another world with the people of\nMaandazi and settled in Granide."
  },
  {
   "id": "npc_mapShip_p0a.015",
   "speaker": "クラトス",
   "box": "line",
   "jp": "恐らく、カノンノの剣もレディアントと並ぶ\n技術で作られているはずだ",
-  "en": ""
+  "en": "Kanonno's sword was most\nlikely made with a craft equal\nto that of the Radiant arms."
  },
  {
   "id": "npc_mapShip_p0a.016",
   "speaker": "クラトス",
   "box": "line",
   "jp": "負が姿を持つ…、か。\n「あの男」が現れるかもしれんな",
-  "en": ""
+  "en": "Negativity takes form...\nThen \"that man\" may appear."
  },
  {
   "id": "npc_mapShip_p0a.017",
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえがメスカル山脈へ行く間、\n私も情報を集めるとしよう",
-  "en": ""
+  "en": "While you are in the Mezcal Mountains,\nI shall gather information as well."
  },
  {
   "id": "npc_mapShip_p0a.018",
   "speaker": "クラトス",
   "box": "line",
   "jp": "おまえが世界を忘れようとも、\n世界はおまえを覚えている。\n安心して「今」を見て変わり続ければいい",
-  "en": ""
+  "en": "Even if you forget the world, the world\nremembers you. Be at ease. Look to\nthe present, and keep changing."
  },
  {
   "id": "npc_mapShip_p0a.019",
   "speaker": "クラトス",
   "box": "line",
   "jp": "バルバトスか。\n世界中の多くの武人がヤツに遭遇すれば、\n生きては帰れまい…",
-  "en": ""
+  "en": "Barbatos... Most of the world's\nwarriors would not return alive\nif they encountered him..."
  },
  {
   "id": "npc_mapShip_p0a.020",
   "speaker": "クラトス",
   "box": "line",
   "jp": "強いのは、破壊力を備えた者ではない。\n柔軟な者こそが強者だ。\n好機をどれだけ見出せるかが本物の強さだ",
-  "en": ""
+  "en": "Strength is not destructive power. The\nflexible are the strong. True strength\nlies in how many openings you can find."
  },
  {
   "id": "npc_mapShip_p0a.021",
   "speaker": "クラトス",
   "box": "line",
   "jp": "腕試しはすすんでやれ。\nメンバーにとってもいい訓練になる",
-  "en": ""
+  "en": "Test your skills whenever you\ncan. It will be good training\nfor the other members as well."
  },
  {
   "id": "npc_mapShip_p0a.022",
   "speaker": "クラトス",
   "box": "line",
   "jp": "いなくなった者達を連れ戻すのは、\nおまえの仕事だ。\nおまえには「自由の灯火」という力がある",
-  "en": ""
+  "en": "Bringing back those who left is\nyour task. You have a power\ncalled the flame of freedom."
  },
  {
   "id": "npc_mapShip_p0a.023",
   "speaker": "クラトス",
   "box": "line",
   "jp": "救いを求めるのは、人ばかりではない。\nだが、おまえはその全てに応えなければならん。\nそして、それは不可能ではない…",
-  "en": ""
+  "en": "It is not only people who seek\nsalvation. Yet you must answer them\nall. And that is not impossible..."
  },
  {
   "id": "npc_mapShip_p0a.024",
   "speaker": "クラトス",
   "box": "line",
   "jp": "変わる事を示せ。\nおまえが変化そのものとなってな…",
-  "en": ""
+  "en": "Show them what it is to\nchange. Become change itself..."
  },
  {
   "id": "npc_mapShip_p0a.025",
   "speaker": "クラトス",
   "box": "line",
   "jp": "昔は、精霊と人は世界を同じくしていた。\nそれが自然なあり方だったのだ。\n今この時に、再び二つの世界が一つになれば…",
-  "en": ""
+  "en": "Spirits and people once shared one\nworld. That was the natural way. If, here\nand now, the two could be one again..."
  },
  {
   "id": "npc_mapShip_p0a.026",
   "speaker": "クラトス",
   "box": "line",
   "jp": "カノンノは、「今」を生きている。\n彼女は最もディセンダーに近くあり、\n光を分け与えるものになるだろう",
-  "en": ""
+  "en": "Kanonno lives in the present. She is\nthe closest of all to a Descender, and\nwill become one who shares the light."
  },
  {
   "id": "npc_mapShip_p0a.027",
   "speaker": "クラトス",
   "box": "line",
   "jp": "以前よりも強くなったな…。\nおまえも人々も私も。\n負によって、多くの事に気付けたのだからな",
-  "en": ""
+  "en": "You are stronger than before... As\nare the people, and I. Negativity has\nopened our eyes to many things."
  },
  {
   "id": "npc_mapShip_p0a.028",
   "speaker": "クラトス",
   "box": "line",
   "jp": "これからどうすればいいか、\nもう答えはお前の中にあるはずだ…",
-  "en": ""
+  "en": "What you must do from here on... The\nanswer should already be within you."
  },
  {
   "id": "npc_mapShip_p0a.029",
   "speaker": "クラトス",
   "box": "line",
   "jp": "好きなように振舞うといい。\nおまえを通して、\n全てのものが自分の輝きに気づくのだ",
-  "en": ""
+  "en": "Act as you please. Through\nyou, all things will come to\nnotice their own radiance."
  },
  {
   "id": "npc_mapShip_p0a.030",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "おまえ、変な光を持ってるな。\n神子とは違うようだけど。\nま、おまえも何か背負ってるモンがあるんだな",
-  "en": ""
+  "en": "Funny light you've got there. Not like\na Chosen's, though. Guess you've got\nyour own burden to carry, huh?"
  },
  {
   "id": "npc_mapShip_p0a.031",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "なーんか、ここは健全な環境で\n俺さまちょっと退屈よ…",
-  "en": ""
+  "en": "Maaan, it's so wholesome around here,\nthe great Zelos is getting kinda bored..."
  },
  {
   "id": "npc_mapShip_p0a.032",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "「ジャニス」っていうから、\nどんなカワイコちゃんかと思ったのに、\nクラトスの話じゃ男だってよ、つまんねっ！",
-  "en": ""
+  "en": "With a name like \"Janis\", I was\npicturing a real cutie, but Kratos\nsays it's a guy! What a letdown!"
  },
  {
   "id": "npc_mapShip_p0a.033",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "俺さま、ちょっとおまえに興味があるんだよね〜。\nひょっとして同類か、近い存在かもしれないしな",
-  "en": ""
+  "en": "The great Zelos is a little curious about\nyou, y'know. We might just be the same\nkind, or something close to it."
  },
  {
   "id": "npc_mapShip_p0a.034",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "は〜、ロイド君もリフィル先生も留守かぁ…。\nからかう相手がいないから、俺さま\n○○をいじっちゃおうかな！",
-  "en": ""
+  "en": "Haaah, Lloyd AND Professor Raine are\nout... With nobody to tease, maybe\nthe great Zelos will pick on ○○!"
  },
  {
   "id": "npc_mapShip_p0a.035",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ムフ、リフィル先生がお疲れみたいだから、\nマッサージでもサービスしちゃおうかな〜",
-  "en": ""
+  "en": "Mm-hmm, Professor Raine's looking tired.\nMaybe I'll treat her to a nice massage!"
  },
  {
   "id": "npc_mapShip_p0a.036",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "そんじゃ、まー、ちゃちゃっと\n用事を済ませに行こうぜぇ。\nプレセアちゃんともお話したいし〜",
-  "en": ""
+  "en": "All righty, let's go and get this\nlittle errand over with. I wanna\nchat with my darling Presea, too!"
  },
  {
   "id": "npc_mapShip_p0a.037",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "リフィル様に報告？\nまあ、確認が済むまでいいんじゃねぇの？\nまー、まだ黙ってた方が吉とみた",
-  "en": ""
+  "en": "Report it to the lovely Raine? Eh, can't\nit wait till we've made sure? I say our\nluck's better if we keep mum for now."
  },
  {
   "id": "npc_mapShip_p0a.038",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "事情聴取かぁ。\nどうせならリフィル先生と１対１ならな〜。\nま、とっとと科学部屋に行くか…",
-  "en": ""
+  "en": "Questioning, huh? If only it were\none-on-one with Professor Raine! Oh\nwell, let's get to the Science Lab..."
  },
  {
   "id": "npc_mapShip_p0a.039",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ま、でも、世界樹は守れなかったけど\n必死で○○を守ってたんだぜぇ〜。\nその俺さまの大活躍は、認めてくれるよな？",
-  "en": ""
+  "en": "We couldn't protect the World Tree, but\nI sure fought like mad for ○○! You'll\ngive the great Zelos that much, right?"
  },
  {
   "id": "npc_mapShip_p0a.040",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "まあ、なるようになるんじゃねーの？\nここはハロルドちゃんを信頼して、\nどーんと任せておこうじゃないの",
-  "en": ""
+  "en": "Eh, things'll work out however they work\nout, won't they? Let's put our faith in\nmy sweet Harold and leave it all to her!"
  },
  {
   "id": "npc_mapShip_p0a.041",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "おお、どんどんカワイコちゃんが\n増えてくるじゃないの〜、こりゃ大変だ。\nそれぞれ分刻みで相手して、大忙しだな",
-  "en": ""
+  "en": "Ooh, more and more cuties keep turning\nup! This is serious. I'll have to schedule\nthem all by the minute. So busy!"
  },
  {
   "id": "npc_mapShip_p0a.042",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "なーんか、クラトスってば、気付いたら\nおまえを見てるよな〜。\n狙われてるんじゃねぇ？",
-  "en": ""
+  "en": "Y'know, whenever I look at\nKratos, he's got his eyes on\nyou. Sure he's not after you?"
  },
  {
   "id": "npc_mapShip_p0a.043",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ふーん、おまえの光はディセンダーのモノ\nだったってワケか。\nこりゃ、珍しいものが見れたな",
-  "en": ""
+  "en": "Huh, so that light of yours was\nthe Descender's. Well, there's a\nsight you don't see every day."
  },
  {
   "id": "npc_mapShip_p0a.044",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "民間人を救出、ねぇ。\nそれって、男だろ？\nあんま、興味ねぇなぁ…",
-  "en": ""
+  "en": "Rescuing a civilian, huh?\nThat'd be a guy, right? Can't\nsay I'm all that interested..."
  },
  {
   "id": "npc_mapShip_p0a.045",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "おまえ、ここじゃなく外の世界だったら\nきっと大変な目にあってたな",
-  "en": ""
+  "en": "If you'd ended up somewhere out\nin the world instead of here, I bet\nyou'd have had a rough time of it."
  },
  {
   "id": "npc_mapShip_p0a.046",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ディセンダーとして祭り上げられて、\n身動きも出来なかったろうよ。\nここに落ちたのも世界樹の思し召しかもな",
-  "en": ""
+  "en": "They'd have put you on a pedestal as\nthe Descender. Maybe the World Tree\ndropped you here to spare you that."
  },
  {
   "id": "npc_mapShip_p0a.047",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ヒマだなー。\n闘技場で一発勝って、\n黄色い声援を浴びてくっかな〜",
-  "en": ""
+  "en": "I'm so bored. Maybe I'll go win a\nmatch at the Arena and bask in\nthe squeals of my adoring fans..."
  },
  {
   "id": "npc_mapShip_p0a.048",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "カノンノちゃん？\n憧れてたディセンダーも、いざ自分がそう\nだったらって、怖かったんだろ",
-  "en": ""
+  "en": "Little Kanonno? She always looked up to\nthe Descender, but when it seemed she\nmight be one herself, I bet it scared her."
  },
  {
   "id": "npc_mapShip_p0a.049",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "彼女は悪くない、子どもだっただけさ。\n俺さまも、自分が神子と知った時は\nそうだったからな〜、なんてな",
-  "en": ""
+  "en": "It's not her fault. She was just a kid. The\ngreat Zelos was the same when he found\nout he was the Chosen. ...Or so they say."
  },
  {
   "id": "npc_mapShip_p0a.050",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ヒマだなー。\n闘技場で一発勝って、\n黄色い声援を浴びてくっかな〜",
-  "en": ""
+  "en": "I'm so bored. Maybe I'll go win a\nmatch at the Arena and bask in\nthe squeals of my adoring fans..."
  },
  {
   "id": "npc_mapShip_p0a.051",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "俺さまはロイド君と違って、リフィル先生に\n勉強強いられてなんかねーの。\n俺さま、学問所を首席で卒業してるしよ",
-  "en": ""
+  "en": "Unlike Lloyd, the great Zelos isn't\nforced to study by Professor Raine.\nI graduated top of my class, y'know."
  },
  {
   "id": "npc_mapShip_p0a.052",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "しっかし、ここで見られる恋模様は\n観察していて飽きないねぇ。\nひゃひゃひゃ！",
-  "en": ""
+  "en": "Man, I never get tired of watching all the\nlittle romances around here. Hyahyahya!"
  },
  {
   "id": "npc_mapShip_p0a.053",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "あ〜ぁ、こう、もっと\n俺さまにデートの依頼とか\n来ないもんかねぇ…",
-  "en": ""
+  "en": "Aww, man... Why can't I get\nmore requests like, say, taking\nthe great Zelos out on a date...?"
  },
  {
   "id": "npc_mapShip_p0a.054",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "負が世界を滅ぼすなら、逆もあるでしょーよ？\n俺さまが世界中の女の子に愛を注げば、\n世界はバラ色に変わって万事解決かもよ",
-  "en": ""
+  "en": "If negativity can destroy the world, why\nnot the reverse? If I shower all its girls\nwith love, it'll turn rosy. Problem solved!"
  },
  {
   "id": "npc_mapShip_p0a.055",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "クロエちゃんとアニスちゃんと\nファラちゃんがかぁ…。\n俺さま、均等に愛情を注いでたつもりだけどなー",
-  "en": ""
+  "en": "Chloe, Anise, AND Farah, huh...\nAnd here I thought the great Zelos\nwas sharing his love out equally."
  },
  {
   "id": "npc_mapShip_p0a.056",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ま、いなくなった彼女達は、出て行く理由が\nあって、戻るにもそいつを解決しないと\nまた繰り返し出て行っちまうと思うぜ",
-  "en": ""
+  "en": "Those girls had their reasons for\nleaving. If they don't work those\nout, they'll just up and leave again."
  },
  {
   "id": "npc_mapShip_p0a.057",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "俺さま、超楽しみ〜！！\n精霊界には、セルシウスさまみたいな精霊が\nたくさんいるかもしれないぜ〜",
-  "en": ""
+  "en": "The great Zelos can't WAIT! There\nmight be loads of spirits like the\nlovely Celsius in the spirit world!"
  },
  {
   "id": "npc_mapShip_p0a.058",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "世界を救うのに必要なのは、愛だと思うわけよ。\n俺さまが、世界の全ての女性に愛を振りまいて\nいれば、負なんて去っていくかもよ〜",
-  "en": ""
+  "en": "What saves the world is love, I say. If\nthe great Zelos spreads his to every\nwoman, negativity might just go away!"
  },
  {
   "id": "npc_mapShip_p0a.059",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "うひょ〜、精霊界でも俺さま\nモテモテだったらどうしよう。\nはやく、穢れ流しを始めようぜ〜",
-  "en": ""
+  "en": "Woohoo! What if the great Zelos is\na hit in the spirit world, too? C'mon,\nlet's get that Cleansing started!"
  },
  {
   "id": "npc_mapShip_p0a.060",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "おまえって、ゲーデのガキンチョの駄々に\nつき合わされちゃってるわけね。\nこうなりゃおまえのラブで包んでやるしかねーな",
-  "en": ""
+  "en": "So you're stuck putting up with that brat\nGede's tantrum, huh? Then there's only\none thing for it: wrap him up in your love!"
  },
  {
   "id": "npc_mapShip_p0a.061",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ま、今後の主役は俺さまと言うことで！",
-  "en": ""
+  "en": "Well, from here on out, the great\nZelos is the star of the show!"
  },
  {
   "id": "npc_mapShip_p0a.062",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "ホラ来た！\n時代はもう俺さまよ〜。\n今後の活躍とくとごろうじろ、だぜぇ〜！",
-  "en": ""
+  "en": "See? Here it comes! The age of the\ngreat Zelos is upon us! Feast your\neyes on my exploits to come, baby!"
  },
  {
   "id": "npc_mapShip_p0a.063",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "まー、しっかし、無垢な顔しちゃって。\nこれから運命のドンデン返しが\n始まるってのによぉ",
-  "en": ""
+  "en": "Man, just look at that innocent\nface. And here you've got a huge\ntwist of fate about to hit you..."
  },
  {
   "id": "npc_mapShip_p0a.064",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "どーよ、ＧＶは。\nまた機会があったらやろうぜぇ",
-  "en": ""
+  "en": "So, how'd you like GV? Let's do\nit again if we get the chance!"
  }
 ]

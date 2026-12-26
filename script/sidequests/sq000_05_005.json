@@ -3,68 +3,68 @@
   "id": "sq000_05_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_05_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_05_005.002",
   "speaker": "カイル",
   "box": "line",
   "jp": "今日は、ありがとうございました",
-  "en": ""
+  "en": "Thank you for today!"
  },
  {
   "id": "sq000_05_005.003",
   "speaker": "リアラ",
   "box": "line",
   "jp": "ありがとうございます",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "sq000_05_005.004",
   "speaker": "リアラ",
   "box": "line",
   "jp": "でも…。\nまた失敗するかもしれないわね",
-  "en": ""
+  "en": "But... it might just fail again."
  },
  {
   "id": "sq000_05_005.005",
   "speaker": "カイル",
   "box": "line",
   "jp": "また、挑戦すればいいよ。\n必要なものだって、\n何度でも採りに行くさ",
-  "en": ""
+  "en": "Then we'll just try again! I'll\ngo and get whatever we need,\nas many times as it takes!"
  },
  {
   "id": "sq000_05_005.006",
   "speaker": "リアラ",
   "box": "line",
   "jp": "ふふ。\nカイルといると、\n絶望とは縁がなくなるわね",
-  "en": ""
+  "en": "Heehee. When I'm with you, Kyle,\ndespair doesn't stand a chance."
  },
  {
   "id": "sq000_05_005.007",
   "speaker": "カイル",
   "box": "line",
   "jp": "え？",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "sq000_05_005.008",
   "speaker": "リアラ",
   "box": "line",
   "jp": "いいのよ。\nそれより、ハロルドさんに\n届けに行きましょう",
-  "en": ""
+  "en": "Never mind. Come on,\nlet's take this to Harold."
  },
  {
   "id": "sq000_05_005.009",
   "speaker": "カイル",
   "box": "line",
   "jp": "うん",
-  "en": ""
+  "en": "Yeah!"
  }
 ]

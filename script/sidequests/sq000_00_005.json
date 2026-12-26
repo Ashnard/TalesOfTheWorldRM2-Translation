@@ -3,40 +3,40 @@
   "id": "sq000_00_005.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_00_005.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_00_005.002",
   "speaker": "ミント",
   "box": "line",
   "jp": "今日は、\n本当にありがとうございました",
-  "en": ""
+  "en": "Thank you so much for today."
  },
  {
   "id": "sq000_00_005.003",
   "speaker": "クレス",
   "box": "line",
   "jp": "うん、おかげで早く済んだよ",
-  "en": ""
+  "en": "Yeah. Thanks to you,\nwe finished in no time."
  },
  {
   "id": "sq000_00_005.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "それじゃあ、さっそくフィリアさんに渡して\n薬に生成してもらいましょう",
-  "en": ""
+  "en": "Let's give these to\nPhilia right away so she\ncan make the medicine."
  },
  {
   "id": "sq000_00_005.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "じゃあ、○○。\nありがとう",
-  "en": ""
+  "en": "Well, ○○, thanks again."
  }
 ]

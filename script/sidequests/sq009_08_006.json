@@ -4,19 +4,19 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "どうしたの？\n「銅の草刈鎌」が、\n無くなっちゃったの？",
-  "en": ""
+  "en": "What's wrong? Are you all\nout of \"Copper Sickles\"?"
  },
  {
   "id": "sq009_08_006.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "じゃあ、私のを使って。\nハイ、どうぞ",
-  "en": ""
+  "en": "Then use mine. Here you go!"
  },
  {
   "id": "sq009_08_006.002",
   "box": "notice",
   "jp": "銅の草刈鎌を３個手に入れた。",
-  "en": ""
+  "en": "You got 3 Copper Sickles."
  }
 ]

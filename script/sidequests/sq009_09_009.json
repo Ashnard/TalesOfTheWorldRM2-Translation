@@ -4,41 +4,41 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「武器・防具屋」に欲しい装備品はあった？",
-  "en": ""
+  "en": "Did the \"Weapon and Armor Shop\"\nhave any equipment you wanted?"
  },
  {
   "id": "sq009_09_009.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "武器や防具、アクセサリーといった装備品は、\nメニューの「装備」で、ちゃんと装備しないと\n持ってるだけじゃダメなの",
-  "en": ""
+  "en": "Weapons, armor and accessories do\nnothing if you just carry them. Equip\nthem under \"Equipment\" in the menu."
  },
  {
   "id": "sq009_09_009.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "△ボタンでメニューを開いて\n「装備」を選んで…",
-  "en": ""
+  "en": "Press the Triangle button to open\nthe menu, choose \"Equipment\"..."
  },
  {
   "id": "sq009_09_009.003",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "左のリストが、現在の装備状況。\n右は、装備変更可能な装備品のリスト",
-  "en": ""
+  "en": "The list on the left is what you're\nwearing now. On the right is the\nequipment you can change to."
  },
  {
   "id": "sq009_09_009.004",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "左のリストから装備を変えたい部位を選んで\n○ボタンを押すと、右のリストに移るから\n今度はそこから、どの装備にするか選んでね",
-  "en": ""
+  "en": "On the left, choose the part to\nchange and press Circle. Then\nchoose the new gear on the right."
  },
  {
   "id": "sq009_09_009.005",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "右のリストで○ボタンを押したら、\n装備変更完了！\nどう？　簡単でしょ？",
-  "en": ""
+  "en": "Press the Circle button on the\nright-hand list, and you're all\nchanged! See? Simple, isn't it?"
  }
 ]

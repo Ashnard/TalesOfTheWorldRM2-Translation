@@ -4,48 +4,48 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ここが、未知のマターらしき\nものがあった場所よ",
-  "en": ""
+  "en": "This is where I saw what looked\nlike an unknown material."
  },
  {
   "id": "sq001_00_008.001",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "何かコロコロ落ちてるじゃない。\nふーん、確かにグラニデでは見ない\nマターだわ",
-  "en": ""
+  "en": "Look at those bits lying\naround! Hmm. You certainly\ndon't see this stuff in Granide."
  },
  {
   "id": "sq001_00_008.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "何か、使えそうなものはあるかしら",
-  "en": ""
+  "en": "Do you see anything we\nmight be able to use?"
  },
  {
   "id": "sq001_00_008.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そうね、これとか",
-  "en": ""
+  "en": "Let's see... How about this?"
  },
  {
   "id": "sq001_00_008.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "電荷密度波なんかを含めて、\n解読したのに書かれていた物質と\n色々と性質が近いわね",
-  "en": ""
+  "en": "The charge density wave and\nseveral other properties match\nthe substance in the inscription."
  },
  {
   "id": "sq001_00_008.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "試してみる価値はありそうだわ",
-  "en": ""
+  "en": "It looks well worth a try."
  },
  {
   "id": "sq001_00_008.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "んじゃ、\nとりあえずは目的は達成ね。\nこれを持って帰りましょう",
-  "en": ""
+  "en": "Then we've found what we\ncame for. Let's take this back."
  }
 ]

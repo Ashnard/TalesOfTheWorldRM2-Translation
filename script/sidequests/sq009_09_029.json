@@ -4,60 +4,60 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "「パーティ編成」については、\nもうご存知かと思いますので、\n「評価」について、説明しておきましょう",
-  "en": ""
+  "en": "I expect you already know\nabout \"Party Setup\", so let\nme explain about \"Standing\"."
  },
  {
   "id": "sq009_09_029.001",
   "box": "choice",
   "jp": "説明をお願い",
-  "en": ""
+  "en": "Yes, please"
  },
  {
   "id": "sq009_09_029.002",
   "box": "choice",
   "jp": "説明はいい",
-  "en": ""
+  "en": "No, I'm fine"
  },
  {
   "id": "sq009_09_029.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "「評価」は、ギルドの面子が\nあなた対して持っているポイントです",
-  "en": ""
+  "en": "Your \"Standing\" is the\npoints that each member of\nthe guild holds toward you."
  },
  {
   "id": "sq009_09_029.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "ボクを含めて、このギルドの構成員は\n皆、あなたに対して良かれ悪かれ\n何かしらの「評価」を持っています",
-  "en": ""
+  "en": "Every member of this guild, myself\nincluded, has some \"Standing\" for\nyou, be it good or bad."
  },
  {
   "id": "sq009_09_029.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "この「評価」状況を知りたい時には、\nボクに話し掛けて、\n「評価を確認する」を選んで下さい",
-  "en": ""
+  "en": "If you want to know your\ncurrent \"Standing\", talk to me\nand choose \"Check Standing\"."
  },
  {
   "id": "sq009_09_029.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "「評価」が高いと、相談事を持ちかけられ\n新たなクエストが発生するかもしれません",
-  "en": ""
+  "en": "If your \"Standing\" is high, people\nmay come to you for advice,\nwhich may lead to new quests."
  },
  {
   "id": "sq009_09_029.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "「評価」を上げたいキャラと一緒にクエストを\nこなすのが「評価」を上げる近道でしょう。\n皆さんと分け隔てなく接すれば大丈夫ですよ",
-  "en": ""
+  "en": "To raise \"Standing\" with someone,\ntake them on quests. Just treat\neveryone equally, and you'll be fine."
  },
  {
   "id": "sq009_09_029.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "周りからの「評価」が気になったら\nボクに言って下さい。\n船長たるもの、全てを知って当然ですから",
-  "en": ""
+  "en": "If you're curious about your\n\"Standing\", just ask me. A captain\nknows everything, naturally."
  }
 ]

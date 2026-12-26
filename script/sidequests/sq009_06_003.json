@@ -4,13 +4,13 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "ねえ、見て。\n＜モンスター名＞だよ",
-  "en": ""
+  "en": "Say, look over there.\nIt's a <Monster Name>."
  },
  {
   "id": "sq009_06_003.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "あのオタオタと接触すると、戦闘になるの。\n準備はいい？",
-  "en": ""
+  "en": "If you touch that Otaota, a\nbattle will start. Are you ready?"
  }
 ]

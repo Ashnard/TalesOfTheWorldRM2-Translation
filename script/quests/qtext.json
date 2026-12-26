@@ -2631,1002 +2631,1002 @@
   "id": "qtext.06419",
   "box": "qtext",
   "jp": "う…、参りました。\n私の力なんて、まだまだですね。\nそれじゃ、お相手ありがとうございました",
-  "en": ""
+  "en": "Oof... I yield. I've got a long way\nto go. Thank you for the match."
  },
  {
   "id": "qtext.06472",
   "box": "qtext",
   "jp": "ハハ、さすがはディセンダー。\n淀みなく突っ込んでくる。\n戦っていて、気持ちいい$pでは、先に戻るとしよう。\nいい手合いだったぞ！",
-  "en": ""
+  "en": "Ha! That's the Descender for you.\nYou never hesitate to charge.\nWhat a pleasure to fight you!$pI'll go on ahead. Well fought!"
  },
  {
   "id": "qtext.064ee",
   "box": "qtext",
   "jp": "ちょっと、ちょっと、少しは俺さまに\n花を持たせようとか思わないワケ〜？\nつまんね、帰るわ",
-  "en": ""
+  "en": "Hey, hey! Ever think of letting\na guy have his moment?\nYou're no fun. I'm going home."
  },
  {
   "id": "qtext.06545",
   "box": "qtext",
   "jp": "負けてしまいました…。\n力だけではあなたに勝てませんね。\nでは、私は先に帰ります",
-  "en": ""
+  "en": "I lost... Strength alone won't win\nagainst you. I'll head back now."
  },
  {
   "id": "qtext.06594",
   "box": "qtext",
   "jp": "すごいねぇ、やっぱり勝てないもん。\nまた今度、力比べしよっ。\nじゃあ、先に戻るね！",
-  "en": ""
+  "en": "Wow! I still can't beat you. Let's try\nagain sometime! See you back on board!"
  },
  {
   "id": "qtext.065e5",
   "box": "qtext",
   "jp": "さすがだ、ディセンダー。\nおまえの力はまぶしい。\nでは、私は先に戻っている",
-  "en": ""
+  "en": "Well fought, Descender. Your\nstrength is dazzling. I'll go on ahead."
  },
  {
   "id": "qtext.0662e",
   "box": "qtext",
   "jp": "己の力を思い出したか…？\nだが、まだこんなものではなかった。\nおまえはもっと強くなる$p…では、私は先に戻っている",
-  "en": ""
+  "en": "Do you remember your strength now?\nYou were stronger still.\nYou will be again.$p...I'll go on ahead."
  },
  {
   "id": "qtext.0669d",
   "box": "qtext",
   "jp": "あーぁ、ザマねぇなぁ。\nまあ、結果はしょうがないな。\nんじゃ、俺は先に戻ってるよ",
-  "en": ""
+  "en": "Aw, that was pathetic. Well, what's\ndone is done. I'll head back first."
  },
  {
   "id": "qtext.066ec",
   "box": "qtext",
   "jp": "手加減は要らないっていったけどさ、\nちょっとやりすぎじゃない…。\n僕、もう帰るよ…",
-  "en": ""
+  "en": "I know I said don't go easy\non me, but wasn't that a\nlittle much? I'm going home..."
  },
  {
   "id": "qtext.0673d",
   "box": "qtext",
   "jp": "ふう、あなたに勝つつもりはないけど、\nこれで少しでも自分を磨けたらいいわ。\nそれじゃ、私は戻るわね",
-  "en": ""
+  "en": "Whew. I didn't expect to beat\nyou. I just hope I learned\nsomething. I'll head back now."
  },
  {
   "id": "qtext.0679e",
   "box": "qtext",
   "jp": "ハァ…、ハァ…、さすがだな。\nこっちは息をつくひまさえなかったよ。\nじゃあ、また今度勝負しようぜ",
-  "en": ""
+  "en": "Hah... hah... You're good. I didn't\neven get a second to breathe!\nLet's do this again sometime."
  },
  {
   "id": "qtext.067fd",
   "box": "qtext",
   "jp": "勝つのはいいけど手加減してよっ!\nあーぁ、服が汚れちゃった。\n先に帰るわ",
-  "en": ""
+  "en": "Fine, you win, but take it easy! Ugh,\nmy clothes are filthy. I'm going back."
  },
  {
   "id": "qtext.06843",
   "box": "qtext",
   "jp": "へっ、今度もおまえの勝ちか。\nいいさ、次にやりあうまでに\n鍛える楽しみが増えたぜ$pさて、戻って筋トレをするか。\nじゃあな",
-  "en": ""
+  "en": "Heh, you win again. Good!\nMore reason to train for our rematch.$pTime to get back and pump some iron.\nSee ya!"
  },
  {
   "id": "qtext.068b9",
   "box": "qtext",
   "jp": "俺の負けだ。\nまったく、いいところを突くよな。\nじゃあ、先に帰ってるぜ",
-  "en": ""
+  "en": "I lose. You really know where to\nhit a guy. I'll see you back there."
  },
  {
   "id": "qtext.068fe",
   "box": "qtext",
   "jp": "お手合わせ、ありがとうございました。\nそれでは、先に戻っています",
-  "en": ""
+  "en": "Thank you for the match.\nI'll head back ahead of you."
  },
  {
   "id": "qtext.0693e",
   "box": "qtext",
   "jp": "ふう、強いねぇ。\nでも、いい訓練になったよ。\nありがとう$pそれじゃあ、私は戻るから。\n$Hも早く帰ってきてね！",
-  "en": ""
+  "en": "Whew, you're strong.\nThat was great practice. Thanks!$pI'm heading back. Don't be long, $H!"
  },
  {
   "id": "qtext.069a8",
   "box": "qtext",
   "jp": "本気で来てくれなければ、困りますよ。\nそれでは、依頼を果たすとはいえません。\nでは、やり直しとしましょうか",
-  "en": ""
+  "en": "I asked for your best. I can\nhardly call the job done if you\nhold back. Shall we try again?"
  },
  {
   "id": "qtext.06a11",
   "box": "qtext",
   "jp": "こういう形だと緊張するか？\nいいよ、もっとリラックスして。\nさあ、始めよう",
-  "en": ""
+  "en": "Does a formal match make you nervous?\nTake it easy. Ready? Let's begin."
  },
  {
   "id": "qtext.06a5a",
   "box": "qtext",
   "jp": "次はがっかりさせるなよ…。\nさあ、来い！",
-  "en": ""
+  "en": "Don't disappoint me again... Come on!"
  },
  {
   "id": "qtext.06a82",
   "box": "qtext",
   "jp": "多分さー、次も私が\n勝っちゃうと思うんだよね。\nそれじゃ、行くよ！",
-  "en": ""
+  "en": "I've got a feeling I'm gonna\nwin again. Here goes!"
  },
  {
   "id": "qtext.06ac3",
   "box": "qtext",
   "jp": "大丈夫か？\nまあ、これは腕試しみたいなものだから。\nそれじゃ、行かせてもらう！",
-  "en": ""
+  "en": "You all right? This is just a test\nof skill, after all. Here I come!"
  },
  {
   "id": "qtext.06b10",
   "box": "qtext",
   "jp": "再戦するには、問題ないようね。\n始めましょう…",
-  "en": ""
+  "en": "You seem fit for a rematch. Let's begin..."
  },
  {
   "id": "qtext.06b3e",
   "box": "qtext",
   "jp": "油断するなんて、結構オッチョコチョイな\nところもあるんですね。\n今度は、慎重に行きましょう",
-  "en": ""
+  "en": "Let your guard down? I didn't\nknow you could be so careless.\nTake it slowly this time."
  },
  {
   "id": "qtext.06b97",
   "box": "qtext",
   "jp": "何度も足を運ばさせて、すまないね。\nでは、始めようか",
-  "en": ""
+  "en": "Sorry to keep making you come\nout here. Shall we begin?"
  },
  {
   "id": "qtext.06bcb",
   "box": "qtext",
   "jp": "手加減抜きでお願いしますって\n言ったじゃないですか…。\n次は本気で来てくださいね",
-  "en": ""
+  "en": "I asked you to give it everything you\nhad... Please take me seriously this time."
  },
  {
   "id": "qtext.06c1a",
   "box": "qtext",
   "jp": "今度は遊び抜きで来い。\nまた、怪我をする羽目になるぞ",
-  "en": ""
+  "en": "No fooling around this time.\nYou'll only get hurt again."
  },
  {
   "id": "qtext.06c4e",
   "box": "qtext",
   "jp": "もう、大丈夫なのかい？\nお互いベストな状態で勝負したいからね。\nそれじゃ、始めよう",
-  "en": ""
+  "en": "Feeling better? I want us both\nat our best for this. Let's begin."
  },
  {
   "id": "qtext.06c9f",
   "box": "qtext",
   "jp": "あんまりあなたの情けないところは\n見たくないわね。\n今度は、いいトコ見せてちょうだい♪",
-  "en": ""
+  "en": "Oh, I hate seeing you look so pathetic.\nShow me what you can do this time♪"
  },
  {
   "id": "qtext.06cf4",
   "box": "qtext",
   "jp": "勝ったのって、まぐれかもしれないし。\nもう一度、お願いします！",
-  "en": ""
+  "en": "Maybe I just got lucky.\nCan we try once more?"
  },
  {
   "id": "qtext.06d32",
   "box": "qtext",
   "jp": "何度もすいません。\nそれじゃ、行きますよ？",
-  "en": ""
+  "en": "Sorry to keep asking.\nReady? Here I come!"
  },
  {
   "id": "qtext.06d5c",
   "box": "qtext",
   "jp": "ハイ、いい子。\nまだ依頼は終わっていないからね。\nそれじゃ、始めましょ",
-  "en": ""
+  "en": "Good, that's the spirit. Our job's\nstill open, you know. Let's begin."
  },
  {
   "id": "qtext.06da1",
   "box": "qtext",
   "jp": "調子が悪いのかい？\nんじゃ、もうちょっと\n付き合ってもらうよ！",
-  "en": ""
+  "en": "Having an off day? Well, how\nabout one more round with me?"
  },
  {
   "id": "qtext.06dde",
   "box": "qtext",
   "jp": "まだ、これからって時だったのに。\n今度は、もうちょっと頑張ってよ！\nじゃあ、行くね！",
-  "en": ""
+  "en": "I was just getting started! Try to last\na little longer this time. Here goes!"
  },
  {
   "id": "qtext.06e31",
   "box": "qtext",
   "jp": "これは依頼なんだから、もっと\n真面目に取り組んでくれないと困るな。\nそれじゃ、行くよ",
-  "en": ""
+  "en": "This is a job, remember? I need you\nto take it seriously. Here I come."
  },
  {
   "id": "qtext.06e84",
   "box": "qtext",
   "jp": "ボクの子分なんだから、もっと強くなくては\n困りますからね。\nそれじゃ、行きますよ！",
-  "en": ""
+  "en": "You're my underling! I need you\nstrong enough to keep up. Here goes!"
  },
  {
   "id": "qtext.06ed5",
   "box": "qtext",
   "jp": "今度は手加減した方がいいか？\nま、せいぜい遅れをとるなよ。\nじゃあ、行くぜ！",
-  "en": ""
+  "en": "Want me to go easy this time?\nJust try to keep up. Here goes!"
  },
  {
   "id": "qtext.06f20",
   "box": "qtext",
   "jp": "ひょっとして、前のは遊びで\n今から本気を出すとか…じゃないよね。\nえ、いや、ちょっと聞いただけだよ…",
-  "en": ""
+  "en": "You weren't just playing before,\nwere you? You're not about to\nget serious now? Uh, just asking..."
  },
  {
   "id": "qtext.06f83",
   "box": "qtext",
   "jp": "ふっふ〜ん、来たわね。\nいいわよ、何度でも地獄を見せてあげる。\nグィ〜ヒヒヒヒヒ〜！！",
-  "en": ""
+  "en": "Well, well, look who's back! I'll\nput you through hell as often\nas you like. Gwee-hee-hee!"
  },
  {
   "id": "qtext.06fd8",
   "box": "qtext",
   "jp": "へっ、ビビらずちゃんと来たのかよ。\nその意気込み、ほめてやるぜ。\nんじゃ、始めようじゃん！",
-  "en": ""
+  "en": "Heh! You actually showed up. I'll give\nyou points for guts. Let's do this!"
  },
  {
   "id": "qtext.07031",
   "box": "qtext",
   "jp": "体調は万全か？\nならば、今一度勝負だ。\n参る！",
-  "en": ""
+  "en": "Fully recovered? Then\nwe fight again. En garde!"
  },
  {
   "id": "qtext.0705e",
   "box": "qtext",
   "jp": "正直、依頼を破棄すると思っていた。\n来てくれて、こちらも助かるよ。\nじゃあ、行くぞ…",
-  "en": ""
+  "en": "Honestly, I thought you'd drop the job.\nI'm glad you came back. Here I come..."
  },
  {
   "id": "qtext.070b1",
   "box": "qtext",
   "jp": "すまないね、またつきあってもらって。\nそれじゃ、始めよう",
-  "en": ""
+  "en": "Sorry to keep dragging you\ninto this. Shall we begin?"
  },
  {
   "id": "qtext.070e9",
   "box": "qtext",
   "jp": "待っていました。\nでは、再戦と行きましょう",
-  "en": ""
+  "en": "I've been waiting. Let's\nhave our rematch."
  },
  {
   "id": "qtext.07113",
   "box": "qtext",
   "jp": "また依頼に付き合わせて、すみません。\nでも、来ていただいて嬉しいです。\nそれじゃあ、始めましょう",
-  "en": ""
+  "en": "Sorry to trouble you with this job again.\nI'm glad you came. Shall we begin?"
  },
  {
   "id": "qtext.07172",
   "box": "qtext",
   "jp": "次の勝ちも、俺がいただくぜ。\nんじゃ、行くぜ！",
-  "en": ""
+  "en": "I'm taking the next win, too. Here I come!"
  },
  {
   "id": "qtext.071a0",
   "box": "qtext",
   "jp": "もう少し強くないと、\n手ごたえないんだよね〜。\nじゃ、次は頑張ってちょうだい☆",
-  "en": ""
+  "en": "Can't you put up a little more of\na fight? Do try harder this time☆"
  },
  {
   "id": "qtext.071ed",
   "box": "qtext",
   "jp": "前のはさ、本当に全力だったの？\n弱くてつまんなかったヨ。\nで、次は本気出してくれるんだよネ！",
-  "en": ""
+  "en": "Was that really your best? It was no fun\nat all. You'll really try this time, right?!"
  },
  {
   "id": "qtext.07248",
   "box": "qtext",
   "jp": "すまないな、まだ依頼は終われない。\nもっと自分の力を知りたいんだ。\nさあ、来てくれ",
-  "en": ""
+  "en": "Sorry, I can't call the job done yet. I\nneed to know my limits. Come at me."
  },
  {
   "id": "qtext.07299",
   "box": "qtext",
   "jp": "まさか、こちらが勝つとは\n思ってませんでした…。\nもう一度、腕試しをさせてください",
-  "en": ""
+  "en": "I never thought I'd win... Would you\nlet me test my skills once more?"
  },
  {
   "id": "qtext.072ea",
   "box": "qtext",
   "jp": "おまえと戦うのは面白い。\nさて、次はどう来る？",
-  "en": ""
+  "en": "You're an interesting opponent.\nWhat's your next move?"
  },
  {
   "id": "qtext.07318",
   "box": "qtext",
   "jp": "俺もまだ、なまっちゃいないぜ。\nさて、もう一汗かいてやろうじゃないの",
-  "en": ""
+  "en": "Guess I haven't lost my touch. How\nabout we work up another sweat?"
  },
  {
   "id": "qtext.0735c",
   "box": "qtext",
   "jp": "もっと、あなたと腕試しをしたいです。\n…では、勝負を始めましょう",
-  "en": ""
+  "en": "I'd like to test myself against\nyou again. ...Shall we begin?"
  },
  {
   "id": "qtext.0739c",
   "box": "qtext",
   "jp": "待ってたよ。\n次はもっと頑張ってね。\nじゃあ、力比べしよっ！",
-  "en": ""
+  "en": "I've been waiting! Give it all you've got\nthis time. Let's see who's stronger!"
  },
  {
   "id": "qtext.073d7",
   "box": "qtext",
   "jp": "ディセンダー、その強さを私は見たい。\nでは、どこからでもかかって来るがよい！",
-  "en": ""
+  "en": "Descender, I wish to see that strength\nof yours. Attack from any direction!"
  },
  {
   "id": "qtext.07423",
   "box": "qtext",
   "jp": "見せてみろ、おまえの力を。\n私は、それを見届ける為に在る。\n来い！",
-  "en": ""
+  "en": "Show me your strength. I am\nhere to bear witness. Come!"
  },
  {
   "id": "qtext.07464",
   "box": "qtext",
   "jp": "来たな。\nどうせなら、もっと楽しもうぜ。\nさあ、行くぞ！",
-  "en": ""
+  "en": "There you are. Let's have a little\nmore fun with this. Here goes!"
  },
  {
   "id": "qtext.0749b",
   "box": "qtext",
   "jp": "今度は手加減した方がいい？\nそれじゃ、行くよ！",
-  "en": ""
+  "en": "Want me to go easier\nthis time? Here goes!"
  },
  {
   "id": "qtext.074c9",
   "box": "qtext",
   "jp": "さあ、遠慮は要らないわ。\n私も全力を出し切って、\n自分の実力を知りたいの",
-  "en": ""
+  "en": "Come on, give it everything.\nI want to give it my all and\nsee just what I'm capable of."
  },
  {
   "id": "qtext.07510",
   "box": "qtext",
   "jp": "次は勝てるかなぁ…。\nま、試せるだけ戦ってみるさ。\nそれじゃ、行くぜ！",
-  "en": ""
+  "en": "Wonder if I'll win this time...\nWon't know till I try. Here goes!"
  },
  {
   "id": "qtext.07555",
   "box": "qtext",
   "jp": "あなたもドジねぇ。\nあんまりあっさりやられすぎじゃない？\nそれじゃ、再戦しましょう",
-  "en": ""
+  "en": "You're a little clumsy, aren't you? That\nwas over awfully fast. Let's try again."
  },
  {
   "id": "qtext.075a6",
   "box": "qtext",
   "jp": "あんまり幻滅させるなよ？\nその根性に免じてもう一回勝負してやる。\nかかって来な！",
-  "en": ""
+  "en": "Don't let me down, all right?\nFor sheer guts, you've earned\nanother shot at me. Come on!"
  },
  {
   "id": "qtext.075f5",
   "box": "qtext",
   "jp": "弱点はおまえの方があるみたいだな。\nこの機会に鍛えるといい。\nさあ、相手するぜ",
-  "en": ""
+  "en": "Looks like you've got more weak\nspots than I do. Here's your\nchance to work on them. Ready?"
  },
  {
   "id": "qtext.07642",
   "box": "qtext",
   "jp": "あの、次は気を付けて下さいね。\nそれじゃ、行きますよ？",
-  "en": ""
+  "en": "Um, please be careful this\ntime. Ready? Here I go."
  },
  {
   "id": "qtext.07678",
   "box": "qtext",
   "jp": "あなたと訓練すると、\nもっと強くなれそうな気がするよ！\nそれじゃ、始めよっ！",
-  "en": ""
+  "en": "Training with you makes me feel like\nI can get even stronger! Let's go!"
  },
  {
   "id": "qtext.076c3",
   "box": "qtext",
   "jp": "目的：$Sで荷物の受け取り",
-  "en": ""
+  "en": "Goal: Pick up the package at $S"
  },
  {
   "id": "qtext.076dc",
   "box": "qtext",
   "jp": "目的：$Sまで荷物を配達",
-  "en": ""
+  "en": "Goal: Deliver the package to $S"
  },
  {
   "id": "qtext.076f3",
   "box": "qtext",
   "jp": "$Tを発見しました",
-  "en": ""
+  "en": "Found $T"
  },
  {
   "id": "qtext.07704",
   "box": "qtext",
   "jp": "あれは、\n$Tですね…",
-  "en": ""
+  "en": "That's $T over there..."
  },
  {
   "id": "qtext.07718",
   "box": "qtext",
   "jp": "あそこを見ろ。\n$Tだ",
-  "en": ""
+  "en": "Look over there. It's $T."
  },
  {
   "id": "qtext.0772c",
   "box": "qtext",
   "jp": "いやがったな。\n$Tだ",
-  "en": ""
+  "en": "There you are, $T."
  },
  {
   "id": "qtext.07740",
   "box": "qtext",
   "jp": "ほら、ねえってば。\nあれ$Tじゃん！",
-  "en": ""
+  "en": "Hey! Look, will you? That's $T!"
  },
  {
   "id": "qtext.07762",
   "box": "qtext",
   "jp": "見ろ。\n$Tがいるぞ",
-  "en": ""
+  "en": "Look. There's $T."
  },
  {
   "id": "qtext.07774",
   "box": "qtext",
   "jp": "$Tがいたわ",
-  "en": ""
+  "en": "There you are, $T!"
  },
  {
   "id": "qtext.0777f",
   "box": "qtext",
   "jp": "ねえ、あれ\n$Tじゃない？",
-  "en": ""
+  "en": "Hey, isn't that $T?"
  },
  {
   "id": "qtext.07797",
   "box": "qtext",
   "jp": "$T…。\nそこにいたか",
-  "en": ""
+  "en": "$T... So that's where you were."
  },
  {
   "id": "qtext.077ab",
   "box": "qtext",
   "jp": "あれは…。\n$Tのようです",
-  "en": ""
+  "en": "Over there... I think that's $T."
  },
  {
   "id": "qtext.077c3",
   "box": "qtext",
   "jp": "いたぞ。\n$Tだ",
-  "en": ""
+  "en": "There! It's $T."
  },
  {
   "id": "qtext.077d1",
   "box": "qtext",
   "jp": "いた。\n$Tだぞ！",
-  "en": ""
+  "en": "Found it. It's $T!"
  },
  {
   "id": "qtext.077e1",
   "box": "qtext",
   "jp": "ちょっと、あそこ見て。\n$Tよ！",
-  "en": ""
+  "en": "Hey, look over there. It's $T!"
  },
  {
   "id": "qtext.077ff",
   "box": "qtext",
   "jp": "見て！\n$Tだ！",
-  "en": ""
+  "en": "Look! It's $T!"
  },
  {
   "id": "qtext.0780d",
   "box": "qtext",
   "jp": "あそこ…、$Tだわ",
-  "en": ""
+  "en": "Over there... It's $T."
  },
  {
   "id": "qtext.0781e",
   "box": "qtext",
   "jp": "あらっ？\nあそこにいるの、\n$Tなんじゃないの？",
-  "en": ""
+  "en": "Oh? Isn't that $T over there?"
  },
  {
   "id": "qtext.0784b",
   "box": "qtext",
   "jp": "あそこをごらん。\n$Tだよ",
-  "en": ""
+  "en": "Look over there. That's $T."
  },
  {
   "id": "qtext.07863",
   "box": "qtext",
   "jp": "$T、見つけたっ！",
-  "en": ""
+  "en": "Found you, $T!"
  },
  {
   "id": "qtext.07874",
   "box": "qtext",
   "jp": "おい、あそこだ。\n$Tがいるぞ",
-  "en": ""
+  "en": "Hey, over there! There's $T."
  },
  {
   "id": "qtext.07890",
   "box": "qtext",
   "jp": "見てください。\n$Tがいます",
-  "en": ""
+  "en": "Look, please. There's $T."
  },
  {
   "id": "qtext.078aa",
   "box": "qtext",
   "jp": "$Tだ。\nいっちょ、やるか！",
-  "en": ""
+  "en": "It's $T. Let's do this!"
  },
  {
   "id": "qtext.078c4",
   "box": "qtext",
   "jp": "あ、見て！\n$Tだよ",
-  "en": ""
+  "en": "Oh, look! It's $T!"
  },
  {
   "id": "qtext.078d6",
   "box": "qtext",
   "jp": "おお〜っと！\n$Tがいるじゃん。\nグィ〜ッヒッヒッヒッヒ！",
-  "en": ""
+  "en": "Well, well! There's $T! Gwee-hee-hee-hee!"
  },
  {
   "id": "qtext.0790d",
   "box": "qtext",
   "jp": "$Tか。\nへへっ、見つけたぜ",
-  "en": ""
+  "en": "$T, huh? Heh, found you."
  },
  {
   "id": "qtext.07927",
   "box": "qtext",
   "jp": "む、$Tだな…",
-  "en": ""
+  "en": "Hmm. That's $T..."
  },
  {
   "id": "qtext.07934",
   "box": "qtext",
   "jp": "あれを見ろ。\n$Tだ",
-  "en": ""
+  "en": "Look at that. It's $T."
  },
  {
   "id": "qtext.07946",
   "box": "qtext",
   "jp": "$Tだ。\n行こう！",
-  "en": ""
+  "en": "It's $T. Let's go!"
  },
  {
   "id": "qtext.07956",
   "box": "qtext",
   "jp": "見てください。\n発見しました…。\n$Tです",
-  "en": ""
+  "en": "Look. I've found our target... It's $T."
  },
  {
   "id": "qtext.0797d",
   "box": "qtext",
   "jp": "あっ…！\n$Tがいます",
-  "en": ""
+  "en": "Oh...! There's $T."
  },
  {
   "id": "qtext.07991",
   "box": "qtext",
   "jp": "見つけたぜ。\n$Tをよォ",
-  "en": ""
+  "en": "Found ya, $T!"
  },
  {
   "id": "qtext.079a7",
   "box": "qtext",
   "jp": "$T、見〜っけ☆",
-  "en": ""
+  "en": "I spy $T☆"
  },
  {
   "id": "qtext.079b6",
   "box": "qtext",
   "jp": "あ、ホラ。\n$Tだヨ！",
-  "en": ""
+  "en": "Hey, look! It's $T!"
  },
  {
   "id": "qtext.079ca",
   "box": "qtext",
   "jp": "見ろ。\n$Tだ…",
-  "en": ""
+  "en": "Look. It's $T..."
  },
  {
   "id": "qtext.079d8",
   "box": "qtext",
   "jp": "あそこです。\n$Tがいます",
-  "en": ""
+  "en": "Right there. That's $T."
  },
  {
   "id": "qtext.079f0",
   "box": "qtext",
   "jp": "おまえも気付いたか？\n$Tがいる…",
-  "en": ""
+  "en": "You noticed too? There's $T..."
  },
  {
   "id": "qtext.07a10",
   "box": "qtext",
   "jp": "なあ、アレ。\n$Tじゃねーの？",
-  "en": ""
+  "en": "Hey, isn't that $T?"
  },
  {
   "id": "qtext.07a2c",
   "box": "qtext",
   "jp": "目標、$Tを発見…",
-  "en": ""
+  "en": "Target sighted. It's $T..."
  },
  {
   "id": "qtext.07a3d",
   "box": "qtext",
   "jp": "$T、はっけ〜ん！",
-  "en": ""
+  "en": "$T, found yooou!"
  },
  {
   "id": "qtext.07a4e",
   "box": "qtext",
   "jp": "見ろ、ディセンダー。\n$Tだ",
-  "en": ""
+  "en": "Look, Descender. It's $T."
  },
  {
   "id": "qtext.07a68",
   "box": "qtext",
   "jp": "$Tだ。\n心して行け",
-  "en": ""
+  "en": "It's $T. Stay alert."
  },
  {
   "id": "qtext.07a7a",
   "box": "qtext",
   "jp": "$Tだ。\nこのまま行こう！",
-  "en": ""
+  "en": "There's $T. Let's keep going!"
  },
  {
   "id": "qtext.07a92",
   "box": "qtext",
   "jp": "ほら、あそこにいるの、\n$Tじゃない？",
-  "en": ""
+  "en": "Look over there. Isn't that $T?"
  },
  {
   "id": "qtext.07ab6",
   "box": "qtext",
   "jp": "見つけたわ。\n$Tよ",
-  "en": ""
+  "en": "Found it. It's $T."
  },
  {
   "id": "qtext.07ac8",
   "box": "qtext",
   "jp": "いたぞ。\n$Tだ",
-  "en": ""
+  "en": "There! It's $T."
  },
  {
   "id": "qtext.07ad6",
   "box": "qtext",
   "jp": "$Tね！\nさあ、仕事の時間よ！",
-  "en": ""
+  "en": "It's $T! Time to get to work!"
  },
  {
   "id": "qtext.07af2",
   "box": "qtext",
   "jp": "$Tだ。\nようやくご対面だな",
-  "en": ""
+  "en": "$T. At last we meet."
  },
  {
   "id": "qtext.07b0c",
   "box": "qtext",
   "jp": "$Tだ。\nそれじゃ、相手をしてやるか…",
-  "en": ""
+  "en": "It's $T. Let's see what it can do..."
  },
  {
   "id": "qtext.07b30",
   "box": "qtext",
   "jp": "いました。\n$Tです",
-  "en": ""
+  "en": "There it is. It's $T."
  },
  {
   "id": "qtext.07b42",
   "box": "qtext",
   "jp": "ねえ、見て。\n$Tだよ",
-  "en": ""
+  "en": "Hey, look. There's $T."
  },
  {
   "id": "qtext.07b56",
   "box": "qtext",
   "jp": "依頼を達成しました",
-  "en": ""
+  "en": "Quest complete."
  },
  {
   "id": "qtext.07b69",
   "box": "qtext",
   "jp": "修行、終了！\nあー、身体も頭も両方使ってヘトヘト。\n早く帰りましょ",
-  "en": ""
+  "en": "Training's over! Whew, my body AND\nmy brain are tired. Let's hurry home."
  },
  {
   "id": "qtext.07baa",
   "box": "qtext",
   "jp": "修行は終わりだ。\n戻るぞ",
-  "en": ""
+  "en": "Training's over. We're heading back."
  },
  {
   "id": "qtext.07bc2",
   "box": "qtext",
   "jp": "ようやく終了ですね。\n戻って休養を取りましょう。\n修行となると、精神的にも疲れる気がしますし…",
-  "en": ""
+  "en": "Finally. Let's head back and\nrest. Training wears on the\nmind as much as the body..."
  },
  {
   "id": "qtext.07c1f",
   "box": "qtext",
   "jp": "今日の修行はここまで！\n早く帰ろうよ。\n戻って、お菓子食べてお昼寝するんだから！",
-  "en": ""
+  "en": "Enough training for today! Hurry up! I've\ngot sweets to eat and a nap to take!"
  },
  {
   "id": "qtext.07c6e",
   "box": "qtext",
   "jp": "ふぃ〜、修行しゅーりょー！\nさっさとアガりましょ。\nあー、だるくって、もー！",
-  "en": ""
+  "en": "Phewww, training's dooone! Let's\ncall it a day. Ugh, I can barely move!"
  },
  {
   "id": "qtext.07cb9",
   "box": "qtext",
   "jp": "今日の修行は、ここまでだ。\n帰るぞ…",
-  "en": ""
+  "en": "That's enough training for\ntoday. We're heading back..."
  },
  {
   "id": "qtext.07cdd",
   "box": "qtext",
   "jp": "これで、修行の為の目標は達成だ。\nでは、戻るとしよう",
-  "en": ""
+  "en": "We've met our training\ngoal. Let us return."
  },
  {
   "id": "qtext.07d11",
   "box": "qtext",
   "jp": "今日の修行は、これで終わりですね。\n色んな体験が出来て、楽しかったです。\nそれじゃあ、戻りましょう",
-  "en": ""
+  "en": "That's all for today. I had a\nwonderful time trying so many\nnew things. Let's head back."
  },
  {
   "id": "qtext.07d72",
   "box": "qtext",
   "jp": "…っと、これで修行終了だな。\nこれ以上、無理をしてもよくない。\nさっさと戻ろう",
-  "en": ""
+  "en": "...That's enough training.\nNo sense pushing ourselves\ntoo hard. Let's get back."
  },
  {
   "id": "qtext.07dbf",
   "box": "qtext",
   "jp": "今日の修行は、これで済んだかな。\nじゃあ、船へ戻って報告だ",
-  "en": ""
+  "en": "I think that covers today's training.\nBack to the ship to report in."
  },
  {
   "id": "qtext.07df9",
   "box": "qtext",
   "jp": "これで、修行は終了。\nよし、じゃあ戻ろう！",
-  "en": ""
+  "en": "Training complete. All\nright, let's head back!"
  },
  {
   "id": "qtext.07e23",
   "box": "qtext",
   "jp": "これで、今日の修行は終わりね。\n力を貸してくれてありがとう。\n帰ってパニールのおやつを食べようね！",
-  "en": ""
+  "en": "That's enough training today.\nThanks for your help. Let's get back\nand have one of Panille's treats!"
  },
  {
   "id": "qtext.07e84",
   "box": "qtext",
   "jp": "はぁ、やっと終わった…。\nもういい、今日は帰ろう",
-  "en": ""
+  "en": "Whew, finally... That's\nenough. Let's go home."
  },
  {
   "id": "qtext.07eb4",
   "box": "qtext",
   "jp": "…修行は終わりだ。\n戻るぞ。\n疲労回復も仕事のうちだ",
-  "en": ""
+  "en": "...Training's over. We're heading\nback. Recovery is part of the job."
  },
  {
   "id": "qtext.07ee7",
   "box": "qtext",
   "jp": "修行はこれで終了だよ。\nそれじゃ、船へ戻ろうか",
-  "en": ""
+  "en": "That's it for training. Shall\nwe head back to the ship?"
  },
  {
   "id": "qtext.07f15",
   "box": "qtext",
   "jp": "む…、もう目標達成か。\nでは、戻るとしよう",
-  "en": ""
+  "en": "Hm... We've met our goal already?\nVery well. Let's head back."
  },
  {
   "id": "qtext.07f3f",
   "box": "qtext",
   "jp": "目標達成〜。\nみんなの役に立つようになれてればいいなあ。\nそれじゃ、船に戻ろっ！",
-  "en": ""
+  "en": "Goal reached! I hope I'm more useful to\neveryone now. Come on, back to the ship!"
  },
  {
   "id": "qtext.07f8e",
   "box": "qtext",
   "jp": "さあ、次はどいつが相手だ！\n…って、もう終わりじゃねえか。\nじゃあ、戻るとするか",
-  "en": ""
+  "en": "Who's next?! ...Wait, that's the\nlast of 'em? Guess we'll head back."
  },
  {
   "id": "qtext.07fdd",
   "box": "qtext",
   "jp": "へへっ、目標達成！\n次は、もっとハードでもいいかも？\nそれじゃあ、帰ろう！",
-  "en": ""
+  "en": "Heh, we hit our target! Let's\ntry something tougher next\ntime. Come on, let's go home!"
  },
  {
   "id": "qtext.08026",
   "box": "qtext",
   "jp": "これで終わりですね。\nいい運動になりました。\n船に戻りましょうか",
-  "en": ""
+  "en": "That does it. That was good exercise.\nShall we head back to the ship?"
  },
  {
   "id": "qtext.08065",
   "box": "qtext",
   "jp": "今日の修行は、ここまでです。\nお付き合いいただき、ありがとうございます。\nでは、船へ向かいましょう",
-  "en": ""
+  "en": "That's all for today's training.\nThank you for joining me.\nShall we return to the ship?"
  },
  {
   "id": "qtext.080c6",
   "box": "qtext",
   "jp": "いっちょあがり！\nさあ、修行も済んだし戻ろうか",
-  "en": ""
+  "en": "All done! Training's over.\nReady to head back?"
  },
  {
   "id": "qtext.080f4",
   "box": "qtext",
   "jp": "お、やっと終わりか。\nちょっと、飽きてきてたんだよな。\n早く戻ろうぜ",
-  "en": ""
+  "en": "Oh, finally. I was starting to get\nbored. Let's get out of here."
  },
  {
   "id": "qtext.08137",
   "box": "qtext",
   "jp": "これで、目標に届いたな。\nじゃあ、戻ろう",
-  "en": ""
+  "en": "We've reached our goal. Let's head back."
  },
  {
   "id": "qtext.0815f",
   "box": "qtext",
   "jp": "今日の修行はここまで。\nでは、早々に戻るとしよう",
-  "en": ""
+  "en": "That's all the training we need\ntoday. Let's head straight back."
  },
  {
   "id": "qtext.0818f",
   "box": "qtext",
   "jp": "え〜、もう終わり？\n俺さま、これから見せ場だったってのによ。\n…なーんてな、早く帰ろうぜ",
-  "en": ""
+  "en": "Over already? But I was just\nabout to steal the show!\n...Kidding! Let's head back."
  },
  {
   "id": "qtext.081e6",
   "box": "qtext",
   "jp": "修行も目標達成出来たし。\nさて、帰るか",
-  "en": ""
+  "en": "Well, we hit our training\ntarget. Time to head home."
  },
  {
   "id": "qtext.0820c",
   "box": "qtext",
   "jp": "これで終わりですね。\n船に戻って依頼完了の手続きを\nしましょうか",
-  "en": ""
+  "en": "That takes care of it. Shall we head\nback to the ship and report in?"
  },
  {
   "id": "qtext.0824b",
   "box": "qtext",
   "jp": "修行の目標は達成したわ。\n帰りましょう",
-  "en": ""
+  "en": "We've reached our training\ngoal. Let's go home."
  },
  {
   "id": "qtext.08271",
   "box": "qtext",
   "jp": "やれやれ、無事に修行を済ませられたね。\nさあ、とっとと戻るかい？",
-  "en": ""
+  "en": "Phew. We got through that in\none piece. Ready to head back?"
  },
  {
   "id": "qtext.082b1",
   "box": "qtext",
   "jp": "んじゃ、帰るわよ！\n目標、達成したんでしょ♪",
-  "en": ""
+  "en": "Come on, we're going home!\nWe hit our target, didn't we?♪"
  },
  {
   "id": "qtext.082dd",
   "box": "qtext",
   "jp": "うん、イケる、イケる。\n前よりも、力を出せるようになってる。\nそれじゃ、船に帰ろう",
-  "en": ""
+  "en": "Yeah, that's more like it. I\ncan feel myself getting\nstronger. Back to the ship!"
  },
  {
   "id": "qtext.0832e",
   "box": "qtext",
   "jp": "今回の修行は、これで終了ですね。\nでは、戻りましょう。\nお力添え、ありがとうございました",
-  "en": ""
+  "en": "That concludes our training. Let's\nhead back. Thank you for your help."
  },
  {
   "id": "qtext.08385",
   "box": "qtext",
   "jp": "修行は終わりました。\n…戻りましょう",
-  "en": ""
+  "en": "Training's over. ...Let's head back."
  },
  {
   "id": "qtext.083a9",
   "box": "qtext",
   "jp": "ふー、やっと終わったぁ。\n今日は、もういいよね。\n早く、帰ろうヨ〜",
-  "en": ""
+  "en": "Phew, finally! That's enough for today,\nright? Come on, let's go hooome!"
  },
  {
   "id": "qtext.083ea",
   "box": "qtext",
   "jp": "今日は、これでおしまいですね。\nいい修行になりました。\nでは、船へ帰りましょう",
-  "en": ""
+  "en": "That's all for today. It was good\npractice. Let's head back to the ship."
  },
  {
   "id": "qtext.08437",
   "box": "qtext",
   "jp": "よし、修行はここまでだ。\nよい成果に繋がればいいな。\nでは、帰るとしよう",
-  "en": ""
+  "en": "Right, that's enough training. I\nhope it pays off. Let's head back."
  },
  {
   "id": "qtext.0847e",
   "box": "qtext",
   "jp": "今日は、こんなところだな。\nさて、戻って武器の手入れでもするか",
-  "en": ""
+  "en": "That'll do for today. Think I'll head\nback and give my weapon some care."
  },
  {
   "id": "qtext.084bc",
   "box": "qtext",
   "jp": "目標は達成ね。\nじゃあ、戻りましょう",
-  "en": ""
+  "en": "We've met our goal. Let's head back."
  },
  {
   "id": "qtext.084e0",
   "box": "qtext",
   "jp": "修行は、目標以上にやっても効率が悪い。\n…戻るぞ",
-  "en": ""
+  "en": "Training past our target yields\ndiminishing returns. ...We're leaving."
  },
  {
   "id": "qtext.08510",
   "box": "qtext",
   "jp": "戻ろうぜ。\n修行も済んだし、腹も減ったしな！",
-  "en": ""
+  "en": "Let's head back. Training's\ndone, and I'm starving!"
  },
  {
   "id": "qtext.0853c",
   "box": "qtext",
   "jp": "さて、修行は終了ね…。\n速やかに帰還しましょう",
-  "en": ""
+  "en": "Well, that concludes our\ntraining... Let us return at once."
  },
  {
   "id": "qtext.0856a",
   "box": "qtext",
   "jp": "強くなれたかしら？\nそのうち、お兄ちゃんを超えちゃうかも。\nそれじゃあ、帰りましょう",
-  "en": ""
+  "en": "Think I'm stronger now? One\nof these days I'll catch up to\nmy brother! Let's go home."
  },
  {
   "id": "qtext.085bd",
   "box": "qtext",
   "jp": "今回の修行は、これで終わりだ。\nそれじゃあ、船へ戻ろう",
-  "en": ""
+  "en": "That's it for this training\nsession. Back to the ship."
  },
  {
   "id": "qtext.085f3",
   "box": "qtext",
   "jp": "これで、少しは体重落ちてないかしら。\nま、とりあえず目標達成ね。\n帰りましょ",
-  "en": ""
+  "en": "Think I lost any weight? Well, we\nmet our goal, anyway. Let's go home."
  },
  {
   "id": "qtext.0863e",
   "box": "qtext",
   "jp": "強く…、なれたかな？\n…って、君に聞いてもわかんないか。\nじゃあ、修行も済んだし、戻ろうよ",
-  "en": ""
+  "en": "Am I... stronger now? I guess you\ncan't tell, either. Let's head back."
  },
  {
   "id": "qtext.08697",
   "box": "qtext",
   "jp": "修行も、たまにはやるものね。\nかなーり、疲れたけど…。\nじゃあ、今日はおしまい、帰りましょ！",
-  "en": ""
+  "en": "A little training does you good! I'm\nsooo tired, though... Let's call it a day!"
  },
  {
   "id": "qtext.086f2",
   "box": "qtext",
   "jp": "修行はこれで終わりだな。\nじゃあ、帰ろうぜ",
-  "en": ""
+  "en": "That does it for training.\nLet's head home."
  },
  {
   "id": "qtext.0871c",
   "box": "qtext",
   "jp": "まだ、この任務は達成していないようですね。\nそれじゃ、よろしくお願いします",
-  "en": ""
+  "en": "It seems this mission is still\nunderway. I'm counting on you."
  },
  {
   "id": "qtext.08766",
   "box": "qtext",
   "jp": "目的：$Sにいる\n　　　$Mとの対決",
-  "en": ""
+  "en": "Goal: Confront $M at $S"
  },
  {
   "id": "qtext.08786",
   "box": "qtext",
   "jp": "$Mを倒しました",
-  "en": ""
+  "en": "Defeated $M"
  }
 ]

@@ -3,130 +3,130 @@
   "id": "sq000_01_029.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_01_029.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_01_029.002",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "じゃあ、今まで集めた材料の中に\nレモンの皮を入れて…っと",
-  "en": ""
+  "en": "Okay, now I add the lemon\npeel to everything we've\ngathered so far, and..."
  },
  {
   "id": "sq000_01_029.003",
   "speaker": "チェスター",
   "box": "line",
   "jp": "いい香りだな。\n今まで集めた素材の匂いが絡みあって",
-  "en": ""
+  "en": "That's a nice scent. All\nthe things we've gathered\nare blending together."
  },
  {
   "id": "sq000_01_029.004",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ふー。\nようやくポプリの完成ね。\nあとは、これをアミィちゃんに届けるだけ",
-  "en": ""
+  "en": "Whew. The potpourri's\nfinally done. Now all that's\nleft is to get it to Ami."
  },
  {
   "id": "sq000_01_029.005",
   "speaker": "チェスター",
   "box": "line",
   "jp": "えっ？",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "sq000_01_029.006",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "だから、これを妹のアミィちゃんに\nプレゼントしなさいよ",
-  "en": ""
+  "en": "I'm saying, give this to Ami.\nIt's a present for your sister."
  },
  {
   "id": "sq000_01_029.007",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "心配するのもいいけどさ、\nチェスターにもアミィちゃんの為に\nこうやって出来る事があるんだし…",
-  "en": ""
+  "en": "It's fine to worry, but there\nare things you can do for Ami\ntoo, Chester, just like this..."
  },
  {
   "id": "sq000_01_029.008",
   "box": "other",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "sq000_01_029.009",
   "speaker": "チェスター",
   "box": "line",
   "jp": "そっか、ありがとうアーチェ。\nアミィ、このプレゼント、喜ぶと思う",
-  "en": ""
+  "en": "I see... Thanks, Arche. I think\nAmi's going to love this present."
  },
  {
   "id": "sq000_01_029.010",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "そりゃ、喜ぶでしょ。\nあんたの手作りだもん",
-  "en": ""
+  "en": "Well, of course she will. You\nmade it with your own hands."
  },
  {
   "id": "sq000_01_029.011",
   "speaker": "チェスター",
   "box": "line",
   "jp": "だから、手伝わせてたのか。\n秘密にしておく事なんかなかったのによ",
-  "en": ""
+  "en": "So that's why you made\nme help. You didn't have to\nkeep it a secret, you know."
  },
  {
   "id": "sq000_01_029.012",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あんたにも喜んでもらえればって\nちょっと思ったからさ…",
-  "en": ""
+  "en": "I just thought, you know, it\nmight make you happy too..."
  },
  {
   "id": "sq000_01_029.013",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ありがとう、アーチェ。\n俺より、アミィの事を思ってたのは\nおまえの方だったな",
-  "en": ""
+  "en": "Thank you, Arche. You\nwere the one really thinking\nof Ami, more than I was."
  },
  {
   "id": "sq000_01_029.014",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "んじゃ、協力した\n○○にもお礼ね",
-  "en": ""
+  "en": "Okay, now we should thank\n○○ for helping, too."
  },
  {
   "id": "sq000_01_029.015",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ああ、ありがとう○○",
-  "en": ""
+  "en": "Yeah. Thank you, ○○."
  },
  {
   "id": "sq000_01_029.016",
   "speaker": "チェスター",
   "box": "line",
   "jp": "妹と離れていても、\nこうして出来る事をやればいいんだな",
-  "en": ""
+  "en": "Even when I'm far from my\nsister, I just have to do\nwhat I can for her, like this."
  },
  {
   "id": "sq000_01_029.017",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "ありがとう、○○。\nおかげで、チェスターも元気に\nなってくれそうだし",
-  "en": ""
+  "en": "Thank you, ○○. It looks\nlike Chester's going to\ncheer up, all thanks to you."
  },
  {
   "id": "sq000_01_029.018",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "色々付き合ってもらって、\nほんとありがたかったわ。\nんじゃ、また何かあったら頼まれてね☆",
-  "en": ""
+  "en": "You came along for all sorts of\nthings, and it really helped. If\nsomething comes up, I'll ask again!"
  }
 ]

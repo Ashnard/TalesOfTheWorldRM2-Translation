@@ -4,47 +4,47 @@
   "speaker": "カノンノ",
   "box": "line",
   "jp": "…これは「精霊台石」！？\n…実際に存在したんだ…初めて見た…",
-  "en": ""
+  "en": "...Is this a \"Spirit Tablet\"!?\n...So they really do exist...\nI've never seen one before..."
  },
  {
   "id": "sq009_09_030.001",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "滅多に見つからない「緑の宝箱」。\nこれを開ける鍵となるのが、この「精霊台石」\nだと言われているの",
-  "en": ""
+  "en": "\"Green chests\" are hardly ever\nfound. And they say this \"Spirit\nTablet\" is the key to opening them."
  },
  {
   "id": "sq009_09_030.002",
   "speaker": "カノンノ",
   "box": "line",
   "jp": "「精霊台石」に「精霊の欠片」をはめて\n台石のパズルを解くと「緑の宝箱」が開く、\nそう聞いた事があるわ",
-  "en": ""
+  "en": "I've heard you set \"Spirit Shards\"\nin the \"Spirit Tablet\" and solve its\npuzzle to open a \"green chest\"."
  },
  {
   "id": "sq009_09_030.003",
   "speaker": "――――",
   "box": "line",
   "jp": "「精霊台石」について説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout the \"Spirit Tablet\"?"
  },
  {
   "id": "sq009_09_030.004",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_09_030.005",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_09_030.006",
   "speaker": "――――",
   "box": "line",
   "jp": "「精霊台石」は、ダンジョンで稀に見つかる\n「緑の宝箱」を開ける鍵です",
-  "en": ""
+  "en": "The \"Spirit Tablet\" is the key to\nopening the \"green chests\" that\nare sometimes found in dungeons."
  },
  {
   "id": "sq009_09_030.007",

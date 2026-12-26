@@ -4,46 +4,46 @@
   "speaker": "アーチェ",
   "box": "line",
   "jp": "うーん、まだ材料が足りない。\n何が足りないのかなぁ…",
-  "en": ""
+  "en": "Hmm, it still needs something.\nWhat could be missing...?"
  },
  {
   "id": "sq000_01_025.001",
   "speaker": "チェスター",
   "box": "line",
   "jp": "ああ、アミィはどうしてるかな。\nちゃんとメシ食ってるのかな…",
-  "en": ""
+  "en": "Ahh, I wonder how Ami's doing.\nI hope she's eating properly..."
  },
  {
   "id": "sq000_01_025.002",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "こっちは\nまた、妹の心配かぁ…",
-  "en": ""
+  "en": "And over here, he's worrying\nabout his sister again..."
  },
  {
   "id": "sq000_01_025.003",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "大丈夫よ。\nアミィちゃんは、しっかりしてるし",
-  "en": ""
+  "en": "She'll be fine. Ami's got a\ngood head on her shoulders."
  },
  {
   "id": "sq000_01_025.004",
   "speaker": "アーチェ",
   "box": "line",
   "jp": "あんたが心配するような事は、\n何もないと思うけれど",
-  "en": ""
+  "en": "I really don't think there's\nanything for you to worry about."
  },
  {
   "id": "sq000_01_025.005",
   "box": "other",
   "jp": "（心配するだけじゃなくて、\n　あんた自身に何か出来るって事、\n　気付いて欲しいんだけどなー）",
-  "en": ""
+  "en": "(I just wish you'd realize there\nare things you can do for her\nyourself, besides worrying.)"
  },
  {
   "id": "sq000_01_025.006",
   "box": "other",
   "jp": "（その為に、\n　もうひとがんばりしなきゃ。\n　次は何が必要かな…）",
-  "en": ""
+  "en": "(And to make that happen, I've\ngot to push a little harder.\nWhat do I need next...?)"
  }
 ]

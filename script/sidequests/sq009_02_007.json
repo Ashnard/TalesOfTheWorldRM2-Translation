@@ -4,46 +4,46 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『作戦』について説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to\nhear about \"Tactics\"?"
  },
  {
   "id": "sq009_02_007.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_02_007.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_02_007.003",
   "speaker": "――――",
   "box": "line",
   "jp": "パーティのメンバーは、あなたの作戦に\n従って戦っています",
-  "en": ""
+  "en": "Your party members fight\naccording to the tactics you set."
  },
  {
   "id": "sq009_02_007.004",
   "speaker": "――――",
   "box": "line",
   "jp": "作戦には『自由』、『全力』、『近接』\n『支援』、『後方』、『節約』といった\nいくつかの種類があります",
-  "en": ""
+  "en": "There are several kinds of\ntactics: \"Free\", \"All Out\", \"Close\",\n\"Support\", \"Rear\" and \"Save TP\"."
  },
  {
   "id": "sq009_02_007.005",
   "speaker": "――――",
   "box": "line",
   "jp": "『自由』ならそのメンバーなりの戦い方\nだったり、『全力』ならメンバーの得意とする\n戦い方をＴＰの消費などを気にせず行わせます",
-  "en": ""
+  "en": "On \"Free\", members fight in their\nown way. On \"All Out\", they do what\nthey do best, whatever the TP cost."
  },
  {
   "id": "sq009_02_007.006",
   "speaker": "――――",
   "box": "line",
   "jp": "メンバーは作戦に従って戦うので、\n戦況に適した指示をしてあげてください",
-  "en": ""
+  "en": "Members fight according to\ntheir tactics, so give them\norders that suit the battle."
  }
 ]

@@ -4,55 +4,55 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あ、来た…",
-  "en": ""
+  "en": "Oh, they're here..."
  },
  {
   "id": "gv0408.001",
   "speaker": "#130",
   "box": "line",
   "jp": "メカ！　メカ！\nグギギ…　テキ…　ハッケン…",
-  "en": ""
+  "en": "Mecha! Mecha! GRR-GRR-GRRK...\nENEMIES... DETECTED..."
  },
  {
   "id": "gv0408.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "言語レベルが低下してますよ。\n何があったんですか？",
-  "en": ""
+  "en": "Its language level has\ndropped. What happened?"
  },
  {
   "id": "gv0408.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あんた達ね、来るなら来るでいいけど\n今度はちゃんとコイツ倒してよね",
-  "en": ""
+  "en": "Listen, you two, it's fine if\nyou come, but make sure you\nbeat this thing this time!"
  },
  {
   "id": "gv0408.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ここでこいつと二人っきりで\n待たないといけないなんて、\n結構キツいんだから",
-  "en": ""
+  "en": "Having to wait here all alone\nwith it is pretty rough, you know."
  },
  {
   "id": "gv0408.005",
   "speaker": "#130",
   "box": "line",
   "jp": "メカを倒そうだなんて、\n許さないメカ！",
-  "en": ""
+  "en": "Trying to beat Mecha\nis unforgivable, mecha!"
  },
  {
   "id": "gv0408.006",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "だから話せんじゃねーかよ！",
-  "en": ""
+  "en": "So you CAN talk normally!"
  },
  {
   "id": "gv0408.007",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "んあ〜…、面倒臭ェ。\nとっとと終わらせるぜ！",
-  "en": ""
+  "en": "Aaargh... What a pain.\nLet's get this over with!"
  }
 ]

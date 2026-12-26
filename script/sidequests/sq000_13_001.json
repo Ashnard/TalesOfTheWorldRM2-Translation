@@ -4,20 +4,20 @@
   "speaker": "ガイ",
   "box": "line",
   "jp": "動力に変な音が混じってやがる",
-  "en": ""
+  "en": "There's a strange noise\ncoming from the engine."
  },
  {
   "id": "sq000_13_001.001",
   "speaker": "ガイ",
   "box": "line",
   "jp": "○○、\nそう感じないか？",
-  "en": ""
+  "en": "Don't you think so too, ○○?"
  },
  {
   "id": "sq000_13_001.002",
   "speaker": "ガイ",
   "box": "line",
   "jp": "こいつは、手を打っとかないと\n大きな故障につながるかもしれないぞ",
-  "en": ""
+  "en": "If we don't do something about it, it\ncould turn into a serious breakdown."
  }
 ]

@@ -4,74 +4,74 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "バンエルティア号、微速前進！\nヨーソロー！\nくーっ、この瞬間がたまりませんね！",
-  "en": ""
+  "en": "Van Eltia, slow ahead! Steady\nas she goes! Ooh, I simply can't\nget enough of this moment!"
  },
  {
   "id": "sq009_02_001.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "おや、どうされました？\n『ワールドマップ』は初めてですか？",
-  "en": ""
+  "en": "Oh, is something the matter? Is this\nyour first time on the \"World Map\"?"
  },
  {
   "id": "sq009_02_001.002",
   "box": "choice",
   "jp": "初めてかな？",
-  "en": ""
+  "en": "I think it's my first time"
  },
  {
   "id": "sq009_02_001.003",
   "box": "choice",
   "jp": "知ってる気がする",
-  "en": ""
+  "en": "It feels familiar"
  },
  {
   "id": "sq009_02_001.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、キャプテンであるボクが\n教えてさしあげましょう！",
-  "en": ""
+  "en": "Then I, your captain, shall\nteach you all about it!"
  },
  {
   "id": "sq009_02_001.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "ワールドマップ上では方向キーで\nバンエルティア号を移動させる事が可能です",
-  "en": ""
+  "en": "On the World Map, you can\nmove the Van Eltia with\nthe directional buttons."
  },
  {
   "id": "sq009_02_001.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "まぁ、舵取りが面倒というのなら\nＳＴＡＲＴボタンで目的地を選ぶ事も出来ます",
-  "en": ""
+  "en": "Well, if steering is too much\ntrouble, you can also press\nSTART and choose a destination."
  },
  {
   "id": "sq009_02_001.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "船の中へ戻りたいのなら、\n×ボタンを押すといいでしょう",
-  "en": ""
+  "en": "If you'd like to go back inside the\nship, just press the Cross button."
  },
  {
   "id": "sq009_02_001.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "どうです、簡単でしょう？",
-  "en": ""
+  "en": "There. Simple, isn't it?"
  },
  {
   "id": "sq009_02_001.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうですか、航海をした経験は\nあったのかもしれませんね",
-  "en": ""
+  "en": "I see. Perhaps you've had some\nexperience of sailing, then."
  },
  {
   "id": "sq009_02_001.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、さっそく目的地へ向けて\n進行ですよ！",
-  "en": ""
+  "en": "Now then, full speed\nahead to our destination!"
  }
 ]

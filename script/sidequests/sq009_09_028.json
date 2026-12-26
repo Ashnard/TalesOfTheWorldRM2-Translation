@@ -4,60 +4,60 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "そう言えば、今の職業は如何ですか？\n他の職業も試したくなったら「転職」です。\n「転職」について少し説明しましょうか？",
-  "en": ""
+  "en": "By the way, how is your current\nclass? To try another, you \"Change\nClass\". Shall I explain a little?"
  },
  {
   "id": "sq009_09_028.001",
   "box": "choice",
   "jp": "説明をお願い",
-  "en": ""
+  "en": "Yes, please"
  },
  {
   "id": "sq009_09_028.002",
   "box": "choice",
   "jp": "説明はいい",
-  "en": ""
+  "en": "No, I'm fine"
  },
  {
   "id": "sq009_09_028.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "他の職業に転職したい時は、\nボクに話し掛けて\n「転職する」を選んで下さい",
-  "en": ""
+  "en": "When you want to change\nto another class, talk to me\nand choose \"Change Class\"."
  },
  {
   "id": "sq009_09_028.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "ただし、転職した時には\nレベルは引き継がれませんのでご注意を。\nレベルは職業毎に別だ、と解釈して下さい",
-  "en": ""
+  "en": "Note, however, that your level\ndoes not carry over. Think of each\nclass as having its own level."
  },
  {
   "id": "sq009_09_028.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "例えば「レベル５の剣士」の状態で、\n初めて格闘家に転職したら\n「レベル１の格闘家」になる、という感じで…",
-  "en": ""
+  "en": "Say a \"level 5 Swordsman\" becomes\na Fighter for the first time. You're\nnow a \"level 1 Fighter\"..."
  },
  {
   "id": "sq009_09_028.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "再び「剣士」を選ぶと、例え格闘家のレベルを\n１０まで上げたとしても、「レベル５の剣士」\nから剣士の再開となります",
-  "en": ""
+  "en": "Return to \"Swordsman\" and you're\na \"level 5 Swordsman\" again, even\nif your Fighter reached level 10."
  },
  {
   "id": "sq009_09_028.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "以上、よろしいですか？\nまあ、どの職業があなたにとって一番良いか\n色々試してみるのも良いでしょう",
-  "en": ""
+  "en": "That is all. Is it clear? Well, you\nmay as well try them all and see\nwhich class suits you best."
  },
  {
   "id": "sq009_09_028.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "そうですか…。\nまあ「転職」したい時は、\nいつでもボクに言って下さい",
-  "en": ""
+  "en": "I see... Well, whenever you want\nto \"Change Class\", just tell me."
  }
 ]

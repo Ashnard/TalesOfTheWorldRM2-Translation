@@ -3,40 +3,40 @@
   "id": "sq005_07_004.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq005_07_004.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq005_07_004.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら〜、こちらもちょうど\n薬膳鍋の用意が済んだところだったのよ",
-  "en": ""
+  "en": "Oh my! I've only just\nfinished getting my own\nHerbal Hot Pot ready, too."
  },
  {
   "id": "sq005_07_004.003",
   "speaker": "パニール",
   "box": "line",
   "jp": "これで、あなたが作ったのとあわせて、\nみんなに行き届くわ",
-  "en": ""
+  "en": "Together with what you\nmade, there's enough to\ngo around for everyone!"
  },
  {
   "id": "sq005_07_004.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "ふふふ。\nいつもあなたに助けられてばかりだわね",
-  "en": ""
+  "en": "Hehehe. You're always coming\nto my rescue, aren't you?"
  },
  {
   "id": "sq005_07_004.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "これを食べて、みんな元気になるでしょう。\nそれじゃ、今日はありがとうございます。\n食事の用意をしますね…",
-  "en": ""
+  "en": "This will put the spring back in\neveryone's step. Thank you for\ntoday. I'll go and set the table..."
  }
 ]

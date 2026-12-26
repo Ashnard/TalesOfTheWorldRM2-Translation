@@ -3,75 +3,75 @@
   "id": "sq000_08_007.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_08_007.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_08_007.002",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ほ、ほんと！？\n譲ってくれるの…？",
-  "en": ""
+  "en": "R-Really!? You'll let me have it...?"
  },
  {
   "id": "sq000_08_007.003",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ありがとう…、これがないと僕には\n世界の終わりが訪れるところ…",
-  "en": ""
+  "en": "Thank you... Without this,\nit would have been the\nend of the world for me..."
  },
  {
   "id": "sq000_08_007.004",
   "speaker": "イリア",
   "box": "line",
   "jp": "ちょっと、いいモン持ってるじゃ〜ん…。\nニ〜〜〜ク〜〜〜",
-  "en": ""
+  "en": "Well, well, look what YOU'VE\ngot there... Meeeeeat..."
  },
  {
   "id": "sq000_08_007.005",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そ、そうだよ。\nイリアが、た、食べたいだろうと\n思ってさ…",
-  "en": ""
+  "en": "Th-That's right. I thought you'd\nw-want to eat some, Illia..."
  },
  {
   "id": "sq000_08_007.006",
   "speaker": "スパーダ",
   "box": "line",
   "jp": "ルカ、何震えてんだ？",
-  "en": ""
+  "en": "Ruca, what are you shakin' for?"
  },
  {
   "id": "sq000_08_007.007",
   "speaker": "イリア",
   "box": "line",
   "jp": "あんまり肉不足で\nルカにかぶりつこうかと\n思ってたところよ",
-  "en": ""
+  "en": "I've been so starved for\nmeat, I was just thinking of\nsinking my teeth into Ruca."
  },
  {
   "id": "sq000_08_007.008",
   "speaker": "ルカ",
   "box": "line",
   "jp": "ヒィィ！！",
-  "en": ""
+  "en": "Eeeeek!!"
  },
  {
   "id": "sq000_08_007.009",
   "speaker": "イリア",
   "box": "line",
   "jp": "ジョーダンよ、ジョーダン。\nそれよか、肉焼いて食べようっと！\nグィヒヒヒヒヒヒ〜",
-  "en": ""
+  "en": "Kidding, I'm KIDDING. Anyway,\ntime to grill me some meat!\nGwehehehehehehe!"
  },
  {
   "id": "sq000_08_007.010",
   "speaker": "ルカ",
   "box": "line",
   "jp": "イリアの機嫌もよくなったし、\n譲ってくれたの、感謝するよ。\nありがとう、○○",
-  "en": ""
+  "en": "Illia's in a good mood again, and\nI'm really grateful you let me\nhave it. Thank you, ○○."
  }
 ]

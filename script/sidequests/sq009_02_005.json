@@ -4,32 +4,32 @@
   "speaker": "――――",
   "box": "line",
   "jp": "『モンスター図鑑』について\n説明を聞きますか？",
-  "en": ""
+  "en": "Would you like to hear\nabout the \"Monster List\"?"
  },
  {
   "id": "sq009_02_005.001",
   "box": "choice",
   "jp": "聞く",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "sq009_02_005.002",
   "box": "choice",
   "jp": "聞かない",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "sq009_02_005.003",
   "speaker": "――――",
   "box": "line",
   "jp": "『モンスター図鑑』には、\n戦ったモンスターの情報が記録されます",
-  "en": ""
+  "en": "The \"Monster List\" records\ninformation on the\nmonsters you have fought."
  },
  {
   "id": "sq009_02_005.004",
   "speaker": "――――",
   "box": "line",
   "jp": "ただし、外見以外の詳しい情報を集めるには\n『スペクタクルズ』などのアイテムで\n調べる必要があります",
-  "en": ""
+  "en": "To learn more than how they\nlook, though, you must examine\nthem with items like \"Spectacles\"."
  }
 ]

@@ -3,47 +3,47 @@
   "id": "sq000_00_014.000",
   "box": "choice",
   "jp": "渡す",
-  "en": ""
+  "en": "Hand them over"
  },
  {
   "id": "sq000_00_014.001",
   "box": "choice",
   "jp": "保留にする",
-  "en": ""
+  "en": "Hold on to them"
  },
  {
   "id": "sq000_00_014.002",
   "speaker": "ミント",
   "box": "line",
   "jp": "これは、ケルブラン菌…。\nえっ、もらってもいいんですか？",
-  "en": ""
+  "en": "This is Kelblan fungus...\nOh, may I really have it?"
  },
  {
   "id": "sq000_00_014.003",
   "speaker": "ミント",
   "box": "line",
   "jp": "助かります、○○さん",
-  "en": ""
+  "en": "That's a great help, ○○."
  },
  {
   "id": "sq000_00_014.004",
   "speaker": "ミント",
   "box": "line",
   "jp": "私の早とちりで\nまだ薬の材料が足りなかった事が\nわかったんです",
-  "en": ""
+  "en": "I spoke too soon. It turns\nout we still need more\ningredients for the medicine."
  },
  {
   "id": "sq000_00_014.005",
   "speaker": "クレス",
   "box": "line",
   "jp": "その足りなかった材料を\n採りに行こうと思ってたんだけど、\nこれがあれば大丈夫みたいだ",
-  "en": ""
+  "en": "We were about to go and gather\nthe ingredient we were missing,\nbut this should be all we need."
  },
  {
   "id": "sq000_00_014.006",
   "speaker": "クレス",
   "box": "line",
   "jp": "ありがとう。\nこれで、たくさんの人を助ける事が出来るよ",
-  "en": ""
+  "en": "Thank you. Now we can\nhelp a lot of people."
  }
 ]
