@@ -14,7 +14,7 @@ text or QA work. Run a skill script with `python -X utf8 tools/skill.py <script.
 - Text: `python -X utf8 tools/text.py test`; widths: `python -X utf8 tools/fit.py check` (`docs/boxes.tsv`)
 - Jump: `python -X utf8 tools/debug/jump.py setup --rom ISO`, then `regen`, `go SCENE` or `view "text"` (docs/re/debug.md)
 - Batches: `python -X utf8 tools/batches.py split | check bNNN | merge bNNN | fix FILE`
-- Release: not written yet (phase 9)
+- Release: `python -X utf8 tools/release.py --version X.Y` (patch + verify; phase 9)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
 ## Paths

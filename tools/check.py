@@ -12,6 +12,19 @@ from pathlib import Path
 import check_rom
 import disc
 
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def tests():
+    """Run tests/ (unittest); the pre-commit hook must reject a failing test there."""
+    if not (ROOT / "tests").is_dir():
+        return True
+    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"],
+                       cwd=ROOT, capture_output=True, text=True)
+    if r.returncode:
+        print(r.stdout + r.stderr)
+    return r.returncode == 0
+
 
 def main():
     check_rom.check()
@@ -19,7 +32,7 @@ def main():
     fit = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__).with_name("fit.py")), "check"])
     ok, seen, _ = disc.identity()
     print(f"identity {'ok' if ok else 'FAILED'}; {seen}")
-    if text.wait() | fit.wait() or not ok or seen["script"] != 1653:
+    if text.wait() | fit.wait() or not ok or seen["script"] != 1653 or not tests():
         sys.exit(1)
 
 
