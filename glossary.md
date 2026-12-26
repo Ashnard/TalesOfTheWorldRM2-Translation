@@ -1,7 +1,7 @@
 # Glossary - Tales of the World: Radiant Mythology 2
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
-Status: pilot, not yet approved by the user.
+Status: style and names approved with the pilot (D11). Rows marked ? are our own spelling.
 
 ## Rulings (options and reasons in docs/decisions.md)
 - Honorifics dropped, tone carried by wording; Western name order (D1).
@@ -35,6 +35,88 @@ Status: pilot, not yet approved by the user.
 | イリア・アニーミ | Illia Animi |  |  |  |
 | ルビア・ナトウィック | Rubia Natwick |  |  |  |
 | カイウス・クオールズ | Caius Qualls |  |  |  |
+| クレス | Cress |  |  |  |
+| チェスター | Chester |  |  |  |
+| ミント | Mint |  |  |  |
+| アーチェ | Arche |  |  |  |
+| すず | Suzu |  |  |  |
+| ダオス | Dhaos |  |  |  |
+| スタン | Stahn |  |  |  |
+| ルーティ | Rutee |  |  |  |
+| リオン | Leon |  |  |  |
+| フィリア | Philia |  |  |  |
+| ウッドロウ | Woodrow |  |  |  |
+| リリス | Lilith |  |  |  |
+| コングマン | Kongman |  |  |  |
+| カイル | Kyle |  |  |  |
+| リアラ | Reala |  |  |  |
+| ナナリー | Nanaly |  |  |  |
+| ハロルド | Harold |  |  |  |
+| バルバトス | Barbatos |  |  |  |
+| ロイド | Lloyd |  |  |  |
+| コレット | Colette |  |  |  |
+| ジーニアス | Genis |  |  |  |
+| リフィル | Raine |  |  |  |
+| クラトス | Kratos |  |  |  |
+| ゼロス | Zelos |  |  |  |
+| プレセア | Presea |  |  |  |
+| セルシウス | Celsius |  |  |  |
+| ヴェイグ | Veigue |  |  |  |
+| クレア | Claire |  |  |  |
+| ユージーン | Eugene |  |  |  |
+| アニー | Annie |  |  |  |
+| セネル | Senel |  |  |  |
+| クロエ | Chloe |  |  |  |
+| ルーク | Luke |  |  |  |
+| ティア | Tear |  |  |  |
+| ジェイド | Jade |  |  |  |
+| アニス | Anise |  |  |  |
+| アッシュ | Asch |  |  |  |
+| スパーダ | Spada |  |  |  |
+| ユーリ | Yuri |  |  |  |
+| エステル | Estelle |  |  |  |
+| エステリーゼ | Estellise |  |  |  |
+| ニアタ | Niata |  |  |  |
+| ゲーデ | Gede |  |  |  |
+| ジャニス | Janis |  |  |  |
+| ビクター | Victor |  |  |  |
+| パスカ・カノンノ | Pasca Kanonno |  |  |  |
+| エコー・フラワー | Echo Flower |  |  |  |
+| ショー・コーロン | Show Colon |  |  |  |
+| シロップ | Syrup |  |  |  |
+| ナディ構成員 | Nadi Member |  |  |  |
+| 傷ついた兵士 | Wounded Soldier |  |  |  |
+| 受付お姉さん | Receptionist |  |  |  |
+| アニス？ | Anise? |  |  |  |
+| クロエ？ | Chloe? |  |  |  |
+| ファラ？ | Farah? |  |  |  |
+| オーギュスト | Auguste |  |  |  |
+| レイチェル | Rachel |  |  |  |
+| ヴォイト | Voight |  |  |  |
+| ヴィヴィアン | Vivian |  |  |  |
+| ハルベリー | Halbery |  |  |  |
+| ステイサム | Statham |  |  |  |
+| ナオミ | Naomi |  |  |  |
+| ロビンライト | Robinwright |  |  |  |
+| ムスタファ | Mustafa |  |  |  |
+| マシュー | Matthew |  |  |  |
+| マギー | Maggie |  |  |  |
+| リチャード | Richard |  |  |  |
+| シーガル | Seagal |  |  |  |
+| ロッタ | Lotta |  |  |  |
+| ハーヴェイ | Harvey |  |  |  |
+| ウルスラ | Ursula |  |  |  |
+| ラザー | Lazar |  |  |  |
+| トラビス | Travis |  |  |  |
+| サンディ | Sandy |  |  |  |
+| イヅマル | Izumaru |  |  |  |
+| リュー・イー | Liu Yi |  |  |  |
+| アラニス | Alanis |  |  |  |
+| パイパー | Piper |  |  |  |
+| ペール | Pere |  |  |  |
+| マオ/ガイ | Mao/Guy |  |  |  |
+| ジャニス・カーン | Janis Kahn |  |  |  |
+| アイフリード | Aifread |  | Chat's pirate ancestor |  |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -44,7 +126,26 @@ Status: pilot, not yet approved by the user.
 | 操舵室 | Bridge |  |  |  |
 | 甲板 | deck |  | label: Deck |  |
 | 世界樹 | World Tree |  |  |  |
-| アメールの洞窟 | Amer Cave |  | place names here are sweets and drinks |  |
+| アメール | Amer |  | disc folder `cave_of_amer`; アメールの洞窟: Amer Cave |  |
+| グラニデ | Granide |  | this world |  |
+| グランマニエ | Grandmanier |  | ? the empire (皇国) | Granmanie |
+| サンゴの森 | Coral Woods |  | disc folder names from here to Negative Nest | Coral Forest |
+| 粘菌の巣 | Den of Mycetozoan |  |  |  |
+| ペリー鉱山 | Perry Mine |  |  |  |
+| レーズン火山 | Raisin Volcano |  |  |  |
+| ガレット森林区 | Galette Forest |  | the village: Galette |  |
+| 獄門洞 | Gokumondou |  |  |  |
+| ニアタ・モナド | Niata Monad |  |  |  |
+| チュロス | Churros |  | チュロス海底遺跡: Churros Ruins |  |
+| モスコビー砂漠 | Moscobe Desert |  |  |  |
+| マンダージ | Maandazi |  | マンダージ地下都市跡: Maandazi City ruins | Mandazi |
+| メスカル山脈 | Mezcal Mountains |  |  |  |
+| ネガティブ・ネスト/ネガティブネスト | Negative Nest |  |  |  |
+| ナパージュ | Nappage |  | village |  |
+| ロゼット | Rosette |  | village |  |
+| シブースト | Chiboust |  | village, destroyed |  |
+| カレンズ諸島 | Currants Islands |  | ? |  |
+| パスカ | Pasca |  | dead world |  |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -54,6 +155,26 @@ Status: pilot, not yet approved by the user.
 | ギルド | guild |  |  |  |
 | 海賊見習い | Novice Pirate |  | title |  |
 | ワールドマップ | World Map |  |  |  |
+| アドリビトム | Ad Libitum |  | the guild |  |
+| ナディ | Nadi |  |  |  |
+| ラルヴァ | ralva |  | ? energy; not "larva", which reads as an insect | larva, Larva |
+| レディアント | Radiant |  | arms of the Descender |  |
+| ナツナッツ | Natsunut |  | ? Panille's people |  |
+| ルチルブライト | Rutile Bright |  |  |  |
+| ルチルクォーツ | rutile quartz |  |  |  |
+| トライライト・モス/トライライトモス | trilight moss |  |  |  |
+| シード・ベッド | Seed Bed |  |  |  |
+| キメラ・クラスター | Chimera Cluster |  |  |  |
+| アイテール・アンテナ | Aether Antenna |  |  |  |
+| ガルド | Gald |  |  | Gold |
+| 穢れ流し | Cleansing |  | the rite; 穢れ流しの場: Place of Cleansing |  |
+| スペクタクルズ | Spectacles |  | item | Magic Lens |
+| アップルグミ | Apple Gel |  | gels: Apple, Orange, Lemon, Pine, Mix, Miracle | Gummy |
+| ライフボトル | Life Bottle |  |  |  |
+
+Not enforced: マナ mana; 負 negativity; 負の想念 negative thoughts; 精霊 spirit; 秘奥義 mystic arte; 奥義 arcane arte; 術 spell,
+技 arte; オーバーリミッツ Over Limit; 称号 title; 依頼 request; 名声 fame; 世界樹の落し子 child of the World Tree.
+Classes as in `script/system/names.json`; enemies as in `script/system/enemies.json`.
 
 ## Voices (from the pilot)
 | Who | Japanese | English |

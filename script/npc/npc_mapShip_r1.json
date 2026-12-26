@@ -3,18 +3,18 @@
   "id": "npc_mapShip_r1.000",
   "box": "other",
   "jp": "武器・防具屋",
-  "en": ""
+  "en": "Weapon and Armor Shop"
  },
  {
   "id": "npc_mapShip_r1.001",
   "box": "other",
   "jp": "道具屋",
-  "en": ""
+  "en": "Item Shop"
  },
  {
   "id": "npc_mapShip_r1.002",
   "box": "other",
   "jp": "グレードショップ",
-  "en": ""
+  "en": "Grade Shop"
  }
 ]

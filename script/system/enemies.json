@@ -591,1398 +591,1398 @@
   "id": "boot.413000",
   "box": "enemies",
   "jp": "無し",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "boot.413010",
   "box": "enemies",
   "jp": "クレス",
-  "en": ""
+  "en": "Cress"
  },
  {
   "id": "boot.413028",
   "box": "enemies",
   "jp": "チェスター",
-  "en": ""
+  "en": "Chester"
  },
  {
   "id": "boot.413044",
   "box": "enemies",
   "jp": "ミント",
-  "en": ""
+  "en": "Mint"
  },
  {
   "id": "boot.41305c",
   "box": "enemies",
   "jp": "アーチェ",
-  "en": ""
+  "en": "Arche"
  },
  {
   "id": "boot.413078",
   "box": "enemies",
   "jp": "すず",
-  "en": ""
+  "en": "Suzu"
  },
  {
   "id": "boot.413090",
   "box": "enemies",
   "jp": "ダオス",
-  "en": ""
+  "en": "Dhaos"
  },
  {
   "id": "boot.4130a8",
   "box": "enemies",
   "jp": "スタン",
-  "en": ""
+  "en": "Stahn"
  },
  {
   "id": "boot.4130c0",
   "box": "enemies",
   "jp": "ルーティ",
-  "en": ""
+  "en": "Rutee"
  },
  {
   "id": "boot.4130dc",
   "box": "enemies",
   "jp": "リオン",
-  "en": ""
+  "en": "Leon"
  },
  {
   "id": "boot.4130f4",
   "box": "enemies",
   "jp": "フィリア",
-  "en": ""
+  "en": "Philia"
  },
  {
   "id": "boot.413110",
   "box": "enemies",
   "jp": "ウッドロウ",
-  "en": ""
+  "en": "Woodrow"
  },
  {
   "id": "boot.41312c",
   "box": "enemies",
   "jp": "リリス",
-  "en": ""
+  "en": "Lilith"
  },
  {
   "id": "boot.413144",
   "box": "enemies",
   "jp": "コングマン",
-  "en": ""
+  "en": "Kongman"
  },
  {
   "id": "boot.413160",
   "box": "enemies",
   "jp": "リッド",
-  "en": ""
+  "en": "Reid"
  },
  {
   "id": "boot.413174",
   "box": "enemies",
   "jp": "ファラ",
-  "en": ""
+  "en": "Farah"
  },
  {
   "id": "boot.41318c",
   "box": "enemies",
   "jp": "キール",
-  "en": ""
+  "en": "Keele"
  },
  {
   "id": "boot.4131a4",
   "box": "enemies",
   "jp": "チャット",
-  "en": ""
+  "en": "Chat"
  },
  {
   "id": "boot.4131c0",
   "box": "enemies",
   "jp": "カイル",
-  "en": ""
+  "en": "Kyle"
  },
  {
   "id": "boot.4131d8",
   "box": "enemies",
   "jp": "リアラ",
-  "en": ""
+  "en": "Reala"
  },
  {
   "id": "boot.4131f0",
   "box": "enemies",
   "jp": "ナナリー",
-  "en": ""
+  "en": "Nanaly"
  },
  {
   "id": "boot.41320c",
   "box": "enemies",
   "jp": "ハロルド",
-  "en": ""
+  "en": "Harold"
  },
  {
   "id": "boot.413228",
   "box": "enemies",
   "jp": "バルバトス",
-  "en": ""
+  "en": "Barbatos"
  },
  {
   "id": "boot.413248",
   "box": "enemies",
   "jp": "ロイド",
-  "en": ""
+  "en": "Lloyd"
  },
  {
   "id": "boot.413260",
   "box": "enemies",
   "jp": "コレット",
-  "en": ""
+  "en": "Colette"
  },
  {
   "id": "boot.41327c",
   "box": "enemies",
   "jp": "ジーニアス",
-  "en": ""
+  "en": "Genis"
  },
  {
   "id": "boot.413298",
   "box": "enemies",
   "jp": "リフィル",
-  "en": ""
+  "en": "Raine"
  },
  {
   "id": "boot.4132b4",
   "box": "enemies",
   "jp": "クラトス",
-  "en": ""
+  "en": "Kratos"
  },
  {
   "id": "boot.4132d0",
   "box": "enemies",
   "jp": "ゼロス",
-  "en": ""
+  "en": "Zelos"
  },
  {
   "id": "boot.4132e8",
   "box": "enemies",
   "jp": "プレセア",
-  "en": ""
+  "en": "Presea"
  },
  {
   "id": "boot.413304",
   "box": "enemies",
   "jp": "セルシウス",
-  "en": ""
+  "en": "Celsius"
  },
  {
   "id": "boot.413320",
   "box": "enemies",
   "jp": "ヴェイグ",
-  "en": ""
+  "en": "Veigue"
  },
  {
   "id": "boot.41333c",
   "box": "enemies",
   "jp": "クレア",
-  "en": ""
+  "en": "Claire"
  },
  {
   "id": "boot.413354",
   "box": "enemies",
   "jp": "ユージーン",
-  "en": ""
+  "en": "Eugene"
  },
  {
   "id": "boot.413370",
   "box": "enemies",
   "jp": "マオ",
-  "en": ""
+  "en": "Mao"
  },
  {
   "id": "boot.413384",
   "box": "enemies",
   "jp": "アニー",
-  "en": ""
+  "en": "Annie"
  },
  {
   "id": "boot.41339c",
   "box": "enemies",
   "jp": "セネル",
-  "en": ""
+  "en": "Senel"
  },
  {
   "id": "boot.4133b4",
   "box": "enemies",
   "jp": "クロエ",
-  "en": ""
+  "en": "Chloe"
  },
  {
   "id": "boot.4133cc",
   "box": "enemies",
   "jp": "ルーク",
-  "en": ""
+  "en": "Luke"
  },
  {
   "id": "boot.4133e4",
   "box": "enemies",
   "jp": "ティア",
-  "en": ""
+  "en": "Tear"
  },
  {
   "id": "boot.4133fc",
   "box": "enemies",
   "jp": "ガイ",
-  "en": ""
+  "en": "Guy"
  },
  {
   "id": "boot.413410",
   "box": "enemies",
   "jp": "ジェイド",
-  "en": ""
+  "en": "Jade"
  },
  {
   "id": "boot.41342c",
   "box": "enemies",
   "jp": "アニス",
-  "en": ""
+  "en": "Anise"
  },
  {
   "id": "boot.413444",
   "box": "enemies",
   "jp": "アッシュ",
-  "en": ""
+  "en": "Asch"
  },
  {
   "id": "boot.413460",
   "box": "enemies",
   "jp": "カイウス",
-  "en": ""
+  "en": "Caius"
  },
  {
   "id": "boot.41347c",
   "box": "enemies",
   "jp": "ルビア",
-  "en": ""
+  "en": "Rubia"
  },
  {
   "id": "boot.413494",
   "box": "enemies",
   "jp": "ルカ",
-  "en": ""
+  "en": "Ruca"
  },
  {
   "id": "boot.4134ac",
   "box": "enemies",
   "jp": "イリア",
-  "en": ""
+  "en": "Illia"
  },
  {
   "id": "boot.4134c4",
   "box": "enemies",
   "jp": "スパーダ",
-  "en": ""
+  "en": "Spada"
  },
  {
   "id": "boot.4134e0",
   "box": "enemies",
   "jp": "カノンノ",
-  "en": ""
+  "en": "Kanonno"
  },
  {
   "id": "boot.4134fc",
   "box": "enemies",
   "jp": "ユーリ",
-  "en": ""
+  "en": "Yuri"
  },
  {
   "id": "boot.413514",
   "box": "enemies",
   "jp": "エステル",
-  "en": ""
+  "en": "Estelle"
  },
  {
   "id": "boot.413530",
   "box": "enemies",
   "jp": "男：戦士",
-  "en": ""
+  "en": "Warrior (M)"
  },
  {
   "id": "boot.413544",
   "box": "enemies",
   "jp": "女：戦士",
-  "en": ""
+  "en": "Warrior (F)"
  },
  {
   "id": "boot.413558",
   "box": "enemies",
   "jp": "男：剣士",
-  "en": ""
+  "en": "Swordsman (M)"
  },
  {
   "id": "boot.41356c",
   "box": "enemies",
   "jp": "女：剣士",
-  "en": ""
+  "en": "Swordsman (F)"
  },
  {
   "id": "boot.413580",
   "box": "enemies",
   "jp": "男：魔法剣士",
-  "en": ""
+  "en": "Spellblade (M)"
  },
  {
   "id": "boot.413598",
   "box": "enemies",
   "jp": "女：魔法剣士",
-  "en": ""
+  "en": "Spellblade (F)"
  },
  {
   "id": "boot.4135b0",
   "box": "enemies",
   "jp": "男：格闘家",
-  "en": ""
+  "en": "Fighter (M)"
  },
  {
   "id": "boot.4135c4",
   "box": "enemies",
   "jp": "女：格闘家",
-  "en": ""
+  "en": "Fighter (F)"
  },
  {
   "id": "boot.4135d8",
   "box": "enemies",
   "jp": "男：狩人",
-  "en": ""
+  "en": "Hunter (M)"
  },
  {
   "id": "boot.4135ec",
   "box": "enemies",
   "jp": "女：狩人",
-  "en": ""
+  "en": "Hunter (F)"
  },
  {
   "id": "boot.413600",
   "box": "enemies",
   "jp": "男：盗賊",
-  "en": ""
+  "en": "Thief (M)"
  },
  {
   "id": "boot.413614",
   "box": "enemies",
   "jp": "女：盗賊",
-  "en": ""
+  "en": "Thief (F)"
  },
  {
   "id": "boot.413628",
   "box": "enemies",
   "jp": "男：忍者",
-  "en": ""
+  "en": "Ninja (M)"
  },
  {
   "id": "boot.41363c",
   "box": "enemies",
   "jp": "女：忍者",
-  "en": ""
+  "en": "Ninja (F)"
  },
  {
   "id": "boot.413650",
   "box": "enemies",
   "jp": "男：魔術師",
-  "en": ""
+  "en": "Mage (M)"
  },
  {
   "id": "boot.413664",
   "box": "enemies",
   "jp": "女：魔術師",
-  "en": ""
+  "en": "Mage (F)"
  },
  {
   "id": "boot.413678",
   "box": "enemies",
   "jp": "男：僧侶",
-  "en": ""
+  "en": "Priest (M)"
  },
  {
   "id": "boot.41368c",
   "box": "enemies",
   "jp": "女：僧侶",
-  "en": ""
+  "en": "Priest (F)"
  },
  {
   "id": "boot.4136a0",
   "box": "enemies",
   "jp": "男：ビショップ",
-  "en": ""
+  "en": "Bishop (M)"
  },
  {
   "id": "boot.4136b8",
   "box": "enemies",
   "jp": "女：ビショップ",
-  "en": ""
+  "en": "Bishop (F)"
  },
  {
   "id": "boot.4136d0",
   "box": "enemies",
   "jp": "男：双剣士",
-  "en": ""
+  "en": "Dual Blade (M)"
  },
  {
   "id": "boot.4136e4",
   "box": "enemies",
   "jp": "女：双剣士",
-  "en": ""
+  "en": "Dual Blade (F)"
  },
  {
   "id": "boot.4136f8",
   "box": "enemies",
   "jp": "男：大剣士",
-  "en": ""
+  "en": "Great Blade (M)"
  },
  {
   "id": "boot.41370c",
   "box": "enemies",
   "jp": "女：大剣士",
-  "en": ""
+  "en": "Great Blade (F)"
  },
  {
   "id": "boot.413720",
   "box": "enemies",
   "jp": "男：モンク",
-  "en": ""
+  "en": "Monk (M)"
  },
  {
   "id": "boot.413734",
   "box": "enemies",
   "jp": "女：モンク",
-  "en": ""
+  "en": "Monk (F)"
  },
  {
   "id": "boot.413748",
   "box": "enemies",
   "jp": "男：パイレーツ",
-  "en": ""
+  "en": "Pirate (M)"
  },
  {
   "id": "boot.413760",
   "box": "enemies",
   "jp": "女：パイレーツ",
-  "en": ""
+  "en": "Pirate (F)"
  },
  {
   "id": "boot.413778",
   "box": "enemies",
   "jp": "男：聖騎士",
-  "en": ""
+  "en": "Paladin (M)"
  },
  {
   "id": "boot.41378c",
   "box": "enemies",
   "jp": "女：聖騎士",
-  "en": ""
+  "en": "Paladin (F)"
  },
  {
   "id": "boot.4137a0",
   "box": "enemies",
   "jp": "ゲコゲコ",
-  "en": ""
+  "en": "Gekogeko"
  },
  {
   "id": "boot.4137b4",
   "box": "enemies",
   "jp": "レドゲコ",
-  "en": ""
+  "en": "Red Geko"
  },
  {
   "id": "boot.4137c8",
   "box": "enemies",
   "jp": "ゲルゲコ",
-  "en": ""
+  "en": "Gel Geko"
  },
  {
   "id": "boot.4137dc",
   "box": "enemies",
   "jp": "オタオタ",
-  "en": ""
+  "en": "Otaota"
  },
  {
   "id": "boot.4137f0",
   "box": "enemies",
   "jp": "オタブル",
-  "en": ""
+  "en": "Ota Blue"
  },
  {
   "id": "boot.413804",
   "box": "enemies",
   "jp": "オタレド",
-  "en": ""
+  "en": "Ota Red"
  },
  {
   "id": "boot.413818",
   "box": "enemies",
   "jp": "チャージトータス",
-  "en": ""
+  "en": "Charge Tortoise"
  },
  {
   "id": "boot.41383c",
   "box": "enemies",
   "jp": "タイラントタス",
-  "en": ""
+  "en": "Tyrant Tortoise"
  },
  {
   "id": "boot.413854",
   "box": "enemies",
   "jp": "ネコント",
-  "en": ""
+  "en": "Neconto"
  },
  {
   "id": "boot.413868",
   "box": "enemies",
   "jp": "ウオント",
-  "en": ""
+  "en": "Wonto"
  },
  {
   "id": "boot.41387c",
   "box": "enemies",
   "jp": "コリュンティス",
-  "en": ""
+  "en": "Corynthis"
  },
  {
   "id": "boot.413894",
   "box": "enemies",
   "jp": "キアノランティス",
-  "en": ""
+  "en": "Cyanolanthis"
  },
  {
   "id": "boot.4138b0",
   "box": "enemies",
   "jp": "ゲオプシティス",
-  "en": ""
+  "en": "Geopsitis"
  },
  {
   "id": "boot.4138c8",
   "box": "enemies",
   "jp": "バシリスク",
-  "en": ""
+  "en": "Basilisk"
  },
  {
   "id": "boot.4138dc",
   "box": "enemies",
   "jp": "サラマンダー",
-  "en": ""
+  "en": "Salamander"
  },
  {
   "id": "boot.4138f4",
   "box": "enemies",
   "jp": "アイスリザード",
-  "en": ""
+  "en": "Ice Lizard"
  },
  {
   "id": "boot.41390c",
   "box": "enemies",
   "jp": "ウルフ",
-  "en": ""
+  "en": "Wolf"
  },
  {
   "id": "boot.41391c",
   "box": "enemies",
   "jp": "ガルムウルフ",
-  "en": ""
+  "en": "Garm Wolf"
  },
  {
   "id": "boot.413934",
   "box": "enemies",
   "jp": "アイスウルフ",
-  "en": ""
+  "en": "Ice Wolf"
  },
  {
   "id": "boot.41394c",
   "box": "enemies",
   "jp": "ナイトレイド",
-  "en": ""
+  "en": "Night Raid"
  },
  {
   "id": "boot.413964",
   "box": "enemies",
   "jp": "アックスビーク",
-  "en": ""
+  "en": "Axe Beak"
  },
  {
   "id": "boot.41397c",
   "box": "enemies",
   "jp": "ハチェットビーク",
-  "en": ""
+  "en": "Hatchet Beak"
  },
  {
   "id": "boot.413998",
   "box": "enemies",
   "jp": "グロスベルヴァ",
-  "en": ""
+  "en": "Gross Belva"
  },
  {
   "id": "boot.4139b8",
   "box": "enemies",
   "jp": "グレルホルン",
-  "en": ""
+  "en": "Grellhorn"
  },
  {
   "id": "boot.4139d0",
   "box": "enemies",
   "jp": "サイノッサス",
-  "en": ""
+  "en": "Rhinossus"
  },
  {
   "id": "boot.4139e8",
   "box": "enemies",
   "jp": "アマードボア",
-  "en": ""
+  "en": "Armored Boar"
  },
  {
   "id": "boot.413a00",
   "box": "enemies",
   "jp": "エレノッサス",
-  "en": ""
+  "en": "Elenossus"
  },
  {
   "id": "boot.413a18",
   "box": "enemies",
   "jp": "ストーンゴレム",
-  "en": ""
+  "en": "Stone Golem"
  },
  {
   "id": "boot.413a38",
   "box": "enemies",
   "jp": "ラーヴァゴレム",
-  "en": ""
+  "en": "Lava Golem"
  },
  {
   "id": "boot.413a50",
   "box": "enemies",
   "jp": "ウドゴレム",
-  "en": ""
+  "en": "Wood Golem"
  },
  {
   "id": "boot.413a64",
   "box": "enemies",
   "jp": "クラブス",
-  "en": ""
+  "en": "Crabs"
  },
  {
   "id": "boot.413a78",
   "box": "enemies",
   "jp": "ドレッドクラブ",
-  "en": ""
+  "en": "Dread Crab"
  },
  {
   "id": "boot.413a90",
   "box": "enemies",
   "jp": "キラービー",
-  "en": ""
+  "en": "Killer Bee"
  },
  {
   "id": "boot.413aac",
   "box": "enemies",
   "jp": "デスビー",
-  "en": ""
+  "en": "Death Bee"
  },
  {
   "id": "boot.413ac0",
   "box": "enemies",
   "jp": "デスビーナイツ",
-  "en": ""
+  "en": "Death Bee Knight"
  },
  {
   "id": "boot.413ad8",
   "box": "enemies",
   "jp": "ポルターガイスト",
-  "en": ""
+  "en": "Poltergeist"
  },
  {
   "id": "boot.413af4",
   "box": "enemies",
   "jp": "ラップオン",
-  "en": ""
+  "en": "Rap-On"
  },
  {
   "id": "boot.413b08",
   "box": "enemies",
   "jp": "サンドワーム",
-  "en": ""
+  "en": "Sandworm"
  },
  {
   "id": "boot.413b20",
   "box": "enemies",
   "jp": "ロックワーム",
-  "en": ""
+  "en": "Rockworm"
  },
  {
   "id": "boot.413b38",
   "box": "enemies",
   "jp": "ガーゴイル",
-  "en": ""
+  "en": "Gargoyle"
  },
  {
   "id": "boot.413b4c",
   "box": "enemies",
   "jp": "ミラゴイル",
-  "en": ""
+  "en": "Mirrorgoyle"
  },
  {
   "id": "boot.413b60",
   "box": "enemies",
   "jp": "ペデスタル",
-  "en": ""
+  "en": "Pedestal"
  },
  {
   "id": "boot.413b7c",
   "box": "enemies",
   "jp": "ドレステブル",
-  "en": ""
+  "en": "Dress Table"
  },
  {
   "id": "boot.413b94",
   "box": "enemies",
   "jp": "スティンローパー",
-  "en": ""
+  "en": "Sting Roper"
  },
  {
   "id": "boot.413bb0",
   "box": "enemies",
   "jp": "レッドローパー",
-  "en": ""
+  "en": "Red Roper"
  },
  {
   "id": "boot.413bc8",
   "box": "enemies",
   "jp": "グリーンローパー",
-  "en": ""
+  "en": "Green Roper"
  },
  {
   "id": "boot.413be4",
   "box": "enemies",
   "jp": "メデューサローパー",
-  "en": ""
+  "en": "Medusa Roper"
  },
  {
   "id": "boot.413c00",
   "box": "enemies",
   "jp": "フォッシル",
-  "en": ""
+  "en": "Fossil"
  },
  {
   "id": "boot.413c14",
   "box": "enemies",
   "jp": "グリロックル",
-  "en": ""
+  "en": "Greenrockle"
  },
  {
   "id": "boot.413c2c",
   "box": "enemies",
   "jp": "ロックル",
-  "en": ""
+  "en": "Rockle"
  },
  {
   "id": "boot.413c40",
   "box": "enemies",
   "jp": "ライニネール",
-  "en": ""
+  "en": "Rhinenail"
  },
  {
   "id": "boot.413c58",
   "box": "enemies",
   "jp": "バット",
-  "en": ""
+  "en": "Bat"
  },
  {
   "id": "boot.413c68",
   "box": "enemies",
   "jp": "フレイムバット",
-  "en": ""
+  "en": "Flame Bat"
  },
  {
   "id": "boot.413c80",
   "box": "enemies",
   "jp": "アイスバット",
-  "en": ""
+  "en": "Ice Bat"
  },
  {
   "id": "boot.413c98",
   "box": "enemies",
   "jp": "ポイズンバット",
-  "en": ""
+  "en": "Poison Bat"
  },
  {
   "id": "boot.413cb0",
   "box": "enemies",
   "jp": "ガルーダ",
-  "en": ""
+  "en": "Garuda"
  },
  {
   "id": "boot.413cc4",
   "box": "enemies",
   "jp": "グラスルーダ",
-  "en": ""
+  "en": "Grassruda"
  },
  {
   "id": "boot.413cdc",
   "box": "enemies",
   "jp": "ナイトオウル",
-  "en": ""
+  "en": "Night Owl"
  },
  {
   "id": "boot.413cf4",
   "box": "enemies",
   "jp": "ウッドルーダ",
-  "en": ""
+  "en": "Woodruda"
  },
  {
   "id": "boot.413d0c",
   "box": "enemies",
   "jp": "チュンチュン",
-  "en": ""
+  "en": "Chunchun"
  },
  {
   "id": "boot.413d24",
   "box": "enemies",
   "jp": "ボーボー",
-  "en": ""
+  "en": "Bobo"
  },
  {
   "id": "boot.413d38",
   "box": "enemies",
   "jp": "ワイバーン",
-  "en": ""
+  "en": "Wyvern"
  },
  {
   "id": "boot.413d4c",
   "box": "enemies",
   "jp": "ドレイク",
-  "en": ""
+  "en": "Drake"
  },
  {
   "id": "boot.413d60",
   "box": "enemies",
   "jp": "コパン",
-  "en": ""
+  "en": "Kopan"
  },
  {
   "id": "boot.413d78",
   "box": "enemies",
   "jp": "ウリボア",
-  "en": ""
+  "en": "Uriboar"
  },
  {
   "id": "boot.413d8c",
   "box": "enemies",
   "jp": "チューパン",
-  "en": ""
+  "en": "Chupan"
  },
  {
   "id": "boot.413da8",
   "box": "enemies",
   "jp": "ローボア",
-  "en": ""
+  "en": "Lowboar"
  },
  {
   "id": "boot.413dbc",
   "box": "enemies",
   "jp": "デカパン",
-  "en": ""
+  "en": "Dekapan"
  },
  {
   "id": "boot.413dd8",
   "box": "enemies",
   "jp": "ブーボア",
-  "en": ""
+  "en": "Booboar"
  },
  {
   "id": "boot.413dec",
   "box": "enemies",
   "jp": "イエティ",
-  "en": ""
+  "en": "Yeti"
  },
  {
   "id": "boot.413e08",
   "box": "enemies",
   "jp": "ベヒモス",
-  "en": ""
+  "en": "Behemoth"
  },
  {
   "id": "boot.413e1c",
   "box": "enemies",
   "jp": "ジャバウォック",
-  "en": ""
+  "en": "Jabberwock"
  },
  {
   "id": "boot.413e34",
   "box": "enemies",
   "jp": "ゾンビ",
-  "en": ""
+  "en": "Zombie"
  },
  {
   "id": "boot.413e44",
   "box": "enemies",
   "jp": "グール",
-  "en": ""
+  "en": "Ghoul"
  },
  {
   "id": "boot.413e54",
   "box": "enemies",
   "jp": "スケルトン",
-  "en": ""
+  "en": "Skeleton"
  },
  {
   "id": "boot.413e68",
   "box": "enemies",
   "jp": "スケルトンウォリア",
-  "en": ""
+  "en": "Skeleton Warrior"
  },
  {
   "id": "boot.413e84",
   "box": "enemies",
   "jp": "マンドラゴラ",
-  "en": ""
+  "en": "Mandragora"
  },
  {
   "id": "boot.413e9c",
   "box": "enemies",
   "jp": "ラフレシアン",
-  "en": ""
+  "en": "Rafflesian"
  },
  {
   "id": "boot.413eb4",
   "box": "enemies",
   "jp": "カクトゥス",
-  "en": ""
+  "en": "Cactus"
  },
  {
   "id": "boot.413ec8",
   "box": "enemies",
   "jp": "マンドロテン",
-  "en": ""
+  "en": "Mandroten"
  },
  {
   "id": "boot.413ee0",
   "box": "enemies",
   "jp": "トレント",
-  "en": ""
+  "en": "Treant"
  },
  {
   "id": "boot.413ef4",
   "box": "enemies",
   "jp": "スノウトレント",
-  "en": ""
+  "en": "Snow Treant"
  },
  {
   "id": "boot.413f0c",
   "box": "enemies",
   "jp": "プチプリ",
-  "en": ""
+  "en": "Petit Puri"
  },
  {
   "id": "boot.413f20",
   "box": "enemies",
   "jp": "ヒラリス",
-  "en": ""
+  "en": "Hilaris"
  },
  {
   "id": "boot.413f34",
   "box": "enemies",
   "jp": "ムスシプラ",
-  "en": ""
+  "en": "Muscipula"
  },
  {
   "id": "boot.413f48",
   "box": "enemies",
   "jp": "ヘテロドクサ",
-  "en": ""
+  "en": "Heterodoxa"
  },
  {
   "id": "boot.413f60",
   "box": "enemies",
   "jp": "ファイアスピリッツ",
-  "en": ""
+  "en": "Fire Spirits"
  },
  {
   "id": "boot.413f7c",
   "box": "enemies",
   "jp": "アイススピリッツ",
-  "en": ""
+  "en": "Ice Spirits"
  },
  {
   "id": "boot.413f98",
   "box": "enemies",
   "jp": "ウィンドスピリッツ",
-  "en": ""
+  "en": "Wind Spirits"
  },
  {
   "id": "boot.413fb4",
   "box": "enemies",
   "jp": "ブリーズスピリッツ",
-  "en": ""
+  "en": "Breeze Spirits"
  },
  {
   "id": "boot.413fd0",
   "box": "enemies",
   "jp": "ストムトータス",
-  "en": ""
+  "en": "Storm Tortoise"
  },
  {
   "id": "boot.413fe8",
   "box": "enemies",
   "jp": "シャーキン",
-  "en": ""
+  "en": "Sharkin"
  },
  {
   "id": "boot.413ffc",
   "box": "enemies",
   "jp": "サンドファング",
-  "en": ""
+  "en": "Sand Fang"
  },
  {
   "id": "boot.414014",
   "box": "enemies",
   "jp": "デスシーカー",
-  "en": ""
+  "en": "Death Seeker"
  },
  {
   "id": "boot.41402c",
   "box": "enemies",
   "jp": "ネガティブファング",
-  "en": ""
+  "en": "Negative Fang"
  },
  {
   "id": "boot.414048",
   "box": "enemies",
   "jp": "ネガティブシザー",
-  "en": ""
+  "en": "Negative Scissor"
  },
  {
   "id": "boot.414064",
   "box": "enemies",
   "jp": "バルムンクラブ",
-  "en": ""
+  "en": "Balmung Crab"
  },
  {
   "id": "boot.41407c",
   "box": "enemies",
   "jp": "シャドウガイスト",
-  "en": ""
+  "en": "Shadowgeist"
  },
  {
   "id": "boot.414098",
   "box": "enemies",
   "jp": "リヴァイアサン",
-  "en": ""
+  "en": "Leviathan"
  },
  {
   "id": "boot.4140b0",
   "box": "enemies",
   "jp": "ストーンシーサー",
-  "en": ""
+  "en": "Stone Shisa"
  },
  {
   "id": "boot.4140cc",
   "box": "enemies",
   "jp": "シーサーチェスト",
-  "en": ""
+  "en": "Shisa Chest"
  },
  {
   "id": "boot.4140e8",
   "box": "enemies",
   "jp": "ウォーターバット",
-  "en": ""
+  "en": "Water Bat"
  },
  {
   "id": "boot.414104",
   "box": "enemies",
   "jp": "ウインドバット",
-  "en": ""
+  "en": "Wind Bat"
  },
  {
   "id": "boot.41411c",
   "box": "enemies",
   "jp": "ザーザー",
-  "en": ""
+  "en": "Zaza"
  },
  {
   "id": "boot.414130",
   "box": "enemies",
   "jp": "グザファン",
-  "en": ""
+  "en": "Xaphan"
  },
  {
   "id": "boot.414144",
   "box": "enemies",
   "jp": "ワイト",
-  "en": ""
+  "en": "Wight"
  },
  {
   "id": "boot.414154",
   "box": "enemies",
   "jp": "リターナー",
-  "en": ""
+  "en": "Returner"
  },
  {
   "id": "boot.414168",
   "box": "enemies",
   "jp": "テンプルバトラー",
-  "en": ""
+  "en": "Temple Battler"
  },
  {
   "id": "boot.414184",
   "box": "enemies",
   "jp": "テンプルガード",
-  "en": ""
+  "en": "Temple Guard"
  },
  {
   "id": "boot.41419c",
   "box": "enemies",
   "jp": "ドライアド",
-  "en": ""
+  "en": "Dryad"
  },
  {
   "id": "boot.4141b0",
   "box": "enemies",
   "jp": "ブラッサム",
-  "en": ""
+  "en": "Blossom"
  },
  {
   "id": "boot.4141c4",
   "box": "enemies",
   "jp": "ネガティブプラント",
-  "en": ""
+  "en": "Negative Plant"
  },
  {
   "id": "boot.4141e0",
   "box": "enemies",
   "jp": "エンシェントライガ",
-  "en": ""
+  "en": "Ancient Liger"
  },
  {
   "id": "boot.414204",
   "box": "enemies",
   "jp": "デカラビアス",
-  "en": ""
+  "en": "Decarabias"
  },
  {
   "id": "boot.414224",
   "box": "enemies",
   "jp": "アンキュラブルプ",
-  "en": ""
+  "en": "Incurable Bulb"
  },
  {
   "id": "boot.414240",
   "box": "enemies",
   "jp": "ブルプ",
-  "en": ""
+  "en": "Bulb"
  },
  {
   "id": "boot.414250",
   "box": "enemies",
   "jp": "ケイブレックス",
-  "en": ""
+  "en": "Cave Rex"
  },
  {
   "id": "boot.414270",
   "box": "enemies",
   "jp": "ティランピオン",
-  "en": ""
+  "en": "Tyrampion"
  },
  {
   "id": "boot.414288",
   "box": "enemies",
   "jp": "ユニセロス",
-  "en": ""
+  "en": "Uniceros"
  },
  {
   "id": "boot.41429c",
   "box": "enemies",
   "jp": "フィアブロンク",
-  "en": ""
+  "en": "Fearbronc"
  },
  {
   "id": "boot.4142b4",
   "box": "enemies",
   "jp": "ゲーデ",
-  "en": ""
+  "en": "Gede"
  },
  {
   "id": "boot.4142c4",
   "box": "enemies",
   "jp": "デウスエクスマキナ",
-  "en": ""
+  "en": "Deus Ex Machina"
  },
  {
   "id": "boot.4142e0",
   "box": "enemies",
   "jp": "ネガ・アニス",
-  "en": ""
+  "en": "Nega Anise"
  },
  {
   "id": "boot.4142f8",
   "box": "enemies",
   "jp": "ネガ・ファラ",
-  "en": ""
+  "en": "Nega Farah"
  },
  {
   "id": "boot.414310",
   "box": "enemies",
   "jp": "ネガ・クロエ",
-  "en": ""
+  "en": "Nega Chloe"
  },
  {
   "id": "boot.414328",
   "box": "enemies",
   "jp": "デカオタ",
-  "en": ""
+  "en": "Big Ota"
  },
  {
   "id": "boot.414334",
   "box": "enemies",
   "jp": "デカコパン",
-  "en": ""
+  "en": "Big Kopan"
  },
  {
   "id": "boot.414340",
   "box": "enemies",
   "jp": "ミニデカパン",
-  "en": ""
+  "en": "Mini Dekapan"
  },
  {
   "id": "boot.414350",
   "box": "enemies",
   "jp": "デカウオント",
-  "en": ""
+  "en": "Big Wonto"
  },
  {
   "id": "boot.414360",
   "box": "enemies",
   "jp": "デカプリ",
-  "en": ""
+  "en": "Big Puri"
  },
  {
   "id": "boot.41436c",
   "box": "enemies",
   "jp": "ドウラクラブ",
-  "en": ""
+  "en": "Doula Crab"
  },
  {
   "id": "boot.41437c",
   "box": "enemies",
   "jp": "Ｒウォーリア",
-  "en": ""
+  "en": "R. Warrior"
  },
  {
   "id": "boot.414398",
   "box": "enemies",
   "jp": "Ｒフェンサー",
-  "en": ""
+  "en": "R. Fencer"
  },
  {
   "id": "boot.4143b4",
   "box": "enemies",
   "jp": "Ｒマジックフェンサー",
-  "en": ""
+  "en": "R. Magic Fencer"
  },
  {
   "id": "boot.4143d8",
   "box": "enemies",
   "jp": "Ｒグラップラー",
-  "en": ""
+  "en": "R. Grappler"
  },
  {
   "id": "boot.4143f4",
   "box": "enemies",
   "jp": "Ｒアーチャー",
-  "en": ""
+  "en": "R. Archer"
  },
  {
   "id": "boot.414410",
   "box": "enemies",
   "jp": "Ｒシーフ",
-  "en": ""
+  "en": "R. Thief"
  },
  {
   "id": "boot.414428",
   "box": "enemies",
   "jp": "Ｒニンジャ",
-  "en": ""
+  "en": "R. Ninja"
  },
  {
   "id": "boot.414440",
   "box": "enemies",
   "jp": "Ｒウィザード",
-  "en": ""
+  "en": "R. Wizard"
  },
  {
   "id": "boot.41445c",
   "box": "enemies",
   "jp": "Ｒヒーラー",
-  "en": ""
+  "en": "R. Healer"
  },
  {
   "id": "boot.414474",
   "box": "enemies",
   "jp": "Ｒセージ",
-  "en": ""
+  "en": "R. Sage"
  },
  {
   "id": "boot.41448c",
   "box": "enemies",
   "jp": "Ｒデュアルフェンサー",
-  "en": ""
+  "en": "R. Dual Fencer"
  },
  {
   "id": "boot.4144b0",
   "box": "enemies",
   "jp": "Ｒラージフェンサー",
-  "en": ""
+  "en": "R. Large Fencer"
  },
  {
   "id": "boot.4144d0",
   "box": "enemies",
   "jp": "Ｒモンク",
-  "en": ""
+  "en": "R. Monk"
  },
  {
   "id": "boot.4144e8",
   "box": "enemies",
   "jp": "Ｒパイレーツ",
-  "en": ""
+  "en": "R. Pirate"
  },
  {
   "id": "boot.414504",
   "box": "enemies",
   "jp": "Ｒパラディン",
-  "en": ""
+  "en": "R. Paladin"
  },
  {
   "id": "boot.4145d4",
   "box": "enemies",
   "jp": "ゴールドナイト",
-  "en": ""
+  "en": "Gold Knight"
  },
  {
   "id": "boot.4145f0",
   "box": "enemies",
   "jp": "ヴァルキュリア",
-  "en": ""
+  "en": "Valkyrie"
  },
  {
   "id": "boot.41460c",
   "box": "enemies",
   "jp": "スーパーチキン",
-  "en": ""
+  "en": "Super Chicken"
  },
  {
   "id": "boot.414628",
   "box": "enemies",
   "jp": "ハイパーカエル",
-  "en": ""
+  "en": "Hyper Frog"
  },
  {
   "id": "boot.41464c",
   "box": "enemies",
   "jp": "受付嬢",
-  "en": ""
+  "en": "Receptionist"
  }
 ]

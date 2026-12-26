@@ -3,13 +3,13 @@
   "id": "boot.41da54",
   "box": "titles",
   "jp": "記憶喪失",
-  "en": ""
+  "en": "Amnesiac"
  },
  {
   "id": "boot.41da60",
   "box": "titles",
   "jp": "何も思い出せない…",
-  "en": ""
+  "en": "I can't remember anything..."
  },
  {
   "id": "boot.41da74",
@@ -27,612 +27,612 @@
   "id": "boot.41da90",
   "box": "titles",
   "jp": "アドリビトム",
-  "en": ""
+  "en": "Ad Libitum"
  },
  {
   "id": "boot.41daa0",
   "box": "titles",
   "jp": "アドリビトムの一員",
-  "en": ""
+  "en": "A member of Ad Libitum."
  },
  {
   "id": "boot.41dab4",
   "box": "titles",
   "jp": "光をまとうもの",
-  "en": ""
+  "en": "Light-Clad One"
  },
  {
   "id": "boot.41dac4",
   "box": "titles",
   "jp": "世界を守る為に、世界樹から生まれたディセンダー",
-  "en": ""
+  "en": "A Descender the World Tree sent to save us."
  },
  {
   "id": "boot.41daf4",
   "box": "titles",
   "jp": "修理工",
-  "en": ""
+  "en": "Repairman"
  },
  {
   "id": "boot.41dafc",
   "box": "titles",
   "jp": "修理に長けたものに与えられる称号",
-  "en": ""
+  "en": "A title for those skilled at repairs."
  },
  {
   "id": "boot.41db20",
   "box": "titles",
   "jp": "グラニデの救世主",
-  "en": ""
+  "en": "Granide's Savior"
  },
  {
   "id": "boot.41db34",
   "box": "titles",
   "jp": "グラニデの世界を救った救世主",
-  "en": ""
+  "en": "The savior who saved the world of Granide."
  },
  {
   "id": "boot.41db54",
   "box": "titles",
   "jp": "テレジアの救世主",
-  "en": ""
+  "en": "Terresia's Savior"
  },
  {
   "id": "boot.41db68",
   "box": "titles",
   "jp": "テレジアの世界を救った救世主",
-  "en": ""
+  "en": "The savior who saved the world of Terresia."
  },
  {
   "id": "boot.41db88",
   "box": "titles",
   "jp": "リザルト時、TP回復量増加",
-  "en": ""
+  "en": "Recovers more TP after battle."
  },
  {
   "id": "boot.41dba4",
   "box": "titles",
   "jp": "輝ける光器",
-  "en": ""
+  "en": "Radiant Vessel"
  },
  {
   "id": "boot.41dbb0",
   "box": "titles",
   "jp": "レディアントの資格を得た証",
-  "en": ""
+  "en": "Proof of earning the right to be a Radiant."
  },
  {
   "id": "boot.41dbcc",
   "box": "titles",
   "jp": "格闘王",
-  "en": ""
+  "en": "King of Combat"
  },
  {
   "id": "boot.41dbd4",
   "box": "titles",
   "jp": "チャンピオンに勝利した証",
-  "en": ""
+  "en": "Proof of victory over the champion."
  },
  {
   "id": "boot.41dbf0",
   "box": "titles",
   "jp": "決闘立会人",
-  "en": ""
+  "en": "Duel Witness"
  },
  {
   "id": "boot.41dbfc",
   "box": "titles",
   "jp": "決闘に立ち会うものに与えられる称号",
-  "en": ""
+  "en": "A title for those who witness duels."
  },
  {
   "id": "boot.41dc20",
   "box": "titles",
   "jp": "ボランティア",
-  "en": ""
+  "en": "Volunteer"
  },
  {
   "id": "boot.41dc30",
   "box": "titles",
   "jp": "困っている人たちを無償で助ける慈善の心",
-  "en": ""
+  "en": "A kind heart that helps the needy for free."
  },
  {
   "id": "boot.41dc58",
   "box": "titles",
   "jp": "アシスタント",
-  "en": ""
+  "en": "Assistant"
  },
  {
   "id": "boot.41dc68",
   "box": "titles",
   "jp": "お手伝いさん",
-  "en": ""
+  "en": "A helping hand."
  },
  {
   "id": "boot.41dc78",
   "box": "titles",
   "jp": "闘神",
-  "en": ""
+  "en": "War God"
  },
  {
   "id": "boot.41dc80",
   "box": "titles",
   "jp": "バルバトスを倒したものに相応しい称号",
-  "en": ""
+  "en": "A title worthy of one who defeated Barbatos."
  },
  {
   "id": "boot.41dca8",
   "box": "titles",
   "jp": "ビバ　テイルズ　オブ",
-  "en": ""
+  "en": "Viva Tales Of"
  },
  {
   "id": "boot.41dcc0",
   "box": "titles",
   "jp": "ビバ　テイルズ　オブの番外編をクリアした記念",
-  "en": ""
+  "en": "In memory of clearing Viva Tales Of."
  },
  {
   "id": "boot.41dcf0",
   "box": "titles",
   "jp": "大富豪",
-  "en": ""
+  "en": "Tycoon"
  },
  {
   "id": "boot.41dcf8",
   "box": "titles",
   "jp": "大金持ちに与えられる称号",
-  "en": ""
+  "en": "A title for the extremely rich."
  },
  {
   "id": "boot.41dd14",
   "box": "titles",
   "jp": "バトルマスター",
-  "en": ""
+  "en": "Battle Master"
  },
  {
   "id": "boot.41dd24",
   "box": "titles",
   "jp": "全てのミッションをクリアした証",
-  "en": ""
+  "en": "Proof of clearing every mission."
  },
  {
   "id": "boot.41dd44",
   "box": "titles",
   "jp": "通常攻撃時オーバーリミッツゲージ上昇量が増える",
-  "en": ""
+  "en": "Normal attacks fill the Over Limit gauge faster."
  },
  {
   "id": "boot.41dd74",
   "box": "titles",
   "jp": "ギルドマスター",
-  "en": ""
+  "en": "Guild Master"
  },
  {
   "id": "boot.41dd84",
   "box": "titles",
   "jp": "全てのクエストをクリアした証",
-  "en": ""
+  "en": "Proof of clearing every quest."
  },
  {
   "id": "boot.41dda4",
   "box": "titles",
   "jp": "経験値取得アップ",
-  "en": ""
+  "en": "Increases EXP earned."
  },
  {
   "id": "boot.41ddb8",
   "box": "titles",
   "jp": "役立たずな子分",
-  "en": ""
+  "en": "Useless Underling"
  },
  {
   "id": "boot.41ddc8",
   "box": "titles",
   "jp": "働かざるもの食うべからず",
-  "en": ""
+  "en": "No work, no food."
  },
  {
   "id": "boot.41dde4",
   "box": "titles",
   "jp": "移動中モンスターが出現しやすくなる",
-  "en": ""
+  "en": "Monsters appear more often as you move."
  },
  {
   "id": "boot.41de08",
   "box": "titles",
   "jp": "モンスター博士",
-  "en": ""
+  "en": "Monster Expert"
  },
  {
   "id": "boot.41de18",
   "box": "titles",
   "jp": "全てのモンスターを知るものに与えられる称号",
-  "en": ""
+  "en": "A title for those who know every monster."
  },
  {
   "id": "boot.41de44",
   "box": "titles",
   "jp": "移動中モンスターから追いかけられにくくなる",
-  "en": ""
+  "en": "Monsters are less likely to chase you."
  },
  {
   "id": "boot.41de70",
   "box": "titles",
   "jp": "薬草博士",
-  "en": ""
+  "en": "Herb Expert"
  },
  {
   "id": "boot.41de7c",
   "box": "titles",
   "jp": "薬草についての知識に秀でているものに与えられる称号",
-  "en": ""
+  "en": "A title for those with great knowledge of herbs."
  },
  {
   "id": "boot.41deb0",
   "box": "titles",
   "jp": "採取のアイテムドロップ確率が上昇する",
-  "en": ""
+  "en": "Raises the chance of gathering items."
  },
  {
   "id": "boot.41ded8",
   "box": "titles",
   "jp": "鉱物博士",
-  "en": ""
+  "en": "Mineral Expert"
  },
  {
   "id": "boot.41dee4",
   "box": "titles",
   "jp": "鉱石についての知識に秀でているものに与えられる称号",
-  "en": ""
+  "en": "A title for those with great knowledge of ores."
  },
  {
   "id": "boot.41df18",
   "box": "titles",
   "jp": "採掘のアイテムドロップ確率が上昇する",
-  "en": ""
+  "en": "Raises the chance of mining items."
  },
  {
   "id": "boot.41df40",
   "box": "titles",
   "jp": "グランドシェフ",
-  "en": ""
+  "en": "Grand Chef"
  },
  {
   "id": "boot.41df50",
   "box": "titles",
   "jp": "料理を極めた達人",
-  "en": ""
+  "en": "A true master of cooking."
  },
  {
   "id": "boot.41df64",
   "box": "titles",
   "jp": "料理生産成功確率が上昇する",
-  "en": ""
+  "en": "Raises the success rate of cooking."
  },
  {
   "id": "boot.41df80",
   "box": "titles",
   "jp": "ブラックスミス",
-  "en": ""
+  "en": "Blacksmith"
  },
  {
   "id": "boot.41df90",
   "box": "titles",
   "jp": "鍛治を極めた達人",
-  "en": ""
+  "en": "A true master of smithing."
  },
  {
   "id": "boot.41dfa4",
   "box": "titles",
   "jp": "鍛治生産成功確率が上昇する",
-  "en": ""
+  "en": "Raises the success rate of smithing."
  },
  {
   "id": "boot.41dfc0",
   "box": "titles",
   "jp": "服飾デザイナー",
-  "en": ""
+  "en": "Fashion Designer"
  },
  {
   "id": "boot.41dfd0",
   "box": "titles",
   "jp": "服飾を極めた達人",
-  "en": ""
+  "en": "A true master of tailoring."
  },
  {
   "id": "boot.41dfe4",
   "box": "titles",
   "jp": "服飾生産成功確率が上昇する",
-  "en": ""
+  "en": "Raises the success rate of tailoring."
  },
  {
   "id": "boot.41e000",
   "box": "titles",
   "jp": "クラフトマスター",
-  "en": ""
+  "en": "Craft Master"
  },
  {
   "id": "boot.41e014",
   "box": "titles",
   "jp": "道具作成を極めた達人",
-  "en": ""
+  "en": "A true master of toolmaking."
  },
  {
   "id": "boot.41e02c",
   "box": "titles",
   "jp": "道具生産成功確率が上昇する",
-  "en": ""
+  "en": "Raises the success rate of toolmaking."
  },
  {
   "id": "boot.41e048",
   "box": "titles",
   "jp": "闘士",
-  "en": ""
+  "en": "Gladiator"
  },
  {
   "id": "boot.41e050",
   "box": "titles",
   "jp": "闘いに身を捧げるものに与えられる称号",
-  "en": ""
+  "en": "A title for those who live for battle."
  },
  {
   "id": "boot.41e078",
   "box": "titles",
   "jp": "被ダメージ時オーバーリミッツゲージ上昇量が増える",
-  "en": ""
+  "en": "Damage fills the Over Limit gauge faster."
  },
  {
   "id": "boot.41e0ac",
   "box": "titles",
   "jp": "騎士",
-  "en": ""
+  "en": "Knight"
  },
  {
   "id": "boot.41e0b4",
   "box": "titles",
   "jp": "優れた剣技を持ち合わせたものに与えられる称号",
-  "en": ""
+  "en": "A title for those with superb swordsmanship."
  },
  {
   "id": "boot.41e0e4",
   "box": "titles",
   "jp": "被物理ダメージを軽減する",
-  "en": ""
+  "en": "Reduces physical damage taken."
  },
  {
   "id": "boot.41e100",
   "box": "titles",
   "jp": "魔法騎士",
-  "en": ""
+  "en": "Magic Knight"
  },
  {
   "id": "boot.41e10c",
   "box": "titles",
   "jp": "優れた剣技と魔法を持ち合わせたものに与えられる称号",
-  "en": ""
+  "en": "A title for masters of both sword and magic."
  },
  {
   "id": "boot.41e140",
   "box": "titles",
   "jp": "通常移動中にＴＰが回復する",
-  "en": ""
+  "en": "Recovers TP as you walk."
  },
  {
   "id": "boot.41e15c",
   "box": "titles",
   "jp": "小覇王",
-  "en": ""
+  "en": "Little Conqueror"
  },
  {
   "id": "boot.41e164",
   "box": "titles",
   "jp": "格闘家として道を極めた証",
-  "en": ""
+  "en": "Proof of mastering the way of the fighter."
  },
  {
   "id": "boot.41e180",
   "box": "titles",
   "jp": "通常移動中にＨＰが回復する",
-  "en": ""
+  "en": "Recovers HP as you walk."
  },
  {
   "id": "boot.41e19c",
   "box": "titles",
   "jp": "名射手",
-  "en": ""
+  "en": "Master Archer"
  },
  {
   "id": "boot.41e1a4",
   "box": "titles",
   "jp": "モンスターを狩るプロフェッショナル",
-  "en": ""
+  "en": "A professional monster hunter."
  },
  {
   "id": "boot.41e1c8",
   "box": "titles",
   "jp": "クリティカル確率が上昇する",
-  "en": ""
+  "en": "Raises critical hit rate."
  },
  {
   "id": "boot.41e1e4",
   "box": "titles",
   "jp": "義賊",
-  "en": ""
+  "en": "Noble Thief"
  },
  {
   "id": "boot.41e1ec",
   "box": "titles",
   "jp": "盗賊として一目置かれる存在",
-  "en": ""
+  "en": "A thief who commands respect."
  },
  {
   "id": "boot.41e208",
   "box": "titles",
   "jp": "盗む成功確率が上昇する",
-  "en": ""
+  "en": "Raises the success rate of stealing."
  },
  {
   "id": "boot.41e220",
   "box": "titles",
   "jp": "頭領",
-  "en": ""
+  "en": "Ninja Chief"
  },
  {
   "id": "boot.41e228",
   "box": "titles",
   "jp": "忍者の道を極めた証",
-  "en": ""
+  "en": "Proof of mastering the way of the ninja."
  },
  {
   "id": "boot.41e23c",
   "box": "titles",
   "jp": "ダンジョン移動中に状態異常が回復することがある",
-  "en": ""
+  "en": "Ailments may heal as you walk in dungeons."
  },
  {
   "id": "boot.41e26c",
   "box": "titles",
   "jp": "魔導師",
-  "en": ""
+  "en": "Archmage"
  },
  {
   "id": "boot.41e274",
   "box": "titles",
   "jp": "強力な魔法を使う魔導師として認められた証",
-  "en": ""
+  "en": "Proof of being recognized as a powerful mage."
  },
  {
   "id": "boot.41e2a0",
   "box": "titles",
   "jp": "術ダメージが上昇する",
-  "en": ""
+  "en": "Increases spell damage."
  },
  {
   "id": "boot.41e2b8",
   "box": "titles",
   "jp": "司祭",
-  "en": ""
+  "en": "High Priest"
  },
  {
   "id": "boot.41e2c0",
   "box": "titles",
   "jp": "僧侶の中で位の高い称号",
-  "en": ""
+  "en": "A high-ranking title among priests."
  },
  {
   "id": "boot.41e2d8",
   "box": "titles",
   "jp": "被術ダメージを軽減する",
-  "en": ""
+  "en": "Reduces spell damage taken."
  },
  {
   "id": "boot.41e2f0",
   "box": "titles",
   "jp": "教皇",
-  "en": ""
+  "en": "Pope"
  },
  {
   "id": "boot.41e2f8",
   "box": "titles",
   "jp": "ビショップの中で最も位の高い称号",
-  "en": ""
+  "en": "The highest-ranking title among bishops."
  },
  {
   "id": "boot.41e31c",
   "box": "titles",
   "jp": "詠唱速度が速くなる",
-  "en": ""
+  "en": "Speeds up casting."
  },
  {
   "id": "boot.41e330",
   "box": "titles",
   "jp": "二天剣士",
-  "en": ""
+  "en": "Twin Heavens"
  },
  {
   "id": "boot.41e33c",
   "box": "titles",
   "jp": "二刀流を極めたものに与えられる称号",
-  "en": ""
+  "en": "A title for masters of dual wielding."
  },
  {
   "id": "boot.41e360",
   "box": "titles",
   "jp": "通常攻撃時ＴＰ回復量が増える",
-  "en": ""
+  "en": "Normal attacks recover more TP."
  },
  {
   "id": "boot.41e380",
   "box": "titles",
   "jp": "処刑執行人",
-  "en": ""
+  "en": "Executioner"
  },
  {
   "id": "boot.41e38c",
   "box": "titles",
   "jp": "罪人にとって最も恐れられる存在",
-  "en": ""
+  "en": "What criminals fear the most."
  },
  {
   "id": "boot.41e3ac",
   "box": "titles",
   "jp": "物理ダメージが上昇する",
-  "en": ""
+  "en": "Increases physical damage."
  },
  {
   "id": "boot.41e3c4",
   "box": "titles",
   "jp": "大範士",
-  "en": ""
+  "en": "Grandmaster"
  },
  {
   "id": "boot.41e3cc",
   "box": "titles",
   "jp": "モンクの中で最高の称号",
-  "en": ""
+  "en": "The highest title among monks."
  },
  {
   "id": "boot.41e3e4",
   "box": "titles",
   "jp": "通常移動中にオーバーリミッツゲージが上昇する",
-  "en": ""
+  "en": "The Over Limit gauge fills as you walk."
  },
  {
   "id": "boot.41e414",
   "box": "titles",
   "jp": "ヴァイキング",
-  "en": ""
+  "en": "Viking"
  },
  {
   "id": "boot.41e424",
   "box": "titles",
   "jp": "海賊の中の海賊として恐れられる称号",
-  "en": ""
+  "en": "A title feared as that of a pirate among pirates."
  },
  {
   "id": "boot.41e448",
   "box": "titles",
   "jp": "宝箱のアイテムドロップ確率が上昇する",
-  "en": ""
+  "en": "Raises the chance of items from chests."
  },
  {
   "id": "boot.41e470",
   "box": "titles",
   "jp": "剣聖",
-  "en": ""
+  "en": "Sword Saint"
  },
  {
   "id": "boot.41e478",
   "box": "titles",
   "jp": "聖騎士の中で最高の称号",
-  "en": ""
+  "en": "The highest title among paladins."
  },
  {
   "id": "boot.41e490",
   "box": "titles",
   "jp": "戦闘中消費TPが減少する",
-  "en": ""
+  "en": "Reduces TP used in battle."
  }
 ]

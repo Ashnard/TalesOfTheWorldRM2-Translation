@@ -1,6 +1,6 @@
 {
   "_rules": "Machine-readable progress; docs/status.md keeps the prose. When you start a phase, set its check to the exact command for this repo that exits 0 only when the phase's done-when (SKILL.md) holds; null only for a phase with no command (recon). Set passes to true only after running the check and seeing it exit 0. Never set passes back to false, edit a passed phase's check, or remove a phase. blocking: a decision only the owner can make, else empty. Harnesses read this file and re-run the checks.",
-  "blocking": "User approves the pilot (docs/pilot/) and its names before bulk translation",
+  "blocking": "",
   "phases": [
     {
       "phase": 0,
