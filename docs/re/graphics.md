@@ -27,5 +27,25 @@ Copies: the build must replace every copy of an image, not just the one listed.
 
 ## Movies
 13 `.pmf`, 480x272, about 14 minutes in total. Eight frames from each show no text except the title logo.
-`tools/pmf_audio.py` extracts the sound (ATRAC3+); all 13 decode. Whether they contain speech is still **unknown**:
-someone has to listen, or a speech-recognition model has to be downloaded.
+`tools/pmf_audio.py` extracts the sound (ATRAC3+); `tools/movie_speech.py` runs Whisper large-v3-turbo and a separate
+voice detector on it (2026-12-26). Control: four samples made from the game's own voice clips, two of them mixed over
+movie music, were all detected and transcribed. Nobody has listened to the movies yet.
+
+| Movie | Length | Sound | Source for subtitles |
+|---|---|---|---|
+| `ev0012` | 58 s | speech: ship battle | Whisper draft, no script in the game |
+| `ev0013` | 128 s | speech: the Descender picture book | Whisper draft, no script in the game |
+| `ev0709` | 45 s | speech: Panille on the lost village | Whisper draft, no script in the game |
+| `ev2811` | 31 s | speech: villain's monologue | Whisper draft, no script in the game |
+| `ev3002` | 193 s | speech: ending | `facechat/ev3002.arc` has the lines |
+| `ev3003` | 204 s | speech: epilogue | `facechat/ev3003.arc` has the lines |
+| `title` | 95 s | opening song with Japanese lyrics | user to decide |
+| `ev0000`, `ev0403`, `ev0903`, `ev1209`, `ev2809` | 11-23 s | none detected | none needed |
+| `ev2911` | 15 s | none, but 0.8 s flagged at the start; probably a sound effect | listen once |
+
+- Whisper mishears names and gets start times wrong; take timing from the voice detector and check names in the glossary.
+- Its "ご視聴ありがとうございました" is a false alarm over music, not speech.
+- Not checked: whether the game already shows the `ev3002`/`ev3003` lines over the movie.
+- Transcripts: `work/movie/s*.json` (gitignored; rebuild with the two tools).
+- Setup: `python -m venv tools/whisper/venv`, `pip install faster-whisper` (1.2.1) in it, model
+  `large-v3-turbo` through `faster_whisper.download_model` into `tools/whisper/large-v3-turbo` (1.6 GB).

@@ -9,6 +9,7 @@ text or QA work. Run a skill script with `python -X utf8 tools/skill.py <script.
 - Textures: `python -X utf8 tools/ppt.py <archive> <outdir>`
 - Warp: `python -X utf8 tools/debug/warp.py room` (~30 s, after each build), then `... warp.py chapter N` (~6 s)
 - Movie sound: `python -X utf8 tools/pmf_audio.py <pmf> <at3>`
+- Movie speech: `tools/whisper/venv/Scripts/python -X utf8 tools/movie_speech.py <out.json> <wav...>` (offline Whisper)
 - Build, release: not written yet (phases 3-9)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
