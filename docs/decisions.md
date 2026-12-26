@@ -15,3 +15,4 @@ to change them before the pilot, so confirm there.
 | D7 | 2026-12-26 | Approvals | User approves the pilot and the release; the rest runs through its checks |
 | D8 | 2026-12-26 | Existing figordo4 patch (tagged MTL) | Translate fresh; do not copy its text |
 | D9 | 2026-12-26 | Commit identity | GitHub account Ashnard with its no-reply address, set for this repo only |
+| D10 | 2026-12-26 | Opening song (`title.pmf`) | No subtitles; leave the movie as it is. The six movies with speech still follow D6 |

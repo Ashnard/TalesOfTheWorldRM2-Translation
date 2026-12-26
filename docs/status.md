@@ -10,4 +10,4 @@
   2. Phase 3: ISO-level identity test.
   3. Setup leftovers from `doctor.py`: a `tests/` run in the check, Build and Release lines in AGENTS.md.
 - **Open bugs:** crash going back to the deck in chapter 28 after a jump; may be the tool's doing (`docs/re/debug.md`).
-- **Waiting on the user:** whether the opening song gets English subtitles.
+- **Waiting on the user:** nothing.

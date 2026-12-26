@@ -39,7 +39,7 @@ movie music, were all detected and transcribed. Nobody has listened to the movie
 | `ev2811` | 31 s | speech: villain's monologue | Whisper draft, no script in the game |
 | `ev3002` | 193 s | speech: ending | `facechat/ev3002.arc` has the lines |
 | `ev3003` | 204 s | speech: epilogue | `facechat/ev3003.arc` has the lines |
-| `title` | 95 s | opening song with Japanese lyrics | user to decide |
+| `title` | 95 s | opening song with Japanese lyrics | none: left as is (D10) |
 | `ev0000`, `ev0403`, `ev0903`, `ev1209`, `ev2809` | 11-23 s | none detected | none needed |
 | `ev2911` | 15 s | none, but 0.8 s flagged at the start; probably a sound effect | listen once |
 
