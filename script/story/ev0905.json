@@ -4,89 +4,89 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ゼロス、報告を続けて。\nこれからの対策を練るから",
-  "en": ""
+  "en": "Zelos, go on with your report. We\nneed to plan what to do next."
  },
  {
   "id": "ev0905.001",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "あー…、世界樹の根が爆破されて、\nそんで、根の傷口からだと思うんだけど\nブワーッと何かが噴き出してきたんだよね",
-  "en": ""
+  "en": "Well... The World Tree's root got\nblown up, and from the wound, I\nthink, this stuff came gushing out."
  },
  {
   "id": "ev0905.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "噴き出した？",
-  "en": ""
+  "en": "Gushing out?"
  },
  {
   "id": "ev0905.003",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "そんで、妙ちくりんなヤツが\nその中から出てきたわけ",
-  "en": ""
+  "en": "And then this really\nweird guy came out of it."
  },
  {
   "id": "ev0905.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "根の中に潜んでたって事？\nありえないわね",
-  "en": ""
+  "en": "You mean he was hiding inside\nthe root? That's impossible."
  },
  {
   "id": "ev0905.005",
   "speaker": "プレセア",
   "box": "line",
   "jp": "いえ、事実です。\nゼロスくんの言葉に嘘はありません",
-  "en": ""
+  "en": "No, it is a fact. Zelos\nis telling the truth."
  },
  {
   "id": "ev0905.006",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "んでよぉ、そいつ\n俺さま達を攻撃してきたんだ。\n結局、逃げられちまったけど",
-  "en": ""
+  "en": "So then the guy attacked the\ngreat Zelos and company. He got\naway from us in the end, though."
  },
  {
   "id": "ev0905.007",
   "speaker": "プレセア",
   "box": "line",
   "jp": "はっきりしているのは、\n世界樹を守れなかったこと。\n報告出来るのはここまでです",
-  "en": ""
+  "en": "What is certain is that we\nfailed to protect the World\nTree. That is all we can report."
  },
  {
   "id": "ev0905.008",
   "speaker": "リフィル",
   "box": "line",
   "jp": "参ったわね、今回の件が世界樹に\n大きなダメージとなったのなら…",
-  "en": ""
+  "en": "This is bad. If this has done serious\ndamage to the World Tree..."
  },
  {
   "id": "ev0905.009",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "気を落としてもしょうがないわよ！\nどいて",
-  "en": ""
+  "en": "No use moping about\nit! Out of my way."
  },
  {
   "id": "ev0905.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "どこ行くの？",
-  "en": ""
+  "en": "Where are you going?"
  },
  {
   "id": "ev0905.011",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "私、その場所に行ってくる。\nまずは噴出したものが何か、\n正体を突き止めてこようかなって",
-  "en": ""
+  "en": "Off to see that place for myself.\nFirst I'm gonna find out what\nthat gushing stuff really is."
  },
  {
   "id": "ev0905.012",
   "box": "notice",
   "jp": "ハロルドがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Harold left the guild temporarily."
  }
 ]

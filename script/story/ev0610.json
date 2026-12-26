@@ -4,34 +4,34 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "依頼の登録ですね？",
-  "en": ""
+  "en": "You'd like to post a request?"
  },
  {
   "id": "ev0610.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ、お願い",
-  "en": ""
+  "en": "Yes, please."
  },
  {
   "id": "ev0610.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ラルヴァの危険性、有効性等を\n検証する為に、資料をもとに\n生成してみる事にしたの",
-  "en": ""
+  "en": "To study the dangers and uses\nof ralva, we've decided to try\nmaking some from the papers."
  },
  {
   "id": "ev0610.003",
   "speaker": "リフィル",
   "box": "line",
   "jp": "実験現場までの護衛を兼ねて、\n生成実験の助手を\n誰かに頼みたいのだけれど",
-  "en": ""
+  "en": "I'd like someone to assist me\nwith the experiment, and to\nguard me on the way to the site."
  },
  {
   "id": "ev0610.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "わかりました。\nでは、登録しておきます",
-  "en": ""
+  "en": "Understood. I'll post\nit for you, then."
  }
 ]

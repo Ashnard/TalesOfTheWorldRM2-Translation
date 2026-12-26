@@ -4,67 +4,67 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ふー…、ハロルドってば\nこんな暑い所に\n何しに来たってのかねぇ…",
-  "en": ""
+  "en": "Phew... What in the world did\nHarold come to a sweltering\nplace like this for...?"
  },
  {
   "id": "ev0802.001",
   "box": "choice",
   "jp": "バカンスでしょ？",
-  "en": ""
+  "en": "For a vacation, right?"
  },
  {
   "id": "ev0802.002",
   "box": "choice",
   "jp": "暑いのは仕方ない",
-  "en": ""
+  "en": "The heat can't be helped."
  },
  {
   "id": "ev0802.003",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "どうだろうね。\nあいつが普通に海水浴を楽しんでるなんて\n全然想像もつかないけど",
-  "en": ""
+  "en": "I wonder. I can't even picture\nHarold just enjoying a dip in\nthe sea like a normal person."
  },
  {
   "id": "ev0802.004",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "きっと何か意図があるんだと思うよ。\n実験とか、データ採取とか",
-  "en": ""
+  "en": "I bet there's something\nbehind it. An experiment, or\ncollecting data, or something."
  },
  {
   "id": "ev0802.005",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "そりゃそうなんだけどね。\nでもハロルドのヤツは、暑いからこそ\n来る理由があったんだと思うんだ",
-  "en": ""
+  "en": "Well, sure. But I reckon the heat is\nthe very reason Harold came here."
  },
  {
   "id": "ev0802.006",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "普通にバカンスを楽しむような\n出来た人間じゃないからね",
-  "en": ""
+  "en": "Harold's just not the kind\nof person who could enjoy\nan ordinary vacation."
  },
  {
   "id": "ev0802.007",
   "speaker": "カイル",
   "box": "line",
   "jp": "その、ハロルドって人だったら\n元の世界に戻れる知恵を\n貸してくれるんだよね？",
-  "en": ""
+  "en": "This Harold will know how to\nget us back to our own world,\nright? And will help us?"
  },
  {
   "id": "ev0802.008",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "んー、それはハロルドに\n聞いてみないとね",
-  "en": ""
+  "en": "Hmm, we'll have to\nask Harold about that."
  },
  {
   "id": "ev0802.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "それより、とっとと行こう。\n暑くて倒れちまいそうだよ…",
-  "en": ""
+  "en": "Never mind that, let's get\na move on. I'm about to\nkeel over from this heat..."
  }
 ]

@@ -4,78 +4,78 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "もう、ガレット村には帰れないんですね。\n村のみんなは、…大丈夫かしら",
-  "en": ""
+  "en": "So we can't go home to Galette\nanymore. I wonder if everyone\nin the village... will be okay."
  },
  {
   "id": "ev1006.001",
   "speaker": "パニール",
   "box": "line",
   "jp": "あらまあ、お帰りなさいませ。\n今日はシャケをとりましたのよ。\n暖かいクリームシチューに仕立てますね",
-  "en": ""
+  "en": "Oh my, welcome back! We caught\nsome salmon today. I'll make it\ninto a nice warm cream stew."
  },
  {
   "id": "ev1006.002",
   "speaker": "パニール",
   "box": "line",
   "jp": "ジェイドさんがね、ガレット村の方々を\nグランマニエで受け入れると\n手続きをしてくれたんですよ",
-  "en": ""
+  "en": "Jade has arranged everything,\nyou know. Grandmanier will\ntake in the people of Galette."
  },
  {
   "id": "ev1006.003",
   "speaker": "アニー",
   "box": "line",
   "jp": "ありがとうございます…。\n何から、何まで…",
-  "en": ""
+  "en": "Thank you so much...\nFor everything..."
  },
  {
   "id": "ev1006.004",
   "speaker": "パニール",
   "box": "line",
   "jp": "あら、あらあら。\nお礼はジェイドさんにお願いしますよ",
-  "en": ""
+  "en": "Oh my, oh no. You should\nbe thanking Jade for that."
  },
  {
   "id": "ev1006.005",
   "speaker": "パニール",
   "box": "line",
   "jp": "それに、あなた達はここで働いて\n恩返しをするって話みたいだし。\nえぇ、ユージーンさんが言ってらしたわよォ",
-  "en": ""
+  "en": "Besides, I hear you'll all be working\nhere to pay us back. That's what\nEugene told me, you know!"
  },
  {
   "id": "ev1006.006",
   "speaker": "パニール",
   "box": "line",
   "jp": "さ、ここは冷えますから中へ。\n暖かいココアを召し上がって下さいな…",
-  "en": ""
+  "en": "Now, it's chilly out here, so come\ninside. Have some nice hot cocoa..."
  },
  {
   "id": "ev1006.007",
   "box": "notice",
   "jp": "ヴェイグがギルドに加わりました。",
-  "en": ""
+  "en": "Veigue joined the guild."
  },
  {
   "id": "ev1006.008",
   "box": "notice",
   "jp": "ユージーンがギルドに加わりました。",
-  "en": ""
+  "en": "Eugene joined the guild."
  },
  {
   "id": "ev1006.009",
   "box": "notice",
   "jp": "マオがギルドに加わりました。",
-  "en": ""
+  "en": "Mao joined the guild."
  },
  {
   "id": "ev1006.010",
   "box": "notice",
   "jp": "アニーがギルドに加わりました。",
-  "en": ""
+  "en": "Annie joined the guild."
  },
  {
   "id": "ev1006.011",
   "box": "notice",
   "jp": "セルシウスがギルドに加わりました。",
-  "en": ""
+  "en": "Celsius joined the guild."
  }
 ]

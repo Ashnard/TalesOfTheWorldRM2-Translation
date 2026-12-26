@@ -4,21 +4,21 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "やあ、○○！\n久しぶり",
-  "en": ""
+  "en": "Hey there, ○○!\nIt's been a while."
  },
  {
   "id": "ev0911.001",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "うちのギルドのボス、\nショー・コーロンだけどさ。\nあたしはもう正直ウンザリだね",
-  "en": ""
+  "en": "You know Show Colon, the\nboss of my guild? Well, to be\nhonest, I've had it up to here."
  },
  {
   "id": "ev0911.002",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ま、ハロルドにも問題はあったとしてもさ、\nやっぱソリが合わなかったんだ。\nたんか切って、辞めて来てやったよ",
-  "en": ""
+  "en": "I know Harold's no angel, but\nthe boss and I just never got\non. So I told him off and quit."
  },
  {
   "id": "ev0911.003",
@@ -32,21 +32,21 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "喜んでくれるんだね。\nそりゃありがたい",
-  "en": ""
+  "en": "So you're happy to have\nme? I appreciate that."
  },
  {
   "id": "ev0911.005",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "それで、あたしがショーのヤツと\n悶着起こしたら、\n味方してくれるメンバーもいてさ",
-  "en": ""
+  "en": "Anyway, when I had it out\nwith Show, some of the\nother members took my side."
  },
  {
   "id": "ev0911.006",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ついでだから、みんなを誘って\nこっちに移籍しようって事になってね",
-  "en": ""
+  "en": "So we figured, why not? I\ninvited everyone along, and\nwe're all switching to this guild."
  },
  {
   "id": "ev0911.007",
@@ -60,27 +60,27 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ああ、「みんな」ってのはね…",
-  "en": ""
+  "en": "Oh, and by \"everyone\", I mean..."
  },
  {
   "id": "ev0911.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あいつら、どこ行ったんだい？\nもう部屋に行ったんだっけ",
-  "en": ""
+  "en": "Now where did that lot go? Did\nthey head to their rooms already?"
  },
  {
   "id": "ev0911.010",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "しょうがないか。\n会ったら適当に挨拶してやってよ",
-  "en": ""
+  "en": "Oh well. Just say hi to them\nwhen you see them, will you?"
  },
  {
   "id": "ev0911.011",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "んじゃ、これからもよろしく",
-  "en": ""
+  "en": "Right, I'm looking forward\nto working with you."
  }
 ]

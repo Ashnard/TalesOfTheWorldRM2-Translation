@@ -4,117 +4,117 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "それでアニーさんは、\nガレット村から来たのですか？",
-  "en": ""
+  "en": "So, Annie, you came here\nfrom the village of Galette?"
  },
  {
   "id": "ev0910.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "そんな遠い所から依頼だなんて！\nこのアドリビトムの名前も\n有名になったものですね",
-  "en": ""
+  "en": "A request from so far away!\nThe name of Ad Libitum has\ncertainly become famous."
  },
  {
   "id": "ev0910.002",
   "speaker": "アニー",
   "box": "line",
   "jp": "いえ、わたしはただ\nそうするように言われただけですから…",
-  "en": ""
+  "en": "Oh, no, I was only\ntold to come here..."
  },
  {
   "id": "ev0910.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "ふうん…、でもまあ、そう言った人は\nボクらを知ってたって事ですね。\nそれで十分です！",
-  "en": ""
+  "en": "Hmm... Well, whoever told you\nthat must have known about\nus. That's good enough for me!"
  },
  {
   "id": "ev0910.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "さて、では依頼についてお話し下さい",
-  "en": ""
+  "en": "Now then, please tell\nme about your request."
  },
  {
   "id": "ev0910.005",
   "speaker": "アニー",
   "box": "line",
   "jp": "あの…、\nディセンダーを探して欲しいんです",
-  "en": ""
+  "en": "Um... I'd like you to\nlook for the Descender."
  },
  {
   "id": "ev0910.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "は！？\nディセンダー…、って、あの。\nおとぎ話の勇者ですか！",
-  "en": ""
+  "en": "What!? The Descender...\nYou mean, that one? The\nhero from the fairy tale!?"
  },
  {
   "id": "ev0910.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "ご冗談を。\nあれは、ただのお話でしょうに。\nこちらではお役に立てませんよ",
-  "en": ""
+  "en": "Surely you jest. That's\nonly a story, you know. I'm\nafraid we can't help you."
  },
  {
   "id": "ev0910.008",
   "speaker": "アニー",
   "box": "line",
   "jp": "でも、ガレットに住まう精霊が、\nディセンダーの出現を察知していました",
-  "en": ""
+  "en": "But the spirit who lives in\nGalette has sensed that the\nDescender has appeared."
  },
  {
   "id": "ev0910.009",
   "speaker": "アニー",
   "box": "line",
   "jp": "それで、そのディセンダーを\n連れてくるように命じられたんです",
-  "en": ""
+  "en": "That's why I was ordered to bring\nthe Descender back with me."
  },
  {
   "id": "ev0910.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "精霊と生きる村があるなんて。\nその話、興味があるわ。\nディセンダーについてもね",
-  "en": ""
+  "en": "A village that lives alongside a\nspirit? This sounds fascinating.\nThe Descender does, too."
  },
  {
   "id": "ev0910.011",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ディセンダーを探す前にまず、\n詳しい情報が必要よ",
-  "en": ""
+  "en": "Before we search for the\nDescender, we first need\nmore detailed information."
  },
  {
   "id": "ev0910.012",
   "speaker": "リフィル",
   "box": "line",
   "jp": "こうしてはどうかしら？\nガレットに住む精霊に\n直接話を聞くのよ",
-  "en": ""
+  "en": "How about this? We go\nand speak directly with the\nspirit who lives in Galette."
  },
  {
   "id": "ev0910.013",
   "speaker": "リフィル",
   "box": "line",
   "jp": "それから、その情報を元に\nディセンダーを探すの",
-  "en": ""
+  "en": "Then we use what we learn\nto search for the Descender."
  },
  {
   "id": "ev0910.014",
   "speaker": "チャット",
   "box": "line",
   "jp": "なるほど。\nそれなら依頼として受け付けられます",
-  "en": ""
+  "en": "I see. That I can\naccept as a request."
  },
  {
   "id": "ev0910.015",
   "speaker": "アニー",
   "box": "line",
   "jp": "そうですね。\nそれでは、わたしがガレットまで\nご案内します",
-  "en": ""
+  "en": "You're right. In that case,\nI'll guide you to Galette."
  },
  {
   "id": "ev0910.016",
   "box": "notice",
   "jp": "アニーがゲストとして加入しました。",
-  "en": ""
+  "en": "Annie joined as a guest."
  }
 ]

@@ -4,99 +4,99 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ふむ。\n更なるラルヴァ生成の為に、ジャニスは\n世界樹の根を切ろうとしていると…",
-  "en": ""
+  "en": "I see. So Janis intends to\ncut the World Tree's roots in\norder to make more ralva..."
  },
  {
   "id": "ev0708_1.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "残念だけど、取り押さえるわけには\nいかなかったわ。\n悪事を働いていたわけではないものね",
-  "en": ""
+  "en": "Unfortunately, we couldn't very\nwell seize him. He wasn't\ncommitting any crime, after all."
  },
  {
   "id": "ev0708_1.002",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあ、それはしょうがありません。\n民間人に敵を作っては\nここの運営に関わりますからね",
-  "en": ""
+  "en": "Well, it can't be helped. Making\nenemies of civilians would be\nbad for business here."
  },
  {
   "id": "ev0708_1.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "しかし、今まで世界樹に傷を付けようなどと\n考える者には会った事がありません。\nさすがは奇才ですね",
-  "en": ""
+  "en": "Still, I have never met anyone\nwho thought of harming the World\nTree. A rare genius indeed."
  },
  {
   "id": "ev0708_1.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "今回の実験は失敗したけれど\nヒントをつかんだわ",
-  "en": ""
+  "en": "Our experiment failed this\ntime, but I did find a clue."
  },
  {
   "id": "ev0708_1.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "マナの少ない場所へ行けば\nラルヴァは生成出来るのよ",
-  "en": ""
+  "en": "Ralva can be made if we go\nsomewhere with little mana."
  },
  {
   "id": "ev0708_1.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "私、もう一度実験をしに行きます。\nクラトス、ジーニアス、ロイドを\nしばらく借りるわ",
-  "en": ""
+  "en": "I'm going to try the experiment\nagain. I'll be borrowing Kratos,\nGenis and Lloyd for a while."
  },
  {
   "id": "ev0708_1.007",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ええ、どうぞ。\n実験の成果、期待していますよ",
-  "en": ""
+  "en": "By all means. I look\nforward to your results."
  },
  {
   "id": "ev0708_1.008",
   "speaker": "クレス",
   "box": "line",
   "jp": "僕も出掛けたい。\nジャニスの足取りを追おうと思う。\n構わないかな？",
-  "en": ""
+  "en": "I'd like to go out as well. I\nwant to follow Janis's trail.\nWould that be all right?"
  },
  {
   "id": "ev0708_1.009",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ええ、構いませんよ。\n船長も許可してくれるでしょう",
-  "en": ""
+  "en": "Yes, I don't mind. I'm sure\nthe captain will allow it, too."
  },
  {
   "id": "ev0708_1.010",
   "box": "notice",
   "jp": "リフィルがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Raine left the guild temporarily."
  },
  {
   "id": "ev0708_1.011",
   "box": "notice",
   "jp": "クラトスがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Kratos left the guild temporarily."
  },
  {
   "id": "ev0708_1.012",
   "box": "notice",
   "jp": "ジーニアスがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Genis left the guild temporarily."
  },
  {
   "id": "ev0708_1.013",
   "box": "notice",
   "jp": "ロイドがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Lloyd left the guild temporarily."
  },
  {
   "id": "ev0708_1.014",
   "box": "notice",
   "jp": "クレスがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Cress left the guild temporarily."
  }
 ]

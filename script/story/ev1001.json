@@ -4,76 +4,76 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "では、この依頼についてですが\n詳しくは依頼者であるアニーさんに\nお願いしましょうか",
-  "en": ""
+  "en": "Now, as for this request,\nI'll let Annie, our client,\nexplain the details."
  },
  {
   "id": "ev1001.001",
   "speaker": "アニー",
   "box": "line",
   "jp": "初めまして、○○さん",
-  "en": ""
+  "en": "It's nice to meet you, ○○."
  },
  {
   "id": "ev1001.002",
   "speaker": "アニー",
   "box": "line",
   "jp": "わたしはアニー・バース。\nガレット村のギルドに所属しています",
-  "en": ""
+  "en": "I'm Annie Barrs. I belong to the\nguild in the village of Galette."
  },
  {
   "id": "ev1001.003",
   "speaker": "アニー",
   "box": "line",
   "jp": "今回の依頼は、ガレット村に住む精霊、\nセルシウスに会って貰いたいんです。\nディセンダーという存在を探し出す為に…",
-  "en": ""
+  "en": "Please meet Celsius, the spirit\nof Galette, so we can find\nsomeone called the Descender..."
  },
  {
   "id": "ev1001.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "おとぎ話のディセンダーの存在が\n事実であるかもしれないのよ",
-  "en": ""
+  "en": "The Descender from the fairy\ntale may actually exist, you see."
  },
  {
   "id": "ev1001.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "○○、あなたには\nディセンダーを探し出す為に\nセルシウスという精霊に会ってもらうわ",
-  "en": ""
+  "en": "○○, you're to meet with\na spirit named Celsius so that\nwe can find the Descender."
  },
  {
   "id": "ev1001.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "探し出すヒントでも何か得られれば、\n私達でも探せるかもしれないから",
-  "en": ""
+  "en": "If we can get even a hint to go on,\nwe may be able to search as well."
  },
  {
   "id": "ev1001.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "今回は、アニーさんが案内を。\nそしてルカさんが同行します",
-  "en": ""
+  "en": "Annie will be your guide this\ntime, and Ruca will go with you."
  },
  {
   "id": "ev1001.008",
   "speaker": "アニー",
   "box": "line",
   "jp": "村へはガレット森林区を\n通らなければなりません。\n道中はわたしが案内します",
-  "en": ""
+  "en": "We need to pass through Galette\nForest to reach the village. I'll\nguide you on the way."
  },
  {
   "id": "ev1001.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "では、頑張ってください",
-  "en": ""
+  "en": "Do your best out there, then."
  },
  {
   "id": "ev1001.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ガレットへ付いて行きたいけれど…。\n私は、世界樹についてもっと調べなくては\nならないから、ここに残るわ",
-  "en": ""
+  "en": "I'd love to go along to Galette...\nBut I must study the World Tree\nfurther, so I'll stay here."
  }
 ]

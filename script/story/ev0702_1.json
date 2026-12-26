@@ -4,40 +4,40 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "世界的な総マナ消費量も\nここ近年、増加し続けているし。\n実際、マナも減少しているのよ…",
-  "en": ""
+  "en": "The world's total mana consumption\nhas kept rising in recent years. And\nmana truly is waning..."
  },
  {
   "id": "ev0702_1.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "世界樹のマナの恵みが\n足りなくなって来ているの。\n供給が追いつかなくなって来ているのね",
-  "en": ""
+  "en": "The World Tree's gift of mana\nis no longer enough. The\nsupply simply can't keep up."
  },
  {
   "id": "ev0702_1.002",
   "box": "choice",
   "jp": "世界樹が世界を見放したのか？",
-  "en": ""
+  "en": "Has the World Tree forsaken us?"
  },
  {
   "id": "ev0702_1.003",
   "box": "choice",
   "jp": "人が世界樹を必要としなくなったのか？",
-  "en": ""
+  "en": "Do we not need the World Tree now?"
  },
  {
   "id": "ev0702_1.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "…どうかしら。\n元々マナの量には\n限りがあったという事かも…",
-  "en": ""
+  "en": "...I wonder. Perhaps there was\nonly ever a limited amount of\nmana to begin with..."
  },
  {
   "id": "ev0702_1.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "でも、マナがないからといって、\n世界樹を敬わないだなんて\n冷たすぎると思うわ",
-  "en": ""
+  "en": "But to stop revering the World\nTree just because mana is\nscarce seems far too cold to me."
  },
  {
   "id": "ev0702_1.006",
@@ -51,27 +51,27 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "とにかくマナによってもたらされていた\n調和が失われつつあるの。\nそれがどんな結果を招くのかわからないわ",
-  "en": ""
+  "en": "In any case, the harmony mana\ngave us is being lost. There's no\ntelling what that may lead to."
  },
  {
   "id": "ev0702_1.008",
   "speaker": "リフィル",
   "box": "line",
   "jp": "だから、それを危惧するナディの主張も\nわからなくはないけど…ね",
-  "en": ""
+  "en": "So I do understand why\nNadi is afraid of that.\nUp to a point... that is."
  },
  {
   "id": "ev0702_1.009",
   "speaker": "リフィル",
   "box": "line",
   "jp": "とにかく、安定した世界の為にも\nラルヴァのような代替エネルギーは必要よ",
-  "en": ""
+  "en": "Still, for the sake of a stable\nworld, we need an alternative\nenergy source such as ralva."
  },
  {
   "id": "ev0702_1.010",
   "speaker": "リフィル",
   "box": "line",
   "jp": "科学や文明の発展は\n試行錯誤の果てにあるものですからね",
-  "en": ""
+  "en": "After all, science and\ncivilization only advance\nthrough trial and error."
  }
 ]

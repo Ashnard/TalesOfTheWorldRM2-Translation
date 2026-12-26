@@ -4,89 +4,89 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ただいま〜",
-  "en": ""
+  "en": "I'm baaack!"
  },
  {
   "id": "ev0906.001",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "あ、ハロルド！\n何かわかった事、あった？",
-  "en": ""
+  "en": "Oh, Harold! Did you\nfind anything out?"
  },
  {
   "id": "ev0906.002",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "んー、世界樹の根から\nまだわずかに噴出してた。\nあれは「負」ね",
-  "en": ""
+  "en": "Hmm, there was still a little\nbit gushing from the World\nTree's root. It's \"negativity\"."
  },
  {
   "id": "ev0906.003",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "あの時、負の測定機のメーターが\n大きく反応したのは、別に\n故障したわけじゃなかったんだわ",
-  "en": ""
+  "en": "So when the needle on my\nnegativity meter jumped that\ntime, it wasn't broken after all."
  },
  {
   "id": "ev0906.004",
   "speaker": "リフィル",
   "box": "line",
   "jp": "「負」ですって？\nなぜ、マナを生み出す世界樹から\n負が噴出されているの？",
-  "en": ""
+  "en": "\"Negativity\"? The World Tree\ncreates mana. Why would\nnegativity be gushing out of it?"
  },
  {
   "id": "ev0906.005",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "さぁ？\nそれはこれから調べないとね",
-  "en": ""
+  "en": "Who knows? That's what\nwe've got to look into next."
  },
  {
   "id": "ev0906.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "で、問題なのは、傷ついた根の部分が\nどんどん弱っていってるって事。\n回復は難しそうね",
-  "en": ""
+  "en": "Now, the problem is that the\ndamaged root is getting weaker and\nweaker. Recovery looks unlikely."
  },
  {
   "id": "ev0906.007",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "つまりそれって…",
-  "en": ""
+  "en": "So that means..."
  },
  {
   "id": "ev0906.008",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "当たり前だけど、マナの生産量は更に低下。\nで、これが原因で、このまま世界樹が\n弱ってく一方のまま枯れちゃうとしたら…",
-  "en": ""
+  "en": "Mana output will drop even more,\nnaturally. And if the World Tree\nkeeps weakening till it withers..."
  },
  {
   "id": "ev0906.009",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "みんな、\n生きていけなくなっちゃうって事…",
-  "en": ""
+  "en": "Then none of us will be\nable to live anymore..."
  },
  {
   "id": "ev0906.010",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "そーゆーコト",
-  "en": ""
+  "en": "That's about the size of it."
  },
  {
   "id": "ev0906.011",
   "speaker": "ジーニアス",
   "box": "line",
   "jp": "ど、どうすればいいのさ〜！",
-  "en": ""
+  "en": "Wh-What are we\nsupposed to dooo!?"
  },
  {
   "id": "ev0906.012",
   "box": "notice",
   "jp": "ハロルドがギルドに戻ってきました。",
-  "en": ""
+  "en": "Harold returned to the guild."
  }
 ]

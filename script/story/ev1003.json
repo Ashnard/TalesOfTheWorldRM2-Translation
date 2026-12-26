@@ -4,76 +4,76 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "あれは、ヴェイグさん…！",
-  "en": ""
+  "en": "Look, that's Veigue...!"
  },
  {
   "id": "ev1003.001",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "逃げるのはそこまでだ…",
-  "en": ""
+  "en": "There's nowhere left to run..."
  },
  {
   "id": "ev1003.002",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "さあ、クレアを元に戻してくれ。\n俺は…、\nおまえと戦いたくはない…",
-  "en": ""
+  "en": "Now, turn Claire back to normal.\nI... I don't want to fight you..."
  },
  {
   "id": "ev1003.003",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "そうか…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ev1003.004",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "なら力ずくででも、\nクレアを元に戻してもらう…",
-  "en": ""
+  "en": "Then I'll make you turn\nClaire back... by force..."
  },
  {
   "id": "ev1003.005",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "待っていろ、クレア…",
-  "en": ""
+  "en": "Wait for me, Claire..."
  },
  {
   "id": "ev1003.006",
   "speaker": "アニー",
   "box": "line",
   "jp": "ヴェイグさん！　止めて下さい！\n無茶です！",
-  "en": ""
+  "en": "Veigue! Please stop!\nIt's too reckless!"
  },
  {
   "id": "ev1003.007",
   "speaker": "ルカ",
   "box": "line",
   "jp": "む…、無理じゃないかな…。\n相手は正気を失ってるっぽいし",
-  "en": ""
+  "en": "I... I don't think he can\nwin... It looks like Celsius\nhas lost her mind..."
  },
  {
   "id": "ev1003.008",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あ、で、でも、どうすれば…",
-  "en": ""
+  "en": "Oh, b-but what do we do...?"
  },
  {
   "id": "ev1003.017",
   "speaker": "#130",
   "box": "line",
   "jp": "フォグOFFにします",
-  "en": ""
+  "en": "Turning fog OFF"
  },
  {
   "id": "ev1003.018",
   "speaker": "#130",
   "box": "line",
   "jp": "終了",
-  "en": ""
+  "en": "Done"
  }
 ]

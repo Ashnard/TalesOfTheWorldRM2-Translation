@@ -23,3 +23,5 @@
 - [ ] Softened on purpose: cv25_04.004 (a child), cv27_01.003, cv29_02.019. Shortened: cv25_01.003, cv30_04.003
 - [ ] Names from memory: Leymon, Maxton, Albane style, Regulus style, Rutee Katrea, House Valens, Lower Quarter
 - [ ] Leftover debug text in ev2004.016/.017
+- [ ] Janis and his assistant: same tics everywhere (English words in capitals; "go and ...", "Nyah!"); Show Colon's "you hear"
+- [ ] ev0907.008 "GODDAMN!": the user's call. ev1003.017/.018: leftover debug text

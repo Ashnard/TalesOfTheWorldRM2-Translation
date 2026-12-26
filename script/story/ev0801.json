@@ -4,118 +4,118 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "ほっほー。\nこの依頼、あなたが受けますか",
-  "en": ""
+  "en": "Oho. So you'll be taking\nthis request, will you?"
  },
  {
   "id": "ev0801.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "以前、お話ししたように\nカレンズ諸島へ行ってもらいます。\n目的はハロルドという人物の捜索",
-  "en": ""
+  "en": "As I told you before, you'll go to\nthe Currants Islands to search\nfor a person named Harold."
  },
  {
   "id": "ev0801.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "それとですね、同じ内容の依頼を\nショー・コーロン氏以外に、\nもう一つもらっています",
-  "en": ""
+  "en": "Also, besides Show Colon,\nsomeone else has brought\nus the very same request."
  },
  {
   "id": "ev0801.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "こちら、ナナリーさん。\n以前のギルドで、そのハロルドという方と\n同僚だったそうです",
-  "en": ""
+  "en": "This is Nanaly. She tells\nme she worked with this\nHarold at her last guild."
  },
  {
   "id": "ev0801.004",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "よろしく、あたしはナナリー。\nクビになったハロルドと同僚だったんだ。\nそれで、この子達は…",
-  "en": ""
+  "en": "Hi there, I'm Nanaly. I worked\nwith Harold, the one who got\nfired. And these kids here are..."
  },
  {
   "id": "ev0801.005",
   "speaker": "カイル",
   "box": "line",
   "jp": "初めまして、オレはカイル！",
-  "en": ""
+  "en": "Nice to meet you! I'm Kyle!"
  },
  {
   "id": "ev0801.006",
   "speaker": "リアラ",
   "box": "line",
   "jp": "リアラです。\nよろしくお願いします",
-  "en": ""
+  "en": "I'm Reala. It's a\npleasure to meet you."
  },
  {
   "id": "ev0801.007",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "この子達、ちょっとワケありでね。\nハロルドの知恵がどうしても必要なのさ",
-  "en": ""
+  "en": "These two are in a bit of a fix, see.\nThey really need Harold's brains."
  },
  {
   "id": "ev0801.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "今回あなたに同行するのは、\nナナリーさんとカイルさんです。\nリアラさんは、ここで待機します",
-  "en": ""
+  "en": "Nanaly and Kyle will be going with\nyou this time. Reala will wait here."
  },
  {
   "id": "ev0801.009",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "それじゃあ、レーズン火山まで\n行ってもらえるかい？",
-  "en": ""
+  "en": "Right, then, could you take\nus to Raisin Volcano?"
  },
  {
   "id": "ev0801.010",
   "speaker": "チャット",
   "box": "line",
   "jp": "よく、そこまで居場所を特定\n出来ましたね",
-  "en": ""
+  "en": "I'm impressed you managed to\npin down the exact location."
  },
  {
   "id": "ev0801.011",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "のんきに絵葉書なんかくれちゃってさぁ。\nまあ、あいつらしいっちゃあ\nあいつらしいんだけどね",
-  "en": ""
+  "en": "Harold sent me a postcard,\nhappy as you please. Well,\nthat's just typical, I suppose."
  },
  {
   "id": "ev0801.012",
   "speaker": "チャット",
   "box": "line",
   "jp": "カレンズ諸島のレーズン火山一帯は\n避難勧告が出ているはずでしょう？\n火山活動が活発になって来ているとか",
-  "en": ""
+  "en": "Wasn't the Raisin Volcano part of\nthe Currants Islands evacuated?\nI hear it's growing active."
  },
  {
   "id": "ev0801.013",
   "speaker": "チャット",
   "box": "line",
   "jp": "バカンスどころでは無いと\n思うんですがねぇ…",
-  "en": ""
+  "en": "It's hardly the place for a\nvacation, if you ask me..."
  },
  {
   "id": "ev0801.014",
   "speaker": "キール",
   "box": "line",
   "jp": "僕は誘ってくれるなよ",
-  "en": ""
+  "en": "Don't even think of inviting me."
  },
  {
   "id": "ev0801.015",
   "speaker": "チャット",
   "box": "line",
   "jp": "何かあったんですか？",
-  "en": ""
+  "en": "Did something happen?"
  },
  {
   "id": "ev0801.016",
   "speaker": "キール",
   "box": "line",
   "jp": "これから、ファラの仕事の後始末さ。\nあいつのやる気は認めるけど、結果\nトラブルにしかなってない時もあるんだ",
-  "en": ""
+  "en": "I'm off to clean up after Farah's\nwork. She means well, but\nsometimes all she makes is trouble."
  }
 ]

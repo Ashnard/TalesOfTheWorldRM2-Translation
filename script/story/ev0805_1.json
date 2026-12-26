@@ -4,86 +4,86 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ただいま。\nあら、また人が増えているのね",
-  "en": ""
+  "en": "We're back. Oh, I see we\nhave even more people now."
  },
  {
   "id": "ev0805_1.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "お帰りですか…",
-  "en": ""
+  "en": "Welcome back..."
  },
  {
   "id": "ev0805_1.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "チャット、疲れているようね。\n私達が留守の間、何かあったの？",
-  "en": ""
+  "en": "You look tired, Chat. Did something\nhappen while we were away?"
  },
  {
   "id": "ev0805_1.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "リフィルさんがいない間に\nそれはそれは色んな事が、ですね…",
-  "en": ""
+  "en": "While you were gone, Raine,\nthere were all sorts of... oh,\nso very many things..."
  },
  {
   "id": "ev0805_1.004",
   "speaker": "チャット",
   "box": "line",
   "jp": "名が売れて有名になると、\n色々トラブルに巻き込まれるもんですよ",
-  "en": ""
+  "en": "Once you've made a name for\nyourself, you do get dragged\ninto all kinds of trouble."
  },
  {
   "id": "ev0805_1.005",
   "speaker": "リフィル",
   "box": "line",
   "jp": "まあ、その話は後にしましょう",
-  "en": ""
+  "en": "Well, let's save that story for later."
  },
  {
   "id": "ev0805_1.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "まず報告しておくわ。\nラルヴァを生成出来たの",
-  "en": ""
+  "en": "First, I have something to report.\nWe managed to make ralva."
  },
  {
   "id": "ev0805_1.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "本当ですか！",
-  "en": ""
+  "en": "Is that true!?"
  },
  {
   "id": "ev0805_1.008",
   "speaker": "リフィル",
   "box": "line",
   "jp": "ええ、もちろんよ。\nさてと、先に荷解きさせてもらうわね。\nじゃあ、また後ほど",
-  "en": ""
+  "en": "Yes, of course. Now, let me go\nand unpack first. I'll see you later."
  },
  {
   "id": "ev0805_1.009",
   "box": "notice",
   "jp": "リフィルがギルドに戻ってきました。",
-  "en": ""
+  "en": "Raine returned to the guild."
  },
  {
   "id": "ev0805_1.010",
   "box": "notice",
   "jp": "ロイドがギルドに戻ってきました。",
-  "en": ""
+  "en": "Lloyd returned to the guild."
  },
  {
   "id": "ev0805_1.011",
   "box": "notice",
   "jp": "ジーニアスがギルドに戻ってきました。",
-  "en": ""
+  "en": "Genis returned to the guild."
  },
  {
   "id": "ev0805_1.012",
   "box": "notice",
   "jp": "クラトスがギルドに戻ってきました。",
-  "en": ""
+  "en": "Kratos returned to the guild."
  }
 ]

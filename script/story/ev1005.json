@@ -4,146 +4,146 @@
   "speaker": "セルシウス",
   "box": "line",
   "jp": "私は…",
-  "en": ""
+  "en": "I..."
  },
  {
   "id": "ev1005.002",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "セルシウス…！\n元に…戻ったのか…？",
-  "en": ""
+  "en": "Celsius...! Are you...\nyourself again...?"
  },
  {
   "id": "ev1005.003",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "負に覆われ、己を失っていたか。\n我が力もまだ小さきものだな",
-  "en": ""
+  "en": "So negativity engulfed me,\nand I lost myself. My power\nis still but a small thing."
  },
  {
   "id": "ev1005.004",
   "speaker": "クレア",
   "box": "line",
   "jp": "ヴェイグ！",
-  "en": ""
+  "en": "Veigue!"
  },
  {
   "id": "ev1005.005",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "クレア！\n大丈夫か…？\nどこも、悪くはないか！？",
-  "en": ""
+  "en": "Claire! Are you all right...?\nYou're not hurt anywhere!?"
  },
  {
   "id": "ev1005.006",
   "speaker": "クレア",
   "box": "line",
   "jp": "平気よ。\nそれより、ヴェイグは？",
-  "en": ""
+  "en": "I'm fine. But what\nabout you, Veigue?"
  },
  {
   "id": "ev1005.007",
   "speaker": "アニー",
   "box": "line",
   "jp": "ヴェイグさん、クレアさん…",
-  "en": ""
+  "en": "Veigue, Claire..."
  },
  {
   "id": "ev1005.008",
   "speaker": "ヴェイグ",
   "box": "line",
   "jp": "アニー…。\nすまない、迷惑をかけた…",
-  "en": ""
+  "en": "Annie... I'm sorry for\nthe trouble I caused..."
  },
  {
   "id": "ev1005.009",
   "speaker": "アニー",
   "box": "line",
   "jp": "いえ、気にしないで下さい。\nそれより、これから避難したガレット村の\n皆さんと合流しないといけないですね",
-  "en": ""
+  "en": "Please don't worry about that.\nWe need to go and join\neveryone who fled from Galette."
  },
  {
   "id": "ev1005.010",
   "speaker": "アニー",
   "box": "line",
   "jp": "○○の所属するギルドで、\n村人を保護してもらっています",
-  "en": ""
+  "en": "The guild ○○ belongs to\nis sheltering the villagers."
  },
  {
   "id": "ev1005.011",
   "speaker": "クレア",
   "box": "line",
   "jp": "まあ、そうなの？",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "ev1005.012",
   "speaker": "クレア",
   "box": "line",
   "jp": "みんなを助けてくれてありがとう。\n私はクレア・ベネット",
-  "en": ""
+  "en": "Thank you for helping\neveryone. I'm Claire Bennett."
  },
  {
   "id": "ev1005.013",
   "speaker": "クレア",
   "box": "line",
   "jp": "彼はヴェイグ・リュングベル。\nよろしくね",
-  "en": ""
+  "en": "And this is Veigue Lungberg.\nIt's nice to meet you."
  },
  {
   "id": "ev1005.014",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "私は、セルシウス。\nこの土地を負より守る氷の精霊だ",
-  "en": ""
+  "en": "I am Celsius, the spirit of ice who\nguards this land from negativity."
  },
  {
   "id": "ev1005.015",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "よくここまで来てくれた\n「ディセンダー」。\nアニー、ご苦労だったな",
-  "en": ""
+  "en": "You have done well to come this\nfar, \"Descender\". Good work, Annie."
  },
  {
   "id": "ev1005.016",
   "speaker": "アニー",
   "box": "line",
   "jp": "はい",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "ev1005.017",
   "speaker": "アニー",
   "box": "line",
   "jp": "…はい！？\n待って下さい。\nえっ…と、今何を…？",
-  "en": ""
+  "en": "...Wait, what!? Hold on, please.\nUm... what did you just say...?"
  },
  {
   "id": "ev1005.018",
   "speaker": "アニー",
   "box": "line",
   "jp": "○○がディセンダー！？",
-  "en": ""
+  "en": "○○ is the Descender!?"
  },
  {
   "id": "ev1005.019",
   "speaker": "セルシウス",
   "box": "line",
   "jp": "ディセンダー。\n精霊の世界まで届く光をまとう者。\n私はその輝きを知っている",
-  "en": ""
+  "en": "The Descender. One clad in a\nlight that reaches even the spirit\nworld. I know that radiance."
  },
  {
   "id": "ev1005.020",
   "speaker": "ルカ",
   "box": "line",
   "jp": "おーい！\n吹雪いて来そうだよ！\n早く戻らないと！",
-  "en": ""
+  "en": "Heeey! It looks like a\nblizzard's coming! We\nneed to head back, quick!"
  },
  {
   "id": "ev1005.021",
   "speaker": "アニー",
   "box": "line",
   "jp": "そうですね…。\nここは魔物も多いですし\n話はみんなと合流してからにしましょう",
-  "en": ""
+  "en": "You're right... There are many\nmonsters here, too. Let's talk\nonce we've joined the others."
  }
 ]

@@ -9,31 +9,31 @@
   "id": "ev0613.001",
   "box": "other",
   "jp": "…ここに逃げ込もう",
-  "en": ""
+  "en": "...Let's hide in here."
  },
  {
   "id": "ev0613.002",
   "box": "other",
   "jp": "船？\nえ、でも勝手に入ったりしたら、\n怒られたりしませんか？",
-  "en": ""
+  "en": "A ship? But won't they\nbe angry with us if we go\nin without permission?"
  },
  {
   "id": "ev0613.003",
   "box": "other",
   "jp": "事情が事情だろ？\n勝手に入っちまおうぜ。\n見つからなければ御の字だ",
-  "en": ""
+  "en": "We've got our reasons, right?\nLet's just go in. If nobody\nfinds us, so much the better."
  },
  {
   "id": "ev0613.004",
   "box": "other",
   "jp": "不法侵入の罪は、禁固１年未満、\n又は１万ガルド以下の罰金、です",
-  "en": ""
+  "en": "The penalty for trespassing\nis up to one year in prison or\na fine of up to 10,000 Gald."
  },
  {
   "id": "ev0613.005",
   "box": "other",
   "jp": "ふ〜ん…、\nじゃ、ここで待ってりゃいいさ。\n一人でな",
-  "en": ""
+  "en": "Huh... Then go ahead and\nwait out here. All by yourself."
  },
  {
   "id": "ev0613.006",
@@ -45,7 +45,7 @@
   "id": "ev0613.007",
   "box": "other",
   "jp": "ま、待って！\nわたしも行きます！",
-  "en": ""
+  "en": "W-Wait! I'm coming too!"
  },
  {
   "id": "ev0613.008",
@@ -233,12 +233,12 @@
   "id": "ev0613.034",
   "box": "notice",
   "jp": "ユーリがギルドに加わりました。",
-  "en": ""
+  "en": "Yuri joined the guild."
  },
  {
   "id": "ev0613.035",
   "box": "notice",
   "jp": "エステルがギルドに加わりました。",
-  "en": ""
+  "en": "Estelle joined the guild."
  }
 ]

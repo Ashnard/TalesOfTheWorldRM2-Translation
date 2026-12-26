@@ -4,35 +4,35 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "このすぐ先が氷の滝になります。\n普段、セルシウスがいる場所です",
-  "en": ""
+  "en": "The Frozen Falls are just\nahead. That's where\nCelsius normally stays."
  },
  {
   "id": "ev1002_1.001",
   "speaker": "ルカ",
   "box": "line",
   "jp": "あの、アニーさんの仲間の話だと、\n今のセルシウスは負の影響で\nどうとかって…",
-  "en": ""
+  "en": "Um, Annie, your friends said\nCelsius is, er, affected by\nnegativity or something..."
  },
  {
   "id": "ev1002_1.002",
   "speaker": "ルカ",
   "box": "line",
   "jp": "そ、それって、\n僕らも氷漬けにされるかもって\nこと…とか？",
-  "en": ""
+  "en": "S-So does that mean... we\nmight get frozen solid, too?"
  },
  {
   "id": "ev1002_1.003",
   "speaker": "アニー",
   "box": "line",
   "jp": "…氷の滝へはわたし一人で行きます。\nあなた達を巻き込むわけには\n行きません",
-  "en": ""
+  "en": "...I'll go to the Frozen Falls alone.\nI can't drag you all into this."
  },
  {
   "id": "ev1002_1.004",
   "speaker": "ルカ",
   "box": "line",
   "jp": "い、いえっ！　一緒に行きますよ。\nそれこそ、アニーさんを一人に\nするわけには…",
-  "en": ""
+  "en": "N-No! We're coming with you.\nI mean, we can't very well\nleave you all alone, Annie..."
  },
  {
   "id": "ev1002_1.005",
@@ -45,6 +45,6 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "…感謝します。\nアドリビトムの皆さん",
-  "en": ""
+  "en": "...Thank you, all of\nyou from Ad Libitum."
  }
 ]

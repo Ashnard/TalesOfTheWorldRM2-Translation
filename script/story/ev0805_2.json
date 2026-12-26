@@ -4,66 +4,66 @@
   "speaker": "ナナリー",
   "box": "line",
   "jp": "船長さん、○○。\nあたしは…帰るよ",
-  "en": ""
+  "en": "Captain, ○○. I'd\nbest... be getting back."
  },
  {
   "id": "ev0805_2.001",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "ハロルドを探す手伝いをしてくれて\nありがとう",
-  "en": ""
+  "en": "Thanks for helping me find Harold."
  },
  {
   "id": "ev0805_2.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "まあ…、依頼は依頼ですから…",
-  "en": ""
+  "en": "Well... a request is a\nrequest, after all..."
  },
  {
   "id": "ev0805_2.003",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "それと、ハロルド。\nもう一度、ショーに謝っておくから\nほとぼり冷めた頃に戻っておいで",
-  "en": ""
+  "en": "And Harold, I'll apologize to Show\nfor you once more, so come back\nwhen things cool down."
  },
  {
   "id": "ev0805_2.004",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "言ったでしょ。\n帰らないって♪",
-  "en": ""
+  "en": "I told you, didn't I?\nI'm not going back♪"
  },
  {
   "id": "ev0805_2.005",
   "speaker": "ナナリー",
   "box": "line",
   "jp": "あと、カイルとリアラを\n責任持って見てあげなよ。\n複雑な事情があるらしいから",
-  "en": ""
+  "en": "And you'd better look after Kyle\nand Reala properly. They've got\na lot on their plates."
  },
  {
   "id": "ev0805_2.006",
   "speaker": "ハロルド",
   "box": "line",
   "jp": "わかってるわよ。\nじゃ、見送るわ〜",
-  "en": ""
+  "en": "I know, I know. Come\non, I'll see you off."
  },
  {
   "id": "ev0805_2.007",
   "box": "notice",
   "jp": "カイルがギルドに加わりました。",
-  "en": ""
+  "en": "Kyle joined the guild."
  },
  {
   "id": "ev0805_2.008",
   "box": "notice",
   "jp": "リアラがギルドに加わりました。",
-  "en": ""
+  "en": "Reala joined the guild."
  },
  {
   "id": "ev0805_2.009",
   "box": "notice",
   "jp": "ハロルドがギルドに加わりました。",
-  "en": ""
+  "en": "Harold joined the guild."
  }
 ]

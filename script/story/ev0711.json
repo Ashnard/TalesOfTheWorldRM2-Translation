@@ -4,82 +4,82 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "ああ、今のは他国のギルドの主\nショー・コーロンさんですよ。\n人探しの依頼に来てたんです",
-  "en": ""
+  "en": "Oh, that was Show Colon, the\nmaster of a guild abroad. He\ncame to have us find someone."
  },
  {
   "id": "ev0711.001",
   "speaker": "チャット",
   "box": "line",
   "jp": "尋ね人は、ハロルド・ベルセリオス",
-  "en": ""
+  "en": "The missing person is\none Harold Berselius."
  },
  {
   "id": "ev0711.002",
   "speaker": "チャット",
   "box": "line",
   "jp": "あまりに破天荒な仕事をするもんで\nクビにしたらしいんですが",
-  "en": ""
+  "en": "It seems Harold was fired for\ndoing such wildly reckless work."
  },
  {
   "id": "ev0711.003",
   "speaker": "チャット",
   "box": "line",
   "jp": "その後、今までハロルドさんが受けた\n仕事の依頼者がそのギルドに\n押しかけてきて、被害を訴えたそうです",
-  "en": ""
+  "en": "But then all of Harold's former\nclients stormed that guild,\nclaiming damages, he says."
  },
  {
   "id": "ev0711.004",
   "speaker": "ファラ",
   "box": "line",
   "jp": "チャット、パニールに頼まれて\n夜食の食器を取りに来たんだけど",
-  "en": ""
+  "en": "Chat, Panille asked me to\ncome and get the dishes\nfrom your midnight snack."
  },
  {
   "id": "ev0711.005",
   "speaker": "チャット",
   "box": "line",
   "jp": "すみません。\n置きっぱなしにしていました",
-  "en": ""
+  "en": "I'm sorry. I left them lying around."
  },
  {
   "id": "ev0711.006",
   "speaker": "チャット",
   "box": "line",
   "jp": "で、依頼者…、まあ被害者に\n責任をとってもらう為\n探してくれとの話だったんですよ",
-  "en": ""
+  "en": "So he wants us to find\nHarold, to take responsibility\nfor the clients... well, victims."
  },
  {
   "id": "ev0711.007",
   "speaker": "チャット",
   "box": "line",
   "jp": "カレンズ諸島…、あそこでは\n何年か前に一つ村が滅んでいるし。\nあまり験が良くない地方ですね",
-  "en": ""
+  "en": "The Currants Islands... A village\nwas destroyed there some years\nago. It's an ill-omened region."
  },
  {
   "id": "ev0711.008",
   "speaker": "チャット",
   "box": "line",
   "jp": "ファラさん、どうかしましたか？",
-  "en": ""
+  "en": "Is something wrong, Farah?"
  },
  {
   "id": "ev0711.009",
   "speaker": "ファラ",
   "box": "line",
   "jp": "ううん！\n何でもない、何でもないよ！",
-  "en": ""
+  "en": "No! It's nothing, nothing at all!"
  },
  {
   "id": "ev0711.010",
   "speaker": "ファラ",
   "box": "line",
   "jp": "いっけない。\nわたし、仕事があったんだ。\nじゃあね、ちょっと出てくる！",
-  "en": ""
+  "en": "Oh, no! I just remembered\nI've got work to do. See you,\nI'm heading out for a bit!"
  },
  {
   "id": "ev0711.011",
   "box": "notice",
   "jp": "ファラがギルドから一時離脱しました。",
-  "en": ""
+  "en": "Farah left the guild temporarily."
  }
 ]

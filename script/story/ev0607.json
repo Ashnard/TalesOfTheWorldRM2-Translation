@@ -18,28 +18,28 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "話によると、ラルヴァ被害を\n食い止める為に活動していたとか…",
-  "en": ""
+  "en": "He claims to have been\nworking to put a stop to the\ndamage caused by ralva..."
  },
  {
   "id": "ev0607.003",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "彼はかつてジャニスの行った実験中、\n生成されたラルヴァをその身に\n浴びてしまったそうなんです",
-  "en": ""
+  "en": "It seems he was once exposed\nto newly made ralva during\none of Janis's experiments."
  },
  {
   "id": "ev0607.004",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "それ以来、身体に謎の不調を来たし、\n今は歩く事もままならないほど\n消耗しています",
-  "en": ""
+  "en": "Ever since, some mysterious\nailment has worn him down. By\nnow he can barely even walk."
  },
  {
   "id": "ev0607.005",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そんな身体を引きずってまで\nジャニスに恨みを晴らすつもりだそうで…。\nいや、まったく執念深い青年ですよ",
-  "en": ""
+  "en": "And yet he drags himself along\nto take revenge on Janis. My,\nwhat a tenacious young man."
  },
  {
   "id": "ev0607.006",
@@ -53,54 +53,54 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "そうです。\nこれが本当ならラルヴァが人体に\n害がある事の証明になりますね",
-  "en": ""
+  "en": "Indeed. If it's true, it proves that\nralva is harmful to the human body."
  },
  {
   "id": "ev0607.008",
   "box": "choice",
   "jp": "やりましたね！",
-  "en": ""
+  "en": "We did it!"
  },
  {
   "id": "ev0607.009",
   "box": "choice",
   "jp": "そう…かな…",
-  "en": ""
+  "en": "You... think so...?"
  },
  {
   "id": "ev0607.010",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "おやおや、嬉しそうですね。\nあのアッシュという青年も\n身体を壊した甲斐があるというものです",
-  "en": ""
+  "en": "My, my, don't you look pleased.\nThen young Asch ruined his\nhealth for a worthy cause."
  },
  {
   "id": "ev0607.011",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "ラルヴァを本当に浴びたのか、\nラルヴァと体調不良を結ぶ因果関係、\n経過時間による体調の影響…",
-  "en": ""
+  "en": "Was he truly exposed? Is ralva\nwhat made him ill? How do the\nsymptoms change over time?"
  },
  {
   "id": "ev0607.012",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "立証せねばならない事が\n数多くあります",
-  "en": ""
+  "en": "There are a great many\nthings we have yet to prove."
  },
  {
   "id": "ev0607.013",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "まあ、しばらく安静にさせておきましょう。\n情報を得られないまま死なれては\n面倒ですから",
-  "en": ""
+  "en": "Well, let him rest for now. It\nwould be a nuisance if he died\nbefore telling us anything."
  },
  {
   "id": "ev0607.014",
   "speaker": "ジェイド",
   "box": "line",
   "jp": "しかし、それよりも気になることが\nあります",
-  "en": ""
+  "en": "However, there is something\nthat concerns me rather more."
  },
  {
   "id": "ev0607.015",
@@ -114,6 +114,6 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "何も問題が起こらなければよいのですが…",
-  "en": ""
+  "en": "I do hope it won't\nlead to any trouble..."
  }
 ]

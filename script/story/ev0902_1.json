@@ -4,90 +4,90 @@
   "speaker": "助手",
   "box": "line",
   "jp": "ニャー、邪魔な壁を焼却完了！\nこれで先に進めちゃいますよ！",
-  "en": ""
+  "en": "Nyah! That pesky wall's all burned\nup! Now we can go right on ahead!"
  },
  {
   "id": "ev0902_1.001",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "あー、ひょっとしてあんたがジャニス？\n世界樹を傷つけようとしているっていう…",
-  "en": ""
+  "en": "Hey, are you Janis, by any\nchance? The guy who's trying\nto hurt the World Tree...?"
  },
  {
   "id": "ev0902_1.002",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "何者だ？\nフー・アー・ユー！",
-  "en": ""
+  "en": "And just who might you\nbe? WHO ARE YOU!?"
  },
  {
   "id": "ev0902_1.003",
   "speaker": "プレセア",
   "box": "line",
   "jp": "私達はアドリビトムというギルドの者です。\nどうか、世界樹を傷つけずにこのまま\nお戻りください",
-  "en": ""
+  "en": "We are from a guild called Ad\nLibitum. Please go back without\nharming the World Tree."
  },
  {
   "id": "ev0902_1.004",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "馬鹿め！　イッツ・ア・フーリッシュ！\nここ一帯のマナ濃度が減少すれば\n今まで以上にラルヴァが生産出来る",
-  "en": ""
+  "en": "Fools! It's a FOOLISH idea! If\nthe mana thins out around here,\nI can make more ralva than ever!"
  },
  {
   "id": "ev0902_1.005",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "確かにこの土地はマナを失い、\nやせ衰えるであろう",
-  "en": ""
+  "en": "True, this land will lose\nits mana and wither away."
  },
  {
   "id": "ev0902_1.006",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "だが、それを補ってなお余る豊かさを\n私は人々に提供出来るのだ！\nドゥ・ユー・アンダスタン？",
-  "en": ""
+  "en": "But I can give the people\nriches that more than make up\nfor it! DO YOU UNDERSTAND?"
  },
  {
   "id": "ev0902_1.007",
   "speaker": "プレセア",
   "box": "line",
   "jp": "させません。\nマナは大地の恵み…",
-  "en": ""
+  "en": "We will not let you. Mana is\nthe blessing of the earth..."
  },
  {
   "id": "ev0902_1.008",
   "speaker": "助手",
   "box": "line",
   "jp": "あ〜！！\n魔物が近づいてくるぅ！！",
-  "en": ""
+  "en": "Aaah!! There's a monster coming!!"
  },
  {
   "id": "ev0902_1.009",
   "speaker": "助手",
   "box": "line",
   "jp": "先生！",
-  "en": ""
+  "en": "Professor!"
  },
  {
   "id": "ev0902_1.010",
   "speaker": "ジャニス",
   "box": "line",
   "jp": "ゲッタウェ〜イ！！",
-  "en": ""
+  "en": "GETAWAAAY!!"
  },
  {
   "id": "ev0902_1.011",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "あっ、あいつら！！",
-  "en": ""
+  "en": "Hey, you two!!"
  },
  {
   "id": "ev0902_1.012",
   "speaker": "ゼロス",
   "box": "line",
   "jp": "俺さまとした事が、\nこんな古典的な手にやられるなんて",
-  "en": ""
+  "en": "I can't believe the great\nZelos fell for a trick that old."
  }
 ]

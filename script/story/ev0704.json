@@ -4,52 +4,52 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "機材の設置、完了ね。\n始めるわよ…",
-  "en": ""
+  "en": "The equipment is all\nset up. Let's begin..."
  },
  {
   "id": "ev0704.001",
   "speaker": "リフィル",
   "box": "line",
   "jp": "おかしいわね",
-  "en": ""
+  "en": "That's odd."
  },
  {
   "id": "ev0704.002",
   "speaker": "リフィル",
   "box": "line",
   "jp": "資料の通りだと、この装置を稼動させると\nだいたい１分間でラルヴァが生成される\nはずなのに、なにも反応がないわ",
-  "en": ""
+  "en": "According to the papers, this should\nmake ralva in about a minute, but\nthere's no reaction at all."
  },
  {
   "id": "ev0704.003",
   "box": "other",
   "jp": "ここいらの地下に伸びた世界樹の根を\nカットすればマナも少なくなるのでは？",
-  "en": ""
+  "en": "If we CUT the World Tree\nroots that run under here,\nwon't there be less mana?"
  },
  {
   "id": "ev0704.004",
   "box": "other",
   "jp": "ええ〜？\nそんな事しちゃっていいんですか？",
-  "en": ""
+  "en": "Whaaat? Is it really okay to\ngo and do something like that?"
  },
  {
   "id": "ev0704.005",
   "box": "other",
   "jp": "ドント・ウォーリー、ビー・ハッピー。\nこれからの時代、マナよりもラルヴァの\n方がはるかに一般ピープルの役に立つ",
-  "en": ""
+  "en": "Don't worry, be happy! In times to\ncome, ralva will help the common\npeople far more than mana!"
  },
  {
   "id": "ev0704.006",
   "speaker": "リフィル",
   "box": "line",
   "jp": "今の話…、声の主はまさか…",
-  "en": ""
+  "en": "What they just said...\nCould that voice be...?"
  },
  {
   "id": "ev0704.007",
   "speaker": "リフィル",
   "box": "line",
   "jp": "行くわよ、○○",
-  "en": ""
+  "en": "Let's go, ○○."
  }
 ]
