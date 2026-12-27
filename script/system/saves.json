@@ -568,7 +568,7 @@
   "id": "boot.4303e4",
   "box": "saves",
   "jp": "以前に傭兵データをインポートしたセーブ\nデータに、新しい傭兵データをインポート\nした場合、前回の傭兵は消えてしまいます。",
-  "en": "Importing new mercenary data\ninto save data that has some\nerases the previous mercenary."
+  "en": "New mercenary replaces the old."
  },
  {
   "id": "boot.43045c",
@@ -652,7 +652,7 @@
   "id": "boot.4307ec",
   "box": "saves",
   "jp": "・各職業のレベルや経験値などのステータスの引継ぎ\n・称号「グラニデの救世主」を追加\n・装備、ガルド、アイテム類の引継ぎ\n・「ハード」「マニア」（難易度）の開放\n・世界樹の洞（ダンジョン）の開放\n・キャラクターメイク時に肌色・髪色・目色の\n　細かい設定が可能になります。※周回プレイ開始時\n",
-  "en": "- Class levels, EXP and stats carry over\n- Title \"Granide's Savior\" added\n- Equipment, Gald and items carry over\n- \"Hard\" and \"Mania\" difficulty unlocked\n- World Tree Hollow (dungeon) unlocked\n- Finer skin, hair and eye color settings\n  in character creation (New Game+ start)\n"
+  "en": "- Class levels, EXP and stats carry over\n- Title \"Granide's Savior\" added\n- Equipment, Gald and items carry over\n- \"Hard\" and \"Mania\" difficulty unlocked\n- World Tree Cave (dungeon) unlocked\n- Finer skin, hair and eye color settings\n  in character creation (New Game+ start)\n"
  },
  {
   "id": "boot.430908",

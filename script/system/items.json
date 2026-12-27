@@ -4749,13 +4749,13 @@
   "id": "boot.3f8d70",
   "box": "items",
   "jp": "ＨＬ・ガントレット",
-  "en": "H. Leather Gauntlets"
+  "en": "Hard Leather Gauntlet"
  },
  {
   "id": "boot.3f8d84",
   "box": "items",
   "jp": "ハードレザーガントレット",
-  "en": "H. Leather Gauntlets"
+  "en": "Hard Leather Gauntlet"
  },
  {
   "id": "boot.3f8da0",
@@ -4785,13 +4785,13 @@
   "id": "boot.3f8e18",
   "box": "items",
   "jp": "ＨＬ・アームガード",
-  "en": "H. Leather Armguards"
+  "en": "Hard Leather Bracers"
  },
  {
   "id": "boot.3f8e2c",
   "box": "items",
   "jp": "ハードレザーアームガード",
-  "en": "H. Leather Armguards"
+  "en": "Hard Leather Bracers"
  },
  {
   "id": "boot.3f8e48",
@@ -8739,13 +8739,13 @@
   "id": "boot.3fcfa4",
   "box": "items",
   "jp": "Ｓ・アサシンレギンス",
-  "en": "S. Assassin Leggings"
+  "en": "Silent Assassin Tights"
  },
  {
   "id": "boot.3fcfbc",
   "box": "items",
   "jp": "サイレントアサシンレギンス",
-  "en": "S. Assassin Leggings"
+  "en": "Silent Assassin Tights"
  },
  {
   "id": "boot.3fcfd8",
@@ -12609,7 +12609,7 @@
   "id": "boot.4009a8",
   "box": "items",
   "jp": "テイルズマガジンＴシャツ",
-  "en": "Tales Mag T-Shirt"
+  "en": "Tales Magazine Tee"
  },
  {
   "id": "boot.4009c4",
@@ -19551,7 +19551,7 @@
   "id": "boot.407774",
   "box": "items",
   "jp": "ヴォルテックソード",
-  "en": "Vortex Sword"
+  "en": "Voltech Sword"
  },
  {
   "id": "boot.407788",
@@ -21063,7 +21063,7 @@
   "id": "boot.408fbc",
   "box": "items",
   "jp": "祭に使える戦輪（ＴＯ専用武器）",
-  "en": "A chakram you can use at parties (TO only)"
+  "en": "A chakram you can use at festivals (TO only)"
  },
  {
   "id": "boot.408fdc",
@@ -21387,7 +21387,7 @@
   "id": "boot.409594",
   "box": "items",
   "jp": "水中などで活躍する銛（ＴＯ専用武器）",
-  "en": "A harpoon that shines underwater etc. (TO only)"
+  "en": "A harpoon that does well underwater (TO only)"
  },
  {
   "id": "boot.4095bc",
@@ -22671,7 +22671,7 @@
   "id": "boot.40a928",
   "box": "items",
   "jp": "中の国の伝説の猿が使っていたとされる、別名如意棒",
-  "en": "Staff of the Middle Kingdom's fabled monkey"
+  "en": "Staff of China's fabled monkey, alias Ruyi Bang"
  },
  {
   "id": "boot.40a95c",
@@ -24729,7 +24729,7 @@
   "id": "boot.40c9b8",
   "box": "items",
   "jp": "赤い色の金属。あかがね",
-  "en": "A red metal. Once called \"red gold\""
+  "en": "A red metal. Once called \"red metal\""
  },
  {
   "id": "boot.40c9d0",
@@ -24747,7 +24747,7 @@
   "id": "boot.40c9dc",
   "box": "items",
   "jp": "鈍い黒色の丈夫な金属。くろがね",
-  "en": "A sturdy, dull black metal. Once \"black gold\""
+  "en": "A sturdy, dull black metal. Once \"black metal\""
  },
  {
   "id": "boot.40c9fc",
@@ -24777,7 +24777,7 @@
   "id": "boot.40ca24",
   "box": "items",
   "jp": "白く輝く、高価な金属。しろがね",
-  "en": "A shining white, costly metal. Once \"white gold\""
+  "en": "Shining white, costly metal. Once \"white metal\""
  },
  {
   "id": "boot.40ca44",
@@ -24819,7 +24819,7 @@
   "id": "boot.40cab8",
   "box": "items",
   "jp": "白く輝く、希少な貴金属。白金とも呼ばれる",
-  "en": "Shining white, rare metal. Also \"white gold\""
+  "en": "Shining white, rare metal. Also \"white metal\""
  },
  {
   "id": "boot.40cae4",

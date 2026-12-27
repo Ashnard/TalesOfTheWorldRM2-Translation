@@ -18,9 +18,10 @@
     - Movie subtitles (D6): all six voiced movies translated (`gfx/movie_subs/*.tsv`), burned in and
       timestamp-preservingly remuxed (`tools/pmf_sub.py`, output in `work/movie/out/`, integrated into
       `build.py`). ev3003's baked Japanese title card is replaced with "One month later".
-    - Reviewer pass: packs 01-26 complete; fixes applied and checked (`work/review/packNN_fix.tsv`, all
+    - Reviewer pass: packs 01-31 complete; fixes applied and checked (`work/review/packNN_fix.tsv`, all
       applied via `batches.py fix`). Packs 05a/05b split from the oversized pack05. b001 and b050 had
-      separate approvals. Outstanding: packs 27-31.
+      separate approvals. Width-constrained items/skit titles resolved in `work/review/pack_extra_fix.tsv`
+      and recorded in `docs/polish.md`.
     - Story pass prepared: `docs/synopsis.md` now defines 46 chapters (story, skits, sidequests, gameshow,
       NPC/map talk, quests, modules; menu/system text covered by the reviewer pass and QA);
       `work/qa/story/manifest.tsv` initialized. Chapters must be regenerated after final review fixes.

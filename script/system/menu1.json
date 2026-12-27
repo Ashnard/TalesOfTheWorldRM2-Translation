@@ -791,7 +791,7 @@
   "id": "boot.4214ec",
   "box": "menu1",
   "jp": "秘技",
-  "en": "Secret Arte"
+  "en": "Master Arte"
  },
  {
   "id": "boot.4214f4",
@@ -887,7 +887,7 @@
   "id": "boot.421590",
   "box": "menu1",
   "jp": "無敵（HP・TP減る）",
-  "en": "God, HP Drops"
+  "en": "God (HP/TP Drop)"
  },
  {
   "id": "boot.4215a4",
@@ -1025,7 +1025,7 @@
   "id": "boot.421678",
   "box": "menu1",
   "jp": "サンゴの森・前半",
-  "en": "Coral Woods"
+  "en": "Coral Woods 1"
  },
  {
   "id": "boot.42168c",
@@ -1103,13 +1103,13 @@
   "id": "boot.42174c",
   "box": "menu1",
   "jp": "隠しダンジョン",
-  "en": "Secret Lair"
+  "en": "Hidden Dungeon"
  },
  {
   "id": "boot.42175c",
   "box": "menu1",
   "jp": "サンゴの森・後半",
-  "en": "Coral Woods"
+  "en": "Coral Woods 2"
  },
  {
   "id": "boot.421770",
@@ -1127,7 +1127,7 @@
   "id": "boot.4217a4",
   "box": "menu1",
   "jp": "ボス部屋：粘菌の巣",
-  "en": "Den of Mycetozoan"
+  "en": "B: Den of Mycetozoan"
  },
  {
   "id": "boot.4217b8",
@@ -1151,7 +1151,7 @@
   "id": "boot.421804",
   "box": "menu1",
   "jp": "ボス部屋：獄門洞",
-  "en": "Gokumondou"
+  "en": "Boss: Gokumondou"
  },
  {
   "id": "boot.421818",
@@ -1181,7 +1181,7 @@
   "id": "boot.421888",
   "box": "menu1",
   "jp": "ボス部屋：メスカル山脈",
-  "en": "Mezcal Mountains"
+  "en": "B: Mezcal Mountains"
  },
  {
   "id": "boot.4218a0",

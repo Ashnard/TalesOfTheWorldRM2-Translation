@@ -33,6 +33,19 @@
 - [x] Arte names checked against official Tales spellings (Rising Phoenix, Thunder Tiger, etc.)
 - [x] ev3127/ev3128: both use "seed" for 実り ("Mana Seed", "seed of the World Tree")
 
+## Waived (recorded reasons)
+- [x] waived: pack05a puzzle_list spirit shards are shown as "Water Spirit", "Moon Spirit", etc. (not "… Shard"):
+      the list box is 130 wide and the icons already show the shard; shortest full "Water Spirit Shard" is 187.
+- [x] waived: boot.424ba8 skit title kept as "Captain vs. Eugene": "Captain vs. Great Beastman Eugene" is 360
+      wide (limit 230), and "Great Beast" alone would drop the glossary name Eugene.
+- [x] waived: boot.41e9dc/.41ea10 tactics "Fix Low Magic Defense" / "Fix Low Magic Attack": the "Bottle: Low
+      Magic …" phrasing is 270/258 wide (limit 240); full words chosen over the D4 abbreviation "Def."/"Atk.".
+- [x] pack26 items resolved within width: "Silent Assassin Tights" (226), "Hard Leather Gauntlet" (223),
+      "Hard Leather Bracers" (214).
+- [x] pack27 item resolved: "Tales Magazine Tee" (202) for テイルズマガジンＴシャツ.
+- [x] pack30 skit titles resolved: "Kanonno's Mom's Panille" (242), "Find Stahn's Party" (185).
+- [x] boot.4307ec save text: "World Tree Hollow" -> "World Tree Cave" (matches the dungeon name).
+
 ## From the story and skit agents
 - [x] Hearts: the one line missing it (qsummary.064cc) has ￥ back
 - [x] Arena menu, shop and ship names checked against talk/menu tables by QA tours

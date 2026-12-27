@@ -11,8 +11,20 @@ from pathlib import Path
 
 import check_rom
 import disc
+import gfx
+import pmf_sub
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def media():
+    """All redrawn textures and movie subtitle sources the build consumes are present."""
+    need = {Path(p).name for p in gfx.MEMBERS.values()} | {"common.png"}
+    missing = [n for n in sorted(need) if not (ROOT / "gfx" / n).is_file()]
+    missing += [f"movie_subs/{mv}.tsv" for mv in pmf_sub.MOVIES if not (ROOT / "gfx/movie_subs" / f"{mv}.tsv").is_file()]
+    if missing:
+        print("media: missing", ", ".join(missing))
+    return not missing
 
 
 def tests():
@@ -33,7 +45,8 @@ def main():
     lint = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__).with_name("batches.py")), "lint"])
     ok, seen, _ = disc.identity()
     print(f"identity {'ok' if ok else 'FAILED'}; {seen}")
-    if text.wait() | fit.wait() | lint.wait() or not ok or seen["script"] != 1653 or not tests():
+    if (text.wait() | fit.wait() | lint.wait() or not ok or seen["script"] != 1653 or not tests()
+            or not media()):
         sys.exit(1)
 
 

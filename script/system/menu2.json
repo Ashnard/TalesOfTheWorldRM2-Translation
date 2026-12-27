@@ -15,7 +15,7 @@
   "id": "boot.426c94",
   "box": "menu2",
   "jp": "世界樹の洞",
-  "en": "World Tree"
+  "en": "World Tree Cave"
  },
  {
   "id": "boot.426cc4",
@@ -459,7 +459,7 @@
   "id": "boot.427a9c",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": "Quit Request"
+  "en": "Drop Quest"
  },
  {
   "id": "boot.427aac",
@@ -633,7 +633,7 @@
   "id": "boot.427f4c",
   "box": "menu2",
   "jp": "既に%sから案内してもらっています。\n他の傭兵をあたってください。",
-  "en": "%s is already your guide.\nTry other mercenaries."
+  "en": "%s guided you. Try another."
  },
  {
   "id": "boot.427f8c",
@@ -663,7 +663,7 @@
   "id": "boot.42805c",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": "Quit Request"
+  "en": "Drop Quest"
  },
  {
   "id": "boot.42806c",
@@ -753,7 +753,7 @@
   "id": "boot.4281f0",
   "box": "menu2",
   "jp": "依頼を破棄しますか？",
-  "en": "Quit request?"
+  "en": "Drop the quest?"
  },
  {
   "id": "boot.428208",
@@ -873,7 +873,7 @@
   "id": "boot.4282cc",
   "box": "menu2",
   "jp": "依頼を破棄する",
-  "en": "Quit Request"
+  "en": "Drop Quest"
  },
  {
   "id": "boot.4282dc",
@@ -1761,7 +1761,7 @@
   "id": "boot.428ef8",
   "box": "menu2",
   "jp": "%d（現在　%d）",
-  "en": "%d (at %d)"
+  "en": "%d(now %d)"
  },
  {
   "id": "boot.428f0c",

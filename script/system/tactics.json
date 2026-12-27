@@ -267,7 +267,7 @@
   "id": "boot.41e9dc",
   "box": "tactics",
   "jp": "ボトルで術防御ダウン治療",
-  "en": "Bottle: Low Magic Def."
+  "en": "Fix Low Magic Defense"
  },
  {
   "id": "boot.41e9f8",
@@ -279,7 +279,7 @@
   "id": "boot.41ea10",
   "box": "tactics",
   "jp": "ボトルで術攻撃ダウン治療",
-  "en": "Bottle: Low Magic Atk."
+  "en": "Fix Low Magic Attack"
  },
  {
   "id": "boot.41ea2c",
