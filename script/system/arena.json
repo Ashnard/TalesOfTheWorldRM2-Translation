@@ -2655,7 +2655,7 @@
   "id": "boot.435c18",
   "box": "arena",
   "jp": "アメール洞窟",
-  "en": "Amer"
+  "en": "Amer Cave"
  },
  {
   "id": "boot.435c28",
@@ -2685,7 +2685,7 @@
   "id": "boot.435c6c",
   "box": "arena",
   "jp": "ニアタモナド",
-  "en": "Monad"
+  "en": "Niata Monad"
  },
  {
   "id": "boot.435c7c",
@@ -2715,7 +2715,7 @@
   "id": "boot.435cb8",
   "box": "arena",
   "jp": "世界樹の洞",
-  "en": "World Tree"
+  "en": "World Tree Cave"
  },
  {
   "id": "boot.435cc4",
@@ -2907,7 +2907,7 @@
   "id": "boot.436248",
   "box": "arena",
   "jp": "テイルズ オブ ジ アビスの戦闘曲の中から、選択します。",
-  "en": "Pick from Tales of the Abyss music."
+  "en": "Pick from Tales of the Abyss battle music."
  },
  {
   "id": "boot.436280",
@@ -3021,37 +3021,37 @@
   "id": "boot.436550",
   "box": "arena",
   "jp": "桜庭 統氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": "Pick music by/arranged by Motoi Sakuraba."
+  "en": "Pick battle music by Motoi Sakuraba."
  },
  {
   "id": "boot.436588",
   "box": "arena",
   "jp": "中村 和宏氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": "Pick music by/arranged by Kazuhiro Nakamura."
+  "en": "Pick battle music by Kazuhiro Nakamura."
  },
  {
   "id": "boot.4365c0",
   "box": "arena",
   "jp": "椎名 豪氏が作曲／編曲した戦闘曲の中から、選択します。",
-  "en": "Pick music by/arranged by Go Shiina."
+  "en": "Pick battle music by Go Shiina."
  },
  {
   "id": "boot.4365f8",
   "box": "arena",
   "jp": "桜庭 統",
-  "en": "Motoi"
+  "en": "Motoi Sakuraba"
  },
  {
   "id": "boot.436600",
   "box": "arena",
   "jp": "中村 和宏",
-  "en": "Kazuhiro"
+  "en": "Kazuhiro Nakamura"
  },
  {
   "id": "boot.43660c",
   "box": "arena",
   "jp": "椎名 豪",
-  "en": "Shiina"
+  "en": "Go Shiina"
  },
  {
   "id": "boot.436614",
@@ -3093,7 +3093,7 @@
   "id": "boot.43670c",
   "box": "arena",
   "jp": "ランダム",
-  "en": "Any"
+  "en": "Random"
  },
  {
   "id": "boot.436718",

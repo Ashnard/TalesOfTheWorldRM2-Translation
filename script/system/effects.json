@@ -81,7 +81,7 @@
   "id": "boot.412034",
   "box": "effects",
   "jp": "世界樹の洞",
-  "en": "World Tree"
+  "en": "World Tree Cave"
  },
  {
   "id": "boot.412040",
@@ -165,19 +165,19 @@
   "id": "boot.4120ec",
   "box": "effects",
   "jp": "TP増加Lv3",
-  "en": "TP Up 3"
+  "en": "TP+ Lv3"
  },
  {
   "id": "boot.4120f8",
   "box": "effects",
   "jp": "TP増加Lv4",
-  "en": "TP Up 4"
+  "en": "TP+ Lv4"
  },
  {
   "id": "boot.412104",
   "box": "effects",
   "jp": "TP増加Lv5",
-  "en": "TP Up 5"
+  "en": "TP+ Lv5"
  },
  {
   "id": "boot.412110",

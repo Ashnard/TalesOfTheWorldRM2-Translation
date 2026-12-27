@@ -18,7 +18,7 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "ここグラニデが、あなたの世界の子と\n言ったわね。\nそれはどう言う意味なの？",
-  "en": "You said that our world,\nGranide, is a child of yours.\nWhat do you mean by that?"
+  "en": "You said that our world,\nGranide, is a child of your world.\nWhat do you mean by that?"
  },
  {
   "id": "ev1303_1.003",
@@ -32,7 +32,7 @@
   "speaker": "ニアタ",
   "box": "line",
   "jp": "世界樹は、新たな世界となる種子をつけ、\n世界を生み出す超生命体。\n世界とは、世界より生まれしもの",
-  "en": "The World Tree is a great\nliving being. It bears seeds, and\nworlds are born from worlds."
+  "en": "The World Tree is a super-organism.\nIts seeds become new worlds, and\nworlds are born from worlds."
  },
  {
   "id": "ev1303_1.005",
