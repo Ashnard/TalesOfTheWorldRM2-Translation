@@ -20,7 +20,7 @@ credits	px	270	docs/boxes/credits--f002200.png	1	two columns
 guide_title	px	230	docs/boxes/guide_page--f000615.png	1	list, an arrow follows
 guide_body	px	470	docs/boxes/guide_page--f000720.png	13	size 12
 recap_title	px	400	docs/boxes/menu_synopsis--f000425.png	1	title bar
-recap	px	470	docs/boxes/menu_synopsis--f000425.png	200	size 12, scrolls
+recap	px	470	docs/boxes/menu_synopsis--f000425.png	128	size 12, scrolls; the game's line buffer holds 128 lines (0x2000/64), more overflows
 qsummary	px	420	docs/boxes/quest_board--f000395.png	8	quest details, page 1
 quest_title	px	310	docs/boxes/quest_board--f000395.png	1	title bar, NEW mark on the right
 quest_category	px	140	docs/boxes/quest_board--f000395.png	1	list of quests on the left

@@ -58,7 +58,7 @@ def main():
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
-            parts = re.split(r"\t| ", line, 1)
+            parts = re.split(r"\t| ", line, maxsplit=1)
             waived[parts[0]] = parts[1] if len(parts) > 1 else ""
     covered = 0
     missing = []

@@ -1773,7 +1773,7 @@
   "id": "boot.428f14",
   "box": "menu2",
   "jp": "難易度",
-  "en": "Difficulty"
+  "en": "Rank"
  },
  {
   "id": "boot.428f1c",
@@ -1791,7 +1791,7 @@
   "id": "boot.428f2c",
   "box": "menu2",
   "jp": "目的地",
-  "en": "Destination"
+  "en": "Place"
  },
  {
   "id": "boot.428f34",
@@ -1845,7 +1845,7 @@
   "id": "boot.428f98",
   "box": "menu2",
   "jp": "同行者",
-  "en": "Companion"
+  "en": "Partner"
  },
  {
   "id": "boot.428fa0",
@@ -1875,7 +1875,7 @@
   "id": "boot.428fd4",
   "box": "menu2",
   "jp": "情報切替",
-  "en": "Switch Info"
+  "en": "Info"
  },
  {
   "id": "boot.428fe0",
@@ -2313,7 +2313,7 @@
   "id": "boot.4293c8",
   "box": "menu2",
   "jp": "%sスキル：",
-  "en": "%s Skill:"
+  "en": "%s: "
  },
  {
   "id": "boot.4293d4",
@@ -2499,7 +2499,7 @@
   "id": "boot.429558",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": "Category: %s"
+  "en": "%s"
  },
  {
   "id": "boot.429568",
@@ -2511,7 +2511,7 @@
   "id": "boot.429578",
   "box": "menu2",
   "jp": "討伐数",
-  "en": "Defeated"
+  "en": "Kills"
  },
  {
   "id": "boot.429584",
@@ -2952,7 +2952,7 @@
   "id": "boot.429b30",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": "Category: %s"
+  "en": "%s"
  },
  {
   "id": "boot.429b40",
@@ -3054,7 +3054,7 @@
   "id": "boot.429bb0",
   "box": "menu2",
   "jp": "カテゴリ：%s",
-  "en": "Category: %s"
+  "en": "%s"
  },
  {
   "id": "boot.429bc0",
@@ -3702,7 +3702,7 @@
   "id": "boot.42a600",
   "box": "menu2",
   "jp": "項目選択",
-  "en": "Select Item"
+  "en": "Select"
  },
  {
   "id": "boot.42a60c",
@@ -3750,7 +3750,7 @@
   "id": "boot.42a658",
   "box": "menu2",
   "jp": "情報切替",
-  "en": "Switch Info"
+  "en": "Info"
  },
  {
   "id": "boot.42a664",
@@ -3864,13 +3864,13 @@
   "id": "boot.42a730",
   "box": "menu2",
   "jp": "アイテム選択",
-  "en": "Select Item"
+  "en": "Select"
  },
  {
   "id": "boot.42a740",
   "box": "menu2",
   "jp": "購入数増減",
-  "en": "Change Amount"
+  "en": "Amount"
  },
  {
   "id": "boot.42a74c",
@@ -5358,7 +5358,7 @@
   "id": "boot.42c508",
   "box": "menu2",
   "jp": "パーティ全員の",
-  "en": "Whole party: "
+  "en": "Whole party's "
  },
  {
   "id": "boot.42c518",

@@ -3,19 +3,19 @@
   "id": "qsummary.00546",
   "box": "qsummary",
   "jp": "何者かに襲撃を受けたグランマニエの\n船から、要人らしき人物が脱出し、\nアメールの洞窟の東側へ向かったようです。\nそこで、このギルドでグランマニエの\n要人の保護をしたいと思います。\nまずは、アメールの洞窟へ向かい、\n救出活動を行ってください。",
-  "en": "Someone important seems to have\nescaped an attack on a\nGrandmanier ship and headed east\nof Amer Cave. Our guild will\ntake them into protective\ncustody. Go to Amer Cave and\nbegin the rescue."
+  "en": "Someone important seems to\nhave escaped an attack on a\nGrandmanier ship and headed\neast of Amer Cave. Our guild\nwill take them into protective\ncustody. Go to Amer Cave and\nbegin the rescue."
  },
  {
   "id": "qsummary.00631",
   "box": "qsummary",
   "jp": "ラルヴァのデモンストレーション実験を\n検視するのに、格好の場所が\nペリー鉱山$Sにあるの。\nラルヴァの分析を無事に遂行出来るように\n道中の護衛をお願いするわ。",
-  "en": "There's an ideal spot to observe\nthe ralva demonstration at $S in\nPerry Mine. Escort me there\nsafely so I can analyze the\nralva."
+  "en": "There's an ideal spot to\nobserve the ralva demonstration\nat $S in Perry Mine. Escort me\nthere safely so I can analyze\nthe ralva."
  },
  {
   "id": "qsummary.006ca",
   "box": "qsummary",
   "jp": "ラルヴァを発明したジャニス・カーンの\n研究所が、アメールの洞窟の\n$Sにあると判明しました。\n直ちに研究所へ向かい、ラルヴァの\n詳細な資料や情報を入手してきて\nください。",
-  "en": "We have located the lab of Janis\nKahn, inventor of ralva, at $S\nin Amer Cave. Go there at once\nand recover detailed records and\ninformation on ralva."
+  "en": "We have located the lab of\nJanis Kahn, inventor of ralva,\nat $S in Amer Cave. Go there at\nonce and recover detailed\nrecords and information on\nralva."
  },
  {
   "id": "qsummary.0076e",
@@ -27,13 +27,13 @@
   "id": "qsummary.007db",
   "box": "qsummary",
   "jp": "ウチで使てた、ハロルドという奴を\n探し出してくれゾな。\nこっちはそのハロルドに、\n謝罪と賠償を請求しないとならん\nゾなよ！\n大至急頼んだゾな。",
-  "en": "Find a fellow named Harold who\nused to work for us, you hear!\nWe've got to demand an apology\nand compensation from that Harold,\nyou hear! Make it quick, you hear!"
+  "en": "Find a fellow named Harold who\nused to work for us, you hear!\nWe've got to demand an\napology and compensation from\nthat Harold, you hear! Make it\nquick, you hear!"
  },
  {
   "id": "qsummary.00865",
   "box": "qsummary",
   "jp": "世界樹の根が、ジャニスによって\n傷つけられようとしているわ。\n粘菌の巣の閉ざされた通路から\n３層目の世界樹の根まで赴いて\n彼の計画を阻止し、世界樹の根が\n無事であるかの「確認」までを\n依頼としてお願いするわ。",
-  "en": "Janis means to harm the World\nTree's roots. Take the sealed\npassage in the Den of Mycetozoan\nto the roots on the third level.\nStop his plan and confirm that\nthe roots are safe."
+  "en": "Janis means to harm the World\nTree's roots. Take the sealed\npassage in the Den of\nMycetozoan to the roots on the\nthird level. Stop his plan and\nconfirm that the roots\nare safe."
  },
  {
   "id": "qsummary.00930",
@@ -45,769 +45,769 @@
   "id": "qsummary.009bd",
   "box": "qsummary",
   "jp": "引きこもりだった息子が、\n家を出て行ってしまった。\n何度連れ戻しても、獄門洞という土地へ\n向かおうとする。\n今回も行き先は獄門洞のはずだ。\n跡取りとなる一人息子なので、\n探し出して無事に連れ戻してくれ。",
-  "en": "Our son was a recluse, and now he\nhas left home. No matter how many\ntimes we bring him back, he tries to\ngo to a place called Gokumondou. He\nmust be headed there this time, too.\nHe is our only son and heir, so please\nfind him and bring him home safely."
+  "en": "Our son was a recluse, and now\nhe has left home. However many\ntimes we bring him back, he\ntries to go to a place called\nGokumondou. He's likely headed\nthere again. He is our only son\nand heir. Please find him and\nbring him home safely."
  },
  {
   "id": "qsummary.00a82",
   "box": "qsummary",
   "jp": "海中から浮上した謎の建造物の\n内部を探索したいの。\n道中の、護衛を募集しています。",
-  "en": "I want to explore the inside of the\nmysterious structure that surfaced\nfrom the sea. I'm looking for\npeople to escort me on the way."
+  "en": "I want to explore the inside of\nthe mysterious structure that\nsurfaced from the sea. I'm\nlooking for people to escort me\non the way."
  },
  {
   "id": "qsummary.00ad3",
   "box": "qsummary",
   "jp": "世界樹を救う為の大事な任務よ。\n深海２４０メートル下にある\nチュロス海底遺跡へ行って、\nルチルクォーツに、月光虫の光を\n宿らせてきてちょうだい。",
-  "en": "This is a vital mission to save the\nWorld Tree. Go to the Churros Ruins,\n240 meters down in the deep sea,\nand lodge the light of the moonlight\nbugs in the rutile quartz for me."
+  "en": "This is a vital mission to save\nthe World Tree. Go to the\nChurros Ruins, 240 meters\ndown in the deep sea, and lodge\nthe light of the moonlight bugs\nin the rutile quartz for me."
  },
  {
   "id": "qsummary.00b60",
   "box": "qsummary",
   "jp": "ルチルブライトを置くべき場所を\n教えてやろう。\n場所はマンダージ地下都市跡。\n現場へ向かい、ルチルブライトを\n設置するのだ。",
-  "en": "I will tell you where the Rutile\nBright must be placed. The location\nis the Maandazi City ruins, deep\nunderground. Go to the site and set\nthe Rutile Bright in place."
+  "en": "I will tell you where the\nRutile Bright must be placed.\nThe location is the Maandazi\nCity ruins, deep underground.\nGo to the site and set the\nRutile Bright in place."
  },
  {
   "id": "qsummary.00bd9",
   "box": "qsummary",
   "jp": "サンゴの森に生息するという\nトライライト・モスを入手してきて\nちょうだい。\n３層目にあるトライライト・モス群生地まで\n行く必要があるそうだから、万端の準備で\nお願いするわ。",
-  "en": "I'd like you to obtain some trilight moss,\nwhich is said to live in the Coral Woods.\nApparently you'll have to go as far as\nthe Trilight Moss Colony on Level 3, so\nplease be thoroughly prepared."
+  "en": "I'd like you to obtain some\ntrilight moss, which is said to\nlive in the Coral Woods.\nApparently you'll have to go as\nfar as the Trilight Moss Colony\non Level 3, so please be\nthoroughly prepared."
  },
  {
   "id": "qsummary.00c81",
   "box": "qsummary",
   "jp": "パニールが、カモメから\n返事をする花という物が\nモスコビー砂漠の１層目の最奥通路に\nあると聞いたそうよ。\nひょっとすると、それこそが\n人の物まねをする花かもしれないわ。\nモスコビー砂漠へ向かい、その花の\n種を採取してきてちょうだい。",
-  "en": "Panille heard from a seagull that\nthere's a flower that answers back,\nin the Innermost Path on Level 1 of\nthe Moscobe Desert. That may be\nthe very flower that mimics people.\nGo to the Moscobe Desert and\ncollect some of its seeds for me."
+  "en": "Panille heard from a seagull\nthat there's a flower that\nanswers back, in the Innermost\nPath on Level 1 of the Moscobe\nDesert. That may be the flower\nthat mimics people. Go to the\nMoscobe Desert and collect\nsome seeds for me."
  },
  {
   "id": "qsummary.00d63",
   "box": "qsummary",
   "jp": "エコー・フラワーから種が採れ、\nトライライト・モスと組み合わせて\nシード・ベッドが完成しました。\n今度は、これを\nメスカル山脈３層目にある\n笛岩へ設置してきてください。",
-  "en": "We obtained seeds from the Echo\nFlower, and by combining them with\nthe trilight moss we have completed\nthe Seed Bed. Next, please go and\nplace it at Whistling Rock, on Level\n3 of the Mezcal Mountains."
+  "en": "We obtained seeds from the\nEcho Flower, and by combining\nthem with the trilight moss we\nhave completed the Seed Bed.\nNext, please go and place it at\nWhistling Rock, on Level 3 of\nthe Mezcal Mountains."
  },
  {
   "id": "qsummary.00e07",
   "box": "qsummary",
   "jp": "火山のエネルギーを採取する為に、\nジャニスの協力が必要になったの。\nペリー鉱山３層目に研究所を移した\nジャニスに接触し、知恵を\n仰いでちょうだい。",
-  "en": "We need Janis's cooperation to\ncollect the volcano's energy. He\nhas moved his laboratory to Level\n3 of Perry Mine. Make contact\nwith him and ask for his advice."
+  "en": "We need Janis's cooperation to\ncollect the volcano's energy.\nHe has moved his laboratory to\nLevel 3 of Perry Mine. Make\ncontact with him and ask for\nhis advice."
  },
  {
   "id": "qsummary.00e96",
   "box": "qsummary",
   "jp": "ジャニスに借りたキメラ・クラスター\nを使って、火山のエネルギーを\n採取出来るようになったの。\n早速、レーズン火山の山頂へ向かって、\n火山エネルギーの採取を\nお願いするわ。",
-  "en": "With the Chimera Cluster we borrowed\nfrom Janis, we can now collect the\nvolcano's energy. Please head straight\nfor the summit of Raisin Volcano and\ncollect the volcanic energy for us."
+  "en": "With the Chimera Cluster we\nborrowed from Janis, we can\nnow collect the volcano's\nenergy. Please head straight\nfor the summit of Raisin\nVolcano and collect the\nvolcanic energy for us."
  },
  {
   "id": "qsummary.00f3c",
   "box": "qsummary",
   "jp": "負を世界樹に流す為に、ニアタの\n知恵を借りたいから、ニアタ・モナドの\n修復をお願いするわね。\n修理マニュアルを用意してるから、\n私の代わりに行ってちょうだい♪",
-  "en": "I want to pick Niata's brain about\ngetting negativity to flow into the\nWorld Tree, so I need you to repair the\nNiata Monad. I've got a repair manual\nall ready, so off you go in my place♪"
+  "en": "I want to pick Niata's brain\nabout getting negativity to\nflow into the World Tree, so I\nneed you to repair the Niata\nMonad. I've got a repair manual\nall ready, so off you go in my\nplace♪"
  },
  {
   "id": "qsummary.00fd7",
   "box": "qsummary",
   "jp": "船から姿を消したクロエさんの\n行方について、セネルさんに\n心当たりがあるそうです。\nセネルさんと共に、サンゴの森の\n４層目にある最奥の間まで\n捜索へ行ってくれる方を\n大至急募集しています。",
-  "en": "Senel says he has an idea where\nChloe may have gone after\nvanishing from the ship. We urgently\nneed someone to go with Senel and\nsearch the Coral Woods, as far as\nthe Innermost Chamber on Level 4."
+  "en": "Senel says he has an idea where\nChloe may have gone after\nvanishing from the ship. We\nurgently need someone to go\nwith Senel and search the Coral\nWoods, as far as the Innermost\nChamber on Level 4."
  },
  {
   "id": "qsummary.0108e",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、一つ目の\nＡ・アンテナが完成したわ。\nこれをモスコビー砂漠２層目の\n太陽の門に設置してきてちょうだい。",
-  "en": "The first Aether Antenna for making a\ngate to the spirit world is finished. Go\nset it up at the Gate of the Sun, on\nLevel 2 of the Moscobe Desert, will you?"
+  "en": "The first Aether Antenna for\nmaking a gate to the spirit\nworld is finished. Go set it up\nat the Gate of the Sun, on\nLevel 2 of the Moscobe Desert,\nwill you?"
  },
  {
   "id": "qsummary.0110a",
   "box": "qsummary",
   "jp": "ファラさんの居場所がレーズン火山の\n５層目の山頂と判明しました。\nリッドさんとキールさんと共に、\n捜索へ行ってくれる方を大至急\n募集しています。",
-  "en": "We have learned that Farah is at the\nsummit of Raisin Volcano, on Level 5. We\nurgently need someone to go and search\nfor her together with Reid and Keele."
+  "en": "We have learned that Farah is\nat the summit of Raisin\nVolcano, on Level 5. We\nurgently need someone to go\nand search for her together\nwith Reid and Keele."
  },
  {
   "id": "qsummary.01197",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、二つ目の\nＡ・アンテナが完成したわ。\nこれを獄門洞の黄泉の国へ続く\n２層目の黄泉の門に\n設置してきてちょうだい。",
-  "en": "The second Aether Antenna for making\na gate to the spirit world is finished.\nGo set it up in Gokumondou, at the\nGate of the Underworld on Level 2 that\nleads to the land of the dead, will you?"
+  "en": "The second Aether Antenna for\nmaking a gate to the spirit\nworld is finished. Go set it up\nin Gokumondou, at the Gate of\nthe Underworld on Level 2 that\nleads to the land of the dead,\nwill you?"
  },
  {
   "id": "qsummary.0121c",
   "box": "qsummary",
   "jp": "アニスさんの居場所がメスカル山脈\n６層目の山頂と判明しました。\nジェイドさんと共に、捜索へ行って\nくれる方を大至急募集しています。",
-  "en": "We have learned that Anise is at the\nsummit of the Mezcal Mountains, on Level\n6. We urgently need someone to go and\nsearch for her together with Jade."
+  "en": "We have learned that Anise is\nat the summit of the Mezcal\nMountains, on Level 6. We\nurgently need someone to go\nand search for her together\nwith Jade."
  },
  {
   "id": "qsummary.0129c",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、最後の\nＡ・アンテナが完成したわよ。\nこれを、ガレット森林区\n２層目の穢れ流しの場に\n設置してきてちょうだい。",
-  "en": "The last Aether Antenna for making a\ngate to the spirit world is finished! Go\nset it up in Galette Forest, at the Place\nof Cleansing on Level 2, will you?"
+  "en": "The last Aether Antenna for\nmaking a gate to the spirit\nworld is finished! Go set it up\nin Galette Forest, at the Place\nof Cleansing on Level 2,\nwill you?"
  },
  {
   "id": "qsummary.0131f",
   "box": "qsummary",
   "jp": "世界樹の上空に出来た\nネガティブ・ネストを討ち払い、\n再び負が世界樹へ\n流れるようにしてください。",
-  "en": "Please destroy the Negative Nest\nthat has formed in the sky above the\nWorld Tree, so that negativity can\nflow into the World Tree once more."
+  "en": "Please destroy the Negative\nNest that has formed in the sky\nabove the World Tree, so that\nnegativity can flow into the\nWorld Tree once more."
  },
  {
   "id": "qsummary.0137f",
   "box": "qsummary",
   "jp": "バンエルティア号の乗組員が数名足りなく\nなったという話が、マオさんからありました。\nゼロスさんとジェイドさんが捜索＆調査を\nするそうなので、一緒に$Dの\n$Sへ向かってください。\n※このクエストは本編から大きく逸脱した内容\n　のため、キャラクターのイメージなどを重視\n　する方はプレイしない事をお勧めします。",
-  "en": "Mao tells me that several of the Van\nEltia's crew have gone missing. Zelos\nand Jade are going to search and\ninvestigate, so please go with them\nto $D ($S).\n* This quest strays far from the main\nstory. If you value the characters'\nimages, we advise you not to play it."
+  "en": "Mao says several of the Van\nEltia's crew are missing. Zelos\nand Jade are investigating, so\nplease go with them to $D ($S).\n* This quest strays far from\nthe main story. If you value\nthe characters' images, we\nadvise against it."
  },
  {
   "id": "qsummary.014a9",
   "box": "qsummary",
   "jp": "ユージーンさんが、最近不穏な\n雰囲気を感じているそうです。\nゼロスさんとジェイドさんが外出調査を\nするそうなので、一緒に$Dの\n$Sへ向かってください。\n※このクエストは本編から大きく逸脱した内容\n　のため、キャラクターのイメージなどを重視\n　する方はプレイしない事をお勧めします。",
-  "en": "Eugene says he has sensed\nsomething disquieting in the air of\nlate. Zelos and Jade are going out to\ninvestigate, so please go with them\nto $D ($S).\n* This quest strays far from the main\nstory. If you value the characters'\nimages, we advise you not to play it."
+  "en": "Eugene senses something odd in\nthe air lately. Zelos and Jade\nare going to investigate, so\nplease go with them to $D ($S).\n* This quest strays far from\nthe main story. If you value\nthe characters' images, we\nadvise against it."
  },
  {
   "id": "qsummary.015b9",
   "box": "qsummary",
   "jp": "ナナリーさんが、最近女性陣の動きに\n頭を悩ませているそうです。\nゼロスさんとジェイドさんが外出調査を\nするそうなので、一緒に$Dの\n$Sへ向かってください。\n※このクエストは本編から大きく逸脱した内容\n　のため、キャラクターのイメージなどを重視\n　する方はプレイしない事をお勧めします。",
-  "en": "Nanaly says the recent doings of the\nwomen aboard are giving her a\nheadache. Zelos and Jade are going out\nto investigate, so please go with them\nto $D ($S).\n* This quest strays far from the main\nstory. If you value the characters'\nimages, we advise you not to play it."
+  "en": "Nanaly says the women aboard\nare a headache lately. Zelos\nand Jade are investigating, so\nplease go with them to $D ($S).\n* This quest strays far from\nthe main story. If you value\nthe characters' images, we\nadvise against it."
  },
  {
   "id": "qsummary.016cd",
   "box": "qsummary",
   "jp": "ゼロスさんとジェイドさんが\n外出先から帰ってきません。\n放っておいてもいいんですが、掃除当番を\nサボらせるわけにもいかないので、$Dの\n$Sへ向かって連れ戻してください。\n※このクエストは本編から大きく逸脱した内容\n　のため、キャラクターのイメージなどを重視\n　する方はプレイしない事をお勧めします。",
-  "en": "Zelos and Jade are not back from\ntheir outing. I'd happily leave them,\nbut I can't have them skipping\ncleaning duty. Go to $D\n($S) and bring them back.\n* This quest strays far from the main\nstory. If you value the characters'\nimages, we advise you not to play it."
+  "en": "Zelos and Jade aren't back from\ntheir outing. I'd leave them,\nbut they can't skip cleanup\nduty. Go to $D ($S) and bring\nthem back. * This quest strays\nfar from the main story. If you\nvalue the characters' images,\nwe advise against it."
  },
  {
   "id": "qsummary.017ef",
   "box": "qsummary",
   "jp": "まず、モンスター退治の仕方を\n覚えてもらいます。\nカノンノさんと２人で\nアメールの洞窟の１層目か２層目で\nオタオタを３体倒してきてください。",
-  "en": "First, you will learn how to slay\nmonsters. Please go with Kanonno, just\nthe two of you, and defeat 3 Otaota\non Level 1 or Level 2 of Amer Cave."
+  "en": "First, you will learn how to\nslay monsters. Please go with\nKanonno, just the two of you,\nand defeat 3 Otaota on Level 1\nor Level 2 of Amer Cave."
  },
  {
   "id": "qsummary.01878",
   "box": "qsummary",
   "jp": "次は、採取をやってもらいます。\nカノンノさんと２人で\n粘菌の巣の１層目の採取ポイントで\n銅の草刈鎌を使って\n小麦を２つ採取してきてください。",
-  "en": "Next, you will try gathering. Please\ngo with Kanonno, just the two of\nyou, to the gathering point on Level\n1 of the Den of Mycetozoan, and use\na Copper Sickle to gather 2 Wheat."
+  "en": "Next, you will try gathering.\nPlease go with Kanonno, just\nthe two of you, to the\ngathering point on Level 1 of\nthe Den of Mycetozoan, and use\na Copper Sickle to gather 2\nWheat."
  },
  {
   "id": "qsummary.01901",
   "box": "qsummary",
   "jp": "最後に、生産をやってもらいます。\n粘菌の巣の１層目で採取した小麦を\n「家庭料理・基礎」レシピを使って\n小麦粉に２つ加工してください。",
-  "en": "Last of all, you will try production.\nPlease take the Wheat you gathered\non Level 1 of the Den of Mycetozoan\nand make it into 2 Flour, using the\n\"Family Meals: Basics\" recipe."
+  "en": "Last of all, you will try\nproduction. Please take the\nWheat you gathered on Level 1\nof the Den of Mycetozoan and\nmake it into 2 Flour, using the\n\"Family Meals: Basics\" recipe."
  },
  {
   "id": "qsummary.01983",
   "box": "qsummary",
   "jp": "$Dの\n$Sにいる$Mが、\nうちの畑を荒らして困ってるんじゃ。\nどうかうちの畑を荒らさないように\n$Mをこらしめてくれ。",
-  "en": "My fields keep gettin' ravaged by\nthe $M from $D ($S), and I'm at my wits'\nend. Please, teach the $M a lesson\nso they'll leave my fields be."
+  "en": "My fields keep gettin' ravaged\nby the $M from $D ($S), and I'm\nat my wits' end. Please, teach\nthe $M a lesson so they'll\nleave my fields be."
  },
  {
   "id": "qsummary.019f0",
   "box": "qsummary",
   "jp": "村の近くの$Dの\n$Mが、\n村じゅうの畑を荒らして困ってるんじゃ。\nどうか村の畑を荒らさないように\n$Sにいる$Mを\nこらしめてくれ。",
-  "en": "Every field in our village keeps\ngettin' ravaged by the $M from $D nearby,\nand we're at our wits' end. Please,\ngo to $S and teach the $M a lesson so\nthey'll leave the village fields be."
+  "en": "Every field in our village\nkeeps gettin' ravaged by the $M\nfrom $D nearby, and we're at\nour wits' end. Please, go to $S\nand teach the $M a lesson so\nthey'll leave the village\nfields be."
  },
  {
   "id": "qsummary.01a6a",
   "box": "qsummary",
   "jp": "$Dへ行った冒険者達が、\nよく怪我をして帰ってくるんだが、\nどうも、$Mが\n繁殖しすぎて苦戦しているみたいなんだ。\nそこで相談なんだが、冒険者達には内緒で\n$Sにいる$Mを\n少し減らしてきてくれないか。",
-  "en": "Adventurers who go to\n$D often come back\nhurt. It seems they're having a hard\ntime because the $M\nbred too much. So here's a thought:\nwithout telling the adventurers,\ncould you go to $S and\nthin out the $M a little?"
+  "en": "Adventurers who go to $D often\ncome back hurt. It seems\nthey're having a hard time\nbecause the $M bred too much.\nSo here's a thought: without\ntelling the adventurers, could\nyou go to $S and thin out the\n$M a little?"
  },
  {
   "id": "qsummary.01b27",
   "box": "qsummary",
   "jp": "最近、街の近辺に\n$Dの$Sにいる\n$Mが出没して\n困っている人がたくさんいるんだ。\n街を出入りする行商人も襲われてるから\n街から活気がなくなってきてな。\n$Mを退治してくれれば\n街がまた元気になるんだがなあ。",
-  "en": "Lately a lot of people are in trouble\nbecause of the $M from\n$D ($S)\nshowing up around town. The\nmerchants who come and go get\nattacked, too, so the town is losing\nits spark. If you got rid of the\n$M, it'd be lively again..."
+  "en": "Lately a lot of people are in\ntrouble because of the $M from\n$D ($S) showing up around town.\nThe merchants who come and go\nget attacked, too, so the town\nis losing its spark. If you got\nrid of the $M, it'd be lively\nagain..."
  },
  {
   "id": "qsummary.01beb",
   "box": "qsummary",
   "jp": "友達に、\n「$Mを倒す！」\nって約束したのはいいんだけど\n返り討ちに遭っちゃってさ…。\n悪いけど、代わりに\n$Dの\n$Sにいる$M、\nやっちゃってくれない？",
-  "en": "I promised my friends, \"I'll take down\nthe $M!\" And that was\nfine, except I got my butt kicked...\nSorry, but could you go to\n$D ($S) and\ntake out the $M for me?"
+  "en": "I promised my friends, \"I'll\ntake down the $M!\" And that was\nfine, except I got my butt\nkicked... Sorry, but could you\ngo to $D ($S) and take out the\n$M for me?"
  },
  {
   "id": "qsummary.01c79",
   "box": "qsummary",
   "jp": "今日の占いによればぁ〜\n$Dの$Sにいる\n$Mをやっつければ\n良い事があるんだって☆\nと、い・う・わ・け・で！\n$M退治、\nよっろしくぅ〜￥",
-  "en": "So, like, today's horoscope says that\nif you beat up the $M in\n$D ($S),\nsomething good will happen! And that\nmeans... you're on $M\nduty! Thanks a bunch~￥"
+  "en": "So, like, today's horoscope\nsays that if you beat up the $M\nin $D ($S), something good will\nhappen! And that means...\nyou're on $M duty! Thanks a\nbunch~￥"
  },
  {
   "id": "qsummary.01cf8",
   "box": "qsummary",
   "jp": "仲間が、$Mに\nやられて大怪我をしてしまった。\nすぐにでも仇を討ちたいが、\n俺も怪我をして、しばらく動けないんだ。\n$Mは、\n$Dの$Sにいる。\n頼む！俺たちの仇を討ってくれ！",
-  "en": "My comrade was badly wounded by\nthe $M. I want revenge\nright now, but I'm hurt too, and I\ncan't move for a while. You'll find the\n$M in $D\n($S). Please! Avenge us!"
+  "en": "My comrade was badly wounded\nby the $M. I want revenge right\nnow, but I'm hurt too, and I\ncan't move for a while. You'll\nfind the $M in $D ($S). Please!\nAvenge us!"
  },
  {
   "id": "qsummary.01d9b",
   "box": "qsummary",
   "jp": "最近、$Dの$Sにいる\n$Mが\n近くのちびっ子広場に現れるようになって\n子ども達が遊べなくなったんだ。\n遊び盛りの子ども達のためにも\n$Mを\nやっつけてきてくれないか？",
-  "en": "The $M from\n$D ($S)\nstarted turning up lately at the kids'\nplayground nearby, and now the\nchildren can't play there. They're at\nthe age when playing is everything!\nFor their sake, won't you go and\nbeat the $M?"
+  "en": "The $M from $D ($S) started\nturning up lately at the kids'\nplayground nearby, and now the\nchildren can't play there.\nThey're at the age when playing\nis everything! For their sake,\nwon't you go and beat the $M?"
  },
  {
   "id": "qsummary.01e36",
   "box": "qsummary",
   "jp": "我々が、$Mの\n調査を行なったところ\n$Mは、\n手下を従えて組織化しつつある。\nこのままでは危険な勢力になりかねない。\n$Dに赴き、\n$Mを討伐するのだ。",
-  "en": "Our investigation of $M has\nshown that $M is gathering\nminions and building an organization.\nLeft alone, it may grow into a dangerous\nforce. Proceed to $D and\nslay the $M."
+  "en": "Our investigation of $M has\nshown that $M is gathering\nminions and building an\norganization. Left alone, it\nmay grow into a dangerous\nforce. Proceed to $D and slay\nthe $M."
  },
  {
   "id": "qsummary.01ec3",
   "box": "qsummary",
   "jp": "恐れていた事が起こってしまった！\n$Dに災厄の象徴と伝え聞く\n$Mが出現したようだ。\n危険は承知だが、$Mを\n討伐してもらいたい。",
-  "en": "What we feared has come to pass!\nIt appears that $M,\nsaid to be a symbol of calamity,\nhas emerged in $D.\nWe know the danger, but we want\nyou to slay the $M."
+  "en": "What we feared has come to\npass! It appears that $M, said\nto be a symbol of calamity, has\nemerged in $D. We know the\ndanger, but we want you to slay\nthe $M."
  },
  {
   "id": "qsummary.01f3c",
   "box": "qsummary",
   "jp": "$Dに\n$Mが出現したらしい。\n目撃情報では、新顔ながらリーダーシップを\n発揮しているようだ。\n危険は承知だが、$Mを\n討伐してもらいたい。",
-  "en": "It appears that $M has\nemerged in $D.\nWitnesses report that, though a\nnewcomer, it is already showing\nleadership. We know the danger, but we\nwant you to slay the $M."
+  "en": "It appears that $M has emerged\nin $D. Witnesses report that,\nthough a newcomer, it is\nalready showing leadership. We\nknow the danger, but we want\nyou to slay the $M."
  },
  {
   "id": "qsummary.01fbe",
   "box": "qsummary",
   "jp": "…あのね、いっつも遊んでるとこにね、\n怖いモンスターがいっぱい出るの…。\n…$Mって名前の…。\n$Dの$Sから\n来てるんだって、お父さんが言ってたから、\nそこに行って、やっつけてください！\nおねがいします！",
-  "en": "...Um, you know the place where I\nalways play? Lots of scary monsters\ncome there now... ...They're called\n$M... Daddy said they\ncome from $D\n($S), so please go there\nand beat them up! Pretty please!"
+  "en": "...Um, you know the place where\nI always play? Lots of scary\nmonsters come there now...\n...They're called $M... Daddy\nsaid they come from $D ($S), so\nplease go there and beat them\nup! Pretty please!"
  },
  {
   "id": "qsummary.02081",
   "box": "qsummary",
   "jp": "$Mの奴！\nボク達の遊び場なんかに出やがって！\nお陰で、外で遊べないよ！\nどうもさ、\n$Dの$Sから\n来てるみたいなんだよね…。\nお願いだから、行ってやっつけて来てよ！",
-  "en": "Those stupid $M! Showing up\nright where we play! Now we can't play\noutside, and it's all their fault! Looks\nlike they come from $D\n($S)... So please, go there\nand beat them up for us!"
+  "en": "Those stupid $M! Showing up\nright where we play! Now we\ncan't play outside, and it's\nall their fault! Looks like\nthey come from $D ($S)... So\nplease, go there and beat them\nup for us!"
  },
  {
   "id": "qsummary.0211e",
   "box": "qsummary",
   "jp": "$Dを奥まで\n進みてぇんだけどよ、\n$Sにいる\n$Mが邪魔してんのよ。\nで、あんたらに退治して貰いてぇんだわ。\nまぁ、「露払い」ってヤツだな。\n奥に行く理由なんて、伝える必要はねぇよな。\nヘッヘッヘ…。",
-  "en": "I wanna get deeper into\n$D, see, but I've got\nthe $M at $S\nin my way. So I want you lot to get\nrid of 'em. \"Clearin' the path\", as they\nsay. No need to tell ya why I'm goin'\nin there, right? Heh heh heh..."
+  "en": "I wanna get deeper into $D,\nsee, but I've got the $M at $S\nin my way. So I want you lot to\nget rid of 'em. \"Clearin' the\npath\", as they say. No need to\ntell ya why I'm goin' in there,\nright? Heh heh heh..."
  },
  {
   "id": "qsummary.021dc",
   "box": "qsummary",
   "jp": "なんつったっけ…、$D？\nアレが出てきて、学者センセー方は喜んでる\nみてぇだけどよ、アソコの$Sから\n出てくる$Mのお陰で\nオチオチ漁場に行けねぇっつーの。\nちゅーわけで、ちょっくら退治してくれよ。",
-  "en": "What was it called... $D?\nThe scholar types are all happy it popped\nup, but thanks to the $M\ncomin' out of it ($S), I can't\nget to my fishin' grounds in peace, dang\nit. So go get rid of 'em for me, will ya?"
+  "en": "What was it called... $D? The\nscholar types are all happy it\npopped up, but thanks to the $M\ncomin' out of it ($S), I can't\nget to my fishin' grounds in\npeace, dang it. So go get rid\nof 'em for me, will ya?"
  },
  {
   "id": "qsummary.02298",
   "box": "qsummary",
   "jp": "なんつったっけ…、$D？\nアソコに行けるようになって、\n学者センセー方は喜んでるみてぇだけどよ、\nアソコの$Sから出てくる\n$Mのお陰で\nオチオチ漁場に行けねぇっつーの。\nちゅーわけで、ちょっくら退治してくれよ。",
-  "en": "What was it called... $D?\nThe scholar types are all happy they\ncan go there now, but thanks to the\n$M comin' out of it\n($S), I can't get to my\nfishin' grounds in peace, dang it. So go\nget rid of 'em for me, will ya?"
+  "en": "What was it called... $D? The\nscholar types are all happy\nthey can go there now, but\nthanks to the $M comin' out of\nit ($S), I can't get to my\nfishin' grounds in peace, dang\nit. So go get rid of 'em for\nme, will ya?"
  },
  {
   "id": "qsummary.02361",
   "box": "qsummary",
   "jp": "野外演習を行いたいのだが、\n$Dの$S。\n…ここに巣食う$Mが\n何かと厄介だと報告が入った。\nすまないが、我々の代わりに退治して欲しい。\n…こちらに依頼した方が経費が安くてな。\n大事な血税を無駄に遣う訳には行かないのだ。",
-  "en": "We wish to hold field exercises in\n$D ($S), but\nwe have reports of troublesome\n$M nesting there. I regret to\nask, but dispose of them in our place.\n...Hiring you costs us less. We cannot\nwaste the people's hard-earned taxes."
+  "en": "We wish to hold field exercises\nin $D ($S), but we have reports\nof troublesome $M nesting\nthere. I regret to ask, but\ndispose of them in our place.\n...Hiring you costs us less. We\ncannot waste the people's\nhard-earned taxes."
  },
  {
   "id": "qsummary.02432",
   "box": "qsummary",
   "jp": "最近、ここいらじゃそう見ないモンスターに\n農場が荒らされて困ってるんじゃ。\n若いモンに調べて貰ったら、\n$Mという奴で、\nどうも$Dの$S\nあたりから来ているそうなんじゃ…。\nすまんが、行ってこらしめてくれ。",
-  "en": "Lately my farm's been ravaged by a\nmonster you don't see much 'round\nthese parts. I had the young folk look\ninto it, and it's called $M.\nSeems to come from around\n$D ($S)...\nSorry to ask, but go teach it a lesson."
+  "en": "Lately my farm's been ravaged\nby a monster you don't see\nmuch 'round these parts. I had\nthe young folk look into it,\nand it's called $M. Seems to\ncome from around $D ($S)...\nSorry to ask, but go teach it a\nlesson."
  },
  {
   "id": "qsummary.024f7",
   "box": "qsummary",
   "jp": "最近、客足が減ってきててね。\n行商人から聞いたんだけど、どうも\n$Dの$Sに棲む\n$Mってモンスターが\n旅人を襲ってるって話なの。\nこのまま閑古鳥が鳴きっぱなしなのも困るし、\nお願いだから、やっつけてちょうだい。",
-  "en": "We've had fewer and fewer guests\nlately. A merchant told me travelers are\nbeing attacked by the $M\nliving in $D\n($S). I can't have my inn\nstanding empty forever, so please, go\nand get rid of them for me."
+  "en": "We've had fewer and fewer\nguests lately. A merchant told\nme travelers are being attacked\nby the $M living in $D ($S). I\ncan't have my inn standing\nempty forever, so please, go\nand get rid of them for me."
  },
  {
   "id": "qsummary.025c0",
   "box": "qsummary",
   "jp": "「$Mが怖いぃ〜」\n最近、マイ・スウィートハニー達の口から\n出てくるのは、こればっかり。\nボク以外の話題が、これ以上続くのは、\nちょ〜っと許せないんだ。\nというワケで、$Dの\n$Sにいる\n$M退治ヨロシク。\nヒュ〜♪",
-  "en": "\"I'm scared of the $M!\"\nThat's all I hear from my sweet honeys\nthese days. I simply can't allow them\nto go on talking about anything but\nME. And so, the $M in\n$D ($S) are\nall yours to get rid of. Whee♪"
+  "en": "\"I'm scared of the $M!\" That's\nall I hear from my sweet honeys\nthese days. I simply can't\nallow them to go on talking\nabout anything but ME. And so,\nthe $M in $D ($S) are all yours\nto get rid of. Whee♪"
  },
  {
   "id": "qsummary.02689",
   "box": "qsummary",
   "jp": "アクセサリーに小物にオブジェ。\n色んなモノを扱ったお店を開いてます。\n…ですが、最近、$M\nというモンスターが、仕入先付近の\n$Dから出没して…。\nこちらに頼めば、退治して貰えると聞いて…。\n場所は$Dの$Sです。\n…なにとぞ、よろしくお願いいたします。",
-  "en": "I run a shop with accessories,\nknickknacks, objets d'art and much\nmore. ...But lately, monsters called\n$M have been coming out of\n$D, near my supplier... I\nheard you might slay them for me. The\nplace is $D ($S).\n...I humbly beg your help."
+  "en": "I run a shop with accessories,\nknickknacks, objets d'art and\nmuch more. ...But lately,\nmonsters called $M have been\ncoming out of $D, near my\nsupplier... Please slay them\nfor me at $D ($S). ...I humbly\nbeg your help."
  },
  {
   "id": "qsummary.02779",
   "box": "qsummary",
   "jp": "$Dに行って\n$Mを退治してきてくれ。\n奴らが出てくるから、客足は遠ざかるは\n仕入れはし辛いは、仕事にならねえんだ。\nこっちも生活掛かってるんで、悠長に\n構えていられねえんだ。\nじゃあ、頼んだぜ。",
-  "en": "Go to $D and get rid\nof the $M for me. With\nthem coming out of there, customers\nstay away and stocking up is a pain.\nI can't do business! I've got a living\nto make, so I can't just sit back and\nwait. Well, I'm counting on you."
+  "en": "Go to $D and get rid of the $M\nfor me. With them coming out of\nthere, customers stay away and\nstocking up is a pain. I can't\ndo business! I've got a living\nto make, so I can't just sit\nback and wait. Well, I'm\ncounting on you."
  },
  {
   "id": "qsummary.02834",
   "box": "qsummary",
   "jp": "今度、彼が私の家に来るので\n料理を振舞いたいのですが\n$Iが手に入らなくて\n困っています。\n$Dの$Sに\nあるらしいのですが…。",
-  "en": "My boyfriend is coming over soon, and I\nwould like to cook for him, but I simply\ncan't get any $I and I'm\nat a loss. I hear it can be found in\n$D ($S)..."
+  "en": "My boyfriend is coming over\nsoon, and I would like to cook\nfor him, but I simply can't get\nany $I and I'm at a loss. I\nhear it can be found in $D\n($S)..."
  },
  {
   "id": "qsummary.028aa",
   "box": "qsummary",
   "jp": "$Dの$Sに\nあるって話の$Iを\n$Nつばかし、採ってきてくれや。\n調理器具に農具に釣具。\n注文が多いのはありがてぇな。",
-  "en": "They say there's $I in\n$D ($S).\nGo fetch me $N or so. Cookware,\nfarm tools, fishing gear... I'm\ngrateful for all the orders, I tell ya."
+  "en": "They say there's $I in $D ($S).\nGo fetch me $N or so. Cookware,\nfarm tools, fishing gear... I'm\ngrateful for all the orders, I\ntell ya."
  },
  {
   "id": "qsummary.02917",
   "box": "qsummary",
   "jp": "$Iを$Nつ探しています…。\n…$Iがあれば、\nもっと上手に道具が作れると思って…。\n$Dの$S…。\n…その、そちらで採掘できるそうなので、\nよ、よろしくお願いします…。",
-  "en": "I'm looking for $N $I...\n...I think that if I had\n$I, I could make better\ntools... $D\n($S)... ...Um, I hear it can\nbe mined there, so p-please help me..."
+  "en": "I'm looking for $N $I... ...I\nthink that if I had $I, I could\nmake better tools... $D ($S)...\n...Um, I hear it can be mined\nthere, so p-please help me..."
  },
  {
   "id": "qsummary.029b3",
   "box": "qsummary",
   "jp": "幻の$Iが\n$Nつほど入り用なんでぇ。\n俺も、ちょいと腕に覚えのある鍛冶屋でな。\n伝説の器具を、是非この手で作りてぇんだ。\n$Dの$Sで\n採れるって話だ。\nよろしく頼んだぜ。",
-  "en": "I need about $N of the fabled\n$I. I'm a smith with\nsome skill to my name, see, and I\nwant to forge a legendary tool with\nmy own two hands. Word is it can\nbe found in $D\n($S). I'm counting on ya."
+  "en": "I need about $N of the fabled\n$I. I'm a smith with some skill\nto my name, see, and I want to\nforge a legendary tool with my\nown two hands. Word is it can\nbe found in $D ($S). I'm\ncounting on ya."
  },
  {
   "id": "qsummary.02a54",
   "box": "qsummary",
   "jp": "…$Iが$Nつ欲しいのです…。\n…私、まだまだ腕が未熟なので\n先生が、$Iで\n腕を鍛えなさいって…。\n$Dの$Sで\n採れるそうなので、よろしくお願いします…。",
-  "en": "...I would like $N $I... ...I'm\nstill not very skilled, so my teacher told\nme to train with $I... I\nhear it can be found in $D\n($S), so please help me..."
+  "en": "...I would like $N $I... ...I'm\nstill not very skilled, so my\nteacher told me to train with\n$I... I hear it can be found in\n$D ($S), so please help me..."
  },
  {
   "id": "qsummary.02ae4",
   "box": "qsummary",
   "jp": "$Dの$S。\nここで採れる$Iを\n$N個、出来れば急ぎでお願いね。\nあん、私が急いでるんじゃないのよ。\n私が作るアクセサリーを\n心待ちにしてくれているお客様のためよ♪",
-  "en": "$D ($S).\nI'd like $N of the $I\nfound there, in a hurry if you can. Oh,\nI'm not the one in a hurry, you know.\nIt's for the customers who can't wait\nto see the accessories I make♪"
+  "en": "$D ($S). I'd like $N of the $I\nfound there, in a hurry if you\ncan. Oh, I'm not the one in a\nhurry, you know. It's for the\ncustomers who can't wait to see\nthe accessories I make♪"
  },
  {
   "id": "qsummary.02b7e",
   "box": "qsummary",
   "jp": "$Iは、\nアタシ特製スープの決め手！\nこれが父ちゃんの明日への活力になるんだ。\n$Dの$Sから\n$Nつばかし採ってきて\nもらえると、助かるんだけどねぇ。\nんじゃあ、よろしく頼んだよ。",
-  "en": "$I is the secret to my\nspecial soup! It's what gives my old\nman the energy to face tomorrow. If\nyou could go to $D\n($S) and pick me $N or\nso, that'd be a big help. All right,\nI'm counting on you!"
+  "en": "$I is the secret to my special\nsoup! It's what gives my old\nman the energy to face\ntomorrow. If you could go to $D\n($S) and pick me $N or so,\nthat'd be a big help. All\nright, I'm counting on you!"
  },
  {
   "id": "qsummary.02c27",
   "box": "qsummary",
   "jp": "お手製ポプリを作るのに欠かせない\n$Iが切れちゃってたのよ！\n採りに行くヒマが無いからさ、\n代わりに集めてきてくれない？\n$N個もあれば助かるわ。\n$Dの$Sが、\n$Iの穴場よ！",
-  "en": "I've gone and run out of $I,\nand I can't make my homemade potpourri\nwithout it! I don't have time to go\npicking, so could you gather some for\nme? $N would do nicely.\n$D ($S) is the\nsecret spot for $I!"
+  "en": "I've gone and run out of $I,\nand I can't make my homemade\npotpourri without it! I don't\nhave time to go picking, so\ncould you gather some for me?\n$N would do nicely. $D ($S) is\nthe secret spot for $I!"
  },
  {
   "id": "qsummary.02cca",
   "box": "qsummary",
   "jp": "$Dの$S。\nここで採れる$Iを$Nつ。\nすまないが、出来れば急ぎでお願いする。\nこれから作られる薬を待っている人が\nたくさん居るんだ。",
-  "en": "$D ($S). I\nneed $N of the $I found\nthere. I'm sorry, but please hurry if you\ncan. There are many people waiting for\nthe medicine that will be made from it."
+  "en": "$D ($S). I need $N of the $I\nfound there. I'm sorry, but\nplease hurry if you can. There\nare many people waiting for the\nmedicine that will be made\nfrom it."
  },
  {
   "id": "qsummary.02d47",
   "box": "qsummary",
   "jp": "$Iを配合すれば、\n理論上、今以上の効果が得られる計算だ。\n僕の考えが正しいことを証明したい。\n$Dの$Sで\n$Nつ採ってきてくれ。\nじゃあ、頼んだよ。",
-  "en": "By my calculations, blending in\n$I should, in theory,\nmake the medicine more effective than\nit is now. I want to prove that my idea\nis right. Go to $D\n($S) and pick $N for me.\nWell, I'm counting on you."
+  "en": "By my calculations, blending in\n$I should, in theory, make the\nmedicine more effective than it\nis now. I want to prove that my\nidea is right. Go to $D ($S)\nand pick $N for me. Well, I'm\ncounting on you."
  },
  {
   "id": "qsummary.02dd3",
   "box": "qsummary",
   "jp": "$Iを$N本ばかし\n用立ててもらえると助かるぜ。\n道具を作ったり、家屋を修理したりと\n$Iは、幾つあっても\n邪魔にはならねえんだよ。\n$Dの$Sが\nよく取れるらしいからな、頼んだぜ。\nとりあえず$N本な、$N本。",
-  "en": "It'd be a big help if you could get me\n$N or so $I. Making tools,\nfixing houses... you can never have too\nmuch $I around. I hear\nyou can get plenty in $D\n($S), so I'm counting on\nyou. $N for now, okay? $N."
+  "en": "It'd be a big help if you could\nget me $N or so $I. Making\ntools, fixing houses... you can\nnever have too much $I around.\nI hear you can get plenty in $D\n($S), so I'm counting on you.\n$N for now, okay? $N."
  },
  {
   "id": "qsummary.02e93",
   "box": "qsummary",
   "jp": "今度、彼が私の家に来るので\n料理を振舞いたいのですが\n$Iが、あと$Nつ\n手に入らなくて困っています。\n$Dの$Sに\nあるらしいのですが…。",
-  "en": "My boyfriend is coming over soon, and\nI would like to cook for him, but I still\nneed $N more $I and I'm\nat a loss. I hear it can be found in\n$D ($S)..."
+  "en": "My boyfriend is coming over\nsoon, and I would like to cook\nfor him, but I still need $N\nmore $I and I'm at a loss. I\nhear it can be found in $D\n($S)..."
  },
  {
   "id": "qsummary.02f13",
   "box": "qsummary",
   "jp": "$I$Nつ、欲しいザマス。\n「男心をつかむには胃袋から！」\n…こう伝えて、娘にお料理を\n教えているザマスが、なかなか上達には…。\n…と、とにかく$I。\n$Dの$Sに\nあるザマス、頼んだザマスよ。",
-  "en": "I require $I, $N of\nthem. \"The way to a man's heart is\nthrough his stomach!\" ...So I tell my\ndaughter as I teach her to cook, but\nher progress is... ...A-At any rate,\n$I. It is to be found in\n$D ($S). I\nshall leave it to you, darling."
+  "en": "I require $I, $N of them. \"The\nway to a man's heart is through\nhis stomach!\" ...So I tell my\ndaughter as I teach her to\ncook, but her progress is...\n...A-At any rate, $I. It is to\nbe found in $D ($S). I shall\nleave it to you, darling."
  },
  {
   "id": "qsummary.02fc6",
   "box": "qsummary",
   "jp": "$Iを$N株ほど、\n採ってきて欲しいのです…。\n…$Dの\nどこかに生えてると聞きました…。\n…なかなか技術が上達しなくって…。\n…疲れちゃって…、でも休んじゃダメだし…。\n…滋養効果が頼りで…、お願いします…。",
-  "en": "I'd like you to pick about $N\n$I for me... ...I heard it\ngrows somewhere in $D...\n...My skills just won't improve... ...I'm so\ntired... but I mustn't rest... ...I need it to\nkeep my strength up... Please..."
+  "en": "I'd like you to pick about $N\n$I for me... ...I heard it\ngrows somewhere in $D... ...My\nskills just won't improve...\n...I'm so tired... but I\nmustn't rest... ...I need it to\nkeep my strength up...\nPlease..."
  },
  {
   "id": "qsummary.0308d",
   "box": "qsummary",
   "jp": "「$I」。\n世に伝わる「四大奇跡水」がひとつとされ\n大変、貴重な物じゃ。\n$N杯も集めるのは至難の業じゃが…。\nどうじゃ、出来るか？\n挑むなら、$Dの\n$Sを隈なく探してみぃ。",
-  "en": "\"$I\". It's one of the \"Four Miracle\nWaters\" of legend, and a most\nprecious thing, I tell you. To gather $N\ncups is no mean feat, I'll grant... Well,\ncan you do it? If you've the stomach\nfor it, search every nook of $D ($S), eh?"
+  "en": "\"$I\". It's one of the \"Four\nMiracle Waters\" of legend, and\na most precious thing, I tell\nyou. To gather $N cups is no\nmean feat, I'll grant... Well,\ncan you do it? If you've the\nstomach for it, search every\nnook of $D ($S), eh?"
  },
  {
   "id": "qsummary.03130",
   "box": "qsummary",
   "jp": "今度、$Dの$Sで\n野外演習を行う事にしたのだが、\nそこに$Mが\n生息しているというではないか。\nその$Mが\n我々に危害を及ぼすものなのか\n調査をしてもらいたい。",
-  "en": "We have decided to hold field exercises\nin $D ($S),\nbut we have learned of $M\nliving there. I want you to investigate\nwhether the $M would pose\na threat to us."
+  "en": "We have decided to hold field\nexercises in $D ($S), but we\nhave learned of $M living\nthere. I want you to\ninvestigate whether the $M\nwould pose a threat to us."
  },
  {
   "id": "qsummary.031c5",
   "box": "qsummary",
   "jp": "今度、$Dで\n野外演習を行う事にしたのだが、\nそこに$Mが\n生息しているというではないか。\nその$Mが\n我々に危害を及ぼすものなのか\n調査をしてもらいたい。\n※調査するには、スペクタクルズが必要です",
-  "en": "We have decided to hold field exercises\nin $D, but it turns out\nthat $M lives there. I want\nyou to investigate whether this\n$M poses a threat to us.\n* You need Spectacles to investigate"
+  "en": "We have decided to hold field\nexercises in $D, but it turns\nout that $M lives there. I want\nyou to investigate whether this\n$M poses a threat to us. * You\nneed Spectacles to investigate"
  },
  {
   "id": "qsummary.0327f",
   "box": "qsummary",
   "jp": "$Dでは報告例の無い\n$Mというモンスターの\n目撃報告が、相次いでおる。\n我が隊だけではなく、ギルドの力も借りたい。\n$Dに向かい、\n$Mを調べてきてくれ。\n※調査するには、スペクタクルズが必要です",
-  "en": "There has been sighting after\nsighting of a monster called\n$M, never before reported\nin $D. Our own unit is\nnot enough; we want the guild's help\ntoo. Proceed to $D and\ninvestigate $M.\n* You need Spectacles to investigate"
+  "en": "There has been sighting after\nsighting of a monster called\n$M, never before reported in\n$D. Our own unit is not enough;\nwe want the guild's help too.\nProceed to $D and investigate\n$M. * You need Spectacles to\ninvestigate"
  },
  {
   "id": "qsummary.03338",
   "box": "qsummary",
   "jp": "$Mを知ってるか？\n最近、$D付近で\nよく耳にするモンスターなんだが、\nこいつ等が、旅人や行商人、冒険者とか\n道行く連中を襲うような危険な奴なのか\n調査して来て欲しいんだ。\nよろしく頼むよ。\n※調査するには、スペクタクルズが必要です",
-  "en": "Have you heard of $M?\nIt's a monster people keep mentioning\nlately around $D. I'd\nlike you to find out if it's dangerous,\nthe kind that attacks travelers,\nmerchants, adventurers and other\npassersby. I'm counting on you.\n* You need Spectacles to investigate"
+  "en": "Have you heard of $M? It's a\nmonster people mention around\n$D lately. I'd like you to find\nout if it's dangerous, the kind\nthat attacks travelers and\nother passersby. I'm counting\non you. * Requires Spectacles\nto investigate."
  },
  {
   "id": "qsummary.03416",
   "box": "qsummary",
   "jp": "オレっち達の区域で獲れる魚っつったら、\n脂が乗っててウメェのなんの！\n…だがよ、最近その魚が獲れなくって…。\n$Dからやってくる\n$Mが悪さしてる\nって話なんだが、アンタら\nちょっくら調べてきてくれよ、頼むぜ。\n※調査するには、スペクタクルズが必要です",
-  "en": "The fish in our waters are nice and\nfatty, and boy, are they tasty! ...But\nlately there's none to catch... They say\n$M is comin' from\n$D and causin' trouble.\nGo check it out for me, will ya? Please.\n* You need Spectacles to investigate"
+  "en": "The fish in our waters are nice\nand fatty, and boy, are they\ntasty! ...But lately there's\nnone to catch... They say $M is\ncomin' from $D and causin'\ntrouble. Go check it out for\nme, will ya? Please. * You need\nSpectacles to investigate"
  },
  {
   "id": "qsummary.03508",
   "box": "qsummary",
   "jp": "今度、その地方では珍しい作物の農場を\n$D付近に\n作ろうと動いとるんじゃが、\n$Mとかいう\n物騒な輩が居るそうじゃないか…。\nすまんが、$Mが\nどんな奴なのか、調べてくれ。\n※調査するには、スペクタクルズが必要です",
-  "en": "We're fixin' to start a farm near\n$D for crops that\nare rare in those parts, but I hear\nthere's a dangerous critter there\ncalled $M... Sorry to\nask, but find out what this\n$M is like, would you?\n* You need Spectacles to investigate"
+  "en": "We're fixin' to start a farm\nnear $D for crops that are rare\nin those parts, but I hear\nthere's a dangerous critter\nthere called $M... Sorry to\nask, but find out what this $M\nis like, would you? * You need\nSpectacles to investigate"
  },
  {
   "id": "qsummary.035d2",
   "box": "qsummary",
   "jp": "海中より出でし、謎多き建造物\n「$D」。\nここの調査を進めたいのだが、\n最近、$Mという\nなにやら危険な魔物が居ると聞く。\n$Mが危険か否か。\n我らが立ち入って大丈夫か、調査して欲しい。\n※調査するには、スペクタクルズが必要です",
-  "en": "\"$D\", the enigmatic\nstructure risen from the sea. We wish\nto study it, but we hear of a dangerous\nmonster there called $M. Is\n$M a danger or not? Find\nout if it is safe for us to enter.\n* You need Spectacles to investigate"
+  "en": "\"$D\", the enigmatic structure\nrisen from the sea. We wish to\nstudy it, but we hear of a\ndangerous monster there called\n$M. Is $M a danger or not? Find\nout if it is safe for us to\nenter. * You need Spectacles to\ninvestigate"
  },
  {
   "id": "qsummary.036aa",
   "box": "qsummary",
   "jp": "…学校の宿題でね、先生がね、\n「最近現れた$Dの\n　$Mを、調べてきてください」\n…って…。あ、でもね。\n「子どもだけで無理なら、大人の人に\n　お願いしてください」っても言われたの。\nだから、おねがいします！\n※調査するには、スペクタクルズが必要です",
-  "en": "...For homework, um, teacher said,\n\"Please find out about $M,\nwhich appeared in $D\nrecently\"... Oh, but teacher said, \"If\nit's too hard for children, ask a\ngrown-up\", too. So pretty please!\n* You need Spectacles to investigate"
+  "en": "...For homework, um, teacher\nsaid, \"Please find out about\n$M, which appeared in $D\nrecently\"... Oh, but teacher\nsaid, \"If it's too hard for\nchildren, ask a grown-up\", too.\nSo pretty please! * You need\nSpectacles to investigate"
  },
  {
   "id": "qsummary.0379a",
   "box": "qsummary",
   "jp": "宿題で、最近出たっていう\n$Mを、\n調べなきゃいけないんだけどさ…。\nあんな怖いモンスターを子どもに調べさせる\nなんて、ちょっとジョーダンじゃないよね！\n…と言うわけで、代わりに調べて来てよ。\n$Dにいるんだって。\n※調査するには、スペクタクルズが必要です",
-  "en": "For homework, I have to find out\nabout $M, that monster\nthat showed up lately... Making\nkids investigate something that\nscary? They've got to be kidding,\nright!? ...So, go and do it for me.\nThey say it's in $D.\n* You need Spectacles to investigate"
+  "en": "For homework, I have to find\nout about $M, that monster that\nshowed up lately... Making kids\ninvestigate something that\nscary? They've got to be\nkidding! ...So, do it for me.\nThey say it's in $D. * Requires\nSpectacles to investigate"
  },
  {
   "id": "qsummary.03890",
   "box": "qsummary",
   "jp": "定期的に地質調査を行っているんだが\n最近増えてきたモンスターによって\n調査もままならなくてな。\n私たちの代わりに\n$D$Sで\n採掘して調査をして欲しい。",
-  "en": "We carry out regular geological\nsurveys, but with more and more\nmonsters around lately, we can hardly\ndo any work. In our place, please go\nto $D ($S),\ndo some mining and survey the area."
+  "en": "We carry out regular geological\nsurveys, but with more and more\nmonsters around lately, we can\nhardly do any work. In our\nplace, please go to $D ($S), do\nsome mining and survey\nthe area."
  },
  {
   "id": "qsummary.03920",
   "box": "qsummary",
   "jp": "$Dの$Sの\n固有種「泡吹きサンゴ」はご存知かな？\n国際天然記念物に指定されている\n希少種なのだが、無事かどうか\n確認して来てもらいたいのだよ。\n最近は、爆破するような輩まで出る始末…。\nまったく、けしからん！",
-  "en": "Have you heard of the bubble coral, a\nspecies native to $D\n($S)? It is a rare thing,\ndesignated an international natural\nmonument, and I'd like you to go and\nsee that it is unharmed. Lately some\neven go so far as to blow it up...\nHonestly, how disgraceful!"
+  "en": "Have you heard of the bubble\ncoral, a species native to $D\n($S)? It is a rare, designated\ninternational natural monument,\nand I'd like you to go and see\nthat it is unharmed. Lately\nsome even blow it up...\nHonestly, how disgraceful!"
  },
  {
   "id": "qsummary.039e9",
   "box": "qsummary",
   "jp": "$D、$Sで\n「世界樹の根」の様子を確認したいの。\n回復の報告は得たけど、\n定期的に調査した方が安心するわ。",
-  "en": "I'd like to check on the \"World Tree\nroots\" in $D\n($S). I've had reports\nthat they've recovered, but I'd feel\nbetter if we surveyed them regularly."
+  "en": "I'd like to check on the \"World\nTree roots\" in $D ($S). I've\nhad reports that they've\nrecovered, but I'd feel better\nif we surveyed them regularly."
  },
  {
   "id": "qsummary.03a4f",
   "box": "qsummary",
   "jp": "定期的に地質調査を行っているんだが\n最近増えてきたモンスターによって\n調査もままならなくてな。\n我々の代わりに\n$D$Sで\n調査をして欲しい。",
-  "en": "We carry out regular geological\nsurveys, but with more and more\nmonsters around lately, we can hardly\ndo any work. In our place, please go\nto $D ($S)\nand carry out the survey."
+  "en": "We carry out regular geological\nsurveys, but with more and more\nmonsters around lately, we can\nhardly do any work. In our\nplace, please go to $D ($S) and\ncarry out the survey."
  },
  {
   "id": "qsummary.03ad5",
   "box": "qsummary",
   "jp": "$Dの\n$S。\n精霊界と繋がる、\nこの地の様子が気がかりだ。\n定期的に検めてみるのが理想だな。",
-  "en": "$D ($S). That\nplace is linked to the spirit world, and its\ncondition weighs on my mind. Ideally, it\nshould be inspected at regular intervals."
+  "en": "$D ($S). That place is linked\nto the spirit world, and its\ncondition weighs on my mind.\nIdeally, it should be inspected\nat regular intervals."
  },
  {
   "id": "qsummary.03b2c",
   "box": "qsummary",
   "jp": "$Dの\n$S！\nあそこには、調査すべきポイントが\n山ほど存在する！\n定期的な調査が必要だ、そう、すべきだ！\nだから調査に連れて行け！　早く！！",
-  "en": "$D ($S)! There\nare mountains of points to investigate\nthere! Regular surveys are necessary.\nYes, they simply MUST be done! So take\nme there to investigate! Hurry!!"
+  "en": "$D ($S)! There are mountains of\npoints to investigate there!\nRegular surveys are necessary.\nYes, they simply MUST be done!\nSo take me there to\ninvestigate! Hurry!!"
  },
  {
   "id": "qsummary.03bb2",
   "box": "qsummary",
   "jp": "…お前に恨みなどないが、時には\n一対一の真剣勝負で、実戦の勘を養いたい。\n…心配するな、とどめまでは刺さない\nでは$Dで待つ。",
-  "en": "...I bear you no grudge, but at\ntimes I want to hone my instincts\nin a serious one-on-one duel. ...Do\nnot worry, I will not finish you off. I\nwill be waiting in $D."
+  "en": "...I bear you no grudge, but at\ntimes I want to hone my\ninstincts in a serious\none-on-one duel. ...Do not\nworry, I will not finish you\noff. I will be waiting in $D."
  },
  {
   "id": "qsummary.03c2c",
   "box": "qsummary",
   "jp": "ここに来て、\n僕も随分と力を付けたと思うんだ。\n一度、手合わせして欲しくってさ、\nこうして、依頼を出したんだ。\nもちろん、一対一の真剣勝負。\n場所は$Dの\n$S。\nそこで、待ってるよ。",
-  "en": "I think I've become a good deal stronger\nsince I came here. I'd like to have a\nmatch with you, so I've put in this\nrequest. A serious one-on-one duel, of\ncourse. The place is $D\n($S). I'll be\nwaiting for you there."
+  "en": "I think I've become a good deal\nstronger since I came here. I'd\nlike to have a match with you,\nso I've put in this request. A\nserious one-on-one duel, of\ncourse. The place is $D ($S).\nI'll be waiting for you there."
  },
  {
   "id": "qsummary.03cda",
   "box": "qsummary",
   "jp": "お前を見てたら、\n俺の実力がどれ位なのか\n一度、試してみたくなったんだ。\n$Dの\n$S。\nそこで、一対一の真剣勝負だ！",
-  "en": "Watching you got me wanting to\ntest myself, just once, and see how\ngood I really am. $D\n($S). Meet me\nthere for a serious one-on-one duel!"
+  "en": "Watching you got me wanting to\ntest myself, just once, and see\nhow good I really am. $D ($S).\nMeet me there for a serious\none-on-one duel!"
  },
  {
   "id": "qsummary.03d48",
   "box": "qsummary",
   "jp": "ファラもお前も頑張り過ぎなんだよ…。\nあんまり張り切り過ぎると、\nパッタリ倒れたりすんだぞ？\n…お前が、大丈夫かどうか\nオレが試してやるよ。\n$Dの\n$Sまで\n一人で来いよな。",
-  "en": "You and Farah both try way too hard...\nKeep going all out like that and you'll\njust keel over one day, ya know? ...I'll\ntest you myself and see if you're\nokay. Come to $D\n($S), alone."
+  "en": "You and Farah both try way too\nhard... Keep going all out like\nthat and you'll just keel over\none day, ya know? ...I'll test\nyou myself and see if you're\nokay. Come to $D ($S), alone."
  },
  {
   "id": "qsummary.03dee",
   "box": "qsummary",
   "jp": "ディセンダーって、こっちの世界の\n英雄みたいなものなんでしょ！？\nオレ、少しは父さんみたいな\n英雄に近づけたか確かめたいんだ！\n$Dの\n$Sで\n一対一の勝負！\nじゃあ、オレ、先に行って待ってる！",
-  "en": "A Descender is like this world's\nversion of a hero, right!? I want to\nfind out if I've gotten any closer to\nbeing a hero like my dad! A\none-on-one duel in $D\n($S)! Okay, I'll\ngo on ahead and wait for you!"
+  "en": "A Descender is like this\nworld's version of a hero,\nright!? I want to find out if\nI've gotten any closer to being\na hero like my dad! A\none-on-one duel in $D ($S)!\nOkay, I'll go on ahead and wait\nfor you!"
  },
  {
   "id": "qsummary.03ea6",
   "box": "qsummary",
   "jp": "ドワーフの誓い、第一番。\n「平和な世界が生まれるように、\n　みんなで努力しよう」\n俺とお前、一緒に強くなって\n平和な世界を目指そうぜ。\n$Dの\n$S。\n一人で来いよ。",
-  "en": "Dwarven Vow Number One: \"Let's all work\ntogether for a peaceful world.\" Let's get\nstronger together, you and me, and aim\nfor a peaceful world. $D\n($S). And come\nalone, okay?"
+  "en": "Dwarven Vow Number One:\n\"Let's all work together for a\npeaceful world.\" Let's get\nstronger together, you and me,\nand aim for a peaceful world.\n$D ($S). And come alone, okay?"
  },
  {
   "id": "qsummary.03f42",
   "box": "qsummary",
   "jp": "…$Dの\n$Sまで、\n一人で、来てくれ…。\n…セルシウスが認めしディセンダー…。\n…お前と剣を交えて、その力を垣間見れば\nオレは、もっと強くなれる…。\n…そんな気がするんだ…。",
-  "en": "...Come to $D\n($S), alone...\n...Descender, you whom Celsius has\nacknowledged... ...If I cross swords with\nyou and glimpse that power, I can\nbecome stronger... ...That's what I feel..."
+  "en": "...Come to $D ($S), alone...\n...Descender, you whom Celsius\nhas acknowledged... ...If I\ncross swords with you and\nglimpse that power, I can\nbecome stronger... ...That's\nwhat I feel..."
  },
  {
   "id": "qsummary.03fe9",
   "box": "qsummary",
   "jp": "…お前と一度、組み合いたくなってな。\nやるなら、全力で来てくれ。\n俺も、それに応えたい…。\n$Dの\n$S。\nそこで、一対一だ…。",
-  "en": "...I got to wanting to spar with\nyou, just once. If we do it, come at\nme with all you've got. I want to\nanswer in kind... $D\n($S). We'll\nmeet there, one-on-one..."
+  "en": "...I got to wanting to spar\nwith you, just once. If we do\nit, come at me with all you've\ngot. I want to answer in\nkind... $D ($S). We'll meet\nthere, one-on-one..."
  },
  {
   "id": "qsummary.04061",
   "box": "qsummary",
   "jp": "親善大使みたいなお飾り役職以外に\n俺がここで出来る事を考えてみたんだ。\nま、せいぜい剣の腕を上げるくらいしか\n思い付かなかったんだけどよ。\nちゅーわけで、腕試しに付き合えよ。\n$Dの\n$Sで\n一対一の真剣勝負だ！",
-  "en": "I tried to think of something I could\ndo here besides playing goodwill\nambassador. Well, polishing my\nswordsmanship was all I came up\nwith. So, yeah, come and test my\nskills. It's a serious one-on-one\nduel in $D\n($S)!"
+  "en": "I tried to think of something I\ncould do here besides playing\ngoodwill ambassador. Well,\npolishing my swordsmanship was\nall I came up with. So, yeah,\ncome and test my skills. It's a\nserious one-on-one duel in\n$D ($S)!"
  },
  {
   "id": "qsummary.0412b",
   "box": "qsummary",
   "jp": "$Dの\n$Sまで\n一人で来て欲しい。\nあ、別に変な意味は無いんだ。\nあんたとは、一度剣で語り合いたかった。\nただ、それだけ。\nオレの力、「レイモーンの民」の力で\n全力で語りたいんだ。",
-  "en": "I want you to come to $D\n($S), alone. Oh, I\ndon't mean anything weird by it. I've\nalways wanted to talk with you through\nour swords, that's all. I want to talk\nwith all my power, the power of the\nLeymon people."
+  "en": "I want you to come to $D ($S),\nalone. Oh, I don't mean\nanything weird by it. I've\nalways wanted to talk with you\nthrough our swords, that's all.\nI want to talk with all my\npower, the power of the Leymon\npeople."
  },
  {
   "id": "qsummary.041d7",
   "box": "qsummary",
   "jp": "…$Dの\n$Sで\nま、待ってるから、一人で来て欲しいんだ…。\nぼ、僕、みんなの足、引っ張ってないよね？\n…でも、自信が無いんだ…。\nキミと勝負すれば、勝っても、負けたとしても\n僕自身、何か得られそうな気がするんだ…。\n…迷惑だとは思うけど、お願いするよ…。",
-  "en": "...I-I'll be waiting in $D\n($S), so please\ncome alone... I-I'm not holding\neveryone back, am I? ...But I have no\nconfidence... If I fight you, win or lose,\nI feel like I might gain something... ...I\nknow it's a bother, but please..."
+  "en": "...I-I'll be waiting in $D\n($S), so please come alone...\nI-I'm not holding everyone\nback, am I? ...But I have no\nconfidence... If I fight you,\nwin or lose, I might gain\nsomething... ...I know it's a\nbother, but please..."
  },
  {
   "id": "qsummary.042cd",
   "box": "qsummary",
   "jp": "船も悪かねぇけど、ちょいとヒマだしよ\nおまえと勝負事でもすりゃ、\nいいヒマ潰しにはなっだろ。\n$D、\n$S。\nタイマン張るには、ちょうどいいポイント\nだと思うんだわ。\nあ〜、別に恨み言とかねぇから安心しな。",
-  "en": "This ship's not bad, but I've got time to\nkill, and a match with you sounds like a\ngood way to do it. $D\n($S). I figure\nthat's just the spot for a one-on-one.\nOh, I've got no grudge against you or\nanything, so relax."
+  "en": "This ship's not bad, but I've\ngot time to kill, and a match\nwith you sounds like a good way\nto do it. $D ($S). I figure\nthat's just the spot for a\none-on-one. Oh, I've got no\ngrudge against you or anything,\nso relax."
  },
  {
   "id": "qsummary.04391",
   "box": "qsummary",
   "jp": "私、もっとみんなの力になりたい。\nだから、お願い。\nあなたの力を貸して！\n…あなたの技に触れたら、きっと大きな力を\n得ることが出来る、そう強く感じるの。\n$Dの\n$Sで\n待ってるから、一人で来てね。",
-  "en": "I want to be more of a help to everyone.\nSo please, lend me your strength! ...I\nfeel sure that if I experience your skills,\nI'll gain a great power of my own. I'll be\nwaiting in $D\n($S), so come\nalone, okay?"
+  "en": "I want to be more of a help to\neveryone. So please, lend me\nyour strength! ...I feel sure\nthat if I experience your\nskills, I'll gain a great power\nof my own. I'll be waiting in\n$D ($S), so come alone, okay?"
  },
  {
   "id": "qsummary.0444d",
   "box": "qsummary",
   "jp": "今度、トンネルを掘りにいくんだが\n$Iが足りなくてなあ。\nちょっと頼まれてくれねえか？",
-  "en": "We're off to dig a tunnel soon, but\nwe're short on $I.\nThink you could help me out?"
+  "en": "We're off to dig a tunnel soon,\nbut we're short on $I. Think\nyou could help me out?"
  },
  {
   "id": "qsummary.044a0",
   "box": "qsummary",
   "jp": "注文が多くて、材料がおっつかねぇ！\n$Iを$N個、\n大至急だ！\nああ、手段は問わねぇよ！\nあんたが作ったもんでも、揃えてくれりゃ\nちゃんと受け取っからよ！",
-  "en": "There's so many orders, I can't keep up\nwith materials! I need $I,\n$N of 'em, on the double! Oh, I don't\ncare how you do it! Even if you make\n'em yourself, I'll gladly take 'em, so\nlong as you bring the lot!"
+  "en": "There's so many orders, I can't\nkeep up with materials! I need\n$I, $N of 'em, on the double!\nOh, I don't care how you do it!\nEven if you make 'em yourself,\nI'll gladly take 'em, so long\nas you bring the lot!"
  },
  {
   "id": "qsummary.04532",
   "box": "qsummary",
   "jp": "…あぁ〜、$Iよ…。\n…その冷たく硬いボディ〜が、\nぼ、ぼくの柔肌に喰い込む悦び…。\nあ〜、こほん。\n$N個、頼むよ。\n使用用途は、ぼくの勝手だろ。\n詮索は不要だ。",
-  "en": "...Ahhh, $I... ...The\necstasy of that cold, hard bodyyy\nbiting into my, m-my tender skin... Ahh...\nahem. $N, please. What I use them for\nis my own business. Do not pry."
+  "en": "...Ahhh, $I... ...The ecstasy\nof that cold, hard bodyyy\nbiting into my, m-my tender\nskin... Ahh... ahem. $N,\nplease. What I use them for is\nmy own business. Do not pry."
  },
  {
   "id": "qsummary.045cd",
   "box": "qsummary",
   "jp": "…ちと厄介な注文を受けちまってよ…。\n$Iを$N個ばかし\n急ぎで頼まれちまったんだわ…。\n珍しい金属だってのは重々承知してる。\nあんた達でダメなら先方にも諦めてもらうよ。\n…噂のギルド、期待してっぜ。",
-  "en": "...I've gone and taken a bit of a\ntricky order... It's a rush job for $N or\nso $I... I'm well aware\nit's a rare metal. If you folks can't\nmanage it, I'll have the client give\nup, too. ...I'm expectin' great things\nfrom the guild everyone talks about."
+  "en": "...I've gone and taken a tricky\norder... It's a rush job for $N\nor so $I... I'm well aware it's\na rare metal. If you can't\nmanage it, I'll tell the client\nto give up. ...I'm expectin'\ngreat things from the guild\neveryone talks about."
  },
  {
   "id": "qsummary.0468d",
   "box": "qsummary",
   "jp": "$Iが\nあたしのラッキージュエルなの♪\nもっとも〜っと幸せになりたいからぁ〜\n$N個は身に付けたいんだぁ〜。\nそういうワケでぇ、ヨ・ロ・シ・ク・ね￥",
-  "en": "$I is my lucky jewel♪\nAnd 'cause I wanna be even, EVEN\nhappier, I just have to wear at least\n$N of them. So, like, thanks a bunch~￥"
+  "en": "$I is my lucky jewel♪ And\n'cause I wanna be even, EVEN\nhappier, I just have to wear at\nleast $N of them. So, like,\nthanks a bunch~￥"
  },
  {
   "id": "qsummary.0471a",
   "box": "qsummary",
   "jp": "こちらに斬新なカットをする\n技術者が居ると聞いて依頼を出しましたの。\nそうね…。\n$Iを$N個、\nお願いしますわね。\n…私を満足させられるか、楽しみだわ。",
-  "en": "I placed this request because I hear\nyou have a craftsman here who does\nnovel cuts. Let me see... I shall\nhave $N of the $I, if\nyou please. ...I look forward to\nseeing whether you can satisfy me."
+  "en": "I placed this request because I\nhear you have a craftsman here\nwho does novel cuts. Let me\nsee... I shall have $N of the\n$I, if you please. ...I look\nforward to seeing whether you\ncan satisfy me."
  },
  {
   "id": "qsummary.047ac",
   "box": "qsummary",
   "jp": "…その艶やかな輝きで人々を魅了し続ける\n気高き宝石$I…。\nこの素晴らしさを人々に教え広めるのが\n私の使命だ。\nだが如何せん希少なためか、数が足りない…。\nひとまず$N個、手配して欲しい。\n…ビバ、$I！",
-  "en": "...$I, the noble gem that\nnever ceases to enchant with its lustrous\ngleam... Spreading word of its splendor is\nmy mission in life. Yet it is so rare that I\nhave too few... For now, kindly arrange\n$N for me. ...Viva $I!"
+  "en": "...$I, the noble gem that never\nceases to enchant with its\nlustrous gleam... Spreading\nword of its splendor is my\nmission in life. Yet it is so\nrare that I have too few... For\nnow, kindly arrange $N for me.\n...Viva $I!"
  },
  {
   "id": "qsummary.0486d",
   "box": "qsummary",
   "jp": "$Iを$N個ばかし\n手配してくれや。\n作んのに「道具作成・銀の書」とか何やらが\n必要だそうだがよ、ま、それも任したわ。\nあと、何に使うかなんて、\n野暮なこたぁ聞かねぇよな？\nヘッヘッヘ…。",
-  "en": "Get me $N or so $I, will\nya? I hear ya need some \"Toolmaking:\nSilver\" thing or whatever to make 'em,\nbut I'll leave that to you, too. And you\nain't gonna be so tactless as to ask\nwhat they're for, right? Heh heh heh..."
+  "en": "Get me $N or so $I, will ya? I\nhear ya need some \"Toolmaking:\nSilver\" thing or whatever to\nmake 'em, but I'll leave that\nto you, too. And you ain't\ngonna be so tactless as to ask\nwhat they're for, right? Heh\nheh heh..."
  },
  {
   "id": "qsummary.04920",
   "box": "qsummary",
   "jp": "今、空前の鉱石ラッシュだって話じゃないか！\nこの波に乗り遅れる訳にはいかねぇぜ！\n「道具作成・銀の書」が有れば作れるって話の\n$Iを$N本！\nとりあえず、今回はそれで手を打つ！\n…そう言えば、あんたらは、どうすんだ？\n伸るか反るかは、あんたら次第だぜ？",
-  "en": "They say there's an ore rush on\nlike never before! No way am I\nmissing out on this wave! I hear\nyou can make $I if\nyou've got \"Toolmaking: Silver\".\nGet me $N! I'll settle for that\nthis time! ...So, what about you\nlot? Sink or swim, it's up to you!"
+  "en": "There's an ore rush on like\nnever before! No way I'm\nmissing this wave! I hear you\ncan make $I if you've got\n\"Toolmaking: Silver\". Get me\n$N! I'll settle for that!\n...So, what about you lot? Sink\nor swim, it's up to you!"
  },
  {
   "id": "qsummary.04a13",
   "box": "qsummary",
   "jp": "父ちゃんに庭の草刈りを頼んだらさ、\n「$Iじゃね〜と\n　やる気が起きねぇ」…なんてホザきやがる！\nならいっそ、$N本くらい\nドカンッと目の前に置いてやろうじゃないか！\n「道具作成・銀の書」が有れば作れるってさ。\nじゃあ、頼んだよ！",
-  "en": "I asked my old man to cut the grass in\nthe yard, and he's got the nerve to say,\n\"I'm not in the mood without\n$I\"! Well then, I'll plonk a\ngood $N of them right in front of his\nnose! I hear you can make them with\n\"Toolmaking: Silver\". I'm counting on you!"
+  "en": "I asked my old man to mow the\nyard, and he's got the nerve to\nsay, \"I'm not in the mood\nwithout $I\"! Well then, I'll\nplonk a good $N right in front\nof his nose! I hear you can\nmake them with \"Toolmaking:\nSilver\". I'm counting on you!"
  },
  {
   "id": "qsummary.04af0",
   "box": "qsummary",
   "jp": "グラニデ・ダンスフェスティバルで\nあたし達のチーム全員、\nお揃いのブローチを着けたいんだぁ〜♪\n$Iを\n人数分$N個！\n詳しくは「宝石細工」のレシピ参照って事でぇ\nヨ・ロ・シ・ク・ね￥",
-  "en": "My whole team wants to wear matching\nbrooches at the Granide Dance\nFestival♪ We need $I, $N\nof them, one for each of us! For the\ndetails, like, check the \"Jewelry\nMaking\" recipe! Thanks a bunch~￥"
+  "en": "My whole team wants to wear\nmatching brooches at the\nGranide Dance Festival♪ We\nneed $I, $N of them, one for\neach of us! For the details,\nlike, check the \"Jewelry\nMaking\" recipe! Thanks a\nbunch~￥"
  },
  {
   "id": "qsummary.04b9f",
   "box": "qsummary",
   "jp": "$N人のマイ・スウィートハニー達\nみんなに、同じモノをプレゼントすれば、\nきっとケンカなんかにはならないと思うんだ。\nう〜ん、我ながら名案♪\nというワケで、$Iを\n$N個、ヨロシク、ヒュ〜♪\nちなみにレシピ「宝石細工」が必要だヒョ〜♪",
-  "en": "If I give all $N of my sweet honeys\nthe very same present, surely they\nwon't fight over it. Mmm, what a\nbrilliant idea, if I do say so myself♪\nSo, $N of the $I, please,\nwhee♪ By the way, you'll need the\n\"Jewelry Making\" recipe, wheeoo♪"
+  "en": "If I give all $N of my sweet\nhoneys the very same present,\nsurely they won't fight over\nit. Mmm, what a brilliant idea,\nif I do say so myself♪ So, $N\nof the $I, please, whee♪ By the\nway, you'll need the \"Jewelry\nMaking\" recipe, wheeoo♪"
  },
  {
   "id": "qsummary.04c7e",
   "box": "qsummary",
   "jp": "アクセサリーに小物にオブジェ。\n色んなモノを扱ったお店を開いてます。\n「$I」$N個を\n次の目玉商品として考えているのです。\n作るには「宝石細工」のレシピが必要ですが、\nこちらに頼めば、何とかなるかもと聞いて…。\n…なにとぞ、よろしくお願いいたします。",
-  "en": "I run a shop with accessories,\nknickknacks, objets d'art and much more.\nI am thinking of making \"$I\"\nmy next star product, and I need $N. It\ntakes the \"Jewelry Making\" recipe, but I\nheard you might be able to manage... ...I\nhumbly beg your help."
+  "en": "I run a shop with accessories,\nknickknacks, objets d'art and\nmuch more. I'm thinking of\nmaking \"$I\" my next star\nproduct; I need $N. It takes\nthe \"Jewelry Making\" recipe,\nbut I hear you might manage...\n...I humbly beg your help."
  },
  {
   "id": "qsummary.04d71",
   "box": "qsummary",
   "jp": "$Iを$N個ばかし\n手配してくれや。\n作んのに「道具作成・金の書」とか何やら\n必要だそうだがよ、ま、それも任したわ。\nあと、何に使うかなんて、\n野暮なこたぁ聞かねぇよな？\nヘッヘッヘ…。",
-  "en": "Get me $N or so $I, will\nya? I hear ya need some \"Toolmaking:\nGold\" thing or whatever to make 'em,\nbut I'll leave that to you, too. And you\nain't gonna be so tactless as to ask\nwhat they're for, right? Heh heh heh..."
+  "en": "Get me $N or so $I, will ya? I\nhear ya need some \"Toolmaking:\nGold\" thing or whatever to make\n'em, but I'll leave that to\nyou, too. And you ain't gonna\nbe so tactless as to ask what\nthey're for, right? Heh heh\nheh..."
  },
  {
   "id": "qsummary.04e22",
   "box": "qsummary",
   "jp": "今、空前の鉱石ラッシュだって話じゃないか！\nこの波に乗り遅れる訳にはいかない！\n「道具作成・金の書」が有れば作れると聞く\n$Iを$N本！\nとりあえず、今回はそれだけでいい！\n…そう言えば、あんたらは、どうするんだい？\n伸るか反るかは、あんたら次第だぜ？",
-  "en": "They say there's an ore rush on like\nnever before! I can't miss out on this\nwave! I hear you can make\n$I if you've got\n\"Toolmaking: Gold\". Get me $N! That'll\ndo for this time! ...So, what will you\nlot do? Sink or swim, it's up to you!"
+  "en": "They say there's an ore rush on\nlike never before! I can't miss\nout on this wave! I hear you\ncan make $I if you've got\n\"Toolmaking: Gold\". Get me $N!\nThat'll do for this time!\n...So, what will you lot do?\nSink or swim, it's up to you!"
  },
  {
   "id": "qsummary.04f15",
   "box": "qsummary",
   "jp": "父ちゃんに庭の草刈りを頼んだらさ、\n「$Iじゃね〜と\n　やる気が起きねぇ」…なんてホザきやがる！\nならいっそ、$N本くらい\nドカンッと目の前に置いてやろうじゃないか！\n「道具作成・金の書」が有れば作れるってさ。\nじゃあ、頼んだよ！",
-  "en": "I asked my old man to cut the grass in\nthe yard, and he's got the nerve to\nsay, \"I'm not in the mood without\n$I\"! Well then, I'll plonk a\ngood $N of them right in front of his\nnose! I hear you can make them with\n\"Toolmaking: Gold\". I'm counting on you!"
+  "en": "I asked my old man to mow the\nyard, and he's got the nerve to\nsay, \"I'm not in the mood\nwithout $I\"! Well then, I'll\nplonk a good $N right in front\nof his nose! I hear you can\nmake them with \"Toolmaking:\nGold\". I'm counting on you!"
  },
  {
   "id": "qsummary.04ff2",
   "box": "qsummary",
   "jp": "はぁ〜、困ったねえ〜…。\n料理に必要な材料を切らしちゃってるのよぉ。\n$Iを\n$Nつなんだけどねぇ。\n誰か、調達してきてくれないかしらねぇ…。",
-  "en": "Haaah, what am I to do... I've run out of\nsomething I need for my cooking. It's\n$I, $N of them. I do wish\nsomebody would go and fetch it for me..."
+  "en": "Haaah, what am I to do... I've\nrun out of something I need for\nmy cooking. It's $I, $N of\nthem. I do wish somebody would\ngo and fetch it for me..."
  },
  {
   "id": "qsummary.05079",
   "box": "qsummary",
   "jp": "最近$Iの\nブームに火が点いて\n商売繁盛なのは有り難いんだが、\nあっという間に材料が足りなくなっちまって。\n悪いが、$Dの$Sにいる\n$Mを狩って\n$Iを集めて来てくれ。",
-  "en": "There's a craze for $I\nlately, and I'm grateful business is\nbooming, but I ran out of materials\nin no time. Sorry, but go hunt the\n$M in $D\n($S) and collect some\n$I for me."
+  "en": "There's a craze for $I lately,\nand I'm grateful business is\nbooming, but I ran out of\nmaterials in no time. Sorry,\nbut go hunt the $M in $D ($S)\nand collect some $I for me."
  },
  {
   "id": "qsummary.05114",
   "box": "qsummary",
   "jp": "最近$Iブームに\n火が点いて商売繁盛なのは有り難いんだが、\nあっという間に在庫がなくなっちまってな。\n悪いが、\n$Dの$Sにいる\n$Mを狩って\n$Iを集めて来てくれ。",
-  "en": "There's a craze for $I\nlately, and I'm grateful business is\nbooming, but my stock was gone in\nno time. Sorry, but go hunt the\n$M in $D\n($S) and collect some\n$I for me."
+  "en": "There's a craze for $I lately,\nand I'm grateful business is\nbooming, but my stock was gone\nin no time. Sorry, but go hunt\nthe $M in $D ($S) and collect\nsome $I for me."
  },
  {
   "id": "qsummary.051ab",
   "box": "qsummary",
   "jp": "ちょっと頼まれてくれないかしら？\n$Iを\n大急ぎで調達して欲しいんだけどぉ。\nあれがないと、\nうちの看板料理が作れないのよねぇ。\n$Mは、$Dの\n$Sにいるらしいわ。\n顧客ゲットのために、お願いね！",
-  "en": "Could I ask you a little favor? I need\nyou to get me some $I,\nand in a big hurry. Without it, I can't\nmake our signature dish. I hear the\n$M can be found in\n$D ($S). It's\nto win us more customers, so please!"
+  "en": "Could I ask you a little favor?\nI need you to get me some $I,\nand in a big hurry. Without it,\nI can't make our signature\ndish. I hear the $M can be\nfound in $D ($S). It's to win\nus more customers, so please!"
  },
  {
   "id": "qsummary.05263",
   "box": "qsummary",
   "jp": "友達のお家に遊びに行ったら、\n$Iを自慢されてさぁ、\n欲しくなっちゃったんだ。\n$Dの$Sにいる\n$Mが\n持ってるみたいなんだけど。\nもちろん、友達のより立派なヤツ\n取ってきてくれるよね！",
-  "en": "I went to play at my friend's house and\ngot shown this $I, and my\nfriend bragged so much that now I want\none, too. I think you can get it from the\n$M in $D\n($S). You'll get me a better\none than my friend's, of course, right!?"
+  "en": "I went to play at my friend's\nhouse and got shown this $I,\nand my friend bragged so much\nthat now I want one, too. I\nthink you can get it from the\n$M in $D ($S). You'll get me a\nbetter one than my friend's, of\ncourse, right!?"
  },
  {
   "id": "qsummary.05311",
   "box": "qsummary",
   "jp": "$Iがスッゴク欲しいの！\n$Iがあればぁ〜\nライバルの娘より、ゼッタイ目立つしぃ〜。\nそれじゃ、よっろしくぅ〜￥\nあ。\n$Dの$Sにいる\n$Mが、\n持ってるって話だヨ♪",
-  "en": "I want $I SO badly! If I\nhad $I, I'd, like, totally\nstand out more than that girl, my rival!\nSo, thanks a bunch~￥ Oh! They say you\ncan get it from the $M in\n$D ($S)♪"
+  "en": "I want $I SO badly! If I had\n$I, I'd, like, totally stand\nout more than that girl, my\nrival! So, thanks a bunch~￥ Oh!\nThey say you can get it from\nthe $M in $D ($S)♪"
  },
  {
   "id": "qsummary.053a9",
   "box": "qsummary",
   "jp": "$Dの\n$Sにいる\n$Mが持っている\n$Iを入手して欲しい。\nこれさえあれば…フフフ。\n$I、ブラボーーーッ！\nおっと、失礼。\nそれでは、成果を待っている。",
-  "en": "I wish you to obtain $I,\ncarried by the $M in\n$D ($S).\nWith this in my hands... heh heh heh.\n$I, bravoooo! Oh, do\nexcuse me. I look forward to your\nsuccess."
+  "en": "I wish you to obtain $I,\ncarried by the $M in $D ($S).\nWith this in my hands... heh\nheh heh. $I, bravoooo! Oh, do\nexcuse me. I look forward to\nyour success."
  },
  {
   "id": "qsummary.05435",
   "box": "qsummary",
   "jp": "はぁ〜、困ったねえ〜…。\n今日は、特別な料理を作らなきゃいけないのに\n必要な材料を切らしちゃってるのよ。\n$Dの$Sにいる\n$Mから入手出来る\n$Iなんだけどね。\n誰か、取ってきてくれないかしらねぇ…。",
-  "en": "Haaah, what am I to do... I have to make\na special dish today, but I've run out of\nsomething I need. It's $I,\nwhich you can get from the\n$M in $D\n($S). I do wish somebody\nwould go and fetch it for me..."
+  "en": "Haaah, what am I to do... I\nhave to make a special dish\ntoday, but I've run out of\nsomething I need. It's $I,\nwhich you can get from the $M\nin $D ($S). I do wish somebody\nwould go and fetch it for me..."
  },
  {
   "id": "qsummary.054f2",
   "box": "qsummary",
   "jp": "明日、取引先に納品の予定の\n$Iなんだがよ、\n実は今日になって在庫がない事に気付いてな。\n$Dの$Sにいる\n$Mが持ってるから\n調達して来てもらいたいんだ。\n急で悪いが、よろしく頼んだぜ。",
-  "en": "I'm due to deliver $I to\na client tomorrow, but only today did\nI notice I've got none in stock. I want\nyou to go and get me some from the\n$M in $D\n($S). Sorry it's so\nsudden, but I'm counting on you."
+  "en": "I'm due to deliver $I to a\nclient tomorrow, but only today\ndid I notice I've got none in\nstock. I want you to go and get\nme some from the $M in $D ($S).\nSorry it's so sudden, but I'm\ncounting on you."
  },
  {
   "id": "qsummary.055a1",
   "box": "qsummary",
   "jp": "もうすぐ結婚記念日だからねぇ。\n父ちゃんに$Iを\nプレゼントしようかと思ってさ。\nこれが、魔除けにいいみたいなんだよ。\nだから、$Dの\n$Sにいる$Mから\n取って来ておくれ。\n頼んだよ。",
-  "en": "It's almost our wedding anniversary,\nso I'm thinking of giving my old man\n$I as a present. It's\nsupposed to be good for warding off\nevil. So, go and get it from the\n$M in $D\n($S). I'm counting on you."
+  "en": "It's almost our wedding\nanniversary, so I'm thinking of\ngiving my old man $I as a\npresent. It's supposed to be\ngood for warding off evil. So,\ngo and get it from the $M in $D\n($S). I'm counting on you."
  },
  {
   "id": "qsummary.0564d",
   "box": "qsummary",
   "jp": "$Dの$Sにいる\n$Mが持つ$Iを、\n取ってきてもらいたいんじゃよ。\n他人が、偉大なるコレクターのワシより\n良い物を持っておるのが許せなくてな。\nこの前も、あやつが…、オッホン。\n頼んだぞぃ。",
-  "en": "I want you to fetch me $I, carried by\nthe $M in $D ($S), I do. I can't abide anyone\nowning something finer than I, the\ngreat collector, have, I can't. Why,\njust the other day, that rascal...\nAhem! I'm counting on you, see?"
+  "en": "I want you to fetch me $I,\ncarried by the $M in $D ($S), I\ndo. I can't abide anyone owning\nsomething finer than I, the\ngreat collector, have, I can't.\nWhy, just the other day, that\nrascal... Ahem! I'm counting on\nyou, see?"
  },
  {
   "id": "qsummary.05700",
   "box": "qsummary",
   "jp": "アタシの$Iを\n父ちゃんが壊しちゃってさ。\nガラにも無く、落ち込んでんだわ。\n元気だけが取り柄だってのにねぇ、まったく。\n$Iは、\n$Dの$Sにいる\n$Mから取れるって話さ。\nじゃあ、頼んだよ。",
-  "en": "My old man broke my $I,\nand now he's moping, which isn't like him\nat all. High spirits are all he's got going\nfor him, honestly. They say you can get\n$I from the $M\nin $D ($S).\nWell, I'm counting on you."
+  "en": "My old man broke my $I, and now\nhe's moping, which isn't like\nhim at all. High spirits are\nall he's got going for him,\nhonestly. They say you can get\n$I from the $M in $D ($S).\nWell, I'm counting on you."
  },
  {
   "id": "qsummary.057b2",
   "box": "qsummary",
   "jp": "よう、いつも世話になってるぜ！\n今回は、$Dの$Sにいる\n$Mから$Iを\n入手して納品してもらいたいんだ。\nちょいと素材にこだわって、\n色々試しているところでな。\nま、そんなとこで、よろしく頼んだぜ。",
-  "en": "Hey, thanks for all your help! This time I\nwant you to get $I from\nthe $M in $D\n($S) and deliver it to me. I'm\ngetting a bit picky about my materials\nand trying out all sorts. Anyway, that's\nabout it. I'm counting on you."
+  "en": "Hey, thanks for all your help!\nThis time I want you to get $I\nfrom the $M in $D ($S) and\ndeliver it to me. I'm getting a\nbit picky about my materials\nand trying out all sorts.\nAnyway, that's about it. I'm\ncounting on you."
  },
  {
   "id": "qsummary.0586d",
   "box": "qsummary",
   "jp": "$Dの$Sにいる\n$Mが持ってるって話の\n$Iをだな、\n大好きなお得意さんがいるんだわ。\nで、そいつをお贈りしようって魂胆なわけよ。\n上客は大事にしないとな！\nハッハッハ！！\nじゃあ、頼んだぜ。",
-  "en": "You know the $I said to\ncome from the $M in\n$D ($S)? I've\ngot a regular who just loves it, so my\nplan is to make a present of it. Gotta\ntake good care of your best customers!\nHahaha!! Well, I'm counting on you."
+  "en": "You know the $I said to come\nfrom the $M in $D ($S)? I've\ngot a regular who just loves\nit, so my plan is to make a\npresent of it. Gotta take good\ncare of your best customers!\nHahaha!! Well, I'm counting\non you."
  },
  {
   "id": "qsummary.05921",
   "box": "qsummary",
   "jp": "$Dの$Sにいる\n$Mを相手に\n修行をしたいと思う。\n剣の勘を鈍らせたくはない。\nお前も、実戦でもっと鍛え上げると\nいいだろう。",
-  "en": "I wish to train against the\n$M in $D\n($S). I do not want my\nsword instincts to grow dull. You\nwould also do well to hone yourself\nfurther in real combat."
+  "en": "I wish to train against the $M\nin $D ($S). I do not want my\nsword instincts to grow dull.\nYou would also do well to hone\nyourself further in real\ncombat."
  },
  {
   "id": "qsummary.05997",
   "box": "qsummary",
   "jp": "今回は$Cさんからの依頼です。\n$fさん、$gさんと共に\n$Dへ向かって下さい。\nそこで、修行の一環として、\n$Sにいる\n$Mを\n$N体狩ってもらいます。",
-  "en": "This request comes from $C.\nPlease head for $D\nwith $f and $g. There,\nas part of your training, you will hunt\n$N $M ($S)."
+  "en": "This request comes from $C.\nPlease head for $D with $f and\n$g. There, as part of your\ntraining, you will hunt $N\n$M ($S)."
  },
  {
   "id": "qsummary.05a1e",
   "box": "qsummary",
   "jp": "今回は$Cさんからの依頼です。\nあなた、$fさん、\n$gさん、そして$hさん。\nこの４名で、$Mを\n$N体、叩いてきてください。\n場所は$Dの$S。\n修行とは言え、気を引き締めてくださいね。",
-  "en": "This request comes from\n$C. You, $f, $g\nand $h: the four of you are\nto go and beat $N $M.\nThe place is $D\n($S). It may be\ntraining, but do stay on your toes."
+  "en": "This request comes from $C.\nYou, $f, $g and $h: the four of\nyou are to go and beat $N $M.\nThe place is $D ($S). It may be\ntraining, but do stay on\nyour toes."
  },
  {
   "id": "qsummary.05ac7",
   "box": "qsummary",
   "jp": "たまにはボクも修行が必要ですね。\n$Dに出向いて、\n$Sにいる\n$Mを$N体相手にします。\nあなたと$gさんは、\nボクの護衛、及びパートナーです。\n船長命令は絶対、という事をお忘れなきよう。",
-  "en": "Even I need practice. We'll train in $D ($S).\nOur target is $M, and we'll face $N. You and $g\nare my guards and partners. Remember,\nthe captain's orders are absolute!"
+  "en": "Even I need practice. We'll\ntrain in $D ($S). Our target is\n$M, and we'll face $N. You and\n$g are my guards and partners.\nRemember, the captain's orders\nare absolute!"
  },
  {
   "id": "qsummary.05b76",
   "box": "qsummary",
   "jp": "今回は$Cさんからの依頼です。\nボクと$fさんと共に\n$Dへ向かって下さい。\nそこで、修行の一環として、\n$Sにいる\n$Mを\n$N体狩ってもらいます。",
-  "en": "A request from $C. Come with me\nand $f to $D. For your training,\nyou'll hunt $M at $S. Your quota is $N."
+  "en": "A request from $C. Come with me\nand $f to $D. For your\ntraining, you'll hunt $M at $S.\nYour quota is $N."
  },
  {
   "id": "qsummary.05bfb",
   "box": "qsummary",
   "jp": "今回は$Cさんからの依頼です。\nあなたと$fさん、\nこの２名で、$Mを\n$N体、叩いてきてください。\n場所は$Dの$S。\n修行とは言え、気を引き締めてくださいね。",
-  "en": "A request from $C. You and $f are to\nhunt $M in $D ($S). Defeat $N. Keep your\nwits about you, even in training."
+  "en": "A request from $C. You and $f\nare to hunt $M in $D ($S).\nDefeat $N. Keep your wits about\nyou, even in training."
  },
  {
   "id": "qsummary.05c8d",
   "box": "qsummary",
   "jp": "たまにはボクも修行が必要ですね。\n$Dに出向いて、\n$Sにいる\n$Mを$N体相手にします。\nあなたは、ボクの護衛、及びパートナーです。\n船長命令は絶対、という事をお忘れなきよう。",
-  "en": "Even I need practice. We'll train in $D ($S).\nOur target is $M, and we'll face $N. You're\nmy guard and partner. Remember, the\ncaptain's orders are absolute!"
+  "en": "Even I need practice. We'll\ntrain in $D ($S). Our target is\n$M, and we'll face $N. You're\nmy guard and partner.\nRemember, the captain's orders\nare absolute!"
  },
  {
   "id": "qsummary.05d33",
   "box": "qsummary",
   "jp": "たまにはボクも修行が必要ですね。\n$Dに出向いて、\n$Sにいる\n$Mを$N体相手にします。\nあなたと$gさんと$hさんは、\nボクの護衛、及びパートナーです。\n船長命令は絶対、という事をお忘れなきよう。",
-  "en": "Even I need practice. We'll train in $D ($S).\nOur target is $M, and we'll face $N. You, $g and\n$h are my guards and partners. Remember,\nthe captain's orders are absolute!"
+  "en": "Even I need practice. We'll\ntrain in $D ($S). Our target is\n$M, and we'll face $N. You, $g\nand $h are my guards and\npartners. Remember, the\ncaptain's orders are absolute!"
  },
  {
   "id": "qsummary.05dea",
   "box": "qsummary",
   "jp": "今回は$Cさんからの依頼です。\nボクと$fさんと共に\n$Dへ向かって下さい。\nそこで、修行の一環として、\n$Sにいる\n$Mを\n$N体狩ってもらいます。",
-  "en": "A request from $C. Come with me\nand $f to $D. For your training,\nyou'll hunt $M at $S. Your quota is $N."
+  "en": "A request from $C. Come with me\nand $f to $D. For your\ntraining, you'll hunt $M at $S.\nYour quota is $N."
  },
  {
   "id": "qsummary.05e6f",
@@ -819,528 +819,528 @@
   "id": "qsummary.05e8d",
   "box": "qsummary",
   "jp": "内戦や紛争で苦しんでいる人たちを助けたい。\n救援物資用に、$Iを\n$N個集めたいんだ。\n僕とミントに同行して欲しい。\n$Dの$Sなら\n採りやすいそうなんだ。",
-  "en": "I'd like to help the victims of war.\nWill you help Mint and me gather $I\nfor relief supplies? We need $N. I\nhear they're easy to find in $D ($S)."
+  "en": "I'd like to help the victims of\nwar. Will you help Mint and me\ngather $I for relief supplies?\nWe need $N. I hear they're easy\nto find in $D ($S)."
  },
  {
   "id": "qsummary.05f1d",
   "box": "qsummary",
   "jp": "救援物資用の薬が、\nまだ足りないみたいなんだ。\n$Dの$Sまで\nまた一緒に行って欲しい。\n今度は$Iを$N個。\n大丈夫、すぐ集まるさ！\n※採取するのに、銀の草刈鎌が必要です",
-  "en": "They're still short of medicine.\nCome back to $D ($S) with me to\ngather $N $I. We'll have them in\nno time! Bring a Silver Sickle."
+  "en": "They're still short of\nmedicine. Come back to $D ($S)\nwith me to gather $N $I. We'll\nhave them in no time! Bring a\nSilver Sickle."
  },
  {
   "id": "qsummary.05fbc",
   "box": "qsummary",
   "jp": "$Dの$Sで\n$Iを$N個！\n$Iは、そんだけ集めれば\nダイジョーブだと思うんだ〜♪\nあ、チェスターにもついて来てもらうからね。\n何で$Iが必要かですって？\nヒミツよ、ヒ・ミ・ツ〜！",
-  "en": "Let's get $I in $D ($S)! Bring back $N. That\nmuch $I should do it! ♪ Oh, Chester's\ncoming too. What do I need $I for?\nIt's a secret! My lips are sealed!"
+  "en": "Let's get $I in $D ($S)! Bring\nback $N. That much $I should do\nit! ♪ Oh, Chester's coming too.\nWhat do I need $I for? It's a\nsecret! My lips are sealed!"
  },
  {
   "id": "qsummary.06061",
   "box": "qsummary",
   "jp": "今度は$Iを$N個！\n$Dの$Sに\n有るって話なんだけどねぇ〜…。\nまた、チェスターも一緒ね。\n何で$Iを集めるのですって？\nだから、ヒミツだってば、ヒ・ミ・ツ！",
-  "en": "This time I need $N $I! I hear you can find\nthem in $D ($S). Chester's coming again. Why\ndo I need $I? I told you, it's a SECRET!"
+  "en": "This time I need $N $I! I hear\nyou can find them in $D ($S).\nChester's coming again. Why do\nI need $I? I told you, it's a\nSECRET!"
  },
  {
   "id": "qsummary.060f5",
   "box": "qsummary",
   "jp": "$Iを$N個！\n$Dの$Sに\n有るって話なの。\nもちろん、チェスターも一緒に！\nだって、あいつが居なきゃ…。\nあたし、ひとりでやっても\n意味無いんだもん…。",
-  "en": "I need $N $I! I hear you can find them\nin $D ($S). Chester's coming, of course!\nWithout him... well, there's no\npoint doing it on my own."
+  "en": "I need $N $I! I hear you can\nfind them in $D ($S). Chester's\ncoming, of course! Without\nhim... well, there's no point\ndoing it on my own."
  },
  {
   "id": "qsummary.06184",
   "box": "qsummary",
   "jp": "$Iを、そうだな…。\nとりあえず$N個、欲しいんだ。\n暑いだろうけど、$Dの\n$Sまで、よろしく頼むよ。\n※採掘するのに、シルバーマトックが必要です",
-  "en": "I'd like some $I. Shall we say $N for\nnow? It'll be hot, but please head for\n$D ($S). Bring a Silver Mattock for mining."
+  "en": "I'd like some $I. Shall we say\n$N for now? It'll be hot, but\nplease head for $D ($S). Bring\na Silver Mattock for mining."
  },
  {
   "id": "qsummary.0620d",
   "box": "qsummary",
   "jp": "ルチルブライトを作るのに、\n$Dの$Sまで\n一緒に行って欲しいの。\nスタンと２人だと、ちょっと心配なのよね…。",
-  "en": "Come with me to $D ($S) to make\nRutile Bright. I'm a little worried\nabout going alone with Stahn..."
+  "en": "Come with me to $D ($S) to make\nRutile Bright. I'm a little\nworried about going alone with\nStahn..."
  },
  {
   "id": "qsummary.06275",
   "box": "qsummary",
   "jp": "$Iを、そうだな…。\nとりあえず$N個、欲しいんだ。\n暑いだろうけど、$Dの\n$Sまで、よろしく頼むよ。\n※採掘するのに、シルバーマトックが必要です",
-  "en": "I'd like some $I. Shall we say $N for\nnow? It'll be hot, but please head for\n$D ($S). Bring a Silver Mattock for mining."
+  "en": "I'd like some $I. Shall we say\n$N for now? It'll be hot, but\nplease head for $D ($S). Bring\na Silver Mattock for mining."
  },
  {
   "id": "qsummary.062fe",
   "box": "qsummary",
   "jp": "$D$Sまで\n新鮮なタマゴ探しに付き合って欲しいんだ。\n…最近、オムレツ作りの調子が悪くって…。\nリッドは新鮮なタマゴがあれば大丈夫だって\n言ってくれてるけど、どうなのかな…？\nとにかく、よろしくね！",
-  "en": "Come to $D ($S) to find fresh eggs with me!\nMy omelets haven't been turning out\nright. Reid says fresh eggs will fix\nthat. You think so? Thanks for coming!"
+  "en": "Come to $D ($S) to find fresh\neggs with me! My omelets\nhaven't been turning out right.\nReid says fresh eggs will fix\nthat. You think so? Thanks for\ncoming!"
  },
  {
   "id": "qsummary.063be",
   "box": "qsummary",
   "jp": "今度は$Iが欲しいんだ。\nそうだなぁ〜、$N個もあれば十分！\n$Dの$Sにいる\n$Mが持ってるの。\nリッドも一緒だし大丈夫！\nイケる、イケる！",
-  "en": "This time I'd like $I. Oh, $N should do it!\nGet them from $M in $D ($S). Reid's coming\ntoo. Don't worry, we can do it!"
+  "en": "This time I'd like $I. Oh, $N\nshould do it! Get them from $M\nin $D ($S). Reid's coming too.\nDon't worry, we can do it!"
  },
  {
   "id": "qsummary.0643e",
   "box": "qsummary",
   "jp": "$Iを$N個欲しいの。\n…$Dの$Sに\nあるって聞いたんだけど、\n他に頼れる人いないしさ…。\nそういうわけで、よろしく☆\nちゃんとアニスちゃんを守ってね♪",
-  "en": "I need $N $I. I heard there's some in $D ($S), and\nI've got no one else to turn to... Thanks,\ncutie! Look after little Anise, okay? ♪"
+  "en": "I need $N $I. I heard there's\nsome in $D ($S), and I've got\nno one else to turn to...\nThanks, cutie! Look after\nlittle Anise, okay? ♪"
  },
  {
   "id": "qsummary.064cc",
   "box": "qsummary",
   "jp": "$Dの$Sまで\n一緒に行って欲しいの。\nそこに、私の故郷のギルドの人がいてね\nその人に頼めば、荷物を配達してくれるの。\nひとりで$Dに\n行くのは、ちょっと不安だからさ。\nというわけで、よろしくぅ〜￥",
-  "en": "Come to $D ($S) with me? A member of my\nguild back home can deliver a\npackage for me there. Going to $D alone\nmakes me nervous, so pretty please?￥"
+  "en": "Come to $D ($S) with me? A\nmember of my guild back home\ncan deliver a package for me\nthere. Going to $D alone makes\nme nervous, so pretty please?￥"
  },
  {
   "id": "qsummary.06587",
   "box": "qsummary",
   "jp": "オレたちが元の世界に戻るために\n$Dの$Sにある\n$Iが必要なんだそうです。\nオレとリアラ２人じゃ、ちょっと不安なんで\n一緒に探してもらえたら助かります。",
-  "en": "They say we need $I from $D ($S) to get\nback to our world. I'd feel better\nwith more than just Reala and me\nlooking. Could you help us?"
+  "en": "They say we need $I from $D\n($S) to get back to our world.\nI'd feel better with more than\njust Reala and me looking.\nCould you help us?"
  },
  {
   "id": "qsummary.06618",
   "box": "qsummary",
   "jp": "$Iってすぐ無くなっちゃうの…。\n…でも、無いとみんな困ると思うし…。\nそうね…、ひとまず$N個もあれば\n今は大丈夫だと思うわ。\n$Dの$Sに\n自生しているそうなの。\n…それじゃあ、よろしくお願いね。",
-  "en": "We run out of $I so quickly... and everyone\nneeds it. I think $N will do for now. It grows\nwild in $D ($S). I'd be grateful for your help."
+  "en": "We run out of $I so quickly...\nand everyone needs it. I think\n$N will do for now. It grows\nwild in $D ($S). I'd be\ngrateful for your help."
  },
  {
   "id": "qsummary.066d3",
   "box": "qsummary",
   "jp": "お料理に必要な$Iが\n無くって困ってるんです。\nそうですね〜、$N個もあれば\n大丈夫ですよ。\n探すなら$Dの$Sが\n良いポイントです！\nあ、私も同行するのでご心配なく♪",
-  "en": "I'm out of $I for cooking. Let's\nsee... $N should be plenty. A good\nplace to look is $D ($S). I'll come\nwith you, so don't you worry! ♪"
+  "en": "I'm out of $I for cooking.\nLet's see... $N should be\nplenty. A good place to look is\n$D ($S). I'll come with you, so\ndon't you worry! ♪"
  },
  {
   "id": "qsummary.0676e",
   "box": "qsummary",
   "jp": "…イリアがお肉を欲しがってて、\nそ、その、このままだと僕にかぶりつきそうな\n勢いなんだよ…。\n$Iが$N個もあれば、\nイリアも落ち着くと思うんだけど…。\n確か、$Dの$Sにいる\n$Mが持ってたはずだよ。",
-  "en": "Illia wants meat, and I-I think she's\nabout to take a bite out of ME! We\nneed $I. I think $N would calm Illia\ndown. I'm pretty sure $M in $D ($S) have it."
+  "en": "Illia wants meat, and I-I think\nshe's about to take a bite out\nof ME! We need $I. I think $N\nwould calm Illia down. I'm\npretty sure $M in $D ($S)\nhave it."
  },
  {
   "id": "qsummary.06829",
   "box": "qsummary",
   "jp": "…$Dの$Sまで\n同行して欲しいんです…。\n…その、パニールさんと一緒に買った本が\n落丁してて、それで取り替えて貰いたくて…。\n$Sにいる、よそのギルドの方に\n頼めば良いみたいなので…。\n…あの、よろしくお願いします。",
-  "en": "Could you come to $D ($S) with me? The\nbook Panille and I bought is missing\npages. Someone from another guild\nat $S can get it replaced... Please?"
+  "en": "Could you come to $D ($S) with\nme? The book Panille and I\nbought is missing pages.\nSomeone from another guild at\n$S can get it replaced...\nPlease?"
  },
  {
   "id": "qsummary.068f8",
   "box": "qsummary",
   "jp": "$Iを$N個！\nそんだけありゃ、チーズスープくらい\n作れるでしょ？\n「お母さんの味」でルカを元気づけるのよっ！\n$Dの$Sにいる\n$Mが持ってるみたいだけど、\nま、揃うんなら、手段は何だってイイけどね。",
-  "en": "Get me $N $I! That ought to make\ncheese soup. A taste of Mom's\ncooking will cheer Ruca up! I hear $M in\n$D ($S) have it. Get it any way you like!"
+  "en": "Get me $N $I! That ought to\nmake cheese soup. A taste of\nMom's cooking will cheer Ruca\nup! I hear $M in $D ($S) have\nit. Get it any way you like!"
  },
  {
   "id": "qsummary.069b3",
   "box": "qsummary",
   "jp": "$Dの$Sまで\n同行を頼む。\n…「負」が、思った以上に私を蝕んでいてな。\n$Sにある霊水なら、その穢れを\n少しはそそいでくれるだろう。\n…ああ、すまない。\nその霊水は、私以外には効果が無いのだ…。",
-  "en": "Escort me to $D ($S). The negativity has\nconsumed more of me than I thought.\nThe sacred water at $S may cleanse me a\nlittle. Forgive me. It works on me alone."
+  "en": "Escort me to $D ($S). The\nnegativity has consumed more\nof me than I thought. The\nsacred water at $S may cleanse\nme a little. Forgive me. It\nworks on me alone."
  },
  {
   "id": "qsummary.06a6c",
   "box": "qsummary",
   "jp": "$Dの$Sにいる\n$Tから重要文書を\n受け取ってくるように頼まれたんだけど、\n大事な任務だし、ちゃんと戻ってくるためには\n俺とティアだけで進めるより\nお前に入って貰った方が心強いんだ。\nよろしく頼むぜ。",
-  "en": "I have to collect important papers from\n$T in $D ($S). With a mission like this, Tear\nand I would both feel better having\nyou along to see us safely home."
+  "en": "I have to collect important\npapers from $T in $D ($S). With\na mission like this, Tear and I\nwould both feel better having\nyou along to see us\nsafely home."
  },
  {
   "id": "qsummary.06b2b",
   "box": "qsummary",
   "jp": "船の修理に必要な物を探しに\nちょっと$Dの$Sまで\n付き合って欲しいんだ。\n船長を連れて行きたくってな、\nその護衛ってヤツだよ。",
-  "en": "Come to $D ($S) with me to find supplies for\nthe ship's repairs. I'd like to take our\ncaptain along. You can look after us."
+  "en": "Come to $D ($S) with me to find\nsupplies for the ship's\nrepairs. I'd like to take our\ncaptain along. You can look\nafter us."
  },
  {
   "id": "qsummary.06ba4",
   "box": "qsummary",
   "jp": "$Dの$Sに\nとある男を待たせている。\nそこまで付き合って欲しい。\n…私は、まだこの船を離れる訳には行かない。\nだが、出来うる事はやっておきたいのだよ。\n…すまないが、よろしく頼むよ。",
-  "en": "A man is waiting for me in $D ($S). Come\nwith me. I can't leave this ship for\ngood just yet. But I want to do what\nI can. Sorry to ask this of you."
+  "en": "A man is waiting for me in $D\n($S). Come with me. I can't\nleave this ship for good just\nyet. But I want to do what I\ncan. Sorry to ask this of you."
  },
  {
   "id": "qsummary.06c54",
   "box": "qsummary",
   "jp": "…$Iが必要なんだ。\n…クレアから頼まれたんだが、どれが使えて\nどれが使えないのか俺には見当もつかない…。\n…念のために、$N個もあれば、\n大丈夫だと思うんだが…。\n…$Dの$Sが、\n$I採掘に適しているそうだ…。",
-  "en": "I need $I for Claire. I can't tell which\npieces are usable... Better get $N to be\nsafe. I hear $D ($S) is a good place to mine $I."
+  "en": "I need $I for Claire. I can't\ntell which pieces are usable...\nBetter get $N to be safe. I\nhear $D ($S) is a good place to\nmine $I."
  },
  {
   "id": "qsummary.06d1b",
   "box": "qsummary",
   "jp": "お料理に欠かせない$Iが\n切れてたみたいだから、採りに行きたいの。\nとりあえず$N個あれば大丈夫かな。\n採取ポイントがあるのは、\n$Dの$S。\n危険だって言われたけど、あなたが一緒なら\nパニールも安心するし、私も嬉しい！",
-  "en": "We're out of $I for cooking. Let's\ngather $N for now. There's a spot in $D\n($S). They say it's dangerous, but\nPanille will rest easy if you're with\nme. And I'd love the company!"
+  "en": "We're out of $I for cooking.\nLet's gather $N for now.\nThere's a spot in $D ($S). They\nsay it's dangerous, but Panille\nwill rest easy if you're with\nme. And I'd love the company!"
  },
  {
   "id": "qsummary.06dea",
   "box": "qsummary",
   "jp": "…もう我慢ならない！\n私は$Dに行く！\nその間の護衛を頼む！\n調査するなら徹底的に！\nもちろん、$Sまで進むぞ！",
-  "en": "I can't take it any longer! I'm going\nto $D! Guard me while I'm there! A\nproper survey must be thorough.\nWe're going all the way to $S!"
+  "en": "I can't take it any longer! I'm\ngoing to $D! Guard me while I'm\nthere! A proper survey must be\nthorough. We're going all the\nway to $S!"
  },
  {
   "id": "qsummary.06e53",
   "box": "qsummary",
   "jp": "マンダージを調査してわかった事は、\n金属強化にはグラニデには無い材質が\n使われていた、という事。\nもしかしたら、その未知の物質が\n$Dになら有るかもしれない、\nというのが、私とハロルドの見解なの。\nそうね、$Sまで護衛をお願い。",
-  "en": "Maandazi strengthened metal with\na substance unknown on Granide.\nHarold and I think we might find it\nin $D. Escort us as far as $S."
+  "en": "Maandazi strengthened metal\nwith a substance unknown on\nGranide. Harold and I think we\nmight find it in $D. Escort us\nas far as $S."
  },
  {
   "id": "qsummary.06f2e",
   "box": "qsummary",
   "jp": "モンスターの生態調査にご協力お願いします。\n$Dの$Sに\n生息している$Mが\n調査対象です。\n…モンスターに襲われて命を落とす方を\n１人でも減らすためには、モンスターの情報を\n広く世に伝える必要があるのです。\n※調査するのに、スペクタクルズが必要です",
-  "en": "Help survey the $M living in $D ($S). We\nmust share what we know of\nmonsters if we're to save even one\nlife. Bring Spectacles for the survey."
+  "en": "Help survey the $M living in $D\n($S). We must share what we\nknow of monsters if we're to\nsave even one life. Bring\nSpectacles for the survey."
  },
  {
   "id": "qsummary.0701c",
   "box": "qsummary",
   "jp": "今回試したい触媒は$I。\n$Dの$Sで\n採掘できるわ。\n※採掘するのに、シルバーマトックが必要です",
-  "en": "The catalyst I'd like to test is $I. We can\nmine it in $D ($S). Bring a Silver Mattock."
+  "en": "The catalyst I'd like to test\nis $I. We can mine it in $D\n($S). Bring a Silver Mattock."
  },
  {
   "id": "qsummary.07076",
   "box": "qsummary",
   "jp": "修士論文の題材のひとつとして\n$Mの調査をしたいんだ。\n生息地は$Dの$S。\n道中と、ぼくが調査している間の護衛を\n頼みたいんだ。\nよろしく頼むよ。\n※調査するのに、スペクタクルズが必要です",
-  "en": "I'd like to study $M for my master's\nthesis. It lives in $D ($S). Guard me on the\njourney and while I study it. Thanks.\nBring Spectacles for the survey."
+  "en": "I'd like to study $M for my\nmaster's thesis. It lives in $D\n($S). Guard me on the journey\nand while I study it. Thanks.\nBring Spectacles for the\nsurvey."
  },
  {
   "id": "qsummary.07129",
   "box": "qsummary",
   "jp": "私たち忍者の頭領の身に危険が迫っており、\n急を要しております。\n…よろしければ、$Dの\n$Sまで、ご同行をお願いします。",
-  "en": "The leader of our ninja clan is in\nimminent danger. Time is short.\nPlease accompany me to $D ($S)."
+  "en": "The leader of our ninja clan is\nin imminent danger. Time is\nshort. Please accompany me to\n$D ($S)."
  },
  {
   "id": "qsummary.0719b",
   "box": "qsummary",
   "jp": "１）$Dの$Sに生息する\n生物を観察し、記録する事。\n２）同行者を２名伴う事。\n以上が、リフィルさんから出された課題です。\n同行者の１人はジーニアスさんが付きました。\n…よろしくお願いします。",
-  "en": "Raine gave me this assignment.\nOne, observe and record the\nwildlife in $D ($S). Two, bring two\ncompanions. Genis has already\nagreed to be one. Will you join us?"
+  "en": "Raine gave me this assignment.\nOne, observe and record the\nwildlife in $D ($S). Two, bring\ntwo companions. Genis has\nalready agreed to be one. Will\nyou join us?"
  },
  {
   "id": "qsummary.07253",
   "box": "qsummary",
   "jp": "リフィル先生から出された課題がさ、\nコレットとの共同作業なんだけど\nなかなか進まないんだ。\n$Dの$S辺りまで\n足を延ばしたら、はかどるかなって思ってさ。\nまあ、よろしく頼むぜ。",
-  "en": "Colette and I are getting nowhere\non Professor Raine's assignment.\nMaybe a trip to $D ($S) will give us a\nfresh lead. Come along, okay?"
+  "en": "Colette and I are getting\nnowhere on Professor Raine's\nassignment. Maybe a trip to $D\n($S) will give us a fresh lead.\nCome along, okay?"
  },
  {
   "id": "qsummary.072fd",
   "box": "qsummary",
   "jp": "前に居たギルドのお得意さんから紹介された\nご新規の依頼主からのお願いでさ。\n$Dの$Sに\n$Mが棲みついて\n困ってるみたいなんだよ。\nぱぱっと全部やっつけてやろうじゃないか。\n新しい顧客獲得にも繋がるだろうしさ。",
-  "en": "A regular from my old guild sent a new\nclient our way. Some $M moved into $D ($S) and\nthey're causing trouble. Let's clear them\nall out. We might win a new customer!"
+  "en": "A regular from my old guild\nsent a new client our way. Some\n$M moved into $D ($S) and\nthey're causing trouble. Let's\nclear them all out. We might\nwin a new customer!"
  },
  {
   "id": "qsummary.073c6",
   "box": "qsummary",
   "jp": "$Dの$Sに巣食う\n$Mを退治してみろ。\n数は$N体。\nこれを成し遂げた時、\nお前のディセンダーとしての力が\nより一層高まるはずだ。",
-  "en": "Defeat the $M nesting in $D ($S). Kill $N.\nSucceed and your power as a\nDescender will grow even greater."
+  "en": "Defeat the $M nesting in $D\n($S). Kill $N. Succeed and your\npower as a Descender will grow\neven greater."
  },
  {
   "id": "qsummary.0743e",
   "box": "qsummary",
   "jp": "$D全域に生息する\n$Mを$N体\n仕留めてみろ。\nおまえの力、見せてもらおうか。",
-  "en": "Slay $N $M. They range throughout\n$D. Show me what you can do."
+  "en": "Slay $N $M. They range\nthroughout $D. Show me what you\ncan do."
  },
  {
   "id": "qsummary.07486",
   "box": "qsummary",
   "jp": "$Dを荒らす\n$Mの討伐だぜ！\nそうだなぁ、$N体くらい片付けりゃあ\n大丈夫なんじゃねーの？\nま、俺さまのハニー達からの頼みとあっちゃあ\n断れるはずもねえな！\nでひゃひゃひゃ！",
-  "en": "We're after the $M tearing up $D! Take\nout, oh, $N and that oughta do it. My\nsweet honeys asked, and how could\nthe great Zelos say no? Deh heh heh!"
+  "en": "We're after the $M tearing up\n$D! Take out, oh, $N and that\noughta do it. My sweet honeys\nasked, and how could the great\nZelos say no? Deh heh heh!"
  },
  {
   "id": "qsummary.0752b",
   "box": "qsummary",
   "jp": "$Dの$Sに\n生息している$Mが\n近くの農場を荒らしているそうなんだ。\n$N体も退治すれば、\n$Mも大人しくなると思う。\nオレとルビアだけでこなすには\nちょっと危険だと思うんだ…。\nよろしく頼む。",
-  "en": "The $M in $D ($S) are raiding nearby\nfarms. Defeat $N and the $M should\nsettle down. It's a bit risky for just\nRubia and me. Lend us a hand?"
+  "en": "The $M in $D ($S) are raiding\nnearby farms. Defeat $N and the\n$M should settle down. It's a\nbit risky for just Rubia and\nme. Lend us a hand?"
  },
  {
   "id": "qsummary.075df",
   "box": "qsummary",
   "jp": "…僕の任務に同行しろ。\n内容は$Mの討伐。\nそうだな…、$N体倒せば事足りる。\n場所は$Dの$Sだ。\nモンブ…、いや、い、依頼人が困ってるんだ。\n急げ。\n…くれぐれも、僕の足を引っ張るなよ。",
-  "en": "Come on my mission. Our target is $M. Slay\n$N in $D ($S). Montb... th-the client needs us.\nHurry. And see that you keep up with me."
+  "en": "Come on my mission. Our target\nis $M. Slay $N in $D ($S).\nMontb... th-the client needs\nus. Hurry. And see that you\nkeep up with me."
  },
  {
   "id": "qsummary.07690",
   "box": "qsummary",
   "jp": "ひと暴れして体を動かしてやらねえと、\n俺様の筋肉が泣いちまう。\nちょうど$M討伐の\n依頼もある事だしよ、お前も付き合え！\n場所は、確か$Dの\n$Sだったな。\n$N体もやっつけりゃ、\n筋肉も喜ぶだろうぜ、ガハハハハ！",
-  "en": "My muscles are crying out for a\nfight! There's a job to take down $M,\nso you're coming too! It's in $D ($S). Beat\n$N and my muscles'll sing! Gahahaha!"
+  "en": "My muscles are crying out for a\nfight! There's a job to take\ndown $M, so you're coming too!\nIt's in $D ($S). Beat $N and my\nmuscles'll sing! Gahahaha!"
  },
  {
   "id": "qsummary.07758",
   "box": "qsummary",
   "jp": "クロエの修行に付き合ってくれ。\n…船上だと、クロエがなかなか…な。\n俺とおまえの２人が一緒なら\nクロエも修行に張りが出ると思う。\n…そうだな、$Dにいる\n$Mを$N体。\nこのくらいが、腕慣らしには妥当だろう。",
-  "en": "Train with Chloe. She has trouble\naboard ship... Having us both along\nshould fire her up. A good warm-up\nwould be $M in $D. Let's take down $N."
+  "en": "Train with Chloe. She has\ntrouble aboard ship... Having\nus both along should fire her\nup. A good warm-up would be $M\nin $D. Let's take down $N."
  },
  {
   "id": "qsummary.0781d",
   "box": "qsummary",
   "jp": "グランマニエからの依頼、というか指令です。\n$Dを調査したいので、そこに巣食う\n$Mを退治する事、だそうです。\n$N体も倒せば義理は果せるでしょう。\n頭脳労働派なのですが、私も同行します。\nアドリビトムがグランマニエ国属という事を\nくれぐれもお忘れなきよう。",
-  "en": "A request from Grandmanier. An order,\nactually. Clear $M from $D for a survey.\nDefeat $N to meet our obligation. I prefer\ndesk work, but I'll join you. Remember,\nAd Libitum belongs to Grandmanier."
+  "en": "A request from Grandmanier. An\norder, actually. Clear $M from\n$D for a survey. Defeat $N to\nmeet our obligation. I prefer\ndesk work, but I'll join you.\nRemember, Ad Libitum belongs\nto Grandmanier."
  },
  {
   "id": "qsummary.07914",
   "box": "qsummary",
   "jp": "マオの訓練に付き合ってくれ。\nガレット以外の環境にも慣れさせんとな。\n目標は、$Dに生息する\n$M$N体の打倒。\n時間の制限は…、まあ、大目に見てやるか。\n（…訓練なんてしなくていいのに〜…／マオ）",
-  "en": "Help train Mao. He needs practice\noutside Galette. Defeat $M in $D. The\ntarget is $N. I'll be lenient on the time\nlimit. (But I don't NEED training! -Mao)"
+  "en": "Help train Mao. He needs\npractice outside Galette.\nDefeat $M in $D. The target is\n$N. I'll be lenient on the time\nlimit. (But I don't NEED\ntraining! -Mao)"
  },
  {
   "id": "qsummary.079d0",
   "box": "qsummary",
   "jp": "$Dまで、\nちょいと付き合ってくれ。\n$Mを$N体も片付けりゃ\n周辺の被害も減るだろうしな。\nあ〜、あとエステルも一緒させっから。\n本の虫には、実経験も踏ませねえとな。",
-  "en": "Come to $D. If we take out $M, say $N of them,\nthat oughta ease the damage nearby.\nEstelle's coming too. Bookworms need a\nlittle real experience."
+  "en": "Come to $D. If we take out $M,\nsay $N of them, that oughta\nease the damage nearby.\nEstelle's coming too. Bookworms\nneed a little real experience."
  },
  {
   "id": "qsummary.07a6e",
   "box": "qsummary",
   "jp": "俺とルーク。\nどちらが「ルーク・フォン・ファブレ」として\n相応しいのか白黒つけようじゃねぇか。\n$D、$Sまで\nあの坊ちゃんと一緒に来い。\nお前は立会人だ。　…もっとも、仮に立会人が\nルークの加勢をしても、俺は一向に構わんぜ。",
-  "en": "Luke or me. Let's settle which of us\ndeserves the name Luke fon Fabre.\nBring the young master to $D ($S).\nYou're the witness. Help Luke if you\nwant. Makes no difference to me."
+  "en": "Luke or me. Let's settle which\nof us deserves the name Luke\nfon Fabre. Bring the young\nmaster to $D ($S). You're the\nwitness. Help Luke if you want.\nMakes no difference to me."
  },
  {
   "id": "qsummary.07b47",
   "box": "qsummary",
   "jp": "…ヴェイグ、今のままでも十分に強いと思う。\nでも、もっと強い相手と戦うことになって\n今のヴェイグの力では、太刀打ちできなくて\n敵わなかったとしたら、私…。\n…ヴェイグが無事で居られるためにも、\n$Sで魔神剣を体得して欲しいの…。\nお願い、ヴェイグに力を貸してあげて。",
-  "en": "Veigue's strong already. But what if he\nmeets someone stronger and he can't\nwin? I... I want Veigue to be safe.\nPlease help him master Demon Fang at $S."
+  "en": "Veigue's strong already. But\nwhat if he meets someone\nstronger and he can't win? I...\nI want Veigue to be safe.\nPlease help him master Demon\nFang at $S."
  },
  {
   "id": "qsummary.07c4a",
   "box": "qsummary",
   "jp": "通販で買った商品を、\n取りに行ってくれませんか？\nこの船が、特定の港に停泊している\nわけじゃないから、届けてもらえないの。\n受け取りの場所は、$Dの\n$Sです。\nよろしくお願いします。",
-  "en": "Would you collect my mail order?\nWith the ship moving from port to\nport, they can't deliver it here.\nPick it up in $D ($S), please."
+  "en": "Would you collect my mail\norder? With the ship moving\nfrom port to port, they can't\ndeliver it here. Pick it up in\n$D ($S), please."
  },
  {
   "id": "qsummary.07cf9",
   "box": "qsummary",
   "jp": "マイダーリンのジャニスに、\n差し入れを届けて欲しいの。\nまったく、フラフラ落ち着かないんだから、\n罪なヒト！！\n$Dの奥、$Sで\n研究をしてると思うわ。\nそれじゃ、愛の宅急便をお願いいたします。",
-  "en": "Bring my darling Janis a little care\npackage, would you? Always off\nwandering, that heartbreaker! He's\nprobably doing research deep in $D ($S).\nBe a dear and deliver my love!"
+  "en": "Bring my darling Janis a little\ncare package, would you?\nAlways off wandering, that\nheartbreaker! He's probably\ndoing research deep in $D ($S).\nBe a dear and deliver my love!"
  },
  {
   "id": "qsummary.07db2",
   "box": "qsummary",
   "jp": "恋愛小説の新刊を注文していたんですけど、\n例の如く、船までの配達は無理みたいで…。\n$Dの$Sまでは\n届けてくれるそうです。\n誰か、受け取ってきてくれませんか。\nどうか、よろしくお願いします。",
-  "en": "I ordered the latest romance novel, but\nas usual, they can't deliver it to the\nship. They'll bring it as far as $D ($S).\nWould someone please fetch it for me?"
+  "en": "I ordered the latest romance\nnovel, but as usual, they can't\ndeliver it to the ship. They'll\nbring it as far as $D ($S).\nWould someone please fetch it\nfor me?"
  },
  {
   "id": "qsummary.07e6a",
   "box": "qsummary",
   "jp": "$Iを$N個ほど\n持ってきて欲しいの。\nそれで、温湿布にしようかしらって。\n最近、あちこち痛いもんだから…。\n$Dの$Sで\n採れると聞いてます。\nどうか、お願いいたしますね。",
-  "en": "Could you bring me $I? About $N should do.\nI'd like to make hot compresses for all\nthese aches and pains. I've heard you\ncan gather it in $D ($S). Thank you, dear."
+  "en": "Could you bring me $I? About $N\nshould do. I'd like to make hot\ncompresses for all these aches\nand pains. I've heard you can\ngather it in $D ($S). Thank\nyou, dear."
  },
  {
   "id": "qsummary.07f0b",
   "box": "qsummary",
   "jp": "カノンノが食べたがっている\n「パイナップルご飯」を作るには、\n$Iが必要不可欠なんです。\n$N個もあれば、十分だけど…。\n$Dの$Sで\n採れたはず。\n誰か、頼まれてくれないかしら…。",
-  "en": "Kanonno has a craving for pineapple\nrice, and I simply can't make it\nwithout $I. I'll need $N. I believe it grows\nin $D ($S). Could someone fetch it?"
+  "en": "Kanonno has a craving for\npineapple rice, and I simply\ncan't make it without $I. I'll\nneed $N. I believe it grows in\n$D ($S). Could someone\nfetch it?"
  },
  {
   "id": "qsummary.07fb4",
   "box": "qsummary",
   "jp": "ディセンダーよ。\nレディアントを求める覚悟が出来たのなら、\n$D\n$Sを目指せ。\nそこにいるレディアントの番人、\n「$M」を倒すことで、\nレディアントへの扉が開かれる。",
-  "en": "Descender. If you are ready to\nseek the Radiant gear, go to $D ($S).\nDefeat its guardian, $M, and the path\nto the Radiant gear shall open."
+  "en": "Descender. If you are ready to\nseek the Radiant gear, go to $D\n($S). Defeat its guardian, $M,\nand the path to the Radiant\ngear shall open."
  },
  {
   "id": "qsummary.08051",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「闘士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※戦士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Gladiator. Face this trial alone.\nQuest for the Warrior class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Gladiator. Face\nthis trial alone. Quest for the\nWarrior class only."
  },
  {
   "id": "qsummary.0813d",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「騎士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Knight. Face this trial alone. Quest\nfor the Swordsman class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Knight. Face this\ntrial alone. Quest for the\nSwordsman class only."
  },
  {
   "id": "qsummary.08229",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「魔法騎士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※魔法剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Magic Knight. Face this trial alone.\nQuest for the Spellblade class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Magic Knight. Face\nthis trial alone. Quest for the\nSpellblade class only."
  },
  {
   "id": "qsummary.0831d",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「小覇王」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※格闘家専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Little Conqueror. Face this trial\nalone. Quest for the Fighter class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Little Conqueror.\nFace this trial alone. Quest\nfor the Fighter class only."
  },
  {
   "id": "qsummary.0840d",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「名射手」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※狩人専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Master Archer. Face this trial\nalone. Quest for the Hunter class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Master Archer. Face\nthis trial alone. Quest for the\nHunter class only."
  },
  {
   "id": "qsummary.084fb",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「義賊」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※盗賊専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Noble Thief. Face this trial alone.\nQuest for the Thief class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Noble Thief. Face\nthis trial alone. Quest for the\nThief class only."
  },
  {
   "id": "qsummary.085e7",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「頭領」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※忍者専用クエスト",
-  "en": "The Radiant gear has appeared to\ntest your worth. Go to $D ($S). Slay $M there,\nand it shall recognize you as its\nmaster, the Ninja Chief. Face this trial\nalone. Quest for the Ninja class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Ninja Chief. Face\nthis trial alone. Quest for the\nNinja class only."
  },
  {
   "id": "qsummary.086d3",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「魔導師」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※魔術師専用クエスト",
-  "en": "The Radiant gear has appeared to\ntest your worth. Go to $D ($S). Slay $M there,\nand it shall recognize you as its\nmaster, the Archmage. Face this trial\nalone. Quest for the Mage class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Archmage. Face this\ntrial alone. Quest for the Mage\nclass only."
  },
  {
   "id": "qsummary.087c3",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「司祭」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※僧侶専用クエスト",
-  "en": "The Radiant gear has appeared to\ntest your worth. Go to $D ($S). Slay $M there,\nand it shall recognize you as its\nmaster, the High Priest. Face this trial\nalone. Quest for the Priest class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the High Priest. Face\nthis trial alone. Quest for the\nPriest class only."
  },
  {
   "id": "qsummary.088af",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「教皇」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※ビショップ専用クエスト",
-  "en": "The Radiant gear has appeared to\ntest your worth. Go to $D ($S). Slay $M there,\nand it shall recognize you as its\nmaster, the Pope. Face this trial\nalone. Quest for the Bishop class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Pope. Face this\ntrial alone. Quest for the\nBishop class only."
  },
  {
   "id": "qsummary.089a1",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「二天剣士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※双剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and it\nshall recognize you as its master, the\nTwin Heavens. Face this trial alone.\nQuest for the Dual Blade class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Twin Heavens. Face\nthis trial alone. Quest for the\nDual Blade class only."
  },
  {
   "id": "qsummary.08a93",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「処刑執行人」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※大剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Executioner. Face this trial alone.\nQuest for the Great Blade class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Executioner. Face\nthis trial alone. Quest for the\nGreat Blade class only."
  },
  {
   "id": "qsummary.08b87",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「大範士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※モンク専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Grandmaster. Face this trial alone.\nQuest for the Monk class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Grandmaster. Face\nthis trial alone. Quest for the\nMonk class only."
  },
  {
   "id": "qsummary.08c77",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「ヴァイキング」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※海賊専用クエスト",
-  "en": "The Radiant gear has appeared to\ntest your worth. Go to $D ($S). Slay $M\nthere, and it shall recognize you as\nits master, the Viking. Face this trial\nalone. Quest for the Pirate class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Viking. Face this\ntrial alone. Quest for the\nPirate class only."
  },
  {
   "id": "qsummary.08d6b",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「剣聖」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※聖騎士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Sword Saint. Face this trial alone.\nQuest for the Paladin class only."
+  "en": "The Radiant gear has appeared\nto test your worth. Go to $D\n($S). Slay $M there, and it\nshall recognize you as its\nmaster, the Sword Saint. Face\nthis trial alone. Quest for the\nPaladin class only."
  },
  {
   "id": "qsummary.08e59",
   "box": "qsummary",
   "jp": "「闘士」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Gladiator's Radiant\ngear. If you are ready to seek a greater\npower, go to $D ($S). Another who seeks the\nnew Radiant gear awaits you there.\nDefeat your rival and it shall be yours."
+  "en": "You have earned the Gladiator's\nRadiant gear. If you are ready\nto seek a greater power, go to\n$D ($S). Another who seeks the\nnew Radiant gear awaits you\nthere. Defeat your rival and it\nshall be yours."
  },
  {
   "id": "qsummary.08f52",
   "box": "qsummary",
   "jp": "「騎士」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Knight's Radiant\ngear. If you are ready to seek a greater\npower, go to $D ($S). Another who seeks the\nnew Radiant gear awaits you there.\nDefeat your rival and it shall be yours."
+  "en": "You have earned the Knight's\nRadiant gear. If you are ready\nto seek a greater power, go to\n$D ($S). Another who seeks the\nnew Radiant gear awaits you\nthere. Defeat your rival and it\nshall be yours."
  },
  {
   "id": "qsummary.0904b",
   "box": "qsummary",
   "jp": "「魔法騎士」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Magic Knight's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Magic\nKnight's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09148",
   "box": "qsummary",
   "jp": "「小覇王」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Little\nConqueror's Radiant gear. If you are\nready to seek a greater power, go to $D\n($S). Another who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Little\nConqueror's Radiant gear. If\nyou are ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09243",
   "box": "qsummary",
   "jp": "「名射手」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Master Archer's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Master\nArcher's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.0933e",
   "box": "qsummary",
   "jp": "「義賊」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Noble Thief's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Noble\nThief's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09437",
   "box": "qsummary",
   "jp": "「頭領」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Ninja Chief's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Ninja\nChief's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09530",
   "box": "qsummary",
   "jp": "「魔導師」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Archmage's Radiant\ngear. If you are ready to seek a greater\npower, go to $D ($S). Another who seeks the\nnew Radiant gear awaits you there.\nDefeat your rival and it shall be yours."
+  "en": "You have earned the\nArchmage's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.0962b",
   "box": "qsummary",
   "jp": "「司祭」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the High Priest's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the High\nPriest's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09724",
   "box": "qsummary",
   "jp": "「教皇」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Pope's Radiant\ngear. If you are ready to seek a greater\npower, go to $D ($S). Another who seeks the\nnew Radiant gear awaits you there.\nDefeat your rival and it shall be yours."
+  "en": "You have earned the Pope's\nRadiant gear. If you are ready\nto seek a greater power, go to\n$D ($S). Another who seeks the\nnew Radiant gear awaits you\nthere. Defeat your rival and it\nshall be yours."
  },
  {
   "id": "qsummary.0981d",
   "box": "qsummary",
   "jp": "「二天剣士」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Twin Heavens'\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Twin\nHeavens' Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.0991a",
   "box": "qsummary",
   "jp": "「処刑執行人」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Executioner's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the\nExecutioner's Radiant gear. If\nyou are ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09a19",
   "box": "qsummary",
   "jp": "「大範士」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Grandmaster's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the\nGrandmaster's Radiant gear. If\nyou are ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09b14",
   "box": "qsummary",
   "jp": "「ヴァイキング」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Viking's Radiant\ngear. If you are ready to seek a greater\npower, go to $D ($S). Another who seeks the\nnew Radiant gear awaits you there.\nDefeat your rival and it shall be yours."
+  "en": "You have earned the Viking's\nRadiant gear. If you are ready\nto seek a greater power, go to\n$D ($S). Another who seeks the\nnew Radiant gear awaits you\nthere. Defeat your rival and it\nshall be yours."
  },
  {
   "id": "qsummary.09c15",
   "box": "qsummary",
   "jp": "「剣聖」がための光器レディアント。\nその威力を更に上回る新しき光器。\nこれを手にする確固たる決意が持てたのなら\n$Dの$Sを目指せ。\nそこに居る、お前と同じく新たな光器を求め\nお前を迎え撃たんと待ち構える者を破れば\nお前が新たなレディアントの主となるだろう。",
-  "en": "You have earned the Sword Saint's\nRadiant gear. If you are ready to\nseek a greater power, go to $D ($S).\nAnother who seeks the new Radiant\ngear awaits you there. Defeat your\nrival and it shall be yours."
+  "en": "You have earned the Sword\nSaint's Radiant gear. If you\nare ready to seek a greater\npower, go to $D ($S). Another\nwho seeks the new Radiant gear\nawaits you there. Defeat your\nrival and it shall be yours."
  },
  {
   "id": "qsummary.09d0e",
   "box": "qsummary",
   "jp": "今夜のおかずに、もう一品欲しいわね。\n「野菜のフリット」にしたいんだけど…。\nでも、材料も人手も足りないの。\n誰か、１０人前用意していただけないかしら…。",
-  "en": "I'd like another side dish for dinner.\nVegetable Fritters would be lovely,\nbut I'm short of hands and ingredients.\nCould someone prepare ten servings?"
+  "en": "I'd like another side dish for\ndinner. Vegetable Fritters\nwould be lovely, but I'm short\nof hands and ingredients. Could\nsomeone prepare ten servings?"
  },
  {
   "id": "qsummary.09da6",
   "box": "qsummary",
   "jp": "「ポトフ」を作ってくれる方はいないかしら？\nお鍋が他の料理でふさがってて、あと１０人分\n食事の時間に間に合いそうにないのよ。\n「ポトフ」１０人分、誰か引き受けて\nくれないかしら…。",
-  "en": "Could anyone make some Pot-au-Feu?\nMy pots are full, and I'll be ten\nservings short at dinner. Would\nsomeone make Pot-au-Feu for ten?"
+  "en": "Could anyone make some\nPot-au-Feu? My pots are full,\nand I'll be ten servings short\nat dinner. Would someone make\nPot-au-Feu for ten?"
  },
  {
   "id": "qsummary.09e57",
   "box": "qsummary",
   "jp": "「薬膳鍋」を８人前、作っていただけませんか？\nあれは少しずつ作らないと、味が濁って\n美味しくなくなるのよ。\n何とか、次の食事までにみんなに行き届くよう\n用意したいの。\n引き受けてくれる方、待っています。",
-  "en": "Could you make eight servings of\nHerbal Hot Pot? It loses its delicate\nflavor in big batches. I'd like enough for\neveryone by the next meal. Any takers?"
+  "en": "Could you make eight servings\nof Herbal Hot Pot? It loses its\ndelicate flavor in big batches.\nI'd like enough for everyone by\nthe next meal. Any takers?"
  },
  {
   "id": "qsummary.09f1d",
   "box": "qsummary",
   "jp": "みんな大好き「フルーツグラタン」。\nおやつに出してあげたいんだけれど、\nあれは材料集めも、作るのも大変なのよ。\n私の力じゃ、１５人分間に合わないわ。\n誰か、引き受けてくれないかしら…。",
-  "en": "Everyone loves Fruit Gratin. I'd like\nto serve it as a snack, but getting\nthe ingredients and cooking it takes\ntime. I can't make fifteen servings\nalone. Could someone help?"
+  "en": "Everyone loves Fruit Gratin.\nI'd like to serve it as a\nsnack, but getting the\ningredients and cooking it\ntakes time. I can't make\nfifteen servings alone. Could\nsomeone help?"
  },
  {
   "id": "qsummary.09fd2",
   "box": "qsummary",
   "jp": "今回の任務は、$fさんと共に\n$Dは$Sにて\n「$Mの討伐」です。\n…奴も、あなたを待っているそうですし…。\nあなたも、厄介な輩に好かれたものですね…。\n他の同行者は、あなたに一任します。",
-  "en": "Join $f on a mission to defeat $M in $D ($S).\nApparently it's waiting for you... What\ntroublesome admirers you attract. I'll\nleave the rest of the party to you."
+  "en": "Join $f on a mission to defeat\n$M in $D ($S). Apparently it's\nwaiting for you... What\ntroublesome admirers you\nattract. I'll leave the rest of\nthe party to you."
  },
  {
   "id": "qsummary.0a082",
   "box": "qsummary",
   "jp": "奴と相対するのも何度目でしょうか。\nええ、また$Mです。\n$Dの$Sに\n現れた、と報告を受けています。\n同行者の有無は、あなたに任せます。",
-  "en": "How often have you faced that\none now? Yes, it's $M again. We've\nhad reports of a sighting in $D ($S). You\nmay take companions or go alone."
+  "en": "How often have you faced that\none now? Yes, it's $M again.\nWe've had reports of a sighting\nin $D ($S). You may take\ncompanions or go alone."
  },
  {
   "id": "qsummary.0a103",
   "box": "qsummary",
   "jp": "すっかりお馴染み、あなたの招かざる上客\n$Mが現れたそうですよ。\n場所は$Dの$Sです。\nあなたがディセンダーであり、\n伝説の光器レディアントを持っている以上、\n奴の呪縛には抗えないのかもしれませんね…。\nあと、無事の帰艦も船長として命じます。",
-  "en": "Your uninvited regular, $M, has appeared\nin $D ($S). As the Descender who bears\nthe Radiant gear, perhaps you cannot\nescape its hold. Your captain also\norders you to return safely."
+  "en": "Your uninvited regular, $M, has\nappeared in $D ($S). As the\nDescender who bears the\nRadiant gear, perhaps you\ncannot escape its hold. Your\ncaptain also orders you to\nreturn safely."
  }
 ]

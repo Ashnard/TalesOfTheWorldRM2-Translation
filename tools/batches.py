@@ -180,8 +180,9 @@ def broken(eid, en):
     """English for a box of several lines gets its line breaks here, unless the translator set some."""
     if eid not in _boxes() or "\n" in en or "$p" in en or "#" in en:
         return en
-    box = boxfit.boxes()[_boxes()[eid]]
-    return boxfit.wrap(en, box["limit"], box["lines"]) if box["lines"] > 1 else en
+    g = _boxes()[eid]
+    box = boxfit.boxes()[g]
+    return boxfit.wrap(en, boxfit.en_limit(g), box["lines"]) if box["lines"] > 1 else en
 
 
 def width_problems(entry, en):
@@ -634,7 +635,7 @@ def main(argv):
         names = [a for a in args if a != "--dry"]
         if len(names) != 1:
             sys.exit(__doc__)
-        rows = [(r[0], broken(r[0], "\t".join(r[1:]))) for r in read_tsv(ROOT / names[0])]
+        rows = [(r[0], broken(r[0], "\t".join(r[1:]).replace(NEWLINE, "\n"))) for r in read_tsv(ROOT / names[0])]
         since = since or reviewed(names[0])
         if since and since != "none":
             old, rows = stale(rows, since)

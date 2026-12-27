@@ -26379,7 +26379,7 @@
   "id": "boot.40df5c",
   "box": "items",
   "jp": "防御力5％上昇",
-  "en": "Defense up 5%"
+  "en": "Defense up 5％"
  },
  {
   "id": "boot.40df6c",
@@ -26391,7 +26391,7 @@
   "id": "boot.40df7c",
   "box": "items",
   "jp": "敵撃破時にHP10％回復",
-  "en": "Restores 10% HP on defeating an enemy"
+  "en": "Restores 10％ HP on defeating an enemy"
  },
  {
   "id": "boot.40df94",
@@ -26403,7 +26403,7 @@
   "id": "boot.40dfa8",
   "box": "items",
   "jp": "敵撃破時にTP10％回復",
-  "en": "Restores 10% TP on defeating an enemy"
+  "en": "Restores 10％ TP on defeating an enemy"
  },
  {
   "id": "boot.40dfc0",
@@ -26415,7 +26415,7 @@
   "id": "boot.40dfd4",
   "box": "items",
   "jp": "防御力10％上昇",
-  "en": "Defense up 10%"
+  "en": "Defense up 10％"
  },
  {
   "id": "boot.40dfe4",
@@ -26427,7 +26427,7 @@
   "id": "boot.40dff8",
   "box": "items",
   "jp": "攻撃力10％上昇",
-  "en": "Attack up 10%"
+  "en": "Attack up 10％"
  },
  {
   "id": "boot.40e008",
@@ -26583,7 +26583,7 @@
   "id": "boot.40e180",
   "box": "items",
   "jp": "逃走速度50％上昇",
-  "en": "Escape speed up 50%"
+  "en": "Escape speed up 50％"
  },
  {
   "id": "boot.40e194",
@@ -26595,7 +26595,7 @@
   "id": "boot.40e1a8",
   "box": "items",
   "jp": "HP最大値が30％上昇",
-  "en": "Max HP up 30%"
+  "en": "Max HP up 30％"
  },
  {
   "id": "boot.40e1bc",
@@ -26607,7 +26607,7 @@
   "id": "boot.40e1d0",
   "box": "items",
   "jp": "TP最大値が30％上昇",
-  "en": "Max TP up 30%"
+  "en": "Max TP up 30％"
  },
  {
   "id": "boot.40e1e4",
@@ -27315,7 +27315,7 @@
   "id": "boot.40ede0",
   "box": "items",
   "jp": "戦闘中１分間状態変化を防ぐ。攻撃力−２０％",
-  "en": "In battle: 1 min. no stat changes, attack -20%"
+  "en": "In battle: 1 min. no stat changes, attack -20％"
  },
  {
   "id": "boot.40ee0c",
@@ -27327,7 +27327,7 @@
   "id": "boot.40ee20",
   "box": "items",
   "jp": "戦闘中１分間状態異常を防ぐことができる。攻撃力−２０％",
-  "en": "In battle: 1 min. no ailments, attack -20%"
+  "en": "In battle: 1 min. no ailments, attack -20％"
  },
  {
   "id": "boot.40ee58",
@@ -27339,7 +27339,7 @@
   "id": "boot.40ee68",
   "box": "items",
   "jp": "戦闘中１分間防御力が１０％増加する",
-  "en": "Defense up 10% for 1 minute in battle"
+  "en": "Defense up 10％ for 1 minute in battle"
  },
  {
   "id": "boot.40ee8c",
@@ -27351,7 +27351,7 @@
   "id": "boot.40ee9c",
   "box": "items",
   "jp": "戦闘中１分間攻撃力が１０％増加する",
-  "en": "Attack up 10% for 1 minute in battle"
+  "en": "Attack up 10％ for 1 minute in battle"
  },
  {
   "id": "boot.40eec0",
@@ -27441,7 +27441,7 @@
   "id": "boot.40f000",
   "box": "items",
   "jp": "鍵付き宝箱の解錠に必要。アイテム発見補正１３％",
-  "en": "Opens locked chests. Item find rate +13%"
+  "en": "Opens locked chests. Item find rate +13％"
  },
  {
   "id": "boot.40f030",
@@ -27459,7 +27459,7 @@
   "id": "boot.40f044",
   "box": "items",
   "jp": "鍵付き宝箱の解錠に必要。アイテム発見補正２１％",
-  "en": "Opens locked chests. Item find rate +21%"
+  "en": "Opens locked chests. Item find rate +21％"
  },
  {
   "id": "boot.40f074",
@@ -27483,7 +27483,7 @@
   "id": "boot.40f0c0",
   "box": "items",
   "jp": "採掘ポイントで使用できるツルハシ。採掘補正１３％",
-  "en": "A pickaxe for mining points. Mining +13%"
+  "en": "A pickaxe for mining points. Mining +13％"
  },
  {
   "id": "boot.40f0f4",
@@ -27495,7 +27495,7 @@
   "id": "boot.40f108",
   "box": "items",
   "jp": "採掘ポイントで使用できるツルハシ。採掘補正２１％",
-  "en": "A pickaxe for mining points. Mining +21%"
+  "en": "A pickaxe for mining points. Mining +21％"
  },
  {
   "id": "boot.40f13c",
@@ -27531,7 +27531,7 @@
   "id": "boot.40f198",
   "box": "items",
   "jp": "採取ポイントで使用できる鎌。採取補正１３％",
-  "en": "A sickle for gathering points. Gathering +13%"
+  "en": "A sickle for gathering points. Gathering +13％"
  },
  {
   "id": "boot.40f1c4",
@@ -27549,7 +27549,7 @@
   "id": "boot.40f1e4",
   "box": "items",
   "jp": "採取ポイントで使用できる鎌。採取補正２１％",
-  "en": "A sickle for gathering points. Gathering +21%"
+  "en": "A sickle for gathering points. Gathering +21％"
  },
  {
   "id": "boot.40f210",

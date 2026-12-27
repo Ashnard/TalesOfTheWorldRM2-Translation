@@ -1,6 +1,6 @@
 # Status
 
-- **Phase:** 7 (insert, fit, check), 2026-12-26.
+- **Phase:** 9 passed locally, 2026-12-27. Version 1.0 is unpublished.
 - **Done:**
   - 1: formats, graphics survey, six movies that need subtitles (`docs/re/`).
   - 2: jump tool, 64 scenes, menus, battles and endings, text viewer (`docs/re/debug.md`).
@@ -15,18 +15,16 @@
   - Setup: doctor tests `doctor.py` passes; tests/ run in `tools/check.py`.
   - `tools/jp_left.py` (EUC-JP scan), `tools/textcover.py`, `tools/romdiff.py`, `tools/release.py`
     (configured), `docs/jp_kept.txt` prepared.
-- **Next:**
-  1. Rebuild `build/tow_rm2_en.iso` with all story/review fixes; run `tools/check.py`, `tools/smoke.py` and
-     `tools/romdiff.py`; build the marker disc, run the `--texts` marker tour, generate `docs/text_unshown.tsv`
-     and pass `tools/textcover.py`.
-  2. Finish remaining polish screen checks in Phase 8 QA (`docs/polish.md` has 2 lines: peers-width labels,
-     arena/skit/battle-music screens).
-  3. Phase 8 emulator QA: `jump.py setup/regen --rom build/tow_rm2_en.iso`, `work/qa_prep.py` sheets,
-     `qa_gate.py init`/`todo`/`check` with visual-QA verdicts; extra sound-test blueprint and movie frames;
-     fix/re-tour until `qa_gate.py check` exits 0; verify `textcover.py` exits 0.
-  4. Phase 9: README (base hashes, patch instructions, PPSSPP-only note), 4 committed screenshots,
-     `docs/bugs.md`/agent playtest notes, run `tools/release.py --version 1.0`; stop for the user's D7
-     release approval before publishing.
+  - 7: check, story and polish passed. The viewer displayed all 220 labels relying on peer widths.
+  - 8: English ISO SHA-1 `fa4032ebee6154f20a1fca90f50c7ed418fc5846` passed smoke, Japanese scan,
+    64/64 scenes and 92/92 visual sheets (15 identical carries). Retested the dungeon menu with Triangle.
+    Marker logs identified 689 strings, with 31,329 waived. See `docs/bugs.md` for scope.
+  - 9: All 27 chapter starts passed. The release pipeline rebuilt the tested ISO, reapplied the patch
+    to a clean copy and passed the patch audit (74.9 MiB of new data under the configured 128 MiB limit).
+    Extracted the ZIP and independently verified the README command, hashes and byte-for-byte result.
+    - `release/TalesOfTheWorldRM2_EN_v1.0.zip` SHA-256 `f96b742bf5506942476a70951b84939db2762ab67850999004705ee69a0228c6`
+    - `release/TalesOfTheWorldRM2_EN_v1.0.xdelta` SHA-256 `19ea6c03207fc121cdbd31edc4c9e8a7f4b2ffc4f88634dd854e84888875a4b3`
+- **Next:** Keep the verified archive local. D7 requires explicit approval before publication.
 - **Open bugs:** crash after a jump to chapter 28, hall to deck; loading race with one monster on entering the
   forest, on the original too (`docs/re/debug.md`).
 - **Waiting on the user:** nothing.

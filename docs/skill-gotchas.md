@@ -6,3 +6,4 @@
 - pipeline.md (width gate): measure the box with full lines *followed by another line*. Here the line break itself takes width, so a line that fits alone made an empty row and hid the first line; the static check passed it.
 - pipeline.md (marker build): compare marker screens with the original's for *missing* text, not only for ids: an empty quest list looked like a normal "no requests" answer.
 - SKILL.md phase 2: `scene_states.py` has no PSP support; this repo has its own runner, `tools/debug/jump.py regen`.
+- emulator-qa.md (viewer): injecting 80 pages at once via `jump.view_dialogue` crashed the debug viewer at 0x08a76938 before its first shot. Use small batches.

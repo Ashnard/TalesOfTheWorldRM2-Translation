@@ -53,11 +53,14 @@ def sign(plain):
 
 def patch(b):
     """Letter spacing: the game makes no character narrower than 8 units, so i and l (3) stand apart. 6 looks right;
-    the two spaces, 0 in the width table, keep the 8 they had. tools/fit.py counts the same way."""
+    the two spaces, 0 in the width table, keep the 8 they had. tools/fit.py counts the same way.
+    The class list's name column is 60 px wide (fits the Japanese name, cuts "Swordsman"); widen it to 80 px, still
+    well short of the Level column."""
     b = bytearray(b)
     for at, old, new in ((0x258900, 0x24020008, 0x24020006), (0x258904, 0x28830008, 0x28830006),
                          (0x258930, 0x24020008, 0x24020006), (0x258938, 0x28830008, 0x28830006),
                          (0x2589AC, 0x28830008, 0x28830006), (0x2589B0, 0x24020008, 0x24020006),
+                         (0x18E2FC, 0x2405003C, 0x24050050),
                          (fit.WIDTHS_AT, 0x00000020, 0x08000020), (0x4A8E14,0x00003000, 0x08003000)):
         assert struct.unpack_from("<I", b, at + 0xC0)[0] == old, hex(at)
         struct.pack_into("<I", b, at + 0xC0, new)

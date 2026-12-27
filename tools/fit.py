@@ -34,6 +34,10 @@ PEERS = 230                              # no more than this from the rest of a 
 MUSIC = 0x434BB8, 0x4353C1                # battle music: game#track
 ENEMIES = 0x413000                       # the first name after the effects' texts
 SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
+# The game's scrolling text panels clip lines before the measured Japanese field edge (seen in the QA tour).
+EN_LIMIT = {"recap": 300, "guide_body": 335, "qsummary": 330}
+# Quest summaries are copied into 32-byte line buffers: a 32nd character is lost (a period vanished).
+CHAR_LIMIT = {"qsummary": 31}
 CODES = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$[A-Za-z]")
 NAME = "プレイヤー"                       # stands in for ○○, the player's name (5 characters at most by default)
 BY_BOX = {"line": "dialogue", "other": "dialogue", "qtext": "window", "label": "label", "row": "own"}
@@ -229,18 +233,29 @@ def peers():
     return out
 
 
+def en_limit(g):
+    """Width units allowed for English in group g (a tighter clip cap for the scrolling text panels)."""
+    return min(boxes()[g]["limit"], EN_LIMIT.get(g, 1 << 30))
+
+
 def limit(e, g):
     """(units per line, lines) an entry may use."""
     jp = 0 if g == "dialogue" else max(map(width, lines(e["jp"])))   # it wraps there: the original's 386 did too
     if g == "own" and e["id"].startswith("boot."):
         jp = max(jp, peers().get(int(e["id"][5:], 16), 0))
-    return max(boxes()[g]["limit"], jp), max(boxes()[g]["lines"], page_lines(e["jp"]))
+    units = max(en_limit(g), jp)
+    if g in EN_LIMIT:
+        units = min(units, EN_LIMIT[g])
+    return units, max(boxes()[g]["lines"], page_lines(e["jp"]))
 
 
 def problems(e, g, en):
     """What does not fit about en."""
     units, count = limit(e, g)
     out = [f"line {i} is {width(x)} wide, {units} fit: {x}" for i, x in enumerate(lines(en), 1) if width(x) > units]
+    if g in CHAR_LIMIT:
+        out += [f"line {i} has {len(x)} characters, {CHAR_LIMIT[g]} fit: {x}"
+                for i, x in enumerate(lines(en), 1) if len(x) > CHAR_LIMIT[g]]
     if page_lines(en) > count:
         out.append(f"{page_lines(en)} lines, {count} fit")
     if "bytes" in e and len(en.encode("euc_jp", "replace")) > e["bytes"]:

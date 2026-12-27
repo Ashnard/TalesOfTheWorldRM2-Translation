@@ -634,7 +634,7 @@
   "id": "boot.430628",
   "box": "saves",
   "jp": "ゲームクリアおめでとうございます！\n\nこのあと、クリア特典付きのセーブデータを作成する事ができます。\nまた、以下の２つのうち、いずれかのセーブデータを作成します。\n\n・最初からストーリークエストをやり直す【周回プレイ】\n・クリア後の状態を継続してプレイする【継続プレイ】\n",
-  "en": "Congratulations on clearing the game!\n\nYou can now create save data with clear bonuses.\nChoose one of these two kinds of save data:\n\n- Redo the story quests from the top [New Game+]\n- Keep playing from after the ending [Continue]\n"
+  "en": "Congratulations on clearing the game!\n\nNow you can save data with clear bonuses.\nChoose one of these two kinds of save data:\n\n- Redo the story from the top [New Game+]\n- Keep playing after the ending [Continue]\n"
  },
  {
   "id": "boot.430734",

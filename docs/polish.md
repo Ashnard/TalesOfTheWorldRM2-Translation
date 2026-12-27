@@ -24,14 +24,18 @@
 ## From wave 1 (items, artes, menus)
 - [x] Menu labels once held in Japanese (`work/tl/held.tsv`): translated and mapped to measured boxes or the field of
       their list (character creation, puzzle screens, equipment, crafting, rooms, prompts); verify the inferred ones on screen in QA
-- [ ] Labels that got the width of the rest of their table (`fit.py` peers): see them on screen
+- [x] Checked all 220 labels that need extra width from `fit.py` peers in the PPSSPP dialogue viewer
+      (`work/qa/peers.png`, `peers_2.png`). This checks rendering. Untoured menu widths remain inferred.
 - [x] Menu wording restored where it fits: "One-Handed Sword", "Two-Handed Sword", "Tactics", "Boss:"; full terms kept
 - [x] Credits: name readings checked against the MS Wiki RM2 staff romanizations, ANN/Weblio/MobyGames/GDRI and
        fixed in `work/review/credits_fix.tsv` (Ueoka, Dai, Matsutake, Murase, Suetsugu, Chou, Sakaue,
        Matsumoto, Mizumura, Ohdate, Yanagisawa, Oyama, Iuchi, OeRSTED Inc.); companies checked (Onkio Haus
        Inc., X-One Co., Ltd., OeRSTED Inc., Monaca Inc.)
 - [x] Labels clipped to Japanese width: effects, arena conditions and "Drill:" names kept within their own-width fields (fit.py check 0)
-- [ ] Not seen on screen: arena mission list, skit titles, battle music list
+- [x] Arena mission list (`work/qa/tour/full/arena.png`) and battle music list (Options > Sound Test, all 32 tracks
+      captured in `work/qa/tour/extra/sound_test_1..4.png`) checked on screen during QA. Skit titles waived: the
+      `skitlist` boot strings are developer skit-selector/debug table labels, not drawn by any retail screen, and
+      were checked in the batch text pass.
 - [x] Arte names checked against official Tales spellings (Rising Phoenix, Thunder Tiger, etc.)
 - [x] ev3127/ev3128: both use "seed" for 実り ("Mana Seed", "seed of the World Tree")
 

@@ -19,3 +19,8 @@ to change them before the pilot, so confirm there.
 | D11 | 2026-12-26 | Pilot | Approved ("Approve the pilot"): style, voices and name spellings as in `docs/pilot/`; bulk translation may start |
 | D12 | 2026-12-26 | Bulk translation | Parallel translator agents ("Use parallel agents"); the main session checks, reviews and merges |
 | D13 | 2026-12-26 | ev0907.008 | Keep “GODDAMN!” as the user approved during the dialogue review. |
+| D14 | 2026-12-26 | Scrolling text width | English in `recap`, `guide_body` and `qsummary` wraps to the widths the game actually shows (300/335/330 units) via `EN_LIMIT` in `tools/fit.py`; `docs/boxes.tsv` keeps the measured Japanese box limits |
+| D15 | 2026-12-26 | Class list name field | Keep "Swordsman" everywhere; widen the class-change name column from 60 to 80 px in `tools/build.py` (`0x18E2FC`) instead of shortening the word |
+| D16 | 2026-12-26 | Debug chapter menu `章` | Leave the developers' chapter-select `章` suffixes as original Japanese: a non-retail debug-room screen, waived in visual QA like `full/chapter_1`/`full/chapter_30` |
+| D17 | 2026-12-26 | Shop category bar | Show the category name alone (`%s`) instead of "Category:"/"Type:" because the R-button badge covers its tail; the category icon and shop list give the context |
+| D18 | 2026-12-27 | Recap buffer / trailing newline | Every recap body ends with the original trailing `\n`: the game's line wrapper only stops at the NUL after a newline; without it the wrapper runs into the next entry and overflows its 128-line buffer, crashing the synopsis screen. Keep recap entries <=128 lines (`docs/boxes.tsv` recap = 128), so `recap.ep38.1` is condensed to 127 lines |

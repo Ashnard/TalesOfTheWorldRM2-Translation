@@ -3135,7 +3135,7 @@
   "id": "boot.4367a8",
   "box": "arena",
   "jp": "ターゲット詳細",
-  "en": "Target Details"
+  "en": "Target Info"
  },
  {
   "id": "boot.4367b8",
@@ -3225,7 +3225,7 @@
   "id": "boot.436908",
   "box": "arena",
   "jp": "決定",
-  "en": "Confirm"
+  "en": "OK"
  },
  {
   "id": "boot.436910",
@@ -3291,13 +3291,13 @@
   "id": "boot.436950",
   "box": "arena",
   "jp": "条件",
-  "en": "Rules"
+  "en": "Rule"
  },
  {
   "id": "boot.436958",
   "box": "arena",
   "jp": "定員",
-  "en": "Limit"
+  "en": "Max"
  },
  {
   "id": "boot.436960",

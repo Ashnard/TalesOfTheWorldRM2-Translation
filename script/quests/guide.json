@@ -21,13 +21,13 @@
   "id": "guide.003t",
   "box": "guide_title",
   "jp": "術技の設定",
-  "en": "Assigning Artes"
+  "en": "Artes Setup"
  },
  {
   "id": "guide.003b",
   "box": "guide_body",
   "jp": "メニュー上の「術・技」、もしくは\n戦闘メニューの術技から設定が可能です。\n各方向キーと×ボタンとの組み合わせで\n戦闘中に設定された術技を実行できます。\n　\nよく使う技や術は設定を行っておくことで\n有利に戦闘を運ぶ事ができます。",
-  "en": "Select Artes from the main menu or\nbattle menu to assign an arte to a\ndirection and the X button.\nPress that combination in battle to\nuse the arte. Keep your favorites\nclose at hand."
+  "en": "Select Artes from the main\nmenu or battle menu to assign\nan arte to a direction and the X\nbutton. Press that combination\nin battle to use the arte. Keep\nyour favorites close at hand."
  },
  {
   "id": "guide.004t",
@@ -39,19 +39,19 @@
   "id": "guide.004b",
   "box": "guide_body",
   "jp": "術や技は３つのスロットに設定する事が可能です。\n戦闘中にＬボタンを押す事で設定された\nスロットに切り替える事が可能となります。\n　\nよく使う技や術の設定、時と場合によっての設定など\n自分好みのカスタマイズを行いましょう。",
-  "en": "Assign artes to three sets of slots.\nPress L during battle to switch sets.\nTry a set of favorites, or tailor\neach set to a different situation."
+  "en": "Assign artes to three sets of\nslots. Press L during battle\nto switch sets. Try a set of\nfavorites, or tailor each set\nto a different situation."
  },
  {
   "id": "guide.005t",
   "box": "guide_title",
   "jp": "操作切替",
-  "en": "Changing Controls"
+  "en": "Controls"
  },
  {
   "id": "guide.005b",
   "box": "guide_body",
   "jp": "マップメニュー上の「術・技」画面で\nＳＥＬＥＣＴボタンを押せば、\n「オート」「セミオート」「マニュアル」\nの操作切替が可能です。\n　\n戦闘中は、メニューを開いた状態でＳＥＬＥＣＴボタンを\n押せば、操作キャラクターの操作切替が実行できます。\n　\nちなみに、パーティ内で「セミオート」「マニュアル」に\n設定できるキャラは１人だけです。\nあるキャラを「セミオート」や「マニュアル」設定した場合\n他のキャラは強制的に「オート」になります。",
-  "en": "Press SELECT on the Artes screen in\nthe map menu to switch between Auto,\nSemi-Auto and Manual.\nIn battle, open the menu and press\nSELECT to change controls for the\nactive character.\nOnly one party member can use\nSemi-Auto or Manual at a time.\nSetting either mode switches the\nothers to Auto."
+  "en": "Press SELECT on the Artes\nscreen in the map menu to\nswitch between Auto,\nSemi-Auto and Manual. In\nbattle, open the menu and press\nSELECT to change controls for\nthe active character. Only one\nparty member can use\nSemi-Auto or Manual at a time.\nSetting either mode switches\nthe others to Auto."
  },
  {
   "id": "guide.006t",
@@ -69,7 +69,7 @@
   "id": "guide.007b",
   "box": "guide_body",
   "jp": "武器は様々な種類に分類されます。\n　\n「片手剣」「両手剣」「短剣」\n「斧」「拳」「杖」「弓」\nなどが武器には存在します。\n　\n中には特定のテイルズオブシリーズの\nキャラクターしか装備ができないものもあります。",
-  "en": "Weapon types include one-handed\nswords, greatswords, daggers, axes,\nfists, staves and bows.\nSome weapons can only be equipped by\ncharacters from a specific Tales game."
+  "en": "Weapon types include\none-handed swords, greatswords,\ndaggers, axes, fists, staves and\nbows. Some weapons can only be\nequipped by characters from a\nspecific Tales game."
  },
  {
   "id": "guide.008t",
@@ -81,7 +81,7 @@
   "id": "guide.008b",
   "box": "guide_body",
   "jp": "防具は様々な部位に装備が可能です。\n「体」「頭」「顔」「手」「足」\nまた、剣士や戦士などは「盾」を装備可能です。\n　\n装備は「鎧」や「服」、「帽子」や「兜」といった\n様々なものが存在します。\n防御力やコーディネイトを考えながら、\n自分好みの主人公を作りあげましょう。",
-  "en": "Equip armor on the body, head, face,\nhands and feet. Swordsmen, Warriors\nand some other classes can carry\nshields.\nChoose from armor, clothes, hats,\nhelms and more. Balance defense and\nappearance to suit your character."
+  "en": "Equip armor on the body, head,\nface, hands and feet.\nSwordsmen, Warriors and some\nother classes can carry shields.\nChoose from armor, clothes,\nhats, helms and more. Balance\ndefense and appearance to suit\nyour character."
  },
  {
   "id": "guide.009t",
@@ -93,7 +93,7 @@
   "id": "guide.009b",
   "box": "guide_body",
   "jp": "アクセサリーには様々な効果があります。\n　\n状況に合わせ、装備と組み合わせることで\n自分を強化する事が可能です。\n　\nアクセサリーはグレードと交換する事などで\n入手が可能です。",
-  "en": "Accessories confer various effects.\nCombine them with equipment to suit\nthe situation and strengthen your\ncharacter.\nOne way to obtain accessories is to\nexchange Grade for them."
+  "en": "Accessories confer various\neffects. Combine them with\nequipment to suit the situation\nand strengthen your character.\nOne way to obtain accessories\nis to exchange Grade for them."
  },
  {
   "id": "guide.010t",
@@ -117,7 +117,7 @@
   "id": "guide.012b",
   "box": "guide_body",
   "jp": "代表的なところで、次のグミがあります。\n　\n「アップルグミ」：HP回復\n「オレンジグミ」：TP回復\n　\nこれらのように、HPやTPを回復するアイテムです。\n戦闘中にも使用が可能で詠唱がなく使える為、\n有用な道具の一つです。\n　\nただ、もてる数に制限がある為、\n残り数には注意が必要です。",
-  "en": "Apple Gel restores HP. Orange Gel\nrestores TP.\nGels like these replenish HP or TP\nwithout a casting time, even in\nbattle. You can only carry so many,\nso keep an eye on your supply."
+  "en": "Apple Gel restores HP. Orange\nGel restores TP. Gels like these\nreplenish HP or TP without a\ncasting time, even in battle.\nYou can only carry so many, so\nkeep an eye on your supply."
  },
  {
   "id": "guide.013t",
@@ -129,7 +129,7 @@
   "id": "guide.013b",
   "box": "guide_body",
   "jp": "「キュアボトル」状態異常回復\n「ディネイボトル」状態変化回復\nなどステータスに変化を及ぼす状況の回復や\nパーティ強化を行う事の出来るアイテムです。\n　\n状態異常や状態変化は戦闘に大きな影響を\n及ぼす為、治療や回復手段としてのボトルは\n有用なものとなります。",
-  "en": "A Cure Bottle removes status\nailments. A Deny Bottle removes stat\nchanges.\nBottles can cure harmful effects or\nstrengthen the party. Status effects\ncan turn the tide of battle, so keep\na remedy handy."
+  "en": "A Cure Bottle removes status\nailments. A Deny Bottle\nremoves stat changes. Bottles\ncan cure harmful effects or\nstrengthen the party. Status\neffects can turn the tide of\nbattle, so keep a remedy handy."
  },
  {
   "id": "guide.014t",
@@ -141,7 +141,7 @@
   "id": "guide.014b",
   "box": "guide_body",
   "jp": "素材は、生産を実行するのに必要なアイテムです。\n　\n採取や採掘、敵から、などなど。\n色んなポイントで入手可能です。\n　\n常に「マトック」「草刈鎌」などを所持して\nいつでも採取、採掘出来るように\n準備しておくと良いでしょう。",
-  "en": "Crafting requires materials. Gather\nthem from plants, mine them or obtain\nthem from enemies.\nCarry a mattock and sickle so you're\nready to mine or gather at any time."
+  "en": "Crafting requires materials.\nGather them from plants, mine\nthem or obtain them from\nenemies. Carry a mattock and\nsickle so you're ready to mine\nor gather at any time."
  },
  {
   "id": "guide.015t",
@@ -153,13 +153,13 @@
   "id": "guide.015b",
   "box": "guide_body",
   "jp": "一部の入手アイテムは「貴重品」として\nアイテムリストに表示されます。\n　\n「貴重品」は、通常のアイテムと異なり\n売ったり、捨てたりする事が出来ません。",
-  "en": "Certain items appear under Valuables\nin your inventory. You cannot sell or\ndiscard them."
+  "en": "Certain items appear under\nValuables in your inventory. You\ncannot sell or discard them."
  },
  {
   "id": "guide.016t",
   "box": "guide_title",
   "jp": "作戦・隊列",
-  "en": "Tactics and Formation"
+  "en": "Tactics/Formation"
  },
  {
   "id": "guide.017t",
@@ -177,7 +177,7 @@
   "id": "guide.018b",
   "box": "guide_body",
   "jp": "TP消費、戦闘距離などの様々な面で\nその職業やキャラにあった\nスタイルで戦闘を行います。\n　\nただし、各々の職業やキャラにあった\n行動しか行わない為、\n戦局によっては他の基本行動に変更を行いましょう。",
-  "en": "Each character or class chooses a\nstyle suited to its TP use and combat\nrange.\nThey stick to their own style, so\nchange the basic action as battle\nconditions demand."
+  "en": "Each character or class\nchooses a style suited to its\nTP use and combat range.\nThey stick to their own style,\nso change the basic action\nas battle conditions demand."
  },
  {
   "id": "guide.019t",
@@ -189,7 +189,7 @@
   "id": "guide.019b",
   "box": "guide_body",
   "jp": "まさに全力で、攻撃主体の戦闘を行います。\n　\nTPの消費などを考慮せず、攻撃の手を休める事なく\n戦闘を続ける為、\n適時、HP回復やTP回復などのケアが必要です。",
-  "en": "Attack relentlessly without regard\nfor TP costs. Monitor HP and TP, and\nrestore them as needed."
+  "en": "Attack relentlessly without\nregard for TP costs.\nMonitor HP and TP, and\nrestore them as needed."
  },
  {
   "id": "guide.020t",
@@ -201,7 +201,7 @@
   "id": "guide.020b",
   "box": "guide_body",
   "jp": "常に近距離での戦闘を行います。\n　\n近距離での戦闘を得意とした\n職業やキャラ向けの行動です。\n術、技両方を持つ職業やキャラは技攻撃に比重をおいて\n戦闘を行う様になります。\n　\n後方、中距離での戦闘を得意とする職業やキャラも\n近距離から中距離での戦闘を行う為、注意が必要です。",
-  "en": "Fight up close. Best for melee\nspecialists. Characters with both\nspells and martial artes favor\nmartial artes.\nEven characters suited to the rear or\nmiddle ranks will fight at close to\nmedium range."
+  "en": "Fight up close. Best for\nmelee specialists. Characters\nwith both spells and martial\nartes favor martial artes.\nEven characters suited to the\nrear or middle ranks will fight\nat close to medium range."
  },
  {
   "id": "guide.021t",
@@ -213,7 +213,7 @@
   "id": "guide.021b",
   "box": "guide_body",
   "jp": "遠距離からの攻撃を行う職業やキャラ向けの行動です。\n　\n近距離の戦闘を得意とする職業やキャラに設定すると\n攻撃後、遠距離まで離れるなどの行動をとります。\n　\n術攻撃などをもった職業やキャラは遠距離からの\n攻撃を行う様になります。",
-  "en": "Best for ranged attackers. Melee\nspecialists will retreat to long\nrange after attacking.\nSpellcasters will attack from afar."
+  "en": "Best for ranged attackers.\nMelee specialists will\nretreat to long range after\nattacking. Spellcasters\nwill attack from afar."
  },
  {
   "id": "guide.022t",
@@ -225,7 +225,7 @@
   "id": "guide.022b",
   "box": "guide_body",
   "jp": "後方から支援的な行動をとる様になります。\n　\n術などでの回復や攻撃を持ったキャラクターは\n主にその行動での支援を行う様になります。",
-  "en": "Stay behind the front line and lend\nsupport. Characters with healing or\noffensive spells will mainly use\nthose spells to assist."
+  "en": "Stay behind the front line\nand lend support.\nCharacters with healing or\noffensive spells will mainly\nuse those spells to assist."
  },
  {
   "id": "guide.023t",
@@ -237,7 +237,7 @@
   "id": "guide.023b",
   "box": "guide_body",
   "jp": "防御に重きをおいて戦闘を行う様になります。\n常に近距離ではなく、攻撃後は下がるなど\n慎重な行動をとる様になります。\n　\nただし、攻撃の頻度などは下がります。",
-  "en": "Fight cautiously. Characters retreat\nafter striking instead of staying\nclose. They attack less often."
+  "en": "Fight cautiously. Characters\nretreat after striking\ninstead of staying close.\nThey attack less often."
  },
  {
   "id": "guide.024t",
@@ -249,7 +249,7 @@
   "id": "guide.024b",
   "box": "guide_body",
   "jp": "TPを消費する術・技を一切使わず、戦闘を行います。\n　\nこの職業やキャラを温存しておきたい場面や\n操作キャラクターだけの攻撃で戦闘を進めたい\nといった場面では有効な行動です。",
-  "en": "Fight without using any artes that\ncost TP. Use this to conserve a\ncharacter's strength or leave the\noffense to the character you control."
+  "en": "Fight without using any artes\nthat cost TP. Use this to\nconserve a character's\nstrength or leave the offense\nto the character you control."
  },
  {
   "id": "guide.025t",
@@ -267,7 +267,7 @@
   "id": "guide.026b",
   "box": "guide_body",
   "jp": "優先行動には戦闘中に特定の状態になると、\n基本行動よりも優先的に行う行動を、\n５つまでセットしておくことができます。\n　\n「Ｉ」〜「Ｖ」に設定が可能で\n「Ｉ」から順番に実行されます。\n　\n「アップルグミを使え」のような\n特殊な行動をセットすることで\n仲間がアイテムを使ってくれる様にもなります。",
-  "en": "Set up to five actions that take\npriority over basic actions once\ntheir conditions are met.\nSlots I through V are checked in\norder from I. Special actions like\n\"Use Apple Gel\" let allies use items\non their own."
+  "en": "Set up to five actions that\ntake priority over basic actions\nonce their conditions are met.\nSlots I through V are checked\nin order from I. Special actions\nlike \"Use Apple Gel\" let allies\nuse items on their own."
  },
  {
   "id": "guide.027t",
@@ -279,7 +279,7 @@
   "id": "guide.027b",
   "box": "guide_body",
   "jp": "「優先行動」は、\nただセットすれば良いわけではありません。\n　\n例えば、どんな状況でも実行される「待機しろ」\nという行動がありますが、この「待機しろ」を\n「Ｉ」に設定した場合「待機しろ」が先に実行され、\n「Ｉ」の下に設定した行動の実行確率は低くなります。\n　\nこういった状況を避ける為に、上位のスロットには\n「アップルグミを使え」の様に、その状況になるまで\n実行されない特殊な行動を設定すれば、\nより多くの優先行動を効率良く設定できます。",
-  "en": "The order of priority actions\nmatters. \"Stand By\" is always\navailable. Put it in slot I and it\nwill usually keep actions in the\nslots below it from running.\nPut situational actions like \"Use\nApple Gel\" first. They only trigger\nwhen needed, leaving room for the\nother actions."
+  "en": "The order of priority actions\nmatters. \"Stand By\" is always\navailable. Put it in slot I and it\nwill usually keep actions in the\nslots below it from running. Put\nsituational actions like \"Use\nApple Gel\" first. They only\ntrigger when needed, leaving\nroom for the other actions."
  },
  {
   "id": "guide.028t",
@@ -291,7 +291,7 @@
   "id": "guide.028b",
   "box": "guide_body",
   "jp": "戦闘開始時のパーティの\n隊列の確認を行う事ができます。\n　\n隊列や敵との距離は基本行動によって変化します。\n　\n戦闘開始時の位置取りも考えて、\n基本行動を設定しましょう。",
-  "en": "Check the party's formation at the\nstart of battle. Basic actions affect\nformation and distance from the\nenemy. Consider where you want each\ncharacter to start when setting basic\nactions."
+  "en": "Check the party's formation at\nthe start of battle. Basic actions\naffect formation and distance\nfrom the enemy. Consider where\nyou want each character to\nstart when setting basic actions."
  },
  {
   "id": "guide.029t",
@@ -315,7 +315,7 @@
   "id": "guide.031b",
   "box": "guide_body",
   "jp": "そのキャラが持つ通常攻撃や技での攻撃力です。\nLVアップや武器を装備する事で成長、強化されます。\n　\nこの値が低いと敵に与えるダメージも低くなります。\n常に、より攻撃力の高い武器を装備して、\n強化を心がける様にしましょう。",
-  "en": "Determines the strength of normal\nattacks and martial artes. Gain\nlevels or equip weapons to raise it.\nA low value means less damage. Look\nfor weapons with higher attack to\nincrease your power."
+  "en": "Determines the strength of\nnormal attacks and martial\nartes. Gain levels or equip\nweapons to raise it. A low\nvalue means less damage.\nLook for weapons with higher\nattack to increase your power."
  },
  {
   "id": "guide.032t",
@@ -327,7 +327,7 @@
   "id": "guide.032b",
   "box": "guide_body",
   "jp": "そのキャラが持つ通常攻撃や技などから\n物理攻撃を受けた際の防御力です。\n　\nこの値が高いと敵から受ける物理ダメージを\n軽減する事ができます。\n　\n常に防御力の高い装備をして、\n強化を心がける様にしましょう。",
-  "en": "Reduces damage from physical attacks\nsuch as normal strikes and martial\nartes. Look for equipment with high\nphysical defense to reduce the damage\nyou take."
+  "en": "Reduces damage from\nphysical attacks such as\nnormal strikes and martial\nartes. Look for equipment\nwith high physical defense to\nreduce the damage you take."
  },
  {
   "id": "guide.033t",
@@ -339,7 +339,7 @@
   "id": "guide.033b",
   "box": "guide_body",
   "jp": "術による攻撃での攻撃力です。\n　\nこの値が高いほど、\n術で与えるダメージが高くなります。\n　\nより術攻撃力のあがる武器を装備して、\n強化を心がける様にしましょう。",
-  "en": "Determines spell damage. The higher\nthe value, the more damage you deal.\nEquip weapons that raise spell attack\nto strengthen your spells."
+  "en": "Determines spell damage. The\nhigher the value, the more\ndamage you deal. Equip\nweapons that raise spell attack\nto strengthen your spells."
  },
  {
   "id": "guide.034t",
@@ -351,7 +351,7 @@
   "id": "guide.034b",
   "box": "guide_body",
   "jp": "術による攻撃を受ける際の防御力です。\n　\nこの値が高いと敵から術で受けるダメージを\n軽減する事ができます。\n　\n物理防御だけでなく、術防御力の高い装備も\n意識する事を心がける様にしましょう。",
-  "en": "Reduces the damage you take from\nspells. When choosing equipment, keep\nboth physical defense and spell\ndefense in mind."
+  "en": "Reduces the damage you\ntake from spells. When\nchoosing equipment, keep\nboth physical defense\nand spell defense in mind."
  },
  {
   "id": "guide.035t",
@@ -363,7 +363,7 @@
   "id": "guide.035b",
   "box": "guide_body",
   "jp": "レベルアップや転職の際に\n変化をするパラメーターです。\n　\n戦闘中の「ローバーアイテム」や\n「サーチガルド」の成功率、\n戦闘に勝った時のドロップアイテムの内容に\n影響します。",
-  "en": "Changes when you gain a level or\nswitch classes. Affects the success\nof Rover Item and Search Gald in\nbattle and the items enemies drop\nafter a victory."
+  "en": "Changes when you gain a\nlevel or switch classes.\nAffects the success of\nRover Item and Search Gald\nin battle and the items\nenemies drop after a victory."
  },
  {
   "id": "guide.036t",
@@ -375,7 +375,7 @@
   "id": "guide.036b",
   "box": "guide_body",
   "jp": "「料理」「鍛冶」「服飾」「道具」\nの４つのスキルが存在します。\n　\n生産を行う事で上昇し、熟練度が高い程\n生産が成功しやすくなり、その腕前を示す\nランクが上がってゆきます。",
-  "en": "The four skills are Cooking,\nSmithing, Tailoring and Toolmaking.\nCraft items to gain skill. Greater\nskill raises your success rate and\nearns you a higher rank."
+  "en": "The four skills are Cooking,\nSmithing, Tailoring and\nToolmaking. Craft items to\ngain skill. Greater skill\nraises your success rate\nand earns you a higher rank."
  },
  {
   "id": "guide.037t",
@@ -387,7 +387,7 @@
   "id": "guide.037b",
   "box": "guide_body",
   "jp": "冒険をしていると「称号」を得られる事があります。\n　\n称号を変更すると、\n特殊な効果が発動する場合があります。\n　\n称号を手に入れたら、\n名誉な称号でも不名誉な称号でも\n付け替えて効果を試して見ましょう。\n　\nステータス画面で△ボタンを押せば、\n取得した称号の確認、変更が行えます。",
-  "en": "You may earn titles as you adventure.\nEquipping a title can grant a special\neffect. Try each one, whether it's a\nbadge of honor or a mark of shame!\nPress Triangle on the Status screen\nto view or change your title."
+  "en": "You may earn titles as you\nadventure. Equipping a title can\ngrant a special effect. Try each\none, whether it's a badge of\nhonor or a mark of shame! Press\nTriangle on the Status screen\nto view or change your title."
  },
  {
   "id": "guide.038t",
@@ -405,7 +405,7 @@
   "id": "guide.039b",
   "box": "guide_body",
   "jp": "その名の通り「料理」を作る事が出来ます。\n　\n料理は、HPやTPをパーティ全体で\n回復できる便利なものです。\n　\n戦闘中には使えないものの、\nダンジョン内での使用は可能なので、\nグミなどの薬品と使い分ける事で\n冒険を楽に進められるでしょう。",
-  "en": "Prepare dishes that restore HP or TP\nfor the entire party. Meals can be\neaten in dungeons outside battle.\nSave gels and other medicines for\nwhen you need them most."
+  "en": "Prepare dishes that restore\nHP or TP for the entire party.\nMeals can be eaten in\ndungeons outside battle. Save\ngels and other medicines for\nwhen you need them most."
  },
  {
   "id": "guide.040t",
@@ -417,7 +417,7 @@
   "id": "guide.040b",
   "box": "guide_body",
   "jp": "武器強化に必要な鉱石の精錬や\n武器の強化を行う事ができます。\n　\n武器は強化する事でスキルがつく場合があるので\n積極的に強化していきましょう。",
-  "en": "Refine ore and use it to enhance\nweapons. Improving a weapon can give\nit new skills, so try enhancing your\nfavorites."
+  "en": "Refine ore and use it to\nenhance weapons. Improving a\nweapon can give it new skills,\nso try enhancing your favorites."
  },
  {
   "id": "guide.041t",
@@ -429,7 +429,7 @@
   "id": "guide.041b",
   "box": "guide_body",
   "jp": "防具強化に必要な宝石の研磨や\n防具の強化を行う事ができます。\n　\n防具は強化する事でスキルがつく場合があるので\n積極的に強化していきましょう。",
-  "en": "Polish gems and use them to enhance\narmor. Improving armor can give it\nnew skills, so try enhancing pieces\nyou use often."
+  "en": "Polish gems and use them to\nenhance armor. Improving armor\ncan give it new skills, so try\nenhancing pieces you use often."
  },
  {
   "id": "guide.042t",
@@ -441,7 +441,7 @@
   "id": "guide.042b",
   "box": "guide_body",
   "jp": "回復に使えるグミやボトルなどの薬品や\n採取、採掘に使える草刈鎌やマトック\n宝箱の開錠に必要な鍵など様々な\n道具の作成が行えます。\n　\n店では売っていない物もあるので\n生産できる様にしておくと便利です。",
-  "en": "Make medicines such as gels and\nbottles, sickles for gathering,\nmattocks for mining, and keys for\ntreasure chests. Learn to make tools\nthe shops don't stock."
+  "en": "Make medicines such as gels\nand bottles, sickles for\ngathering, mattocks for\nmining, and keys for treasure\nchests. Learn to make tools\nthe shops don't stock."
  },
  {
   "id": "guide.043t",
@@ -453,7 +453,7 @@
   "id": "guide.043b",
   "box": "guide_body",
   "jp": "レシピは、クエストの報酬や\nグレードショップで入手可能です。\n　\nレシピは、生産を実行するのに必要なアイテムです。\nレシピが増えるほど、多くのアイテムを\n生産出来るようになります。\n　\n生産をうまく使いこなす事で\n冒険は格段に楽になります。\n素材を納入するだけでなく、\n自分でも生産を活用しましょう。",
-  "en": "Earn recipes as quest rewards or get\nthem from the Grade Shop. Each recipe\nlets you craft another item.\nKeep some materials for your own use\nwhen making deliveries. Crafting can\nmake your adventures much easier."
+  "en": "Earn recipes as quest\nrewards or get them from\nthe Grade Shop. Each recipe\nlets you craft another item.\nKeep some materials for your\nown use when making\ndeliveries. Crafting can make\nyour adventures much easier."
  },
  {
   "id": "guide.044t",
@@ -465,7 +465,7 @@
   "id": "guide.044b",
   "box": "guide_body",
   "jp": "生産には適正スキルが存在します。\n適正スキルに達していなくても生産は可能ですが、\n失敗の確率は高くなります。\n　\n素材を無駄にしない為には適正スキルを意識して\n生産を行う様にしましょう。",
-  "en": "Each recipe has a recommended skill\nlevel. You can try it earlier, but\nyour chances of failure will rise.\nKeep the level in mind to avoid\nwasting materials."
+  "en": "Each recipe has a recommended\nskill level. You can try it earlier,\nbut your chances of failure will\nrise. Keep the level in mind to\navoid wasting materials."
  },
  {
   "id": "guide.045t",
@@ -477,7 +477,7 @@
   "id": "guide.045b",
   "box": "guide_body",
   "jp": "適正スキルが高いもの程、失敗しやすくなりますが、\n生産スキルは上昇しやすい傾向にあります。\n　\n失敗を恐れず積極的に生産を行う事も\nスキル上達への近道です。",
-  "en": "Difficult recipes fail more often but\ntend to raise your skill faster. Take\na chance on a harder recipe to\nimprove your skills."
+  "en": "Difficult recipes fail more\noften but tend to raise\nyour skill faster. Take a\nchance on a harder recipe\nto improve your skills."
  },
  {
   "id": "guide.046t",
@@ -495,7 +495,7 @@
   "id": "guide.047b",
   "box": "guide_body",
   "jp": "依頼者から出される依頼を解決する事を\nクエストと呼びます。\n　\nクエストをクリアする事で名声が高まり、\n様々な依頼が集まってくる様になります。\n　\nディセンダーのお話にあるこの\n「小さなお手伝い」から物語は進んでいきます。\n　\n中には無理難題をふっかけてくる依頼者も…？",
-  "en": "A quest is a job you undertake for a\nclient. Completing quests builds fame\nand attracts new requests. As in the\ntale of the Descender, the story\nstarts with \"small favors\". Though\nsome clients may ask the impossible..."
+  "en": "A quest is a job you undertake\nfor a client. Completing quests\nbuilds fame and attracts new\nrequests. As in the tale of the\nDescender, the story starts with\n\"small favors\". Though some\nclients may ask the impossible..."
  },
  {
   "id": "guide.048t",
@@ -513,7 +513,7 @@
   "id": "guide.049b",
   "box": "guide_body",
   "jp": "指定された目的地の敵を倒すクエストです。\n　\n敵の強さはクエストによって様々です。\n勝てないと思う場合には、装備やレベルなどを\n見直してチャレンジしましょう。",
-  "en": "Defeat enemies at the specified\ndestination. Their strength varies by\nquest. If victory seems out of reach,\ngain levels or improve your equipment\nbefore trying again."
+  "en": "Defeat enemies at the\nspecified destination. Their\nstrength varies by quest. If\nvictory seems out of reach,\ngain levels or improve your\nequipment before trying again."
  },
  {
   "id": "guide.050t",
@@ -525,7 +525,7 @@
   "id": "guide.050b",
   "box": "guide_body",
   "jp": "指定された敵から特定のアイテムを\n入手してくるクエストです。\n　\nなかなか、指定のアイテムが出ない事もありますが、\n根気よくチャレンジしましょう。",
-  "en": "Recover specific items from the\nenemies named in the quest. It can\ntake several battles for an item to\ndrop. Keep hunting!"
+  "en": "Recover specific items from the\nenemies named in the quest. It\ncan take several battles for an\nitem to drop. Keep hunting!"
  },
  {
   "id": "guide.051t",
@@ -537,7 +537,7 @@
   "id": "guide.051b",
   "box": "guide_body",
   "jp": "目的地の採取、採掘ポイントから\n指定の素材を入手してくるクエストです。\n　\n日ごろから素材を集めていれば、\n苦労しないクエストかもしれません。\n　\n自分の生産に必要な物などとの\n兼ね合いを見て引き受ける様にすると良いでしょう。",
-  "en": "Collect materials from gathering or\nmining sites at the destination.\nThese quests are easier if you gather\nregularly. Before accepting, check\nhow much you need for your own\ncrafting."
+  "en": "Collect materials from\ngathering or mining sites at\nthe destination. These quests\nare easier if you gather\nregularly. Before accepting,\ncheck how much you need for\nyour own crafting."
  },
  {
   "id": "guide.052t",
@@ -549,7 +549,7 @@
   "id": "guide.052b",
   "box": "guide_body",
   "jp": "指定されたアイテムを生産して\n納品するクエストです。\n　\nクリアにはレシピや、日ごろからの\n生産の努力が必要となります。",
-  "en": "Craft and deliver the items requested\nin the quest. You'll need the right\nrecipes and some crafting practice."
+  "en": "Craft and deliver the items\nrequested in the quest.\nYou'll need the right recipes\nand some crafting practice."
  },
  {
   "id": "guide.053t",
@@ -561,7 +561,7 @@
   "id": "guide.053b",
   "box": "guide_body",
   "jp": "依頼者と共に目的地へ向かって、\n敵を倒して修行をするクエストです。\n　\n自分とレベルの離れた依頼者と\n修行する際には、事前にレベルをあげたり\n装備品を与えるなどの工夫をして挑みましょう。",
-  "en": "In this quest, accompany the client\nto the destination and defeat enemies\nto train. If your levels differ,\ngain levels or give the client\nbetter equipment before setting out."
+  "en": "In this quest, accompany the\nclient to the destination and\ndefeat enemies to train. If\nyour levels differ, gain levels\nor give the client better\nequipment before setting out."
  },
  {
   "id": "guide.054t",
@@ -573,7 +573,7 @@
   "id": "guide.054b",
   "box": "guide_body",
   "jp": "依頼者との腕試しのクエストです。\n日ごろは心強い味方もこのクエストでは強敵です。\n　\n自分の力試しの為にも、\n時には手合わせをしてみるのも一興かもしれません。",
-  "en": "This quest pits you against a client.\nA trusted ally can make a formidable\nfoe in a duel. Spar from time to time\nto see how you measure up."
+  "en": "This quest pits you against\na client. A trusted ally can\nmake a formidable foe in a\nduel. Spar from time to time\nto see how you measure up."
  },
  {
   "id": "guide.055t",
@@ -585,7 +585,7 @@
   "id": "guide.055b",
   "box": "guide_body",
   "jp": "クエストを行っていると、稀に発生します。\nこの「重要任務！」をクリアする事で\nストーリーが進行します。\n　\n「重要任務！」では、\nメンバーが固定される事があります。\nレベルが低いメンバーがいる時には\n装備品を与えたり、レベルを上げるなど対策を施して\nチャレンジしましょう。",
-  "en": "These quests occasionally appear as\nyou complete other jobs. Finish an\nimportant mission to advance the\nstory.\nSome missions require specific party\nmembers. If they're low on levels,\ntrain them or equip them well first."
+  "en": "These quests occasionally\nappear as you complete other\njobs. Finish an important\nmission to advance the story.\nSome missions require\nspecific party members. If\nthey're low on levels, train\nthem or equip them well first."
  },
  {
   "id": "guide.056t",
@@ -597,7 +597,7 @@
   "id": "guide.056b",
   "box": "guide_body",
   "jp": "一度クリアしたクエストを再度受ける事ができます。\n　\n仲間のレベル上げや、素材集めなどなど。\n報酬も受け取れるので、目的が無い場合にも\n引き受けてみましょう。",
-  "en": "Take on a completed quest again to\ntrain allies or collect materials.\nYou still earn rewards, so pick one\nup when you have no other plans."
+  "en": "Take on a completed quest\nagain to train allies or collect\nmaterials. You still earn\nrewards, so pick one up when\nyou have no other plans."
  },
  {
   "id": "guide.057t",
@@ -615,7 +615,7 @@
   "id": "guide.058b",
   "box": "guide_body",
   "jp": "貴重な資金源となる要素です。\n　\n装備やアイテムの入手にはガルドが必要となるので\n積極的にクエストを行いましょう。",
-  "en": "Quest rewards are a valuable source\nof Gald. Take on jobs to pay for new\nequipment and supplies."
+  "en": "Quest rewards are a\nvaluable source of Gald.\nTake on jobs to pay for new\nequipment and supplies."
  },
  {
   "id": "guide.059t",
@@ -627,7 +627,7 @@
   "id": "guide.059b",
   "box": "guide_body",
   "jp": "戦闘以外でもクエストをクリアする事で\nグレードの入手が可能です。\n　\nグレードでしか入手できないアイテムもあるので\nたくさんクエストをクリアして\nグレードを貯めましょう。",
-  "en": "Quests earn Grade as well as battles.\nSome items can only be bought with\nGrade. Save up by completing quests."
+  "en": "Quests earn Grade as well as\nbattles. Some items can only\nbe bought with Grade. Save\nup by completing quests."
  },
  {
   "id": "guide.060t",
@@ -639,7 +639,7 @@
   "id": "guide.060b",
   "box": "guide_body",
   "jp": "クエストをクリアする事で貯まるポイントです。\n名声が高くなると、\n大きな依頼が発生する様になります。\n　\n仲間からの信頼を得る為にも必要となります。",
-  "en": "Gain fame by completing quests. More\nfame brings bigger jobs and helps you\nearn your allies' trust."
+  "en": "Gain fame by completing quests.\nMore fame brings bigger jobs and\nhelps you earn your allies' trust."
  },
  {
   "id": "guide.061t",
@@ -651,7 +651,7 @@
   "id": "guide.061b",
   "box": "guide_body",
   "jp": "依頼者からの感謝の気持ちです。\nこころよくお受け取り下さい。",
-  "en": "A token of your client's gratitude.\nAccept it with their thanks."
+  "en": "A token of your client's\ngratitude. Accept it\nwith their thanks."
  },
  {
   "id": "guide.062t",
@@ -669,7 +669,7 @@
   "id": "guide.063b",
   "box": "guide_body",
   "jp": "現在、引き受けているクエストの確認が出来ます。\n目的やクエストの内容を忘れてしまった場合には\nここを見ましょう。",
-  "en": "Check your current quest here if you\nforget the details or your objective."
+  "en": "Check your current quest\nhere if you forget the\ndetails or your objective."
  },
  {
   "id": "guide.064t",
@@ -681,7 +681,7 @@
   "id": "guide.064b",
   "box": "guide_body",
   "jp": "現在までのストーリーの進行を確認できます。\nいま、話がどうなっていたかを忘れた場合には\nここを見ましょう。",
-  "en": "Review the story so far. If you lose\ntrack of events, check here for a\nrecap."
+  "en": "Review the story so far. If\nyou lose track of events,\ncheck here for a recap."
  },
  {
   "id": "guide.065t",
@@ -693,7 +693,7 @@
   "id": "guide.065b",
   "box": "guide_body",
   "jp": "戦闘を行った敵が登録されていきます。\n　\n詳細な情報は\n「インスペクトアイ」や「スペクタクルズ」\nで調べないと追加されません。\n　\nまた、「持っているアイテム」や\n「盗めるアイテム」は、実際に入手しないと\n登録されません。\n　\n※中には図鑑に登録されない敵もいます。",
-  "en": "Records enemies you fight. Use\nInspect Eye or Spectacles to add\ndetailed information.\nHeld items and items you can steal\nare only recorded once you obtain\nthem. Some foes have no entry."
+  "en": "Records enemies you fight.\nUse Inspect Eye or Spectacles\nto add detailed information.\nHeld items and items you can\nsteal are only recorded once\nyou obtain them. Some foes\nhave no entry."
  },
  {
   "id": "guide.066t",
@@ -705,7 +705,7 @@
   "id": "guide.066b",
   "box": "guide_body",
   "jp": "入手した「精霊の欠片」の絵柄を確認できます。\nどのダンジョンでどの欠片が揃っているかを確認して\n欠片が揃ったら、緑の宝箱を開けてみましょう。\n　\nただし、緑の宝箱をあけた際には欠片は無くなって\nしまいます。",
-  "en": "View the designs on your Spirit\nShards. Check which shards you've\nfound in each dungeon. A full set\nopens a green chest in that dungeon.\nOpening the chest consumes the\nshards."
+  "en": "View the designs on your Spirit\nShards. Check which shards\nyou've found in each dungeon.\nA full set opens a green chest\nin that dungeon. Opening the\nchest consumes the shards."
  },
  {
   "id": "guide.067t",
@@ -717,7 +717,7 @@
   "id": "guide.067b",
   "box": "guide_body",
   "jp": "この冒険に役立つ知識満載のメニューです。\n　\nめんどくさがらず、全てに目を通す事で\n良い事もあるかもしれません。",
-  "en": "This menu is packed with advice for\nyour adventure. Read every entry and\nyou might find something good!"
+  "en": "This menu is packed with\nadvice for your adventure.\nRead every entry and you\nmight find something good!"
  },
  {
   "id": "guide.068t",
@@ -741,7 +741,7 @@
   "id": "guide.070b",
   "box": "guide_body",
   "jp": "クエストは主にチャットから受けます。\n積極的に依頼を解決してあげましょう。\n　\nただ、どうしても解決できない依頼は\n破棄する事も可能です。\n　\nあまり断りすぎると、仲間からの\n信頼を失う事になるかもしれませんが…。",
-  "en": "Chat handles most quests. Help as\nmany clients as you can. If you can't\nfinish a quest, you can abandon it.\nTurn down too many and your allies\nmay lose faith in you..."
+  "en": "Chat handles most quests.\nHelp as many clients as you\ncan. If you can't finish a\nquest, you can abandon it.\nTurn down too many and your\nallies may lose faith in you..."
  },
  {
   "id": "guide.071t",
@@ -753,7 +753,7 @@
   "id": "guide.071b",
   "box": "guide_body",
   "jp": "パーティの編成と解散は、\nチャットに話し掛けて行います。\n　\nダンジョンには危険な敵がいます。\n　\nお気に入りのメンバーやクエスト内容にあった\nパーティ編成を行ってから向かいましょう。",
-  "en": "Talk to Chat to form or disband your\nparty. Dangerous enemies await in\ndungeons. Choose your favorites or\nbring allies suited to your quest\nbefore you set out."
+  "en": "Talk to Chat to form or disband\nyour party. Dangerous enemies\nawait in dungeons. Choose your\nfavorites or bring allies suited to\nyour quest before you set out."
  },
  {
   "id": "guide.072t",
@@ -765,7 +765,7 @@
   "id": "guide.072b",
   "box": "guide_body",
   "jp": "バンエルティア号の仲間たちからの\n評価を確認したい時には、\nチャットに話し掛けて下さい。\n　\n評価が高くなると、そのキャラクターから\n直接、クエストを持ち掛けられたりする事があります。",
-  "en": "Ask Chat what your shipmates aboard\nthe Van Eltia think of you. A\ncharacter who holds you in high\nregard may offer you a quest in\nperson."
+  "en": "Ask Chat what your shipmates\naboard the Van Eltia think of\nyou. A character who holds\nyou in high regard may offer\nyou a quest in person."
  },
  {
   "id": "guide.073t",
@@ -777,7 +777,7 @@
   "id": "guide.073b",
   "box": "guide_body",
   "jp": "「転職」で、自分好みの職業に変更出来ます。\n　\nただし「LV」は各職業毎で持っているため、\n転職後の職業には引き継がれません。\n初めて変わる職業の場合にはLVは１からになります。\nLVを上げた職業に転職したら、そのLVになります。\n　\nひとつの職業だけでなく、様々な職業を経験する事で\n新たな職業への道が開けるかもしれません。",
-  "en": "Use Change Class to choose a class.\nEach class keeps its own level. A new\none starts at level 1. Return to an\nold class to resume at its previous\nlevel.\nTrying several classes may open the\nway to new ones."
+  "en": "Use Change Class to choose a\nclass. Each class keeps its\nown level. A new one starts at\nlevel 1. Return to an old class\nto resume at its previous level.\nTrying several classes may\nopen the way to new ones."
  },
  {
   "id": "guide.074t",
@@ -795,7 +795,7 @@
   "id": "guide.075b",
   "box": "guide_body",
   "jp": "持ちきれなくなった装備は\nパニールに預ける事ができます。\n　\n必要になったら、\nパニールから返してもらう事ができますので\n預かっておいてもらいましょう。",
-  "en": "When you run out of room for gear,\nleave it with Panille. She'll give it\nback whenever you need it."
+  "en": "When you run out of room\nfor gear, leave it with\nPanille. She'll give it back\nwhenever you need it."
  },
  {
   "id": "guide.076t",
@@ -807,7 +807,7 @@
   "id": "guide.076b",
   "box": "guide_body",
   "jp": "このゲームの連動サイトから\nダウンロードし、入手したアイテムは\nここで受け取る事ができます。",
-  "en": "Collect items downloaded from the\ngame's companion website here."
+  "en": "Collect items downloaded\nfrom the game's\ncompanion website here."
  },
  {
   "id": "guide.077t",
@@ -819,7 +819,7 @@
   "id": "guide.077b",
   "box": "guide_body",
   "jp": "ゲーム内で入手した貴重品の中には\nここで受け取る事ができるものもあります。\n　\nそういったものは忘れずに受け取って下さい。",
-  "en": "You can also collect certain\nvaluables obtained during play here.\nRemember to pick them up!"
+  "en": "You can also collect certain\nvaluables obtained during play\nhere. Remember to pick them up!"
  },
  {
   "id": "guide.078t",
@@ -837,7 +837,7 @@
   "id": "guide.079b",
   "box": "guide_body",
   "jp": "基本的な武器や防具を\n購入、売却する事ができます。",
-  "en": "Buy or sell basic weapons and armor."
+  "en": "Buy or sell basic\nweapons and armor."
  },
  {
   "id": "guide.080t",
@@ -849,7 +849,7 @@
   "id": "guide.080b",
   "box": "guide_body",
   "jp": "基本的なグミやボトル、\n採取や採掘に必要な道具などを\n購入、売却する事ができます。",
-  "en": "Buy and sell gels, bottles, tools for\ngathering and mining, and other basic\nsupplies."
+  "en": "Buy and sell gels, bottles,\ntools for gathering and mining,\nand other basic supplies."
  },
  {
   "id": "guide.081t",
@@ -861,7 +861,7 @@
   "id": "guide.081b",
   "box": "guide_body",
   "jp": "アクセサリーや優先行動、レシピなど\nガルドでは買えないアイテムを取り扱っています。",
-  "en": "Find accessories, priority actions\nand recipes that Gald cannot buy."
+  "en": "Find accessories, priority\nactions and recipes that\nGald cannot buy."
  },
  {
   "id": "guide.082t",
@@ -873,7 +873,7 @@
   "id": "guide.082b",
   "box": "guide_body",
   "jp": "船内でＳＴＡＲＴボタンを押す事、\nもしくは操舵室の「操舵輪」を調べる事で、\n船内の他の階層やワールドマップへの移動が可能です。",
-  "en": "Press START aboard ship or examine\nthe wheel on the Bridge to travel\nbetween decks or open the World Map."
+  "en": "Press START aboard ship or\nexamine the wheel on the\nBridge to travel between\ndecks or open the World Map."
  },
  {
   "id": "guide.083t",
@@ -885,7 +885,7 @@
   "id": "guide.083b",
   "box": "guide_body",
   "jp": "方向キーでバンエルティア号を操作して、\nクエストの目的地となる\nダンジョンへの移動が行えます。\n　\n様々な冒険の地へ、ここから旅立ちましょう。",
-  "en": "Steer the Van Eltia with the\ndirectional buttons to reach the\ndungeon named in your quest. Set sail\nfrom here for your next adventure!"
+  "en": "Steer the Van Eltia with the\ndirectional buttons to reach\nthe dungeon named in your\nquest. Set sail from here\nfor your next adventure!"
  },
  {
   "id": "guide.084t",
@@ -903,7 +903,7 @@
   "id": "guide.085b",
   "box": "guide_body",
   "jp": "敵を倒すと、アイテムや素材が\nドロップする事があります。\n　\n入手したアイテムは、\nクエストや生産の素材、回復アイテムなどとして\nゲーム内で使う事ができます。",
-  "en": "Defeated foes sometimes drop items or\nmaterials. Use them to complete\nquests, craft goods or restore your\nhealth."
+  "en": "Defeated foes sometimes drop\nitems or materials. Use them\nto complete quests, craft\ngoods or restore your health."
  },
  {
   "id": "guide.086t",
@@ -921,7 +921,7 @@
   "id": "guide.087b",
   "box": "guide_body",
   "jp": "敵を倒すと稀に装備品を落とす事があります。\n白文字で書かれている装備は\n通称「白モノ」と呼ばれます。\n　\n白モノの装備には何もスキルがついていません。\n強化するなどしてスキルをつけましょう。",
-  "en": "Foes may drop equipment. Common gear\nhas a white name and starts with no\nskills. Enhance it to add skills."
+  "en": "Foes may drop equipment.\nCommon gear has a white\nname and starts with no skills.\nEnhance it to add skills."
  },
  {
   "id": "guide.088t",
@@ -933,7 +933,7 @@
   "id": "guide.088b",
   "box": "guide_body",
   "jp": "青文字で表示される装備を「レア」と呼びます。\nレア装備にはスキルがついています。\n　\nスキルの内容はその装備毎に異なります。\nより良いスキルのついた装備を狙って\nダンジョンへおもむきましょう。\n　\nまた、生産の武器強化などで強化した装備も\n青文字で表示をされます。\nいろいろな素材でどんなスキルがつくのかを\n試してみましょう。",
-  "en": "Rare gear has a blue name and comes\nwith skills. Skills vary from piece\nto piece. Explore dungeons to find\ngear with the skills you want.\nEquipment enhanced by crafting also\nhas a blue name. Try different\nmaterials to discover new skills."
+  "en": "Rare gear has a blue name and\ncomes with skills. Skills vary\nfrom piece to piece. Explore\ndungeons to find gear with the\nskills you want. Equipment\nenhanced by crafting also has a\nblue name. Try different\nmaterials to discover new skills."
  },
  {
   "id": "guide.089t",
@@ -945,7 +945,7 @@
   "id": "guide.089b",
   "box": "guide_body",
   "jp": "緑文字で表示される装備は\n「ユニーク」と呼びます。\nユニーク装備には多くのスキルが付加されていますが、\nゲーム内で１つしか所持する事ができません。\n　\nドロップ毎に効果の強さは変化しますので、\n気に入らない時には捨てて、\n再度入手にのぞみましょう。",
-  "en": "Unique gear has a green name and many\nskills. You can hold only one of\neach. The strength of its effects\nvaries with each drop. If you'd like\nbetter effects, discard it and try to\nfind another."
+  "en": "Unique gear has a green name\nand many skills. You can hold\nonly one of each. The\nstrength of its effects varies\nwith each drop. If you'd like\nbetter effects, discard it and\ntry to find another."
  },
  {
   "id": "guide.090t",
@@ -957,7 +957,7 @@
   "id": "guide.090b",
   "box": "guide_body",
   "jp": "伝説の光器と呼ばれる武具で、\n歴代のディセンダーが装備をしていたとされています。\n　\nレディアントは黄色文字で表示され、\n特定の職業にしか装備ができません。\n　\n果たしてどんな能力を秘めているのでしょうか？",
-  "en": "Legend says the Descenders of old\nwore Radiant gear. Its name appears\nin yellow, and only a specific class\ncan equip each piece. What powers\nmight it hold?"
+  "en": "Legend says the Descenders\nof old wore Radiant gear.\nIts name appears in yellow,\nand only a specific class\ncan equip each piece. What\npowers might it hold?"
  },
  {
   "id": "guide.091t",
@@ -975,7 +975,7 @@
   "id": "guide.092b",
   "box": "guide_body",
   "jp": "ダンジョンではミニマップが表示されます。\nミニマップは□ボタンで大きさを変える事ができます。\n　\nミニマップ上では採取・採掘ポイントや宝箱が\n▲マークで表示されるので探索に役立てましょう。",
-  "en": "Press Square to resize the dungeon\nminimap. Triangle markers show\nchests, gathering sites and mining\nsites to aid your search."
+  "en": "Press Square to resize the\ndungeon minimap. Triangle\nmarkers show chests,\ngathering sites and mining\nsites to aid your search."
  },
  {
   "id": "guide.093t",
@@ -987,7 +987,7 @@
   "id": "guide.093b",
   "box": "guide_body",
   "jp": "採掘ポイントでは、\n「マトック」を使う事で採掘が可能です。\n　\n「カッパーマトック」は道具屋で購入可能です。\n　\n「カッパーマトック」以外にも\n「シルバーマトック」「ゴールドマトック」\nなどがあり、これらで採掘を行うと\n普段は入手しにくい物の入手確率が上がります。",
-  "en": "Use a mattock at a mining site. Buy\nCopper Mattocks at the item shop.\nSilver Mattocks and Gold Mattocks\nraise the chance of finding rare\nmaterials."
+  "en": "Use a mattock at a mining site.\nBuy Copper Mattocks at the\nitem shop. Silver Mattocks and\nGold Mattocks raise the chance\nof finding rare materials."
  },
  {
   "id": "guide.094t",
@@ -999,7 +999,7 @@
   "id": "guide.094b",
   "box": "guide_body",
   "jp": "採取ポイントでは、\n「草刈鎌」を使う事で採取が可能です。\n　\n「銅の草刈鎌」は道具屋で購入可能です。\n　\n「銅の草刈鎌」以外にも\n「銀の草刈鎌」「金の草刈鎌」\nなどがあり、これらで採取を行うと\n普段は入手しにくい物の入手確率が上がります。",
-  "en": "Use a sickle at a gathering site. Buy\nCopper Sickles at the item shop.\nSilver Sickles and Gold Sickles raise\nthe chance of finding rare materials."
+  "en": "Use a sickle at a gathering\nsite. Buy Copper Sickles at the\nitem shop. Silver Sickles and\nGold Sickles raise the chance\nof finding rare materials."
  },
  {
   "id": "guide.095t",
@@ -1017,7 +1017,7 @@
   "id": "guide.096b",
   "box": "guide_body",
   "jp": "ダンジョン内には宝箱が存在する事があります。\n赤の宝箱は調べる事で開ける事ができます。\n　\n青の宝箱には鍵がかかっており「鍵」を使う事で\n開ける事ができます。\n「銅の鍵」は道具屋で購入可能です。\n　\n「銅の鍵」以外にも\n「銀の鍵」「金の鍵」\nがあり、それらを使うと\nより良い物の入手確率が上がります。",
-  "en": "Examine a red chest in a dungeon to\nopen it. Blue chests are locked and\nrequire a key. Buy Copper Keys at the\nitem shop.\nSilver Keys and Gold Keys raise the\nchance of finding better treasure."
+  "en": "Examine a red chest in a\ndungeon to open it. Blue\nchests are locked and require\na key. Buy Copper Keys at the\nitem shop. Silver Keys and\nGold Keys raise the chance of\nfinding better treasure."
  },
  {
   "id": "guide.097t",
@@ -1029,7 +1029,7 @@
   "id": "guide.097b",
   "box": "guide_body",
   "jp": "ダンジョン内には緑色の宝箱も存在します。\nこれを開けるためには、「精霊の欠片」を集めて\nパズルを解く必要があります。\n　\n「精霊の欠片」は、様々な場所で\n見つける事ができるので\n集めて開けてみましょう。\n　\n緑色の宝箱には\n特別なものが入っているかもしれません…。",
-  "en": "To open a green chest, collect Spirit\nShards and solve the puzzle. Look for\nshards in a variety of places. A\ngreen chest may hold something\nspecial..."
+  "en": "To open a green chest, collect\nSpirit Shards and solve the\npuzzle. Look for shards in a\nvariety of places. A green chest\nmay hold something special..."
  },
  {
   "id": "guide.098t",
@@ -1041,7 +1041,7 @@
   "id": "guide.098b",
   "box": "guide_body",
   "jp": "ダンジョン内では切り替えのラインや\nワープポイントに接触して○ボタンで\n奥や外への移動が可能です。",
-  "en": "Walk up to an exit line or a warp\npoint and press Circle to go deeper\ninto the dungeon or head outside."
+  "en": "Walk up to an exit line or a\nwarp point and press Circle\nto go deeper into the\ndungeon or head outside."
  },
  {
   "id": "guide.099t",
@@ -1053,7 +1053,7 @@
   "id": "guide.099b",
   "box": "guide_body",
   "jp": "ダンジョン内ではＳＴＡＲＴボタンを押すことで\nダンジョンのどこからでも外に出る事ができます。\n　\n迷った時や戻りたい時には\nこの機能を使うと便利です。\nただし、出てしまったら\n最初から目的地へ向かう事になります。",
-  "en": "Press START anywhere in a dungeon to\nleave. Use it when you're lost or\nwant to return. If you go back in,\nyou'll have to travel from the\nentrance to your destination again."
+  "en": "Press START anywhere in a\ndungeon to leave. Use it when\nyou're lost or want to return.\nIf you go back in, you'll have\nto travel from the entrance to\nyour destination again."
  },
  {
   "id": "guide.100t",
@@ -1065,7 +1065,7 @@
   "id": "guide.100b",
   "box": "guide_body",
   "jp": "ダンジョン内ではセーブポイントでのみ\nセーブを行う事ができます。\n　\nセーブを行っておけば、パーティが全滅しても\nそこから再開できるので\nセーブポイントを見つけたら、\nこまめにセーブすると良いでしょう。",
-  "en": "Inside a dungeon, you can only save\nat save points. Save whenever you\nfind one. If your party falls, you\ncan start again from there."
+  "en": "Inside a dungeon, you can\nonly save at save points.\nSave whenever you find\none. If your party falls, you\ncan start again from there."
  },
  {
   "id": "guide.101t",
@@ -1083,7 +1083,7 @@
   "id": "guide.102b",
   "box": "guide_body",
   "jp": "ダンジョン内で敵に接触する事で戦闘状態になります。\n　\n積極的に戦闘を行う事も重要ですが、\n消耗を避けたい場合などには\n敵を避けて行く事も重要です。",
-  "en": "Touching an enemy in a dungeon starts\na battle. Fighting is important, but\nsometimes it's wiser to dodge enemies\nand conserve your strength."
+  "en": "Touching an enemy in a dungeon\nstarts a battle. Fighting is\nimportant, but sometimes it's\nwiser to dodge enemies and\nconserve your strength."
  },
  {
   "id": "guide.103t",
@@ -1095,7 +1095,7 @@
   "id": "guide.103b",
   "box": "guide_body",
   "jp": "背後から敵に接触されると\nバックアタック状態になります。\n　\n敵に背を向けた状態で戦闘が開始されるほか\n逃走が出来なくなります。\n　\n強敵からのバックアタックや消耗した状態での\nバックアタックには注意をしましょう。",
-  "en": "If an enemy touches you from behind,\nbattle starts with your back to the\nfoe and you cannot flee. Take special\ncare around strong enemies or when\nyour party is worn down."
+  "en": "If an enemy touches you from\nbehind, battle starts with your\nback to the foe and you\ncannot flee. Take special care\naround strong enemies or\nwhen your party is worn down."
  },
  {
   "id": "guide.104t",
@@ -1119,7 +1119,7 @@
   "id": "guide.106b",
   "box": "guide_body",
   "jp": "通常移動は方向キーで行う事ができます。\n　\n通常移動では自分がターゲットしている\n敵と自分を結んだライン上を左右で前後に\n移動が可能です。",
-  "en": "Press Left or Right to move forward\nor backward along the line between\nyou and your target."
+  "en": "Press Left or Right to\nmove forward or backward\nalong the line between\nyou and your target."
  },
  {
   "id": "guide.107t",
@@ -1131,7 +1131,7 @@
   "id": "guide.107b",
   "box": "guide_body",
   "jp": "アナログパッドではフリーランが可能です。\n　\n通常移動では、操作キャラクターが\nターゲットしている敵のライン上しか\n移動が出来ませんが、フリーランでは\n戦闘フィールドを自由に移動できます。\n　\n広範囲の攻撃の回避や動きの遅い敵を\n横から攻撃したい時など積極的に\n活用して行きましょう。",
-  "en": "Use the analog stick to run freely\nacross the battlefield and move off\nthe line to your target. Dodge a wide\nattack or circle around to strike a\nslow enemy from the side."
+  "en": "Use the analog stick to run\nfreely across the battlefield\nand move off the line to your\ntarget. Dodge a wide attack\nor circle around to strike a\nslow enemy from the side."
  },
  {
   "id": "guide.108t",
@@ -1143,7 +1143,7 @@
   "id": "guide.108b",
   "box": "guide_body",
   "jp": "敵に接触することで戦闘フィールドへ移行します。\n　\n戦闘フィールド内では限られた範囲で\n戦闘を行う事になります。\n　\nフィールドの端では移動可能な範囲が\nラインで表示されますので、追い詰められない様に\nうまく位置取りして戦闘を優位に進めましょう。",
-  "en": "Touch an enemy to enter the\nbattlefield. You can only move and\nfight within its bounds. A line marks\nthe edge of the field. Watch your\nfooting so you don't get cornered."
+  "en": "Touch an enemy to enter the\nbattlefield. You can only move\nand fight within its bounds. A\nline marks the edge of the\nfield. Watch your footing so\nyou don't get cornered."
  },
  {
   "id": "guide.109t",
@@ -1155,7 +1155,7 @@
   "id": "guide.109b",
   "box": "guide_body",
   "jp": "攻撃はターゲットされている敵に対して行われます。\nターゲットは、\nＲボタンを押す事で切り替わります。\n　\nＲボタンを押したままの状態で\n方向キーを操作すれば\n任意の敵を選ぶ事も可能です。\n　\n状況に応じて狙う敵を選んで\n有利に闘いを進めましょう。",
-  "en": "Attacks aim at your current target.\nTap R to switch targets, or hold R\nand press a directional button to\nselect a specific foe. Pick the best\ntarget for the situation."
+  "en": "Attacks aim at your current\ntarget. Tap R to switch\ntargets, or hold R and press\na directional button to select\na specific foe. Pick the best\ntarget for the situation."
  },
  {
   "id": "guide.110t",
@@ -1167,7 +1167,7 @@
   "id": "guide.110b",
   "box": "guide_body",
   "jp": "Ｌボタンで術技のスロットを\n瞬時に切り替える事ができます。\n　\nスロットは３つまで登録可能で、\n状況に応じて切り替える事で\nより多くの術や技を使う事が可能です。\n　\n自分の職業やキャラに合わせた\nカスタマイズを行って\n戦闘を有利に進めましょう。",
-  "en": "Press L to switch arte slots\ninstantly. Set up to three sets of\nslots and switch as needed to bring\nmore artes into play. Choose sets\nthat suit your class or character."
+  "en": "Press L to switch arte slots\ninstantly. Set up to three\nsets of slots and switch as\nneeded to bring more artes\ninto play. Choose sets that\nsuit your class or character."
  },
  {
   "id": "guide.111t",
@@ -1179,7 +1179,7 @@
   "id": "guide.111b",
   "box": "guide_body",
   "jp": "戦闘中、メニュー展開中にＳＴＡＲＴボタンを押すと\n操作キャラクターの変更が可能です。",
-  "en": "Open the menu in battle and press\nSTART to change the character you\ncontrol."
+  "en": "Open the menu in battle and\npress START to change the\ncharacter you control."
  },
  {
   "id": "guide.112t",
@@ -1191,7 +1191,7 @@
   "id": "guide.112b",
   "box": "guide_body",
   "jp": "戦闘中、ＳＥＬＥＣＴボタンで\n「オート」「マニュアル」「セミオート」の\n変更が可能です。",
-  "en": "Press SELECT in battle to switch\nbetween Auto, Manual and Semi-Auto."
+  "en": "Press SELECT in battle\nto switch between Auto,\nManual and Semi-Auto."
  },
  {
   "id": "guide.113t",
@@ -1209,19 +1209,19 @@
   "id": "guide.114b",
   "box": "guide_body",
   "jp": "術技の設定と同時に術技を使用する事も可能です。\n　\n使いたい術技を選んで△ボタンで実行されます。",
-  "en": "You can use an arte from the menu\nwhere you assign it. Select an arte\nand press Triangle to use it."
+  "en": "You can use an arte from\nthe menu where you assign\nit. Select an arte and\npress Triangle to use it."
  },
  {
   "id": "guide.115t",
   "box": "guide_title",
   "jp": "術技の設定",
-  "en": "Assigning Artes"
+  "en": "Artes Setup"
  },
  {
   "id": "guide.115b",
   "box": "guide_body",
   "jp": "方向キーに術技を設定する事で、\n方向キーと×ボタンで\n術技の実行が可能となります。\n　\n上、下、左右、ニュートラルの\n最大４つの組み合わせの設定が可能です。",
-  "en": "Assign artes to directions and press\nX with the matching direction to use\nthem. Up, Down, Left/Right and\nneutral give you four shortcuts."
+  "en": "Assign artes to directions and\npress X with the matching\ndirection to use them. Up,\nDown, Left/Right and neutral\ngive you four shortcuts."
  },
  {
   "id": "guide.116t",
@@ -1233,7 +1233,7 @@
   "id": "guide.116b",
   "box": "guide_body",
   "jp": "戦闘中に使用可能なアイテムを使う事ができます。\n　\n使用可能なアイテムが表示されますので、\n必要に応じて使いましょう。",
-  "en": "The item menu lists items usable in\nbattle. Select one as needed."
+  "en": "The item menu lists items usable\nin battle. Select one as needed."
  },
  {
   "id": "guide.117t",
@@ -1245,7 +1245,7 @@
   "id": "guide.117b",
   "box": "guide_body",
   "jp": "「逃走」を選ぶ事で敵から逃げる事が可能です。\n逃走を選ぶと逃走ゲージが表示され、\nゲージが「０」になったら逃走成功です。\n　\nピンチの際には逃走を選ぶ事も重要です。\n強い敵程、逃走には時間がかかるので、\nフリーランなどを駆使して時間を稼ぎましょう。\n　\nまた、逃走中に再度「逃走」を選ぶと\n逃走を解除できます。",
-  "en": "Select Flee to start the escape\ngauge. When it reaches zero, you\nescape. Flee when you're in danger.\nStrong enemies take longer to escape,\nso use Free Run to buy time.\nSelect Flee again during an escape\nattempt to cancel it."
+  "en": "Select Flee to start the\nescape gauge. When it reaches\nzero, you escape. Flee when\nyou're in danger. Strong\nenemies take longer to escape,\nso use Free Run to buy time.\nSelect Flee again during an\nescape attempt to cancel it."
  },
  {
   "id": "guide.118t",
@@ -1263,7 +1263,7 @@
   "id": "guide.119b",
   "box": "guide_body",
   "jp": "方向キーと○ボタンの組み合わせで\n通常攻撃を行う事ができます。\n　\n通常攻撃はTPを消費しませんので、\n積極的に使っていきましょう。",
-  "en": "Press Circle with a directional\nbutton for a normal attack. These\ncost no TP, so use them freely."
+  "en": "Press Circle with a\ndirectional button for a\nnormal attack. These cost\nno TP, so use them freely."
  },
  {
   "id": "guide.120t",
@@ -1281,7 +1281,7 @@
   "id": "guide.121b",
   "box": "guide_body",
   "jp": "技を設定する事で×ボタンで技の使用が可能です。\n各方向キーに使う技を設定すれば、\n方向キーと×ボタンの組み合わせで\n最大４つの技を使う事が可能となります。\n　\nただし、技はTPを消費する為、\nその技に必要なTPが無い場合には\n使用する事が出来ませんので注意しましょう。",
-  "en": "Assign up to four martial artes to\nuse with X and the directional\nbuttons. Each costs TP. If you lack\nthe TP an arte requires, you cannot\nuse it."
+  "en": "Assign up to four martial artes\nto use with X and the\ndirectional buttons. Each costs\nTP. If you lack the TP an arte\nrequires, you cannot use it."
  },
  {
   "id": "guide.122t",
@@ -1293,7 +1293,7 @@
   "id": "guide.122b",
   "box": "guide_body",
   "jp": "術を設定する事で×ボタンで術の使用が可能です。\n各方向キーに使う術を設定すれば、\n方向キーと×ボタンの組み合わせで\n最大４つの術を使う事が可能となります。\n　\n術には詠唱時間があり、その時間の後に発動します。\nその間に攻撃をされると\n術は中断されるので注意しましょう。\n　\n×ボタンを押しっぱなしにする事で\n術の発動をずらす事も可能です。\n戦況を見て、発動タイミングを調節しましょう。",
-  "en": "Assign spells to X and the\ndirectional buttons to use up to four\nspells. Spells take time to cast. An\nenemy hit during casting interrupts\nthe spell.\nHold X to delay the spell's release.\nLet go when the time is right."
+  "en": "Assign spells to X and the\ndirectional buttons to use up to\nfour spells. Spells take time to\ncast. An enemy hit during\ncasting interrupts the spell. Hold\nX to delay the spell's release.\nLet go when the time is right."
  },
  {
   "id": "guide.123t",
@@ -1311,7 +1311,7 @@
   "id": "guide.124b",
   "box": "guide_body",
   "jp": "格闘家や一部のキャラクターは\n「投げ」技が可能です。\n　\n投げは、敵がダウン状態の時に敵の足元や\n特定の位置でしか使用できません。\n　\n決まれば強力な追い討ち攻撃ですが、\n使う場面を見極めて使って行きましょう。",
-  "en": "Fighters and certain characters can throw a\ndowned enemy. Stand at the foe's feet or in\nthe required position. A throw makes a\npowerful follow-up when the opening is right."
+  "en": "Fighters and certain characters\ncan throw a downed enemy.\nStand at the foe's feet or in\nthe required position. A throw\nmakes a powerful follow-up\nwhen the opening is right."
  },
  {
   "id": "guide.125t",
@@ -1323,7 +1323,7 @@
   "id": "guide.125b",
   "box": "guide_body",
   "jp": "盗賊や一部のキャラクターは\n「ローバーアイテム」などで\n敵からアイテムを盗む事が可能です。\n　\n敵を倒すとアイテムを入手できる事がありますが、\n「盗む」では、それ以外のアイテムが\n入手できる事もあるので\n積極的に使って行きましょう。",
-  "en": "Thieves and certain characters can\nsteal with artes such as Rover Item.\nTry stealing even from foes that drop\nitems. The items you can steal may be\ndifferent."
+  "en": "Thieves and certain\ncharacters can steal with\nartes such as Rover Item. Try\nstealing even from foes that\ndrop items. The items you can\nsteal may be different."
  },
  {
   "id": "guide.126t",
@@ -1335,7 +1335,7 @@
   "id": "guide.126b",
   "box": "guide_body",
   "jp": "「インスペクトアイ」などで敵を調べる事で\n敵の弱点や体力などが表示されます。\n　\n一度調べた敵は、\n体力が常にゲージで表示される様になります。\n　\nまた、「モンスター図鑑」でも\nより詳細な情報を見る事が出来る様にもなります。",
-  "en": "Use Inspect Eye or a similar ability\nto reveal an enemy's weakness and HP.\nOnce inspected, that foe always shows\nan HP gauge. You'll also find more\ndetails in the Monster Book."
+  "en": "Use Inspect Eye or a similar\nability to reveal an enemy's\nweakness and HP. Once\ninspected, that foe always\nshows an HP gauge. You'll\nalso find more details in the\nMonster Book."
  },
  {
   "id": "guide.127t",
@@ -1353,7 +1353,7 @@
   "id": "guide.128b",
   "box": "guide_body",
   "jp": "□ボタンで「ガード」を行う事ができます。\n　\n敵の攻撃をガードするとダメージを軽減できます。\nただし、魔法攻撃はガードで防ぐ事はできません。\n　\n攻めばかりではなく、相手の動きを見て\nガードをする事も重要な要素となります。",
-  "en": "Press Square to guard and reduce\ndamage from physical attacks. Magic\nbypasses a normal guard. Watch your\nopponent and be ready to guard\nbetween attacks."
+  "en": "Press Square to guard and\nreduce damage from physical\nattacks. Magic bypasses a\nnormal guard. Watch your\nopponent and be ready to\nguard between attacks."
  },
  {
   "id": "guide.129t",
@@ -1365,7 +1365,7 @@
   "id": "guide.129b",
   "box": "guide_body",
   "jp": "マジックガードは、\n「□ボタン＋方向キー下操作」で発動します。\nマジックガードでは\n魔法攻撃のダメージを軽減できます。\n　\n相手の魔法に合わせてタイミングよく行いましょう。\n　\nフリーランなどで回避出来ない魔法もあります。\n対処法のひとつとして、\n是非タイミングを体得しましょう。",
-  "en": "Press Square and Down together to\nreduce damage from spells. Time the\nguard to meet the spell. Some spells\nare impossible to dodge even with\nFree Run, so practice the timing."
+  "en": "Press Square and Down together\nto reduce damage from spells.\nTime the guard to meet the\nspell. Some spells are impossible\nto dodge even with Free Run, so\npractice the timing."
  },
  {
   "id": "guide.130t",
@@ -1377,7 +1377,7 @@
   "id": "guide.130b",
   "box": "guide_body",
   "jp": "クリティカルガードは、\n「□ボタン＋\n　方向キーを敵に向かって前方向操作」\nで発動します。\n　\nクリティカルガードは、\n相手を押し返してガードする事で、\n通常のガードより多くのダメージを軽減出来ます。\n　\nタイミングは難しいですが、使いこなす事で\nより有利な戦闘運びが可能となります。\n積極的に活用しましょう。",
-  "en": "Press Square and toward the enemy\ntogether. A Critical Guard pushes the\nattacker back and reduces damage more\nthan a normal guard. Precise timing\nwill give you the upper hand."
+  "en": "Press Square and toward the\nenemy together. A Critical\nGuard pushes the attacker back\nand reduces damage more than\na normal guard. Precise timing\nwill give you the upper hand."
  },
  {
   "id": "guide.131t",
@@ -1389,7 +1389,7 @@
   "id": "guide.131b",
   "box": "guide_body",
   "jp": "職業やキャラによっては\n「クリティカルガード」の動作で、\n（□ボタン＋方向キーを敵に向かって前方向）\n「パッシングスルー」が可能です。\n　\nパッシングスルーはガードではなく、\n敵をすり抜けて背後へと移動します。\n　\n一見便利ですが、ガードでは無い為、\n攻撃を受けた場合、ダメージは軽減できません。",
-  "en": "For some classes and characters,\npressing Square and toward the foe\nlets you slip through and move behind\nthem. You take full damage if hit\nduring the move."
+  "en": "For some classes and\ncharacters, pressing Square\nand toward the foe lets you\nslip through and move behind\nthem. You take full damage\nif hit during the move."
  },
  {
   "id": "guide.132t",
@@ -1401,7 +1401,7 @@
   "id": "guide.132b",
   "box": "guide_body",
   "jp": "バックステップは、\n「□ボタン＋\n　方向キーを敵に向かって後ろ方向操作」\nで発動します。\n　\n短いリーチの攻撃や範囲の狭い魔法などの\n回避などにはバックステップが有効です。\n　\nただし、直線上にリーチがある攻撃や\n範囲の広い魔法などには有効では無い為、\n使う場面を見極めて行きましょう。",
-  "en": "Press Square and away from the enemy\ntogether to backstep. Use it to dodge\nshort-range strikes and spells with a\nnarrow area of effect. Long thrusts\nand wide-area spells can still hit."
+  "en": "Press Square and away from the\nenemy together to backstep.\nUse it to dodge short-range\nstrikes and spells with a narrow\narea of effect. Long thrusts and\nwide-area spells can still hit."
  },
  {
   "id": "guide.133t",
@@ -1413,7 +1413,7 @@
   "id": "guide.133b",
   "box": "guide_body",
   "jp": "敵から攻撃を受けて空中にいる状態で\n□ボタンで「受身」を行う事ができます。\n　\n受身を取らないとダウン状態となり、\n隙が出来るため危険です。\n　\nタイミングを体得して、受身が取れる場面では\n受身を取る様にしましょう。",
-  "en": "Press Square after an enemy launches\nyou into the air to recover.\nOtherwise you'll fall and be left\nopen to attack. Learn the timing so\nyou can recover whenever possible."
+  "en": "Press Square after an enemy\nlaunches you into the air to\nrecover. Otherwise you'll fall\nand be left open to attack.\nLearn the timing so you can\nrecover whenever possible."
  },
  {
   "id": "guide.134t",
@@ -1431,7 +1431,7 @@
   "id": "guide.135b",
   "box": "guide_body",
   "jp": "敵を攻撃する、攻撃される事でダメージを\n与えたり受けたりします。\n　\nこれらを「通常ダメージ」と呼びます。",
-  "en": "Most hits you land on an enemy or\ntake from an enemy deal normal\ndamage."
+  "en": "Most hits you land on an\nenemy or take from an\nenemy deal normal damage."
  },
  {
   "id": "guide.136t",
@@ -1443,7 +1443,7 @@
   "id": "guide.136b",
   "box": "guide_body",
   "jp": "敵を攻撃した、または敵から攻撃を受けた際に\n「CRITICAL!」と表示されるダメージを\n「クリティカルダメージ」と呼びます。\n　\nクリティカルダメージは通常のダメージよりも\n多くのダメージを与え、受けます。",
-  "en": "When CRITICAL! appears over you or\nthe enemy, the blow is a critical\nhit. Critical hits deal more damage\nthan normal hits in either direction."
+  "en": "When CRITICAL! appears over\nyou or the enemy, the blow is\na critical hit. Critical hits\ndeal more damage than\nnormal hits in either direction."
  },
  {
   "id": "guide.137t",
@@ -1455,7 +1455,7 @@
   "id": "guide.137b",
   "box": "guide_body",
   "jp": "「コンボ」は、敵に攻撃を\n連続して与える事で発生します。\nコンボ中の敵は、のけぞり状態となり\n反撃ができません。\n　\n自分の攻撃だけでもコンボは可能ですが、\n味方の攻撃から隙なくつなぐ事でもコンボ可能です。\n　\nコンボをつなぐと戦闘終了時にボーナス経験値を\n取得できるので、通常攻撃や術技を駆使して\nより多くのコンボをつなぎましょう。",
-  "en": "Chain hits without a gap to stagger a\nfoe and keep it from striking back.\nString your own hits together, or\nfollow up an ally's attack.\nLong combos earn bonus experience\nafter battle. Mix normal attacks and\nartes to keep the chain going."
+  "en": "Chain hits without a gap to\nstagger a foe and keep it from\nstriking back. String your own\nhits together, or follow up an\nally's attack. Long combos\nearn bonus experience after\nbattle. Mix normal attacks and\nartes to keep the chain going."
  },
  {
   "id": "guide.138t",
@@ -1467,7 +1467,7 @@
   "id": "guide.138b",
   "box": "guide_body",
   "jp": "攻撃や術技には属性が存在します。\n　\n属性は\n「土」「水」「火」「風」「光」「闇」\nが存在します。\n　\n敵には弱点属性や得意属性が存在し、\n弱点をつけば多くのダメージを与える事ができますが、\n得意属性で攻撃すると小ダメージしか与えられません。",
-  "en": "Attacks and artes can carry one of\nsix elements: earth, water, fire,\nwind, light or darkness. Strike a\nfoe's weakness for extra damage. An\nelement it resists does little\ndamage."
+  "en": "Attacks and artes can carry one\nof six elements: earth, water,\nfire, wind, light or darkness.\nStrike a foe's weakness for\nextra damage. An element it\nresists does little damage."
  },
  {
   "id": "guide.139t",
@@ -1485,7 +1485,7 @@
   "id": "guide.140b",
   "box": "guide_body",
   "jp": "毒状態になると、\n時間の経過とともにHPが減少します。\n敵からダメージを受ける上にHPがさらに減少するので\n危険な状態となります。\n　\n回復アイテムや術で、すばやく回復させましょう。\n　\nちなみに、毒状態は戦闘終了後も引き継がれます。",
-  "en": "Poison drains HP over time, adding to\nany damage enemies inflict. Cure it\nquickly with an item or spell. Poison\npersists after battle."
+  "en": "Poison drains HP over time,\nadding to any damage\nenemies inflict. Cure it\nquickly with an item or spell.\nPoison persists after battle."
  },
  {
   "id": "guide.141t",
@@ -1497,7 +1497,7 @@
   "id": "guide.141b",
   "box": "guide_body",
   "jp": "HPが最大値の半分の状態になります。\n常にHPが半減した状態となるので、\nHPが少ない状態で戦わなくてはいけないため、\n大変危険です。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Weakness cuts maximum HP in half.\nFighting with so little HP is\ndangerous. Cure it quickly with an\nitem or spell."
+  "en": "Weakness cuts maximum HP\nin half. Fighting with so little\nHP is dangerous. Cure it\nquickly with an item or spell."
  },
  {
   "id": "guide.142t",
@@ -1509,7 +1509,7 @@
   "id": "guide.142b",
   "box": "guide_body",
   "jp": "術や技を使う事ができなくなります。\n　\n攻撃、回復共に不利な状況となりますので\n回復アイテムで、すばやく回復させましょう。",
-  "en": "Seal prevents you from using spells\nand martial artes. Both attacking and\nhealing become difficult. Use a\nrecovery item as soon as you can."
+  "en": "Seal prevents you from using\nspells and martial artes. Both\nattacking and healing become\ndifficult. Use a recovery item\nas soon as you can."
  },
  {
   "id": "guide.143t",
@@ -1521,7 +1521,7 @@
   "id": "guide.143b",
   "box": "guide_body",
   "jp": "マヒ状態になると、攻撃を出そうとした際に、\n行動が行えない時があります。\n　\n戦闘中には不利な状況になるので\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Paralysis may stop you from acting\nwhen you try to attack. Cure it\nquickly with an item or spell."
+  "en": "Paralysis may stop you\nfrom acting when you try\nto attack. Cure it quickly\nwith an item or spell."
  },
  {
   "id": "guide.144t",
@@ -1533,7 +1533,7 @@
   "id": "guide.144b",
   "box": "guide_body",
   "jp": "石化状態になると、そのキャラは\n一切の行動が行えなくなります。\n　\n戦闘不能と違い、回復すれば\nHP、TPはそのままで戦線に復帰できますが、\nパーティ全員が石化した際には敗北となります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "A petrified ally cannot act. Cure\nthem with an item or spell to bring\nthem back into battle with their HP\nand TP intact. If the entire party\nturns to stone, you lose."
+  "en": "A petrified ally cannot act.\nCure them with an item or\nspell to bring them back into\nbattle with their HP and TP\nintact. If the entire party\nturns to stone, you lose."
  },
  {
   "id": "guide.145t",
@@ -1545,7 +1545,7 @@
   "id": "guide.145b",
   "box": "guide_body",
   "jp": "敵から攻撃を受け続けると、\n気絶状態になる事があります。\n　\n一定時間が経過するか、敵から攻撃を受けると\n回復しますが、隙が生まれる為、\n危険な状況になります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Repeated hits may stun you. The\neffect wears off with time or when an\nenemy hits you. You're vulnerable\nuntil then, so use an item or spell\nto recover quickly."
+  "en": "Repeated hits may stun you. The\neffect wears off with time or\nwhen an enemy hits you. You're\nvulnerable until then, so use an\nitem or spell to recover quickly."
  },
  {
   "id": "guide.146t",
@@ -1557,7 +1557,7 @@
   "id": "guide.146b",
   "box": "guide_body",
   "jp": "HPが「０」になると戦闘不能の状態となります。\n　\n戦闘不能のキャラは戦線に参加できなくなり、\n全員が戦闘不能になると敗北となります。\n　\nパーティの戦力が落ちる上、危険な状況となるので\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "At zero HP, a character falls and can\nno longer fight. If the whole party\nfalls, you lose. Revive fallen allies\nquickly with items or spells to\nrestore your party's strength."
+  "en": "At zero HP, a character falls\nand can no longer fight. If the\nwhole party falls, you lose.\nRevive fallen allies quickly\nwith items or spells to\nrestore your party's strength."
  },
  {
   "id": "guide.147t",
@@ -1575,7 +1575,7 @@
   "id": "guide.148b",
   "box": "guide_body",
   "jp": "攻撃力が減少した状態となります。\n敵へ与えるダメージが減少するため、\n非効率な状況となります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Lowers physical attack and reduces\nthe damage you deal. Use an item or\nspell to restore your attack power."
+  "en": "Lowers physical attack and\nreduces the damage you\ndeal. Use an item or spell to\nrestore your attack power."
  },
  {
   "id": "guide.149t",
@@ -1587,7 +1587,7 @@
   "id": "guide.149b",
   "box": "guide_body",
   "jp": "防御力が減少した状態となります。\n敵から受けるダメージが増加するため、\n危険な状況となります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Lowers physical defense and raises\nthe damage you take from enemies.\nRestore your defense quickly with an\nitem or spell."
+  "en": "Lowers physical defense and\nraises the damage you take from\nenemies. Restore your defense\nquickly with an item or spell."
  },
  {
   "id": "guide.150t",
@@ -1599,7 +1599,7 @@
   "id": "guide.150b",
   "box": "guide_body",
   "jp": "術での攻撃力が減少した状態となります。\n術での敵へ与えるダメージが減少するため、\n非効率な状況となります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Weakens spell attack, reducing the\ndamage your spells deal. Restore it\nquickly with an item or spell."
+  "en": "Weakens spell attack,\nreducing the damage your\nspells deal. Restore it\nquickly with an item or spell."
  },
  {
   "id": "guide.151t",
@@ -1611,7 +1611,7 @@
   "id": "guide.151b",
   "box": "guide_body",
   "jp": "術に対する防御力が減少した状態となります。\n敵の術から受けるダメージが増加するため、\n危険な状況となります。\n　\n回復アイテムや術で、すばやく回復させましょう。",
-  "en": "Lowers spell defense so enemy spells\ndeal more damage. Restore it quickly\nwith an item or spell."
+  "en": "Lowers spell defense so\nenemy spells deal more\ndamage. Restore it quickly\nwith an item or spell."
  },
  {
   "id": "guide.152t",
@@ -1629,7 +1629,7 @@
   "id": "guide.153b",
   "box": "guide_body",
   "jp": "吹き飛ぶ効果のある攻撃や術を受けた者が\n吹き飛ばされると「ダウン状態」になります。\n　\n敵をダウン状態にすると有利になるものの\n自分の場合は敵からの攻撃を受け続ける為、\n危険な状況となります。\n　\nダウン状態にならない様、受身が取れる場面では\n受身を取る様にしましょう。",
-  "en": "A strike or spell that sends its\ntarget flying can knock it down. A\ndowned enemy gives you an opening,\nbut if you fall, you may take\nrepeated hits. Use aerial recovery\nwhenever you can."
+  "en": "A strike or spell that sends its\ntarget flying can knock it down.\nA downed enemy gives you an\nopening, but if you fall, you may\ntake repeated hits. Use aerial\nrecovery whenever you can."
  },
  {
   "id": "guide.154t",
@@ -1641,7 +1641,7 @@
   "id": "guide.154b",
   "box": "guide_body",
   "jp": "攻撃を受けたら「のけぞり状態」となります。\n　\nのけぞり中には反撃を行う事ができません。\n　\n一部の敵には「のけぞり」の耐久があり、\n複数回攻撃を与えないと、のけぞり状態になりません。\nこういった敵には、複数回攻撃が当る魔法や技の後に\n更に攻撃を行うなど耐久を崩す事で\nのけぞり状態にできます。",
-  "en": "A hit can stagger its target and\nprevent it from striking back. Some\nfoes withstand several hits before\nstaggering. Break through with a\nmulti-hit spell or arte followed by\nanother attack."
+  "en": "A hit can stagger its target and\nprevent it from striking back.\nSome foes withstand several\nhits before staggering. Break\nthrough with a multi-hit spell or\narte followed by another attack."
  },
  {
   "id": "guide.155t",
@@ -1653,7 +1653,7 @@
   "id": "guide.155b",
   "box": "guide_body",
   "jp": "ガードも万能ではなく、攻撃を受け続けると\nガードブレイクの状態となります。\n　\nガードブレイク状態になると、\nのけぞりが発生し、攻撃を防げなくなります。\n　\nガードばかりではなく、回避も織り交ぜて\n戦闘を進める様にしましょう。",
-  "en": "Block enough hits and your guard will\nbreak. You'll stagger and be unable\nto block the next blow. Mix dodges\nwith guards to keep your defense up."
+  "en": "Block enough hits and your\nguard will break. You'll stagger\nand be unable to block the next\nblow. Mix dodges with guards\nto keep your defense up."
  },
  {
   "id": "guide.156t",
@@ -1671,7 +1671,7 @@
   "id": "guide.157b",
   "box": "guide_body",
   "jp": "敵を攻撃する事で、\n「オーバーリミッツゲージ」がたまります。\n　\nゲージが満タンになると、ゲージ上に\n「OVER LIMIT」と表示され、この状態で\n「Lボタンを押したままRボタンを押す」\nと、オーバーリミッツ状態となります。\n　\nオーバーリミッツ中には攻撃力がアップし、\nのけぞり状態にならない他、\n詠唱時間が短縮し、更には状態異常が回復します。\nたまったら積極的に使って行きましょう。",
-  "en": "Attack enemies to fill the Over Limit\ngauge. When OVER LIMIT appears, hold\nL and press R to activate it.\nOver Limit boosts attack, prevents\nstagger, shortens casting time and\ncures status ailments. Make use of it\nwhenever your gauge fills."
+  "en": "Attack enemies to fill the Over\nLimit gauge. When OVER LIMIT\nappears, hold L and press R to\nactivate it. Over Limit boosts\nattack, prevents stagger,\nshortens casting time and cures\nstatus ailments. Make use of it\nwhenever your gauge fills."
  },
  {
   "id": "guide.158t",
@@ -1683,7 +1683,7 @@
   "id": "guide.158b",
   "box": "guide_body",
   "jp": "オーバーリミッツ状態中に、さらに\n「Lボタン＋Rボタン」を押すと\nインフィニティジャムが発動可能です。\n　\nインフィニティジャム中には敵は無防備となり、\n攻撃を行い続ける事が可能です。\nまた、Rボタンで操作キャラを切り替えて\nコンボをつないで行く事が可能です。\n　\nコンボをつなぐと、\nインフィニティジャムの時間が延長されてゆきます。\nうまくつないで、有利に戦闘を進めましょう。",
-  "en": "During Over Limit, press L and R\ntogether to start Infinity Jam.\nEnemies are defenseless, so keep\nattacking. Press R to switch\ncharacters and continue your combo.\nChaining hits prolongs Infinity Jam,\nso keep the combo going."
+  "en": "During Over Limit, press L and\nR together to start Infinity\nJam. Enemies are defenseless,\nso keep attacking. Press R to\nswitch characters and\ncontinue your combo. Chaining\nhits prolongs Infinity Jam, so\nkeep the combo going."
  },
  {
   "id": "guide.159t",
@@ -1695,7 +1695,7 @@
   "id": "guide.159b",
   "box": "guide_body",
   "jp": "自分や仲間のキャラクターが秘奥義を覚え、\n使える状況でオーバーリミッツ状態になった場合、\nオーバーリミッツ中の奥義使用、または術詠唱中に\n○ボタンを長押しする事で「秘奥義」が発動します。\n　\n秘奥義は強力な攻撃ですが、使用すると\nゲージをすべて消費してしまい、\nオーバーリミッツ状態は解除されてします。\nゲージをギリギリまで使い、最後に秘奥義を使う事で\nより効率よくダメージを与える事ができます。",
-  "en": "Once you or an ally has learned a\nmystic arte and met its conditions,\nenter Over Limit. Hold Circle during\nan arcane arte or while casting a\nspell to unleash the mystic arte.\nIt uses the whole gauge and ends Over\nLimit. Save it for the final moments\nto deal the most damage."
+  "en": "Once you or an ally has\nlearned a mystic arte and met\nits conditions, enter Over\nLimit. Hold Circle during an\narcane arte or while casting a\nspell to unleash the mystic\narte. It uses the whole gauge\nand ends Over Limit. Save it\nfor the final moments to deal\nthe most damage."
  },
  {
   "id": "guide.160t",
@@ -1713,7 +1713,7 @@
   "id": "guide.161b",
   "box": "guide_body",
   "jp": "闘技場での戦闘はミッションと呼ばれ、\n様々な対戦相手との戦闘が行えます。\nミッションは特定の条件を満たす事で\n追加をされていきます。\n　\nまた、闘技場で連勝街道を突き進むことで\n思わぬ強敵が現れる事もあるかもしれません。",
-  "en": "Arena battles are called missions.\nMeet certain conditions to unlock new\nopponents. Keep winning and an\nunexpected challenger may appear."
+  "en": "Arena battles are called\nmissions. Meet certain conditions\nto unlock new opponents. Keep\nwinning and an unexpected\nchallenger may appear."
  },
  {
   "id": "guide.162t",
@@ -1725,7 +1725,7 @@
   "id": "guide.162b",
   "box": "guide_body",
   "jp": "闘技場では、経験値は入りません。\n　\nですが、ガルドやドロップアイテムは入手可能で\nこれらがミッションの報酬となります。\n　\n闘技場では、\n様々な制限がかけられる場合があります。\n制限下での戦闘では、よりドロップアイテムが\n入手しやすくなるなどのメリットも存在します。",
-  "en": "Arena fights grant no experience.\nInstead, you earn Gald and dropped\nitems as mission rewards.\nSome battles impose restrictions.\nFighting under these limits can make\nenemies more likely to drop items."
+  "en": "Arena fights grant no\nexperience. Instead, you\nearn Gald and dropped items\nas mission rewards. Some\nbattles impose restrictions.\nFighting under these limits\ncan make enemies more\nlikely to drop items."
  },
  {
   "id": "guide.163t",
@@ -1749,7 +1749,7 @@
   "id": "guide.165b",
   "box": "guide_body",
   "jp": "荒削りながら、高い攻撃力を持ったクラス。\n　\n通常攻撃は遅いが、広範囲に敵を巻き込むなど\n攻撃力の高い技を多く持ち、防御面でも優れている。",
-  "en": "A rugged class with high attack and\nsolid defense. Normal strikes are\nslow, but powerful artes can sweep up\nseveral enemies at once."
+  "en": "A rugged class with high\nattack and solid defense.\nNormal strikes are slow, but\npowerful artes can sweep\nup several enemies at once."
  },
  {
   "id": "guide.166t",
@@ -1761,7 +1761,7 @@
   "id": "guide.166b",
   "box": "guide_body",
   "jp": "すばやい剣技を得意としたクラス。\n　\n洗練された技とスピードを兼ね備えた\nバランスの良さが売り。",
-  "en": "Specializes in quick swordplay. A\nbalance of speed and polished\ntechnique makes this class versatile."
+  "en": "Specializes in quick\nswordplay. A balance of\nspeed and polished technique\nmakes this class versatile."
  },
  {
   "id": "guide.167t",
@@ -1773,7 +1773,7 @@
   "id": "guide.167b",
   "box": "guide_body",
   "jp": "己の拳を武器とした格闘技を得意とするクラス。\n　\n近距離からの目にも止まらぬ連撃を得意とする反面、\n着けられる防具が少ない事とリーチの短さから\nダメージを受けやすい欠点を持つ。\nだが、それを補うには十分の能力は持っている。",
-  "en": "Fights barehanded, landing blindingly\nfast combos up close. Short reach and\nlimited armor leave this class\nexposed, but its fighting prowess\nmore than makes up for it."
+  "en": "Fights barehanded, landing\nblindingly fast combos up\nclose. Short reach and limited\narmor leave this class exposed,\nbut its fighting prowess more\nthan makes up for it."
  },
  {
   "id": "guide.168t",
@@ -1785,7 +1785,7 @@
   "id": "guide.168b",
   "box": "guide_body",
   "jp": "短剣を主体としたすばやい攻撃を得意とするクラス。\n　\n他の職業には無い「ローバーアイテム」などの\n盗みの能力も持ち、パーティの支援にも\n十分な活躍が可能。",
-  "en": "Strikes quickly with a dagger. Unique\nstealing artes such as Rover Item\nmake the Thief a valuable source of\nsupport for the party."
+  "en": "Strikes quickly with a\ndagger. Unique stealing artes\nsuch as Rover Item make the\nThief a valuable source of\nsupport for the party."
  },
  {
   "id": "guide.169t",
@@ -1797,7 +1797,7 @@
   "id": "guide.169b",
   "box": "guide_body",
   "jp": "弓を使った遠距離からの攻撃を得意とするクラス。\n遠距離攻撃は得意だが、近接戦闘は苦手な為、\n一人での戦闘は不得手。\n　\nしかし、パーティに加わった際、\n後方からの援護射撃は、頼りになる存在となる。",
-  "en": "Fires a bow from long range. Weak at\nclose quarters, the Hunter struggles\nalone but provides reliable covering\nfire from behind the party."
+  "en": "Fires a bow from long range.\nWeak at close quarters, the\nHunter struggles alone but\nprovides reliable covering\nfire from behind the party."
  },
  {
   "id": "guide.170t",
@@ -1809,7 +1809,7 @@
   "id": "guide.170b",
   "box": "guide_body",
   "jp": "パーティの回復や補助を得意とするクラス。\n　\n技は少ないものの、近接戦闘もややこなす事ができる。\nHPの回復、状態異常や状態変化など窮地を引き起こす\n敵の攻撃には必須の縁の下の力持ち。",
-  "en": "Heals and supports allies. Though\nmartial artes are few, the Priest can\nhold up in a melee. Healing HP and\ncuring ailments and stat changes can\nsave the party from disaster."
+  "en": "Heals and supports allies.\nThough martial artes are few,\nthe Priest can hold up in a\nmelee. Healing HP and curing\nailments and stat changes can\nsave the party from disaster."
  },
  {
   "id": "guide.171t",
@@ -1821,7 +1821,7 @@
   "id": "guide.171b",
   "box": "guide_body",
   "jp": "術による強力な攻撃を得意としたクラス。\n　\n術の発動に詠唱時間を伴い、また近接戦闘に向いた\n技を持たない為、単一での戦闘は不得手。\n　\nパーティにいてこそ、その火力を発揮できる。\n大砲的な存在といえるだろう。",
-  "en": "Wields powerful attack spells. Long\ncasting times and a lack of melee\nartes make fighting alone difficult.\nIn a party, the Mage can unleash the\nfull force of its magic."
+  "en": "Wields powerful attack spells.\nLong casting times and a lack\nof melee artes make fighting\nalone difficult. In a party, the\nMage can unleash the full\nforce of its magic."
  },
  {
   "id": "guide.172t",
@@ -1839,7 +1839,7 @@
   "id": "guide.173b",
   "box": "guide_body",
   "jp": "剣士の派生クラス。\n　\n両方の手に片手剣を装備し、\nその手数の多さを生かした戦闘が可能。\nただ、盾が装備できないので防御面は弱い。\n手数の多さで、防御を補う必要がある。",
-  "en": "An advanced Swordsman. Wields a sword\nin each hand for a flurry of blows.\nWithout a shield, this class must\nkeep attacking to make up for its\nweaker defense."
+  "en": "An advanced Swordsman. Wields\na sword in each hand for a flurry\nof blows. Without a shield, this\nclass must keep attacking to\nmake up for its weaker defense."
  },
  {
   "id": "guide.174t",
@@ -1851,7 +1851,7 @@
   "id": "guide.174b",
   "box": "guide_body",
   "jp": "戦士の派生クラス。\n　\n身の丈ほどもあろうかという大剣を扱う\nその攻撃スタイルは豪放そのもの。\n　\n通常攻撃の遅さは派生前の戦士に近く、\nスキも大きい。\nだが、一度その圧倒的な攻撃力を知れば\n手放せない戦力となるだろう。",
-  "en": "An advanced Warrior. Swings a blade\nas tall as its wielder. Slow normal\nattacks leave big openings, but once\nyou've seen its overwhelming power,\nit's hard to go without it."
+  "en": "An advanced Warrior. Swings\na blade as tall as its wielder.\nSlow normal attacks leave\nbig openings, but once you've\nseen its overwhelming power,\nit's hard to go without it."
  },
  {
   "id": "guide.175t",
@@ -1863,7 +1863,7 @@
   "id": "guide.175b",
   "box": "guide_body",
   "jp": "盗賊+狩人の派生クラス。\n　\n盗賊のすばやい短剣攻撃に\n狩人の遠距離攻撃を持ったハイブリッドクラス。\n　\nただし、技のクセは強い為、油断はできない。",
-  "en": "Combines the Thief's quick dagger\nstrikes with the Hunter's ranged\nattacks. Spend time learning the\nquirks of this class's artes."
+  "en": "Combines the Thief's quick\ndagger strikes with the\nHunter's ranged attacks.\nSpend time learning the\nquirks of this class's artes."
  },
  {
   "id": "guide.176t",
@@ -1875,7 +1875,7 @@
   "id": "guide.176b",
   "box": "guide_body",
   "jp": "格闘家+僧侶の派生クラス。\n　\n格闘術と気の力による回復術を併せ持った\nバランスの良いハイブリッドクラス。",
-  "en": "Combines Fighter and Priest.\nBalances hand-to-hand combat with\nhealing through the power of ki."
+  "en": "Combines Fighter and Priest.\nBalances hand-to-hand\ncombat with healing through\nthe power of ki."
  },
  {
   "id": "guide.177t",
@@ -1887,7 +1887,7 @@
   "id": "guide.177b",
   "box": "guide_body",
   "jp": "戦士+大剣士+僧侶の派生クラス。\n　\n大剣士の攻撃力と僧侶の回復術を兼ね備える。\n　\n大剣による切り込みの力と、いざと言う時の回復術は\nパーティの守護者とも呼べる存在だろう。",
-  "en": "Draws on Warrior, Great Blade and Priest.\nCharges in with a greatsword and heals allies\nin a pinch. A true guardian of the party."
+  "en": "Draws on Warrior, Great\nBlade and Priest. Charges\nin with a greatsword and\nheals allies in a pinch. A\ntrue guardian of the party."
  },
  {
   "id": "guide.178t",
@@ -1899,7 +1899,7 @@
   "id": "guide.178b",
   "box": "guide_body",
   "jp": "戦士+剣士+魔術師の派生クラス。\n　\n剣士の剣技と魔術師の魔法攻撃を併せ持ち、\nその攻撃や魔術による属性攻撃で\nどんな戦局でも立ち回る事ができる。",
-  "en": "Draws on Warrior, Swordsman and Mage.\nCombines sword techniques with\nelemental spells, adapting to any\nturn in battle."
+  "en": "Draws on Warrior, Swordsman\nand Mage. Combines sword\ntechniques with elemental spells,\nadapting to any turn in battle."
  },
  {
   "id": "guide.179t",
@@ -1911,7 +1911,7 @@
   "id": "guide.179b",
   "box": "guide_body",
   "jp": "僧侶+魔術師の派生クラス。\n　\n魔術による火力、回復術の援護能力の両方を持った\n後衛要員として、まさに万能なクラス。",
-  "en": "Combines Priest and Mage. A versatile\nback-line ally with powerful attack\nmagic and healing spells alike."
+  "en": "Combines Priest and Mage.\nA versatile back-line ally\nwith powerful attack magic\nand healing spells alike."
  },
  {
   "id": "guide.180t",
@@ -1923,7 +1923,7 @@
   "id": "guide.180b",
   "box": "guide_body",
   "jp": "格闘家+剣士+狩人の派生クラス。\n　\n忍術と呼ばれる特殊な体術を駆使して戦う。\n　\nすばやい動きとトリッキーな技が多く、\nその戦闘能力は未知数。",
-  "en": "Draws on Fighter, Swordsman and Hunter.\nThis swift fighter uses unusual physical\ntechniques called ninjutsu. Its tricky artes\nmake its full potential hard to gauge."
+  "en": "Draws on Fighter, Swordsman\nand Hunter. This swift fighter\nuses unusual physical\ntechniques called ninjutsu. Its\ntricky artes make its full\npotential hard to gauge."
  },
  {
   "id": "guide.181t",
@@ -1941,7 +1941,7 @@
   "id": "guide.182b",
   "box": "guide_body",
   "jp": "バンエルティア号に存在する\n縁の下の力持ちが、この「NPC傭兵」です。\n　\nNPC傭兵は成長させたり、\n装備を自由に付け替える事はできませんが\nプレイヤーのLVに合わせてLVが変化します。\n　\nたまにはNPC傭兵をパーティに加えて\n冒険に出るのも新鮮かもしれません。",
-  "en": "NPC mercenaries are the unsung heroes\naboard the Van Eltia. Their level\nscales with yours. You cannot train\nthem or change their equipment. Take\none along for a change of pace."
+  "en": "NPC mercenaries are the\nunsung heroes aboard the Van\nEltia. Their level scales with\nyours. You cannot train them or\nchange their equipment. Take\none along for a change of pace."
  },
  {
   "id": "guide.183t",
@@ -1953,7 +1953,7 @@
   "id": "guide.183b",
   "box": "guide_body",
   "jp": "ＮＰＣ傭兵の装備の変更はできませんが、\nはじめからスキルのついた装備をしている\n場合があります。\n　\n戦力が不足してる場合や、スキルを当てにしたい\n場合には積極的に誘ってみましょう。",
-  "en": "NPC mercenaries keep their own gear.\nSome start with equipment skills.\nInvite one if you need a stronger\nparty or want a particular skill."
+  "en": "NPC mercenaries keep their\nown gear. Some start with\nequipment skills. Invite one\nif you need a stronger party\nor want a particular skill."
  },
  {
   "id": "guide.184t",
@@ -1965,7 +1965,7 @@
   "id": "guide.184b",
   "box": "guide_body",
   "jp": "「ダウンロード傭兵」とは、連動サイトから\nダウンロードした「他プレイヤーのキャラ」の事で、\nバンエルティア号の展望室で待機しています。\nダウンロード傭兵は、その人のキャラクターの\nLVや思考を引き継いでいるキャラクターです。\n自分のパーティに加える事ができますが、\n自分よりLVが１１以上高いキャラクターは雇えません。\nまた、傭兵が持つスキルには、効果が出るスキルと\n出ないスキルがあるので見極めましょう。\n　\n様々な装備、スキルなどで強化されたキャラクターを\nアップロード、ダウンロードして楽しみましょう。",
-  "en": "Download other players' characters from\nthe companion site. They wait in the Van\nEltia's Lookout and retain their level and\ntactics. Hire mercenaries up to ten levels\nabove you. Some of their skills have no\neffect when hired. Try sharing characters\nwith different equipment and skills."
+  "en": "Download other players'\ncharacters from the companion\nsite. They wait in the Van\nEltia's Lookout and retain their\nlevel and tactics. Hire\nmercenaries up to ten levels\nabove you. Some of their skills\nhave no effect when hired. Try\nsharing characters with\ndifferent equipment and skills."
  },
  {
   "id": "guide.185t",
@@ -1977,6 +1977,6 @@
   "id": "guide.185b",
   "box": "guide_body",
   "jp": "「ＥＸダンジョン」と呼ばれる\n隠されたダンジョンがあります。\nダウンロード傭兵だけが、その入り口を知っていて、\n一度だけ、そのダンジョンに案内してくれます。\n　\n展望室にいるダウンロード傭兵に話しかけると、\nその傭兵が加わったパーティで\nＥＸダンジョンへの冒険が始まります。\n　\nＥＸダンジョンでは、よりレアなアイテムの入手が\n期待できますが、さらなる強敵が待ち構えています。\n準備を整えてから挑みましょう。",
-  "en": "Only download mercenaries know the way\nto hidden EX dungeons. Each can guide\nyou there once. Talk to one in the\nLookout to enter with that mercenary in\nyour party. Rare treasures and powerful\nenemies await. Prepare before setting out."
+  "en": "Only download mercenaries know\nthe way to hidden EX dungeons.\nEach can guide you there once.\nTalk to one in the Lookout to\nenter with that mercenary in\nyour party. Rare treasures and\npowerful enemies await. Prepare\nbefore setting out."
  }
 ]
