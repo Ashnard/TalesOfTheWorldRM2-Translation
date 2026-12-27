@@ -1,0 +1,842 @@
+{
+  "quest.2870": {
+    "source": "48fcebaf5dd0edcbf426dd28184d30bfe77e7aa4f91a1b9ebba17acb59e85697",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Skeleton"
+    ]
+  },
+  "quest.2880": {
+    "source": "9ee476ca6b805ed780fc8795e4dc67120c4ad1c13291512ebb520417f582811e",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.2890": {
+    "source": "6210950335aff484717c39af12240228abdf4cd140c47237165a8419b5b3bb0c",
+    "state": "draft",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "quest.289c": {
+    "source": "2077f2f2e6a250fee7a0e3ab3820d393fedbb4e4baa4f53575171e69679467cb",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 1"
+    ]
+  },
+  "quest.28a4": {
+    "source": "f3dce5aff484eb7f66306bf74ae397642babab187207c1705d73fac8dd7fc324",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Wolf"
+    ]
+  },
+  "quest.28b0": {
+    "source": "3177783010c4162d5c6a9eb164509ddac0c7ea3a1d81245f7fff268d947dfa11",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.28c0": {
+    "source": "14969b45181a9b114fc9d5d08dcb0b167212384af618753d0e9e657d20dea375",
+    "state": "draft",
+    "paragraphs": [
+      "Reid"
+    ]
+  },
+  "quest.28c8": {
+    "source": "c96eda87ad881f58bdf9a042fd3ba0aa1809caac8c8b87101546c34b39d22635",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 1"
+    ]
+  },
+  "quest.28d0": {
+    "source": "6137817c107bf210a80a678e1f0f55422953b6e0a078dfaac3ba0e57373196fc",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Water Bat"
+    ]
+  },
+  "quest.28e8": {
+    "source": "9bff43e591f923677561ff22823bc58a279e0dc2a33511c6d39bb9ea15aadcf9",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.28f8": {
+    "source": "3bb150b5b432f63e6a8684efc44aa94a868107d136e0dd384cbb10b5485d217f",
+    "state": "draft",
+    "paragraphs": [
+      "Stahn"
+    ]
+  },
+  "quest.2900": {
+    "source": "1ea8c36256151e3c9184fcbc2ae1a6b7e22f86721c99bbe0fb0ac063205cffc0",
+    "state": "draft",
+    "paragraphs": [
+      "Niveles 1 a 3"
+    ]
+  },
+  "quest.2914": {
+    "source": "3d2e7e51e851cbd669d444eb315ebe053390cb56f51576d3229de2c1ff6b7d1b",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Axe Beak"
+    ]
+  },
+  "quest.2928": {
+    "source": "16b734f91916eafebc0cc6a2fb8c875b00f8f98e04250d270f9ee702eeb32379",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.2938": {
+    "source": "f40814c4945007729ef8a7e145a72a5b03f23336bfb82937a0d1aa6bddfc6ea8",
+    "state": "draft",
+    "paragraphs": [
+      "Lloyd"
+    ]
+  },
+  "quest.2940": {
+    "source": "58e5432640fee92abc784f7f082e42a986e18fe44895e6cf8a26b6314e319466",
+    "state": "draft",
+    "paragraphs": [
+      "Niveles 1 y 2"
+    ]
+  },
+  "quest.2950": {
+    "source": "9143d19d4bfbe1fc7544cb57171c82c46a33b458f979d40f125a34f49511cfa6",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Rockle"
+    ]
+  },
+  "quest.2960": {
+    "source": "ea747274c070223b3e133b15aec49cc4d1adec82c5f4d4cf71a614478da2e960",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.2970": {
+    "source": "cea597c38970c72de14fac58ee8c3b469e356517b336a6b822efa3dab4e5d6d9",
+    "state": "draft",
+    "paragraphs": [
+      "Luke"
+    ]
+  },
+  "quest.2978": {
+    "source": "ee0d031e2c25e9148fde792a2832ca695ef5fa37ad5a50a22b4d312e38d9cf95",
+    "state": "draft",
+    "paragraphs": [
+      "Niveles 1 y 2"
+    ]
+  },
+  "quest.2988": {
+    "source": "09ab6100c2f1b944ce657c66d81f0a820d7910473daab939cb4aef81e7eeb84a",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Gargoyle"
+    ]
+  },
+  "quest.2998": {
+    "source": "8ea12f93079adcd567f5190ea99434e4eb08a525b5342a5dc6b7088342dc8eff",
+    "state": "draft",
+    "paragraphs": [
+      "¡Los cuatro!"
+    ]
+  },
+  "quest.29a8": {
+    "source": "c5274d1c7113a348c11bbbf5d1b8cfa5bd74dc13cc5e99fb40c6870ccd31156b",
+    "state": "draft",
+    "paragraphs": [
+      "Leon"
+    ]
+  },
+  "quest.29b0": {
+    "source": "85dcf0b2162f379c2214a9ff0911f25969e8939dbcf4bacd3c2e1510df30afaf",
+    "state": "draft",
+    "paragraphs": [
+      "Niveles 1 y 2"
+    ]
+  },
+  "quest.29c0": {
+    "source": "4911b815196cef12374c337bf2e15d550783991ab4ac9591aa4838f5eef1d189",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa el coral burbuja"
+    ]
+  },
+  "quest.29d8": {
+    "source": "7ef744e04c87714cce06e9958c4e8df080d357d36e41c0fa68dbf091f2212530",
+    "state": "draft",
+    "paragraphs": [
+      "El coral"
+    ]
+  },
+  "quest.29e4": {
+    "source": "7021b98d8c957e2fd0776b659c97bc9820f930b35afdadb9f78786d23015c16d",
+    "state": "draft",
+    "paragraphs": [
+      "Sid el científico"
+    ]
+  },
+  "quest.29f8": {
+    "source": "c3902cd5b9c0028e2f35b163e2b06720adfe1a707237c2279a3d6ed2778a8247",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 2"
+    ]
+  },
+  "quest.2a00": {
+    "source": "1a0db805653237ff0b3e09bfc771000b6531797b37971e5540ac411e2a8a77a0",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa las raíces del Árbol"
+    ]
+  },
+  "quest.2a18": {
+    "source": "c568ad07c0c368841b2c8dab4fcb9c70522922c845ca6700cecd738f08ee9623",
+    "state": "draft",
+    "paragraphs": [
+      "Las raíces"
+    ]
+  },
+  "quest.2a28": {
+    "source": "5202450fface0c67e4037775325a9557041384af689e194848c3f77af47f119c",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.2a34": {
+    "source": "7dc4d5d087f2eb7fe6e73cac125f15d72394ffc046392e0a4d5ccf66696d83ff",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.2a48": {
+    "source": "613cdcd7a9871d12b351ae013904943ecf36bccaa0bc70aec8a987605cb2c28f",
+    "state": "draft",
+    "paragraphs": [
+      "Mide la energía volcánica"
+    ]
+  },
+  "quest.2a64": {
+    "source": "a972deacc82d358d7588aad9d1b329b9998d05d061bdfc1023c8e33b7432bed5",
+    "state": "draft",
+    "paragraphs": [
+      "Geología"
+    ]
+  },
+  "quest.2a74": {
+    "source": "3c62e35fd6b6c6463fee3e43ce8f7f521fdd37000909ea541c8ebd4185679952",
+    "state": "draft",
+    "paragraphs": [
+      "Sid el científico"
+    ]
+  },
+  "quest.2a88": {
+    "source": "b354c7d5d29fe47408c83a3495ad0024a0bccce70e08a8d3cc08a3e307692661",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 5"
+    ]
+  },
+  "quest.2a98": {
+    "source": "d1271136f4e376047ad26316b6c3d0bbf16224dbaca1089830df26d06e9616b7",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa la zona de purificación"
+    ]
+  },
+  "quest.2ab0": {
+    "source": "8be7b2cd00ce1c9d5fc224aba989d8df91d9b15b282e46180a60730f4a9b10c3",
+    "state": "draft",
+    "paragraphs": [
+      "Un favor"
+    ]
+  },
+  "quest.2ac0": {
+    "source": "9cbbba35d690692af9aceba49901a2a3e563b674cd42aa0ab5bf363d8ffb77e5",
+    "state": "draft",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "quest.2acc": {
+    "source": "8ef20ea6c1e200cbe7c970ec553c03e9e4d05acf63881ec8fd72d58cc93fddde",
+    "state": "draft",
+    "paragraphs": [
+      "Zona de purificación, nivel 2"
+    ]
+  },
+  "quest.2ae4": {
+    "source": "297bd37a5999e9b086c4b2eb1a263f8d0f6c33b576729292cc19197407d1401c",
+    "state": "draft",
+    "paragraphs": [
+      "La puerta del inframundo"
+    ]
+  },
+  "quest.2af8": {
+    "source": "5b7b263a26a324172dd8585cb580c5cab8746d065961030df91a56292e12b2a3",
+    "state": "draft",
+    "paragraphs": [
+      "Un favor"
+    ]
+  },
+  "quest.2b08": {
+    "source": "168c8d33730ef83879f519b5ecd64b5234fdd694faacb97880df6c23a8fb0884",
+    "state": "draft",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "quest.2b14": {
+    "source": "292411e581793182c68bb0434d0f41447073c665636fd72b318e2aff5c9a4d06",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del inframundo (2)"
+    ]
+  },
+  "quest.2b28": {
+    "source": "d02d5521560fe7e0bed44fa249f00492cf3946b5b13ba80b92e7f54120aadea9",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa las ruinas submarinas"
+    ]
+  },
+  "quest.2b3c": {
+    "source": "3ace0babb628c52202d6072968df34b90d3f7421731a9a81fffe61c58909bcee",
+    "state": "draft",
+    "paragraphs": [
+      "¡A las ruinas!"
+    ]
+  },
+  "quest.2b4c": {
+    "source": "1559bef16e8174ccf8026a81bbc7268b53a912f062fffed4975331dc80e7b282",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.2b58": {
+    "source": "56351a38a0c358adcdce883ce8ad83efe7a73ea31bcadc4ac5127ed0d18c8878",
+    "state": "draft",
+    "paragraphs": [
+      "Sala lunar del nivel 6"
+    ]
+  },
+  "quest.2b6c": {
+    "source": "a05a5163bf8110a7d9b4c74566cacfa483d2fb7660f526cc45b5e08d3b456812",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa la Puerta del Sol"
+    ]
+  },
+  "quest.2b80": {
+    "source": "34c01d6542b6aef9cc42dd0145e1483746f7dd3476ddbaeacc81e1926abea037",
+    "state": "draft",
+    "paragraphs": [
+      "Un favor"
+    ]
+  },
+  "quest.2b90": {
+    "source": "04849f37142fab012a2530c2706281646038d95a19d1f422b8fbc08d4c2443e0",
+    "state": "draft",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "quest.2b9c": {
+    "source": "e5826a04c98aabaf23a3e958b9c8259229b0b8077f9bad2176c2e13fcaf20663",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del Sol, nivel 2"
+    ]
+  },
+  "quest.2bb0": {
+    "source": "9f7d71e862380ea2c0fa8915f466890ec7502d7130abce94ca963a0485fdb07b",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa la sala del Árbol"
+    ]
+  },
+  "quest.2bc8": {
+    "source": "d32d33467a926da583de41683a7e670aa5d445afbd5a61db61c3c51c08bd0463",
+    "state": "draft",
+    "paragraphs": [
+      "Geología"
+    ]
+  },
+  "quest.2bd8": {
+    "source": "c20537f014a064fadf08816680ead30d2329218eb9516f55e5556b58649004ac",
+    "state": "draft",
+    "paragraphs": [
+      "Sid el científico"
+    ]
+  },
+  "quest.2bec": {
+    "source": "a991013c42f257f00e1acf5c9bd5d74966d9b1bd7f8644a570994cad93e38a3c",
+    "state": "draft",
+    "paragraphs": [
+      "Sala del Árbol, nivel 2"
+    ]
+  },
+  "quest.2c00": {
+    "source": "e7f423e3ce62813a223516b512807436cdf34b8230042fa0104f71a71ff6c1c5",
+    "state": "draft",
+    "paragraphs": [
+      "Revisa la roca silbante"
+    ]
+  },
+  "quest.2c10": {
+    "source": "234ac5e2e3f8dce42fd9f6db545a734ecdb2e9ef90dd3412cbad12d4f9ec9d5d",
+    "state": "draft",
+    "paragraphs": [
+      "Geología"
+    ]
+  },
+  "quest.2c20": {
+    "source": "666fee55652aaa2267042b7f6ade2b8fcd51df10e735b4cbf0d48a91a802dbda",
+    "state": "draft",
+    "paragraphs": [
+      "Sid el científico"
+    ]
+  },
+  "quest.2c34": {
+    "source": "cb575e2027a6bc7dd52b5dff3237fc55b189c4a67753ebf405e990ee938ac2af",
+    "state": "draft",
+    "paragraphs": [
+      "Roca silbante del nivel 3"
+    ]
+  },
+  "quest.2c44": {
+    "source": "4e781f6601a91782c07f1cde13c71ff19339a3298d3113aa8d0161aec535eb31",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Barbatos"
+    ]
+  },
+  "quest.2c54": {
+    "source": "9cb33cb730001fc5801cd8b28a86479107131e4f11e4518e7160239b20f4f42b",
+    "state": "draft",
+    "paragraphs": [
+      "Barbatos"
+    ]
+  },
+  "quest.2c60": {
+    "source": "9b4e4705567036d4464a277afdcccc044cb7320ffeaa6f9d29416df3ce474e68",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.2c6c": {
+    "source": "86f7721c272e6ba030982e5c8bd9369893a011590e9576ce8a891d5e0e8f0503",
+    "state": "draft",
+    "paragraphs": [
+      "Callejón sin salida, nivel 1"
+    ]
+  },
+  "quest.2c80": {
+    "source": "3515bd786ed21208be5d46d2666799cb1d2f07cd10b2828b0a26dbc6a5d974b7",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Barbatos 2"
+    ]
+  },
+  "quest.2c94": {
+    "source": "ecc2b2c06dc1263fb5908b11644055ab1b6e9bd53faa6b900b70dc58b4bef15d",
+    "state": "draft",
+    "paragraphs": [
+      "Barbatos 2"
+    ]
+  },
+  "quest.2ca4": {
+    "source": "10b73f6aad5cc999fea5837d87d3184ad55e092f15f5601565d9e6dbc8133560",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.2cb0": {
+    "source": "f91b0245ed6c34c3ef449b934222291a79673298d0a7438af266617cb021dadb",
+    "state": "draft",
+    "paragraphs": [
+      "Río de los muertos, nivel 1"
+    ]
+  },
+  "quest.2cc4": {
+    "source": "4a4abf1c6b913075f66585a219f28c483eb8f28564f8f2a18b2ab5ecf313fec9",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Barbatos 3"
+    ]
+  },
+  "quest.2cd8": {
+    "source": "18df2376a539ce547297aaefa5744ce5a8d055bec83d8ef5a908481197444c1b",
+    "state": "draft",
+    "paragraphs": [
+      "Barbatos 3"
+    ]
+  },
+  "quest.2ce8": {
+    "source": "cdf9a4395678679dc26a4bae6e12b8c2f14701bf0cf6c1616c178c44150ded28",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.2cf4": {
+    "source": "2a75a419ab23fab0448796d763a4bc0cf8e2e55e53a5e2490e932d463d82ef33",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 5"
+    ]
+  },
+  "quest.2d04": {
+    "source": "b681bd750ce9ae71d0df99687f309284637163659b3f112f7dd0194f16ee6428",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega cobre"
+    ]
+  },
+  "quest.2d14": {
+    "source": "474d18071b921127bc2646c051954f8efeba64b66a6175ef2580aa7a90c0177d",
+    "state": "draft",
+    "paragraphs": [
+      "¡Urge cobre!"
+    ]
+  },
+  "quest.2d20": {
+    "source": "8e069c1c9dbe591c7f22b437fe7461a9ce3884e6cf9256b3922c5b03e56d7ce7",
+    "state": "draft",
+    "paragraphs": [
+      "Smith el herrero"
+    ]
+  },
+  "quest.2d38": {
+    "source": "f022236bde43e2d5cb4c5305d0b126c22e307f0de5c4b429256f53954781a839",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega hierro"
+    ]
+  },
+  "quest.2d48": {
+    "source": "e8929d325004450c0bf4d5d4d1841c06e604607e45f2c27e9a8ab5274d139cde",
+    "state": "draft",
+    "paragraphs": [
+      "¡Urge hierro!"
+    ]
+  },
+  "quest.2d54": {
+    "source": "9fdf3aaf6dfe36f070c5ccdada5208da8639b22705e2324d262b0ba4c4b16c1a",
+    "state": "draft",
+    "paragraphs": [
+      "Smith el herrero"
+    ]
+  },
+  "quest.2d6c": {
+    "source": "5cd8bab146a83b5aa7afdf223858753a249d8c72b9ac456bd0b6cae86e01211c",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega acero"
+    ]
+  },
+  "quest.2d80": {
+    "source": "263d7bcdb211185454a6ee54662c182bbbbeef052fe840c63b9eeddcffefdb85",
+    "state": "draft",
+    "paragraphs": [
+      "Pura pasión"
+    ]
+  },
+  "quest.2d90": {
+    "source": "24ab1ad19bdf525a3a6db71d84969c802f72ba25a9558244a8701a759b86c3de",
+    "state": "draft",
+    "paragraphs": [
+      "Tact el metalero"
+    ]
+  },
+  "quest.2dac": {
+    "source": "3dfbbb52d861a5cb20fa878cbef6cd47f4f280c293cc3e6402d4fa283c1eebef",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega plata"
+    ]
+  },
+  "quest.2dbc": {
+    "source": "9c0fc576956f442b79a7d405d48eebedc67084515740776fcf454dfd7704e2bb",
+    "state": "draft",
+    "paragraphs": [
+      "¡Urge plata!"
+    ]
+  },
+  "quest.2dc8": {
+    "source": "b58cd0b2d5ab4b6c15aa3d43cbb34d1d795c8c3eea37a6ec82533bbd05dc8698",
+    "state": "draft",
+    "paragraphs": [
+      "Smith el herrero"
+    ]
+  },
+  "quest.2de0": {
+    "source": "8a70ba2dc4f5d10cc5e92076ed310e9e5da5f6b76404a9c2835e0d1dd10f93ba",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega oro"
+    ]
+  },
+  "quest.2df0": {
+    "source": "9e68d2cb112022aa57e84244a8673ffa3fed245dde464fce36c7cf75595fe687",
+    "state": "draft",
+    "paragraphs": [
+      "Pura pasión"
+    ]
+  },
+  "quest.2e00": {
+    "source": "7186431aa3cdb6aa149a4e6c9bd4ac0e8d7205984f3c64f91fd77b81006fcde4",
+    "state": "draft",
+    "paragraphs": [
+      "Tact el metalero"
+    ]
+  },
+  "quest.2e1c": {
+    "source": "7d4c5d3a39155559dddeef6140e1c00f73b24a061f2bac3781535cc3d00c8972",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega platino"
+    ]
+  },
+  "quest.2e30": {
+    "source": "25a6d36f34bac337841e59080881b4c22819b6e3034d5a1c61ec1a648d9c005b",
+    "state": "draft",
+    "paragraphs": [
+      "¡Platino!"
+    ]
+  },
+  "quest.2e40": {
+    "source": "f97fc1879343f53f369ea56158eef5d11761aa6ae6912a6e5faaa07b83418db8",
+    "state": "draft",
+    "paragraphs": [
+      "Smith el herrero"
+    ]
+  },
+  "quest.2e58": {
+    "source": "aaf9947f8ca182fcf16295c9db32756c6533f37f848eb7d99b5b1d06a7b6778e",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega mitril"
+    ]
+  },
+  "quest.2e6c": {
+    "source": "4cb951825dcf43e94f46ab4a648eb8800738c22e6b9a05f555358c3396a14e7f",
+    "state": "draft",
+    "paragraphs": [
+      "¡Urge mitril!"
+    ]
+  },
+  "quest.2e7c": {
+    "source": "edc5fc077345db133e192204f56b994b5fffecbb2f55723eda86febb227067b7",
+    "state": "draft",
+    "paragraphs": [
+      "Smith el herrero"
+    ]
+  },
+  "quest.2e94": {
+    "source": "26673e354a5b162f4d77d836d01aa23fce364d206f60e35388de0cad15b33ff7",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega ópalo"
+    ]
+  },
+  "quest.2ea8": {
+    "source": "0168090ea3a99935c8acd70136634efe003f91d6dc7cc725eac4261725422186",
+    "state": "draft",
+    "paragraphs": [
+      "Gema feliz￥"
+    ]
+  },
+  "quest.2eb8": {
+    "source": "27a60ff49a95f9b5d67c29f07dd42222c6e5c7d6854356c703b83ec71cdbeeeb",
+    "state": "draft",
+    "paragraphs": [
+      "Liz la alegre"
+    ]
+  },
+  "quest.2ecc": {
+    "source": "a5dbf7b99c55882156accfe2957cb0b9462115b6ce059fee3497944e9ee91d6e",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega amatista"
+    ]
+  },
+  "quest.2ee4": {
+    "source": "f7eb053b07e217752161d6b14e769e6bc1bf5ca400e5ba3384b7511994b0cea8",
+    "state": "draft",
+    "paragraphs": [
+      "Mímame￥"
+    ]
+  },
+  "quest.2ef4": {
+    "source": "d2c97f21514b2a485436bbb1de8269b81c23a3385c3256c0eceabdc62c286d49",
+    "state": "draft",
+    "paragraphs": [
+      "Lady Butterfly"
+    ]
+  },
+  "quest.2f10": {
+    "source": "fbf1371d361d8a991d87ce9f1ce959924e775286a34feb47f658eaeffd1e374b",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega granate"
+    ]
+  },
+  "quest.2f28": {
+    "source": "89a8ea13fef5b414f73114a309568447234ea108a309a97ef7e02fc2b4d42e5b",
+    "state": "draft",
+    "paragraphs": [
+      "Gema feliz￥"
+    ]
+  },
+  "quest.2f38": {
+    "source": "c6b7d7006b22d71adbda13fd59cf66354aa4c2ad062d09e8a93d8aab01de92d6",
+    "state": "draft",
+    "paragraphs": [
+      "Liz la alegre"
+    ]
+  },
+  "quest.2f4c": {
+    "source": "e9149af36f4d15dad152712a3ce5996f176b1c7385903d92a36818e22bb0e7eb",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega aguamarina"
+    ]
+  },
+  "quest.2f64": {
+    "source": "6c03df0b43dce41b0e49b4ffd891f5db5a40ad30b0cfef392a9e2b1a6792093b",
+    "state": "draft",
+    "paragraphs": [
+      "Mímame￥"
+    ]
+  },
+  "quest.2f74": {
+    "source": "4029d390c91068ab73d9676becaeaa9511989d9ea3d9914747f6866bee8f3c75",
+    "state": "draft",
+    "paragraphs": [
+      "Lady Butterfly"
+    ]
+  },
+  "quest.2f90": {
+    "source": "164e1444b22e04b0d3ee3cd0ac70f8819a944734544988cc0e04b67fb455398b",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega esmeralda"
+    ]
+  },
+  "quest.2fa8": {
+    "source": "20523c210ea854434ccf19147e2f3f341da1d022a2f66b7e2ba65c3ab26b0f04",
+    "state": "draft",
+    "paragraphs": [
+      "¡Viva el lujo!"
+    ]
+  },
+  "quest.2fb8": {
+    "source": "a10cf3fa75dc23fe7977e548bfe6621a80f917422873a001b10b5dc1d4eacde4",
+    "state": "draft",
+    "paragraphs": [
+      "Pierre el noble"
+    ]
+  },
+  "quest.2fd0": {
+    "source": "a444d65ae98a00a59ac969520a72eceec20c31dbfeafd8c9b9afc4f27b7e17c0",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega rubí"
+    ]
+  },
+  "quest.2fe4": {
+    "source": "a96e40bc5cd75d77d6c82a1ab54eb88e99f28e83f82d09cfeaa974a9fd5b8ab5",
+    "state": "draft",
+    "paragraphs": [
+      "¡Viva el lujo!"
+    ]
+  },
+  "quest.2ff4": {
+    "source": "5c6784f19255ea43a9106527260b207ce82baa5814d833a371e8d07e816b1cfe",
+    "state": "draft",
+    "paragraphs": [
+      "Pierre el noble"
+    ]
+  },
+  "quest.300c": {
+    "source": "81e528e8836e7e2b79949f8c537725f9397857fa89599a33531eb3467400b349",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega zafiro"
+    ]
+  },
+  "quest.3024": {
+    "source": "7a8df3cb53ee3179a7767415b444a84961c09ccb353805913246b03c4e7d7166",
+    "state": "draft",
+    "paragraphs": [
+      "Mímame￥"
+    ]
+  },
+  "quest.3034": {
+    "source": "9e19896788f44d11566c6bd87444af5a7789dd845756c839582bcd767c06d795",
+    "state": "draft",
+    "paragraphs": [
+      "Lady Butterfly"
+    ]
+  },
+  "quest.3050": {
+    "source": "66e092aaf651da1824c5db7276e2f33f2238855380402bd0f37b424d2b5a49b1",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega llave de plata"
+    ]
+  },
+  "quest.3064": {
+    "source": "96b0d54bca9b75fb2714b566338deb7e79ca2cf2b2be80a35b7ac5da6ed07290",
+    "state": "draft",
+    "paragraphs": [
+      "Llave rara"
+    ]
+  },
+  "quest.3074": {
+    "source": "4b7da104bd07809ba3bdb73a7bf82fe2af065c467f3034cffdc645d2ea1c7e04",
+    "state": "draft",
+    "paragraphs": [
+      "Biff el matón"
+    ]
+  },
+  "quest.308c": {
+    "source": "1a89d61a128b8856bfa8ea512bfbd5692fc720797db61c69d94d089870f190b9",
+    "state": "draft",
+    "paragraphs": [
+      "Entrega pico de plata"
+    ]
+  },
+  "quest.30a8": {
+    "source": "f37f1e1f0234d6f27571f1f3d7d610357eefa717faabde3defb1106217fbb728",
+    "state": "draft",
+    "paragraphs": [
+      "Fiebre minera"
+    ]
+  },
+  "quest.30b8": {
+    "source": "52d6e7af0be0810715660d8a1bfbc42edc7adebf9708a0f8f120a887678737e7",
+    "state": "draft",
+    "paragraphs": [
+      "Biff el matón"
+    ]
+  }
+}

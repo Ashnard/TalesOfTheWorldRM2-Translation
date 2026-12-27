@@ -1,0 +1,618 @@
+{
+  "quest.6b84": {
+    "source": "41cebb1c954efe8137237641241a64c8782c6fa0abccb6cd70ef8f91c535bd36",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6b90": {
+    "source": "657cc881574bff29bfa1ddecda2505be92ff6818155f323bdc176e9f7f7df8c1",
+    "state": "draft",
+    "paragraphs": [
+      "Sala lunar del nivel 6"
+    ]
+  },
+  "quest.6ba4": {
+    "source": "ce4b5e45feb2431f2b53e89a5d0cf7daa56b6a5f23c4f0ad78ab211fef8de671",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Cazador"
+    ]
+  },
+  "quest.6bb8": {
+    "source": "349b1b0c505079eff1b6d19b52dd6943ec3a3ccab1ab7c83913dcbe32fa763e0",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6bc4": {
+    "source": "7126335610368d1bb5a89fdfb42ff51d999a0d3830664b1ce1e2c097fc4085da",
+    "state": "draft",
+    "paragraphs": [
+      "Río de los muertos, nivel 1"
+    ]
+  },
+  "quest.6bd8": {
+    "source": "62d9a42964a81a4fb7b861271b9dcd30e9fc0968f9bbf920173b09726072a368",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Ladrón"
+    ]
+  },
+  "quest.6bec": {
+    "source": "85f23aaa09f31b877ad04295bd0cdd38f5f5dba627064f45ddf1958e50788b8c",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6bf8": {
+    "source": "89ff99aebb1be9a7ae7765121afeb84ec3883ae7a9e97df9e8dc62844848aa95",
+    "state": "draft",
+    "paragraphs": [
+      "Cantera del nivel 2"
+    ]
+  },
+  "quest.6c0c": {
+    "source": "a762f0d59fd2f98d76dbcea6306065227076e669806a31b576842363f064034a",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Ninja"
+    ]
+  },
+  "quest.6c20": {
+    "source": "951dfe85d037507937929d0c64e799911e0d452bd0725f68e00d81f9572b01e6",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6c2c": {
+    "source": "780b212617f01b4cf4238b18ea5db9804674b1e3f7f37267c51fa90f5139bc10",
+    "state": "draft",
+    "paragraphs": [
+      "Sala lunar del nivel 6"
+    ]
+  },
+  "quest.6c40": {
+    "source": "a28394075155c00fc958e22ba70b27567e498c36ffb95d7310bbc56f4b621355",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Mago"
+    ]
+  },
+  "quest.6c58": {
+    "source": "49c0d2051f49d100d2e03cbc64aca58a28d9524f7e09d27c714b46486bf0c89d",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6c64": {
+    "source": "3efa41d931991ac95a02fde755080f351ae4f32e6635ba95f26de067feb30fae",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.6c78": {
+    "source": "9fe54abf26d78e7c0ba19feadc75d44ecb40ef351f11a360ff8142c2e79be254",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Clérigo"
+    ]
+  },
+  "quest.6c8c": {
+    "source": "5df8eaad0497e5b4c29ce80e543c08b6ffad6d0744287bfd3f04b9a5b025bdd8",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6c98": {
+    "source": "a2a6d48ccc187d41c7cac9e30b50e5aa54be3b3e7a88806353a7c7e206abe34b",
+    "state": "draft",
+    "paragraphs": [
+      "Fondo del nivel 3"
+    ]
+  },
+  "quest.6ca4": {
+    "source": "ef00444df0579364fdcfaf5148217c744c1bdb27368e33e455fc97fc4d561fa7",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Obispo"
+    ]
+  },
+  "quest.6cc0": {
+    "source": "ec2db2db9fe5a629ccbae9cb04ee8a117cd8dc5103b9a5cc36fdb27bc658728d",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6ccc": {
+    "source": "c1ced6abe236a7d8971dc1987669a5ba2b2b7687f4e0f14d8d364bb428244535",
+    "state": "draft",
+    "paragraphs": [
+      "Sala azul del nivel 2"
+    ]
+  },
+  "quest.6ce0": {
+    "source": "fc848a7bb49c1c266f430c7fc0678af33648b0d12dc48810252c13fd7fed1731",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Dos espadas"
+    ]
+  },
+  "quest.6cf8": {
+    "source": "e36ff00d55bcd1ff431c23765ee830aa3646c77574b4a5cb11350cf028fd6101",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6d04": {
+    "source": "484d5387d21dfd462d799dd9517d107343347e3fa5deaa23431b0a10a510a9cc",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.6d18": {
+    "source": "5ebc2e38c6f55411aba6d544215dd879912ca447a6d50b3bc27aa58e63bee371",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Espadón"
+    ]
+  },
+  "quest.6d30": {
+    "source": "a73f995c48d276a89a8b61607f7bbb34184b9589b70dcf776068ac07907e29b8",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6d3c": {
+    "source": "c68cc297832a6cc2cba2ffe2967b6af5643a8f6175cca0579249e5732da9397b",
+    "state": "draft",
+    "paragraphs": [
+      "Cantera del nivel 2"
+    ]
+  },
+  "quest.6d50": {
+    "source": "cd88d6c0e0ff9de646eee993fbb6d8cc4988eb46e885791c800558bf94312d4e",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Monje"
+    ]
+  },
+  "quest.6d68": {
+    "source": "2898c58ef5d90259f48fb28282535a3850a0e0c29c61bcf0c540e505555e9d19",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6d74": {
+    "source": "37553840e7dee528541596efd45907cc956d784527a67495538065dd14ee621e",
+    "state": "draft",
+    "paragraphs": [
+      "Río de los muertos, nivel 1"
+    ]
+  },
+  "quest.6d88": {
+    "source": "3133347dd0022fd8a6422590d26a236778486908f60f70a6e40ad3f893b9582f",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Pirata"
+    ]
+  },
+  "quest.6d9c": {
+    "source": "25246c2b37e27d0f61eef2306adf239c80df3716a78e2ad1acc692ac207744cd",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6da8": {
+    "source": "e39bdf4d30a11ba9395df30f5eafc43d96e59b52c9c903ceece88f4c4e890de0",
+    "state": "draft",
+    "paragraphs": [
+      "Cascada helada del nivel 1"
+    ]
+  },
+  "quest.6db8": {
+    "source": "79c2b6caf008c5ebd9b14a96e7c11462fa2f8771601118ffdb9df0771a964a49",
+    "state": "draft",
+    "paragraphs": [
+      "Luz radiante: Paladín"
+    ]
+  },
+  "quest.6dd0": {
+    "source": "717c238ca43c3f5239484dae6396a5d692e2f07ec52719130d49380183fb4c28",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6ddc": {
+    "source": "524afead21fef95e04fa74969b9511d1c2a08fa2d6d3d838e0568becf5f8d439",
+    "state": "draft",
+    "paragraphs": [
+      "Sala oeste del nivel 2"
+    ]
+  },
+  "quest.6dec": {
+    "source": "e48afbd441064512d99e9962d4280fdb97fa67b865625a50d8d19bd375a310ae",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Guerrero"
+    ]
+  },
+  "quest.6e04": {
+    "source": "35a156093b97edf7035d4e5c04a567a6d74bdd4f10e17535fd25b96eea20a756",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6e10": {
+    "source": "bcd263bf79d3d204e80c462629a4ddca7bec9f82c849599e5208b900a0204955",
+    "state": "draft",
+    "paragraphs": [
+      "Cascada helada del nivel 1"
+    ]
+  },
+  "quest.6e20": {
+    "source": "59c36afc8433c0f9d9a7e8edd5f2d0e88f7d92e97474fa44bf20af0dad4b8923",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Espadachín"
+    ]
+  },
+  "quest.6e38": {
+    "source": "f43a39865450ceb984a4ff56852bcc16a752845718625b16e6bc7f10d56492c4",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6e44": {
+    "source": "b80e08c116a9404e2678ce710c2a8481f3d23c1f0c356e52fd38b275efb9f8a1",
+    "state": "draft",
+    "paragraphs": [
+      "Fondo del nivel 3"
+    ]
+  },
+  "quest.6e50": {
+    "source": "0e73d8986278e80ade7516097e1935cc2aab73cf2e1513ffccf753cc71b9553b",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Hoja mágica"
+    ]
+  },
+  "quest.6e6c": {
+    "source": "7a25fcb8169a75150a1717b5cbcec294590fa391e9ae3beb0a89a2be8f1d4b3f",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6e78": {
+    "source": "a6d914dd0b0afd053d129660089995f1aea3dd663f54c968f73d758b9b861484",
+    "state": "draft",
+    "paragraphs": [
+      "Sala este del nivel 2"
+    ]
+  },
+  "quest.6e88": {
+    "source": "bf3ff9b46c2f92fdeb8ea12e801517c4a3e5394d37a8434fa5daf4122c3248ee",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Luchador"
+    ]
+  },
+  "quest.6ea0": {
+    "source": "d44c82714780fe36b93687eb77ab619374c2e5a226309bad7eab0097c89e2392",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6eac": {
+    "source": "8ab4ccf4713e7170d9251c702c8bd6e6f1ec5b92b00faf90de855bcdaae1786c",
+    "state": "draft",
+    "paragraphs": [
+      "Sala lunar del nivel 6"
+    ]
+  },
+  "quest.6ec0": {
+    "source": "259e2819a06c3038ee6df9d3f1f16dd0149347653d34cf57c3efc5db56943417",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Cazador"
+    ]
+  },
+  "quest.6ed8": {
+    "source": "65466c74429a9dea662fa2b4be7267afecd7ebe512e2938fdb8fd9e3f8a8e9c1",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6ee4": {
+    "source": "c235d6d219980971dff077299c08ad757ccb0b4931850dd591efc7d65f55fd95",
+    "state": "draft",
+    "paragraphs": [
+      "Río de los muertos, nivel 1"
+    ]
+  },
+  "quest.6ef8": {
+    "source": "c39ea03f6028de0e50754a65c71d716020e1d3bb2c5e0981b837e3a96cdfa21a",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Ladrón"
+    ]
+  },
+  "quest.6f10": {
+    "source": "a0ec6296bc95e3b8143e79e10d57b8c5c7a533684c40a1f57f901e5bf5d6dce8",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6f1c": {
+    "source": "781cc1a49cc0cd117b8549b1ee6f122717d67b155978990439846cf1ca70cdbe",
+    "state": "draft",
+    "paragraphs": [
+      "Cantera del nivel 2"
+    ]
+  },
+  "quest.6f30": {
+    "source": "69cc85bf54b266623159b679850dd60e49c97975955d444d699e492494dad9fd",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Ninja"
+    ]
+  },
+  "quest.6f48": {
+    "source": "db930a8667d27ba385910f61090ec1a65b26f5101bdc45e9c5b70712beb299a2",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6f54": {
+    "source": "92ee3a75df6f807f369851f7d83111407f3209f891259bdebe953c1075cb613f",
+    "state": "draft",
+    "paragraphs": [
+      "Sala lunar del nivel 6"
+    ]
+  },
+  "quest.6f68": {
+    "source": "f4c24259dcd15ebc868042b3564d7b69bdacacf8a4ae6081ad791a91ae91fe22",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Mago"
+    ]
+  },
+  "quest.6f80": {
+    "source": "e073d04200708fc3bc9e088104b1e0d96de7bf525d2f804cd9a7ecda2f1c3f97",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6f8c": {
+    "source": "843e751ade2a6082fceb935200e6024a408f76174b3ed294bcad1803ddbd9ad6",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.6fa0": {
+    "source": "b55b7c0bdd8a6a52f3120d42725c8692edb3d0bd1abcd1fcc42927b8406be246",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Clérigo"
+    ]
+  },
+  "quest.6fb8": {
+    "source": "3f58f61041859399559522b61385b21db134ad3544929493fafc6a99317f3f51",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6fc4": {
+    "source": "9777737221d243b638dcb942b4f4e8598390890f90e7b225986339afcc252d4d",
+    "state": "draft",
+    "paragraphs": [
+      "Fondo del nivel 3"
+    ]
+  },
+  "quest.6fd0": {
+    "source": "98b4a30989c9d571d3c55de4ca9daa4a67453cbf8c9624b8be57c3c9c9031edb",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Obispo"
+    ]
+  },
+  "quest.6fec": {
+    "source": "4ba8f8d83cfa8b87cb665fdfbe878364f91b5fb9b29bd25e2f20a09e988e9023",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.6ff8": {
+    "source": "562d74483f5f235a202a2184959e23bc624e473a748b365b8cf57fe37735c537",
+    "state": "draft",
+    "paragraphs": [
+      "Sala azul del nivel 2"
+    ]
+  },
+  "quest.700c": {
+    "source": "a82188cc1774aadd119d17d1ab365545709631aa4804f82933eb32465d72a621",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Dos espadas"
+    ]
+  },
+  "quest.7024": {
+    "source": "ae5c45457d7f4d56fda0aab702717a85e1c31c48c6047d40e59ce00b209d2313",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.7030": {
+    "source": "c671b6ab7531cd9980456da59a3dccfd57d5f8389e516aeb1bc7e46fbdd41251",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.7044": {
+    "source": "f79c708e42ee613440257a60a0f671adf8d1b73695d6329a655bb3923d4a056e",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Espadón"
+    ]
+  },
+  "quest.705c": {
+    "source": "d8447a04fed945923776e8f889ee7195409eece3d3d59d9ae2a7a95049deb8fc",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.7068": {
+    "source": "c06453b35d93407d77af185773a86ce758146214cf738e1eaf01ca6fffeaafa6",
+    "state": "draft",
+    "paragraphs": [
+      "Cantera del nivel 2"
+    ]
+  },
+  "quest.707c": {
+    "source": "77ec904a805114dc1bde4eb16653f2f05fa315585e6721c0a616452fae5d2938",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Monje"
+    ]
+  },
+  "quest.7094": {
+    "source": "956302debcb5db0e54e4d50fd5b8ef8deec582a1a73509fb592f34796225622c",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.70a0": {
+    "source": "095cb8880d5e9f17af916d86499828ec92118fe1936db68eec25a09365313b93",
+    "state": "draft",
+    "paragraphs": [
+      "Río de los muertos, nivel 1"
+    ]
+  },
+  "quest.70b4": {
+    "source": "939281cb38d3a98caf66c455489015d05b0c1909d4bf611088b8e1d52a54c71a",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Pirata"
+    ]
+  },
+  "quest.70cc": {
+    "source": "48b14ab3d13f109dc83eebba24cf836688651f569f8346ee8b0884fbf233da75",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.70d8": {
+    "source": "eddec1a530f864a42ebecba818864e2a844b6435a9ae675fc72a7f861c5ac46e",
+    "state": "draft",
+    "paragraphs": [
+      "Cascada helada del nivel 1"
+    ]
+  },
+  "quest.70e8": {
+    "source": "fae4b655e2b4a6bc09dd372f103c5d348f718abfeb6690eef55ed7d60a03161e",
+    "state": "draft",
+    "paragraphs": [
+      "Supera el mito: Paladín"
+    ]
+  },
+  "quest.7100": {
+    "source": "3a7a51cb8381e0399475264a499a79c293be84d2874273a5d9b1c13d20edc09b",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.710c": {
+    "source": "b1db811d50899da399f0ce9059c3d0c41958f558c0798ebfc7892339bc1ab938",
+    "state": "draft",
+    "paragraphs": [
+      "Sala oeste del nivel 2"
+    ]
+  },
+  "quest.711c": {
+    "source": "595c0e5aff4a41fd02d999a2f984789f277819e05db65eca835af6bb6728fe67",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prepara verduras fritas!"
+    ]
+  },
+  "quest.7134": {
+    "source": "ecf57ae20491e3d23ebac09502ba89d9acff7972523aef922ab8842d3d252117",
+    "state": "draft",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "quest.7140": {
+    "source": "69a7c77176229b099931e5a8284f4ccd64c03022d54eab18956bda056c1fe637",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prepara un potaje!"
+    ]
+  },
+  "quest.7150": {
+    "source": "8799e2f2cad881cee1532d2a8555b27b09b67b50c26ce77ab31a1aa73e92f83f",
+    "state": "draft",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "quest.715c": {
+    "source": "cb9b9e5c75dbfae9f78888bbf087008097484ff3a975f7c00770009b5c191b92",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prepara un caldo medicinal!"
+    ]
+  },
+  "quest.716c": {
+    "source": "2491f75fb602a5008d1bd15d1f6a619efe4fbc2fcadce01ceb87096fd75348ea",
+    "state": "draft",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "quest.7178": {
+    "source": "351214af5558a2b2f0193ad1fa83fb21cb776a930de78e4f0016d87b31e5963a",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prepara frutas gratinadas!"
+    ]
+  },
+  "quest.7194": {
+    "source": "a0e6fedb1bb8436327c55a373dd94c2ae98cb75d0f6519c5775fb19ffc5056e5",
+    "state": "draft",
+    "paragraphs": [
+      "Panille"
+    ]
+  }
+}

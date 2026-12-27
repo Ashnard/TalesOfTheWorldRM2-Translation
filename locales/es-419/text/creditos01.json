@@ -1,0 +1,3026 @@
+{
+  "boot.430d38": {
+    "source": "959835240880aacc86f3228923f5306bdd3f86d7cdfdbe08d4fb05b37729160b",
+    "state": "approved",
+    "review": "86f49cc98b4354b0d8cff18aefd64c2e5bbe4379685ae69da7ce2c4834426c6a",
+    "paragraphs": [
+      "[ Diseño de personajes ]"
+    ]
+  },
+  "boot.430d58": {
+    "source": "5100740ad2264150e29e5f66a3fbe2f1ca2b24a975660df6dfca4ac5a80b2c13",
+    "state": "approved",
+    "review": "81a7d9058ea8164704dfd2f35125de0e88aa403b3f707ecf9bf157540969011f",
+    "paragraphs": [
+      "Mutsumi Inomata"
+    ]
+  },
+  "boot.430d68": {
+    "source": "381877a7f4af19bcc15cbc9f3515ddda594d0983c0fbcb51526d4b06f82cde72",
+    "state": "approved",
+    "review": "4ce5e9d767a552bece6445ae911bcb2a388ff59abbf28f4a597ccb0e115e7788",
+    "paragraphs": [
+      "Kosuke Fujishima"
+    ]
+  },
+  "boot.430d74": {
+    "source": "965c16f6ea49930778975ab9df1adc61389d064395d061ca08386a40c91ed269",
+    "state": "approved",
+    "review": "00fbea5f7d2f8ccba9c0be78a852fcbf60df8daea33f76faea1f7347d7576d97",
+    "paragraphs": [
+      "Kazuto Nakazawa"
+    ]
+  },
+  "boot.430d80": {
+    "source": "9ec8bb9e33f8e367c914efbcd9a7c03199cec58154e9b9493ddd2c30e85ca144",
+    "state": "approved",
+    "review": "8de74d3c6c56c04d90586607d8c59eaede405c25f3a94aed42837cf902696a0e",
+    "paragraphs": [
+      "Minoru Iwamoto (NBGI)"
+    ]
+  },
+  "boot.430d98": {
+    "source": "9799b95c913bbeaff6ef2b838b75e8eeb7fb71754c18ec9d0e880a3ac6969865",
+    "state": "approved",
+    "review": "26503050d986eb65cab2c2ef8a86c35084e9791cbb4c7a727dc4cc0df53475cf",
+    "paragraphs": [
+      "Daigo Okumura (NBGI)"
+    ]
+  },
+  "boot.430db0": {
+    "source": "fbde1951ef0318d3bad202c5114a258135fa485657187a6101715e5dc20ac848",
+    "state": "approved",
+    "review": "b6c1aca03aa6e2c732f21c143bd7e3dab5e576ea5b71a5ed8e956d60d666cdf9",
+    "paragraphs": [
+      "[ Reparto ]"
+    ]
+  },
+  "boot.430dc4": {
+    "source": "e71b652427f267ddd000df8862a74c5973a4c331a4f0ae22b10dc33056ca747d",
+    "state": "approved",
+    "review": "fddf187f8e848c66dd24fc97e9f795f1c01e264828b15490fa03508e5050f111",
+    "paragraphs": [
+      "Jade Curtiss"
+    ]
+  },
+  "boot.430ddc": {
+    "source": "9926c63415ad8d4a7bc20a645535384b0cabbc224ae98a440bd244b5a1c77411",
+    "state": "approved",
+    "review": "9a99a9b2bdbb458862b8ffe36ca0786d94be19b93a5c0968694f86b755d984d6",
+    "paragraphs": [
+      "Takehito Koyasu"
+    ]
+  },
+  "boot.430de8": {
+    "source": "4b6a888fb653f13349063fb4836c6633e0930ba87e46a5ca9120048c23bf511a",
+    "state": "approved",
+    "review": "5c8dffe832548dd3ec4f7629566f2f9d8905517ca0a339199cc8087d98df5dc6",
+    "paragraphs": [
+      "Guy Cecil"
+    ]
+  },
+  "boot.430df8": {
+    "source": "568e31cbec4ffd0706fdbe8a9b4d1dc35360975f67cc838cdb8eea9352832c6c",
+    "state": "approved",
+    "review": "14fea30d8b2b970fdd08651997aaf4926a537d94818fe18ac9410b844e096b2e",
+    "paragraphs": [
+      "Yasunori Matsumoto"
+    ]
+  },
+  "boot.430e04": {
+    "source": "8bfeb278be26248c15c3a2b164a766fdc37a00213fdb3936992d8c8d495d41db",
+    "state": "approved",
+    "review": "c476dab8dd70af271f0c8963210b1a39c9e0172e13ebf860b9a5c4c4de737272",
+    "paragraphs": [
+      "Asch"
+    ]
+  },
+  "boot.430e10": {
+    "source": "92130e7a6c927bbbdb95c6ff182e6d114a8c45325918d70a1e68782711be16bc",
+    "state": "approved",
+    "review": "9e36dea2d42d0819ebad35ee39260d825649cc3051396395a2fa1c6130fe07f4",
+    "paragraphs": [
+      "Chihiro Suzuki"
+    ]
+  },
+  "boot.430e1c": {
+    "source": "c222deccf002bb0da1fe61cde25439a37e80be2b5f17f98a9805562d50cd1382",
+    "state": "approved",
+    "review": "49003732b6ad3e5207e661c3757ea669bb8c31861d690c135d91f5a48925f07c",
+    "paragraphs": [
+      "Anise Tatlin"
+    ]
+  },
+  "boot.430e30": {
+    "source": "8de2241811335966d84f78b0fc3d873306e88c39d52075a68d6ce4c5f948a308",
+    "state": "approved",
+    "review": "1414a72ff36ab4843a2799a5cf963f1a204d6a44ba3d3fce37c14b7279d9a43a",
+    "paragraphs": [
+      "Haruko Momoi"
+    ]
+  },
+  "boot.430e40": {
+    "source": "2bf8dcea396bdb5cd4fd60bae62db61f6cd2b604a6d93990011c3903d1d41fcd",
+    "state": "approved",
+    "review": "5c945f255ef117d711ea363ade43112de82af96b43e71c71acba166d575efd7f",
+    "paragraphs": [
+      "Luke fon Fabre"
+    ]
+  },
+  "boot.430e5c": {
+    "source": "5c2318ab2866aef7213f4b93ed577503ab4d6f5ffe6d91174a8d237a4f6f5671",
+    "state": "approved",
+    "review": "aa4298b64497d2010d66f8612eeb96432e55a33f5d5524114be610a4d0094278",
+    "paragraphs": [
+      "Tear Grants"
+    ]
+  },
+  "boot.430e70": {
+    "source": "163565b9cf188ce30986ae4afb84850ebf7920667cd69eec5fa1716e6b6a06fa",
+    "state": "approved",
+    "review": "1442b8c46da5c547e2a5b17c150da8519bb8d2e2eaab2bbb9324da69533a8643",
+    "paragraphs": [
+      "Yukana"
+    ]
+  },
+  "boot.430e78": {
+    "source": "93345917e246303b71d12488457b8426cf15c945a558ad2aabcd3e8a45b63497",
+    "state": "approved",
+    "review": "5020ef4dc08dc6ac3bc96c0a03590de3936afa357d70460d65a60d021ec6988d",
+    "paragraphs": [
+      "Lilith Aileron"
+    ]
+  },
+  "boot.430e8c": {
+    "source": "3da32a889a620afd61b9f84ccec4f631287f34654bbc100102d3e6f95f37e0c5",
+    "state": "approved",
+    "review": "95c8f7c527ba164139865e76441669828f54b83b815da1ddeef3a35f0951ddfe",
+    "paragraphs": [
+      "Chie Sawaguchi"
+    ]
+  },
+  "boot.430e98": {
+    "source": "263ff0cde33d2cb12b33c200466d4acf7e697c162d93dbc47cbd23a406a5d349",
+    "state": "approved",
+    "review": "e98b6f450faa78d7f3092ea359a4a56d06a0a707fd6f75cd5b93134d602b3981",
+    "paragraphs": [
+      "Woodrow Kelvin"
+    ]
+  },
+  "boot.430eb0": {
+    "source": "80e89c9ec1c7472d0f1ca61a99a42e70ae4d260c4a2a1058e2fc500d9a4b93d0",
+    "state": "approved",
+    "review": "c6946dffa1f8bb59430f3cc4e885f907c0647f943a1e6df601391bef5449ab96",
+    "paragraphs": [
+      "Sho Hayami"
+    ]
+  },
+  "boot.430ebc": {
+    "source": "3d71ef4d1baf43f2f14a8b728782ad95bf3a8f60a54aa4ce14f7c7e41afdd9b9",
+    "state": "approved",
+    "review": "404dfeb34a0b78df2c1bc17a742e9ec4d750d1ca71ec1e596b490b7e53d08c29",
+    "paragraphs": [
+      "Philia Philis"
+    ]
+  },
+  "boot.430ed0": {
+    "source": "ef08364ff170231b4205ed064562601631c6b7a9cf108eb120e6fb4233c30e4c",
+    "state": "approved",
+    "review": "d290cfaac192b2236cd243d949d35da57abe7e208858111122827a2180084cda",
+    "paragraphs": [
+      "Kikuko Inoue"
+    ]
+  },
+  "boot.430ee0": {
+    "source": "3f7a553040fb7db164f832a22b647f9d41c24f46ec051c6808ebf10adb4cce5d",
+    "state": "approved",
+    "review": "5559686487a198e0054ad7ad8aabdc93680ca2625796c66a590337dc02500bb0",
+    "paragraphs": [
+      "Leon Magnus"
+    ]
+  },
+  "boot.430ef4": {
+    "source": "da5ff78eb7e7f7997663e39f2aeeb6ca58b6cefb67d71d066e42edf92aa5afd7",
+    "state": "approved",
+    "review": "94657ef7b0387379a733365f7255afbb529af7a526a47d13c5ece3ef972c8003",
+    "paragraphs": [
+      "Hikaru Midorikawa"
+    ]
+  },
+  "boot.430f00": {
+    "source": "5de0347c7d1e78a4c06ddfe7d29d0fd0ef61071ad4d45b1992121178b81535f2",
+    "state": "approved",
+    "review": "c7b98702e127a261287829de340dc7e74cec256a151213d81502ae70e16f3a00",
+    "paragraphs": [
+      "Stahn Aileron"
+    ]
+  },
+  "boot.430f14": {
+    "source": "298f725de38eb6fd573310daf4e220a00a1c8268a90aa72c6d39bd1c2c1d532e",
+    "state": "approved",
+    "review": "e92fda4cb78c1c662bd0a6989821256272ad72aea5c2f84c97e656a12ae58f9e",
+    "paragraphs": [
+      "Tomokazu Seki"
+    ]
+  },
+  "boot.430f20": {
+    "source": "689edc7cdf5f6774d3034ff4f16f62a06d135b9489ca788ba79be014c18b3262",
+    "state": "approved",
+    "review": "535c434a38abbcd6b02ce705fa7c935ca6bd24e2f9bf0f559e461c2017650fb7",
+    "paragraphs": [
+      "Rutee Katrea"
+    ]
+  },
+  "boot.430f38": {
+    "source": "e86228650565ce64f79e083b4db51ea2d0e92e8295389f1ab2c922604f2d933b",
+    "state": "approved",
+    "review": "f576fefea9c15c3e7a6dcddb13e2f15fb71e0825d3a34e3bf50ef0752c7f43a7",
+    "paragraphs": [
+      "Yuka Imai"
+    ]
+  },
+  "boot.430f44": {
+    "source": "1439692efd59de85c525088cf7d2a69717822271837f5002c081dbe7b6277a33",
+    "state": "approved",
+    "review": "f7ad2d865cf3a5a6b93eb7136f96279db158d0227e294b4a56d1f77911c4d8c5",
+    "paragraphs": [
+      "Barbatos Goetia"
+    ]
+  },
+  "boot.430f5c": {
+    "source": "0fcb16ed2836a98389f39362da7bc1ef735925558d85c0442ab8e78c47a33b6d",
+    "state": "approved",
+    "review": "e0ad5e64e886eea76c26b2d5127b7f6668821ade3a5edb30ad59eb1efbfaca29",
+    "paragraphs": [
+      "Norio Wakamoto"
+    ]
+  },
+  "boot.430f68": {
+    "source": "af25e05d5a176879fd31fda5cf0258b6eb374c4a1a132705421db01436819988",
+    "state": "approved",
+    "review": "ff28718ed2d95de1f8446e98e7bc032730ae5d83a81e66c80c549d3fa2560b50",
+    "paragraphs": [
+      "Kyle Dunamis"
+    ]
+  },
+  "boot.430f7c": {
+    "source": "bbbe9629a3eb5ecb9bfabb98cce412b2df7114db3fea3cc8bca4c881b806401e",
+    "state": "approved",
+    "review": "95ac743df67df6fd76261e5ec127b73d8654247a3dc9141bb41d7b3493558eb5",
+    "paragraphs": [
+      "Jun Fukuyama"
+    ]
+  },
+  "boot.430f88": {
+    "source": "7a8f33d2ebc2c1e61a557cce0ac2a0f96f193f30176cf25856ec9f7f851efab5",
+    "state": "approved",
+    "review": "36a4a97f7ce3d564079ee866a1abcbf7763b81fdf49fdbf1d207e5740fc76645",
+    "paragraphs": [
+      "Reala"
+    ]
+  },
+  "boot.430f90": {
+    "source": "2c0c08a01a60884dc595ef12fb724969d416f65c915e3672e1a6c6084c3af53b",
+    "state": "approved",
+    "review": "13f98d0c4d915c4cfacf7a64cd1f401c4b857d661dd2aa353ddde5f2a521704c",
+    "paragraphs": [
+      "Ryoka Yuzuki"
+    ]
+  },
+  "boot.430f9c": {
+    "source": "76d7abbe69d6a1f0ad7ed386f2ff4084b1bbdc825a3eebfe60d93aaf3ae033fa",
+    "state": "approved",
+    "review": "91e8178f3d021f2c3c9bf342a591e25010c15ea7717bfc56e45f6773d5983359",
+    "paragraphs": [
+      "Harold Berselius"
+    ]
+  },
+  "boot.430fb4": {
+    "source": "60aad5c04c046d0abd07b5305d171cc8917d3750c60b74fd181b50eec35125f1",
+    "state": "approved",
+    "review": "4315e9aee354b9347f6487933ed5a785daa383168d063e86851c505f710fdeae",
+    "paragraphs": [
+      "Akiko Hiramatsu"
+    ]
+  },
+  "boot.430fc0": {
+    "source": "bb25694a3dec1b5e8899195a730bd29d35a268d9c3fbb5e5e859b0056bd57db2",
+    "state": "approved",
+    "review": "d10491df5668545a999e510a8dc82f971f6fedfb4004c10f18b358265ed55706",
+    "paragraphs": [
+      "Nanaly Fletch"
+    ]
+  },
+  "boot.430fd4": {
+    "source": "742ae89bdc7d923b44a56f5e781dd2c30847c4deb96c18fe8ffbfde139753322",
+    "state": "approved",
+    "review": "a15c6e1035ecbc3f05d304d7540b11e42c727f6c4323e750831040af3fb58caa",
+    "paragraphs": [
+      "Tomoko Kawakami"
+    ]
+  },
+  "boot.430fe4": {
+    "source": "05fe7bb8a033a84080e184b2382a9354d3aa4a2e1708cc1481342d05e84d4495",
+    "state": "approved",
+    "review": "7a712c49eb70b2e1f88f85b2b7757fdc1abef6647e49d4fe55f1e1f217e87d8f",
+    "paragraphs": [
+      "Farah Oersted"
+    ]
+  },
+  "boot.430ffc": {
+    "source": "4da21dc060c36a22c748de84247e36bd6fc4c5318b26594be168a321497cfa66",
+    "state": "approved",
+    "review": "5808f42967f04416a2d6b0a52f14e33e253ad044cc5858be6d4d375446d7f246",
+    "paragraphs": [
+      "Yuko Minaguchi"
+    ]
+  },
+  "boot.431008": {
+    "source": "1841e2bcbc7f8fb492508fdbdddc5bdcea30b6a775dfbb763c551045b41fa636",
+    "state": "approved",
+    "review": "3df96bf26dc23669c916f0350325c8582fb568de8bc9450ea86278f00c59c8bd",
+    "paragraphs": [
+      "Keele Zeibel"
+    ]
+  },
+  "boot.43101c": {
+    "source": "729281ef1e00a52f3668efab97a79e909f2309093e76567689a0be20407709a6",
+    "state": "approved",
+    "review": "5f01daaa6619d377d82f60c23a194617ab17d9b496d72b9409e4ffdadd0e5c49",
+    "paragraphs": [
+      "Soichiro Hoshi"
+    ]
+  },
+  "boot.43102c": {
+    "source": "ad34d35c1295fdcb984bfafc243c09e68a7f32a4628f9eb84e3aaef69d374eed",
+    "state": "approved",
+    "review": "a034e1eac32ca2765e1d133146d7f3b4439dcc8232a5cd5f847597036d2e9889",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "boot.431038": {
+    "source": "b27c35c0121f98fa48c94b51f40931d7fec09e9747164f06f84c1badcb389f82",
+    "state": "approved",
+    "review": "4db6bd0e18358102e2f580483cb4c9f67ff69f3459fc42fcc2ac69e43e7f8d58",
+    "paragraphs": [
+      "Junko Noda"
+    ]
+  },
+  "boot.431044": {
+    "source": "c73845260606d5d53fb037eebc161d23b954de92f215bb48e220a98c1593c0d4",
+    "state": "approved",
+    "review": "ba9718bce0dba42bfca4bd3cf3afdb2162b986303d83928aeb2a26303ac5f81e",
+    "paragraphs": [
+      "Reid Hershel"
+    ]
+  },
+  "boot.431058": {
+    "source": "4962c116ce066a47875fb5820598cd05c355013db6d9264d0be5193cbc617647",
+    "state": "approved",
+    "review": "fab5fc9986faa106be2e79872c14f971d72ce5e94d074619f6cfe6d1447cc2e1",
+    "paragraphs": [
+      "Akira Ishida"
+    ]
+  },
+  "boot.431064": {
+    "source": "093a3e9ca62cc87c9b086b833ec9dd6b50fbe962491baae525b1dab97f384c27",
+    "state": "approved",
+    "review": "31359e5aa92f26bc74cc038f6b81a80190208078fd763b71135ca57f8c1b292c",
+    "paragraphs": [
+      "Ruca Milda"
+    ]
+  },
+  "boot.431074": {
+    "source": "d9626a8ee1a5fe7c00fc05dcddd7b8a14bb41545fb5ff98b0ab0d2499457c104",
+    "state": "approved",
+    "review": "c88249177ce9dfb661e20de1733741268ef7a0149ceab85aa449e403ce0144e1",
+    "paragraphs": [
+      "Akiko Kimura"
+    ]
+  },
+  "boot.431084": {
+    "source": "c773f2e368877f349d8e88c3cbfb3d9da859080f456cb3a827b44145a60fe07b",
+    "state": "approved",
+    "review": "c541ccd5336943582e530b6044e520a102c00f2154720d542b0c7bd94e305703",
+    "paragraphs": [
+      "Illia Animi"
+    ]
+  },
+  "boot.431098": {
+    "source": "d1915df3af83a9da61d998cdbd603a8593a2f238b060d68216746947203380d2",
+    "state": "approved",
+    "review": "b5c106dac616e32a7dc91e88d094971ada65bf576163266c1fc03cb6304797e9",
+    "paragraphs": [
+      "Yuko Sasamoto"
+    ]
+  },
+  "boot.4310a4": {
+    "source": "f8bb8c7fd51880c67c55298e60824d92d060b6809cba625dd9b2b3e4c4f94fe2",
+    "state": "approved",
+    "review": "5c7e2ab8b1cde98c9fe1670a0357a4a7740feb433ccf9d34e95b9876bc72f047",
+    "paragraphs": [
+      "Chloe Valens"
+    ]
+  },
+  "boot.4310b8": {
+    "source": "bf5f108fc98401923f798c3c62e08c9a9f399a677578f0b02266db2047166348",
+    "state": "approved",
+    "review": "d85af7db2168a5c61c4de62d160867ad51b138fc53064143b55f3a49d174b821",
+    "paragraphs": [
+      "Masumi Asano"
+    ]
+  },
+  "boot.4310c4": {
+    "source": "fd02b9d5d23a7bec78dcadf2687be1308488f80e11767388aafb90c517405181",
+    "state": "approved",
+    "review": "43c6a0e7230057a9ec9942cc3ce18181b7225b497d91e11c6366446e81ba46be",
+    "paragraphs": [
+      "Senel Coolidge"
+    ]
+  },
+  "boot.4310d8": {
+    "source": "353a78c5aaf542201bca42ab391420d7d4baeb31cf40c864bed2b19eb4a018f7",
+    "state": "approved",
+    "review": "b1dd5b35b79dc4ecd89e4934ad274913db904578a6d4d39853a89f8811386f63",
+    "paragraphs": [
+      "Kenichi Suzumura"
+    ]
+  },
+  "boot.4310e4": {
+    "source": "73e7bffaaad456f80f0af7f5a75da775bc820befcb33d78471f1052a2d5ad7e5",
+    "state": "approved",
+    "review": "aaf66c548d7d883bc72bec672e4ed60eb44334f775e702967636cf73af58aacf",
+    "paragraphs": [
+      "Cress Albane"
+    ]
+  },
+  "boot.4310f8": {
+    "source": "70c38c2de23864635f4474daa9f1f0697ab3eae479becc4f4ab9c440ff6f3d0b",
+    "state": "approved",
+    "review": "3e0e723ff95b8ecd491f4d1214dca3fdf7232969d12ce98e03c70e527048eec1",
+    "paragraphs": [
+      "Takeshi Kusao"
+    ]
+  },
+  "boot.431104": {
+    "source": "3ee55f256c193c4a27c1399569d2b168d78b50be38abdebf9e12e4789fea3c82",
+    "state": "approved",
+    "review": "803ee97f4ab96bb2eadc37b8a525c5cfcf213a93fabe2a04efc03bcaa80fde0c",
+    "paragraphs": [
+      "Suzu Fujibayashi"
+    ]
+  },
+  "boot.431110": {
+    "source": "b950afca9dbe15eb395a43dea33ce9825d1db6c25655825171943d868631b1a9",
+    "state": "approved",
+    "review": "b98506552edbe7022d018d6e2a444d8d2e64e0e0f349ff41540aa4ed1be28d76",
+    "paragraphs": [
+      "Taeko Kawata"
+    ]
+  },
+  "boot.43111c": {
+    "source": "f20ed8a02e69374216e90fd0dc332f9a471ec62d5d95d96a368dd82e56b64262",
+    "state": "approved",
+    "review": "45da24011a01cf54df899b61600b1d808d0df66636bb76db60f9ca7da6656575",
+    "paragraphs": [
+      "Dhaos"
+    ]
+  },
+  "boot.431124": {
+    "source": "d457e5afafc0a571fe44d0a7e424fc53d7e7c7ea93a4e6ee4c4d41a990ca4f98",
+    "state": "approved",
+    "review": "0d16ca4be651ca5d91c9a7fbcc3908a07470f3eb5bd6b76b84f1dde401d0a476",
+    "paragraphs": [
+      "Toshiyuki Morikawa"
+    ]
+  },
+  "boot.431130": {
+    "source": "282108cdd0279f88b1196d539533bcb6b57cbe98b532def1ef62c2b7ccd1593e",
+    "state": "approved",
+    "review": "0b6b5d5b158e96632c1b8ee4e94a67f1a609bb6c72ec94e098ba55f67509ee8a",
+    "paragraphs": [
+      "Mint Adenade"
+    ]
+  },
+  "boot.431144": {
+    "source": "4a93a7c9a8542aa69dc250e59aa46cfdc2e031154a94076aa55c611d271a0c3e",
+    "state": "approved",
+    "review": "390131d07183f41fca406cd0fdde96720deb35083d43d68973604d31de4b942e",
+    "paragraphs": [
+      "Junko Iwao"
+    ]
+  },
+  "boot.431150": {
+    "source": "0683f18dc9a7670efdf867de9aca52cdd525352fea883dc4b8ebb024544e086b",
+    "state": "approved",
+    "review": "80bd2b29c6309b7399f6d9f5286e1aa5dcae8f88dae77c26fecb824f05fb01f9",
+    "paragraphs": [
+      "Chester Burklight"
+    ]
+  },
+  "boot.43116c": {
+    "source": "4ffd6f46a9715412678453afc5f97f3a1d7a46c5866f88a6e5389289ca452089",
+    "state": "approved",
+    "review": "3634406a96556a9429caf99c1e6bd69b11efe3bbe0ecabc222d6ffbd3c36d0e8",
+    "paragraphs": [
+      "Kentaro Ito"
+    ]
+  },
+  "boot.43117c": {
+    "source": "2d7adb5b8e76279b43eedc5e3760805a05f46d3e474c5be818ca8086859a557e",
+    "state": "approved",
+    "review": "2937115f12bbef85045abc84bef228567a67694ed171dfef754444b1685e92f5",
+    "paragraphs": [
+      "Arche Klein"
+    ]
+  },
+  "boot.431190": {
+    "source": "bb01afda0963aa57cc0d9f224c7c85de90270bca1c4697127115baef6dae7095",
+    "state": "approved",
+    "review": "6e9b19c2535f699b7ae2a9005cac789a49de0e94c5c6e9f0ed59699274ed12e1",
+    "paragraphs": [
+      "Mika Kanai"
+    ]
+  },
+  "boot.43119c": {
+    "source": "f0b95b7689acacb3b99f68b30f6d0541eddd311c049b4b9e3a544b20dbdfa949",
+    "state": "approved",
+    "review": "0ce864304da2e4b427fa7792a474227ae86039484d8868ca4be4a1a2448c3d86",
+    "paragraphs": [
+      "Mao"
+    ]
+  },
+  "boot.4311a4": {
+    "source": "0017a2f728d7f83f5f8a6704093f1e0e6e0e7db386e5fddc7e7534845595766e",
+    "state": "approved",
+    "review": "b6c4276a4a43cc95e78835091e84a1343d972e0856d489e42f1fbeaa9aa49219",
+    "paragraphs": [
+      "Akeno Watanabe"
+    ]
+  },
+  "boot.4311b0": {
+    "source": "bb6e4bc632d77bdbf636693ffd82891d02958f7c1049c15ac543c4f1249492e3",
+    "state": "approved",
+    "review": "08760f618fbc2636c88066a50214fdbd3e45f8ed18eb37126ca535d11729dd68",
+    "paragraphs": [
+      "Veigue Lungberg"
+    ]
+  },
+  "boot.4311c8": {
+    "source": "987391a0b45adda674c72e3793ea534c017355593da88b38c51ec0f50787d486",
+    "state": "approved",
+    "review": "962dc3654a7acf9fdcabfa318478991b61cb781c7f84549a96c136ae72d55939",
+    "paragraphs": [
+      "Nobuyuki Hiyama"
+    ]
+  },
+  "boot.4311d4": {
+    "source": "f453c210af3b6b6dd663aca3071f512d35a86caecfe11045a23fdf3e22852d3e",
+    "state": "approved",
+    "review": "11719593e5c2747f943947e06f271883f809e6ca1b505b0b00890beb85bb4939",
+    "paragraphs": [
+      "Claire Bennett"
+    ]
+  },
+  "boot.4311e8": {
+    "source": "a152bae689657b5f7a5e7b63fa9dc4f6e7d6c38b2aae1221c0750fdb02c01606",
+    "state": "approved",
+    "review": "8a25ee6f19ee7293cd79f2b0795c8f5a7bc1ad10fbeaed1d8bda5ce0dd6fe5b5",
+    "paragraphs": [
+      "Mio Yasuda"
+    ]
+  },
+  "boot.4311f4": {
+    "source": "71848f725a12ee90734edb853b605b316a1d2c0dec8974fbefcc37f3dce5812b",
+    "state": "approved",
+    "review": "726b0111027568bb0157f6f01779c26079a057875d348100c784164f7cc02875",
+    "paragraphs": [
+      "Annie Barrs"
+    ]
+  },
+  "boot.431204": {
+    "source": "cdf163315a0a6971278b7f0c3b1d38c4b8eb7ef45a912340787f288a2192aac4",
+    "state": "approved",
+    "review": "f10360b9aefba1a38cad295ecf658181de7fe2d1809c538e053204b8bee99412",
+    "paragraphs": [
+      "Akiko Yajima"
+    ]
+  },
+  "boot.431210": {
+    "source": "c2a562640b124aaf97d80c00c853988b8e94e2cdcff2865592d4bc924072422d",
+    "state": "approved",
+    "review": "fa3eebda51d51026abc94bc83bd0abbc1db9217d6b33c6e82029df1635dba86f",
+    "paragraphs": [
+      "Eugene Gallardo"
+    ]
+  },
+  "boot.431228": {
+    "source": "a0ad58a091fc5b5bdcc3753fce9e7afceb2d44a02f6f0d85e96693e2eca9b9e0",
+    "state": "approved",
+    "review": "917014509c25cbb2dfbf4dd2e3a4a69b23e802d68e90af774b0981a3e0d60eac",
+    "paragraphs": [
+      "Unsho Ishizuka"
+    ]
+  },
+  "boot.431234": {
+    "source": "247da97339d64d385c1e8f49d528ac289e2c79cd4d2cde4391b816ce53249aaa",
+    "state": "approved",
+    "review": "14222e921cba99fe56d6cf180b979f9c8713ec75bedc0d0edaacbff15e122044",
+    "paragraphs": [
+      "Zelos Wilder"
+    ]
+  },
+  "boot.431248": {
+    "source": "11443a8d24c369a301d331afa896f2bbb596e0e27c2a7083ca49253e6189645b",
+    "state": "approved",
+    "review": "4a3f1f35b92511dcebdf8e7f5fe0262b31e95cb023e846a697ae9429147a818e",
+    "paragraphs": [
+      "Masaya Onosaka"
+    ]
+  },
+  "boot.431258": {
+    "source": "4d62cdc260a819a272f90f296b07c184494bf4c7281228460527ace2b09faa27",
+    "state": "approved",
+    "review": "ebfb6fe2cacc23b9dbecf63f59aed5a77c4630b137d05f6b6a1d50baa53fd1b0",
+    "paragraphs": [
+      "Presea Combatir"
+    ]
+  },
+  "boot.431274": {
+    "source": "7b7bf59d0315037f2a7e26cdbf53c781b7a920720c4a63ec7e088f3938f83cdb",
+    "state": "approved",
+    "review": "06a37c696dcbed523333e6eeba2a8230958acafcc7b9fcad5ec98eecd04b5dc8",
+    "paragraphs": [
+      "Hoko Kuwashima"
+    ]
+  },
+  "boot.431280": {
+    "source": "dc2d3d17ad711c609cb4da9af75ecf6c84220bc71f8f2a19a0ee5c484d7e6db3",
+    "state": "approved",
+    "review": "705789a377b2a4c8d15a815ad0e707bac1f3d866ca0200f737514de5f25b2160",
+    "paragraphs": [
+      "Colette Brunel"
+    ]
+  },
+  "boot.431298": {
+    "source": "1b2b1d6a5d07a33a17160208ddc5922ffc3c49dc19af4f6399dc9e648105b44a",
+    "state": "approved",
+    "review": "930747c1e495868079278a2f776169122b10ead2edd167f18cd924774abe0bb3",
+    "paragraphs": [
+      "Nana Mizuki"
+    ]
+  },
+  "boot.4312a4": {
+    "source": "e62fb3f3827a2fb18438bd095a593373f4545801c176a111713a45860b786665",
+    "state": "approved",
+    "review": "dd0ebc959498d3388e8f51b0857a316c58254fb52ed71f3e8ce890dc9b819fb1",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "boot.4312b0": {
+    "source": "18e7e9b386ce847a768635eb6ab615dc9dd9dd840ac4b1b79d7ca0ee5129f993",
+    "state": "approved",
+    "review": "b3bd9a23e74573880f5250f36142b88ad2f30c0d636f00a19a8c5ee3f5c5ce0d",
+    "paragraphs": [
+      "Rena Mizuki"
+    ]
+  },
+  "boot.4312bc": {
+    "source": "bf55a4e67332da01d0eda99c3e257fccab91401b0a412aa7fcdd0bd51cc8cab2",
+    "state": "approved",
+    "review": "1173cb96350aebd5f00a96a9ae0a84bebdd063ae30415ee66b8cb5dc5581f4a2",
+    "paragraphs": [
+      "Kratos Aurion"
+    ]
+  },
+  "boot.4312d4": {
+    "source": "2531ca3b30cd0773ce686402c10c7c1c4ff7ce4803b677fd9d37cce5a24d9d2b",
+    "state": "approved",
+    "review": "f93e5db74cd289a63c6f5f94ae5a68a3b0ad2c4daa3287b8633eaa29a6e98d67",
+    "paragraphs": [
+      "Fumihiko Tachiki"
+    ]
+  },
+  "boot.4312e0": {
+    "source": "3cfb105aef1b451a3192b2d6157ed122aa950d4151357ad90aac68fab5bc47f2",
+    "state": "approved",
+    "review": "e3b590ba841d82638101363b693ce4db1a55945c67b6d01cc238003cbb8dea46",
+    "paragraphs": [
+      "Lloyd Irving"
+    ]
+  },
+  "boot.4312f8": {
+    "source": "c2cd289de73c930f933c05a958187e4ea2435771a317a4df92e791ba7f070586",
+    "state": "approved",
+    "review": "a7090e806b7f7032fc693fa14030ec3b29915da5ed95bba55635b13057679186",
+    "paragraphs": [
+      "Katsuyuki Konishi"
+    ]
+  },
+  "boot.431304": {
+    "source": "17d5401e5107dba1207cb8a651ab2bf52fdc055ce8bcbe1d4ab22df8a054c639",
+    "state": "approved",
+    "review": "2c0649c51a60edd8c4f5afb809b696493159401ecc49c3acc216bd63ed86d752",
+    "paragraphs": [
+      "Genis Sage"
+    ]
+  },
+  "boot.431318": {
+    "source": "492ee268db5d9df5c54d9d102945c26efc204b0a56a3920ba47371e8156f18a3",
+    "state": "approved",
+    "review": "378fcbb5739358bc739edafaf91488c1e990591ead358177b61f9482071a7eec",
+    "paragraphs": [
+      "Ai Orikasa"
+    ]
+  },
+  "boot.431324": {
+    "source": "6f8ea14fd12f7c7728b82d0bfb31d4035e97be9fa80ec89795f18bf6f4cfd70a",
+    "state": "approved",
+    "review": "6dfee5413d325918e7a56adbf4b19aef6e81a8ec93af0247883c24cd673b62a8",
+    "paragraphs": [
+      "Raine Sage"
+    ]
+  },
+  "boot.431338": {
+    "source": "0b589f419afa9c8dd0f9d620441d3b062cb8c6d7ce910b5857c493b7ea653838",
+    "state": "approved",
+    "review": "2579f1c825b0d270c51cc04f0ecc0361e0f4edc4a37dd33ff49c2fe8357ec59b",
+    "paragraphs": [
+      "Yumi Toma"
+    ]
+  },
+  "boot.431344": {
+    "source": "2c69246fea94a6ed60311af4b86f35024cc6e74b4ca5fd25dd1ff05c26ea8981",
+    "state": "approved",
+    "review": "43437ece67adfc59c1c11019c729789e250c3745a3391df13626226baee2d3bf",
+    "paragraphs": [
+      "Caius Qualls"
+    ]
+  },
+  "boot.43135c": {
+    "source": "e2f7eb94672063f84b2455fb1bf93434d0713af1228a585523561d41b17ec942",
+    "state": "approved",
+    "review": "b735505b82730fd3c22d86d1e83859379cd657c4b7d2556eb8e67dc55aad4cff",
+    "paragraphs": [
+      "Motoki Takagi"
+    ]
+  },
+  "boot.431368": {
+    "source": "cecff2493725ebae9c8cf864dee5f0323fbb150b02e0a564521a6ca17c403554",
+    "state": "approved",
+    "review": "9bb1f632d485149a8f585ae83eb050cb78cf2fff72aee2468b8bc3f56111bb95",
+    "paragraphs": [
+      "Rubia Natwick"
+    ]
+  },
+  "boot.431380": {
+    "source": "9753f1e14f3196bdbcbc23449dc97351d5d2a860273d8c97086254b311a54b83",
+    "state": "approved",
+    "review": "d8ca147cb3d0e2b225d6172579e9dedf88013ba707bd8ad8334d3a917355a939",
+    "paragraphs": [
+      "Mai Kadowaki"
+    ]
+  },
+  "boot.43138c": {
+    "source": "b95c905e46e06f59a4fbe7b4afee204302caa8e5620de01df7c4440c854d5b76",
+    "state": "approved",
+    "review": "75503a3704b45d7ceccea4025a8d3b2398c19132ecbd11aab352f2e1f19aa66a",
+    "paragraphs": [
+      "Spada Belforma"
+    ]
+  },
+  "boot.4313a4": {
+    "source": "28785f5e4674773f7d369afc30ef2d75bf418105c4bd11a9435ec394eb587a89",
+    "state": "approved",
+    "review": "b755139b65bd81f6332f3126d815fecc1c25b7d0b4240fe5d3da8f9913af42ea",
+    "paragraphs": [
+      "Yuji Ueda"
+    ]
+  },
+  "boot.4313b4": {
+    "source": "d4f1aa3c2289db0b7442a0f3691a368cbc47b28c87b13316e2064de2d5d27b79",
+    "state": "approved",
+    "review": "b29497bdb1fa1e97cb32c97224486d48dd10dc5cae8c2c1d801b955970655241",
+    "paragraphs": [
+      "Mighty Kongman"
+    ]
+  },
+  "boot.4313cc": {
+    "source": "6601e046cffa29ae3187e105aaf5c1f442f6ecb6442245928c6e6b2d9e8fd8e1",
+    "state": "approved",
+    "review": "058fe2d3dc43f2730d8b6db7f099a848138660573b48ee2165963c740249940d",
+    "paragraphs": [
+      "Tessho Genda"
+    ]
+  },
+  "boot.4313d8": {
+    "source": "510c4ba4a97a9f39e987657a61a8f012952979061258c4887640d41fcad8d428",
+    "state": "approved",
+    "review": "ba5d3c6980f1eec0e905926eba24ebf6c2697b54723d9e72b581a323f2208382",
+    "paragraphs": [
+      "Yuri Lowell"
+    ]
+  },
+  "boot.4313ec": {
+    "source": "7fd489411c1f9741786c9606034ed9a83c0233056459708531fe68e0dc127173",
+    "state": "approved",
+    "review": "7626bae2cf447da2c0403709a947ba3641a88bf492d152bf3e9a90d7094391e9",
+    "paragraphs": [
+      "Kosuke Toriumi"
+    ]
+  },
+  "boot.4313f8": {
+    "source": "9b306e55500ee525bcd65a9d8ac274e09ca721a2a2b7e73977d464eb1f51d109",
+    "state": "approved",
+    "review": "dc954b4b76321a864d983109aaa56cb15e820219a455c3e783a07cb10f94dee8",
+    "paragraphs": [
+      "Estellise"
+    ]
+  },
+  "boot.431408": {
+    "source": "af8fc6bf95d777b45209386b063d8a71c439ab78e86c2ab88f25e412db0f97e4",
+    "state": "approved",
+    "review": "bd295600bbaa0622e4380b9cf971e7a46ca50c4027946f4e5bb6f61151d64e11",
+    "paragraphs": [
+      "Mai Nakahara"
+    ]
+  },
+  "boot.431414": {
+    "source": "821cc8e02c71b6367bdeba177bb2f14e57848bb74547d676ad02e84fc21a5a00",
+    "state": "approved",
+    "review": "90a484c1aef45470121869ee235cffdd4521103d10df496c73e75382814b9f94",
+    "paragraphs": [
+      "Kanonno Earhart"
+    ]
+  },
+  "boot.43142c": {
+    "source": "d3bc02b8eb6e0b917aafceee324077288ac1ce9c1fb658019e5ecc421f610a9f",
+    "state": "approved",
+    "review": "7cd247de77e15c98348a332d7929d85be52c027ec29ca368c80fefb7a99e841f",
+    "paragraphs": [
+      "Kanae Ito"
+    ]
+  },
+  "boot.43143c": {
+    "source": "de6aba2181b2ed04de0aed4039679d39efa59c03142c4115a8a98dec91e1e39f",
+    "state": "approved",
+    "review": "50a7e67db7bcdbeb71908557e85d401614df33345d06faae1bc1a05b19cdb2fe",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "boot.431448": {
+    "source": "a9111986a9130da0e9ce6b227bb79b6d7e74c2f2ebefc868869e6daa874eb4e1",
+    "state": "approved",
+    "review": "e73ee2d93e3d92385469c03acbb5d971f8f0902984c3f072c58bbf7fac6fb80b",
+    "paragraphs": [
+      "Katsue Miwa"
+    ]
+  },
+  "boot.431454": {
+    "source": "f33f334dbe2fd24b47dfe0984425230047c8f1ff25e8a22922414b7d205532bd",
+    "state": "approved",
+    "review": "2e9a2cddbf20c1d9be859517e0a63529e38fddbd497379a2f9874d79c2de2a9a",
+    "paragraphs": [
+      "Gede"
+    ]
+  },
+  "boot.43145c": {
+    "source": "5a6d24dda5e266da71297db444431a4071a52551a1fdc454bd8feb4e44b62689",
+    "state": "approved",
+    "review": "5a0cbdee17acf394e9e25ab41d17bca5e50f77e0f8b9628f8691f3bb8b090e28",
+    "paragraphs": [
+      "Kenji Nojima"
+    ]
+  },
+  "boot.431468": {
+    "source": "22579e378a08f56612b034e9c6f54c294f856aaa9bfea2ce796548453010c048",
+    "state": "approved",
+    "review": "78b50d2a1c661fde36b9e8ed2905c01d3ae85b3aa42589f23f0f2bffe657d8fa",
+    "paragraphs": [
+      "Janis Kahn"
+    ]
+  },
+  "boot.43147c": {
+    "source": "9afa5d059a953f4e149ae202aa23308ed484883de877b27161b9852ab1bed677",
+    "state": "approved",
+    "review": "048e18bf93e30c82da0e916a73e4d32b4048dc7e6fc2d117ff90f91b73dabb57",
+    "paragraphs": [
+      "Moriya Endo"
+    ]
+  },
+  "boot.431488": {
+    "source": "5068c7765a2e8f369a9a3d155f0a360d915572188fcba5c3338293bf87e13bcd",
+    "state": "approved",
+    "review": "6badd39ba411512adc7c4064ad185fd3df2ae7939bd49bc3dd1d692de95bd326",
+    "paragraphs": [
+      "Niata"
+    ]
+  },
+  "boot.431490": {
+    "source": "4077adca908d9e30a6f11489ea3cf5718a674aadce4669d1b02e8dfc46994451",
+    "state": "approved",
+    "review": "c45950e3b954ce64d0762ddf74a8b07064956f9ba54336cc4fc06a7e1ab01770",
+    "paragraphs": [
+      "Mahito Oba"
+    ]
+  },
+  "boot.43149c": {
+    "source": "4c80ec1035dbbe3530e7dba24323ccce7a7d2aea962fcd61f89182eabfa42f5f",
+    "state": "approved",
+    "review": "23099f29b6aadee2e4286552e15ca54223c30dddcb1fb6eefb0567707e764dad",
+    "paragraphs": [
+      "Show Colon"
+    ]
+  },
+  "boot.4314b0": {
+    "source": "f6d8cd54e0f2f2791a95de45bbd56416ae9749d2a824e75888eccbafc72a3923",
+    "state": "approved",
+    "review": "e9f79a65de09fe6c98d28a6dd08f12133b8fe59eeee62286b711c2610a0cfa7f",
+    "paragraphs": [
+      "Masaharu Sato"
+    ]
+  },
+  "boot.4314bc": {
+    "source": "cfe1b41a42b4aad382475664d8af6672fef51dcb15a7bc32d9f32af35710912f",
+    "state": "approved",
+    "review": "b2dd30b2d4f0100bd2c064655e263d99e86696756ccc71041d99a3ea46b9eef4",
+    "paragraphs": [
+      "Asistente"
+    ]
+  },
+  "boot.4314c4": {
+    "source": "f27f5c72fbe4e146f4b96b8cadd3eb245f6fe258a5278389bbac4a6c00cdbc30",
+    "state": "approved",
+    "review": "bb3e150b48ecdea5118b9fb73e263fa61cd7278d37a04e908f83b5d371641710",
+    "paragraphs": [
+      "Yasuhiro Takato"
+    ]
+  },
+  "boot.4314d0": {
+    "source": "e175c0e03a35c59b937d064804b17acbaa32d35e22eea0c7c8b0a9ba968fb005",
+    "state": "approved",
+    "review": "3406e2870f26bc8f2a27ae6fdcfbb8fc3e38c5d9dba5e135640d34bd735f5229",
+    "paragraphs": [
+      "Victor"
+    ]
+  },
+  "boot.4314dc": {
+    "source": "d43fc1db4e5f45a19816530a9f06b27c4fff2b3b806e528686ecec95e1e32cc7",
+    "state": "approved",
+    "review": "410522b24066e3154079426ee5ffc351834da6d98d8e4f6dd42967ac9bd835bf",
+    "paragraphs": [
+      "Yuta Kasuya"
+    ]
+  },
+  "boot.4314e8": {
+    "source": "b26d702c2642d6d1bf3d1e0b8c681100b0b141c59d0411330434535024e6cf54",
+    "state": "approved",
+    "review": "9c182084bae5ea9ec58df2969f962024df131f5c8bab91e0a6cdc05ee0db005c",
+    "paragraphs": [
+      "Voces del protagonista"
+    ]
+  },
+  "boot.4314fc": {
+    "source": "0c17ad0e32cdbb914be611f2306b57b217603f96070b494ad38b447eeac4913b",
+    "state": "approved",
+    "review": "919d042fd8b50d361c2ff85fc82922a7e91ff4a21eb103e2a96912e997ad512f",
+    "paragraphs": [
+      "Yuka Saito"
+    ]
+  },
+  "boot.431508": {
+    "source": "57d71879db3bba3c0633ea7d3eaa5b0808cb8a7261a15744c57f0824ff78ca72",
+    "state": "approved",
+    "review": "b7ae600f63442c8ff8112752b1865b026fb09a96d8d07270f5e25d94ec76008d",
+    "paragraphs": [
+      "Asaka Ueoka"
+    ]
+  },
+  "boot.431514": {
+    "source": "bfd276c625802d7a56968a0c8b95b379fc24a38b05b737bf8ada468b6b6ee48e",
+    "state": "approved",
+    "review": "d56a5310e49afaa6f917f5efdee6e42b379afb6a30ca50b10644c98d7d52e6df",
+    "paragraphs": [
+      "Shunzo Miyasaka"
+    ]
+  },
+  "boot.431520": {
+    "source": "cd6aefcef789d26b2505f985e623a9186dd70d0e94bfd0d584add9135a4f7ca1",
+    "state": "approved",
+    "review": "b05605574dc7cfbe38d344119de4bf66a3b37a83aa0c41ada35b4a3e4b07ab16",
+    "paragraphs": [
+      "Takahiro Fujimoto"
+    ]
+  },
+  "boot.431530": {
+    "source": "c71a2e9b4a03cc618e86d1a9fe72c04d56d10d67b1e83587475028d5fc90dce9",
+    "state": "approved",
+    "review": "1ffdd9ec9868204d57fe4fd199f191fdd70fca64537cfd67d943f4af4b1cbbb5",
+    "paragraphs": [
+      "Satomi Sato"
+    ]
+  },
+  "boot.43153c": {
+    "source": "b286e94c05bd115736b5833117257b87397bd193506148c307ca2775ed7b013c",
+    "state": "approved",
+    "review": "abea8537607764e1c8dce863883eb9e261570afa31ddc60ad19ea8939297dd9e",
+    "paragraphs": [
+      "Rie Tozuka"
+    ]
+  },
+  "boot.431548": {
+    "source": "c4223c4c43618fb7f4539f08ba135108f37635b8e816664a3ea764166c830f14",
+    "state": "approved",
+    "review": "dfd01d8e702d9fabda35d65a54dac440a98719d582cf96ea3b01593d848159bf",
+    "paragraphs": [
+      "Hidehiko Kaneko"
+    ]
+  },
+  "boot.431554": {
+    "source": "95a753c29043771dedf30e8b6ec5b90bb19db0c7b634ee7200f61c17fe11a859",
+    "state": "approved",
+    "review": "1af784cf452dfe7033def54b2d09b87f03f5cc184d97cf702b64700673a2ec88",
+    "paragraphs": [
+      "Shiori Mikami"
+    ]
+  },
+  "boot.431560": {
+    "source": "f1edf83256763f7a4a393a3e4053227a077f7597fa5b29990767bea51a6740b8",
+    "state": "approved",
+    "review": "7445a3d09ef82a846866235f9b86953a2b14bfc556a7764c60ea3df3afd68304",
+    "paragraphs": [
+      "Ai Sasaki"
+    ]
+  },
+  "boot.43156c": {
+    "source": "d25f2c1aa9b381cb89b1eab17834ec9d7bbff5f5e0b1ecddc2618cecf5f86d99",
+    "state": "approved",
+    "review": "ac2b9fe010133869fb112107c635be652a9640cc3cd04f3eab2593c88a361984",
+    "paragraphs": [
+      "Yukihiro Matsumura"
+    ]
+  },
+  "boot.431578": {
+    "source": "1b81d2b713f6a580c937a229a86c3d922ae1ce272ab8f100f4a770ac524c770b",
+    "state": "approved",
+    "review": "056c56f5698a5cf9ca0fb554cf1737af87eefb42a9dd47b978acb8f559ff7c1a",
+    "paragraphs": [
+      "Keisuke Komoto"
+    ]
+  },
+  "boot.431584": {
+    "source": "a56806375c58070531a3a8851c09566fc5605e2bf5516984b18de25ecda69662",
+    "state": "approved",
+    "review": "2e104c87c58d0d5b01718824290e6e3fc235faaf42272e22b9971f576885d960",
+    "paragraphs": [
+      "Natsuki Dai"
+    ]
+  },
+  "boot.431590": {
+    "source": "0f69776f585dd4ed0e3a39af36e6d9573604d4e1100cf1cb56d2f768a10115da",
+    "state": "approved",
+    "review": "1e80afd92280307cd38dae70c2c3f8be99c96be698b244d51e82022ade71afe6",
+    "paragraphs": [
+      "Mami Nishikawa"
+    ]
+  },
+  "boot.43159c": {
+    "source": "24739a5b1e20789444769448f811ef0734ee91bb9fb21bd1154f6d4923f31e27",
+    "state": "approved",
+    "review": "c5bd8b7a1d3c29c66292a4ba028f5f95e68869e113a65d7a69f7ef6e59eb7d04",
+    "paragraphs": [
+      "Takahiko Sakaguma"
+    ]
+  },
+  "boot.4315a8": {
+    "source": "bdbed876e445d5a0adfd6b0e705bde6cdb1b993e3f255d544ce13add02ec3940",
+    "state": "approved",
+    "review": "0a6bb44b163d9ebd07904c365d75c999877c702701222547682db7a30d336004",
+    "paragraphs": [
+      "Shuma Hioki"
+    ]
+  },
+  "boot.4315b4": {
+    "source": "f6e8e9d643c6f8f3f680b1402674b376e72577f7b10cd42eb0d85735fddc7cac",
+    "state": "approved",
+    "review": "52045894612414f11f5e5e272671ef3a90a8c77a253613c58dd9fe2bbc5dc6ee",
+    "paragraphs": [
+      "Mai Todo"
+    ]
+  },
+  "boot.4315c0": {
+    "source": "d4a777911178423ec550cfdb3c013761f6de31166dcde9446c6cd34140bb4f6d",
+    "state": "approved",
+    "review": "fc5ce7c2b7943ce855a8c1b8f547376034993a7a7f43ac4543f47be1352cbfbd",
+    "paragraphs": [
+      "Saki Yasuda"
+    ]
+  },
+  "boot.4315cc": {
+    "source": "74337c70f8db614f325dea450ed99367cad3feb6c89ef0b6fd2627ce0dc925c1",
+    "state": "approved",
+    "review": "eaeed9616bdee7e55125ced901860c5ee43f542dbab904467811c9d625bdd589",
+    "paragraphs": [
+      "Hiromu Miyazaki"
+    ]
+  },
+  "boot.4315d8": {
+    "source": "71e9ebbfdafd5cb6134baee02ecdb7b482bdd7ae54716dc963c2eeab906c1fe5",
+    "state": "approved",
+    "review": "f15005191f0725e6998b66a4191d8b4c78a817a9dcfd0161e8e3a825ecfb0ad5",
+    "paragraphs": [
+      "Yoshihiro Kanemitsu"
+    ]
+  },
+  "boot.4315e4": {
+    "source": "c2b829a7aa0693266cf85a73ff0566af2c30826f76a6d1f77d7b6b72feb6227d",
+    "state": "approved",
+    "review": "a2a849835b8a499a39a68f9174b09424f1b366c4ae330c544b448bd4e74fdf42",
+    "paragraphs": [
+      "Composición musical"
+    ]
+  },
+  "boot.431600": {
+    "source": "6833bff385996b67b4b4192dd00dc999f7927f0628232e0baf85436a163b7eca",
+    "state": "approved",
+    "review": "58ad7899ada2b04d715fe23852c7908e015197a650782bfbd5d543adcfddaa92",
+    "paragraphs": [
+      "Motoi Sakuraba"
+    ]
+  },
+  "boot.43160c": {
+    "source": "ddf6e30571ec9fce25a6e6128c7c82ca88418ced88a7174ee9d5c4adb484d1c3",
+    "state": "approved",
+    "review": "360462b4b34ee3a5e86d3ad1c378d9069e0b131d51c9bfc15801bffbe58847d2",
+    "paragraphs": [
+      "Kazuhiro Nakamura"
+    ]
+  },
+  "boot.431618": {
+    "source": "4b6c377ea133ae17c61b65ec707f08dc838ae4cdb414191d34d94ad775705104",
+    "state": "approved",
+    "review": "5f7daae4cdc62e5fdcaa2c0fbf90ad60983ee286b88d66aeb3de12c5e878eafa",
+    "paragraphs": [
+      "Go Shiina (NBGI)"
+    ]
+  },
+  "boot.431630": {
+    "source": "212776c48cb0a158d4cd9b8064bd2faf658680d766ae81bc98d824eb9c0e1650",
+    "state": "approved",
+    "review": "73657975ec3b7061c7e945ac1bc92b7ee600fc72763e900127d7ef8d4bb04fe5",
+    "paragraphs": [
+      "Retratos de las charlas"
+    ]
+  },
+  "boot.431658": {
+    "source": "8cf051e5d6b8635e267f060833fe7c0d86837173764e21ee81fc2abf90c0abb9",
+    "state": "approved",
+    "review": "478b111fc9f596903703d2ef5bdea784639f5fd26ae25ecf8aaad0f981077ddd",
+    "paragraphs": [
+      "Tokuyuki Matsutake"
+    ]
+  },
+  "boot.431664": {
+    "source": "401720f7a0b04400110b67607ff54589122b4d5022de3f6fa4d4456b502a4808",
+    "state": "approved",
+    "review": "f50e19c1c7ff94e095603d794921a9fbb4f36f1435c601546b898e505442061c",
+    "paragraphs": [
+      "Taketoshi Inagaki (NBGI)"
+    ]
+  },
+  "boot.43167c": {
+    "source": "ed4f1ec2d7a9dcf8800190e776aa9882bcdf2e0129bb679a3f53439184136678",
+    "state": "approved",
+    "review": "4abe9702d42711a5b67e6158d6127c6814e49777a5c81f39e1b1700d80baf4be",
+    "paragraphs": [
+      "Arte promocional"
+    ]
+  },
+  "boot.43168c": {
+    "source": "7b074f8ddee771b59ce96fd1cf478b290292e0bdb053b7b9523a4caded48e47e",
+    "state": "approved",
+    "review": "8be19ffa4a63a8f3d78951e6a114dcfc206bb3da8c905992b9952e5bba3cd902",
+    "paragraphs": [
+      "Animación clave"
+    ]
+  },
+  "boot.431694": {
+    "source": "a27c034f6720eb04b714f67fbd617e2c45b76e7d6ec802c5dd21575c05331c05",
+    "state": "approved",
+    "review": "2467946cf8d020b8d9edd37bcdc10de90d0cd00e458cdb315785a58614385ce3",
+    "paragraphs": [
+      "Acabado"
+    ]
+  },
+  "boot.43169c": {
+    "source": "fd4d8279fe1c8433c86c2d5827d648686d878de18ae2a0350c1387295393870c",
+    "state": "approved",
+    "review": "28ed02794d0478c68895fe24e33d80597a0e6ca9d38f0283f7b4e4874e4a2220",
+    "paragraphs": [
+      "Ko Yoshinari"
+    ]
+  },
+  "boot.4316a8": {
+    "source": "082106facae30632a8a6d8308f940e474d48af8c7fe56d2640a50dac51158c5c",
+    "state": "approved",
+    "review": "e66b90782d70dd7cfdcc55bfbde147332a5d2ac20248f6c38d3b2d66fa43d929",
+    "paragraphs": [
+      "Video promocional"
+    ]
+  },
+  "boot.4316c0": {
+    "source": "e75055c6291d8a9b6128ba49d7e4c612225cd2d1a27887896944839faef48a1c",
+    "state": "approved",
+    "review": "471e055945e60f0e49d768d112aa7b160697d8f362c5603b1b6531d8444c5dfa",
+    "paragraphs": [
+      "[ Producción de sonido ]"
+    ]
+  },
+  "boot.4316d4": {
+    "source": "0fbcef5fd24d73fbd0d0c29b5a2b2da4b9bfb5be080b1e71946312a8b548f1a3",
+    "state": "approved",
+    "review": "f3c1f9d2e4f139a3064e516fda0247b88caf7171a81e10c32b8d7a37870bfaa3",
+    "paragraphs": [
+      "Selección de voces"
+    ]
+  },
+  "boot.4316f4": {
+    "source": "f1ba7d24080e7d5eca1ee1eecbd2ac18fb72a0c8ee6f64e1ea747f852f119be0",
+    "state": "approved",
+    "review": "ac8c0a3d04258286508ac265eb09a761504d6dd20b919043ca764fa30b94115e",
+    "paragraphs": [
+      "Aoni Production Co., Ltd."
+    ]
+  },
+  "boot.431710": {
+    "source": "91583c5cfe25ea3da4dfdc9216f7db40b1265a8a3dda0ddda1b63aae7cca10df",
+    "state": "approved",
+    "review": "cc95d0ed5b2fc71a841eb792e97815735dd58d6121a8b3ac65679b4fe4089632",
+    "paragraphs": [
+      "Yasuaki Sumi"
+    ]
+  },
+  "boot.43171c": {
+    "source": "d5deb4595ed34ec57bd81909073ff22536086d31ab73d0614da7015227620e09",
+    "state": "approved",
+    "review": "ef95e32a0256f5604857da184deaced062a972cd63e459a5c0df324fe138a5c0",
+    "paragraphs": [
+      "Estudio de grabación"
+    ]
+  },
+  "boot.43172c": {
+    "source": "e304654ae1cd144dc5e208a857e7178c1cf59e2b2eaf8d806f988a5d7b133346",
+    "state": "approved",
+    "review": "3f863d5de3db385d271622bbcbb232a2c717959465e8b4d67f456bc694ab01bf",
+    "paragraphs": [
+      "Onkio Haus Inc."
+    ]
+  },
+  "boot.431740": {
+    "source": "182b48debd02f66e5626091b483e4f4b2dbca0785dd3a7a8dc72b94a2e79d878",
+    "state": "approved",
+    "review": "8c965fdae4ba7d3040cfbff5b3e283a4cd197f0809c85afdb2991fb326a1fdd1",
+    "paragraphs": [
+      "Ingeniería de sonido"
+    ]
+  },
+  "boot.431754": {
+    "source": "8091abc79799d45a6f6886d4857d895070d12f044da4251a9629b9bcfc3ea230",
+    "state": "approved",
+    "review": "6c0ff444e1669a34d7d41470bdf75deecd5c5f752814a2906f8a47dc3f4a3731",
+    "paragraphs": [
+      "Miki Yamaguchi"
+    ]
+  },
+  "boot.431760": {
+    "source": "35332cf362dc8c6b14d4be5f57b41c690bff3380da41fbd9abb3b9ebc6526f8d",
+    "state": "approved",
+    "review": "a62baee0da8f66b19dd4e4a7b5b98cf5af4da494d03278f331587c5052b187af",
+    "paragraphs": [
+      "Dirección de sonido"
+    ]
+  },
+  "boot.43176c": {
+    "source": "7d94566f952b9258a89b9e2fd3f6e0d1c96a2d47b03cf6e18b6b1ff64f4f34c9",
+    "state": "approved",
+    "review": "327076f1022bf9349a39318a3689dc52371d9aed9e7262ae5c0dc073b3cea139",
+    "paragraphs": [
+      "X-One Co., Ltd."
+    ]
+  },
+  "boot.431784": {
+    "source": "4f4b8fd9eff17398ec5554ee01306fefc141f0cd4e37d2d60865648332c1a836",
+    "state": "approved",
+    "review": "4ff2bed7a996ab3ea7cd8336694fb8e67888968765423d536f928eb2a3eff362",
+    "paragraphs": [
+      "Kazuya Torishima"
+    ]
+  },
+  "boot.431790": {
+    "source": "01827b28376e96f7c29d1175f0a2b2318e058bc8a200090cff5f7252125e53a5",
+    "state": "approved",
+    "review": "312fc340ee55c9a402379df6bd969cac5e6fa23070ff52c9ba9487cb6acea9fb",
+    "paragraphs": [
+      "[ Escenas animadas ]"
+    ]
+  },
+  "boot.4317b0": {
+    "source": "77f4dfd799645bd94a7d5d501adf0cdcbf509a7e4b6ef730a1b7608ae47f6389",
+    "state": "approved",
+    "review": "253b4d4fcf53b9246f442026c97abad15c09922defd36927bd5afec386267db2",
+    "paragraphs": [
+      "Producción"
+    ]
+  },
+  "boot.4317c0": {
+    "source": "f7d1160d13ab85d378bf1f0bd75947b77c2ab234f1199d49f284c07bd32d593d",
+    "state": "approved",
+    "review": "a99a9f44d123b7443cce74439e88768b0cf3d9798efd91894c6448aaf6cf0565",
+    "paragraphs": [
+      "Hidekazu Terakawa"
+    ]
+  },
+  "boot.4317cc": {
+    "source": "0f90e42df6036411760cf518e3530658e6356ed3d32a64842fbce8468c556518",
+    "state": "approved",
+    "review": "8f38471108388482c67e4b35d60eb4343a9d8e32e4dc9d843c74eec25f1ad31f",
+    "paragraphs": [
+      "Dirección y guion gráfico"
+    ]
+  },
+  "boot.4317dc": {
+    "source": "b21dfb549c281a9f02670976d514a9208c1ca03f5afd1288dcee069f1930c2b3",
+    "state": "approved",
+    "review": "fe4159d4a5b858174a01fad0384941ac35cb89c19023f5bf4e55e0a055e29dbf",
+    "paragraphs": [
+      "Makoto Yamada"
+    ]
+  },
+  "boot.4317e8": {
+    "source": "c3f6fb26d215188e715941f18571537dea4a70372e6097951c205ef46b27a101",
+    "state": "approved",
+    "review": "6e7276d3887eb6ec53ce9f2c3bcad5948afa3151e7f50eec729f383cf3ff227b",
+    "paragraphs": [
+      "Animación y diseño"
+    ]
+  },
+  "boot.431808": {
+    "source": "d3d58891216d8871ef356c99d7899113f1ce85f4ffdd1caa4388954f25780940",
+    "state": "approved",
+    "review": "1e8c0c249b09e8af3808e3cd5bbec49b6acd0336a3a8937293084b0c939b0f6c",
+    "paragraphs": [
+      "Animación de apertura"
+    ]
+  },
+  "boot.43181c": {
+    "source": "b9b6e487b99b9edbeb3245df99db0b85fb95c129289f108e2b9c11a5d56e8984",
+    "state": "approved",
+    "review": "d21bf30d3fa04a56b5b3e850e35198552f01ca6a3ed82524dcdaef7e322cd530",
+    "paragraphs": [
+      "Kazunori Akiyama"
+    ]
+  },
+  "boot.431828": {
+    "source": "c27ce5bc02a0e6c83be547abaeb168b9dfd675e96a0e6a7a28cd3ca258559c30",
+    "state": "approved",
+    "review": "918c7904b366c3a259e56a213dab4f3eb1ee04bb6c7bee02f89af207f8600ce4",
+    "paragraphs": [
+      "Atsuko Nakajima"
+    ]
+  },
+  "boot.431834": {
+    "source": "c15befb36b32fa4de80751c3e886fca51c2c87ab22e3569c979f5748c14febf6",
+    "state": "approved",
+    "review": "c188d8b0d88add5104c1e1a06020552c81a44663f15fee545735955cb974c779",
+    "paragraphs": [
+      "Hiroki Kawashima"
+    ]
+  },
+  "boot.431840": {
+    "source": "795c7ea6b3b5ecedc1911f1827013ee84d2c9e284dbc75ecb47bcf8d8249ecdf",
+    "state": "approved",
+    "review": "20855c2651ea60acff29d8bc89a9de71a59ac8fde2c9fe76321fc1ecd2612729",
+    "paragraphs": [
+      "Mitsuru Obunai"
+    ]
+  },
+  "boot.43184c": {
+    "source": "2fb2be91d85bc0a5e5c3803ead45af81cc06c69ec560906ce17b8dcc812b679d",
+    "state": "approved",
+    "review": "5b3289020c46cb127fca72b9c2a7e634488cc11acdc0fc36d2e96e75863a4313",
+    "paragraphs": [
+      "Yuka Kudo"
+    ]
+  },
+  "boot.431858": {
+    "source": "562c399b14995143f2cafd2d93cb8f323b1cc559155df2e942bd4dd3f0433fe6",
+    "state": "approved",
+    "review": "c4d558cbc5056012ba6aab1eafa095db8ffda8dd237d1306524dc075d8eef31b",
+    "paragraphs": [
+      "Shingo Abe"
+    ]
+  },
+  "boot.431864": {
+    "source": "37aed13854ed13913d93a9f0cb0af2d3e25099ee8a3b74ef43803af783dea6b1",
+    "state": "approved",
+    "review": "e29492c3a4f4486f017e868117ada73e2fb1432a35088d046f838006c78fedc8",
+    "paragraphs": [
+      "Keiko Shimizu"
+    ]
+  },
+  "boot.431870": {
+    "source": "140ca8525c1c66689f8fdbdbf66b2c182b64638c0550f5fc2b08c1539fe65d72",
+    "state": "approved",
+    "review": "39aadc92452c7189ed074354081acb1bc7f14ed14239c60f60ada4866538ce65",
+    "paragraphs": [
+      "Jun Nakai"
+    ]
+  },
+  "boot.43187c": {
+    "source": "54e645d82942f0130f9757c41595fc0cdcf755e1ab9b10ee45edbda4f553e9f3",
+    "state": "approved",
+    "review": "63df17df0a28923e0e18fce337719eb2839eece175ed384feaed76353651fe47",
+    "paragraphs": [
+      "Yuga Tokuno"
+    ]
+  },
+  "boot.431888": {
+    "source": "6e8f0a3d9c28a1248e927bda2c930fe301533fcd8010577007d764156206602f",
+    "state": "approved",
+    "review": "2bbeca0c918e6aff99fa9239c27300011458a41cd69d980103eb8e0771594294",
+    "paragraphs": [
+      "Nozomu Abe"
+    ]
+  },
+  "boot.431894": {
+    "source": "101c62575053f709b4e17c7a0a8b058918622b054f3f524fbde4d17165a96c5f",
+    "state": "approved",
+    "review": "97824d942b59bd33bbccd978b56e234b47085633bdc886757ad457e62ff60ed7",
+    "paragraphs": [
+      "Hiroyuki Okuno"
+    ]
+  },
+  "boot.4318a0": {
+    "source": "2ad008ef1f2830979a5098f4e9c7f2c99d6191f0032b1d5dc78afe864d54f7fd",
+    "state": "approved",
+    "review": "30650ce85de244cb0f93ad2c9542f2c45026bac6efe4d0af2a1b26a9401de39e",
+    "paragraphs": [
+      "Animación de eventos"
+    ]
+  },
+  "boot.4318b0": {
+    "source": "5d6bedba222b306c48c356132a5faa80b7c102f79fa54709c9b2d620639a49b9",
+    "state": "approved",
+    "review": "78f84dbb5c5b7f62e6428f0100b6a605553e58036ca14d2e41b613ad9f87dd39",
+    "paragraphs": [
+      "Animación de cierre"
+    ]
+  },
+  "boot.4318c4": {
+    "source": "e0dc4bf4e2fbd53841fa9b71826cf76f68df89b2635e4e45884da8a42b0b125d",
+    "state": "approved",
+    "review": "99e6994c5e7b3ed1db9562914833240c1eb089733e0d1c40c332673e7fc9bbd4",
+    "paragraphs": [
+      "Yunji Kim"
+    ]
+  },
+  "boot.4318d0": {
+    "source": "65d5974cc6a289c88144b43fb05dc8c66e1bc75fb8fc1c024c4c763eb748734f",
+    "state": "approved",
+    "review": "b575b9c68dc2ecb23a14a0ddd47dee9c317c273cf0d593a5accf9721f4d78a82",
+    "paragraphs": [
+      "Revisión de intercalados"
+    ]
+  },
+  "boot.4318dc": {
+    "source": "9a3da372e1e5f62bd692c76d818a63a6921900788de1f74b0094940f6396b82b",
+    "state": "approved",
+    "review": "92e1bb8e8c505d42611af31e7f5cde3baaad9c9333620bcda046df5fd5a9656d",
+    "paragraphs": [
+      "Maiko Nogami"
+    ]
+  },
+  "boot.4318ec": {
+    "source": "21c6564a964c044ef82607aafb9a1a22e376aa9c43425b9c4b01afa61cc81c9b",
+    "state": "approved",
+    "review": "adbd49a722e6eb059f42e0b3e5d87adef80a844b775008fac5649c1fe0b6eca5",
+    "paragraphs": [
+      "Intercalación"
+    ]
+  },
+  "boot.4318f4": {
+    "source": "74837a52cc86831501e30bcebb6f994823ddac13a11e86555382ecec179b9389",
+    "state": "approved",
+    "review": "f9a3bd3579afe6c379bf96109d7899631e6eed8cc296a900209c1b8bcecde851",
+    "paragraphs": [
+      "Production I.G"
+    ]
+  },
+  "boot.431914": {
+    "source": "15f35325f0b9dc2bf9163e2406ef8be6428d7e33fc762587a994169b207f84d3",
+    "state": "approved",
+    "review": "f5d871dfc332d61171857b9c7817e2d3845f020999fb1b02b612868659609c0e",
+    "paragraphs": [
+      "Dirección de arte"
+    ]
+  },
+  "boot.431920": {
+    "source": "d4f226e094a95674d910cb1e95952bdfeba2f93885f0b9d37383cbbb9d07be87",
+    "state": "approved",
+    "review": "20344c42c2748eedcff03ff721915dcf94f7d158a2da6f7f48ab19ae4d0d8b4e",
+    "paragraphs": [
+      "Hiroshi Ono"
+    ]
+  },
+  "boot.43192c": {
+    "source": "d6d5f73d3661b35778c58e8be2bba43c82db2ec9e64e434d60019bf2f4478b64",
+    "state": "approved",
+    "review": "9967073a2e1c94b090c5143731c511e0ee0e74c7cd6914b2e21ac68fade68067",
+    "paragraphs": [
+      "Fondos"
+    ]
+  },
+  "boot.431934": {
+    "source": "191550aa349b7ca2be939efdcdd065b10dc288662b01d4a13d9a30cd99f08c16",
+    "state": "approved",
+    "review": "eba954e8bd02774addbaa420f34f5a02919a2df091bd8fe9d273c0af4f83768f",
+    "paragraphs": [
+      "Kumiko Ono"
+    ]
+  },
+  "boot.431944": {
+    "source": "d277f8520acd711b46ff83c43279f90b88185ae0a0c476693aaf16eebeae70ca",
+    "state": "approved",
+    "review": "aadc5a7ed01e4f99efd2e24b432e52556bd7d47caab8d290abbe1d2fd5d9bd7e",
+    "paragraphs": [
+      "Studio Fuga"
+    ]
+  },
+  "boot.431954": {
+    "source": "62e74d9f74ff0d83d1f38b1e523765aa4dc394023078a270a82565621afc7c77",
+    "state": "approved",
+    "review": "21896e738910f37bca79790c65a11abe690bea94e744ffc7e939b04af9261a1d",
+    "paragraphs": [
+      "Diseño y claves de color"
+    ]
+  },
+  "boot.431968": {
+    "source": "af838d1549a7c8dd2fb4877fc9b1a8137db7778b1f32cbaa61b1ea2ec922b1b9",
+    "state": "approved",
+    "review": "82cc7577d95a430ee0a78a7d39518fe31d28ce4027e7618938bd9050e9d9aeb2",
+    "paragraphs": [
+      "Sayo Mogi"
+    ]
+  },
+  "boot.431974": {
+    "source": "a61b37977bf63f88d03fa167d7787f66839c01bf11c6869667a87e49cddcba4c",
+    "state": "approved",
+    "review": "d015fa0b9d7a73d5a10ddb4c71aeb5c08b1be939f176e0c0ed966940895bcf52",
+    "paragraphs": [
+      "Retoque digital"
+    ]
+  },
+  "boot.431984": {
+    "source": "757db9f8297f14822bda7774e0e61aec504e4d52438d3e950baf232d405291d1",
+    "state": "approved",
+    "review": "d4f9d1742b1e25bd94a6baca219743dfa77ecd9af10026e5b712ffb2fd12dd70",
+    "paragraphs": [
+      "Chieko Ono"
+    ]
+  },
+  "boot.431994": {
+    "source": "ea1abd7512b651a1db8773357e7deec75b9159e3aa9d5318009351d4d83f2f50",
+    "state": "approved",
+    "review": "a26db847bd7066f027a702a99da76847b20e2dc9ede3714afa2a8dac1966fb48",
+    "paragraphs": [
+      "Chie Nishitani"
+    ]
+  },
+  "boot.4319a0": {
+    "source": "bd03235bce2282895c31dc37e9c93cffe8d4895ddc8d32780a0507a6a579494a",
+    "state": "approved",
+    "review": "28c168c57bfbb8ebc9c128d3f55f5475a5a97889d7a6f9686e211308feddaeff",
+    "paragraphs": [
+      "Efectos especiales"
+    ]
+  },
+  "boot.4319ac": {
+    "source": "c83fed22e2f8139df6a39759da5ada4a6b76c2eb754a3a4dc51f90440bd61bc1",
+    "state": "approved",
+    "review": "184366072dba008d4646ddb35b27e417019b971e7233a60113335423f31dec19",
+    "paragraphs": [
+      "Masahiro Murakami"
+    ]
+  },
+  "boot.4319b8": {
+    "source": "6ec2687a20d93b29aca15b388c112440eeb93cdf41e2b32d6e2d83afa6f8c37a",
+    "state": "approved",
+    "review": "c20fef2300a801ea2c2357c6f55421c0c3c71cf98d62c8d951e6abc693dbeb37",
+    "paragraphs": [
+      "Dirección de fotografía "
+    ]
+  },
+  "boot.4319c4": {
+    "source": "c6ba4cf24fa0e8cb60b89141a4599d8d65584400af73951a3e7716f83dbfbe67",
+    "state": "approved",
+    "review": "ca8ec46e9fc7c7de7703113d560dfce897e45430262dcdb4cd48e5893b51cb92",
+    "paragraphs": [
+      " Taro Matsuura (dlas)"
+    ]
+  },
+  "boot.4319dc": {
+    "source": "51d949f077dffded5dd07447c397ab82e4344ec497828fbeb0cdf6ba0345cb25",
+    "state": "approved",
+    "review": "0fedf7d846fdea54df870405dc19baefb6b913973661194ab3bcbfda23856d22",
+    "paragraphs": [
+      "Gráficos 3D y fotografía"
+    ]
+  },
+  "boot.4319e8": {
+    "source": "6a13daaaef2641c338532b316d88dbf1efa92ba0205aefd0fdf763dd1c331fc8",
+    "state": "approved",
+    "review": "60f4460d53a16d0837b6a71f3a9cd0e6513bb47b17dc740b6373c46108b08657",
+    "paragraphs": [
+      "Dandelion Animation Studio"
+    ]
+  },
+  "boot.431a10": {
+    "source": "dc56350b8583bfddcdd0863ad34e4faa64c6aaede8aef6a7e4467d4082d2329c",
+    "state": "approved",
+    "review": "a646560f30eff38b53f47b97071cd740c6578d2920add7921d66e5a65cc30f9e",
+    "paragraphs": [
+      "Edición"
+    ]
+  },
+  "boot.431a18": {
+    "source": "dbbb487417af57ef189e10e9c6c02afb00c864ac94166c73d6430b4a04bd527a",
+    "state": "approved",
+    "review": "848b3c19395f8feda6f00c95b9b4ecd3a6e438cb3cdafbf6d8b5aa1849b35edd",
+    "paragraphs": [
+      "Junichi Uematsu"
+    ]
+  },
+  "boot.431a24": {
+    "source": "5fc5ab636530b56fd9e961145316db81f81f8376dc6312b415c4bd6069f5a8c4",
+    "state": "approved",
+    "review": "f53e8f578cd88791db05835a19fa2e192af8921a28ebeda6c5d920c3ddc3f4fd",
+    "paragraphs": [
+      "Jefatura de producción"
+    ]
+  },
+  "boot.431a30": {
+    "source": "4fe5cc050c76991e19cafc3c6c9a0c54d73079faad108eaa5057bfd6c6b4b4da",
+    "state": "approved",
+    "review": "6031d657511e95ad5bd6c7f522aaafddded5581af535e48627109b92a809a5ca",
+    "paragraphs": [
+      "Maiko Kasumi"
+    ]
+  },
+  "boot.431a3c": {
+    "source": "0b1e88a746e46b99cd94ebaa60a938ec28e8ffed4d52a2d86d9638d5e697e62c",
+    "state": "approved",
+    "review": "c1deea58ef5b13fa174bfe01c48a964d41a191a25caec231285426bbc324c624",
+    "paragraphs": [
+      "Asistencia de producción"
+    ]
+  },
+  "boot.431a48": {
+    "source": "b2a995037bb79b72be18a0662c9f9211d4f1345332cbb505dd63a5d7e0a652da",
+    "state": "approved",
+    "review": "f1faa5d749a43713ad5feb7a5ff72e2f1a35ac51449c94e748a39918c6ef62df",
+    "paragraphs": [
+      "Miho Hora"
+    ]
+  },
+  "boot.431a54": {
+    "source": "9fad6102ec5806878fa046c859460cc8bc4a3ba09dff36a747995b8b7d1d5351",
+    "state": "approved",
+    "review": "1e4b4fad5f125e09e4b5c5f634741416280039acb93de4408e3d3b91b4c9452b",
+    "paragraphs": [
+      "Producción de animación"
+    ]
+  },
+  "boot.431a70": {
+    "source": "6f0d0e1b00a97ae15b5867d1a952c9a60ceb5c2ffdfe156403b8f939d095a6e0",
+    "state": "approved",
+    "review": "c01bc5b36c1aceb5a96b32fe89bdc166db3cd34e92b4a0b3fd6e057a3a6e7151",
+    "paragraphs": [
+      "[ Artistas musicales ]"
+    ]
+  },
+  "boot.431a98": {
+    "source": "e3816ccfd61d03f75eab7298e3278265b0052e9f6609d50d59711bf74f4a8682",
+    "state": "approved",
+    "review": "cdc7658229d4b490276486d59a8ccd98c467cdc7de08565f053140a4915db30c",
+    "paragraphs": [
+      "Tema de apertura"
+    ]
+  },
+  "boot.431ab4": {
+    "source": "e6bd56ee0171052f126ff8d268b6d4d2cd130006e0b2c1ca44b26c0fadb76b80",
+    "state": "approved",
+    "review": "f6aed84f6d04808f5e203b384c7e7c11abc5db6efb39b6612f46ea27b49613df",
+    "paragraphs": [
+      "\"flyaway\""
+    ]
+  },
+  "boot.431ac4": {
+    "source": "f266400415dd986cc7b4ef7a62fcec2aa46ce7a3e406904cb8c865b0cb1a781d",
+    "state": "approved",
+    "review": "6bde9831ccdb63097f0577dfbb78d5e0efd5dff463209e603d183b8340f42058",
+    "paragraphs": [
+      "Letra: BACK-ON"
+    ]
+  },
+  "boot.431ad4": {
+    "source": "218ee9ae7dae062a7feb07b5cf6d76609226e93fdb7c590fddd1777771d543ab",
+    "state": "approved",
+    "review": "cf44cf23092983ec86d5074d1f4bcce62d085b63ce8f511c20f53ab32472e732",
+    "paragraphs": [
+      "Música: BACK-ON"
+    ]
+  },
+  "boot.431ae4": {
+    "source": "e3ca9fe6e05d95353da34a054c7212266ca23702ec587debf94546d652c477e5",
+    "state": "approved",
+    "review": "302e6c6ec2a9a5572e11df625079021d5ef98fb33067bc3522d6c85dde487652",
+    "paragraphs": [
+      "Arreglos: JIN"
+    ]
+  },
+  "boot.431af0": {
+    "source": "231d354cda497cd9411380f78e405787ee706b208a9f6c941342e74ef3bed51c",
+    "state": "approved",
+    "review": "a6c182bfc9e50c0b031a371fc012af0b930dd3150bf3521bd2d3e84ad6eb7cfc",
+    "paragraphs": [
+      "Tema de cierre"
+    ]
+  },
+  "boot.431b0c": {
+    "source": "625da9d41078a072f99379cda8088862388fc7f28be9b9fdd8aab4bdedd6f244",
+    "state": "approved",
+    "review": "2e6d84959b7ba26d24b19deab13779601f2543ef7c7f8efa4d5ee59f7ecfb323",
+    "paragraphs": [
+      "\"where is the future ?\""
+    ]
+  },
+  "boot.431b2c": {
+    "source": "c3c0f8401dd041b2c64c42ba447c3f1814ade9300a223c421bf4d919f6392549",
+    "state": "approved",
+    "review": "8391616d91989244042a93c42745beba8231dca0a938594bf14c891c7238b067",
+    "paragraphs": [
+      "Producción musical"
+    ]
+  },
+  "boot.431b44": {
+    "source": "51b7e17e26651153177e5557016cbcab0b102f53ca4919877955ae418f50c661",
+    "state": "approved",
+    "review": "e4c718b63bef199a64a2d662d2e2a8b8c0903c634b3d855afb4025aeb22c50a4",
+    "paragraphs": [
+      "JIN"
+    ]
+  },
+  "boot.431b4c": {
+    "source": "ba5fc2c33b93502a2558d27c82954b25b422f9a2d177f65712c0d56f9de61b7b",
+    "state": "approved",
+    "review": "afa0efb1f77c2dd318f5ea2de515bb9f1c5b755573cd686982eb0fb719d27016",
+    "paragraphs": [
+      "Estrategia artística"
+    ]
+  },
+  "boot.431b74": {
+    "source": "b21af72139c99c2649efbc6697789b1eecce435fccf5fd802543589284b19d93",
+    "state": "approved",
+    "review": "f7f4b3ebdf11b28f38a7b3779c27a2729aab7ff0e83d69ec9655b251142f2fbf",
+    "paragraphs": [
+      "Teruki Hachinohe"
+    ]
+  },
+  "boot.431b84": {
+    "source": "c6f40440f9033b1acda40fa64462f57441c423dcb44d2b02ce144708cab85617",
+    "state": "approved",
+    "review": "79db82e3fc17b0894ec75fa41473cd3a4eea5fbea735b71368567278b4bebf39",
+    "paragraphs": [
+      "Keita Soejima"
+    ]
+  },
+  "boot.431b90": {
+    "source": "9b5fd12645b406c04e879d69e7e372101ff006210fc068b5499b60d4c1b9cbae",
+    "state": "approved",
+    "review": "751faaeadae953a34e01219b0d095c0f5d43bb76f4022ebadce505c18f84bca9",
+    "paragraphs": [
+      "Promoción de ventas"
+    ]
+  },
+  "boot.431ba8": {
+    "source": "debe47b9b0cff6dc04c07127751ee196ac4d500bdb1f75fc09e21c202d7b979f",
+    "state": "approved",
+    "review": "70023be6a9c2e1a7017be76fe562ade05a3b14ecabe50f6f47cd669df5947592",
+    "paragraphs": [
+      "Fumito Hirasawa"
+    ]
+  },
+  "boot.431bb4": {
+    "source": "0012905ed2fac7c5fe8b6ca5210d933c55bb4ded085e48e90cb96d96e3b90283",
+    "state": "approved",
+    "review": "32868d3109d521608722d8e42cba17a5c22ef400c10a48c5f3166e052b8bf53d",
+    "paragraphs": [
+      "Diseño de campañas"
+    ]
+  },
+  "boot.431bcc": {
+    "source": "447ed1ea2adf9965bc41730e9b335510077a74208e06b6642a334fd5fb6c3c26",
+    "state": "approved",
+    "review": "e86cb225c212ab664dfcebd954eecb287329071e1d0dcaaa10947b96c95c2fba",
+    "paragraphs": [
+      "Naohiro Yazaki"
+    ]
+  },
+  "boot.431be4": {
+    "source": "f0be3bda6fe03e3a9cd3ce0e8721aa05c5d74fe1e1da9d81c6c2c860133cdc79",
+    "state": "approved",
+    "review": "44f09775758c0629719a2ad1658dd9e2ef95ab46e7a902f7217ecd93bd1cc048",
+    "paragraphs": [
+      "[ Equipo de Alfa System ]"
+    ]
+  },
+  "boot.431c0c": {
+    "source": "7ab76d8328393c8cc5b25833c0ab33ac2b82a784a7330399b2c552d4a83aa9ca",
+    "state": "approved",
+    "review": "53eabd4c62e6fa87a8d47f8d66e922fb887ece6eb8124aba15b777d25f7269c0",
+    "paragraphs": [
+      "Programación principal"
+    ]
+  },
+  "boot.431c20": {
+    "source": "789b1d77413fbee23b2cc335bd001c37607f6e5b0f8d189ea4cdbabe6e3150da",
+    "state": "approved",
+    "review": "81764886c6ba63076921622b1b7c0c4b5a86d9d85965b976f8b06800dee8d3a8",
+    "paragraphs": [
+      "Yukikazu Murase"
+    ]
+  },
+  "boot.431c2c": {
+    "source": "929d0b5e1575c10858f85c918c6df6c73a8d1ee424722fbe532259522c4c297c",
+    "state": "approved",
+    "review": "644510904873b7656e081519d08121fbb1007e651ecee7ee29a5b14a3ddbe7d0",
+    "paragraphs": [
+      "Programación de combate"
+    ]
+  },
+  "boot.431c40": {
+    "source": "8d170d723587c089af54b31e811f3ab1f1e1728ebb02fec8b607e6827af115da",
+    "state": "approved",
+    "review": "1ade93608eff35a696f1efb7f1411a9b414aea9f9a4e3b0060847af0f9c9013b",
+    "paragraphs": [
+      "Kiri Shibamura"
+    ]
+  },
+  "boot.431c4c": {
+    "source": "c3990da4b1a809991e97e821c6e83ee6734e8253b5370a8cc06f023a9ce1839f",
+    "state": "approved",
+    "review": "83ae9471d5cb69e04068954762391a3cce07e567125976533da1353558bd8516",
+    "paragraphs": [
+      "Programación de efectos"
+    ]
+  },
+  "boot.431c64": {
+    "source": "cf6872b3bc10a88f0d1680a6123ed3945be452e022723ba432f27bd6c7adc2bb",
+    "state": "approved",
+    "review": "488c811e62328ec9c577251e4c1e87bdd17d36485d2450ecfa0f83e5989034e6",
+    "paragraphs": [
+      "Hideki Watanabe"
+    ]
+  },
+  "boot.431c70": {
+    "source": "e4a47670a967cd965e2d473992c8b82330f7fa30209c2949daa113b7c50b1bf8",
+    "state": "approved",
+    "review": "3b4e241d7fb33057231d1cc81aaaaa82ca5d5c5b6ac4dbdb87c7bddddb1acf35",
+    "paragraphs": [
+      "Apoyo técnico de combate"
+    ]
+  },
+  "boot.431c8c": {
+    "source": "ea9c1dc240de030ab5ed6cee0a2d425b11b36b70e05ef2f832cb2f74ee97e443",
+    "state": "approved",
+    "review": "288955a0d9ba66a3bc2d3520b77cf71fa39f3b8c65a259fa87ae75815c507e5a",
+    "paragraphs": [
+      "Keisuke Nishihara"
+    ]
+  },
+  "boot.431c98": {
+    "source": "d26deaf131c87948a2d5c9c4fe7020ed446dff57889c313f9fcfa37564fef70f",
+    "state": "approved",
+    "review": "5aff00612f315c09c5ee8ae21f85a7f9b04713b9ea69cd8ee6a53d187632dc07",
+    "paragraphs": [
+      "Masatoshi Fukasawa"
+    ]
+  },
+  "boot.431ca4": {
+    "source": "789fbcdc94aa4687b68850dc3011a6ac29fc7ab7be170cdeb7e0f435186e474f",
+    "state": "approved",
+    "review": "a42a398c493d2344e8c8ee652383a566d683dd7fcff6baf5f9aedff738cfa033",
+    "paragraphs": [
+      "Shigeki Yamako (OeRSTED)"
+    ]
+  },
+  "boot.431cc8": {
+    "source": "8f3ad134442e3012fd643e5d36c1ed23c061d62efaf0bc2767d09b8d6af85e17",
+    "state": "approved",
+    "review": "7540d9af24ae3365d87b39e8a116c3541c53e0064978306c34495fcbb5ee4f96",
+    "paragraphs": [
+      "Programación de eventos"
+    ]
+  },
+  "boot.431cdc": {
+    "source": "c87afb8f4a63b7a12ad80dd9e013305538e05b0e4f0e7d0650da7df4bf2b4d7c",
+    "state": "approved",
+    "review": "c9ea594e40948ed1e839db7b8cc1b9127f5ad7156de6036899ce90ac3cacd426",
+    "paragraphs": [
+      "Masayuki Akazawa"
+    ]
+  },
+  "boot.431ce8": {
+    "source": "68e3206cf6a789693d3b5286845d95cc94cc64a262120c2b4c3969233b49c47d",
+    "state": "approved",
+    "review": "e248a4321363194c7fa24ea4c659b746cf0055720fbaaa7fd2979f9f4d620988",
+    "paragraphs": [
+      "Programación de menús"
+    ]
+  },
+  "boot.431cfc": {
+    "source": "902bf48081782451abfd2f39966ecce6e12671c724d01625b8ad2579519b6376",
+    "state": "approved",
+    "review": "5f072601e0f144ffd8994d8cfafcdee97c94ba5da1cf2dc980f7734fd26b918f",
+    "paragraphs": [
+      "Programación de misiones"
+    ]
+  },
+  "boot.431d10": {
+    "source": "c68f7aee11117337371c30cd268a1e5f1277dfaf361172a5ce69371b9e1650b8",
+    "state": "approved",
+    "review": "6508b52d8e882c38894cc300eb6ff6677e4e387ec94228e349ff766eaeec9d85",
+    "paragraphs": [
+      "Shinsuke Ishida"
+    ]
+  },
+  "boot.431d1c": {
+    "source": "b41192d412a3432062bbd06a55a03b4a8e938dd4813ea903b672b4bce9306536",
+    "state": "approved",
+    "review": "0243ad706004a2709b2ed82c603810863df254deeedadd19cf9b4ce73b63b9db",
+    "paragraphs": [
+      "Programación del sistema"
+    ]
+  },
+  "boot.431d30": {
+    "source": "91a37f099e4dbb06615bd78fbee38d90c9af44e49c80f7c17304b7f87e185866",
+    "state": "approved",
+    "review": "5a32ce872b31b39eccfbd277667b54dea259346a5ba6233140ff6dcf8e2f40b6",
+    "paragraphs": [
+      "Programación de sonido"
+    ]
+  },
+  "boot.431d44": {
+    "source": "29183eeca60647a1304ee7a39415de686be3b76c56f7fd05a3185479c6caf059",
+    "state": "approved",
+    "review": "fac2d589b5fb3ee25efb5f2f53c146fa1f82448fb0e02df67df05c766bc58ea1",
+    "paragraphs": [
+      "Osamu Tagawa"
+    ]
+  },
+  "boot.431d50": {
+    "source": "74ecb80edec78f7485927695c762a9f9f713f78fd6a52327c79f42cafbc3b1f2",
+    "state": "approved",
+    "review": "c5c86f018c2640ff80a35533a4c3a834e41ac155e113b73e8936a38a9601ff3a",
+    "paragraphs": [
+      "Programación de red"
+    ]
+  },
+  "boot.431d68": {
+    "source": "8222e4a2822b43373fbf9a1a4451b05930f90bc54f5d77529f8c39a9974ddc37",
+    "state": "approved",
+    "review": "84d3f00702bb93e5cf9974432b153a2202cd055d873b13554e2abefc2dfb69f5",
+    "paragraphs": [
+      "Supervisión de diseño"
+    ]
+  },
+  "boot.431d7c": {
+    "source": "75cfd13c986b9c4090990e9ae432e42f7db12eab4618e0dd312487b5651b9410",
+    "state": "approved",
+    "review": "0bebc8289da233b514939b67069c87168204ff5fc7ec0cafe397b394821ca6a0",
+    "paragraphs": [
+      "Kyosuke Onoe"
+    ]
+  },
+  "boot.431d88": {
+    "source": "fba5b92ca8ec323d496e98ad4de363943d0dcf25026bd16e65df0831f67a601a",
+    "state": "approved",
+    "review": "57718d8ec643de8376b03c2831aedbed977e89cc33246ebb2c2450f460b943fb",
+    "paragraphs": [
+      "Diseño de personajes"
+    ]
+  },
+  "boot.431da8": {
+    "source": "935b319abf8a652d96973f6ab37cbe4e3d93ff093a5ac5e5ec9d76fdb49e4682",
+    "state": "approved",
+    "review": "01de1be817befa2c1d8fddefc07e7e390812a4eb4e5bb53b9b76940a1cf3166b",
+    "paragraphs": [
+      "Kei Harano"
+    ]
+  },
+  "boot.431db4": {
+    "source": "9b2cd969303cfbf0ada989ee01636fbeec95e9f0aab68d2817db70ed10d60c82",
+    "state": "approved",
+    "review": "091968e35f57488b97ec5297569ea405b538f4a45ca17e5f476821632266203f",
+    "paragraphs": [
+      "Shigeaki Suetsugu"
+    ]
+  },
+  "boot.431dc0": {
+    "source": "1abe8e74e44f12286407dbba7c09211b4326f88e716ccc3c169ea6678d142eda",
+    "state": "approved",
+    "review": "ff59c06c2022106ad14fc185939aeb9d682cdc348a07fe2bde69f6a9b36ecc91",
+    "paragraphs": [
+      "Miki Sonoda"
+    ]
+  },
+  "boot.431dcc": {
+    "source": "06848c8ef5b2b087d2ff7dac1b21e20acc24ca08345d615d1c0456a784550e0d",
+    "state": "approved",
+    "review": "437b1f00ecb79b5f2da768c8dfb2a91b736e2ae170aa365ef1173a5b53485b7b",
+    "paragraphs": [
+      "Animación de personajes"
+    ]
+  },
+  "boot.431dec": {
+    "source": "1ae4eea25a663f12e02321aac6b776c6f9913c0867a81f0455845cde265993dd",
+    "state": "approved",
+    "review": "b81019386b8ac1024f544a7d690e0796b8df7a8578b163ed89a1b4baa8d69d9c",
+    "paragraphs": [
+      "Takeharu Shima"
+    ]
+  },
+  "boot.431df8": {
+    "source": "9a535430239c1122b7797e4718c9a4546c9515db2cfee031f56f168f78725189",
+    "state": "approved",
+    "review": "88eb0b4c632203f0f6a833bf433410bcd6a43700d0a413d0d91e5cef355b4b1f",
+    "paragraphs": [
+      "Shun Moritake"
+    ]
+  },
+  "boot.431e04": {
+    "source": "a7508bb58d760799e95d6d62749cae74d2cd1f4fb3cee71e46b67b00fd326ce4",
+    "state": "approved",
+    "review": "9519d41fd1808f0021e6cf0a364f0ba896c5040017224ce96a69a14737e3d372",
+    "paragraphs": [
+      "Koshiro Tadamatsu"
+    ]
+  },
+  "boot.431e14": {
+    "source": "47b85e4ff1a91cd8169c5622202a8e2ecadd2d060392c08a5577fc28cc902baa",
+    "state": "approved",
+    "review": "214826b8f195fc32d562e6205df8df0cfb8c7eeaf5aed20e56a637afc8bfac2e",
+    "paragraphs": [
+      "Toyoharu Tabira"
+    ]
+  },
+  "boot.431e20": {
+    "source": "9b22d42e82fd2c89465f21603a19468d77a0113159cff47ced43d9b76bb83e27",
+    "state": "approved",
+    "review": "4c733e1267ae1c0bd5836a488251a10686d245c80a43cf88622e75d42433ab20",
+    "paragraphs": [
+      "Modelos de personajes"
+    ]
+  },
+  "boot.431e40": {
+    "source": "2f58fef8513ac0c97af6bf679719ffe7f1c0f45d10c8768e47cf7aca923b67a8",
+    "state": "approved",
+    "review": "826a1e6a2b8a3729df7bd9d96375dc4ece24c4899fdb3890cb9fcea2b267e352",
+    "paragraphs": [
+      "Kenichi Koga"
+    ]
+  },
+  "boot.431e4c": {
+    "source": "987b9ca7594d37b7eed759d690b866fb4eaa78d12189c1cb981dc6d92d98e250",
+    "state": "approved",
+    "review": "412d6be056ecb45180363fe8c440a7ba1e5279e6af0e3d0ffe58515908cbd56d",
+    "paragraphs": [
+      "Yuki Higashi"
+    ]
+  },
+  "boot.431e58": {
+    "source": "69aaaa34bbc5a01fdc757c1be34b4dc47cd376380e1b32d647ac8353a4da6bd2",
+    "state": "approved",
+    "review": "36bde5edcfb60578580fe0f032f1ab30110a25ce77dccbd65bfa9c03c3747a81",
+    "paragraphs": [
+      "Yusuke Uemura"
+    ]
+  },
+  "boot.431e64": {
+    "source": "163248690686d3a65ff87cff7ba562e3aef2a2ca1ceb125cd241338d5f6f2473",
+    "state": "approved",
+    "review": "a992db60bcf81d3c9f8b7d09f456a7ec84176343c4a9045d43aa1a1d7082ca72",
+    "paragraphs": [
+      "Azusa Iwahana"
+    ]
+  },
+  "boot.431e70": {
+    "source": "ed9e2cfbf6811e34e57df449e9b41a59bf61557618aa3f0f22cbca99cc005c03",
+    "state": "approved",
+    "review": "dc858320504a0f61419eec13eed17f4efad3a192f38f40a5af32512c637437a4",
+    "paragraphs": [
+      "Jun Sakamoto"
+    ]
+  },
+  "boot.431e7c": {
+    "source": "55af6c8d68e9e90465f5da6b8e654cbaa9548bf76ccab00655aeb003847a371d",
+    "state": "approved",
+    "review": "fe76e46a49a707e624638c3d6d75637bed4c094ac517a77274bc54196f412da0",
+    "paragraphs": [
+      "Rei Takagi"
+    ]
+  },
+  "boot.431e88": {
+    "source": "ea7df023336f5638d675c5e5c66febd12ac8e555bd6ee3fcc3cf85a1ba8b691b",
+    "state": "approved",
+    "review": "2fe97e0d88a6313bea8dade20fdf397d24617707455e6c192d4509d1cfaf570b",
+    "paragraphs": [
+      "Rika Kawamoto"
+    ]
+  },
+  "boot.431e94": {
+    "source": "fcc06bc018748e5099c93d964ba0a9a19ca60ccf4c7a25d86be0558630fb7612",
+    "state": "approved",
+    "review": "6cbd060f55cfd6138ae1b0c99864878c24d42aa41196c2b5696ad9ace9c865c8",
+    "paragraphs": [
+      "Modelos de efectos"
+    ]
+  },
+  "boot.431eb4": {
+    "source": "a0479099e15aa5fb3aa069d80a6de96b4d37250a2426120878bf45e8c0803fac",
+    "state": "approved",
+    "review": "8eceb0dccde981f5a173c8317687a3fc014b954f1ded84e4cde97244d5141dfe",
+    "paragraphs": [
+      "Kazutaka Katoku"
+    ]
+  },
+  "boot.431ec0": {
+    "source": "cf77364b6ec43b2064c314c3f77f486e5a5d16194091f7dbf26b41026544417d",
+    "state": "approved",
+    "review": "d8c386b438101bccff00ba1285199f4d58f85823477128e7ea2aa09739203c66",
+    "paragraphs": [
+      "Diseño de fondos"
+    ]
+  },
+  "boot.431ed8": {
+    "source": "cbd5077f6778ec586dbae81dda93f1a27622a596b1d063bf48317522b303f37c",
+    "state": "approved",
+    "review": "d3a5bc2cccb57fa9c608839a3691898a8042a721362baee8c94158f49c74cad8",
+    "paragraphs": [
+      "Akiko Oyama"
+    ]
+  },
+  "boot.431ee8": {
+    "source": "925ee5e70e0385579ff3a853ed8116abe45008ab1ab8fe97e900957e8393e389",
+    "state": "approved",
+    "review": "83bfd80fdf17054b6578663bbc1654e981b9b9a5d2463508f4b2ab5129d2d540",
+    "paragraphs": [
+      "Modelado de fondos"
+    ]
+  },
+  "boot.431ef8": {
+    "source": "aea5c792d11bbc830a0444f29f789cc45d6ea87a0c9687d681844b3bc3ff0918",
+    "state": "approved",
+    "review": "4cd904b118e675036335182005ab5c2c15f5b124c7dd77b5ea4fbe1ecbba0194",
+    "paragraphs": [
+      "Tomoya Ohara"
+    ]
+  },
+  "boot.431f04": {
+    "source": "e2f2982c7b7f336d6a60cd0280e32c580e43d059db677ad09fba0b0510c83b68",
+    "state": "approved",
+    "review": "2f60f50cdc41a0381048ff0c7b10ce4fab3bbe53e6309fbd00685c319990624d",
+    "paragraphs": [
+      "Junichi Ueda"
+    ]
+  },
+  "boot.431f10": {
+    "source": "f0d48f3391eeaf01f307b57112ffacc164559169922f21aff6d7de14415553f4",
+    "state": "approved",
+    "review": "c298124ea8ec9ff402dcb4eb8c323d225eb4813d49473afee5d2ef83f608334e",
+    "paragraphs": [
+      "Hiroshi Matsuzaki"
+    ]
+  },
+  "boot.431f1c": {
+    "source": "32223ca4cdaa54dd9b9608a0a491fb7aef2471dbf2b24af4d16e69d8951dfb00",
+    "state": "approved",
+    "review": "e450380136471ac29ad1ba941ce213e821c25712e0c7a33ed4863516f991e694",
+    "paragraphs": [
+      "Shinpei Suzuki"
+    ]
+  },
+  "boot.431f28": {
+    "source": "c9f9d88a24d8d4d8350b1fd1fa6effb3cdf87fc195b615e15b7f9ea78226f147",
+    "state": "approved",
+    "review": "ec1d71cbecd5bbb68fa8a29974f5944789a5804314f3cc0d2b132b820ace69f9",
+    "paragraphs": [
+      "Efectos de sonido"
+    ]
+  },
+  "boot.431f3c": {
+    "source": "2c0603143f2eff60a4ed168304ef97b9452a868e01a189506002816d33c02a66",
+    "state": "approved",
+    "review": "762ca69553add8438cd1219be721e3fd4ba977139c09b4895db79dafaab04351",
+    "paragraphs": [
+      "Takuya Yasuda"
+    ]
+  },
+  "boot.431f48": {
+    "source": "4dbac9d943b1ca9b1775ece8f2996a4b13d068aaf92121d3adaf0c9a46078d80",
+    "state": "approved",
+    "review": "c9d1ded845adb6deddc1f40d3191f78e6875b52799b420fd94941b430f2e8db7",
+    "paragraphs": [
+      "Kota Nakashima"
+    ]
+  },
+  "boot.431f54": {
+    "source": "60d42e89a9f6eea357d53239cc74bdc75d1178aa4c0fbcd578a16da25affc687",
+    "state": "approved",
+    "review": "95d5a1624eb449157df5777afedf81fd7de5ffbef553b7c04aac3787cc8d2abf",
+    "paragraphs": [
+      "Guion"
+    ]
+  },
+  "boot.431f60": {
+    "source": "ecc89576707e255feb3a3d429c546c89b9adf80b61f049bb50228f3cc21dca7f",
+    "state": "approved",
+    "review": "43e176435281ec35cfcffe147a7d6345c262bfa51a30c4c6c7d4eff613016d1b",
+    "paragraphs": [
+      "Mami Kajio"
+    ]
+  },
+  "boot.431f6c": {
+    "source": "edd1d35b87f818abe673031837eb6529e47388c54e49c07451106f2cef11603c",
+    "state": "approved",
+    "review": "9492decbd4d11ac622f9db490b4c9b110689c892cd2d4acec158259173f99934",
+    "paragraphs": [
+      "Apoyo de guion y eventos"
+    ]
+  },
+  "boot.431f8c": {
+    "source": "7ba7220422b505ffa9e9e70383d8270f808be0c10cd3975e5d8a272f8bd8c54d",
+    "state": "approved",
+    "review": "b8432e8bc99b243ce1bfd06807a5feb7ba0c61812998c67c65d5cfcd89ca67a4",
+    "paragraphs": [
+      "Ayumi Suzuki"
+    ]
+  },
+  "boot.431f98": {
+    "source": "b1746a7cc1e37bc145d98903629059754036d18472538e3efa8d3698bb58be30",
+    "state": "approved",
+    "review": "f13eed7a6b8c7f6b5c95080f7ba60df478091c7f8cd21bc0f0109dcff2126a74",
+    "paragraphs": [
+      "Susumu Chou"
+    ]
+  },
+  "boot.431fa0": {
+    "source": "cce6697b20679040771b029152145341ff2af1c53a70eea617291e36bbaa375c",
+    "state": "approved",
+    "review": "622e034137d0146c2c61ffaf6151e14aa5fa29f2f0dd0dc49ad375d639b170d6",
+    "paragraphs": [
+      "Planificación"
+    ]
+  },
+  "boot.431fa8": {
+    "source": "8f31ee00fbb310f365954917ed9fa0b0c4ee80b1e8595e2921b0e91a520990d2",
+    "state": "approved",
+    "review": "59d72bdc56978326bc50468b20cc1782f1a7631de3693bbe61dac9a3c2dee41a",
+    "paragraphs": [
+      "Naoya Yamada"
+    ]
+  },
+  "boot.431fb4": {
+    "source": "d3711a6abecdfec32841f52eb01d49b8a2771c2877b4a6f6d961d99d37bdfd26",
+    "state": "approved",
+    "review": "a5050cb71df4e1d23799ed18f7bfcbc6400a2c2cd6ae53f5a1a1f66356e10b44",
+    "paragraphs": [
+      "Yuji Iwata"
+    ]
+  },
+  "boot.431fc0": {
+    "source": "30d319b49b640597ff6eed2e680663414ad2bb6ab956b6b30e005b7a1b6aa6d0",
+    "state": "approved",
+    "review": "0e805f1cba183fdc652ed6f144797ce631062123e8319097b76e6229c0830642",
+    "paragraphs": [
+      "Coordinación general"
+    ]
+  },
+  "boot.431fcc": {
+    "source": "1d14d738deb4e99feffad63383805779a699c24209bf76da97e5ce0c1c60da01",
+    "state": "approved",
+    "review": "42c121ff1bf6bad72e094e7c6e590bd47190fa5995318fac10d400f815951957",
+    "paragraphs": [
+      "Eiji Yamaguchi"
+    ]
+  },
+  "boot.431fd8": {
+    "source": "0a7f1706247c6ee1b00fb2c6789d230cba1fc5b70ec449e4660a25afb03a1412",
+    "state": "approved",
+    "review": "38f8265b30f68c8bbb066c929217dd461467698960e46d477a1e95ae1693895e",
+    "paragraphs": [
+      "Agradecimientos"
+    ]
+  },
+  "boot.431fec": {
+    "source": "f8f498bdba46571bb41e3348edcd0175baaed4bdae2cbf142ef68888cc9f81bf",
+    "state": "approved",
+    "review": "6dc08434f945f415d9d6312286dae22d332061e311997fe376696621d148cbd2",
+    "paragraphs": [
+      "Masaaki Kokubu"
+    ]
+  },
+  "boot.431ff8": {
+    "source": "45df9c7317e733ff160f05586695a2381b1b6302682c45a2ec8b945277e642fa",
+    "state": "approved",
+    "review": "87b077cbc3fe03960fbfe20ce106bab3945910e1cf897d1749d92a4c33c4a849",
+    "paragraphs": [
+      "Takeshi Sakurai"
+    ]
+  },
+  "boot.432008": {
+    "source": "906f7b87b57152a719cb47fd9bef726dd706a3a972fe4f67f4681319fa997752",
+    "state": "approved",
+    "review": "25acd0e20520ce58309b8dd68acfadac6273f149bd4240d55391d4ca377bb62e",
+    "paragraphs": [
+      "Tatsuya Nagata"
+    ]
+  },
+  "boot.432014": {
+    "source": "d9291747e4547fec28cde9c6cabb233ca5cc14f992b35e8043f715e3d9c873b2",
+    "state": "approved",
+    "review": "daf67e9ae83f5b7a4f05be2a8e9302a8a6691cdcd149b9c53e7b9cb9fee9fe64",
+    "paragraphs": [
+      "Toru Kume"
+    ]
+  },
+  "boot.432020": {
+    "source": "ec5764e7bd286515b38bb40e17bcfa3ecf59d40e4737a61fb99e8bf21db7e493",
+    "state": "approved",
+    "review": "48ff907781fb4e725f2886552a2ab958eef83a62e04446c2c92a33de9714d231",
+    "paragraphs": [
+      "Shiori Maehara"
+    ]
+  },
+  "boot.432030": {
+    "source": "074ff2e3ca346bc65c1b593c72afc7ab2e3932a53d60ba919e2524d5e7aa729f",
+    "state": "approved",
+    "review": "94cfec9a8d6c573e97d68f178d1ea35b7047e424f0580c93c2251e5b75b658ad",
+    "paragraphs": [
+      "Dirección de producción"
+    ]
+  },
+  "boot.432044": {
+    "source": "c48c6adea5eda8c77ffdfb0ff971c989c37d2639a5f581507adcd92cfd629959",
+    "state": "approved",
+    "review": "4e2b93f0401ddec9e635303d7ebc159088b41bb738b5e5e3ab3db6fe778b981f",
+    "paragraphs": [
+      "Supervisión"
+    ]
+  },
+  "boot.432058": {
+    "source": "8a77f4013f3cd3c0af7bccc6207e8db747209c77c67faa0d5710f14d52f56229",
+    "state": "approved",
+    "review": "ce5731b08933ab19a9672b206303e02329c79c1e264124c6db582dfeaaad8e1f",
+    "paragraphs": [
+      "Hisashi Sakaue"
+    ]
+  },
+  "boot.432064": {
+    "source": "a47d53df991a37d1d2b073bc6b63d47560be740de0455cc70906c496af138bfc",
+    "state": "approved",
+    "review": "4fdd69c62060d2c43f854a1e79cfb94e3336dd1ebff7e49fe5a3d62f4aa45ea2",
+    "paragraphs": [
+      "Tetsuya Sasaki"
+    ]
+  },
+  "boot.432074": {
+    "source": "cc14ee8c5b62c03f38a44036acb0fa2825d7d0f3d7ecde0579f3e7ff72617ddd",
+    "state": "approved",
+    "review": "90d12c4656fd8735055a6651df3a507d21d41e3312ac6e45fdf9aa3b964f3151",
+    "paragraphs": [
+      "Namco Tales Studio Ltd."
+    ]
+  },
+  "boot.432098": {
+    "source": "4525c41f8359b7c6d956722cfaeb61d8940eca9d55b221401cc639fa9902d6b8",
+    "state": "approved",
+    "review": "195472b81c74415afcc6524ef389b31434dc480a227de05b09409af506703b22",
+    "paragraphs": [
+      "Kiyoshi Nagai"
+    ]
+  },
+  "boot.4320a4": {
+    "source": "dec6e7459927b74e22dde6534c47af86a8a5f0da7eb98a53ad0cf62135e4c354",
+    "state": "approved",
+    "review": "290971fb0edf37dc3102d77d88fa62269b1a8261ffa86323cb9456a48683dbf8",
+    "paragraphs": [
+      "Eiji Kikuchi"
+    ]
+  },
+  "boot.4320b0": {
+    "source": "71c09589572400b703acc2d304e8b2de24b83c276010255082349775148df758",
+    "state": "approved",
+    "review": "02fd3fc995673186b877942fd2c3d31be041dc9d273c0c3b4c45c6a6fae8d601",
+    "paragraphs": [
+      "Shuji Ikegami"
+    ]
+  },
+  "boot.4320bc": {
+    "source": "03b8c4a6d278fd70258b87f5a11664e002e8b038ee49a4c88af02a87a4576fbf",
+    "state": "approved",
+    "review": "fbb8405bc7c3c9cdf02fcdf547b16afc675e83c0aacc2936dec9c247dbe12738",
+    "paragraphs": [
+      "Namco Bandai Games Inc."
+    ]
+  },
+  "boot.4320dc": {
+    "source": "a786871fdfb1393a0cef1b38755de67e968e1a2a53111ac37e8e97cd5ba0b002",
+    "state": "approved",
+    "review": "a17adeea46dbb75ea0a5e85278d5a729bc829d719f1138c69145cce29b02c7e7",
+    "paragraphs": [
+      "Equipo de producción"
+    ]
+  },
+  "boot.4320ec": {
+    "source": "fc61763470d2ba490121a9e8d14579272b9b399ad596bdda420ab42272e67764",
+    "state": "approved",
+    "review": "37ae3d042c9afb9c49dc06d441514d2a9ccd652928294ae6394bf2178d9f1e37",
+    "paragraphs": [
+      "Modelado de personajes"
+    ]
+  },
+  "boot.432104": {
+    "source": "f5e0eb03241fbbeb6329ec8e8f668673a1963f95a8d16935750d471a040a50aa",
+    "state": "approved",
+    "review": "b497d7dbb24d84f17bd160841773c8a110a581b8064fcd2f7c73ec02342a7934",
+    "paragraphs": [
+      "Kazunori Murakami"
+    ]
+  },
+  "boot.432110": {
+    "source": "065962619d6dac203813e52c3dd2970f13b4d55f0d51f79212ee26a8876a90ea",
+    "state": "approved",
+    "review": "6064d46a394aa6e1df64453e9d875f6bd2772e37643fbb9b930cf55697c08f1e",
+    "paragraphs": [
+      "Apoyo de programación"
+    ]
+  },
+  "boot.432124": {
+    "source": "e971c269eb9a3ac9dc65490c9aaeb724a2a857d4dfef67d0674df7394df36d8f",
+    "state": "approved",
+    "review": "029cc23dcf5d1cda62e896155d8de3c588cf696f476e08cfc46e40044d711112",
+    "paragraphs": [
+      "Takahiro Yamase"
+    ]
+  },
+  "boot.432130": {
+    "source": "4766d46bf7c2221a73d5789011db4a3244b7d9b1009d8b445a6fca55de5a74c4",
+    "state": "approved",
+    "review": "9d6c4c465ece2af5dc25e205ecf90b059d4e047e2f3717dd46cd807f87eb2c41",
+    "paragraphs": [
+      "Conversión de movimiento"
+    ]
+  },
+  "boot.43214c": {
+    "source": "ac10854ea8735ca6b69a0ba1760855697834934ef2cf272faaba0c7c12c3cae7",
+    "state": "approved",
+    "review": "b76220215c7012ea21ecab9368937fd4fb752af697a70fedbaaa16f95d1cbeeb",
+    "paragraphs": [
+      "Jun Osone"
+    ]
+  },
+  "boot.432158": {
+    "source": "9ca989f123c101d2c3f55badfe4c905ab612f5cdd66a505a3102a4b99552b902",
+    "state": "approved",
+    "review": "5aac755975c88c69d643d72c2e112bd04b61534deb875207d90fa6bba6083496",
+    "paragraphs": [
+      "Apoyo de grabación"
+    ]
+  },
+  "boot.43216c": {
+    "source": "b2307c7ba7ae0d9d81bc6942a49fa5f1eb0b7801c69293fcbd7f80c49c86f3c3",
+    "state": "approved",
+    "review": "553d0bcdc94875864a7939b6f5ff39dae5697dfe8369faf70c8104ff4c937a2f",
+    "paragraphs": [
+      "Tomomi Masubuchi"
+    ]
+  },
+  "boot.432178": {
+    "source": "5bca2f137dc7bd26335ff1aeab3d43b7a77223287fd912cbdc634394aa5c28cc",
+    "state": "approved",
+    "review": "da66ac4e92107b59b85ed592b1123098fb21ac7de7c5821930febdab242ee20a",
+    "paragraphs": [
+      "Ayako Omi"
+    ]
+  },
+  "boot.432184": {
+    "source": "40fd81a8a8a49f7b15d74e0ffea0e1eeffd33dfa2a0f5bfd65675da15ae76cab",
+    "state": "approved",
+    "review": "0b7a69b6c19f074c49e6627793b2380ac7e2b459b236769bed9b90a0e5b0be48",
+    "paragraphs": [
+      "Kouki Matsumoto"
+    ]
+  },
+  "boot.432190": {
+    "source": "27e30ad531ef2613af833e57f7c90a9437e7168eb1a0249942920f00afc70770",
+    "state": "approved",
+    "review": "6b58b4beb9319a0f7e87c8456b1843d7d3bc75b3506eec56cc8d86da91acf949",
+    "paragraphs": [
+      "Programación del sitio"
+    ]
+  },
+  "boot.4321a8": {
+    "source": "f2f04f0bd3596e79e4605c5b5a00789dd846c0be9c298e4d39059c575899b1ba",
+    "state": "approved",
+    "review": "65e7ae06254da64a0742608035c11aebf7fb9784257576fcbe05f965da300b49",
+    "paragraphs": [
+      "Tomoyuki Honda"
+    ]
+  },
+  "boot.4321b4": {
+    "source": "2ff5fa6b5a60d5bb47bb52553df5cf3480bda124d8c746ba20f74e67f8654e6e",
+    "state": "approved",
+    "review": "d0c72c7a8914cec917f6af449a96e7656a85202ca207e8c81716d15e961508a0",
+    "paragraphs": [
+      "Yoshinobu Sao"
+    ]
+  },
+  "boot.4321c0": {
+    "source": "7da5ca133d821192f218f27275f8925ecc48cb4d4856ee224557f5234f0ed9fb",
+    "state": "approved",
+    "review": "655597c87465ff24132bf3944c3f0ab036d7e87fdf6b755f94c0e54ca00214f9",
+    "paragraphs": [
+      "Gráficos del sitio"
+    ]
+  },
+  "boot.4321d8": {
+    "source": "8775f4deacebb8e5286c3d99f8bdb9e969439e2d812d28aa99e88c24221c985d",
+    "state": "approved",
+    "review": "e25350d4bec76415d5b56e1640355fbe53f916a9c992c09e62f3ed531599cdcb",
+    "paragraphs": [
+      "Miki Ito"
+    ]
+  },
+  "boot.4321e4": {
+    "source": "aefe56d114b36f71cee04dfd9876bab2d2192bc5666284482953b12fd8574d19",
+    "state": "approved",
+    "review": "79129532c6646944a08a01484b82466d21c88983759217ab4c1a7d0250af08cf",
+    "paragraphs": [
+      "Producción del sitio"
+    ]
+  },
+  "boot.4321f4": {
+    "source": "edbd9056f793f4503bc13f074eaf5207d35a6d7ea48c5232e6fc69cc92a7c79e",
+    "state": "approved",
+    "review": "08e799e76d6aec1743cfac7e640e39c9bc25ee1d0929af37f8006d13fea117ac",
+    "paragraphs": [
+      "Makie Takahashi"
+    ]
+  },
+  "boot.432200": {
+    "source": "fba598310392ead171ab8e4318140dae6ec922ae6eb061a3bf84a5bc9d08d25d",
+    "state": "approved",
+    "review": "c4e7946f25e3e6ffa715482edc3b0b57da52794cce5dd39a6c3c81d86a779770",
+    "paragraphs": [
+      "Mika Murakita"
+    ]
+  },
+  "boot.43220c": {
+    "source": "71124a943fc233f905b2db6607736cadb29cbbcdaeafe237acf0a96d938d8c2e",
+    "state": "approved",
+    "review": "28d2a18ae4196fddce2d82db1e20409de11feba9914be64e5c22e02b4961f964",
+    "paragraphs": [
+      "Makio Kurita"
+    ]
+  },
+  "boot.43221c": {
+    "source": "64becf1d25a53bcff3e861433dc488844690edee0fff4efae5b3d244e3e970a9",
+    "state": "approved",
+    "review": "ff9e833b8863c307efe21ab71458332317f1f134a109b95e1c6de27d0923cfc5",
+    "paragraphs": [
+      "Supervisión del sitio"
+    ]
+  },
+  "boot.432238": {
+    "source": "bb9d30a762f1e4b66f027a7f6544fb35207a56c0a55dde5bcada6786a10e6a3d",
+    "state": "approved",
+    "review": "2b1511fc27a4bf38fbc133a224b7d3e625fb5e2c8185905b422b83fb71f7a200",
+    "paragraphs": [
+      "Toru Okatsu"
+    ]
+  },
+  "boot.432244": {
+    "source": "e36a7b64b805fc39508f808d0681666083e6860c9f3d8c68247c94f47ec7297f",
+    "state": "approved",
+    "review": "f5ce68c87eac7b09e55d66e06b5aa3948f519c191ddf40e42581a2b2c5e94287",
+    "paragraphs": [
+      "Yoshitaka Watanabe"
+    ]
+  },
+  "boot.432250": {
+    "source": "30533398c983a4042ca65d6debbb7fd20676c933009b0a0e35155b28e27330e9",
+    "state": "approved",
+    "review": "135c403595f6cab055c202fceccd9ca97f8f4e1db9701a81b42d79e97ee68893",
+    "paragraphs": [
+      "Takahiko Akamatsu"
+    ]
+  },
+  "boot.43225c": {
+    "source": "4e73ce5f8cd0349a2c6b7a443cf1e5997e5a9c85247c8613bfffecff0ad01806",
+    "state": "approved",
+    "review": "685fbe740173fcd9009f7e07a840d576d2824bc0a7d67136faf8b06e0b7e02f2",
+    "paragraphs": [
+      "Shiro Ogata"
+    ]
+  },
+  "boot.432268": {
+    "source": "38cd1df039aa68af6ca1de742ae7ea9cb05186cfefbcce9288b43b125aa997f6",
+    "state": "approved",
+    "review": "3c0b892d0555efc9d0cbf667a95e01f8fdf043c3d1cc52848bb11e5505b96afc",
+    "paragraphs": [
+      "Jun Imamiya"
+    ]
+  },
+  "boot.432274": {
+    "source": "871dcfe755048f1f7ec7cb213ae30b8aefd5df5e01e26c3a7b084c550c8e0f49",
+    "state": "approved",
+    "review": "90d959d6738be79ac67d05b160f5754924cbfa37298b3e5bf23771e9fba64627",
+    "paragraphs": [
+      "Keita Kiso"
+    ]
+  },
+  "boot.432280": {
+    "source": "df936999a5a5b43cc13b2afa8b34298eb92ec4f5699d193312892c913aa0c464",
+    "state": "approved",
+    "review": "0b2976c92bf5407d3cbbce04f7fe6878fd4b353b1e0f5c5d514efb83161bdf65",
+    "paragraphs": [
+      "Diseño gráfico"
+    ]
+  },
+  "boot.432298": {
+    "source": "08994b743e97cd8e42a60fc4224a08423b52328a7b7db6b07bb7ee2407765d6d",
+    "state": "approved",
+    "review": "61eed25663dca323bf988aa14ad08ae5a745d7e47ed4bca88c633ec6e492f8a0",
+    "paragraphs": [
+      "Hideaki Ito"
+    ]
+  },
+  "boot.4322a4": {
+    "source": "7c85413f9c5f0fc466df4005546c31c2f387e65d24163e64de2ed174614dabff",
+    "state": "approved",
+    "review": "8be6fecb56f3aedf9359926ba6eb679c67844a25d462bb2e9894ee31cfb4dce4",
+    "paragraphs": [
+      "Jefe de control de calidad"
+    ]
+  },
+  "boot.4322bc": {
+    "source": "b956030986239ac2a0fb87303ca72b10ebe613024792e794f288344baec657b8",
+    "state": "approved",
+    "review": "fd88fc024a459f510335852f9f27c390a711d82ddc8c4f3715babae0f3a3e65a",
+    "paragraphs": [
+      "Yohji Mizumura"
+    ]
+  },
+  "boot.4322c8": {
+    "source": "8359162569ec0a2e702e5db120d0b1e39fddfd7722acb495be028433bde0afe3",
+    "state": "approved",
+    "review": "cd85a824d5f47609acb51b7602714847c16d962a15482e8002a57056832c3ec8",
+    "paragraphs": [
+      "Ventas de consolas"
+    ]
+  },
+  "boot.4322d4": {
+    "source": "0489da2af071ed87b66e1ab5d5d5c243653b42f9448bd05b872fc9423e8fbf18",
+    "state": "approved",
+    "review": "a1db83de5eb71a5ee3faf81800e278612e5f66d4c980f89b40eecc5d03613308",
+    "paragraphs": [
+      "Fuyuki Nishizawa"
+    ]
+  },
+  "boot.4322e0": {
+    "source": "9d7ceb90c8aac7338b557dff0a3ba81fb2a603b718cf2f9537b9f14afa495ebb",
+    "state": "approved",
+    "review": "3c983951eb3f1b9d251233688f88afcf49c884fcfea6bf4581bad13eaf8641e7",
+    "paragraphs": [
+      "Kazuhiro Takabayashi"
+    ]
+  },
+  "boot.4322ec": {
+    "source": "8b688b582754d28559d27264bf3e4a3ee57d8b158da7dfd777621030ca0e5e97",
+    "state": "approved",
+    "review": "ff141155699ef74e37e778c7e9be66e591fadc96846c970d2f3d377a73908a3a",
+    "paragraphs": [
+      "Hiroshi Saeki"
+    ]
+  },
+  "boot.4322f8": {
+    "source": "1f04617647c4adb3ec611b530fbfb0d5ae04e36221a230c03fc27bf1cd24abfd",
+    "state": "approved",
+    "review": "def5de2a8447c942d7e8d45d7aa17895678427eb747d469d53050dbb5d644d7c",
+    "paragraphs": [
+      "Naoki Kumada"
+    ]
+  },
+  "boot.432304": {
+    "source": "82b2149ad790128cc5f5b923f71d2f73607a38e5a274b0e6c3f05f20c58901f7",
+    "state": "approved",
+    "review": "ac28cd0542f7b92a9e8f5251f971c89daf84e5856f423c459d2c1c090ba90e7d",
+    "paragraphs": [
+      "Tatsuaki Fujii"
+    ]
+  },
+  "boot.432310": {
+    "source": "dc38a4c8e61b605895c5b4378db6ca65a0ad8b9a7969c23b018e6a90ed3e4e76",
+    "state": "approved",
+    "review": "45c02877e3fdf034a5270bd885c96ca44fdb07cb7446084ffbd360e3e71c0bac",
+    "paragraphs": [
+      "Masatada Yagi"
+    ]
+  },
+  "boot.43231c": {
+    "source": "04ec5af139a13f140bf3f5771c6a5db53cf0d772fa59bf5b8c32f6867e2c5c9a",
+    "state": "approved",
+    "review": "78a1412da13f76b9d96584e9a78fc987815a306d4419aa108396908f7dc85e80",
+    "paragraphs": [
+      "Hideyuki Yamazaki"
+    ]
+  },
+  "boot.432328": {
+    "source": "2536f24856c8fc1136e964369c27ee6647534587f76d74d5fd9ca8686078e26d",
+    "state": "approved",
+    "review": "eccc05153b461feb048a5ac73a8cdb3e033e09021f83c31913f0ea3b04323b88",
+    "paragraphs": [
+      "Makiko Tamura"
+    ]
+  },
+  "boot.432338": {
+    "source": "3ea2344b7d275c9faadf027327afe4c32f45c22066daf03050b0f323bb4719a0",
+    "state": "approved",
+    "review": "7877e8c88d1c1d3f63ae65ff0ff3ff4944235882d3d655618a5c92e956a13194",
+    "paragraphs": [
+      "Promoción de consolas"
+    ]
+  },
+  "boot.432350": {
+    "source": "b726f81dafb334862c488754c6e5bcac0e701690240f640786b11978357873b8",
+    "state": "approved",
+    "review": "0e08b0ddb79017d894f71ef4309902edd8626f821eb1b1babeb522fdb79b9400",
+    "paragraphs": [
+      "Hirotaka Watanabe"
+    ]
+  },
+  "boot.43235c": {
+    "source": "4d73b4385103e5f023896a47d52de1be3072efe4433570a07ce3dde4ac158f1a",
+    "state": "approved",
+    "review": "c4158b6cee6b5fb8e5f5973e06fa972b2c16d4e0b352a9086c0adaebdc5237ce",
+    "paragraphs": [
+      "Kai Tanaka"
+    ]
+  },
+  "boot.432368": {
+    "source": "5a1ced3ee3b358934b34394830a37d39fa473c133bdbbffac631e42b3ca2b63e",
+    "state": "approved",
+    "review": "208126a3149da751c866c2520e39269122ae74bad2cf6fcb597992fb1a642c86",
+    "paragraphs": [
+      "Ryoko Seki"
+    ]
+  },
+  "boot.432374": {
+    "source": "e8e616077f6cf26224b3e0f274d4896ef195592b54eb9c6b267ae7f4dbcbb903",
+    "state": "approved",
+    "review": "60ff42a1658692bc03256e78ec19790705e00d4942efb7900359add238eaa33d",
+    "paragraphs": [
+      "Yuko Sekine"
+    ]
+  },
+  "boot.432380": {
+    "source": "31cc187aade9313403721b2ec5f5deb7f340160a967676a407f7c5959519e88e",
+    "state": "approved",
+    "review": "d9f94357382089a22299eae405585950e62b80493d83a7e41855d2eccd2686a0",
+    "paragraphs": [
+      "[ Agradecimientos ]"
+    ]
+  },
+  "boot.43239c": {
+    "source": "dc9cd7c834bf89f76210cd1c71c94f5e1bd5999920826a06287786c9269a68ef",
+    "state": "approved",
+    "review": "91c819da0cb8e4346feeef5c64c62cfc2e8a13a5969cd27a634e251591be99b3",
+    "paragraphs": [
+      "Shinichiro Okamoto"
+    ]
+  },
+  "boot.4323ac": {
+    "source": "1a584cfcaa23ad089aa7af6979410970bde97240dc91f9cff019a9dc1f745ad1",
+    "state": "approved",
+    "review": "21e9e4536a7cd952bb4cf8bb86cf6ecd9294ff04883575fd199a7dcab1ddf702",
+    "paragraphs": [
+      "Yoshito Higuchi"
+    ]
+  },
+  "boot.4323b8": {
+    "source": "5cd2a7049c9f875c3378c801a1e6121fd540f422e026fbaa21c17981cac8d662",
+    "state": "approved",
+    "review": "85d34a6e7622935613dd2db2634c680bfbfc28bf5255a9e88d70d28ae8836da9",
+    "paragraphs": [
+      "Takaaki Okuda"
+    ]
+  },
+  "boot.4323c4": {
+    "source": "8466da6365d515d333ba233ffc0f496e21efe417d9aca8a9f21666a883af6824",
+    "state": "approved",
+    "review": "7bcf5ca19679819ad06aea5869dda351dcb0ee015edcee9a17a3e6d6f3318e9d",
+    "paragraphs": [
+      "Yuichiro Sadahiro"
+    ]
+  },
+  "boot.4323d4": {
+    "source": "35913ab6bc7ccff220bcd6e4cb481c3c8ccb4ca9f74c8b9124cb3315eb002784",
+    "state": "approved",
+    "review": "66ecc0fb77d3634b3a83d9766e46f4183efec0d888c71ff6f953e156dc2d2a3c",
+    "paragraphs": [
+      "Kaname Iuchi"
+    ]
+  },
+  "boot.4323e0": {
+    "source": "8e26c28e7b8755e791d01da4366c8f062781a9c3a00170e8ee893428bdfe06ca",
+    "state": "approved",
+    "review": "f88fd824959535ff4820885c9c68a28504a9106878e87eddd5e186c49bf9feb2",
+    "paragraphs": [
+      "A quienes apoyaron"
+    ]
+  },
+  "boot.4323fc": {
+    "source": "539a3e42756647116116f450faf0dc79d6702a71abff6ee47e8cd21f9ebb430c",
+    "state": "approved",
+    "review": "9388751a85f2dcbc27144dc3e77ffb2c8b58dd8370849df5809d84b470aba979",
+    "paragraphs": [
+      "la serie \"Tales of\""
+    ]
+  },
+  "boot.43241c": {
+    "source": "872af886f509b718be56aca509cafcf88882156a863d4558f57cc2a8a472cb9f",
+    "state": "approved",
+    "review": "dc914a75c7fa5ca41c8fb2027921736462f96c7aeae9da25a2a1d16643469cff",
+    "paragraphs": [
+      "Empresas colaboradoras"
+    ]
+  },
+  "boot.432428": {
+    "source": "6773db833687b0c198ea211633648271d33b5dcacc96b641c39b53c5f195c654",
+    "state": "approved",
+    "review": "6f873e63cbe7fd2fe45351bf3b23259acbab3ca3fea44e0706b2515c0c7b5206",
+    "paragraphs": [
+      "Production I.G, Inc."
+    ]
+  },
+  "boot.43244c": {
+    "source": "6f1bbb6432f5c473b74c931d7de85bd1dd6bf6a158d17b1b610652ecb32e0523",
+    "state": "approved",
+    "review": "a831468f5f1f67afeda36297a9a09df90e1d7001fb7d229461e537c1d28525a2",
+    "paragraphs": [
+      "Avex Entertainment Inc."
+    ]
+  },
+  "boot.432478": {
+    "source": "ac0177d44872a6b7c65ae9680e51491794ff5827ddd2eff082a79f5239c652ca",
+    "state": "approved",
+    "review": "94e65502b05296604d3b898ae4826d853e53b29780553328e5ec1d770a22663a",
+    "paragraphs": [
+      "Avex Marketing Inc."
+    ]
+  },
+  "boot.4324a0": {
+    "source": "d48396d7c12bf7e26ce988b836282bee211e3908e5328ca3b71b96e976bee656",
+    "state": "approved",
+    "review": "13de6a9cf1c54d301c8e28a6bdbe4f8721eeff959a55a2a48a7b86df38407ebe",
+    "paragraphs": [
+      "Monaca Inc."
+    ]
+  },
+  "boot.4324b0": {
+    "source": "760bf511821e9c90101ecc07a7af076a7fb09378491b89b3e033ef856a14c897",
+    "state": "approved",
+    "review": "976ea2d96e9306988d2aec6b45c34fca4990ae948b8618cf61e258d61ce94afa",
+    "paragraphs": [
+      "Pole To Win Co., Ltd."
+    ]
+  },
+  "boot.4324cc": {
+    "source": "7c326a5280889f89ddfd80af896e2d0597098c67298496799ce408ab55fa40ae",
+    "state": "approved",
+    "review": "9f29024e6daa0699db99ba844490fb719d3154d6a9ee0eb86fa2e6d968bca4b1",
+    "paragraphs": [
+      "OeRSTED Inc."
+    ]
+  },
+  "boot.4324e4": {
+    "source": "c2ff57b9398788f527138c06c29d31f2e2f62614f83a636d064891d7c3ffa028",
+    "state": "approved",
+    "review": "21efcb2fe1e0c2701609f8972216117b8617bf3949f5a1c204541ceabcbcbfa8",
+    "paragraphs": [
+      "Dirección"
+    ]
+  },
+  "boot.4324f4": {
+    "source": "6be86a476ec485540817ee54dd14db981a53ed88fd7407ea57b2fbb25900b582",
+    "state": "approved",
+    "review": "59ec48e54ffc78dd3530308627befd53a27f924a401c5d38bfa0dd877c13dffe",
+    "paragraphs": [
+      "Hideki Hattori"
+    ]
+  },
+  "boot.432500": {
+    "source": "55f6657886645c8e72d5cd90a2492109d6de2373dfeda36646ca9c0070671eae",
+    "state": "approved",
+    "review": "c8e6b759cc7eaf29d6eb4eed0d6f777d6d9a2ffe7ee01c302363da0414bb4aff",
+    "paragraphs": [
+      "Productores"
+    ]
+  },
+  "boot.432514": {
+    "source": "cf701f5daf2edb48b6da76d735e22619afd25ca290b85607706785f3eae6a8a5",
+    "state": "approved",
+    "review": "a1b293053bb55254942467e65af29b5fe771c74ba79c3f15fe5898458fb6e3e6",
+    "paragraphs": [
+      "Ryuuji Ohdate"
+    ]
+  },
+  "boot.432520": {
+    "source": "d57fcfeecb20e74b7c7d8e907b4dba3779116540f7fe1abad1148e4daaaed042",
+    "state": "approved",
+    "review": "944e8cba860864633f4d1fc0967e53e20da7aefa57aa1f292515ee2b8ba59e70",
+    "paragraphs": [
+      "Hideo Baba"
+    ]
+  },
+  "boot.43252c": {
+    "source": "2779b092218642477ce566e4d38aee2962be88da13eeb053260fa8f0c06ef3f5",
+    "state": "approved",
+    "review": "3aac08778929befc32ed72e50645d4624adda57cdc2deedc597bf21725d4437b",
+    "paragraphs": [
+      "Producción general"
+    ]
+  },
+  "boot.432540": {
+    "source": "3374e205834ef30daaf7f4164a8fe469610d38d891029c28e7008e820695d6fb",
+    "state": "approved",
+    "review": "b9180493c23bdd4ec5b3e166a3ad3784c812813a1e5eca9f0cce5c4654fa04a2",
+    "paragraphs": [
+      "Makoto Yoshizumi"
+    ]
+  },
+  "boot.43254c": {
+    "source": "5d6decb9947db37d592bce51b05361a144572ab36bf8ef7763a3e9f7b23c96a7",
+    "state": "approved",
+    "review": "a06056523db7dc7b78476041070afa491d945a1f6bda0eb392bd8781456d3922",
+    "paragraphs": [
+      "Naomiki Yanagisawa"
+    ]
+  },
+  "boot.432558": {
+    "source": "e7342bdf034cc69bf7382a6a0c6a0b6207014aa8c57694c76ea3ce1f0f444b52",
+    "state": "approved",
+    "review": "0e1d03b2f5a3ba5b7a99d935a24a85c1f5a146848105d4df4db1c10e7dc763f7",
+    "paragraphs": [
+      "Producción ejecutiva"
+    ]
+  },
+  "boot.432578": {
+    "source": "fcf4135779f38f890003307278eba56595f9c33736014f247ab2b010c16afb3f",
+    "state": "approved",
+    "review": "246964ced4eb7e71cfbafdd72e30a34a47881d33c5ddd210d3e1e4c6cb219922",
+    "paragraphs": [
+      "Shin Unozawa"
+    ]
+  },
+  "boot.432584": {
+    "source": "ed0cde2fac6f70d1a3abe7d254252843b84797281b95035ffa9351338b31e0a5",
+    "state": "approved",
+    "review": "27db7acaed8b115ccc4fe693a15ebde34cc1f9f2e915a9db16fa1597a4c71744",
+    "paragraphs": [
+      "Shukuo Ishikawa"
+    ]
+  },
+  "boot.432590": {
+    "source": "197d8a2d3c24cbe998f76d46b54b18bc259d322e8afb7953239d487e588b38a7",
+    "state": "approved",
+    "review": "db75d9085248934a6e285597e40f8e8eb4f2becfe592813a60c7a98164da97dd",
+    "paragraphs": [
+      "Masaya Nakamura"
+    ]
+  }
+}

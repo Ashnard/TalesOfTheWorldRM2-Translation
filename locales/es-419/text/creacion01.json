@@ -1,0 +1,1138 @@
+{
+  "boot.42de34": {
+    "source": "f3ce3552c7df31d6346154d9b4104a33d30b0779f7400c821a19909f171a1727",
+    "state": "approved",
+    "review": "fc647950bf90b3697e9d1993f6a651e2dd4f1284fefd3810e737f0a4c7ae9aab",
+    "paragraphs": [
+      "Voz 1"
+    ]
+  },
+  "boot.42de48": {
+    "source": "140699335a4b08b952562c8bc74ca00484bbf66a297941544540d0c19dcf9602",
+    "state": "approved",
+    "review": "2e35e477df040afc4b70a3a5d279c14f2e8dad758200323efba0256435ff9cd6",
+    "paragraphs": [
+      "Voz 2"
+    ]
+  },
+  "boot.42de5c": {
+    "source": "a0695310d1716401abe6621778377882a78fc34bd9917a0d9a87308c23dc3a52",
+    "state": "approved",
+    "review": "8c8949800dc8135aca10271490b279c92fa495e746a5e03864f4b09da290e8cd",
+    "paragraphs": [
+      "Voz 3"
+    ]
+  },
+  "boot.42de70": {
+    "source": "a4e48ea6f45dc2571d8d5a0c5580b2d7b608256a836cdf8fbe66636470f89b94",
+    "state": "approved",
+    "review": "8c12df44ee330a7d5a730fc5baa17c8a64609a736f616b50ce25de5508655edb",
+    "paragraphs": [
+      "Voz 4"
+    ]
+  },
+  "boot.42de84": {
+    "source": "19933757be5ad411a42c9472c79604942f7370607e5393d8271fbec2b2ec155f",
+    "state": "approved",
+    "review": "9692293726888c55c7f6f63c67e93945938c49ce750c375f13ba3c542e5ac5e3",
+    "paragraphs": [
+      "Voz 5"
+    ]
+  },
+  "boot.42de98": {
+    "source": "9b82bc531e277d610e085ac98b17ff0bb70f979b8501c4f43226e0dfb8285ca1",
+    "state": "approved",
+    "review": "b5f883b9c67c08820a756869392ad33983385b7fdffbafcf48ec0edcad0dcaea",
+    "paragraphs": [
+      "Voz 6"
+    ]
+  },
+  "boot.42deac": {
+    "source": "570f01d2315da39e2ec39ae89854b89cc4559ae228bcfd8993f5c59f1dc5616b",
+    "state": "approved",
+    "review": "57e3b6594d7dbfd3bfb05ca5102bd2419dde830106c5462fdd2825e501a57e3c",
+    "paragraphs": [
+      "Voz 7"
+    ]
+  },
+  "boot.42dec0": {
+    "source": "38eb975783bd7a358cbce8f67ee32c5dd2ef632f8a4a89adee142d37ea109938",
+    "state": "approved",
+    "review": "97bbf6f02253a5e26b04b8f084526f8a53e7a0ce1d126e0bc5ed0b40ec11a746",
+    "paragraphs": [
+      "Voz 8"
+    ]
+  },
+  "boot.42ded4": {
+    "source": "ccd477e0ccb0d345174cde379ed394aac5f6989b6b6c3dfbe58d193abea9b116",
+    "state": "approved",
+    "review": "8732c40c0a53b64b31acec141e1f9761cb8539d7aba32dcc1b94da662f0d68b2",
+    "paragraphs": [
+      "Voz 9"
+    ]
+  },
+  "boot.42dee8": {
+    "source": "eb7d5c476772cbfb24aa2a26b58444fa3fdec115ad53466849b8cf914e5941f4",
+    "state": "approved",
+    "review": "c28505be7cdde21849add93493dd47428bf613fea1a30274afd079bf2be6c000",
+    "paragraphs": [
+      "Voz 10"
+    ]
+  },
+  "boot.42defc": {
+    "source": "f383a23c18e96ffb287f051d186e42e4b756ac1f13466ce8ddefe06fd0d96285",
+    "state": "approved",
+    "review": "42a58e7425e48792db1a25c98f2e9f7d144f5ceba9b22caf7ed58f43e756250f",
+    "paragraphs": [
+      "Voz 11"
+    ]
+  },
+  "boot.42df10": {
+    "source": "73ef9980586517966f7a13a4031137aa5ca1a89ecb1892b4cb21b7d88e0e50b2",
+    "state": "approved",
+    "review": "d7b0d54ce1589027cd6b00997c52888de1aada72ce014eb37cac81a04674f733",
+    "paragraphs": [
+      "Hombre"
+    ]
+  },
+  "boot.42df14": {
+    "source": "e6b0fb64cdeca86eeaf8771860c557ee45f049330aed1b13f5e9fb79d5d546ac",
+    "state": "approved",
+    "review": "a82d855889749bb2d6f093ec8a5a2ef2057b3ba5ed5c3ebd562554ed248f34ff",
+    "paragraphs": [
+      "Mujer"
+    ]
+  },
+  "boot.42df18": {
+    "source": "e323eb0a4fa0bdd2bdf6df4b2e87d9900b0894351cf306f2b22948844c67bddf",
+    "state": "approved",
+    "review": "cfa4d549fe4f3102ea4f1a2482d5977d7d3aac61c2e876c86480a48fcbc5b296",
+    "paragraphs": [
+      "Guerrero"
+    ]
+  },
+  "boot.42df20": {
+    "source": "db244e3ec026f8bb986de83df587e2a877822a741b96804d5e29ba76884cff92",
+    "state": "approved",
+    "review": "e653a74ffc144394206739e0e899289cf122871d622c4424d09a03c703418fc3",
+    "paragraphs": [
+      "Fuerte y versátil con armas. (Inicial)"
+    ]
+  },
+  "boot.42df54": {
+    "source": "03e1406c59dab5ff93bd95b5bb3eab231747ced09ebf3b00ff2d47ce2c38d8b6",
+    "state": "approved",
+    "review": "b5056fe5fa929447f681e136724b4ab438a6dc8b9333881bb68a3d77d7ef7194",
+    "paragraphs": [
+      "Espadachín"
+    ]
+  },
+  "boot.42df5c": {
+    "source": "e6b0d6ccf5fa22190f482afb2cc46cf22a705f95eb87de13cbdc1688bfad2499",
+    "state": "approved",
+    "review": "cb9b5790ad1db48a5b84a9dcc5fb46deacd97b64332450aed42bb19403e58efc",
+    "paragraphs": [
+      "Domina artes de espada. (Inicial)"
+    ]
+  },
+  "boot.42df8c": {
+    "source": "e9d48705cb1025a30c045376aa8e543c5a531882ec4858aad0c90091af4e84ea",
+    "state": "approved",
+    "review": "532a0bdc919220765ba3caa1e1d7abfc4fc33198e17eb8fb2dbdf6e20ec46363",
+    "paragraphs": [
+      "Hoja mágica"
+    ]
+  },
+  "boot.42df98": {
+    "source": "2cc51500a3bd8315d9ac713fa5e4a66e7f7698efd8215202ba19681e5bd57eef",
+    "state": "approved",
+    "review": "e790e4094d13177deeed80a06fcf3803672760dc53f93fcf2cc01c5ab77a5baa",
+    "paragraphs": [
+      "Combina espada y hechizos."
+    ]
+  },
+  "boot.42dfc4": {
+    "source": "045d3e1c2d8d7db05fce960ad77fb539724a4e2a7fd6a09484a1a952ce2d4c88",
+    "state": "approved",
+    "review": "6729d3a64d08e51447e583acd04b23714d2bc4f7851f96867969c9fd6f8daac4",
+    "paragraphs": [
+      "Luchador"
+    ]
+  },
+  "boot.42dfcc": {
+    "source": "bb9ee416ea52b96d8b31a2333bae42ac9904237d6f11db55e6a2edebcac46264",
+    "state": "approved",
+    "review": "01d0f784ebc9b73f94e87cdfa943122f2aa1cded4aac6b27ed6e1db4f7592bcc",
+    "paragraphs": [
+      "Ágil y fuerte. Pelea a puño limpio. (Intermedio)"
+    ]
+  },
+  "boot.42e00c": {
+    "source": "b9dd196a85ce205dbb8ffda125d33551e0b2c3af594f8d9ea8e7f161dd8cf749",
+    "state": "approved",
+    "review": "edbe9e25dd6a9dc3f151e499a41ff6a1081c9a53b4b5bca3e2f80781135f0bcd",
+    "paragraphs": [
+      "Cazador"
+    ]
+  },
+  "boot.42e014": {
+    "source": "d762ff014fa504d200612a679331f78dae93b09a87e7535beee0e53cfaeb3ad9",
+    "state": "approved",
+    "review": "c23eb68275fc2de5decea705c756b15a45ca2a31738067e6464696b7443da224",
+    "paragraphs": [
+      "Experto en ataques a distancia. (Intermedio)"
+    ]
+  },
+  "boot.42e054": {
+    "source": "e9309b38834955628ba00f4aa98d1fe95656fb08bc36b55e34182e20fd99b616",
+    "state": "approved",
+    "review": "85a4bb0a9930a79b405f01b648913a674ef03124a8e6586f18d8df21617b3cae",
+    "paragraphs": [
+      "Ladrón"
+    ]
+  },
+  "boot.42e05c": {
+    "source": "c3395600affd5201ce43a789fcd95b31b4aa53f81319d248a0acb417dfb2a907",
+    "state": "approved",
+    "review": "7bc439a552ea51a31f7a95628b3e517f1d524387ab53750453ded15bc268f2e0",
+    "paragraphs": [
+      "Roba y ataca velozmente con dagas. (Intermedio)"
+    ]
+  },
+  "boot.42e0a0": {
+    "source": "50d833a0c8375922a3cc22d53a1fdac0f29482cce7334c22ef19d0ade4ccf11e",
+    "state": "approved",
+    "review": "3eaf3c24f32ecd7dd07d3f3c3101d324a5bc0dd357026208f8b08b1c37a9eb3b",
+    "paragraphs": [
+      "Ninja"
+    ]
+  },
+  "boot.42e0a8": {
+    "source": "c973fcf405abcd4769ca69f9e94fecccc3edf60ee5919c6f209c337a1002b926",
+    "state": "approved",
+    "review": "3d20b05c42b320b480268b73e95d94bf78383aab51866c633a3465c9fe5ca959",
+    "paragraphs": [
+      "Usa técnicas especiales de ninjutsu."
+    ]
+  },
+  "boot.42e0d8": {
+    "source": "433b6360bd489bb67d36408b00039057c1a257f714ea2d3deb2f3e2a055990b8",
+    "state": "approved",
+    "review": "3ff019299a984d5260381a9104d0d2ffae6cf23ca6b2ed5fe49b886a91587b63",
+    "paragraphs": [
+      "Mago"
+    ]
+  },
+  "boot.42e0e0": {
+    "source": "443cab4edbd8cc4af3a8047ab195090f059d1a9feafd2cb27b0a12236e8511c3",
+    "state": "approved",
+    "review": "2f4bd45a25c2d29dfd689a88425ee59504d518847e6b387b67aa3eb4847ac53d",
+    "paragraphs": [
+      "Ataca con magia a distancia. (Medio o avanzado)"
+    ]
+  },
+  "boot.42e120": {
+    "source": "b4e78807cf5173cc9a1e3c5bda01c5067580db79dd9dbb2c4cbc7d754d401d75",
+    "state": "approved",
+    "review": "e47f484be7686b4b20d67df6914136667fd22fa1937b9db723fe51cc1f9cc4e3",
+    "paragraphs": [
+      "Clérigo"
+    ]
+  },
+  "boot.42e128": {
+    "source": "3d32cd29106e4d002e4c351763e96dc9f775f25d88dff81563f80ec22033555c",
+    "state": "approved",
+    "review": "e8c4134d6515e38233b26c795b45727be9b06332252035327226e73e290a6270",
+    "paragraphs": [
+      "Cura y apoya al grupo. (Medio o avanzado)"
+    ]
+  },
+  "boot.42e168": {
+    "source": "935963380c429f6b0572bf84cb0f62112e879119a808a5ab8b9536e8635349df",
+    "state": "approved",
+    "review": "a632c4139894672dd9644c4ecd2c4e33f9db13a886784e2b701fdc6c22beaf60",
+    "paragraphs": [
+      "Obispo"
+    ]
+  },
+  "boot.42e174": {
+    "source": "aa8f0afa538598b4afab40e002cfd5238e8fc5b83fb18bcd6319634013fe4e6d",
+    "state": "approved",
+    "review": "619bcb3b057580208dac8ca096636641f40932530d1bb11cab829993b7f13acf",
+    "paragraphs": [
+      "Combina magia ofensiva y curativa."
+    ]
+  },
+  "boot.42e1a4": {
+    "source": "e90a429b2051c0f5473c8b1f2e130aaa921f630ed69e2f2a0ae0f6a48e09b614",
+    "state": "approved",
+    "review": "2454c42f58fddc16c8af0e88b74245a21c7549bfc83e60626b3a6cf81a3d1b21",
+    "paragraphs": [
+      "Dos espadas"
+    ]
+  },
+  "boot.42e1ac": {
+    "source": "454027b4525c8f60044cad5d7b11ddd7b4bf79c9fc53da6b5012adf79f762a8c",
+    "state": "approved",
+    "review": "0f1b27ecea5719d017ac3cccf1d69cbe97d26b971293562ade2cf5dc013234e1",
+    "paragraphs": [
+      "Dos espadas a costa de la defensa."
+    ]
+  },
+  "boot.42e1e0": {
+    "source": "00a1077a068b4c62e03ae9d00830a047f32187b5dfa63e1427a63c3cb711e39e",
+    "state": "approved",
+    "review": "a69a525a322909b8a4903bbed4d59768072dd22d85529bb14f82d668435e9425",
+    "paragraphs": [
+      "Espadón"
+    ]
+  },
+  "boot.42e1e8": {
+    "source": "ac6ab13b323dad25bae7b7ccf7889f1e03df9e13c33532522e404e898f4b4f8f",
+    "state": "approved",
+    "review": "789cf78495233f70db714ec86bfb3813aedefe4c6463172d4401d1cbaadc6f16",
+    "paragraphs": [
+      "Domina las espadas a dos manos."
+    ]
+  },
+  "boot.42e218": {
+    "source": "71197698e3f246517fc3c9f4e6089eeb155f5f645195bffd45b1bc0ba6aec391",
+    "state": "approved",
+    "review": "92a32c26fee906816ba053ce812fe06f009161267eeb4bf8780c0d0dc9988771",
+    "paragraphs": [
+      "Monje"
+    ]
+  },
+  "boot.42e220": {
+    "source": "12394bbb3233020051cb34a4deaf763294fbb8d9ddd265f6a0cd1e38daa8b60c",
+    "state": "approved",
+    "review": "985d3fc141de3bd5605fc18ecc58871eb560ec44a678dd628d89144522b6d798",
+    "paragraphs": [
+      "Combina artes marciales y energía curativa."
+    ]
+  },
+  "boot.42e254": {
+    "source": "9046072e2d287d5ad5f8e2f1f59fdb9463af0143d912762c2424f13e7383de5a",
+    "state": "approved",
+    "review": "fada4e87ee71a91af3c472ff2c6254f57acd16643a281559ed9ee3b805ec7b25",
+    "paragraphs": [
+      "Pirata"
+    ]
+  },
+  "boot.42e25c": {
+    "source": "79006d25d4859a705799a13ba556e7f65f78732e2758470f1b3745e21dd392c5",
+    "state": "approved",
+    "review": "d9ba8ea5f72509a143ff5069b77642b1741e0f15663d91ab07005c933e0270f4",
+    "paragraphs": [
+      "Cuchillo y pistola a corta y media distancia."
+    ]
+  },
+  "boot.42e294": {
+    "source": "f8ce14c637008b3484618f86f8a78f39cc6e184f7d88b7214b9ca1bf80a1c1ca",
+    "state": "approved",
+    "review": "b764a8441c6e4a667ffcfb30696a8f869f2c8399194ae67b5968d0d9dbf8921b",
+    "paragraphs": [
+      "Paladín"
+    ]
+  },
+  "boot.42e29c": {
+    "source": "dc7074e870392f04cfa6b67f7902e4edb1c14758a161616f9b9f97663645f990",
+    "state": "approved",
+    "review": "939040713238d7ce93b09a5be74bbe786610db72dba451944a452dee243be60c",
+    "paragraphs": [
+      "Usa espadón y magia de apoyo."
+    ]
+  },
+  "boot.42e2d4": {
+    "source": "b172ef7b6316beb1616d422545d8cd963dfefc33494f8a870ab0a3d600763500",
+    "state": "approved",
+    "review": "6a20ef677ab405ac90a75d605689b0e9eb097890d1ae380adbd83c8d512b065c",
+    "paragraphs": [
+      "Nombre"
+    ]
+  },
+  "boot.42e2dc": {
+    "source": "03834b9cbd614009eb0f8fb3f6259b443f80ba1cb9f38397566c88ee1ce5b27f",
+    "state": "approved",
+    "review": "643178fcb8550ff172c0a04d6c182fef1ee6975194470213b6e7d8fbd72c90b5",
+    "paragraphs": [
+      "Elige tu nombre."
+    ]
+  },
+  "boot.42e300": {
+    "source": "c67697fa151987a256b316ce74f902611b28f97c229f9966853bca45f6098143",
+    "state": "approved",
+    "review": "a516dc0a7ab00237e99f635356fc6898e532cca818e9258589f0ebace61d0b73",
+    "paragraphs": [
+      "Sexo"
+    ]
+  },
+  "boot.42e308": {
+    "source": "983bd792892b57e0aaff769edcdf345f0bc0f1903f96279cf0acc1ba7f8a4fb1",
+    "state": "approved",
+    "review": "d541f4d2f36d98a2694770568481b57b94af5c699479516eab812d6f5ff1a3b3",
+    "paragraphs": [
+      "Elige tu sexo."
+    ]
+  },
+  "boot.42e32c": {
+    "source": "7f0203fcb22b0e00e9af6db0aa7c1f4c5242c99998188c0db474d5ec4d9aba2c",
+    "state": "approved",
+    "review": "8e1d7daee9ca1030774e3d9c7abd7269e401005946b05ed938b37ebe7b2c81dc",
+    "paragraphs": [
+      "Clase"
+    ]
+  },
+  "boot.42e334": {
+    "source": "e6878c12275de4199461aacb75b867443a99edaa00e112d2d27bb5869a50bca9",
+    "state": "approved",
+    "review": "387436bb6f21cb68c85d214166c949e4c0335db969f74b3cd33e360f3b8c8e66",
+    "paragraphs": [
+      "Elige tu clase inicial."
+    ]
+  },
+  "boot.42e358": {
+    "source": "ba399fba50529f546085b68d096ddec0391bd39a32b48a6ca967f711f33120ee",
+    "state": "approved",
+    "review": "c48bb7a18075ef653a5fab13c1f76b777c5149de1e5f1a5952b157f85bb116f8",
+    "paragraphs": [
+      "Cabello"
+    ]
+  },
+  "boot.42e35c": {
+    "source": "cbbabafe0f5fe61a087f970aff44ae7e21b826410fb2c580177af50bcd39ef4b",
+    "state": "approved",
+    "review": "32dcf0d35a940e781f0bdfc1ea1c4e49ecf07af6f87b51c47f647e64f3d86f38",
+    "paragraphs": [
+      "Cambia tu cabello."
+    ]
+  },
+  "boot.42e388": {
+    "source": "b08a4e214749352b911b2c516e51eb1b30aa75da360cbb6648758ae6553fed34",
+    "state": "approved",
+    "review": "0cafed500418f836efff92b69bcea50e42cdad425b4780007edd1f5c16922e7c",
+    "paragraphs": [
+      "Ojos"
+    ]
+  },
+  "boot.42e38c": {
+    "source": "2ca0c87d87ac8debfb3daca81aa0e05988568a48da7518f4c0a476d34945b629",
+    "state": "approved",
+    "review": "5f031cc4702d43fa6bc6572d83a89d83222298fccb04bd9fab44255ed6f6234b",
+    "paragraphs": [
+      "Cambia los ojos de tu personaje."
+    ]
+  },
+  "boot.42e3b8": {
+    "source": "c81844a7b379024ad11333d64cabfd064b75761993308bdcecc8bd706b528683",
+    "state": "approved",
+    "review": "10fea814d80605b7d45d6368f5cf7725d41ca01f323ec878ccd39b35b7c554ba",
+    "paragraphs": [
+      "Boca"
+    ]
+  },
+  "boot.42e3bc": {
+    "source": "a6a143044052b1162f8079393f8f74a9365f8e029debc3257f75b8f283c1003c",
+    "state": "approved",
+    "review": "ca44dceafe873ae90e4e1b1931578bafab02e2e900c3437795981ed9f17f362c",
+    "paragraphs": [
+      "Cambia la boca de tu personaje."
+    ]
+  },
+  "boot.42e3e8": {
+    "source": "07266946482977f8be6afb94b1fbb1df72fb74f2c90155d5e683c50eb94613ac",
+    "state": "approved",
+    "review": "10dcacc65fa0e903e5e0dff2cdf08f6b1a7426421d2283064ab96f4037996a48",
+    "paragraphs": [
+      "Piel"
+    ]
+  },
+  "boot.42e3ec": {
+    "source": "9862ec4ec666839251bfef6c1f4436d1eed3dbf904a9de0845f95f9b1f2e82e6",
+    "state": "approved",
+    "review": "34f1deea9da573d40252f8e0bff13d843c901bceda92bb4cbda814d2ecb1f182",
+    "paragraphs": [
+      "Elige el tono de piel."
+    ]
+  },
+  "boot.42e410": {
+    "source": "c8c76ff079e19f658b346b9a6a97bf45b209c15b90e6ddcb5f15c0172014f106",
+    "state": "approved",
+    "review": "c273953e8e8a6641f36b16e298b0325b791bdd69f5ba2f00d3fec4366888e6e7",
+    "paragraphs": [
+      "Victoria"
+    ]
+  },
+  "boot.42e41c": {
+    "source": "0af62eadffe79c547ba00e0ab490b7351f3b658f1f76ef92448d6290324f900c",
+    "state": "approved",
+    "review": "b195a1e5294b8c2297359209d00a91810de4b6c3803874595736863381f21d7e",
+    "paragraphs": [
+      "Elige tu pose de victoria."
+    ]
+  },
+  "boot.42e440": {
+    "source": "fdc8eebb58417eb5dee8c197eb5454d9e91b7bc7b08ef23b4f3175863e463e87",
+    "state": "approved",
+    "review": "7a2c6936f442db848553217a77ec7a86e4f56f73027ef1c64d8e199adf120a45",
+    "paragraphs": [
+      "Voz"
+    ]
+  },
+  "boot.42e450": {
+    "source": "4ff1f6017643d9ded3115e55420451b27978926057e73d00de278e25433b1fb5",
+    "state": "approved",
+    "review": "691e85bbd97fda38eb3ddd7ddab4dd0a845ae1cb33f08f1e00b0e342b526caae",
+    "paragraphs": [
+      "Elige la voz de lucha."
+    ]
+  },
+  "boot.42e470": {
+    "source": "5019207a38482c814b4c51ee3ddd385aee15199e9321e091e209b114db462dea",
+    "state": "approved",
+    "review": "606bad704f9107381301f8dde5955d1a853370578fe605dbe572a2803206caf9",
+    "paragraphs": [
+      "Al azar"
+    ]
+  },
+  "boot.42e480": {
+    "source": "eb238d69d0f09f8cabf27d029190c9cd7dcb23fdc87857dcfaa59f3a5a8d5614",
+    "state": "approved",
+    "review": "f62f72f2785cee9f4accb0f5fe8947832ac64a87f5cfac416b3f744bbd84de8e",
+    "paragraphs": [
+      "Crea un personaje al azar."
+    ]
+  },
+  "boot.42e4a8": {
+    "source": "c7313e65ab60ea5d94719047ffc88b1e46dbb953b2c53d48cdefc65b672328c3",
+    "state": "approved",
+    "review": "2019fbc600563f352a9989ca97fdf9a5bbc44c1cf9b1879897f166a8c7584f00",
+    "paragraphs": [
+      "Aceptar"
+    ]
+  },
+  "boot.42e4b0": {
+    "source": "ac60c85c9da89f2f262eaca1e6923cfb52b7bbb1ce01f375e6dfb7d57d3871c0",
+    "state": "approved",
+    "review": "d9830e6a159a40a55b8d5410bd702ddbda295249a6bd9e38e35c9ea0ac512f2d",
+    "paragraphs": [
+      "Termina y empieza a jugar."
+    ]
+  },
+  "boot.42e4dc": {
+    "source": "cdc49fa017e4c0ab262c5f6705e45c8cd259fb434ea999169eb5970cd1cae7ac",
+    "state": "approved",
+    "review": "a5ceb49698220fb6821d6f41537a26b4ac971d3f81f61d80ee407f838c27b356",
+    "paragraphs": [
+      "Tipo 1"
+    ]
+  },
+  "boot.42e4e8": {
+    "source": "d59bd93ee76bd118ec6d69978144fc8e8cb5f9a4c0d64860db771084576c2c3d",
+    "state": "approved",
+    "review": "4748fc226ddfc0bd6b21e731568d04c8772d6613a70f2906e6d920f1abc3e2ee",
+    "paragraphs": [
+      "Tipo 2"
+    ]
+  },
+  "boot.42e4f4": {
+    "source": "742f536046b8facde76d6c514123a395e0bd4513b766aa46a985bf8191d3f587",
+    "state": "approved",
+    "review": "3308ffb04cea1631cc36536d48fe296e77901bdc36257ecbbd16937cc18b9664",
+    "paragraphs": [
+      "Tipo 3"
+    ]
+  },
+  "boot.42e500": {
+    "source": "f757cffdfefefadadb51894931a374f634d572b1b6ccce6c6793d47b43a5468b",
+    "state": "approved",
+    "review": "3f7fdca5d0be83f18099a988e84b12bbda90ecdacc88cfbbeed2ee3db17d9893",
+    "paragraphs": [
+      "Tipo 4"
+    ]
+  },
+  "boot.42e50c": {
+    "source": "a8f6d96787da4db05a0a95dee3f8b86f0b41bf11bd1d1ddae45ad385e2019ec5",
+    "state": "approved",
+    "review": "0bb17b2f619c9a93e21b2cfe25573f1e6af91c1ee7ba0b03c51d9559c3bac189",
+    "paragraphs": [
+      "Tipo 5"
+    ]
+  },
+  "boot.42e518": {
+    "source": "1a395a67b9fc28a6eeeb56bad7a4e531dc806a42e3385c044d2f3401196004cb",
+    "state": "approved",
+    "review": "18a5e13708535aaf8c956bb13955a21e92809b9cef44df199c249b65af99ba93",
+    "paragraphs": [
+      "Tipo 6"
+    ]
+  },
+  "boot.42e524": {
+    "source": "9a53a2fa7655f4c22185e19285f04148a775fded2b23e1c6fe0016d0e951f880",
+    "state": "approved",
+    "review": "a09b59881974192c3bc022f84c195f0976eb7d9a089b03a0884db7967bdd0281",
+    "paragraphs": [
+      "Boca 1"
+    ]
+  },
+  "boot.42e534": {
+    "source": "e0056e23d31a606bf1b607383aa89b7bd99a60396b2b33ecd589b2b41955f133",
+    "state": "approved",
+    "review": "8246700634179885dc8b0dbefd029180270b0f337b308f0718ef7c1d7937176d",
+    "paragraphs": [
+      "Boca 2"
+    ]
+  },
+  "boot.42e544": {
+    "source": "efd477e3ea6b29e5d7951735315e7a4d5842e2afb30cdf9c48cd8417a83662bb",
+    "state": "approved",
+    "review": "5c643371a87ee333a1fe1957f3f0cab52b1b401e76f93e4b781d08a4883da7b3",
+    "paragraphs": [
+      "Boca 3"
+    ]
+  },
+  "boot.42e554": {
+    "source": "0a3b494c7927d76c72ad3961d5b14a8a8a2317ec938776d17263a2932ed7c306",
+    "state": "approved",
+    "review": "5ce7a9189df6d3374c92b29db6617d5536027c1fe1cb412c6ede7f5b345a83a9",
+    "paragraphs": [
+      "Boca 4"
+    ]
+  },
+  "boot.42e564": {
+    "source": "4a1bab258f4555dad33d73daad7638e75d1e4e153db78ae55880577808392678",
+    "state": "approved",
+    "review": "275eaa1830714def16216e682ca4bd63ee93d5095e7725086b7f1270864dc336",
+    "paragraphs": [
+      "Boca 5"
+    ]
+  },
+  "boot.42e574": {
+    "source": "cfcbd6883dd5c493842bb424c3b4bb4895d955b0aa3bcc8dc2760738803362b7",
+    "state": "approved",
+    "review": "81026d645f698072892d35b4d86b7b8984a5e91045514c8b8807ce0edd3309cb",
+    "paragraphs": [
+      "Boca 6"
+    ]
+  },
+  "boot.42e584": {
+    "source": "79ef0aea7aa69c93fd5e5e7b0204b936661a93b071bd0de00cdb9188a2d537a1",
+    "state": "approved",
+    "review": "75516020aab7c329745e2f838e351bafb322eb5d7eb4a08e3c2dc11a5c47f8ef",
+    "paragraphs": [
+      "Boca 7"
+    ]
+  },
+  "boot.42e594": {
+    "source": "720c8a575a412fa2e1786291fd5e36c039ab4447507db459102a8feaa973f706",
+    "state": "approved",
+    "review": "064c886a370e235db8953f7c45af1a125a168f433b1c234316e6ca9fc0d27b79",
+    "paragraphs": [
+      "Boca 8"
+    ]
+  },
+  "boot.42e5a4": {
+    "source": "26afdaa14a905a0465457e7be76aff9a98a21b6ef23926e59b15a3034f964a16",
+    "state": "approved",
+    "review": "ac1e5253422681bd70c897d9cd23b28028181a447ad88e84e2b2886449ff0443",
+    "paragraphs": [
+      "Boca 9"
+    ]
+  },
+  "boot.42e5b4": {
+    "source": "2bfdef4b537af6c96caf1357b2ab58b3c082ba756f0265f983806a14153dc18c",
+    "state": "approved",
+    "review": "56b628102889ed7356e9646269761dd3cf6a1d694fdb93c090659c34a6628466",
+    "paragraphs": [
+      "Boca 10"
+    ]
+  },
+  "boot.42e5c4": {
+    "source": "ad0623596a96f26c86034017b84059ae40e97642d64a431c8d11afc20024792d",
+    "state": "approved",
+    "review": "3882497ee319585eafbeb5ec731738ce0dd2d7abd74c1ca76ce69d724316759f",
+    "paragraphs": [
+      "Forma"
+    ]
+  },
+  "boot.42e5d0": {
+    "source": "01a1b214202e9ce3802704c67860604657d8fe03afa9b6faa6ed682c65f917a7",
+    "state": "approved",
+    "review": "960f20440f4fb8b33522dead635e9a6f6aec8343f769e42e255e1607a27ca020",
+    "paragraphs": [
+      "Cambia la forma de los ojos."
+    ]
+  },
+  "boot.42e5fc": {
+    "source": "b0b3cd93cdffb22679d7d8a4c1cf2762964ffd4e2be9a613fc0aa3232567db35",
+    "state": "approved",
+    "review": "725aa60a1431f5ed9fddb2fd400b00fea8db4a17c66761ba1052fd3b66e793ca",
+    "paragraphs": [
+      "Color"
+    ]
+  },
+  "boot.42e604": {
+    "source": "f24a21b56fa891ee331e3740ee56799d31c27507a0fe6d78a3fcbf03c211cea4",
+    "state": "approved",
+    "review": "e50f0377be564c1712ae68758264aff504f1252e4f9f45d687d14c9a69b0bc6a",
+    "paragraphs": [
+      "Cambia el color de los ojos."
+    ]
+  },
+  "boot.42e628": {
+    "source": "3d89b18abf0cf3fb6535c350cc9a405d7b26343da65e16671ec2efc9a6c948bd",
+    "state": "approved",
+    "review": "3035fa2804e9bebb70dfff4a463cdaadbceb7bec0c0c18a838b4d10566a9124d",
+    "paragraphs": [
+      "Ambos"
+    ]
+  },
+  "boot.42e630": {
+    "source": "92fd6de87ed1bd2ada3acdd34ebb31b02754ce7292fe071b5879f6e2eeda9f85",
+    "state": "approved",
+    "review": "ce148cf308d78e0089b58eec50bb19aa65ae856b2d76e1e9598314d5544be396",
+    "paragraphs": [
+      "Color de ambos."
+    ]
+  },
+  "boot.42e648": {
+    "source": "c9a27af98fad004894887be82b89286c5888350c64801873b7dfa9e290b86c91",
+    "state": "approved",
+    "review": "81fe3706851a83b0ecb69f16d000a63ba967ee329676868e00aca5a3fa399a5a",
+    "paragraphs": [
+      "Derecho"
+    ]
+  },
+  "boot.42e650": {
+    "source": "6930595ff14831fbcd5d33a06a44847863ee1b57260193a9a10dc2bd528969d0",
+    "state": "approved",
+    "review": "a3d143eea425ea7a04f96279659f994ec45495f9b95bea5cf0dbb2a7cbd96cb9",
+    "paragraphs": [
+      "Color del ojo der."
+    ]
+  },
+  "boot.42e668": {
+    "source": "a9979516d535ca7d9510def4b6c76a2bec7bda260ef80487b7ec53bd0646361d",
+    "state": "approved",
+    "review": "b690a78fdc2dd9f1e5a08d8cdc10c915f6a21d3fd5ef0d47433df7800195c3a3",
+    "paragraphs": [
+      "Izquierdo"
+    ]
+  },
+  "boot.42e670": {
+    "source": "14cbdb093bfa97de7df67c22a66010b4efdb66c122e37e2703eb0d6384d6ee49",
+    "state": "approved",
+    "review": "36693984b2edd8565a59d8c38f7b5c65bcdf7a1b74983eb4c825ea21b196b57d",
+    "paragraphs": [
+      "Color del ojo izq."
+    ]
+  },
+  "boot.42e688": {
+    "source": "4fd9452405455aa9c297513645c04179dc41804bfc1f489ef88136e388584c9b",
+    "state": "approved",
+    "review": "456b7bb4dd246cf242ea72adc8a5d85916b4e0132e9ba26397255e805b0f68f9",
+    "paragraphs": [
+      "Ojos 1"
+    ]
+  },
+  "boot.42e698": {
+    "source": "098dbbc4c496e0a129f5469cae50285754f2a2324c5e1266f9a06837959a4129",
+    "state": "approved",
+    "review": "1771b1e18740f38580a5d4424cec5f5f049222e956db0ea24bfe457cf950bf62",
+    "paragraphs": [
+      "Ojos 2"
+    ]
+  },
+  "boot.42e6a8": {
+    "source": "c7527546e120aa58ed5f7ae381405b06eeb691d46471008db1d7da25ac5ae93b",
+    "state": "approved",
+    "review": "31ff483092ad5be9542bd8736497b0e9ca5dc964e762eacf16e7c0056675eed6",
+    "paragraphs": [
+      "Ojos 3"
+    ]
+  },
+  "boot.42e6b8": {
+    "source": "10648f22cbfde654b3c5356e2586c365104013dd059e6e1bc1f17b697ef92b29",
+    "state": "approved",
+    "review": "d8f45414526c0a56721710e6e84c007d178fd73004e8430e2c07010c932085fc",
+    "paragraphs": [
+      "Ojos 4"
+    ]
+  },
+  "boot.42e6c8": {
+    "source": "69b51ee7059a1f9adcd877e4f64520682ee526e4546ba06b809c4a0fe1876610",
+    "state": "approved",
+    "review": "9cdaecd518956d70ba2dc20ecf4ed56d1547409932c0d32c2289f51f774f6b02",
+    "paragraphs": [
+      "Ojos 5"
+    ]
+  },
+  "boot.42e6d8": {
+    "source": "fbb19328d4fd5acf2dcb062aae1b017650aeaa4f56c9a3b74c1e2eb0a726f4ce",
+    "state": "approved",
+    "review": "4a222ee717612ac0d3ce1443c334b9f6ce304cf74f9eb50df9bb9bf019e2cee2",
+    "paragraphs": [
+      "Ojos 6"
+    ]
+  },
+  "boot.42e6e8": {
+    "source": "27f2cb35f6e5c1066817aa93aa5a6cb7e5632d88e17586c6630f2096c7ac4eb0",
+    "state": "approved",
+    "review": "9eaef32c01cb2fdcbc0e8b94f32f976a8fb24041b74eff207070554a0e8ad66b",
+    "paragraphs": [
+      "Ojos 7"
+    ]
+  },
+  "boot.42e6f8": {
+    "source": "c240772f0f4158d98129bc7d7c60c1c5dbb2ed74ff40a57b1a597e952fbf9b86",
+    "state": "approved",
+    "review": "ee4288ec9b9adf8ece2ab318503beaa6466c3eaf114fec67a2c853cd36e9e90f",
+    "paragraphs": [
+      "Ojos 8"
+    ]
+  },
+  "boot.42e708": {
+    "source": "db68e6c0703cea87e8c23e6a65393b54ca43fce4ee990b29abd43743e87a47a6",
+    "state": "approved",
+    "review": "4d961ce052cbffd75bf3497707aa135c89258d723c2bd6606bde2f3cfd804c65",
+    "paragraphs": [
+      "Ojos 9"
+    ]
+  },
+  "boot.42e718": {
+    "source": "b655e57179765f4c8cd93dc919425316405463e4a3ab2d61e5e782984007983c",
+    "state": "approved",
+    "review": "82d04893cb8097825c091c8a2f33910e77817a69f87b3be8293df8fcc8a257bb",
+    "paragraphs": [
+      "Ojos 10"
+    ]
+  },
+  "boot.42e728": {
+    "source": "3b7cb9a846e0bbb85562010da1749e3a47d1587edb8fb316cd570603b35f3021",
+    "state": "approved",
+    "review": "19943f756ec40f5aaac77d1611fb376a517111ec65d9da90a5c1b8675d29c7c1",
+    "paragraphs": [
+      "Ojos 11"
+    ]
+  },
+  "boot.42e738": {
+    "source": "c411f36d7c68f73105e7a4d7426f3a6b6f9a05a0b5af4dc38bf61bcf1e22ee13",
+    "state": "approved",
+    "review": "e3dba577449cc12b24d3ec99715acac54b0a33667807791a77a79d6a6ce84dee",
+    "paragraphs": [
+      "Ojos 12"
+    ]
+  },
+  "boot.42e748": {
+    "source": "71f829b4b153580e0645e45a6a6667e540657a3f0e203aa4d7dfdd1dc727cef6",
+    "state": "approved",
+    "review": "7af671865987f7b87a8052122d0c66635c24ddcab9e18744858443689add35f3",
+    "paragraphs": [
+      "Ojos 13"
+    ]
+  },
+  "boot.42e758": {
+    "source": "309245f14791a8110ae64ab94afe65af45542a98b3134b6581924c77c0ddabef",
+    "state": "approved",
+    "review": "d4035e9096634e73e176a2eea0421b7e9f51485bd889026d3e97f942fba31c7c",
+    "paragraphs": [
+      "Ojos 14"
+    ]
+  },
+  "boot.42e768": {
+    "source": "34b921ecfa7644207c8c08a61765bde90199b8e70cf9668cde92ec2285397140",
+    "state": "approved",
+    "review": "3d84e4fb9cf2eb040e61c531595202ba3158fed922af6fc5dcc66632288414bd",
+    "paragraphs": [
+      "Ojos 15"
+    ]
+  },
+  "boot.42e778": {
+    "source": "19a55cfec821d8c97e2e3b77ec0daf752dc8675aa93d439d7dacdbbcb5c6e7b9",
+    "state": "approved",
+    "review": "33f63c179c877e6e37e128b2626ce72a62e47404ed429dd106587ee940f7336e",
+    "paragraphs": [
+      "Ojos 16"
+    ]
+  },
+  "boot.42e788": {
+    "source": "e756b7a7eb68378fd800ddafff32e6cf2cad0ac1a2abf2c9b71c3d5e9b2413ff",
+    "state": "approved",
+    "review": "fa6667dd5506c91fe0b86a6e41ae236838ebf3a2d6fd17e174c8b366bdda2f01",
+    "paragraphs": [
+      "Ojos 17"
+    ]
+  },
+  "boot.42e798": {
+    "source": "0767e4d939fdf6f0df612a38404fea5adc0ca4ab9b84314d374297ae6eb94b05",
+    "state": "approved",
+    "review": "4eb9376c2b98f39545a8da44feae0988894e90f349eb6ec54a049e0244d1e873",
+    "paragraphs": [
+      "Ojos 18"
+    ]
+  },
+  "boot.42e7a8": {
+    "source": "6c87b87b0fd92204ae024b8b750809e2b3e9c14f86912a2f7ac6dab4c9cd72b3",
+    "state": "approved",
+    "review": "f96b4b3bc20c7652b4e97049183fd23c51238d095ad62ec52cfcc87a49e54f82",
+    "paragraphs": [
+      "Ojos 19"
+    ]
+  },
+  "boot.42e7b8": {
+    "source": "a4c1aa1d96634110adfab58bf3e082e90110f07e31f48a2c90fca8ad420b93a1",
+    "state": "approved",
+    "review": "d9d613662d21c7a15d449aa4a93dcdddb3685ccd7d8a1350b59b3b2183ebdeaf",
+    "paragraphs": [
+      "Ojos 20"
+    ]
+  },
+  "boot.42e7c8": {
+    "source": "09575ad6033f650817614dbbbe142e874ba497da21ff102d9d087bac29120271",
+    "state": "approved",
+    "review": "becb13c10aab5fd3f4eb58418ce1af132c06b5cfdbf64b4e06c587e5c4a20c33",
+    "paragraphs": [
+      "Peinado"
+    ]
+  },
+  "boot.42e7d4": {
+    "source": "b03ce8adfd7be60f762e551a9fcf6e6e80ba1f6c0de751e29319f41eb5b4a2c7",
+    "state": "approved",
+    "review": "558fa3ee37307c72c6833311828da58a381163268b20e59d5e17af02d7251cd0",
+    "paragraphs": [
+      "Cambia de peinado."
+    ]
+  },
+  "boot.42e7f8": {
+    "source": "923a83ef8e8d0e1c6e10b4819418df7d5bf277a44be8e0f4d9cbf59e370b82f6",
+    "state": "approved",
+    "review": "9b99449c5c80d7396a5222ee73f7d29a3318d99bd66454df801810b5215ce44c",
+    "paragraphs": [
+      "Extras"
+    ]
+  },
+  "boot.42e804": {
+    "source": "95e421836410a1eefefce3c7b40c3a89445a2453665021fb97f87f767a61b36b",
+    "state": "approved",
+    "review": "923a6f42140d361af3c2cf0e6aa850ccd85813f809574492dacbc88e3cf31c01",
+    "paragraphs": [
+      "Añade un accesorio al cabello."
+    ]
+  },
+  "boot.42e830": {
+    "source": "4059d3bf6e47094f1ba7fec3d0aac3367a4b1f6b88463ed17fab0406313f299c",
+    "state": "approved",
+    "review": "ea07ca21295c872ef30baa1c8c5943f5b30b24d3c75d23a0fab994f5c96808c4",
+    "paragraphs": [
+      "Color"
+    ]
+  },
+  "boot.42e838": {
+    "source": "f3726d2e18a034a4312222cb698c4ab212206a1e4be9f81abcd76d353fb33006",
+    "state": "approved",
+    "review": "a559aed4ac4538260943607a68bbc755b6e5d9dd3688d98bf447556c12fd83d8",
+    "paragraphs": [
+      "Elige el color del pelo."
+    ]
+  },
+  "boot.42e85c": {
+    "source": "2028882e2231900e772655f199b6d28e5d286ee91c1e55f085714b879c602dae",
+    "state": "approved",
+    "review": "ad0d0f6d2a0141e891b3a7b9423a02e3d037d2f304be74a831ce18052f1d2d41",
+    "paragraphs": [
+      "Ninguno"
+    ]
+  },
+  "boot.42e86c": {
+    "source": "9503afb7278f92b72d9c79ccfad4d66a671822216a39dc97da4cebb02ccded6a",
+    "state": "approved",
+    "review": "5ae4ffc3fb56d78ed1ffaab4ef86c28593a48045b9a75e1d281adf35b0ff7fa4",
+    "paragraphs": [
+      "Extra 1"
+    ]
+  },
+  "boot.42e87c": {
+    "source": "02b408f3291ab467963192d676b8d1f0f9e127f568e988e40a9eecb16358236a",
+    "state": "approved",
+    "review": "697d452f288efee7b4ecfe5a9fb1abd53660518a425107f4ae817436195257cf",
+    "paragraphs": [
+      "Extra 2"
+    ]
+  },
+  "boot.42e88c": {
+    "source": "ad651dd2ebd846a84061e7bce93798fb4084a0326818b4dc01b756be36c5cfdb",
+    "state": "approved",
+    "review": "55d73ee7ea3b67dd88af51f64db6d8a1bdaa15a0a39dd367d9515c51bf670444",
+    "paragraphs": [
+      "Extra 3"
+    ]
+  },
+  "boot.42e89c": {
+    "source": "4f321a34cee3cb48c3657f91ce887fde738670d8e95840d6d1fa0d92047bd143",
+    "state": "approved",
+    "review": "74d8792e1b2e7b08fecb25cb481518d6db4eed11648e1760b07b86fc3dda9942",
+    "paragraphs": [
+      "Extra 4"
+    ]
+  },
+  "boot.42e8ac": {
+    "source": "3ecf28d788af51db2d26d4b2e325f0bb960da947c1b715b8362aa75c2fcb12aa",
+    "state": "approved",
+    "review": "ff18d47ac08d0b2ece2a4e1234325a65d3a80020f540b030ace02ee781c9902e",
+    "paragraphs": [
+      "Extra 5"
+    ]
+  },
+  "boot.42e8bc": {
+    "source": "ddbb4375326f1189b4681e6133cfe2d893e73b7d7e835dd38baf5009a1df47e1",
+    "state": "approved",
+    "review": "d093fe4ab9667a7ff1754be958df816bacd1bb5d0d80ffc62c5cdc9c9663113d",
+    "paragraphs": [
+      "Pelo 1"
+    ]
+  },
+  "boot.42e8cc": {
+    "source": "f2fb733465e929f960dd6b8d473545024b74d210530c2af2395d3d9a9af1337d",
+    "state": "approved",
+    "review": "6f7617972d443d7ec987053b3e0982b378c32a3205d54bb6f4f4b5954c61108f",
+    "paragraphs": [
+      "Pelo 2"
+    ]
+  },
+  "boot.42e8dc": {
+    "source": "1c9e7bbefaf81d5b0f6afee65fb3f70bd25f8f8a0fe398cda1b49193a8ea5e46",
+    "state": "approved",
+    "review": "b980343406b57d5725176173d8a3a3bfc300eac5df09c91eb297cf9619f534d5",
+    "paragraphs": [
+      "Pelo 3"
+    ]
+  },
+  "boot.42e8ec": {
+    "source": "f92c2373a20cc376210d2f415f4754583399b6e96ad4b3c4d69a15bf6454b294",
+    "state": "approved",
+    "review": "52bc1cde56a6eaff1a4aecde710f59f37aa1b7c2978f6c954babc21886d2ebcc",
+    "paragraphs": [
+      "Pelo 4"
+    ]
+  },
+  "boot.42e8fc": {
+    "source": "336caa807411bab5dd973b9d0d9230ce78905009d49a302ce5aab0a6f4e53d39",
+    "state": "approved",
+    "review": "d1b23f30855cacb52c561c4eabd7e1c1362c8211a9674200101a753ae446b942",
+    "paragraphs": [
+      "Pelo 5"
+    ]
+  },
+  "boot.42e90c": {
+    "source": "086797641618610cd970d2c44339e8060998dd36d810f7bc77f118e0990c4486",
+    "state": "approved",
+    "review": "8175e095696bd9ce29ac1ef6e72beeef07cba1790aec64f2774de5d46db4a9d6",
+    "paragraphs": [
+      "Pelo 6"
+    ]
+  },
+  "boot.42e91c": {
+    "source": "4e2b2a9dbe283bc15944d3dd0ffbf725a8e9dc59564b0276b0444621a654173d",
+    "state": "approved",
+    "review": "8371b70b266fa64d3e8a99651c7dedadec035d6e4d718450b316eb5b96a157e4",
+    "paragraphs": [
+      "Pelo 7"
+    ]
+  },
+  "boot.42e92c": {
+    "source": "f7e905e5a96658e8313a91dce6cfe76d305a5c2e7d7edaf9e49955441ae4212e",
+    "state": "approved",
+    "review": "0db35ef3b7eada5e3ca789d96f5b0c32b6f4dfacb9f539d431df4d0920ddaa0d",
+    "paragraphs": [
+      "Pelo 8"
+    ]
+  },
+  "boot.42e93c": {
+    "source": "0e332ee8f52e7ffdeba558a2c1b55e7a015a308ec3c5c5eb0320ce91fadbd770",
+    "state": "approved",
+    "review": "5692482817bd1226ef891f358c92789b4ab3202d07061e0fadcf4c8813622c24",
+    "paragraphs": [
+      "Pelo 9"
+    ]
+  },
+  "boot.42e94c": {
+    "source": "af391cb0a895505144f5c81d513007ab88c3cef00f3610703f7876cc4a31b15c",
+    "state": "approved",
+    "review": "9cb4bc40cb766b8195e55fd05d7fe245a0ef3acbc2855f917d7451e498235499",
+    "paragraphs": [
+      "Pelo 10"
+    ]
+  },
+  "boot.42e980": {
+    "source": "d1e41a96d87c3f9b92da40e20a23ee9e5951cc2e35050fb5b71a1b8fda0ab423",
+    "state": "approved",
+    "review": "b1147d5c60307bb1c57a2f843d9a4dd34ee846e593240913b00db3e1c33fc662",
+    "paragraphs": [
+      "Escribe tu nombre."
+    ]
+  },
+  "boot.42e9c0": {
+    "source": "c8c71bf1dd084b2fd873ec0258b424f25c2db8a440d206bb04e8ad67490279ff",
+    "state": "approved",
+    "review": "11a3f7cc4d41ad9351085dde757b2cfa42784ee6b18f8ef0bd83e98e272665a2",
+    "paragraphs": [
+      "¡Te damos la bienvenida a Tales of the World: Radiant Mythology 2!"
+    ]
+  },
+  "boot.42ea08": {
+    "source": "049e6146a868aeb9c0ee55c8da273f17f9c0acb4e7b8d31ad343c514ba7abb9a",
+    "state": "approved",
+    "review": "795903675e174898bbed7e95d80ee68ee5b7b628c11e60795bcac90c421d4149",
+    "paragraphs": [
+      "Aquí crearás al personaje que te representará en esta aventura."
+    ]
+  },
+  "boot.42ea5c": {
+    "source": "94fa057a6411fea0aa2d85d011e1d9620d99bb8e908a9a43304eaf5fa317bde2",
+    "state": "approved",
+    "review": "9fd56f2e1789a9feaf98969c9e944e63adbcf7a2e8002bf394423cadf9f7ea02",
+    "paragraphs": [
+      "Nombre:%s"
+    ]
+  },
+  "boot.42ea68": {
+    "source": "14f8ccfb158a3684928c18f05c64486692980168f3ea7907944ddcefa1382bb4",
+    "state": "approved",
+    "review": "b0f039a789584f825b01f0f5a5ea1bd89a069ccbf254a78465a255d30c2e4c99",
+    "paragraphs": [
+      "Clase: %s"
+    ]
+  },
+  "boot.42ea74": {
+    "source": "fe0e6eb5ce0a807ddabdc7a9360152e030bb6bea55ba7bc5e5177dea23bc9f53",
+    "state": "approved",
+    "review": "1057f64660e30e8412a4c55dae2cb2282c51dbb141ca210517d914ca2816760d",
+    "paragraphs": [
+      "Sexo: %s"
+    ]
+  },
+  "boot.42ea80": {
+    "source": "cd1105e289d16f4b18fd01474c84320b8937650ad6f5befc37a070c504ffa872",
+    "state": "approved",
+    "review": "1d49652ab7b5b7c74aa95c46bd94594baa3e95789963bf18dc22f6e820d04c14",
+    "paragraphs": [
+      "¿Volver al título?"
+    ]
+  },
+  "boot.42ea98": {
+    "source": "3e28eac6f9ee10f722c5826326c55235c25f8aa651f0f3816c34b1adadcbb481",
+    "state": "approved",
+    "review": "f4f500afb3508bd08540bb40af1b47fbbc8db051c3006dd1d94015d5cd508b11",
+    "paragraphs": [
+      "¿Usar este personaje?"
+    ]
+  },
+  "boot.42eab8": {
+    "source": "007e90c60b003b2d74f68a59544e0a6f82af57882c1ec2bd371cf66e620adf3a",
+    "state": "approved",
+    "review": "c89571638856e2abf0c1516edca596592b990a86b36bd80f2c66f09487c7db9b",
+    "paragraphs": [
+      "¿Crear al azar?"
+    ]
+  }
+}

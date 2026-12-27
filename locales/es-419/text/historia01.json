@@ -1,700 +1,800 @@
 {
   "ev0000_1.000": {
     "source": "d67cd3ed7375d8b35d9dab4e5478ad2e2842d894c100973fa7d54c22b3d31fd1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e77b4a757a0f75f6274e7b8b9d08fafac0995eef8c8ccb9417be2a436ae83b31",
     "paragraphs": [
       "¡...!"
     ]
   },
   "ev0000_1.001": {
     "source": "7971af2e1d0d4fa4839f26bd14de0c90499c59dcfcc5e3f2139773e2405411eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "002a5e5cbdc0cc29b4447fc799734368f04f4bece74efc557c67530cec871fcb",
     "paragraphs": [
       "Esa luz... Parecía que algo salía del Árbol del Mundo."
     ]
   },
   "ev0000_1.002": {
     "source": "fd4122b0e3f764362d4533045541276fe5ff896f9249a8a722451ecede734051",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce7730beff4e3c9d8bf015c43c3c54ba1c5a6fa08e849d375ab01bea19b68c93",
     "paragraphs": [
       "Ay, ¿qué será?"
     ]
   },
   "ev0000_1.003": {
     "source": "356d168bbec0514adaac67973996e6d981f2546966396bf07320f33bdcfa5c1c",
-    "state": "draft",
+    "state": "approved",
+    "review": "3420c29c7c2d89549b80c55796880a76323caef2a511e28dbe4925d300f26212",
     "paragraphs": [
       "Ya la perdí de vista. ¿Qué habrá sido...?"
     ]
   },
   "ev0000_1.005": {
     "source": "3da1eae80e962abc38c012b1430d9e64286d60f25df471271059ae2687767a04",
-    "state": "draft",
+    "state": "approved",
+    "review": "1558b8866128051e1865097de5160bdd601f72182821d7b22c1b9858c68a2c5f",
     "paragraphs": [
       "¿U-Una persona? ¡Ay, ay, ay, ay...!"
     ]
   },
   "ev0000_1.006": {
     "source": "ed967df5a8557ebc97335d4869322cc234c8d0ae38386648fcabdfb73d0f0aa4",
-    "state": "draft",
+    "state": "approved",
+    "review": "b90bc68141a3445db0a9cef74700bbe3bf479cf312490591bff0c698763c1c36",
     "paragraphs": [
       "¡Acaba de caer alguien del cielooo!"
     ]
   },
   "ev0002.000": {
     "source": "296292e2f92d1a0eb396f426395cc0a232c880da6ff154da9267580dad527a9e",
-    "state": "draft",
+    "state": "approved",
+    "review": "6ef2125816807a72f5b0ffb7f44b6b920363f4274e3ee74581fed805e3541d3f",
     "paragraphs": [
       "Veo que ya despertaste."
     ]
   },
   "ev0002.001": {
     "source": "538ca25b67b28b4ce06629a6c694c11a2f0568d5d3cba1db7c9b38ce7a8e406d",
-    "state": "draft",
+    "state": "approved",
+    "review": "0b3225aced77051fcf72bdc302c464d49095161e41412a381c2a3a9239e79a66",
     "paragraphs": [
       "Te doy la bienvenida al Van Eltia. Soy Chat, la capitana de este barco."
     ]
   },
   "ev0002.002": {
     "source": "fb184c323384fb208baa00f39139b55412dbb03f1b27a6066687d2d43c5d48c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "f79eabe424c93921c46fad35c4b3df8572a646e4be10202e1d7aaeb9c3f5ccbc",
     "paragraphs": [
       "Ponte a gusto. Somos piratas, pero no les robamos a los náufragos."
     ]
   },
   "ev0002.003": {
     "source": "629a5b8e7db2a83d78954c45c427e539c4af6c3f035dbcc72e009771e55cc632",
-    "state": "draft",
+    "state": "approved",
+    "review": "941c2ecca87a97374ca19a6fa8ff8265e0bbfb40d2b5df33998127240886ac69",
     "paragraphs": [
       "Me dicen que caíste del cielo. ¿Te atrapó un tornado en alta mar?"
     ]
   },
   "ev0002.004": {
     "source": "e70be7ba779321ee411056866384a4c0ae58f573b5e6d3c1e011596469e0271b",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a8b8502d7b43e15784b7a1921e73b1531b4f861e1bdb69aa17565312666aa1a",
     "paragraphs": [
       "Oye, Chat, ¿y si vamos al puerto más cercano para dejar allí a nuestra visita?"
     ]
   },
   "ev0002.005": {
     "source": "8bbabef6558ede8a1442bf4f4874195a102a878b6a836b98c2fcaa1dcb1401cc",
-    "state": "draft",
+    "state": "approved",
+    "review": "461368401d1b7ff26915d7e43bca33c9f9a16966120a5f07445b28e372f36b0a",
     "paragraphs": [
       "Sí, creo que sería lo mejor."
     ]
   },
   "ev0002.006": {
     "source": "a27203683c5a6de6ec7deac87b41a62d913bd86c4fefabce9e72fdeef18f9547",
-    "state": "draft",
+    "state": "approved",
+    "review": "6a21a2ec9c88f4016804b5e1711c9f4f6183c85c5a4ec901653b711467d9da09",
     "paragraphs": [
       "Y bien, ¿de qué país vienes?"
     ]
   },
   "ev0002.007": {
     "source": "4084cd34e24606f68579bdd73e9ba255dfc0b1900ae2df99029e26bbeef823a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "4403963e46d824c6af500d1aa98800105ccfed3354d75b3eb257f538e13aba80",
     "paragraphs": [
       "...No recuerdo nada."
     ]
   },
   "ev0002.008": {
     "source": "1b8cf261b5fca0d7a91fc6bbbf20ef3a56dff9362093f566d55a52c19edf091b",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba5b4b2e5d321833ee0eac91967b6b86015fd40a02d6fb1ef4c8235dce273c6a",
     "paragraphs": [
       "...¿Y tú?"
     ]
   },
   "ev0002.009": {
     "source": "b9d9b95774960c0dc1810c37b4d0be86c040044ba60eb95224b24bd95b890df0",
-    "state": "draft",
+    "state": "approved",
+    "review": "aaa26527bfd6ff42f08f3199b1632271b333020d86b4683513b3fd7efc3f5ea6",
     "paragraphs": [
       "...¿Hablas en serio?"
     ]
   },
   "ev0002.010": {
     "source": "f6a66605bd6b2c2ed8a2248d1741bc0b4c1ef01bca1d0bf578a4323344e67edf",
-    "state": "draft",
+    "state": "approved",
+    "review": "75171405eb1eeff7c93289c7a98a312dd47942cb1a1d20f646887e613f6da0d1",
     "paragraphs": [
       "Te agradecería que respondieras mi pregunta. A ver, ¿de qué país vienes?"
     ]
   },
   "ev0002.011": {
     "source": "01e91862e29d29e3904d6e7cf7dd951c5f29a7269bf1d255d3699f39279f77d6",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1fefa76979cd620e7a43c3f310a68be7223703f335cbefacea1537d7c782fe8",
     "paragraphs": [
       "..."
     ]
   },
   "ev0002.012": {
     "source": "4f74787d0d5467b8e4b7700e171838eb3e0db2c1cca30859d3b6ca767a67ac7f",
-    "state": "draft",
+    "state": "approved",
+    "review": "b300d27b7183401c8e8eb2a8ee0660ec07c945024bd54e008471dbc7e36d009b",
     "paragraphs": [
       "No puede ser..."
     ]
   },
   "ev0002.013": {
     "source": "ea52bb8f82c0007ea8b79435948e7f24c420957933c62e5f0b857578ad111401",
-    "state": "draft",
+    "state": "approved",
+    "review": "b3acf11b2d5e5c104bf1c56e1cd55fa4144ca366a641089b82b49eccf30bb0d4",
     "paragraphs": [
       "Parece que de verdad solo recuerdas tu nombre... ¿Será por el golpe al caer?"
     ]
   },
   "ev0002.014": {
     "source": "fb05d928398a00b2fab79ba413053f26b08c31a76fa35591c00bcd0024f20c7a",
-    "state": "draft",
+    "state": "approved",
+    "review": "697cba677ff0937ec9afdf7b31a152c5a77b433e913f93679836c458603381bf",
     "paragraphs": [
       "¿Perdiste la memoria?"
     ]
   },
   "ev0002.015": {
     "source": "289cb5118a93e4891a08a0f64f0da34bd0f82bf6333bd095214a43f025ed67e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7d3cb37de5fbd5483ad18692d33e669201758a013f3385a27e0b785bca7c8c7",
     "paragraphs": [
       "En ese caso, ¿por qué no dejamos que se quede aquí, capitana?"
     ]
   },
   "ev0002.016": {
     "source": "8a4507e44f0d7f41eae0d2601733afb73ee104caed8feec3d0dd3ffbfa90f68e",
-    "state": "draft",
+    "state": "approved",
+    "review": "65918a4818ee9ac687e85ff71f41d256115f6dac168280c4479c11266016338b",
     "paragraphs": [
       "Por mí, de acuerdo."
     ]
   },
   "ev0002.017": {
     "source": "03913432e99473076a0a6670a8ef211e5c685f06d412a56f043d80746a7aecaa",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc0f14f792467c8876660c7e118f6537e9f673784ede33dc64c4d769e9c6bd6a",
     "paragraphs": [
       "Eso sí, quien no trabaja no come. Mi condición es que trabajes duro a mis órdenes."
     ]
   },
   "ev0002.018": {
     "source": "2d6c3248fb21e551478b4cc86bcbc9c514f9bccd0c9630be219e223170803b49",
-    "state": "draft",
+    "state": "approved",
+    "review": "df519b25d8a0c40c506035d576534668c49030aaac88564b413e66bee64d8116",
     "paragraphs": [
       "Pues bien... Desde este momento formas parte de la tripulación del Van Eltia."
     ]
   },
   "ev0002.019": {
     "source": "a431aa86ad5e7a73f65372f85122468d7287c93934df4184200b655489fb8580",
-    "state": "draft",
+    "state": "approved",
+    "review": "1ec7eb298bb9b74ecf39a14c04197e5bac13ecc573c38612fb4d11be856b905d",
     "paragraphs": [
       "Kanonno, por favor, explícale un poco cómo funciona todo a bordo."
     ]
   },
   "ev0002.020": {
     "source": "20507614634df60596f2edf8c3eebe01bbf5aeeb0abeb2e69260a731ed4685ee",
-    "state": "draft",
+    "state": "approved",
+    "review": "d946a99702c3d9b28d72c928036aeb3872f6a8d022a8bba7035b269b84dbe693",
     "paragraphs": [
       "¡Claro!"
     ]
   },
   "ev0002.021": {
     "source": "2ce4b2da7ac0172851f6c2a66f0ad2e6fcfdc00327ac3fe71d791f8c32176a0d",
-    "state": "draft",
+    "state": "approved",
+    "review": "07d79f197eae7ff868d8438ff84255d5ca701e9149b01021616e1c002e991f42",
     "paragraphs": [
       "Kanonno se unió al grupo."
     ]
   },
   "ev0002.022": {
     "source": "d0366109d15fbf5ee156a5493274210473e74881a0ec72dc35fdcff3c9e67f10",
-    "state": "draft",
+    "state": "approved",
+    "review": "70288c70c11560444432aa3be55baea38bebb4072d68e72fdfe6f29f4cbc0e70",
     "paragraphs": [
       "Obtuviste el título \"Aprendiz de pirata\"."
     ]
   },
   "ev0002.023": {
     "source": "5db497a78a07815c4d6c027f21507f2c8208cd298934daca6799e95edd292a73",
-    "state": "draft",
+    "state": "approved",
+    "review": "99726bf9847e868a10eda37e5ebccebe2b3ef5e9c5fa6b2fdca363eb4c745c4c",
     "paragraphs": [
       "Kanonno se unió al grupo."
     ]
   },
   "ev0002.024": {
     "source": "a77b07e26f04c6186203be556c8d89b40e8401cf4e924117b94f977316b3aec3",
-    "state": "draft",
+    "state": "approved",
+    "review": "36725b5b37ff1f6d083f39008623c180fb4701f34d8b2eb3484328c818f92d60",
     "paragraphs": [
       "Obtuviste el título \"Aprendiz de pirata\"."
     ]
   },
   "ev0004.000": {
     "source": "d3f80d9fc5ce64da19b777df56025feb9022a429f4887364f33e196cea37346c",
-    "state": "draft",
+    "state": "approved",
+    "review": "2bb69aca0f78774f14bf4f69fb5abaf7076ed14478fb12fa18ce0f87c7561170",
     "paragraphs": [
       "Ahora sí, me presento. Soy Kanonno Earhart. ¡Mucho gusto, ○○!"
     ]
   },
   "ev0004.001": {
     "source": "c21f4f8c089b8a58e1a2b74af7309d556fc82aed65065aab461752fe6fd4f759",
-    "state": "draft",
+    "state": "approved",
+    "review": "5f86a4ce3548ac30d59624888d747ce305d10bf75b66d9cd1b15edb6c78e06d4",
     "paragraphs": [
       "Como ya eres parte de la tripulación, te explicaré cómo trabajamos en el Van Eltia."
     ]
   },
   "ev0004.002": {
     "source": "3579d3d9609c193ba9568a24b36b7da3153954b1715322798e70d3b14c08479b",
-    "state": "draft",
+    "state": "approved",
+    "review": "7eb2adb05526dacddf0211ec1eb51fab7a9f895a64e06cff4bfa17bba40be742",
     "paragraphs": [
       "Primero, recuerda que esta es la sala de máquinas. Aquí aceptamos los encargos."
     ]
   },
   "ev0004.003": {
     "source": "43ace472d6b137e694658abbb9cc884c402e65e9b4d1ce92fe924edee934738d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d4536ae9f618126f4a9fe06f05e221197b8b2c5895ef0993e8e0254ddaede4b",
     "paragraphs": [
       "En este barco tenemos un gremio que se ocupa de los encargos de la gente."
     ]
   },
   "ev0004.004": {
     "source": "b6913f9d51112d9ac98f7bba9ba0524e7396da85856e4c23465c987bb5264057",
-    "state": "draft",
+    "state": "approved",
+    "review": "6becda5e58d16ef85b42637516e8f14a601a770b46b20e6a87cc2503ec7cdf0c",
     "paragraphs": [
       "A esos encargos los llamamos misiones. Chat, nuestra capitana, las organiza."
     ]
   },
   "ev0004.005": {
     "source": "d99f6262f12aba8ac1bef286675a14859960c30e7cc177b7a0ced66007caff65",
-    "state": "draft",
+    "state": "approved",
+    "review": "34f4a38b613c8d24b7514796b4e0ed6c3b75e7d80ba7b44d8f5f71d5c8f7b07c",
     "paragraphs": [
       "Cuando quieras aceptar una misión, habla con Chat."
     ]
   },
   "ev0004.006": {
     "source": "9be91c85aad8cd27a5ea55e9073c19cbc628e2f46d127f39df3f7a8385b3612b",
-    "state": "draft",
+    "state": "approved",
+    "review": "a347389223511c208a038371760b8deb4d7f7ad7b0533f75de5e0a55a58d5f4f",
     "paragraphs": [
       "Aunque, como acabamos de fundar el gremio, aún no nos llegan muchos encargos."
     ]
   },
   "ev0004.007": {
     "source": "fe97d3e2cc4ffe62e5c4d32b18583bb717378a84cac09f5f6a7d494a5e0906d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "c12971bf35d9938866ebf4d497ae8472a52e90da3f70ae1684b0a6adeab3e104",
     "paragraphs": [
       "Los que estamos a bordo también le pedimos cosas al gremio. ¡Hasta yo!"
     ]
   },
   "ev0004.008": {
     "source": "aadb14c599251e15e68d5ceea0e2364215ff2a6d84e0259d11780f4b284a8a70",
-    "state": "draft",
+    "state": "approved",
+    "review": "669b533a44347301a396a21549a6cc5bc16234bf96cfbb16267f2ba292014bab",
     "paragraphs": [
       "¡Vamos a dar lo mejor de nosotros!"
     ]
   },
   "ev0005.000": {
     "source": "60405f4ae8ba63e68c11147594b9b9083938cde914cbfb8fcbc8bb3d09ad0628",
-    "state": "draft",
+    "state": "approved",
+    "review": "dc4fff145f668c592dc0e647013ad506139a919d5d8668333bfcf88430a7d6b9",
     "paragraphs": [
       "Veo que ya saludaste a todos. ¿Y ya quieres trabajar? ¡Esa es la actitud!"
     ]
   },
   "ev0005.001": {
     "source": "571332dbc75ef7c250b5c8644e6f4d84ab96c085f267b9b74e9f1f0f2c6f2ab5",
-    "state": "draft",
+    "state": "approved",
+    "review": "a4deff862358849ef47fae4f0cc784252d88a4abf7e7640b4c52875ba30ea0bb",
     "paragraphs": [
       "Heredamos un gran barco pirata, pero nos falta mucho equipo. Por eso abrimos el gremio."
     ]
   },
   "ev0005.002": {
     "source": "6fa909ad3713618483886ef66153d2b7a33ac6d38f63747309ab6ac57a4e1789",
-    "state": "draft",
+    "state": "approved",
+    "review": "f6c4f51bc017730b93d5003de50dd18c87ca9ada5f06b19279699e7a053ffcdd",
     "paragraphs": [
       "Te lo explicaré en pocas palabras. Yo organizo las misiones. Primero, acepta una aquí."
     ]
   },
   "ev0005.003": {
     "source": "822f1d7f82ba6bfc18914b6630f5ed4d1ab9b606c40b4b428f730b0b807da5d4",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd550788675aa94406715e550a4bc7abacac5a42edbc85ecaeb0e4867543dad9",
     "paragraphs": [
       "Para ir a tu destino, usa el timón del puente o pulsa START y elige \"Mapa del mundo\"."
     ]
   },
   "ev0005.004": {
     "source": "b5ebfc41b33b5ddc023c9c6d34060982e8b50601ca84904c0fc13165c9bd8bad",
-    "state": "draft",
+    "state": "approved",
+    "review": "3495315e1a72f0c1193df6e0e5da3950c4a74fc96c39277cc1374ebffc1eb17b",
     "paragraphs": [
       "Eso es todo por mi parte."
     ]
   },
   "ev0005.005": {
     "source": "c7e0c59dcdb8f91ee7082e3d065fc564a65fcaf3a5aebb4e18f56910ebbd5b32",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1a329a082a779487648c11dabfdb79f3da81b629ec91282ce0c4ff9aa531664",
     "paragraphs": [
       "Se aprende con la práctica. Puedes empezar cuando quieras. ¡Mucho éxito!"
     ]
   },
   "ev0006.000": {
     "source": "d4b1957d1ad7c8ec28e8644a5721381e35d72ac161773357bcfe6a3125cb691a",
-    "state": "draft",
+    "state": "approved",
+    "review": "8167d878297412e6c9cd4bad3618cc6d388c475d073a5abee1db8dfaf1d1acd9",
     "paragraphs": [
       "Así que tú eres la nueva incorporación de la que hablaba Chat."
     ]
   },
   "ev0006.001": {
     "source": "b633cd4c15c31a72fbcec0eb9d80ddcfbd694382cfe7f7e6b7f13878f4d861dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "f6331ffe9925ca33fb395370f3f257c22d2e8fe66710566fa4603effb583455e",
     "paragraphs": [
       "Y dime, ¿por qué caíste del cielo?"
     ]
   },
   "ev0006.002": {
     "source": "692a9008079f7f7efa924c0e5697f52495a16c70bb655dd47e0d7b7c100f2600",
-    "state": "draft",
+    "state": "approved",
+    "review": "502eca8beec6d433085b552d454b74a118a4cab3c2410e25619605f7a59ff5da",
     "paragraphs": [
       "¡Vamos, Keele! Eso puede esperar. Primero hay que presentarnos, ¿no?"
     ]
   },
   "ev0006.003": {
     "source": "19fc4cd19b762b5044d3722a6250a2b9b54dacc3d1a07901c0112e29c1982165",
-    "state": "draft",
+    "state": "approved",
+    "review": "c0876af4aa15571c3deadb4be9bc091738ecee5f9250cdd3ecdae218e1dc7b72",
     "paragraphs": [
       "¡P-Pero qué dices! ¡Estamos en alta mar!"
     ]
   },
   "ev0006.004": {
     "source": "23490c8445887244434da0a2d3d98d8c9d6a4c4af9aebf79363807e933819f61",
-    "state": "draft",
+    "state": "approved",
+    "review": "eaea20007b70cedbd490925292e030b845d01b31d36cd45b86f83908346c1ba4",
     "paragraphs": [
       "Si hubo un accidente, debemos saberlo para evaluar los riesgos."
     ]
   },
   "ev0006.005": {
     "source": "43ca9789077eea774adefd08a67bcd91332b3578a6e314a30b263d66471b92f5",
-    "state": "draft",
+    "state": "approved",
+    "review": "38064a8397c3b531bcfc7b0605efdb20fec9fe665e7c8ff6081d03a2f3ae6880",
     "paragraphs": [
       "Ya, hombre, no te pongas así. Vamos a saludarnos primero."
     ]
   },
   "ev0006.006": {
     "source": "77f835028629b508b88dba38c79a95e2c60336a3a7104121234b47168787ec21",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1e4badb28546ec011f360e52441b91247f7cbeb7f571be6b980c0f8aaca0cbb",
     "paragraphs": [
       "A ver... Soy Reid Hershel. Mucho gusto."
     ]
   },
   "ev0006.007": {
     "source": "d1a493ac2b81ba58fb1a044d85910f62d8785c223f5a99ba40bd42efd9a35dc5",
-    "state": "draft",
+    "state": "approved",
+    "review": "85fb0567e75f8be1d978e67fd0dca3bc5c1b5fcdd6373c234a7b51aef5419bcc",
     "paragraphs": [
       "Yo soy Farah. Farah Oersted. ¡Mucho gusto, ○○!"
     ]
   },
   "ev0006.008": {
     "source": "e6d3e79222079432190ec44c68391f7b0254d686c72b619dcdc3824cb86a7a42",
-    "state": "draft",
+    "state": "approved",
+    "review": "ecd3bb4cd58a18d9d4c61561dbb29d282a1a593bed9e44f0e33b00ce3b8440f7",
     "paragraphs": [
       "Y este de aquí, con pinta de sabio, es..."
     ]
   },
   "ev0006.009": {
     "source": "b0f82e9b7c381f150e6cba5449223fa1202d061e1766c8657aa004b2896933ca",
-    "state": "draft",
+    "state": "approved",
+    "review": "df5a910b85ce3a344f7ae176d30d138e116bcb703e7d85d1f5518468192d2d0b",
     "paragraphs": [
       "¡Oye, deja que me presente yo! ¿Cómo que \"pinta de sabio\"? ¡Soy estudiante de verdad!"
     ]
   },
   "ev0006.010": {
     "source": "53125d9da31b5c322348f406c71bac90ab7f12e49be8d4815495c00b06211434",
-    "state": "draft",
+    "state": "approved",
+    "review": "b8f5e3caf5485c5eab5d7e1a6cd699c0005e4e4f79a96d4b9bd2a19f08db7b01",
     "paragraphs": [
       "...En fin. Soy Keele Zeibel. Como ya dije, soy estudiante."
     ]
   },
   "ev0006.011": {
     "source": "e3ca50c93eac321700a845611a3bdf9f876b0e973ad91ca6fe65e3446604b285",
-    "state": "draft",
+    "state": "approved",
+    "review": "38f3403886130e1702b74ef7438e8bf7cb2c9ac2a4dfcccdf28cff121d62ef60",
     "paragraphs": [
       "Si hay algo que no sepas o no entiendas, consúltame a mí primero."
     ]
   },
   "ev0006.012": {
     "source": "59bb333f45a74e49c58ed4510f189de8131462eeb0a1981620c0661d764a49f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "0520ae02acad047187b196df631b6f6004c0cbbc7cb9a029d12b4f2ddac5a454",
     "paragraphs": [
       "Bueno, así somos. ¡Espero que nos llevemos bien, ○○! ♪"
     ]
   },
   "ev0007.000": {
     "source": "fea4212cc82f09c09ed3ec7321e2e73c614eb16503909975dc4d08e6f46017cf",
-    "state": "draft",
+    "state": "approved",
+    "review": "90ab1e94cc97c3156f046df88dda9a6b3bbd6fbb41c3246022762bd278d0d432",
     "paragraphs": [
       "Ah, hola. Mi nombre es Ruca Milda."
     ]
   },
   "ev0007.001": {
     "source": "d21c64bf623cebf18a7be28976f9b9fe7fc135060fcfcfaded8d3b460969ccc1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e16c99fb4103888cd0a49d6d24b9ecce694852fa5e579631266d72364daa1d40",
     "paragraphs": [
       "¡Ay, por favor! Tan formal como siempre."
     ]
   },
   "ev0007.002": {
     "source": "296156fe44a644a1ecad57b71cad50da4ecac1b8f2f00d7f71d138726f281fb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "83c3743a8ebe5a02c67edcaf66449110bd06b4b266e981460c72c3cfb5faf7f3",
     "paragraphs": [
       "P-Pero... La primera impresión es importante, ¿no? Más vale ser cortés..."
     ]
   },
   "ev0007.003": {
     "source": "849e519ac301d8c86a9742790cf37c6cd5cd58d03892d45fbe92978b70cc52fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "df975ac96cbbe6b456fc1b8172a8e977ee71c23a9bb3d5134ec55292f8755fa8",
     "paragraphs": [
       "Je, ¿no conoces el código pirata? ¡Los nuevos obedecen a los veteranos sin rechistar!"
     ]
   },
   "ev0007.004": {
     "source": "531ce81cbe98d802849898c6d1fa9a1087dc2fe01f3d91ffffa642b9184d3ef2",
-    "state": "draft",
+    "state": "approved",
+    "review": "2015de9b5bd570e052832d57796d60d0adaef7e4972e64d000d67fc02b3f49b4",
     "paragraphs": [
       "○○ empieza a trabajar hoy, ¿no? ¡Eso nos hace veteranos!"
     ]
   },
   "ev0007.005": {
     "source": "169a77ebe3a5cb16da5507ffd91cfe7043e962c188851993e31a3fa4dc82526b",
-    "state": "draft",
+    "state": "approved",
+    "review": "357ee4eeca1c57e398942515643f17d3a18add410b859efae5904c720f8a2350",
     "paragraphs": [
       "Esa regla te la acabas de inventar, ¿verdad, Illia?"
     ]
   },
   "ev0007.006": {
     "source": "39cf03b00f3bf5f8a19de25290b931685366acfb9c829ac99d36558990d55b4d",
-    "state": "draft",
+    "state": "approved",
+    "review": "49cb57735018bfe111ff06c3424f9d37f0160d860c5f737574a7ea7f77e1c5dc",
     "paragraphs": [
       "¡Ay, pero qué listo eres, Ruca! ♪"
     ]
   },
   "ev0007.007": {
     "source": "459788d43f0f37fe29b75a24688b05b0e56382620c74be55302a742dcae3b329",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e17d9509195e254ca9a1f111bb467405b0696324c8166a657092043cac10b74",
     "paragraphs": [
       "Saludar con cortesía"
     ]
   },
   "ev0007.008": {
     "source": "898b6bb5acfe5c2549b2f325e2a94d1d62922ac93c52a7a958f61935689afa2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e55bee56d5e9a6ebb8af0500a4ca34aa646ee24fe56077e092ef6e63aecee90",
     "paragraphs": [
       "Pedir que me tuteen"
     ]
   },
   "ev0007.009": {
     "source": "b6188a9d587c2d569be76061cf7e685808e69f682158c0ae7f8c7cd508bda9f5",
-    "state": "draft",
+    "state": "approved",
+    "review": "e74e4fa3cdd794946a60002e37b7c83cf388fccd49095a7332d544debfa0affd",
     "paragraphs": [
       "Vamos, Illia. Tú también tienes que saludar."
     ]
   },
   "ev0007.010": {
     "source": "4f1f972268a8f4e0f9a2e01602e8fb85fec8571663d56217bfb846e744e8d94f",
-    "state": "draft",
+    "state": "approved",
+    "review": "10c68abc4587a39d88702317eecff90b01c02e2a3dc7b216ed7ba9967a1f7d1f",
     "paragraphs": [
       "¡Ay, ya entendí!"
     ]
   },
   "ev0007.011": {
     "source": "1219dee524922cbd76d8a3867d3f93d76397c3d9159bbb96bea84249e61042fa",
-    "state": "draft",
+    "state": "approved",
+    "review": "ec4a9ca2ac5db346e25ea8268f294b5d046868197800fb3ba69dad3e6e62fc07",
     "paragraphs": [
       "Soy Illia Animi. ¡Vamos a llevarnos bien! Y nada de hablarme de usted, ¿eh?"
     ]
   },
   "ev0007.012": {
     "source": "919a11f2388fa93d48f5579e8c517e4abc9137147545c0ad72a3f8f442edd4d0",
-    "state": "draft",
+    "state": "approved",
+    "review": "07051dd3a9d6ac76e7872cf6c1b358a91ab814f1c9d63029a023855a927adbed",
     "paragraphs": [
       "Ah, sí... Pero..."
     ]
   },
   "ev0007.013": {
     "source": "030a0fe7129b07d1e1ebf5615e6364c4553011b31e0a27b3ae2e05e13eb0d192",
-    "state": "draft",
+    "state": "approved",
+    "review": "88bd3fd9697e77ae5e243eaacbd1bb7af01a87b05dc5cb84ed41fec046898a14",
     "paragraphs": [
       "¿Ya ves? ¡Por eso nunca haces amigos!"
     ]
   },
   "ev0007.014": {
     "source": "d145dd2a64ca2aa116928b874566c290fade99e9fcfec2d6fd4b13a8000eadf6",
-    "state": "draft",
+    "state": "approved",
+    "review": "3ced39f2e1a1ea4aa907e71bd8a22ff7597808f6bc042a14e4e32ef04d6a4375",
     "paragraphs": [
       "Ah, yo soy Illia Animi. ¡Mucho gusto!"
     ]
   },
   "ev0009.000": {
     "source": "326df09fecb53044b19a2e90b021c01bdace6b5523ab7dceb1d4a5384a9ad4d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "f2a0924e3012d42ef7a8b3b9b0762eb0240832f57e9adc77f9752808e31b45e4",
     "paragraphs": [
       "¡Ay, todavía no me he presentado! Me llamo Panille."
     ]
   },
   "ev0009.001": {
     "source": "38d9a922c9a0265377fe4bfb49ab420e88231dd347f71ee2ea0b75a11fcc99e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ed5f0d144118eaa9cb3598b34f21a1a4f7b44335356aa9ab3293dcbe5d0ed55",
     "paragraphs": [
       "Me encargo de todas las tareas domésticas a bordo."
     ]
   },
   "ev0009.002": {
     "source": "9166902ad13812306cb311eb61a929065042a0db455ed6a26ec7940a8eb7c808",
-    "state": "draft",
+    "state": "approved",
+    "review": "59499a0ff0318c496d1d73556141181496d80bc677bb70a60c4776e20e9df914",
     "paragraphs": [
       "Me encanta leer novelas de amor. ¡Je, je! Me leo unas diez al mes."
     ]
   },
   "ev0009.003": {
     "source": "8aeec4a027d5f6b235eb669b3d8ebe86cef42d41eb09b97ded775656c10b955b",
-    "state": "draft",
+    "state": "approved",
+    "review": "c9617ad642a5357f113e1c9e43e8f75e444ed7427629e9ed34e937fd0a240cda",
     "paragraphs": [
       "¡Pero qué guapo eres! Las chicas de la ciudad no te van a dejar en paz."
     ]
   },
   "ev0009.004": {
     "source": "89ccc8af1d59b4163e970ab71e3f157587364d1d7a87fee0204d0d795f8b4026",
-    "state": "draft",
+    "state": "approved",
+    "review": "2276e05ddaf7c326b3438c728d70278a8d1c3be1727e5b744e29ef76d31bd897",
     "paragraphs": [
       "Seguro que ya tienes tus aventuras, ¿verdad? ¡Ay, pero qué cosas digo!"
     ]
   },
   "ev0009.005": {
     "source": "387bcc7791221116a1352526fd1a6a5a02312534291fd0c133c7b58e34f0936a",
-    "state": "draft",
+    "state": "approved",
+    "review": "c0bf0085db7c0f52284bfc029790930cca38b62a13192529d0172575c6d3123a",
     "paragraphs": [
       "¡Pero qué linda eres! Los bravucones del puerto no te van a dejar en paz."
     ]
   },
   "ev0009.006": {
     "source": "b5f755304a85803aa043298d668aa0b4bb3be35a9a73fc3342169611fa1bf72b",
-    "state": "draft",
+    "state": "approved",
+    "review": "a9030c9bbbf217fdfd02c44758da26a84f4b1424b3129b28e85f1e03a1c573c5",
     "paragraphs": [
       "Más vale que elijas a un buen hombre, ¿eh? ¡Ay, pero qué cosas digo!"
     ]
   },
   "ev0009.007": {
     "source": "8dabcafff3a9c60210dd53fcd07f798a64aec66ef9a5f5d81a144d5a1c30d5a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7b3133a03027f746f7589eb1d6333dda1da0f200704696f39a51bbbe0197078",
     "paragraphs": [
       "¿Eh? ¿Que por qué estoy a bordo? Bueno, viajo con Kanonno."
     ]
   },
   "ev0009.008": {
     "source": "3a4cc72bd5600a00409913e3b6b2c967d8bf88ee0f6de8167bd1c010c463e25f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0d9794b1812439562c50ffb0793416ff85b3444b22c7b4c2976cf8a13ffc7d1b",
     "paragraphs": [
       "Nos dieron alojamiento aquí por una temporada."
     ]
   },
   "ev0009.009": {
     "source": "312b2c97eff6992bb95c330ae59949f419aab2ed7a723e7aefe880041b2a3ce7",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff746317bf13c619e70d970b4b0caeb58047b08419cd0d7b622cd12b8d1194cb",
     "paragraphs": [
       "Además, ya viste lo jóvenes que son todos a bordo, ¿verdad?"
     ]
   },
   "ev0009.010": {
     "source": "42878366bbb0fc399712bc518a365706dfa2c43abe61a1e276cc07a564b0e322",
-    "state": "draft",
+    "state": "approved",
+    "review": "4faf68adf4911c2256683010a5c4d08d5e1780dc921d77d6a6993bd9f1cb8542",
     "paragraphs": [
       "¡Siento que es mi deber cuidar de ellos!"
     ]
   },
   "ev0009.011": {
     "source": "34afe35499836c2c15ecec5dccc49053371419eb3ce6d7e609cc8613c2cc5d06",
-    "state": "draft",
+    "state": "approved",
+    "review": "8eac21fc4317906dc47f8c1ed9b7b7aa60468b8ab8d14e3d1889852dfcf89986",
     "paragraphs": [
       "Bueno, que tengas un lindo día."
     ]
   },
   "ev0010.000": {
     "source": "1368db4c567c7cd8b73dc417281f46c4d2cfe4ebdbfc890d2300148f870d0bbb",
-    "state": "draft",
+    "state": "approved",
+    "review": "897877a401775424d7bb9a08af791e87d7668eb7f56183158c81b1732e43865c",
     "paragraphs": [
       "¡Qué rápido aprendes el oficio, ○○! Me dejas sin palabras."
     ]
   },
   "ev0010.001": {
     "source": "033322929f67faab6ef79ccba079a7fb41aa6134410028ad7d5da2563b8b9cbd",
-    "state": "draft",
+    "state": "approved",
+    "review": "687f88c4c6eb759c2d39ab5ab2b1de2b9c100b6837e579e242bf682216e1fd8e",
     "paragraphs": [
       "Quizá antes te dedicabas a esto. Toma, aquí tienes tu chocolate caliente."
     ]
   },
   "ev0010.002": {
     "source": "9711070c1b10a4a38abe2daa8135bc930f1c486f78d70bc40e7a83d3cfdc43ae",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa89f8aadebb2bf125ff87cbd2ee85619aadad32076b64f71f02bc2c0d38b1ef",
     "paragraphs": [
       "O tal vez ○○ acaba de nacer y es el Descender."
     ]
   },
   "ev0010.003": {
     "source": "40993dd60aa47ee298c60192d83bf4f9ace44c8a5d25e900ac629e1aef7f260e",
-    "state": "draft",
+    "state": "approved",
+    "review": "36fc1cefab2526199e619965a1b67b5b8668aeabb58a0c63d769a7da2421d891",
     "paragraphs": [
       "¿...?"
     ]
   },
   "ev0010.004": {
     "source": "63bccc539e97d5625eaa5ed4180779284fe82a686ec83ed5d8eb2ddc4b34b63b",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9b63e7bee1df6e6e9260df00896566f383fbccf3ba9b1588f3ece7a435e76ea",
     "paragraphs": [
       "Ya empezamos. Eso es un cuento de hadas, ¿no? En fin..."
     ]
   },
   "ev0010.005": {
     "source": "02939cb30cc1c7c956696b93450142ba185cb33db886fc9a295a60fd3b4887f3",
-    "state": "draft",
+    "state": "approved",
+    "review": "297cdaa8d9b6e558f41058598c9dfc844dd91271593a69d05d307f48d38b5fa3",
     "paragraphs": [
       "Si te apasionan tanto esas fantasías, está claro que te sobra tiempo libre."
     ]
   },
   "ev0010.006": {
     "source": "53e0367e305a72dd88a22ed493cc461c268e751217dd35832b3a40eba157eb33",
-    "state": "draft",
+    "state": "approved",
+    "review": "b58f76d24a2b74db42cfa04e5b7bf34c5dd5bff1dfa1b641992465e74255b474",
     "paragraphs": [
       "¿Y qué tiene de malo? Soñar es un privilegio de las jovencitas."
     ]
   },
   "ev0010.007": {
     "source": "e6ed6e6a4bcc6321601bf199bb204b803f052f970c6b0d05428f27304b632b4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "3abdf2c58b478a8c7f81398c635455a32657e9306e1e3b15fc6992d9303eb3b8",
     "paragraphs": [
       "A mí me parece que a ti también te sobra tiempo, Keele. Toma, otro chocolate para ti."
     ]
   },
   "ev0010.008": {
     "source": "a534e221cb6cb13658cea7ab15cac7f5faa21bb79738cd24e9c948d1975678b6",
-    "state": "draft",
+    "state": "approved",
+    "review": "6d04588879d371ea1e1babcb00a900485af7d46f8751501b5584f8fb372b97ba",
     "paragraphs": [
       "¡Qué me va a sobrar! Solo de pensar en mi tesis me duele la cabeza..."
     ]
   },
   "ev0010.009": {
     "source": "49760a220c04754689e95346bfed187b5f577cde8e498ffadad8b06f6ece0675",
-    "state": "draft",
+    "state": "approved",
+    "review": "9b516a7cb3399e8e2ad9459df247734300397c84effe25de084934f314c9ceb2",
     "paragraphs": [
       "...Bah, supongo que puedo tomarme un descanso y seguirles el juego."
     ]
   },
   "ev0010.010": {
     "source": "e288bac3bdd74d041b94f3ec9716d782100c2273271b58b346b31f7c6e533d16",
-    "state": "draft",
+    "state": "approved",
+    "review": "8fafc05c36c19daeb4dd70580f9acd909d6d7f749c197fb1a2b4eda2ad152345",
     "paragraphs": [
       "El Descender es el héroe que nace del Árbol del Mundo cuando peligra la paz."
     ]
   },
   "ev0010.011": {
     "source": "e5a8bcf613765083f714089b54f020cce8d4c2b850ef80f00c352704c6df8331",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b77ff4a98bcef8095de79ecbc4ced6bfc1c223151edd68312541122a4f376eb",
     "paragraphs": [
       "Al parecer, cuando nace, el Descender no sabe nada del mundo ni de sí mismo."
     ]
   },
   "ev0010.012": {
     "source": "e58b4d1253052d74f8d4de47e66b5423d5319bea1ed826edac5f5889e0e8501b",
-    "state": "draft",
+    "state": "approved",
+    "review": "0699aa02a3358019818efc277bcaea72c1fc35e547d79e8513fd4c3e66503074",
     "paragraphs": [
       "En otras palabras, los síntomas son casi idénticos a los de la amnesia."
     ]
   },
   "ev0010.013": {
     "source": "5c635e814957fd0b8fe882feffebfb9d553c7c5044270ed055744fa9262a673d",
-    "state": "draft",
+    "state": "approved",
+    "review": "5c4a88d63299433734f0cdc627c9cc2fe88d636b791e519cbd67e8efbf5dec74",
     "paragraphs": [
       "No sabe nada... ¡Eso quiere decir que no conoce el miedo ni la palabra \"imposible\"!"
     ]

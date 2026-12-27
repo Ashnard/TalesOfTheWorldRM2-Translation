@@ -1,35 +1,40 @@
 {
   "boot.4137a0": {
     "source": "3bcde4abc0543ecd79d99e44ab0f940215c566ba1f11bb05e9401f3530c97cdc",
-    "state": "draft",
+    "state": "approved",
+    "review": "4bd7e4bad3ed2c91faae4e3ba852d52ef5861bc5428ea3b3637d31526a6a0ecb",
     "paragraphs": [
       "Gekogeko"
     ]
   },
   "boot.413a64": {
     "source": "a6f8cd6f445c6f8d630ce2699bf9642f9f93cabb110aebad967cde1692149c2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "72c7aad8a4b3ce202aa4d412774ea94afaf15f7652f2c0dc328d4d778edfc5ec",
     "paragraphs": [
       "Cangrejo"
     ]
   },
   "boot.413a78": {
     "source": "21b0f627d67d06c1392aca1b19725a4dabf5c83fc1476716d31957731f84796c",
-    "state": "draft",
+    "state": "approved",
+    "review": "afe3c3904f73c20bc93b3d7a93b34935f500f7415d108ac1f282067523d701b7",
     "paragraphs": [
       "Cangrejo feroz"
     ]
   },
   "boot.413fe8": {
     "source": "7080904fa7ea49e88106ad27807128ba6f0b4367e733c3abbf4324707371aa96",
-    "state": "draft",
+    "state": "approved",
+    "review": "52e59ab48dfa70bc6113f4cf2c72c062f05ebe1e79eba42dc85b9c8fa601e94a",
     "paragraphs": [
       "Sharkin"
     ]
   },
   "boot.414184": {
     "source": "37385f7d70f8f6a9573fcc009fb5c7c196e1ca7dc0868549383c4f6542674945",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9184b1b9aaffed52be08776dbc6ec995cd918202ef33dae4333ab8ab0c0976f",
     "paragraphs": [
       "Guardia templario"
     ]

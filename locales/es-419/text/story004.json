@@ -1,0 +1,802 @@
+{
+  "ev0118.000": {
+    "source": "4412b79f063e674473587a0e4c8071a021c815a437b1377fbb57b257d9911da6",
+    "state": "approved",
+    "review": "43429b2d03e2a8e6bb198cdcdba0955612c3056b5b4b81d0ca966531fde8b85e",
+    "paragraphs": [
+      "Quiero reunirme con mis compañeros. Salieron de Nappage antes que yo a investigar el ralva."
+    ]
+  },
+  "ev0118.001": {
+    "source": "42cc85dc5fd04a0ea7cc73f1097ee9c325930b76719835eda4f7397251a7e266",
+    "state": "approved",
+    "review": "a97160d891873a02193bf6d0d16e91fa5fc96c3844dfc83e69ed7a46335b0dad",
+    "paragraphs": [
+      "Entiendo. Espero que traigan buenas noticias. Avisaré que vamos a mover el barco."
+    ]
+  },
+  "ev0118.002": {
+    "source": "616129f977ae53543fc27d5529689c11c921ed4211173f13fa6232bd4d4aacf8",
+    "state": "approved",
+    "review": "54593990af84f0e36184397a57bd3a317b50d10d601306c1e3305a12753db680",
+    "paragraphs": [
+      "Sí, gracias."
+    ]
+  },
+  "ev0119.000": {
+    "source": "7851ea75f373d21022553187a38b8b5a0c7684d128355bb2d98cea9f65f7e0e1",
+    "state": "approved",
+    "review": "36746818a7ef23eddd2f59047fb7ce7115ea3b316770e936e5281b446e3c6a67",
+    "paragraphs": [
+      "¡Raine!"
+    ]
+  },
+  "ev0119.001": {
+    "source": "5075e72f33f2228b78bc7ee4f14194cf87b1616077b8803864a8be77363457b1",
+    "state": "approved",
+    "review": "9c3f975cee33db2bec8a05a694b06404b0f812a544a61071d1bec0e5924874bb",
+    "paragraphs": [
+      "Qué alivio verte tan bien, Genis. ¿Cómo les fue con la investigación?"
+    ]
+  },
+  "ev0119.002": {
+    "source": "a397a1c8a45db685e1e0da4fbaaa3c02e4f0a3f0a43ba7b87c9ebf75a954c101",
+    "state": "approved",
+    "review": "e9c0f95070f9b24c16170fa4f7081f187a823d13a43217842bff2aecdada17e0",
+    "paragraphs": [
+      "¡Todo salió bien!"
+    ]
+  },
+  "ev0119.003": {
+    "source": "81ac54358cd0187e0d7d1ac57b469a5dfb6adcdd40b87d066e741190074ccbc1",
+    "state": "approved",
+    "review": "c7c2b548aecfe3fcdd8a82a22cfeef95ed09ace10c5947dc16b7d08fa07f0154",
+    "paragraphs": [
+      "Me alegro. Ustedes también van a trabajar aquí. ¿Por qué no van a presentarse?"
+    ]
+  },
+  "ev0119.004": {
+    "source": "74a304cff7dfa1ec19636751fbc8da6974b4f10d16ae0d63227c3eb0f4366697",
+    "state": "approved",
+    "review": "708b5857bac559da0096351508bb91655e09d8a8c0fcbe6902440a1136bf8f74",
+    "paragraphs": [
+      "Sí, Lloyd me lo acaba de contar. Ya no podemos volver a Nappage, ¿verdad?"
+    ]
+  },
+  "ev0119.005": {
+    "source": "8d05170274c636806a5710ff954a3f1c9456219ae1c5d28b1f3342f889f105e3",
+    "state": "approved",
+    "review": "d3ae28db314a52888c5b563c8e63f3884068aed1a6f5376bd7c67c92edc55a54",
+    "paragraphs": [
+      "Veamos qué averiguaron en su investigación. No omitan ningún detalle."
+    ]
+  },
+  "ev0119.006": {
+    "source": "bce2102f00c6ed65451e0206ddb2916c4dcb8511d64f913de4e21aa320985c17",
+    "state": "approved",
+    "review": "ffbfb771ac12bc0dafe2b35b84793e3327fde2cbc69007fcb6d27f10edbbc9d6",
+    "paragraphs": [
+      "¿Y él quién es? ¿El capitán?"
+    ]
+  },
+  "ev0119.007": {
+    "source": "3d663ed2b6358c10de6f32ca8474ad9441424af11fcbc7438fad7eea0f95433a",
+    "state": "approved",
+    "review": "d30e690bd87faf0d19e488a01e419c35eb55ba1f450658e743deb074c3b63077",
+    "paragraphs": [
+      "¡Qué perspicaz! Pero si me doy aires de capitán, la verdadera capitana se pondrá triste."
+    ]
+  },
+  "ev0119.008": {
+    "source": "ce08106b74fa67abcf7194c32cacb2473bdf4c8eb3225a10640351c48ff19f32",
+    "state": "approved",
+    "review": "47040fb00b4f9bed69e09741bb7e3ec13087bb5b1ea1fe322ae95a3540a0e940",
+    "paragraphs": [
+      "Dejemos las presentaciones para después. Primero, cuéntenme lo que saben."
+    ]
+  },
+  "ev0120.000": {
+    "source": "41ae33b0c187b96c8034a1b5ca7564b27ea2fb40b109a182f83bde3ec946bd52",
+    "state": "approved",
+    "review": "076ffc39ffa861adc332c78c2e382faf3b89a773505ff4a70b03d1179c0f396d",
+    "paragraphs": [
+      "Averigüé algo en el continente. Al parecer, el creador del ralva se llama Janis Kahn."
+    ]
+  },
+  "ev0120.001": {
+    "source": "744c049ba650fa98e9b735a877703b2415565242427bed08fc21c35be0bad67e",
+    "state": "approved",
+    "review": "fee4a8a1a9d6915a81da402628e9a833ac1d4c0f73d763a3f0a5aef2ea0eeb6c",
+    "paragraphs": [
+      "Vaya, ese nombre me suena."
+    ]
+  },
+  "ev0120.002": {
+    "source": "d236919920bdb97cd0102c94be95454583bbcde72e3a68a7f97ba3a19f5a54d9",
+    "state": "approved",
+    "review": "f1adb6f86a4aa149503b32c3494915f574c9026f2bc7fd71a7205fa8add8e627",
+    "paragraphs": [
+      "¿Es el mismo Janis al que la comunidad científica rechazó por sus ideas poco ortodoxas?"
+    ]
+  },
+  "ev0120.003": {
+    "source": "7273f67de0a9f864749d32e69e9f3ac5c5ee9f7a07f382de51c093bf0ab7c0e3",
+    "state": "approved",
+    "review": "d9ed15b7ce73bf24b064564d8214a4b9e77cbb39760b22cd1df44edf82a95880",
+    "paragraphs": [
+      "...Eso no lo sé. Pero del nombre no tengo ninguna duda."
+    ]
+  },
+  "ev0120.004": {
+    "source": "d59ba05a6c33e36e753f1c21aa0310c2982b940f9cb5d0d1f93d4244d40e1aec",
+    "state": "approved",
+    "review": "675fea4792ac333a8c96e52838296592bffcb6d1de5baab9ef978be593928775",
+    "paragraphs": [
+      "Así que él creó el ralva..."
+    ]
+  },
+  "ev0120.005": {
+    "source": "56976ed69054c0b9afe38c8bf31cfe7b1ff524de35cadc26644f4328b37c8251",
+    "state": "approved",
+    "review": "a500fe4c69445f3f9d598aac818534222a0a403e9ca03033f51974285f1f3747",
+    "paragraphs": [
+      "Con razón tan pocos conocen el ralva. Ni su propio inventor es famoso."
+    ]
+  },
+  "ev0120.006": {
+    "source": "31649c4cb40f74f6c5d84d782c14347b914f5f508060633d3444c795fec05595",
+    "state": "approved",
+    "review": "4e0a05c192e4b394ba65d661e058615eab0eb05d1bcfc44c000e6b20dc786f1f",
+    "paragraphs": [
+      "Eso podría cambiar. Al parecer, planean hacer una gran demostración del ralva."
+    ]
+  },
+  "ev0120.007": {
+    "source": "08ac8a8f1d5745f3a0f5aa34c58c1acfc240828b86a1b7a87ea90474e3ca80a4",
+    "state": "approved",
+    "review": "a1add37cf80ae713d79e76324b28d7996a54257e82c21a05b0942565a84c3a96",
+    "paragraphs": [
+      "¡Qué barbaridad! Si ni siquiera sabemos si el ralva es seguro..."
+    ]
+  },
+  "ev0120.008": {
+    "source": "8a460191f32b2b3b80ed8ce4fbf6dbe88fd3ecaf454af6413aa641d2f93aa86a",
+    "state": "approved",
+    "review": "887b7d85c3f6929d7e2c0da06d78c222deddcf71f6e5ab8d79e785f13cc3323f",
+    "paragraphs": [
+      "El experimento se hará en la mina de Perry."
+    ]
+  },
+  "ev0120.009": {
+    "source": "9dd7cfb4151baecd596383d431b191027dd4aec8187299b117feea09b3d45392",
+    "state": "approved",
+    "review": "705e582cb47ff8e6182e3337b0e4191ac9405b27bfd47ac54bc8993b1b64cbdc",
+    "paragraphs": [
+      "Queda lejos... ¿Llegaremos a tiempo? Está tierra adentro, a varias semanas en carruaje."
+    ]
+  },
+  "ev0120.010": {
+    "source": "542168e54336835208ab93ed1b2d71b33a0207a5d390b2d1e33ba158401e1adf",
+    "state": "approved",
+    "review": "806fedf1241cfb736770611bef6d91bb0ef8b409a82a463ad251d4ca45e4150d",
+    "paragraphs": [
+      "Me gustaría verlo, pero tampoco puedo descuidar mi propia investigación..."
+    ]
+  },
+  "ev0120.011": {
+    "source": "d194fb2a4fbf2e106a560b0e69c3845c0b7da30e4330f4d949e548318a98b929",
+    "state": "approved",
+    "review": "d63f60c46455b46a1e25e2d530b02d95e1218ff78e0d8be9b40fd1c9d4738469",
+    "paragraphs": [
+      "No se preocupe. Iremos hasta allá en este mismo barco. Así será mucho más fácil."
+    ]
+  },
+  "ev0120.012": {
+    "source": "779536998476c67d0bd99380678091581b51e3eb01731ba26a5fb419f16112b2",
+    "state": "approved",
+    "review": "36e4924662ac1c70e023865bfd900dfc43a050f5c5110a195cae951df194c457",
+    "paragraphs": [
+      "Raine, quisiera que descifrara las inscripciones antiguas que hay por todo el barco."
+    ]
+  },
+  "ev0120.013": {
+    "source": "cf8ef5a2376b858228de6c2c8b541511b5a840be281e3e684ccf45f6470fb12d",
+    "state": "approved",
+    "review": "cc756b141498665877a3466e2dda1bf665c57221c0ea9b994081eebe726cef59",
+    "paragraphs": [
+      "Aún no sabemos para qué sirven ciertos mecanismos. Con su ayuda podremos activarlos."
+    ]
+  },
+  "ev0120.014": {
+    "source": "4975f284fe55ace75d6ed7ae89e972656ed97dfa34328b151e8a9962774f6d81",
+    "state": "approved",
+    "review": "f480c867f4bc1839ff1eb4f67e8f56acc5d37eba356c8fcaf1c61261dbb66d77",
+    "paragraphs": [
+      "Vaya, suena interesante. Con gusto."
+    ]
+  },
+  "ev0120.015": {
+    "source": "ad05351d3181fc7e5a9d67d93f04c34d6413ecb2f99ca9fd2887c2dca4cd10e3",
+    "state": "approved",
+    "review": "79bb86080df8039d2d5e67ccc8a4ce39fd9964e8484a2fd985efbea95f855da5",
+    "paragraphs": [
+      "Bien, ¿qué le parece si primero nos ocupamos del Van Eltia?"
+    ]
+  },
+  "ev0120.016": {
+    "source": "9004e66826631c70de9619445bfb2f23a6a8f2d74e7a88238069f62803783f9d",
+    "state": "approved",
+    "review": "af5e69cf20d07518e315cc9c52d39353931da7770d38e39b2c8c7c4df5278ff5",
+    "paragraphs": [
+      "Falta muy poco para la demostración."
+    ]
+  },
+  "ev0120.017": {
+    "source": "06f159f6b6ba27f891e82e76c5914b47260ae333daa7fc5a0ed056f6996e8a8a",
+    "state": "approved",
+    "review": "4df5de627133bd2071bba36791cb4da6b937ef9042976993ef655848bdfd943a",
+    "paragraphs": [
+      "Sí. Empecemos de una vez."
+    ]
+  },
+  "ev0120.018": {
+    "source": "30bdb38f8062129c6be3da887626dbed65b0430fe041c50a6ce686017fa78a4e",
+    "state": "approved",
+    "review": "4caf90cce5ddcd1953efc7cffb4d43795fbe9d2c1d1926aecc89ebc99c00a7fc",
+    "paragraphs": [
+      "Genis se unió al gremio."
+    ]
+  },
+  "ev0120.019": {
+    "source": "a36fb995a8644673c5cab7f65ad0e6783be8b4deb9868fb5ca80922bb9621c29",
+    "state": "approved",
+    "review": "e5e6db3264e120032c954782bf2f6bd19df51641947426613f4dd7efb3b073f0",
+    "paragraphs": [
+      "Presea se unió al gremio."
+    ]
+  },
+  "ev0120.020": {
+    "source": "e7fb6067521e21ff73b6eb82b2a7f003a607fe2f09e02f3679f28f456f98ae65",
+    "state": "approved",
+    "review": "0af3c8f21f50818761d9d254681b91109e75be9c6de029de47ba607917029056",
+    "paragraphs": [
+      "Kratos se unió al gremio."
+    ]
+  },
+  "ev0121.000": {
+    "source": "c8e09fd03c7812b8cf9403cba910de240e8d7dd0a0823fb793672a5a6f521350",
+    "state": "approved",
+    "review": "a94d2ec36a1dbdf30241c0188f42ca347ea9e71859e34425344c829bb6aeab16",
+    "paragraphs": [
+      "¿Esto? Ah, sí... Mira, es un libro que cuenta la historia del Descender."
+    ]
+  },
+  "ev0121.001": {
+    "source": "a632a1c99d2bef90900a6f37faafc69810ce6a42d31048278fac89ea63755031",
+    "state": "approved",
+    "review": "1d30becabdec82ea635e86cff57f35b200f6299b3b2256cc9ab107ed44cefdac",
+    "paragraphs": [
+      "Cuando aún no sabía leer, Panille me lo leía todos los días."
+    ]
+  },
+  "ev0121.002": {
+    "source": "cae3acc158ece5d871324ba49af6d60ae34ab5c6a25358e11909bd1cc7f40b56",
+    "state": "approved",
+    "review": "6517712b05299cbebac970d0a602c98a1c400dd75dc51b80057ebd130b471fa1",
+    "paragraphs": [
+      "En serio, no pasaba ni un día sin leerlo. Me levanta muchísimo el ánimo."
+    ]
+  },
+  "ev0121.003": {
+    "source": "f58807e8cb8238e7985c1254033651ee55deca430726a7e72d8e8b5645bafe58",
+    "state": "approved",
+    "review": "2050e2e8e47e411ae216190d347fd023e10c5575960551807233bc40688cfc92",
+    "paragraphs": [
+      "El Descender siempre hace lo que cree correcto. Eso es todo."
+    ]
+  },
+  "ev0121.004": {
+    "source": "29670534cb2c23943df6a99bcd8943eab87f49b4b08c167347224f09ccacfb22",
+    "state": "approved",
+    "review": "a2efbd4734bfa606fc583ddcda2ca61d25fa14f8d668fd43fe51fc643117b4ce",
+    "paragraphs": [
+      "Y sin darse cuenta, se vuelve alguien capaz de proteger al mundo entero."
+    ]
+  },
+  "ev0121.005": {
+    "source": "201066327cf5eb16cd5739d32b7893a105032aa9f17bcfac7250629ee650ee00",
+    "state": "approved",
+    "review": "bb3636cdb48d73db6cc147d01a5dc4ddad066e1bea9c9f3de4bcd1cac19a7164",
+    "paragraphs": [
+      "Eso es lo que tanto admiro. Me encantaría vivir así."
+    ]
+  },
+  "ev0121.006": {
+    "source": "f24e7389de7de64e9ab0661559104f47254d6cb45dbbd53eb8428484dd74f1fa",
+    "state": "approved",
+    "review": "efdfe90e04d53bf438f25b254c2c3e73264cd1618eb975e2ebed8da070c3e05d",
+    "paragraphs": [
+      "Esa voz que viene del mar tampoco es cosa de mi imaginación. De verdad la oigo."
+    ]
+  },
+  "ev0121.007": {
+    "source": "5a86c79fee53612fbcf7d40d58dd0f92b6e746e716c4251c7c3e97673f02b782",
+    "state": "approved",
+    "review": "88fb7c8f280a5e7e84c87e00e5a93e31c3e655fc5df867908edbc178925fd746",
+    "paragraphs": [
+      "Así que voy a confiar en lo que creo correcto. Voy a encontrar a quien me llama, sí o sí."
+    ]
+  },
+  "ev0121.008": {
+    "source": "47812797087f55ca43c11280dde931b9364d37d222ab01c81cb12e785453c403",
+    "state": "approved",
+    "review": "6cfc7e4bf4fb8d7e5b1bcb035454c94914651480f026b78dee098aa951296d24",
+    "paragraphs": [
+      "Ojalá esa voz de verdad sea la de mi papá o la de mi mamá..."
+    ]
+  },
+  "ev0122.000": {
+    "source": "c55329ecad94287267a08ec0aa467d8c75d83b30e3993c0b095485cdac6d9ef8",
+    "state": "approved",
+    "review": "7e11851bf076131e821c50b709575d0cdaa95a56331f5e7ff414e9a80887d136",
+    "paragraphs": [
+      "¡Qué gusto tenerte de vuelta! ¡Por fin terminaron las obras y el barco ya anda por tierra!"
+    ]
+  },
+  "ev0122.001": {
+    "source": "4c4fa4e4a72027a54a6533eb2f34652bf335d6a1d255b955a38d51e630ce0b91",
+    "state": "approved",
+    "review": "3822e1cde9e16df0f01e554edf6575b252101c0d4d1767b2531b6da294d08e58",
+    "paragraphs": [
+      "Tienen algo que hacer en la mina de Perry y van para allá, ¿verdad?"
+    ]
+  },
+  "ev0122.002": {
+    "source": "ef3166ecfa44be2876c253ece8500cea69fcec1dbb0628a67598620f522bb58f",
+    "state": "approved",
+    "review": "e7fc286a70f0ee607701c0efcdf5c4b595c5975be0f166713b23096261b914eb",
+    "paragraphs": [
+      "¿Qué ingredientes deliciosos habrá por allá? ¡Ya quiero saberlo!"
+    ]
+  },
+  "ev0122.003": {
+    "source": "ecf88660aaeadeb906ae4c191e3518e1b7bfd1fee33f8e6b104d0b8a840eac22",
+    "state": "approved",
+    "review": "28e52081a194078fb253aadc39579790247851d3e1bf421538468ba7afe09fc7",
+    "paragraphs": [
+      "Hay nuevas salas en el Van Eltia."
+    ]
+  },
+  "ev0122.004": {
+    "source": "a05b2ad4d400f80ce3dc08503a610096e50f83d9582353b8e0527c2f3ec5c665",
+    "state": "approved",
+    "review": "d99532110f174d5b2e2b475f56947e942535295935657ef69188f1bbf5dbdf95",
+    "paragraphs": [
+      "P3: Mirador. P1: Laboratorio y enfermería. Sótano: Camarotes 4, 5 y 6."
+    ]
+  },
+  "ev0123.000": {
+    "source": "bb5066df3ca8a9f17b08ff1d3376da59ec5b2ee17b24b227906e20096b87bbbd",
+    "state": "approved",
+    "review": "59b42d93266821417353db3913b32997a9385bb74e9fd70b86b9dfa36ffd582f",
+    "paragraphs": [
+      "Ya terminamos de modificar el barco. Ahora llegaremos a la mina de Perry en un instante."
+    ]
+  },
+  "ev0123.001": {
+    "source": "2b117a310a0cca22ed6266d84861d61271e2e7d11cd505dd4cfb15ad4372604e",
+    "state": "approved",
+    "review": "3dfd5f4859d2f2ea13fcacd6ca7f4de186672793406e9f40329cf9ace7e56ce1",
+    "paragraphs": [
+      "Qué maravilla de barco. Es tal como lo describían los textos antiguos..."
+    ]
+  },
+  "ev0123.002": {
+    "source": "dc5678da60ee0294fb73d9b1cd939dda4bfbad8c6f0892d21b4d7b2ca0c9f41c",
+    "state": "approved",
+    "review": "49cb58efbd99b11a130d2272902d9677650523e38951ccede6ee3f8a7808a7e1",
+    "paragraphs": [
+      "¡Claro que sí! ¡Este barco tiene historia! ¡Le perteneció al mismísimo pirata Aifread!"
+    ]
+  },
+  "ev0123.003": {
+    "source": "8f9fe722aee82d312d9268ab83b5235b600c48ad08c6eaeb6efbdbdd854535c5",
+    "state": "approved",
+    "review": "ab0138ad70986e27cd58884fa9a3347e57b3d9c5fd5e83d77e6f79d0f35a87e1",
+    "paragraphs": [
+      "Pero si la leyenda es cierta, este barco aún guarda secretos. ¿Lo sabías?"
+    ]
+  },
+  "ev0123.004": {
+    "source": "4cc5b0701fa4c108d71bbde1d289dcb7a699d89b27aed68fc81ac767858fcdaa",
+    "state": "approved",
+    "review": "4d8c2a55c98b07e308e86b076ad9f6b124f4127934c0a0aa24bc31ed86b1172d",
+    "paragraphs": [
+      "¡N-No me subestime! ¡Claro que lo sabía!"
+    ]
+  },
+  "ev0123.005": {
+    "source": "addcafbd36723a3f273748dc13da0e35a3b45939658523c43d1df00ae8685e5f",
+    "state": "approved",
+    "review": "60731dbbf38eb86c372bddae6763ef5b46320ae1fae8e6b7271d395c51892152",
+    "paragraphs": [
+      "En la bitácora consta que el barco viajó por tierra, entre muchas otras cosas..."
+    ]
+  },
+  "ev0123.006": {
+    "source": "3d74d1af918f2f5cda84416ec95f47b32d7b1f6cf48aef32df0b8b591d22fb4b",
+    "state": "approved",
+    "review": "282ba00fcbea8d1319bed8e4ffa268e113cfd131381bfd26d10f1dbaf2144b60",
+    "paragraphs": [
+      "Ah, ¿me dejarías ver esa bitácora?"
+    ]
+  },
+  "ev0123.007": {
+    "source": "cde82313b6a8cc57db1c1216d25de601f652209ac3d5b0735a4aaa531845a969",
+    "state": "approved",
+    "review": "f4d50e71b35ee0db8e92b2c768b755aa81aa9f7010556969762f0b0b180e7ab1",
+    "paragraphs": [
+      "Me niego. La heredé por ser descendiente directa de Aifread."
+    ]
+  },
+  "ev0123.008": {
+    "source": "fd8fa61f7168d67cccd70d5ab888d4bbb70fcfa4fab686d805fa9a3548a1d92d",
+    "state": "approved",
+    "review": "9f911231c6ac40c18760dee413b08d00d1aacb99ea5915cc74b7a649860f9945",
+    "paragraphs": [
+      "Y a todo esto, ¿no deberíamos poner rumbo a la mina de Perry?"
+    ]
+  },
+  "ev0124.000": {
+    "source": "1a24651ed22960a62a16602b9ad9fb4927756ac731dc1abd15e47fe1c537deb0",
+    "state": "approved",
+    "review": "27debdfc54190ea435424e1c1869fe4b5ecd0da031088472fa28ac913787199f",
+    "paragraphs": [
+      "Anise, tú eres militar, ¿verdad? Y eso que eres menor que yo... Qué admirable."
+    ]
+  },
+  "ev0124.001": {
+    "source": "4750ee117af8174b080cf23772c17a843dbadba514544327c38ff8d08bbd1c8d",
+    "state": "approved",
+    "review": "5b2bacf76551662f6e9c02f7ca4cf00f250221e9bb050d4189ab89af9037983e",
+    "paragraphs": [
+      "Más bien, ¿cómo te dejaron entrar al ejército? ¿No hay una edad mínima?"
+    ]
+  },
+  "ev0124.002": {
+    "source": "2378947d7f372d9849023c1e6b7f8f932b1fc08d2ed90f062b6e84965b00d564",
+    "state": "approved",
+    "review": "378aad4314312ddfd7e761823ca70ed08e9fef1b49ce893b612f3445066dc60e",
+    "paragraphs": [
+      "Claro que hay una edad mínima para trabajar, pero el coronel hizo una excepción conmigo."
+    ]
+  },
+  "ev0124.003": {
+    "source": "7aeb04b3796df7d853b894b95b699f12d0da965f897ba7bed3a576bf3357fcb8",
+    "state": "approved",
+    "review": "4452abf2a8d5ba3d12a3a57845fe11b2cbf4e33eb780c003205c7fcf4fe510d6",
+    "paragraphs": [
+      "¡Qué voz tan irritante! ¡Ya te dije que puedes hablar normal!"
+    ]
+  },
+  "ev0124.004": {
+    "source": "62195e79a053c0d6775d4702d3c03fa7cc6c558c3a3a0a118a0a25c2a0868a04",
+    "state": "approved",
+    "review": "82a503948ed04ed20b7666ab4aca0562e66582f9017dbae35f7de67bd1b04c44",
+    "paragraphs": [
+      "(¿Y a esta qué le pasa? Con ella puedo ser yo misma, pero a este niño quiero tenerlo de mi lado...)"
+    ]
+  },
+  "ev0124.005": {
+    "source": "7561d16de0f604cb50a21aae16ae13a11c96f66940996ae255c3d91eb5d04889",
+    "state": "approved",
+    "review": "efccc7b1b263be6806ee2413d78cc1e1e428f0bb9673a3c14a2fce61a986793d",
+    "paragraphs": [
+      "¿Una excepción? ¿Por qué?"
+    ]
+  },
+  "ev0124.006": {
+    "source": "d2807fb2e8c5cdd0f57dd798c8c67f1ebfacc7e8c2ebf480b73c34c52e70f2ce",
+    "state": "approved",
+    "review": "ce2c051f9fc25e32be4865ede4bb78462feada2acab53c4928c405bfa3e26b12",
+    "paragraphs": [
+      "¡Pues porque soy una titiritera con muuucho futuro!"
+    ]
+  },
+  "ev0124.007": {
+    "source": "8f0f2482953d3d5756ae476573472c2854f7020fa1e57e9546ca7cf2a4a7ff4f",
+    "state": "approved",
+    "review": "8bd78db17aa41a3a38d6bfe49c9db3876830ce1647fcc9a03e857e2e879b47bd",
+    "paragraphs": [
+      "Como todavía soy niña, a veces me cuesta mucho, ¡pero me pagan de maravilla!"
+    ]
+  },
+  "ev0124.008": {
+    "source": "c5fd881b794f779054d027eec51944479a2a4c2a8ffb9b5a2dbae610441da6f0",
+    "state": "approved",
+    "review": "dd72b8714d1a43ab909bd12bc738723c29e63c1cf419926c77656a2fe0ba47b1",
+    "paragraphs": [
+      "¿Dinero? A tu edad no creo que necesites tanto. Y el ejército cubre tus gastos, ¿no?"
+    ]
+  },
+  "ev0124.009": {
+    "source": "0dfb6b6197634d8ed43bc5b350719a24367468e0166e874ef153578315460d38",
+    "state": "approved",
+    "review": "cd90b649efc04a728d5b4b042105d45b48a829dbdee1f8aa42ca9dd1cb725c06",
+    "paragraphs": [
+      "Ay, qué pena decirlo, pero mi familia es muy pobre y debemos un dineral."
+    ]
+  },
+  "ev0124.010": {
+    "source": "8addaed4f3c2dec5c5d4437e0bd1fc717678600cbe7f2baa5b60af295a519acc",
+    "state": "approved",
+    "review": "7c10bf9b7ecb10bc8f03ec4e2abc88530b07fdf6fbadcc5a194bc0fc06db0a3e",
+    "paragraphs": [
+      "Mis papás son demasiado buenos y eso nos ha traído muchos problemas."
+    ]
+  },
+  "ev0124.011": {
+    "source": "a78da4a7728dd43b4241bb808b052f7d534e76cc5c6cbf456b076fae239d440f",
+    "state": "approved",
+    "review": "ae220fc1b642f94cfbe0a036d326c7841cd6c8b5a4654a9d925f685ed1f6e8ae",
+    "paragraphs": [
+      "Ah... Perdón..."
+    ]
+  },
+  "ev0124.012": {
+    "source": "1ba6a212f2fa4b5481c52ec41a1bff2532ce50d5a23395513bcea7e6f2ad9284",
+    "state": "approved",
+    "review": "1fb7a6e27dec2d5bcdfa2b82ad8e9e1c871b6dadb926c7849d55634909197578",
+    "paragraphs": [
+      "¡Ay, Ruca! Como eres un niño rico y nunca te faltó el dinero, ¡no tienes nada de tacto!"
+    ]
+  },
+  "ev0124.013": {
+    "source": "ed4abf6285cdec6a19a7d9f672a4b8ca2f2d12c8603ea161440fa496f28bddc2",
+    "state": "approved",
+    "review": "17ef37b180fc3df78983bae8d0270ec199ab16d5c6f7a941908ffff9940fc3e6",
+    "paragraphs": [
+      "(¡Un niño rico, tal como pensé! Je, je...)"
+    ]
+  },
+  "ev0124.014": {
+    "source": "c0fc1f256f9baafefa98224737863da5f30915a899d95c2b429d79e9b6da2c83",
+    "state": "approved",
+    "review": "88092c3703024ccb1f043bc5a5105ee313a1664f1c9431bb53827b953bb4108b",
+    "paragraphs": [
+      "¡Ay, qué vergüenza que ya sepan el secreto de mi familia!"
+    ]
+  },
+  "ev0124.015": {
+    "source": "df01b941166de5fed2ed5509a4178f67dfc47ee4a588afd4062e86073a923fa1",
+    "state": "approved",
+    "review": "672f083f95ea221f9598260b2d3d89da3cd351f2d1c37b4d5946c52fdda2e388",
+    "paragraphs": [
+      "Vaya, Anise... Qué sacrificada eres."
+    ]
+  },
+  "ev0125.000": {
+    "source": "f26ee189cd43296658625a7e9735a3381af2f8c5893b663104f6c80f823bd30a",
+    "state": "approved",
+    "review": "8f931721bcd73003ebf5cb6a5c2c659380ac137c5b11e70e04c4c2bf6f0477e9",
+    "paragraphs": [
+      "Yo investigaré aquí y afuera. A ti te encargo el lado este."
+    ]
+  },
+  "ev0201.000": {
+    "source": "68ebffdbe1e8cdfb384f6ad5647401347bfd9dd50f758ba29657658187823570",
+    "state": "approved",
+    "review": "f22267a76b5dd66433ed221289c822d51b34e308408f419c6e457078f87ecd6f",
+    "paragraphs": [
+      "¡Hola! Ya me puse cómodo. Soy el gran Zelos Wilder."
+    ]
+  },
+  "ev0201.001": {
+    "source": "436f59a7bfb09a40286c347468bf534360c41424ddd6a0d45c269e2bd1914b8a",
+    "state": "approved",
+    "review": "d97851be03317ebc3f2e5c40bd649f8e94955ecb9dfae7a84284d031ae6157ac",
+    "paragraphs": [
+      "Como Colette, soy un Elegido del Árbol del Mundo. Aunque soy de los que faltan al deber."
+    ]
+  },
+  "ev0201.002": {
+    "source": "45fdf22497fa2939a8843f92a23ec4fe5b083a6b87ac42a394f3d480a0655b42",
+    "state": "approved",
+    "review": "8504d80978d5b2f00d5c32d89053228b5a5e820e9c45a6e0264d0c0802d6277b",
+    "paragraphs": [
+      "Con esta cara y este cerebro, todo me sale a la perfección. ¡Por eso vivo tan ocupado!￥"
+    ]
+  },
+  "ev0201.003": {
+    "source": "a997ee071208bb6f060b0b4c0a7a953a608b90a4cd5f7ba9b5004ad8ad4468fe",
+    "state": "approved",
+    "review": "0c52c3319aa0c95e72019b45fdf35a4090fb38b88c7e7065a2d1974629e7a54d",
+    "paragraphs": [
+      "Y tú, ¿cómo te llamabas?"
+    ]
+  },
+  "ev0201.004": {
+    "source": "cb466ccbe89c268209635b7dfa2d6cfbfafeb781c46dc6e9a71c75d69ec89ebf",
+    "state": "approved",
+    "review": "72bacfc01db8105fc4b767bcf38090e644f014aa327809afff1636c21deaf597",
+    "paragraphs": [
+      "Se llama ○○, Zelos. Si vas a quedarte en este gremio, al menos saluda como se debe."
+    ]
+  },
+  "ev0201.005": {
+    "source": "9a26b09b78734776b512e75bc61cfb5d6431440043bfa9f97628dcb33969ad48",
+    "state": "approved",
+    "review": "261d67f70ab2c944c7f2c1b37a2a43d415271d4da5b30b8757517fa4dc7134ef",
+    "paragraphs": [
+      "Ay, mi bella Raine... Hasta enojada te ves hermosa."
+    ]
+  },
+  "ev0201.006": {
+    "source": "576d25153ae679f9ecb73463a143b49db94c73b8773adfb08b91028a5f0a5db4",
+    "state": "approved",
+    "review": "a4353865ffe17ab395e12d915d004226bc452216fb04f0ed85bc30a006253b69",
+    "paragraphs": [
+      "○○, sí, sí... Ni una chica linda ni nada. Uno más del montón."
+    ]
+  },
+  "ev0201.007": {
+    "source": "1a0969125fedd8e59b16a2a8bb224de7d17a3e4c0c4a46d3584247aa54ab6598",
+    "state": "approved",
+    "review": "a199c41688756acbea47b55cc08a190c886225b5f819f95d7633b3f00bfb74e2",
+    "paragraphs": [
+      "¿Zelos? Qué falta de respeto. Saluda como es debido, por favor."
+    ]
+  },
+  "ev0201.008": {
+    "source": "a0c6e63f82179a96ce5e15e43e76a5a8c5661940af843b075f28610829f0f9b4",
+    "state": "approved",
+    "review": "8abab9301893fb7cd1cdc7fb52a3d45f1913bc3c6114d1f1816d2c531ce9200d",
+    "paragraphs": [
+      "Si mi bella Raine lo ordena, no me queda otra. Bueno, ○○, mucho gusto."
+    ]
+  },
+  "ev0201.009": {
+    "source": "cb4248c9dbce98751554aca793b5b209fbc52dfdc15cbd392079f8075708004c",
+    "state": "approved",
+    "review": "c6f38afc61cf4471b88b04c51b7d104f0e02ef79e3efd5e8046ee6ef3b52333f",
+    "paragraphs": [
+      "Domino la espada y me gusta la magia. Te ayudaré para que mi bella Raine no me regañe."
+    ]
+  },
+  "ev0201.010": {
+    "source": "c34362cb026b9a4860b7c9178962349e5b577f33bf0e8be7a6a32c607526e341",
+    "state": "approved",
+    "review": "0f9a3adb0077e8f7938789355106c4ef07a4774b90059ac44c0b1990bff19c90",
+    "paragraphs": [
+      "Bueno, para esta presentación sí que voy a tener que esmerarme."
+    ]
+  },
+  "ev0201.011": {
+    "source": "204cb31e9b2ec45e3f2661bd2c1d34799769d8d18effd6fea731e0af6d01cd1f",
+    "state": "approved",
+    "review": "bd115e49925778d5062d66df7d6bbfaaa9ef67c997be9c043cd2c4fdd971aa39",
+    "paragraphs": [
+      "Un placer conocerte, ○○.￥"
+    ]
+  },
+  "ev0201.012": {
+    "source": "a7ea9b9bffe5ac090c1333eb9dc16bd5ae55b2a5dda83964065c155d2be93618",
+    "state": "approved",
+    "review": "4ffe4340989710dc789ccdd13d3b91d10d7ae75ea50b6fcad6ac206b6d4f4a7a",
+    "paragraphs": [
+      "Soy Zelos Wilder, la belleza en persona. Me enviaron a pasar momentos de ensueño contigo."
+    ]
+  },
+  "ev0201.013": {
+    "source": "20e238efaeae31b5e57f96fad7f03c657267a97a8d9f8d1a92b972aa9317d8a0",
+    "state": "approved",
+    "review": "18558f566e8e2d1db7819b24c7f7dbb588a3dd82551c6e78f58ed90c520f8898",
+    "paragraphs": [
+      "Domino la espada y me gusta la magia. Te ayudaré cuando quieras... si estamos a solas."
+    ]
+  },
+  "ev0201.014": {
+    "source": "5ce91afd6be48ca9de33c8acaf507a6ffd7059bf9b743bea091847638fe1e171",
+    "state": "approved",
+    "review": "77b50eb90e90a7e7e7ef41c9c541dab32fe7dc04a5f735f9150c71fc75bd03cc",
+    "paragraphs": [
+      "Espero que ○○ aún tenga algo de paciencia..."
+    ]
+  },
+  "ev0202.000": {
+    "source": "327043d20e39020837fac2d1c9fae92f014973fb411bab57a1a5dd3cd8ddb91a",
+    "state": "approved",
+    "review": "c04ef2e20c2723e4a5dc1be6042c4bd5d2d2df0700efa903faeff58c7d4ed36f",
+    "paragraphs": [
+      "Soy Lloyd Irving. Mucho gusto."
+    ]
+  },
+  "ev0202.001": {
+    "source": "a0618a220ce361e0ee5b5804e62f3c7590f70c6b6ecc741ba6cbf6e52f4db838",
+    "state": "approved",
+    "review": "4d24f6a3b3955e7f0e57e90767011dc13817b96b2cdbf291e387bf6963a813c9",
+    "paragraphs": [
+      "Me llamo Colette Brunel. ¡Mucho gusto!"
+    ]
+  },
+  "ev0202.002": {
+    "source": "0e447ff1ab8bada4cdb633e9d6825fd97f9e9b3764f8e69cb3d1866e73c1deb4",
+    "state": "approved",
+    "review": "706144c2fcc130c6691595d66541584c858bd7cbb68006e327ddcb8095dc26cf",
+    "paragraphs": [
+      "Somos alumnos de la profesora Raine. Vinimos como sus guardaespaldas y asistentes."
+    ]
+  },
+  "ev0202.003": {
+    "source": "51d1131e50fa4886f940a9d0a0fd14a5a1ed834e0dac73b89ebfddd0ed66164a",
+    "state": "approved",
+    "review": "66d4cf043520035b266e86d3e31ffdcad663dfdbc7ef9ffdf62d25e3e7045381",
+    "paragraphs": [
+      "¡Está en juego el maná del Árbol del Mundo! No podemos quedarnos de brazos cruzados."
+    ]
+  },
+  "ev0202.004": {
+    "source": "a8b2a57dac64a41732713dd33a01e66d5b2656a28a3a28e50d401a5b97c077e8",
+    "state": "approved",
+    "review": "f59a389b06dedf853f63b2d24a318f82af73adaa426db1826c57f3c2e5c73142",
+    "paragraphs": [
+      "Mi familia es de sacerdotes del Árbol del Mundo. Me dicen \"Elegida\", pero dime Colette."
+    ]
+  },
+  "ev0202.005": {
+    "source": "c0eb433540aef26c35d2cbdd2205928d4b6d22a090832d4a77ae2dda800c5c56",
+    "state": "approved",
+    "review": "4e094f1ed3a9606dabcb73911725a7a699dc9e8355b39eb866e34de845e51f8b",
+    "paragraphs": [
+      "Vine porque me preocupaban la profesora y Colette, pero creo que cometí un error..."
+    ]
+  },
+  "ev0202.006": {
+    "source": "d62dfcd6570e76feb4181fb251b50ee7990fa3e90ca713c0c3ffed6ea1c4c561",
+    "state": "approved",
+    "review": "0088828e5bf545199021dfea5b661b34faae832b4a2826be31bfa372639fae6c",
+    "paragraphs": [
+      "¡La profesora quiere que me pase el día estudiando! Ya no puedo más..."
+    ]
+  },
+  "ev0202.007": {
+    "source": "6a206799f385ed00c7e8a7f17a0e7581f1cb40109007ecd30911a055ed0d229b",
+    "state": "approved",
+    "review": "52cc9d4bcd5c5f1fc05c1f3480b45ac7ab7d388ca932284b1cf6441fc4025740",
+    "paragraphs": [
+      "¡Qué suerte tienes, Lloyd! La profesora nunca hace eso por Genis ni por mí.♪"
+    ]
+  },
+  "ev0202_1.000": {
+    "source": "f56446f8d4a25bcea273cf47c82ab36f3663fce0452e2dfea6b2e5e2e27dddc3",
+    "state": "approved",
+    "review": "761f8d36d3a160a9353565195f564809ac7263cab6732ab17928264ca4dce93a",
+    "paragraphs": [
+      "Caray... Qué lugar tan tétrico. Cuesta caminar y hay tanta humedad que me dan náuseas."
+    ]
+  },
+  "ev0202_1.001": {
+    "source": "a51a5894f201835fedfb31a3306d5ab69bb6b7bfae2c745eff69bfd007a3ec15",
+    "state": "approved",
+    "review": "e398b7b4ffa5fe8d37cecf0f512243df76e7451184c9fc5a4ba647f4fb770fbc",
+    "paragraphs": [
+      "...Pero este lugar es vital para el Árbol del Mundo."
+    ]
+  },
+  "ev0202_1.002": {
+    "source": "722bfbf4e526785b38445b8c635e293aa2c97149b256918bd165df720f871584",
+    "state": "approved",
+    "review": "c7a3f084e6478c7f06b3c00a95df37294775397197ef2e723e392baeb028fd21",
+    "paragraphs": [
+      "Los mixomicetos se mueven y cazan como animales, pero producen esporas como las plantas..."
+    ]
+  },
+  "ev0202_1.003": {
+    "source": "0b92391547d9c165ca2a55a1eddd50a8d69282ae409a1154326c65fa1027a3ed",
+    "state": "approved",
+    "review": "fdc0488869101378b7a276d22576001fce5a7e31fd72aa1a0e8438ed941e2279",
+    "paragraphs": [
+      "..."
+    ]
+  }
+}

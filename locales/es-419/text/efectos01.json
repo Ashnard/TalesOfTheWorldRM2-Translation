@@ -1,0 +1,695 @@
+{
+  "boot.412794": {
+    "source": "108bbe0036ca8341ecea6dd752b3432d05ea281b9a186551a09d25cc7cb93796",
+    "state": "draft",
+    "paragraphs": [
+      "Luz débil"
+    ]
+  },
+  "boot.4127a4": {
+    "source": "362d87b2288bbc915ad3ff259bd8a9f0561fdbeb55010133d9f33e2457145a68",
+    "state": "draft",
+    "paragraphs": [
+      "Def. luz baja"
+    ]
+  },
+  "boot.4127b8": {
+    "source": "30772a267413b452425d39dea00cb2119de8d4c791992e33dfd90cb3f63e6bdb",
+    "state": "draft",
+    "paragraphs": [
+      "Vulnerable a la luz"
+    ]
+  },
+  "boot.4127d4": {
+    "source": "f915e366a0f9ee7985d1a632da92749915197441b77eaa46083aff9b227b6d51",
+    "state": "draft",
+    "paragraphs": [
+      "Osc. débil"
+    ]
+  },
+  "boot.4127e4": {
+    "source": "76380e23512052bbd5a8a685c812caa1afbe89776b787b026fa05ed42de2fa37",
+    "state": "draft",
+    "paragraphs": [
+      "Def. osc. baja"
+    ]
+  },
+  "boot.4127f8": {
+    "source": "3cbd3329d1487bef4a30f4d3a88255f9f101fe58ddbf4086a650199f097bfba4",
+    "state": "draft",
+    "paragraphs": [
+      "Débil a la oscuridad"
+    ]
+  },
+  "boot.412814": {
+    "source": "067574060c2db3be906ebb21408d80858fbd72228272019ec9fcffdbc282e52f",
+    "state": "draft",
+    "paragraphs": [
+      "Veneno"
+    ]
+  },
+  "boot.412824": {
+    "source": "8201467c0604f0baf0a2f9f425b70fe16d3174105423bc8e1cd81c13b259ff47",
+    "state": "draft",
+    "paragraphs": [
+      "Pr. %d％"
+    ]
+  },
+  "boot.412830": {
+    "source": "21f3774237ca7154af617ec4a9036c7be190fb263fdfaa42470aefd5324e1693",
+    "state": "draft",
+    "paragraphs": [
+      "Tus ataques pueden envenenar"
+    ]
+  },
+  "boot.412860": {
+    "source": "0b235bc83bfb8da3db78d5e9198669d07e4b2d5c5b2589aa13a50d304aeee512",
+    "state": "draft",
+    "paragraphs": [
+      "Parálisis"
+    ]
+  },
+  "boot.412870": {
+    "source": "b7abf90cc05735b9f37cea49f6bf9e710b48b768cb682a9ff662489254411b2c",
+    "state": "draft",
+    "paragraphs": [
+      "Pr. %d％"
+    ]
+  },
+  "boot.412880": {
+    "source": "3ba3d1c0fc8ffd8a2863502ff56f9f9c11c59c6c84d6bd73cdbc0e34f266188b",
+    "state": "draft",
+    "paragraphs": [
+      "Tus ataques pueden paralizar"
+    ]
+  },
+  "boot.4128b0": {
+    "source": "30e2ff190538e63bf53871908a5328d077a813f6ab267112a2b0177a2cf6c5f9",
+    "state": "draft",
+    "paragraphs": [
+      "Crítico 1"
+    ]
+  },
+  "boot.4128c4": {
+    "source": "cea092b6d5d01003583f98487a6605cf0f8141be8d2299a78c40a7358f38e9b4",
+    "state": "draft",
+    "paragraphs": [
+      "Crítico +%d％"
+    ]
+  },
+  "boot.4128dc": {
+    "source": "9c6d86411895ef23df9ff76279d4c8355ed978da6c69dd2bebc2464fc46c2094",
+    "state": "draft",
+    "paragraphs": [
+      "Más golpes críticos"
+    ]
+  },
+  "boot.4128f8": {
+    "source": "6841ffba561bd06f85ea5aa596036d632c5295d25e6915211a47c51465d63c8b",
+    "state": "draft",
+    "paragraphs": [
+      "Crítico 2"
+    ]
+  },
+  "boot.41290c": {
+    "source": "4dca72fb6696da22814b2cbf69fd3eea2460ea44de1af8013dbfd1193e23f47c",
+    "state": "draft",
+    "paragraphs": [
+      "Crítico 3"
+    ]
+  },
+  "boot.412920": {
+    "source": "38b6cfc1381a62fd419efd42da430c0ae8845c573a095f3429ab6045388bac68",
+    "state": "draft",
+    "paragraphs": [
+      "Canto +"
+    ]
+  },
+  "boot.41292c": {
+    "source": "eccac3b630331398a384b459d29ec8bcfa3dc6383150291bce0c986a0246b548",
+    "state": "draft",
+    "paragraphs": [
+      "Canto -%d％"
+    ]
+  },
+  "boot.412940": {
+    "source": "b5164a90bcb3a99fb3d0ce8bef728a6748369bdd5cb7299e89da4a6298f71973",
+    "state": "draft",
+    "paragraphs": [
+      "Acelera el canto"
+    ]
+  },
+  "boot.412958": {
+    "source": "e09886b64d55f4efa989bc4e6215ab2f2342c77a5b221947fe930c7f75939541",
+    "state": "draft",
+    "paragraphs": [
+      "Fuga veloz"
+    ]
+  },
+  "boot.412968": {
+    "source": "e2b37fe47b7466a065f1fb7ab689178780b2f5593474450d428412726565201c",
+    "state": "draft",
+    "paragraphs": [
+      "Huida -%d％"
+    ]
+  },
+  "boot.41297c": {
+    "source": "e968fcb6f8be78bdda114c8ed29a32162127663acc38a162664da9a58f01be43",
+    "state": "draft",
+    "paragraphs": [
+      "Huyes más rápido"
+    ]
+  },
+  "boot.412994": {
+    "source": "6404645bf3cac2ecf31eddcd8ec3fce680d352010d9b472f93de6e26800d50bb",
+    "state": "draft",
+    "paragraphs": [
+      "Bloqueo"
+    ]
+  },
+  "boot.4129a0": {
+    "source": "c1a13357a350442254ab2011a97de554b75f69b46f79e223d9193b157c9338f6",
+    "state": "draft",
+    "paragraphs": [
+      "Guardia +%d"
+    ]
+  },
+  "boot.4129b0": {
+    "source": "1ebfc67fbba7e4b0e5f565807feb0124b77267f4bad93970f0145a4187f23d0d",
+    "state": "draft",
+    "paragraphs": [
+      "Resistes más golpes en guardia"
+    ]
+  },
+  "boot.4129e0": {
+    "source": "ae995e4d5e3816820a337c79b40536dc1c08e95bc932c95f28657c535f3a2e9b",
+    "state": "draft",
+    "paragraphs": [
+      "Ruptura"
+    ]
+  },
+  "boot.4129ec": {
+    "source": "bf1f03a7a1751bc9727b26d5e2c568e2018dbb47dc4166bb5ee98b9f1fbe761b",
+    "state": "draft",
+    "paragraphs": [
+      "Ruptura +%d"
+    ]
+  },
+  "boot.4129fc": {
+    "source": "0fb173be409492569c60174c95b76c3a01fe473ac28362b48aae2f7fc7753d18",
+    "state": "draft",
+    "paragraphs": [
+      "Rompes la guardia más fácil"
+    ]
+  },
+  "boot.412a24": {
+    "source": "215b0c3d80562ab1beef40719c0f86fc72bb1276f8b8e65be467d6ec0fff5292",
+    "state": "draft",
+    "paragraphs": [
+      "Firmeza"
+    ]
+  },
+  "boot.412a34": {
+    "source": "b3fdcebe45493779e34de09eba9beddeb53c9e776e2264797dc966848769b9d3",
+    "state": "draft",
+    "paragraphs": [
+      "Firmeza +%d"
+    ]
+  },
+  "boot.412a48": {
+    "source": "c8b90b7be92dfc4d42cfcab544305998ec62900d4af58ddda4e83c803adc27df",
+    "state": "draft",
+    "paragraphs": [
+      "Evita retrocesos"
+    ]
+  },
+  "boot.412a68": {
+    "source": "d13f34b0fa015074816009b3e94ac7efb85ab7811e2c792f68e334403942707d",
+    "state": "draft",
+    "paragraphs": [
+      "Empuje"
+    ]
+  },
+  "boot.412a78": {
+    "source": "2f5d736c4b01533b8159831bee3a7941c7033169727e8d05efe6fad94cd524f0",
+    "state": "draft",
+    "paragraphs": [
+      "Desequilibrio +%d"
+    ]
+  },
+  "boot.412a90": {
+    "source": "0784eabeb07aa5953bb01330a72ddc83242f2220798e97d047f501cdfe5caaed",
+    "state": "draft",
+    "paragraphs": [
+      "Causa más retrocesos"
+    ]
+  },
+  "boot.412aac": {
+    "source": "e4c084263c5c71a19c3854d6ac48fbb5f1d8c456578a7c91cfcc37a09b10a02a",
+    "state": "draft",
+    "paragraphs": [
+      "Ahorro TP 1"
+    ]
+  },
+  "boot.412abc": {
+    "source": "0115175df6ca7b6a5b226ac88685695bae68a988c4b2330b4b590967783b4034",
+    "state": "draft",
+    "paragraphs": [
+      "Gasto -%d％"
+    ]
+  },
+  "boot.412ad0": {
+    "source": "ae9bb915c297f4e65dd914c3954abe1a704c4e497d3b314b3f93b7f299d654a7",
+    "state": "draft",
+    "paragraphs": [
+      "Artes con menos TP"
+    ]
+  },
+  "boot.412aec": {
+    "source": "d94e67eabc77d8034eef56c6adc978ea955e99617df1dd31ea81ddb791945d7c",
+    "state": "draft",
+    "paragraphs": [
+      "Ahorro TP 2"
+    ]
+  },
+  "boot.412afc": {
+    "source": "8153d7735a7833dbbdcd82ba15d6848fc94e529e6d60f5c6e7c000ccdc1e0c63",
+    "state": "draft",
+    "paragraphs": [
+      "Ahorro TP 3"
+    ]
+  },
+  "boot.412b0c": {
+    "source": "ce7cd3fb867796bd95d7f3c2210a11ebf8f335187e2c5cc9ac142b8cb9c737c6",
+    "state": "draft",
+    "paragraphs": [
+      "TP fin"
+    ]
+  },
+  "boot.412b14": {
+    "source": "779c9367a32e12f9356e09a40c7a2c1aabe580c2e72705604ba7b95e06669e4b",
+    "state": "draft",
+    "paragraphs": [
+      "TP al ganar +%d％"
+    ]
+  },
+  "boot.412b30": {
+    "source": "21461b3606565409d05aa04b29d99b4217ff491bfc0563f1a803056abec2928b",
+    "state": "draft",
+    "paragraphs": [
+      "Más TP tras combatir"
+    ]
+  },
+  "boot.412b54": {
+    "source": "835d96185328517f974a3862a6c52023c77e3caaf1260bc4b6d9b7eb9b33da76",
+    "state": "draft",
+    "paragraphs": [
+      "TP/g."
+    ]
+  },
+  "boot.412b5c": {
+    "source": "6f990e21fa42576e299cbf5a8ec2954186762acfc78475d6145541957572b718",
+    "state": "draft",
+    "paragraphs": [
+      "TP por golpe +%d"
+    ]
+  },
+  "boot.412b74": {
+    "source": "a7805e545bdc41f41cac8e7a45afedad8c93b9d0b1fbb2daa149ff9b13b469f9",
+    "state": "draft",
+    "paragraphs": [
+      "Más TP al atacar"
+    ]
+  },
+  "boot.412b94": {
+    "source": "39cca61162ff49246e483a2dee4762b0890591cfc382178636b0f6fa96149e9f",
+    "state": "draft",
+    "paragraphs": [
+      "Agil."
+    ]
+  },
+  "boot.412ba0": {
+    "source": "76972b7c56b3e36f4f9ef6d4fc0083a9459dbf2bfb964bc12e105abb7ca3bae9",
+    "state": "draft",
+    "paragraphs": [
+      "Ag+%d"
+    ]
+  },
+  "boot.412bac": {
+    "source": "350fd4ce50dddfdbd4b14c4ae51b71641e6955073a5d8c22d41530d2356ff777",
+    "state": "draft",
+    "paragraphs": [
+      "Más agilidad"
+    ]
+  },
+  "boot.412bc0": {
+    "source": "83c70951b3d04c8f58483c973ae72ee42efaa82803051e4e50c7fbbf9a3cc53d",
+    "state": "draft",
+    "paragraphs": [
+      "Fort."
+    ]
+  },
+  "boot.412bc8": {
+    "source": "bd8a1ac86c9515476250d0cfeb51b9042d6817221b3b93e80c173165ee0ee08b",
+    "state": "draft",
+    "paragraphs": [
+      "+%d"
+    ]
+  },
+  "boot.412bd0": {
+    "source": "5fa72def548e0b79edf528e083482dd14958c2831e0e9e44ecad3041437fe334",
+    "state": "draft",
+    "paragraphs": [
+      "Más suerte"
+    ]
+  },
+  "boot.412be0": {
+    "source": "fae99b4bb5a1a542f61e2bcf2950523062f6f7313a2928c23b06a0635591b8b6",
+    "state": "draft",
+    "paragraphs": [
+      "Ataque -"
+    ]
+  },
+  "boot.412bec": {
+    "source": "23f6ae6f748e8b786f676a4f8a235988a9f751e562a383b5c709a42e0edf35b2",
+    "state": "draft",
+    "paragraphs": [
+      "Arma -%d％"
+    ]
+  },
+  "boot.412c00": {
+    "source": "9145949352e0deb1a1d080c8d7cf7d5737e3f082e4b72e196dab5c695d3e7788",
+    "state": "draft",
+    "paragraphs": [
+      "Menos ATQ físico"
+    ]
+  },
+  "boot.412c18": {
+    "source": "1111a606729352fcabff5e3c4aa8b596d3ab4e32b1899da552b58dcd6229eba9",
+    "state": "draft",
+    "paragraphs": [
+      "Defensa -"
+    ]
+  },
+  "boot.412c24": {
+    "source": "48c45adf6b2c59c5559d0a816f36b117f6fc5e770b363d1baa1c549e1e02cbfb",
+    "state": "draft",
+    "paragraphs": [
+      "Armadura -%d％"
+    ]
+  },
+  "boot.412c38": {
+    "source": "a92ac4940ce8c3d7bcd66989421940ee58e9e65c8b8e51811a2370b505794c51",
+    "state": "draft",
+    "paragraphs": [
+      "Menos DEF física"
+    ]
+  },
+  "boot.412c50": {
+    "source": "e473af9b0b347eba53572b99b63a529af89e45b0af7c4f9e8d66aa64a9c4f7ba",
+    "state": "draft",
+    "paragraphs": [
+      "Paso veloz"
+    ]
+  },
+  "boot.412c60": {
+    "source": "ada9edac8b5b6e7a223e3286a14c6ef07cf86bc4f757f13749b6f7b739118db1",
+    "state": "draft",
+    "paragraphs": [
+      "Velocidad +%d％"
+    ]
+  },
+  "boot.412c7c": {
+    "source": "e750253c346ec642539ab7de22b5a93d75c8cd5abfbce24d36bbe894f3de06f2",
+    "state": "draft",
+    "paragraphs": [
+      "Más rapidez en el mapa"
+    ]
+  },
+  "boot.412c9c": {
+    "source": "609cc1e5e890038f94a5da52fe5f885297d2a5bb9850985fea5d9db9f36394ad",
+    "state": "draft",
+    "paragraphs": [
+      "EXP +"
+    ]
+  },
+  "boot.412ca8": {
+    "source": "b27ce6676c52eab76e280725a64ed2c6f9766fc98e628bb628328c5849468141",
+    "state": "draft",
+    "paragraphs": [
+      "EXP +%d％"
+    ]
+  },
+  "boot.412cbc": {
+    "source": "ac842416bad54e7c57e53811e401d8557931696e680f7a55fdd464f22cd5acd0",
+    "state": "draft",
+    "paragraphs": [
+      "Ganas más EXP tras combatir"
+    ]
+  },
+  "boot.412ce4": {
+    "source": "52680991486ad7ebf80c05b6be79ba0328c9c79628fb5fb62bb1542ddfc93d43",
+    "state": "draft",
+    "paragraphs": [
+      "Grado +"
+    ]
+  },
+  "boot.412cf4": {
+    "source": "bcbfe7466e921820372406dadacab2ced8def8c8769d60aa302dde82933612f0",
+    "state": "draft",
+    "paragraphs": [
+      "Grado +%d％"
+    ]
+  },
+  "boot.412d14": {
+    "source": "e556e411ce2855c0922cf80932ac41e9b07e94cb9c25dc1d9f062e6a9ac19431",
+    "state": "draft",
+    "paragraphs": [
+      "Ganas más puntos de grado"
+    ]
+  },
+  "boot.412d40": {
+    "source": "85787a8ce71bf295ff87333cb24a58f32a072c2efb7d9bf5aa33a88ea45e92e5",
+    "state": "draft",
+    "paragraphs": [
+      "Límite +"
+    ]
+  },
+  "boot.412d50": {
+    "source": "389dc806c0c04dfc011de4c5cb838eadb015d46d9ed074c758ea5560140d9957",
+    "state": "draft",
+    "paragraphs": [
+      "Sobrelímite +%d％"
+    ]
+  },
+  "boot.412d6c": {
+    "source": "7817baa46d582f37275b97c1d108f7e010b9dc39930afb063fd01db7845ce580",
+    "state": "draft",
+    "paragraphs": [
+      "Más carga de límite"
+    ]
+  },
+  "boot.412d94": {
+    "source": "7d4f0c151499ecce526cf9751e4b6328b0cd565d78d02c8f4aa142946fef14ce",
+    "state": "draft",
+    "paragraphs": [
+      "Gald extra"
+    ]
+  },
+  "boot.412da4": {
+    "source": "59be01e35f837a9f63f8b35cfbfdb9bbfc8d648b29e85c8025f982bda2626d2c",
+    "state": "draft",
+    "paragraphs": [
+      "Gald +%d％"
+    ]
+  },
+  "boot.412db8": {
+    "source": "acf72dacd01682fd95ca6233ebc060179e447ea90896914d55e396e3e274f30d",
+    "state": "draft",
+    "paragraphs": [
+      "Más gald tras combatir"
+    ]
+  },
+  "boot.412ddc": {
+    "source": "22dc1582cf1e0d880da0932194459666a019d2f33fcf88f16dd053e9e61dcf22",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza 1"
+    ]
+  },
+  "boot.412dec": {
+    "source": "dad38238ca59630d3714443f095a3ad23feeb9bc019ccc6204d0daf1f5261482",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza +%d％"
+    ]
+  },
+  "boot.412e00": {
+    "source": "8f2c7b15a5750d91db1c3bfb600a9fe0bc6a45c3d85756bf4cd3d33bbd081786",
+    "state": "draft",
+    "paragraphs": [
+      "Más objetos raros y únicos"
+    ]
+  },
+  "boot.412e28": {
+    "source": "020079c047eb259ecf85577f9b209f2c8252d195d081eab816e5e7f218aae728",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza 2"
+    ]
+  },
+  "boot.412e38": {
+    "source": "1d3699420d1dda170fa7045bb33c811ca9b4cee889d38850d88978e84dc49493",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza 3"
+    ]
+  },
+  "boot.412e48": {
+    "source": "a31d219bb968eccb5872a6285c173e9668d4c52614b27cc4081d38314e530d41",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza 4"
+    ]
+  },
+  "boot.412e58": {
+    "source": "72e232dca0a6611b2ac389ee6a712531f81dda45329401d9ff182db8a556bf08",
+    "state": "draft",
+    "paragraphs": [
+      "Rareza 5"
+    ]
+  },
+  "boot.412e68": {
+    "source": "c0efaef7815758e494a17afdce1416f86263c484adcf91d416ac334493faa150",
+    "state": "draft",
+    "paragraphs": [
+      "Efectos +"
+    ]
+  },
+  "boot.412e78": {
+    "source": "e29c7760d71b11b542a63531b959493032ff4ce3f146eb76885b3dbe0ab7f0b6",
+    "state": "draft",
+    "paragraphs": [
+      "Hab. raras +%d"
+    ]
+  },
+  "boot.412e90": {
+    "source": "d4db6e1224a42643e7a2340b83f85fef2da487712a3dce36ea7cfc61601fbfa2",
+    "state": "draft",
+    "paragraphs": [
+      "Más equipo con varias habilidades"
+    ]
+  },
+  "boot.412ebc": {
+    "source": "4fb1f5b279873703a209a507d4dd5c467971149bc1eead706cafe30684e83934",
+    "state": "draft",
+    "paragraphs": [
+      "Botín"
+    ]
+  },
+  "boot.412ecc": {
+    "source": "d1fa0ca0c580ea4e494d70034e5f6fd644dce6870dd1a813761435a9e7fb3316",
+    "state": "draft",
+    "paragraphs": [
+      "Objetos +%d％"
+    ]
+  },
+  "boot.412ee4": {
+    "source": "7f25ef09b5f213971355e95662aa389d3a08aaff6b75a8f9c93bd9c1eab4ca41",
+    "state": "draft",
+    "paragraphs": [
+      "Los enemigos dejan más objetos"
+    ]
+  },
+  "boot.412f10": {
+    "source": "44ae57f1ecad35d069d51103ba28fbb7e6fc7c11fbe7871e765b97f89cf743d3",
+    "state": "draft",
+    "paragraphs": [
+      "Cocina +"
+    ]
+  },
+  "boot.412f20": {
+    "source": "46e5b47f40bd8e83949f75160a8a2b74e8afa02df9e8c12231043997637b830e",
+    "state": "draft",
+    "paragraphs": [
+      "Cocina +%d"
+    ]
+  },
+  "boot.412f30": {
+    "source": "a428b4dfc524ae2887bed16da4e3317352faa3e5b7e5cf5a26ad519a5a67070b",
+    "state": "draft",
+    "paragraphs": [
+      "Mejora la cocina"
+    ]
+  },
+  "boot.412f4c": {
+    "source": "40bedf088852f0320c221270a532422d6c31bf5c4f6d596e32eb4b98c9c10436",
+    "state": "draft",
+    "paragraphs": [
+      "Artesanía +"
+    ]
+  },
+  "boot.412f5c": {
+    "source": "2c07a5248de111efb970dee1c9177cc64b6b39cd59212a8a884d4a842c74bf62",
+    "state": "draft",
+    "paragraphs": [
+      "Art. +%d"
+    ]
+  },
+  "boot.412f6c": {
+    "source": "88fb22ec13da5b5d44ec6ad22353fbaa0bf2e309a06c5ce4bbf96df18531368c",
+    "state": "draft",
+    "paragraphs": [
+      "Mejora la artesanía"
+    ]
+  },
+  "boot.412f88": {
+    "source": "c49bc18fc4ab7f85906dd72b91bfe88efdb72fb268558aac5d9c75deaa03e592",
+    "state": "draft",
+    "paragraphs": [
+      "Herrería +"
+    ]
+  },
+  "boot.412f98": {
+    "source": "bf478361c28a5e50c72229c5d9a055e01db01d2c5bd5c382c47e85126b14252c",
+    "state": "draft",
+    "paragraphs": [
+      "Herrería +%d"
+    ]
+  },
+  "boot.412fa8": {
+    "source": "f42173c7320ecb767a5f38b84b27a82db25ed23667d0374789bf8be783d61b6b",
+    "state": "draft",
+    "paragraphs": [
+      "Mejora la herrería"
+    ]
+  },
+  "boot.412fc4": {
+    "source": "c11d853d149f9e8430b2359e084234c8b99e4b0185770424fb1e4ded3d39c5c0",
+    "state": "draft",
+    "paragraphs": [
+      "Costura +"
+    ]
+  },
+  "boot.412fd4": {
+    "source": "e29d77dd281173444dc07d99b3e001fb503c9768e5f2c4b6f01c73a06267c17d",
+    "state": "draft",
+    "paragraphs": [
+      "Costura +%d"
+    ]
+  },
+  "boot.412fe4": {
+    "source": "be61f8dd25762c4d888c077ee895dbe78fe62c6c06e432a4efbbe0c83a77d7b9",
+    "state": "draft",
+    "paragraphs": [
+      "Mejora la costura"
+    ]
+  },
+  "boot.413000": {
+    "source": "e14a0a23d67ae2fe01080e6ad514707ab7b1199b66d077b566a5fe64beb15ab1",
+    "state": "draft",
+    "paragraphs": [
+      "Nada"
+    ]
+  }
+}
