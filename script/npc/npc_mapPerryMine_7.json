@@ -10,27 +10,27 @@
   "speaker": "ジャニス",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapPerryMine_7.002",
   "speaker": "助手",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapPerryMine_7.003",
   "speaker": "ナディ構成員",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapPerryMine_7.004",
   "speaker": "#94",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  }
 ]

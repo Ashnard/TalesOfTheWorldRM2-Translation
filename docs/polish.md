@@ -65,3 +65,18 @@
 - [x] Janis and assistant tics consistent ("Nyah!", "go and ..."); Show Colon's "you hear" restored in qsummary.007db
 - [x] The user approved "GODDAMN!" in ev0907.008 (D13).
 - [x] ev1003.017/.018: original fog debug commands translated literally; debug-only, not player-facing
+
+## Story pass (all 46 chapters)
+- [x] Reviewer pass read all 46 chapters end to end; chapters 03, 10, 17 and 33 raised Critical/Important issues
+      (Farah's catchphrase in ev0807.013 and cv32_04.004, the ending book handover ev3003.034, Niata's line
+      ev3002.029, and the "flame of freedom" term in npc_mapShip_p0a.009); all fixed, chapters regenerated and
+      re-reviewed, and every chapter has a current ok verdict.
+- [x] Reviewer Minor suggestions: about 200 clear wording, callback and consistency fixes applied in
+      `work/qa/story/fixes.tsv`, `fixes2.tsv`, `fixes3.tsv` and `fixes_placeholder.tsv` (including Chat's
+      "underling", Farah's catchphrase, Mabo Curry, Maandazi City ruins, Azure Chamber, Captain Drills, "???
+      Spirit", the ending handover and all "No dialogue data" placeholders). Remaining optional style
+      alternatives in reviewer reports were read and waived as already natural: e.g. ev0110.012 kept "fresh
+      and bubbly"; ev0106_1.007 rhythm; cv09_07.012 Cress pun; cv11_05.012 optional note glyph; cv25_01.003
+      shortened boast; cv30_02.008 "I don't have my memories."; cv43_02.006 "The persecution of us got worse";
+      lower-case "arena" in prose (glossary entry is the facility/menu name); qsummary class epithets
+      (Knight/Magic Knight/...) vs item-set names; and the remaining game-show/recap wording alternatives.

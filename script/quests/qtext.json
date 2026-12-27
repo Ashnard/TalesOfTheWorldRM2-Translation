@@ -1623,7 +1623,7 @@
   "id": "qtext.03a15",
   "box": "qtext",
   "jp": "あ、いえ、それください。\nその持ってる$Iでいいです。\nどうも、ありがとう",
-  "en": "Oh, yours will do. That $I\nyou've got there. Thank you!"
+  "en": "Oh, no, that'll do. The $I\nyou've got there. Thank you!"
  },
  {
   "id": "qtext.03a5c",
@@ -1683,7 +1683,7 @@
   "id": "qtext.03c85",
   "box": "qtext",
   "jp": "よォ、てめェ、$Iを\n持ってただろ？\n礼はしてやるから、渡せよ",
-  "en": "Hey, you! You've got $I, right?\nHand it over. I'll pay you back."
+  "en": "Hey, you! You've got $I, right? Hand\nit over. I'll make it worth your while."
  },
  {
   "id": "qtext.03cc0",
@@ -2277,7 +2277,7 @@
   "id": "qtext.05277",
   "box": "qtext",
   "jp": "おぉ〜、逃げずに来たんじゃん！\nんじゃ、地獄を見せてあげる。\nィヒヒヒヒヒィ〜！！",
-  "en": "Ooh, so you came without running!\nThen I'll show you hell. Heeheeheehee!!"
+  "en": "Ooh, so you came without running! Then\nI'll show you hell. Gwee hee hee hee!!"
  },
  {
   "id": "qtext.052c8",
@@ -2763,7 +2763,7 @@
   "id": "qtext.06b3e",
   "box": "qtext",
   "jp": "油断するなんて、結構オッチョコチョイな\nところもあるんですね。\n今度は、慎重に行きましょう",
-  "en": "Let your guard down? I didn't\nknow you could be so careless.\nTake it slowly this time."
+  "en": "Letting your guard down like that?\nI didn't know you could be so\ncareless. Take it slowly this time."
  },
  {
   "id": "qtext.06b97",

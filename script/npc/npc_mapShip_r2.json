@@ -459,7 +459,7 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "カノンノを信じるわよ。\n大丈夫と言っているんですもの…。\n大…丈夫、…うっ、ぐすっ…",
-  "en": "I'm going to believe in Kanonno.\nShe says she'll be all right, after\nall... All... right... Oh... sniff..."
+  "en": "I'm going to believe in Kanonno.\nShe says she'll be all right, after\nall... All... right... Hn... sniff..."
  },
  {
   "id": "npc_mapShip_r2.066",
@@ -550,7 +550,7 @@
   "speaker": "パニール",
   "box": "line",
   "jp": "年の最後に降る雪はァ〜♪\nやさし心のあなたのよ〜ゥ〜♪\n両手広げて〜あなたをォ〜待ってるの〜♪",
-  "en": "The snow that falls at the year's end♪\nIs your own gentle heart, my dear♪\nWith open arms, I'm waaaiting for you♪"
+  "en": "The snow that falls at the year's end♪\nIs you, with your gentle heart♪ With\nopen arms, I'm waaaiting for you♪"
  },
  {
   "id": "npc_mapShip_r2.079",
@@ -697,7 +697,7 @@
   "speaker": "リリス",
   "box": "line",
   "jp": "頑張ってくださいね。\nパニールさんがクロエさんの好物を\n作って待っていますから",
-  "en": "Good luck out there. Panille's\nmaking Chloe's favorite food\nand waiting for you both."
+  "en": "Good luck out there. Panille's\nmaking Chloe's favorite food\nand waiting for you."
  },
  {
   "id": "npc_mapShip_r2.100",
@@ -1018,7 +1018,7 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "村の人達の事まで、本当にありがとう。\n戦う力はないけど、お料理なら大丈夫よ。\nこれから、よろしくね",
-  "en": "Thank you so much, for helping the\nvillagers, too. I can't fight, but I can\ncook. I look forward to being here."
+  "en": "Thank you so much for helping the\nvillagers, too. I can't fight, but I can\ncook. I look forward to being here."
  },
  {
   "id": "npc_mapShip_r2.146",
@@ -1046,7 +1046,7 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "パニールさんの料理のレパートリーの多さ、\n本当にすごいの。\n将来、彼女くらい豊富になれるように頑張るわ",
-  "en": "It's amazing how many dishes Panille\ncan make. I'll work hard so that I\nknow as many as she does someday."
+  "en": "It's amazing how many dishes Panille\ncan make. I'll work hard so my\ncooking is as varied as hers someday."
  },
  {
   "id": "npc_mapShip_r2.150",
@@ -1228,7 +1228,7 @@
   "speaker": "クレア",
   "box": "line",
   "jp": "まだ、落ち込む「余裕」があるんだもの。\nプラスを見出していきましょう。\n…ね？",
-  "en": "We still have it in us to feel down,\nyou know. So let's go on and find\nthe bright side. ...All right?"
+  "en": "We've still got room to feel down,\nyou know. So let's go on and find\nthe bright side. ...All right?"
  },
  {
   "id": "npc_mapShip_r2.176",

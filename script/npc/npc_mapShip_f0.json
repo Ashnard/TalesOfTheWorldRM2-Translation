@@ -60,14 +60,14 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "手下が増えるのは結構ですけど。\n船長はボクだってこと、\n皆さん忘れないで下さいよ！",
-  "en": "More hands are always welcome.\nJust remember who the captain is!"
+  "en": "More underlings are always\nwelcome. Just remember who\nthe captain is, everyone!"
  },
  {
   "id": "npc_mapShip_f0.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "船が強化されるのはいいんですけど。\n…ちゃんと上手く扱ってくれるんでしょうかね。\nまあ、ここは手下を信じましょう",
-  "en": "Upgrading the ship is all very\nwell, but can they do it\nproperly? I must trust my crew."
+  "en": "Upgrading the ship is all very\nwell, but can they do it properly?\n...I must trust my underlings."
  },
  {
   "id": "npc_mapShip_f0.010",
@@ -501,7 +501,7 @@
   "speaker": "コングマン",
   "box": "line",
   "jp": "○○！\nここで会ったが１００年目！\nさあ、俺様と勝負しろっ！！",
-  "en": "○○! Your luck's run out,\nnow that I've found ya! Come\non, fight the great Kongman!!"
+  "en": "○○! Fancy meeting you here\nafter a hundred years! Come on,\nfight the great Kongman!!"
  },
  {
   "id": "npc_mapShip_f0.072",

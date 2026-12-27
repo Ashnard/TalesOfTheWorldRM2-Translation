@@ -10,28 +10,28 @@
   "speaker": "#96",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapMoscobeDesert_7.003",
   "speaker": "#96",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapMoscobeDesert_7.004",
   "speaker": "#96",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapMoscobeDesert_7.005",
   "speaker": "#96",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  },
  {
   "id": "npc_mapMoscobeDesert_7.006",
@@ -45,6 +45,6 @@
   "speaker": "アニー",
   "box": "line",
   "jp": "会話データなし",
-  "en": "No conversation data"
+  "en": "No dialogue data"
  }
 ]

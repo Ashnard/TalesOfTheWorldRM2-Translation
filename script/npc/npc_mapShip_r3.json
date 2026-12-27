@@ -823,7 +823,7 @@
   "speaker": "リフィル",
   "box": "line",
   "jp": "獄門洞に、異界へ続く道があるのは初めて知ったわ。\n所詮、生きた人間は世界樹の内部を知ることが\n出来ないのね",
-  "en": "Gokumondou leads to the other\nworld? I never knew. The World\nTree's depths elude the living."
+  "en": "So Gokumondou has a path to the\nother world... I never knew. The\nWorld Tree's depths elude the living."
  },
  {
   "id": "npc_mapShip_r3.118",
@@ -1271,7 +1271,7 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "資料を元に、ラルヴァ生成装置を作りましたが\nそれぞれの部品の繋がりに、何の脈絡もない。\nとても普通の学者では思いつかない代物です",
-  "en": "We built a ralva generator from\nthe notes. Its parts fit together\nso oddly. Who could dream it up?"
+  "en": "We built a ralva generator from the\nnotes. Its parts fit together oddly. No\nordinary scholar could dream it up."
  },
  {
   "id": "npc_mapShip_r3.182",
@@ -1460,7 +1460,7 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "なるほど、ラルヴァを貯蔵出来る術を\n知っているジャニスであれば。\n問題は解決出来ますね",
-  "en": "I see. If Janis knows how to store\nralva, then he can solve the problem."
+  "en": "I see. If it is Janis, who knows\nhow to store ralva, then the\nproblem can be solved."
  },
  {
   "id": "npc_mapShip_r3.209",

@@ -60,14 +60,14 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "手下が増えるのは結構ですけど。\n船長はボクだってこと、\n皆さん忘れないで下さいよ！",
-  "en": "More hands are always welcome.\nJust remember who the captain is!"
+  "en": "More underlings are always welcome.\nJust remember who the captain is!"
  },
  {
   "id": "mapShip_f0.009",
   "speaker": "チャット",
   "box": "line",
   "jp": "船が強化されるのはいいんですけど。\n…ちゃんと上手く扱ってくれるんでしょうかね。\nまあ、ここは手下を信じましょう",
-  "en": "Upgrading the ship is all very\nwell, but can they do it\nproperly? I must trust my crew."
+  "en": "Upgrading the ship is all very\nwell, but can they do it properly?\n...I must trust my underlings."
  },
  {
   "id": "mapShip_f0.010",
@@ -102,7 +102,7 @@
   "speaker": "チャット",
   "box": "line",
   "jp": "クレスさんの話、聞きました？\n「噂に聞いていた通りの\n　アドリビトム」だって。",
-  "en": "Did you hear Cress? \"Ad\nLibitum is just as I've heard!\""
+  "en": "Did you hear what Cress said?\n\"Ad Libitum is just as I'd heard!\""
  },
  {
   "id": "mapShip_f0.015",
@@ -627,7 +627,7 @@
   "speaker": "すず",
   "box": "line",
   "jp": "表情から決意が伺えます。\n良いと思います。\n…悩みは、行動や思考を鈍らせます。",
-  "en": "I can see resolve in your face.\nI think that is good. ...Doubt\ndulls both action and thought."
+  "en": "I can see resolve in your face.\nI think that is good. ...Worry\ndulls both action and thought."
  },
  {
   "id": "mapShip_f0.090",

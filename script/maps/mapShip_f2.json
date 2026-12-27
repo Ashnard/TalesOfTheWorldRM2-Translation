@@ -360,7 +360,7 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "あっ、心配しないで！\nホント、もう倒れたりなんかしないから。\nイケる、イケる！",
-  "en": "Oh, don't worry! Really, I'm not going to\ncollapse again. I can do it, I can do it!"
+  "en": "Oh, don't worry! Really, I'm\nnot going to collapse again.\nWe can do it, we can do it!"
  },
  {
   "id": "mapShip_f2.052",
@@ -409,7 +409,7 @@
   "speaker": "ファラ",
   "box": "line",
   "jp": "あんな建物が海中に沈んでいたなんて、\n信じられないね",
-  "en": "I can't believe a building like\nthat was sunk under the sea!"
+  "en": "I can't believe a building like\nthat was lying under the sea!"
  },
  {
   "id": "mapShip_f2.059",
