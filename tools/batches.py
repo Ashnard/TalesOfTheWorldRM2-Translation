@@ -550,7 +550,8 @@ def chapters(synopsis, out):
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed
+            and not k.startswith(("boot.", "label."))]  # system/menu strings: reviewer pass + QA, not story pass
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:
@@ -633,7 +634,7 @@ def main(argv):
         names = [a for a in args if a != "--dry"]
         if len(names) != 1:
             sys.exit(__doc__)
-        rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(ROOT / names[0])]
+        rows = [(r[0], broken(r[0], "\t".join(r[1:]))) for r in read_tsv(ROOT / names[0])]
         since = since or reviewed(names[0])
         if since and since != "none":
             old, rows = stale(rows, since)

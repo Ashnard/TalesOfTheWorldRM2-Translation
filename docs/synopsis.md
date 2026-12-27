@@ -39,5 +39,95 @@ From the game's own summary (`script/quests/recap.json`), read in full. Order is
 - 66-70: Gede blocks the way with the Negative Nest. The hero reaches him; he becomes new mana. The hero is gone; a month
   later Kanonno has published her book, and the hero comes back behind her.
 
-## Script order
-scripts: story/ev0*.json story/ev1*.json story/ev2*.json story/ev3*.json
+## Story 00-02
+scripts: story/ev0[0-2]*.json
+## Story 03-05
+scripts: story/ev0[3-5]*.json
+## Story 06-09
+scripts: story/ev0[6-9]*.json
+## Story 10-12
+scripts: story/ev1[0-2]*.json
+## Story 13-15
+scripts: story/ev1[3-5]*.json
+## Story 16-19
+scripts: story/ev1[6-9]*.json
+## Story 20-22
+scripts: story/ev2[0-2]*.json
+## Story 23-26
+scripts: story/ev2[3-6]*.json
+## Story 27-29
+scripts: story/ev2[7-9]*.json
+## Story 30-31
+scripts: story/ev3[0-1]*.json
+## Skits 00-04
+scripts: skits/cv0[0-4]*.json
+## Skits 05-09
+scripts: skits/cv0[5-9]*.json
+## Skits 10-14
+scripts: skits/cv1[0-4]*.json
+## Skits 15-19
+scripts: skits/cv1[5-9]*.json
+## Skits 20-24
+scripts: skits/cv2[0-4]*.json
+## Skits 25-29
+scripts: skits/cv2[5-9]*.json
+## Skits 30-39
+scripts: skits/cv3*.json
+## Skits 40-44
+scripts: skits/cv4[0-4]*.json
+## Skits 45-49
+scripts: skits/cv4[5-9]*.json
+## Skits 50-59
+scripts: skits/cv5*.json
+## Sidequests 000
+scripts: sidequests/sq000*.json
+## Sidequests 001
+scripts: sidequests/sq001*.json
+## Sidequests 002-003
+scripts: sidequests/sq002*.json sidequests/sq003*.json
+## Sidequests 004-005
+scripts: sidequests/sq004*.json sidequests/sq005*.json
+## Sidequests 006-007
+scripts: sidequests/sq006*.json sidequests/sq007*.json
+## Sidequests 008
+scripts: sidequests/sq008*.json
+## Sidequests 009
+scripts: sidequests/sq009*.json
+## Game Show 01-02
+scripts: gameshow/gv0[1-2]*.json
+## Game Show 03-05
+scripts: gameshow/gv0[3-5]*.json
+## NPC ship F
+scripts: npc/npc_mapShip_f*.json
+## NPC ship G1
+scripts: npc/npc_mapShip_g[1-3]*.json
+## NPC ship G2
+scripts: npc/npc_mapShip_g[4-6]*.json
+## NPC ship P
+scripts: npc/npc_mapShip_p*.json
+## NPC ship R
+scripts: npc/npc_mapShip_r*.json
+## NPC other maps
+scripts: npc/npc_map[A-RT-Z]*.json npc/npc_mapShip_x1.json
+## Maps ship F
+scripts: maps/map[A-RT-Z]*.json maps/mapShip_f*.json maps/mapShip_x1.json
+## Maps ship G1
+scripts: maps/mapShip_g[1-3]*.json
+## Maps ship G2
+scripts: maps/mapShip_g[4-6]*.json
+## Maps ship P
+scripts: maps/mapShip_p*.json
+## Maps ship R
+scripts: maps/mapShip_r*.json
+## Quests recap
+scripts: quests/recap.json
+## Quests guide
+scripts: quests/guide.json
+## Quests qsummary
+scripts: quests/qsummary.json
+## Quests qtext
+scripts: quests/qtext.json
+## Quests quest table
+scripts: quests/quest.json
+## Modules
+scripts: modules/*.json
