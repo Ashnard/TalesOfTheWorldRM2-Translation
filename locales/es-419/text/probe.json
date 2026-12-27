@@ -1,17 +1,20 @@
 {
   "boot.42273c": {
     "source": "ea95e3f09705d1b13ed9c4db1352c9e3890fb5af802749907b238ee5234b4a33",
-    "state": "draft",
+    "state": "approved",
+    "review": "4cbe21fd07772c1fab9e0b475f12b97bc184f623181028dd6986a526dbf91afe",
     "paragraphs": ["Configura o usa tus artes."]
   },
   "boot.42ac88": {
     "source": "76fe6ab9cded1e11b8b2f9ea51bc578123fc7a2a13785a99fe1c54d51e23d8d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "f91992a39f6ffb7530dc6d95a5a761cdf89138849b5896321880c302a47d345b",
     "paragraphs": ["Configura tus artes y hechizos aquí."]
   },
   "boot.42abb8": {
     "source": "3d9fee82cede16d64d6678d30859728b5ccdfb9db2160f56a08a088425304856",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1fafd9d81dd1364caed5b49c5fda968de8e108dc500c29d8a3c64cc0a92e271",
     "paragraphs": ["Artes"]
   }
 }

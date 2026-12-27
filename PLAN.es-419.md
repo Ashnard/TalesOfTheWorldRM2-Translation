@@ -46,10 +46,10 @@ recortes. Documentar la solución y sus límites antes de iniciar la traducción
 **Salida.** Una compilación de prueba acepta una muestra española y el control de publicación
 rechaza la misma muestra incompleta. El archivo japonés original permanece intacto.
 
-## 3. Piloto de 120 entradas · pendiente de aprobación
+## 3. Piloto de 120 entradas · aprobado
 
 El [piloto](docs/es-419/piloto/revision.html) y sus [resultados de prueba](docs/es-419/piloto/README.md)
-están listos para revisión. La traducción por lotes queda pendiente de aprobación.
+recibieron la aprobación del usuario. La aprobación de publicación sigue pendiente.
 
 Seleccionar 40 diálogos de historia, 20 conversaciones opcionales, 20 etiquetas de menú,
 15 textos de combate, 15 misiones y 10 textos de tutorial o sinopsis. Incluir variables,
@@ -60,7 +60,9 @@ Adaptar las reglas de voz de `glossary.md` y `docs/translator-brief.md` con la
 **Salida.** Entregar ejemplos comparados, capturas y términos dudosos para aprobación del
 usuario antes de traducir en serie. Registrar decisiones y motivos en `docs/es-419/`.
 
-## 4. Traducción y revisión
+## 4. Traducción y revisión · en curso
+
+Ver [avance y pendientes](docs/es-419/fase4.md).
 
 Trabajar primero menús, nombres y términos frecuentes, después historia en orden narrativo,
 conversaciones, misiones, tutoriales, objetos, enemigos, sistema y créditos. Separar traducción

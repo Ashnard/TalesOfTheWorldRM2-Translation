@@ -1,0 +1,842 @@
+{
+  "quest.0064": {
+    "source": "e1665f728efbf2a05090a1400ab70ebc93f21993b8f19d5ca63bd519f82adbe6",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.00ac": {
+    "source": "ffeb1016ba50f9cc8785160c1e90eb5633cbd1f408ac4389be33882bd038ee9a",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.00e8": {
+    "source": "73ce6e24379aecdaef5bd6b75d6ac770e2d916a514f4d7db9cf72347afba8f14",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.00f4": {
+    "source": "b9b1e3070b6d87119a1d5dd06466ba92a1329bb0927cb366f12b68ba15211368",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.0100": {
+    "source": "832223d20684f7b6d8eff763501014a2cdfd58d6a04989b3739acbbbcc07d449",
+    "state": "draft",
+    "paragraphs": [
+      "Cantera del nivel 2"
+    ]
+  },
+  "quest.0114": {
+    "source": "643cf6dc3078157a095f38442ebfa2d9bad5a290915823bc9254c436692bb66a",
+    "state": "draft",
+    "paragraphs": [
+      "Encuentra a Harold"
+    ]
+  },
+  "quest.0128": {
+    "source": "dedc4580b0d93e539e1bd813467ad1eb558bb53f19634a4ade0364f680eef68c",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0134": {
+    "source": "3825a7737252d542c91cbcdcd57bd16b4d36f248f9f295b23bf78dcb179700bd",
+    "state": "draft",
+    "paragraphs": [
+      "Show Colon"
+    ]
+  },
+  "quest.0148": {
+    "source": "585e73d459b8af753d2111baf8999443e6c2f77d9b095aafa625cf4e9e250185",
+    "state": "draft",
+    "paragraphs": [
+      "En algún lugar del nivel 2"
+    ]
+  },
+  "quest.0158": {
+    "source": "25324948932dfe0d025f54f097f7fb79f9ccc48d5a7c7cf632ff04c83556db29",
+    "state": "draft",
+    "paragraphs": [
+      "Protege el Árbol del Mundo"
+    ]
+  },
+  "quest.016c": {
+    "source": "c07e6e0c0df530c6dea76d759c9261b2e8a119a1a2e77cdbc94f447de3d0cbb3",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0178": {
+    "source": "6ee8c3f151a09703b1d8949019dca413f0abc527024aa6fc3b4409e89c99eaa6",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.0184": {
+    "source": "ab4c789d53e74ca0096b75bed6ba2d4ba18a0e7458da1efa00e8ac39c4cbc2b5",
+    "state": "draft",
+    "paragraphs": [
+      "Raíces del Árbol, nivel 3"
+    ]
+  },
+  "quest.0198": {
+    "source": "0fb84941a3bed7e764726853eb2c4beb35c3d748e99fb576a4f8b15f58f26ba1",
+    "state": "draft",
+    "paragraphs": [
+      "Busca al espíritu de Galette"
+    ]
+  },
+  "quest.01b4": {
+    "source": "b8d4fba5289779fecf30eed50fede48151b346da04558702741f88bddcacddfe",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.01c0": {
+    "source": "7c5ecebc2821a80ed182a6756af8a9c56bcfc8edda3c20602447098c93b09d11",
+    "state": "draft",
+    "paragraphs": [
+      "Annie"
+    ]
+  },
+  "quest.01c8": {
+    "source": "bb929d78c2b628d73f3b86622b591356e8ef1b3b250e9fdfdbeebe15de568f65",
+    "state": "draft",
+    "paragraphs": [
+      "Cascada helada del nivel 1"
+    ]
+  },
+  "quest.01d8": {
+    "source": "9249dbd624f9d69aaf5ab790573fb05b7768cfbf36072cc82573ee138ee610fa",
+    "state": "draft",
+    "paragraphs": [
+      "Busca al civil desaparecido"
+    ]
+  },
+  "quest.01f4": {
+    "source": "224a0b78c2e0386bc12b12107bdc09530343854e6d538dd0c0469dd692c9d715",
+    "state": "draft",
+    "paragraphs": [
+      "Desaparición"
+    ]
+  },
+  "quest.0200": {
+    "source": "96678d048a3fa350830e9e627e9241f906322c1e4870697b9aa01b013104f315",
+    "state": "draft",
+    "paragraphs": [
+      "Padres de Victor"
+    ]
+  },
+  "quest.0218": {
+    "source": "d50ea52a3e2d363b245f0a30276d7a02e409aaf70340680d392238335882ede7",
+    "state": "draft",
+    "paragraphs": [
+      "En algún lugar del nivel 1"
+    ]
+  },
+  "quest.0228": {
+    "source": "6cbc5328e7c0d9efc7e1564710ff0b1f9a6fa212b4723450fe99b8a2dbe791db",
+    "state": "draft",
+    "paragraphs": [
+      "Infíltrate en Niata Monad"
+    ]
+  },
+  "quest.0244": {
+    "source": "447f46bfeca5c1d2164eb536443c4afcfbbaa8122a33a00c608fc1058b506ff4",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0250": {
+    "source": "2976c974c1969558135a3508ead856a11a2911e3bb24631c562950c06d563710",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.025c": {
+    "source": "41bc0103268daa8f7c24748cc1ab2b229a84cd55676dce0eed4d1ed121bc85c6",
+    "state": "draft",
+    "paragraphs": [
+      "Lugar desconocido"
+    ]
+  },
+  "quest.0264": {
+    "source": "e61a6169ec2e00ea0cce386e376a157218a4626e6d5ba5146baf2d65feac47b0",
+    "state": "draft",
+    "paragraphs": [
+      "Luz de luna bajo el mar"
+    ]
+  },
+  "quest.0274": {
+    "source": "fdd081557e6199a57474dda01519efded05957e669e03a2ac5b1ae78a267429e",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0280": {
+    "source": "8f8bb1a7565437c1ba3f5e3a735bedd1ca9635a01322f07b6f6ae4dcf6695a17",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.028c": {
+    "source": "c590f6ff18b2d6ef9b4ea142ae2577c8bb23f9f18996786b9c8c0d35c7ae154c",
+    "state": "draft",
+    "paragraphs": [
+      "Fin del sendero lunar"
+    ]
+  },
+  "quest.02a0": {
+    "source": "949e3c040ba5a921e7bbc9b6113be2215adc1028ef3530b1936ae4a1c4a30e73",
+    "state": "draft",
+    "paragraphs": [
+      "Coloca el Rutile Bright"
+    ]
+  },
+  "quest.02b8": {
+    "source": "145adeb95090b7ba947a60f8beca429b59d66271d9072f73ccceca00f991ccc7",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.02c4": {
+    "source": "c47d0d794ee3cf63982ab9c44e05d02adb082e52812879f878127948a4b58275",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "quest.02d0": {
+    "source": "e23b2fdbbb695b2add877f951f42fa498e6c164b6774be123f1f7ccf3ed5ee19",
+    "state": "draft",
+    "paragraphs": [
+      "Sala del Árbol, nivel 2"
+    ]
+  },
+  "quest.02e4": {
+    "source": "c1f8b7c61c2046086e9c03e11a99f836aea99ffc4750b3b739c1c48c7309f623",
+    "state": "draft",
+    "paragraphs": [
+      "Recoge musgo triluz"
+    ]
+  },
+  "quest.0304": {
+    "source": "a97b54c2b0a0a261a1241ec92e3a1b580e43aee053aa8ff4efab49558bcef944",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0310": {
+    "source": "c068c840f2b7398987d6e389606474e653f4435e2d805bbd805eaabfc5413b32",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.031c": {
+    "source": "3ab8ae3e1e31fd5488af231ddcb48d5ca8de5edc6adbce8d3499da47d86a58bb",
+    "state": "draft",
+    "paragraphs": [
+      "Musgo triluz del nivel 3"
+    ]
+  },
+  "quest.0340": {
+    "source": "9c02b9824e3daf3cb9338fea9119a9a3ac25c1db54d708ee339c767b60230116",
+    "state": "draft",
+    "paragraphs": [
+      "Semillas de la flor del eco"
+    ]
+  },
+  "quest.0360": {
+    "source": "0e174d4d3be8fa3224f68e139c23325df5511eb065eb8020b92878f15eefd8bd",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.036c": {
+    "source": "cb78d38c8d6793193f19422a292fdb72a242691ba61ec4c4c85511051342f72e",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.0378": {
+    "source": "321737965400db265b5567dc4a23bb58af6836ecd7a24970e074d33d97d630ce",
+    "state": "draft",
+    "paragraphs": [
+      "Último pasaje del nivel 1"
+    ]
+  },
+  "quest.038c": {
+    "source": "c75aa25ef19329f78c15e3f45460f9f62f7785ad1c93541499661adec256d527",
+    "state": "draft",
+    "paragraphs": [
+      "Instala el semillero"
+    ]
+  },
+  "quest.03a4": {
+    "source": "4f24755b880bad2dd72344948018e297ee449fcdcb571df424e2aa08c83a3538",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.03b0": {
+    "source": "9e1b5dd7c194dedd3310bac290b56aff9ce46634ec0760b3581b18f7dd6cda49",
+    "state": "draft",
+    "paragraphs": [
+      "Philia"
+    ]
+  },
+  "quest.03bc": {
+    "source": "89387de9387857bab95b16a4cd2f83a0bbeb78918544f743041d060d68829f8c",
+    "state": "draft",
+    "paragraphs": [
+      "Roca silbante del nivel 3"
+    ]
+  },
+  "quest.03cc": {
+    "source": "2f2f2612625312557b7750dcaaeeaae546f81f69eb27b658dcfa78e1960f8cc2",
+    "state": "draft",
+    "paragraphs": [
+      "Pide ayuda a Janis"
+    ]
+  },
+  "quest.03e8": {
+    "source": "1babe0e7ba6d468d0fde94c422444c59a5e1b17325ce9e87c1added4c5036650",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.03f4": {
+    "source": "0774c468a0e151db78b0d48d7f752286a5771aafdbce5c849b6d59d2535c6fe5",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.0400": {
+    "source": "9aef103d2b7686e9cbdea22437198bbdaa5e53868a7b5257dafa81ca0412c62d",
+    "state": "draft",
+    "paragraphs": [
+      "Laboratorio de Janis, nivel 3"
+    ]
+  },
+  "quest.0418": {
+    "source": "d45495b1c422078cb8f28febc5be7ca4f0cc1d9dc8e663c1f34e28506aac0377",
+    "state": "draft",
+    "paragraphs": [
+      "Extrae energía volcánica"
+    ]
+  },
+  "quest.0430": {
+    "source": "22729a3901d267caf9e2af7b4e6c68ee7558e77d8f1c44d37d63f806e94d1b18",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.043c": {
+    "source": "f98bb1067ca0aca072d5ba38be87539ad4c1ddc36488bc91e43cd155d23b3aa5",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "quest.0448": {
+    "source": "4082daf1990a9d6b451b3033f544c09f53d1298e93e031fc8a06f1ca3f58b945",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 5"
+    ]
+  },
+  "quest.0458": {
+    "source": "fb3de925efde4f2551eea7d586b92cca7891d7bef6aff140d07f88240ecce725",
+    "state": "draft",
+    "paragraphs": [
+      "Repara Niata Monad"
+    ]
+  },
+  "quest.0470": {
+    "source": "24b1ae8fd5cbdef8b3660bc0425361bee188a79b8cf0ff46cebbb8755b9fc4b2",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.047c": {
+    "source": "91848ae9cf04953a3a6046d98d821fa6d70a2955dd4d15d497f2164efaafb71a",
+    "state": "draft",
+    "paragraphs": [
+      "Harold"
+    ]
+  },
+  "quest.0488": {
+    "source": "b7a190bc0491449539ff4dba3d47f95740b2038641563ed3f55a8d77b71b9668",
+    "state": "draft",
+    "paragraphs": [
+      "Zona de reparación"
+    ]
+  },
+  "quest.0494": {
+    "source": "9a6e9314b71cb86dec29f75d0e39f7b04e4b91d100156e712091b5ff1cd81ca2",
+    "state": "draft",
+    "paragraphs": [
+      "Busca a Chloe"
+    ]
+  },
+  "quest.04a4": {
+    "source": "6f0376dd6237bd11bb7e07a1d59c22410563df2033e7922ffc9126dbeb7e5b12",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.04b0": {
+    "source": "685552d777f90927bc8a06f075e3501d63217e9a80adc24ff5204916d6f868bd",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.04bc": {
+    "source": "ead52d494d23ec4c4b4d2d964d4d232e96e7a7ef49b1d7db35db60523b64f66d",
+    "state": "draft",
+    "paragraphs": [
+      "Última sala del nivel 4"
+    ]
+  },
+  "quest.04d0": {
+    "source": "c8c2fdde68bbad0b98bf0a003fedc0b6ac84f9bd109cb4be065e126e081c4c53",
+    "state": "draft",
+    "paragraphs": [
+      "Monta la antena A en Moscobe"
+    ]
+  },
+  "quest.04f4": {
+    "source": "b45ee84e95fbf5f7bba448307b80352427f198c37db25ea52440852d05ec7505",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0500": {
+    "source": "9f755be55f4b01e9fb0232ff450ee455ab3fdaed4ed636ba8867148928cb973a",
+    "state": "draft",
+    "paragraphs": [
+      "Harold"
+    ]
+  },
+  "quest.050c": {
+    "source": "a162f51a894c644a803153539fcc637fda8b8d57c3db75c3085bc0e45d4d6c2c",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del Sol, nivel 2"
+    ]
+  },
+  "quest.0520": {
+    "source": "d4c6c1bd1a7317a354d261a27f8fafb6883044847532b7f67f6514b2a73299eb",
+    "state": "draft",
+    "paragraphs": [
+      "Busca a Farah"
+    ]
+  },
+  "quest.0530": {
+    "source": "4e68dcc311a54609e9d76226d96f8518b8c2d9e8c6405bfdd1216096e14470f7",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.053c": {
+    "source": "2af003c05045b1fb80a7aeb48b24c5d49f0bac0729450896ace6379abd58b07e",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.0548": {
+    "source": "e42d478ded28c304560ab1c089956bf0e79fbffccc6dd6f8e71eb9a39170a5b1",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 5"
+    ]
+  },
+  "quest.0558": {
+    "source": "a5935580e86792c0070f6969ee32247e86bd8015e6aea81cbf21c2f719cf4f6c",
+    "state": "draft",
+    "paragraphs": [
+      "Antena A en Gokumondou"
+    ]
+  },
+  "quest.0578": {
+    "source": "5a184a1d3d85439c42ce2f45387a798fb0b5e4dbad544edd351f18fe4dc8f43c",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0584": {
+    "source": "32802401081f78a2a6e51420ca939e092dc228fd5ea1e0f8153235b3f0c0aa39",
+    "state": "draft",
+    "paragraphs": [
+      "Harold"
+    ]
+  },
+  "quest.0590": {
+    "source": "cd19d5078e018b1fd6c12dfa213e6397455de68e1a73a2cca2e12785568942a6",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del inframundo (2)"
+    ]
+  },
+  "quest.05a4": {
+    "source": "1acbd09692b74593d6b472fb36ccff12b3c21aaae9de112f8d0ed7f764311ca5",
+    "state": "draft",
+    "paragraphs": [
+      "Busca a Anise"
+    ]
+  },
+  "quest.05b4": {
+    "source": "6448f32b720c785d7fd7c84ba3c27cd4c5ceb4a0d55fe160806d8aa0bdf661bb",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.05c0": {
+    "source": "56793d9d89a1c505f2f33d40ff0c2dd0fecbb53a16021f7341b73ec0dc116eb0",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.05cc": {
+    "source": "4e03ef07e8f7ba27672f6d34afcfeb5138553d7df3a7f795c7fdafc724d4830f",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 6"
+    ]
+  },
+  "quest.05dc": {
+    "source": "61597f8e1d43e01f81934363fa703925058cfb55794d0f53b6e23433d8068e64",
+    "state": "draft",
+    "paragraphs": [
+      "Monta la antena A en Galette"
+    ]
+  },
+  "quest.0600": {
+    "source": "54539a513b668e7aaca4349570a0d9658dc8932d3a790c76095bc9dff391d6a1",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.060c": {
+    "source": "9836626724f8f86973fbc85a310235932cbb616b8bc8a527c86dff0539243940",
+    "state": "draft",
+    "paragraphs": [
+      "Harold"
+    ]
+  },
+  "quest.0618": {
+    "source": "c61f62841fb549df547a986d941cd1a8817c184fc36dbdd6d95b9d2f9bdf4200",
+    "state": "draft",
+    "paragraphs": [
+      "Zona de purificación, nivel 2"
+    ]
+  },
+  "quest.0630": {
+    "source": "93c1aa3ccc8a01c988d1c8ca821763e0cbcda69c02d489912d77dafea47b8326",
+    "state": "draft",
+    "paragraphs": [
+      "Derrota al Nido Negativo"
+    ]
+  },
+  "quest.064c": {
+    "source": "54e98da7c468d33edad4fa813785d1bf0c8f34a4c630c12e8faa6b40b2ce6f87",
+    "state": "draft",
+    "paragraphs": [
+      "¡Prioridad!"
+    ]
+  },
+  "quest.0658": {
+    "source": "5d5722fde1a6f99a5ca47ccd856a1f95a7a228ef23b66b5ef9352369a6876cfa",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.0664": {
+    "source": "9388be3bbf6183535e8b19e0b7223c5ac37f55662ca7bf1227f0a3f90cf5a8eb",
+    "state": "draft",
+    "paragraphs": [
+      "Sala de la vanidad"
+    ]
+  },
+  "quest.0670": {
+    "source": "1a6d6e079ca95da49bf9b6419069e740d4b9c05ea12b2b9217ca512dfb5b68b6",
+    "state": "draft",
+    "paragraphs": [
+      "¿Falta un tripulante?"
+    ]
+  },
+  "quest.0684": {
+    "source": "3c4c741c4221d38e4a66108c259891f24c6196ddf9094a0ec2e7fda2f88f7b3a",
+    "state": "draft",
+    "paragraphs": [
+      "G Victory"
+    ]
+  },
+  "quest.0694": {
+    "source": "ca109b8850ac3a46e0acfbaab9009c6cd7f32fab427d65d38c1b5f27d1b9e995",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.06a0": {
+    "source": "f05456b8dc9cb3e215e063e64e97ca62df1cc8cf105c99071d60d7ec3e89e4b5",
+    "state": "draft",
+    "paragraphs": [
+      "Extremo este del nivel 2"
+    ]
+  },
+  "quest.06b0": {
+    "source": "8fa68c4930c9b8b454653da1c5acb6ad6a9d33c22d6b491685a7307cdbcafe3e",
+    "state": "draft",
+    "paragraphs": [
+      "¿Quién se porta raro?"
+    ]
+  },
+  "quest.06cc": {
+    "source": "cc34e0c0216e1e3ff0a7b5cea2c65a35e111d5ca19c7d4d148fe35cf2c963f86",
+    "state": "draft",
+    "paragraphs": [
+      "G Victory"
+    ]
+  },
+  "quest.06dc": {
+    "source": "ea8d3f82668213b5bcc8e3056a5f165344ffcf580457fdfcfdab51264fb555c4",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.06e8": {
+    "source": "c8fdbe5568fcaa657663747b473ab90a2fc22d56038c282b3eb4afa654720ed7",
+    "state": "draft",
+    "paragraphs": [
+      "Cima del nivel 5"
+    ]
+  },
+  "quest.06f8": {
+    "source": "d0046f7b2efe779c5ecb1e60f7899f4ade119d85b15c2dcf0239b4ed132bb861",
+    "state": "draft",
+    "paragraphs": [
+      "El plan de las chicas"
+    ]
+  },
+  "quest.0708": {
+    "source": "bb683a188d4630ee161619c860f76dd18d5c3f30dbeeeb321dda5e183f6ad1ef",
+    "state": "draft",
+    "paragraphs": [
+      "G Victory"
+    ]
+  },
+  "quest.0718": {
+    "source": "301618b9b1f016e4ead5e1189b7b0ef71af5c533165f8aba9c6bad73e9c5d623",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.0724": {
+    "source": "80f14c2fe3e2fa2d7912d9417ba723d1d4fd2d75fa885be79b085965436d3445",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del Sol"
+    ]
+  },
+  "quest.0730": {
+    "source": "e7d70cc6a5095f9fa128c19c011cc6432335df59f69da3395c0f6f5ce2c82dbb",
+    "state": "draft",
+    "paragraphs": [
+      "Si tienes un momento..."
+    ]
+  },
+  "quest.0744": {
+    "source": "ce92c8a57a512d9b48e8c4510348d80eec46eb3f633ca5e10547c0b77a05f30c",
+    "state": "draft",
+    "paragraphs": [
+      "G Victory"
+    ]
+  },
+  "quest.0754": {
+    "source": "96231a762e0daede4dbee322b7d43cea30cb4fb4786b54bfa52cf9d176d999a0",
+    "state": "draft",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "quest.0760": {
+    "source": "58848057422e4b2fabcda5fa9fe0e215817c4a8dff2d2007a62154255df9a14e",
+    "state": "draft",
+    "paragraphs": [
+      "Puerta del inframundo"
+    ]
+  },
+  "quest.076c": {
+    "source": "3dcab3ab9205b0faa1a4a3ce8516cb080c276669d9ec3823c2d22a4b3caa2d61",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Gekogeko"
+    ]
+  },
+  "quest.077c": {
+    "source": "f08cb82f86f4e65e8c6541dd19a69b9b3685870c323632aa3f7b49bb7669159a",
+    "state": "draft",
+    "paragraphs": [
+      "Puro alarde"
+    ]
+  },
+  "quest.078c": {
+    "source": "00bc0a093afe48b28ec6bd50fec44e9aba19702d8e8666ae491438c48ed391ff",
+    "state": "draft",
+    "paragraphs": [
+      "Tom el tímido"
+    ]
+  },
+  "quest.07a4": {
+    "source": "8706c72bc174b6c9fc9d7286be527c82227bad0fb8dbd02eb6c0ff3977f6a3f2",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 1"
+    ]
+  },
+  "quest.07ac": {
+    "source": "73d5ae33c39180116cc220a543d8ee7c826169d4e7641533a8f2e564202666e9",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de cangrejos"
+    ]
+  },
+  "quest.07bc": {
+    "source": "0ad470623ba349ce7253d43eb4547c83a7c680fb1a8922459ba2907ec9d97239",
+    "state": "draft",
+    "paragraphs": [
+      "Plaga rural"
+    ]
+  },
+  "quest.07c8": {
+    "source": "bce1c4dfc4b1c3d49ccd7f9e31f7c09ec23439f281a98915f815f72a8c156dde",
+    "state": "draft",
+    "paragraphs": [
+      "Homer el granjero"
+    ]
+  },
+  "quest.07e0": {
+    "source": "d6b32beb24accb90a29d638dea3c8e802ab994ffa8d7e3d6610dee8db426ac85",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 1"
+    ]
+  },
+  "quest.07e8": {
+    "source": "4e43107a3da3181b9743d0090a9306d1137cec2166ca5dc321b120f49fd0d449",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de cangrejos feroces"
+    ]
+  },
+  "quest.07fc": {
+    "source": "4d4e4d6addae0bd36f4907db67e3ddc9c0ff49816b24bcc8a22fe3d9ce5d11fe",
+    "state": "draft",
+    "paragraphs": [
+      "Caza secreta"
+    ]
+  },
+  "quest.0808": {
+    "source": "64b741fd73222241ebf488c3f2b7ffa69b80ac84162edae6d33f34e4f72f9836",
+    "state": "draft",
+    "paragraphs": [
+      "George, el cliente"
+    ]
+  },
+  "quest.0820": {
+    "source": "8acbfcfb56957297481c2ac376cad82ad5597f41974b499e8e0022703ec77219",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 2"
+    ]
+  },
+  "quest.0828": {
+    "source": "ea53882424865dad624c63f6ee102917dc4543f85a9b419513b507e40af28b03",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de Sharkin"
+    ]
+  },
+  "quest.0838": {
+    "source": "1d9dd51c98a2916df5f7ba45f2b0ef47a8b2d57ba50ff014615423137aee06a1",
+    "state": "draft",
+    "paragraphs": [
+      "Augurios"
+    ]
+  },
+  "quest.0848": {
+    "source": "dc489b32e4a0c45c92a93ea628e8b368408791f788ca3e5d6c2d53fca5ca3b8c",
+    "state": "draft",
+    "paragraphs": [
+      "Liz la alegre"
+    ]
+  },
+  "quest.085c": {
+    "source": "7989277f5bd795d4c83306b41b495c36e31b76872bd17cf84491952ba984468a",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel 3"
+    ]
+  },
+  "quest.0864": {
+    "source": "450c46d3962681db12027161c6fa414953dbf1e3efb3533adf44b1015f62488c",
+    "state": "draft",
+    "paragraphs": [
+      "Caza de guardias templarios"
+    ]
+  },
+  "quest.0878": {
+    "source": "1bf745d57968bec2b13cb603310fbcf1925ee40f4c7f46c6141109dc5aa67702",
+    "state": "draft",
+    "paragraphs": [
+      "Imprudencia"
+    ]
+  },
+  "quest.0888": {
+    "source": "f68af9ae30a2b1854cef52d216ceaf97a921ad1e7cfe85210b853e0d28dc77c4",
+    "state": "draft",
+    "paragraphs": [
+      "Miura"
+    ]
+  }
+}

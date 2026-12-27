@@ -1,5 +1,13 @@
 # Decisions
 
+## Español latinoamericano
+
+El usuario aprobó el piloto de 120 entradas del commit `1cbcb44` y autorizó iniciar
+la fase 4 con agentes en paralelo. Mantener el tono y los términos del piloto para
+dar continuidad a la traducción. La publicación requiere autorización aparte.
+
+## English baseline
+
 The user's rulings, newest last. If a later decision replaces one, mark the old one "replaced by D<n>".
 D1-D8 were the plan's proposed defaults; the user approved the plan ("Go ahead") without changing any. They were invited
 to change them before the pilot, so confirm there.

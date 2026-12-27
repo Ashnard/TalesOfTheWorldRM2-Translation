@@ -1,784 +1,896 @@
 {
   "ev0000.000": {
     "source": "6e77bc5e29a07d57c87c908628267dc15657a5330852a1dbd8f124e31aa0e4b0",
-    "state": "draft",
+    "state": "approved",
+    "review": "04b78aa78c9c4fc50b2b210a427a14eeb18a05b637d000aad3507bcda66eaa97",
     "paragraphs": [
       "¡Ah, Panille! Ya recogí la ropa que estaba tendida."
     ]
   },
   "ev0000.001": {
     "source": "e7648363da560eb0df8cb7476827c418a02bd2cdc923ec45000d52b714882631",
-    "state": "draft",
+    "state": "approved",
+    "review": "405505a40d19fc393187da54f6418105363b692c5e63b1d0e7388ea02e3f0c9b",
     "paragraphs": [
       "Gracias, Kanonno. Por fin terminé de limpiar la cocina. Ya puedo descansar un rato."
     ]
   },
   "ev0000.002": {
     "source": "8eab98a8e13ecb6cce4d63d33e6dc4237a5d35c7cf617f9d1227b80870148db5",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff94ce1493f3e4b780b7be4a1d2c26a1cd12913a482e355aacd85fb98a0fe8b8",
     "paragraphs": [
       "Y ahora, a tomar el sol con una buena novela de amor... ¡Qué delicia!"
     ]
   },
   "ev0001.000": {
     "source": "800ea8513e9846e6f973ce6e6d62e89e68cf76d9a992fe03ff7982a3d1428a1b",
-    "state": "draft",
+    "state": "approved",
+    "review": "42f975d6b37571e420e204b401188376e403c9a71d68f232faf7277dc15da24a",
     "paragraphs": [
       "¡Despertaste! Qué alivio..."
     ]
   },
   "ev0001.001": {
     "source": "95d0a92f58b5ddcab05bb5dd0bf04aa136f04e5d602bb24815a487c15f7c0deb",
-    "state": "draft",
+    "state": "approved",
+    "review": "ade8abb57058e08db49eb49c4f6ceaf2339d77ada30283d4b0dacb1a3c2c1b06",
     "paragraphs": [
       "¿Cómo va todo, Kanonno? ¿Ya despertó?"
     ]
   },
   "ev0001.002": {
     "source": "1d5d5e8e5ad180d93bb2ff0d056f11b069a9decdce5d5fc389a4d232be9f65a9",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8ac2cd942c67b5c9d3e734e67a7450fd42386d56d0ad43d529f31c6b7b6e70d",
     "paragraphs": [
       "¡Ay, pero miren nada más! ¡Qué jovencito tan apuesto!"
     ]
   },
   "ev0001.003": {
     "source": "0c617f13bd168a1157947d848df45f37c47dc95d6c748bd9b55d673394641653",
-    "state": "draft",
+    "state": "approved",
+    "review": "d7aff17bf79ab86e43f037412043fe46d77412b1718f691d62c0ea8796d03eb5",
     "paragraphs": [
       "¡Ay, pero miren nada más! ¡Qué jovencita tan linda!"
     ]
   },
   "ev0001.004": {
     "source": "b9b627c8b56f92d084eef07c01be557098fa7a77dd0db1a42290992ea2fb0545",
-    "state": "draft",
+    "state": "approved",
+    "review": "5008f633a573d6dfcf3d9ff8bed3ec2969dfdb7d56f6cb53d07ababc41f62528",
     "paragraphs": [
       "Me alegra que estés bien. Estás a bordo de un barco llamado Van Eltia."
     ]
   },
   "ev0001.005": {
     "source": "a1cd29050bcbe85679292afc86378384a08dc880fd31b69fc0c371a90dba8605",
-    "state": "draft",
+    "state": "approved",
+    "review": "c2c2d2efad634e3af912b80ecc21fe45af2d414304c46449a34c5bdba6ce5ad9",
     "paragraphs": [
       "Yo soy Kanonno. ¿Y tú?"
     ]
   },
   "ev0001.006": {
     "source": "98926f5a9187f886de32c9e802cd4b9a1b1b5204d65efef1d1c6e9bb1b91e276",
-    "state": "draft",
+    "state": "approved",
+    "review": "71d229d8f59a103853455d86464d3b9c5b8b836b3eda96b9359db56150d4c63d",
     "paragraphs": [
       "○○... Qué bonito nombre."
     ]
   },
   "ev0001.007": {
     "source": "5266dfa2c0ccec0a1524e65c1b27d9f2bdab1fb310c785d4b44b46b46d4c3e03",
-    "state": "draft",
+    "state": "approved",
+    "review": "56fc22c3fe2eb78106bbc5465419fad58f104b40ffc38a4cdb075b0123c6c2fd",
     "paragraphs": [
       "¡Menos mal que estás bien! Caíste del cielo, ¿sabes? ¡Justo en la cubierta!"
     ]
   },
   "ev0003.000": {
     "source": "e16342e291204f203cab525b40225962a87c2baa111112a395462f49a19f426d",
-    "state": "draft",
+    "state": "approved",
+    "review": "6bd88ef6016ec51e2c62f50edfd8c164cd29e219ed31a52c27a686b6f6236736",
     "paragraphs": [
       "¡Aaaah, qué aburrimiento! ¡Esto ya es el colmo!"
     ]
   },
   "ev0003.001": {
     "source": "76f88b87b76b1e70c4c837289b80835263fe577ce139b3243a8841841553a91f",
-    "state": "draft",
+    "state": "approved",
+    "review": "aec9cd3f04cb699fa11f43b59c6810e606b29d9a32ce3d5057b920a557e968a5",
     "paragraphs": [
       "Ni que lo digas. Tanto lío para fundar un gremio y ni un encargo que valga la pena."
     ]
   },
   "ev0003.002": {
     "source": "40e9ce3a6e6881d45a79d389e9ffc33a88f90aa452c73602f66ebb6115cc19d6",
-    "state": "draft",
+    "state": "approved",
+    "review": "5aeeca6ebd60ff3056c0a3cf63a0fba9dd38db5f8fb8dd85e731c93b2b8a1875",
     "paragraphs": [
       "Y yo que hasta heredé el Van Eltia..."
     ]
   },
   "ev0003.003": {
     "source": "19890d874c734fbd4fcf4341088d7552e1e1c76ee723e616922859170a65058a",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e5d5bb959a7c61b569c88fa2debd28bf665b583246969ece7cf7058c0dc033c",
     "paragraphs": [
       "A este paso, mis ilustres antepasados llorarán de pena. Hay que hacernos un nombre..."
     ]
   },
   "ev0003.004": {
     "source": "bbf4d9d7ff9807f4473a96fa76d2463e9603242cdf8fa90b72fcea3af1808abe",
-    "state": "draft",
+    "state": "approved",
+    "review": "701d0f525c9805ecb7bc712863115badc3180de419ca2ddd87e05bc402f3bfe8",
     "paragraphs": [
       "Ja. ¿Lo dices en serio?"
     ]
   },
   "ev0003.005": {
     "source": "abb00d015b2c92e30e3f75b448675f8997023a901cf2a73101461219e5b005b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "783080a87016a00d0d273b294729160b1380774ae315dab49e1e03d63c20a71b",
     "paragraphs": [
       "¿Quién le daría un encargo de verdad a un gremio lleno de niños?"
     ]
   },
   "ev0003.006": {
     "source": "000f0844b0a562c67603aaf88be6b1eac4bbd0f0f006ca4918f2ec12913fb74d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2822037e919eca8fa7be2e8bb5c46ef26c7c1f6b8d25ae7cad0599409a1b76de",
     "paragraphs": [
       "¡Que ustedes sean niños es culpa de ustedes!"
     ]
   },
   "ev0003.007": {
     "source": "192735ffa8e5961291300aae69a34e58fb1c745de8280af02e56f106e78c89fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "95f9f2c13326fa5d3cd6ad80c3f08f8f31b64da71334c23e4fcc2cc696802b6d",
     "paragraphs": [
       "En fin, qué difícil es ser capitana cuando todos tus subordinados son niños."
     ]
   },
   "ev0003.008": {
     "source": "0e6d95f520efa1d83c9b3a62a71324a820d32792989d471c1389391471676ee1",
-    "state": "draft",
+    "state": "approved",
+    "review": "39a8fdd310134c8a4ddae889e26a7d18fc0ed52bc2f94d07383f35c3acc9eaa9",
     "paragraphs": [
       "¡Pero si la más pequeña eres tú!"
     ]
   },
   "ev0008.000": {
     "source": "7c2f661c9e3215102a2ac2957be916581ccb99eda0a6d34980a6eaff7ddff11d",
-    "state": "draft",
+    "state": "approved",
+    "review": "986bcfa5dbec1b8833da39f6e5f21a61cfe28fba8c4b40bdbc9b04d5d3677d56",
     "paragraphs": [
       "¡Hola! Hace poco que llegaste, ¿no? Creo que aún no nos presentamos."
     ]
   },
   "ev0008.001": {
     "source": "e4818db3b0116494edb3f5cab6fb2776bc8225fb2196b9d0f32c0600bccc906e",
-    "state": "draft",
+    "state": "approved",
+    "review": "e053ca89a5cb9469c802660b84cbf01059effec57e5e7a61246c7b756420fe06",
     "paragraphs": [
       "Soy Rubia Natwick. Estudio para ser sacerdotisa."
     ]
   },
   "ev0008.002": {
     "source": "87da4a93f4e5116f3f6802984dad9e88c1cead7c504895e3586ec03ea3a493bf",
-    "state": "draft",
+    "state": "approved",
+    "review": "392158c7ad5280be1cb33f49d96c5129a7be428159fb14b2d0f50451f87f9eef",
     "paragraphs": [
       "Y yo soy Caius Qualls. ¡Mucho gusto, ○○!"
     ]
   },
   "ev0008.003": {
     "source": "4b5bdad87e0b8cc05ceb300d1d03f9ed2f7361a647052ae000dbd7208bfb8028",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b788084e256c3e2cea71879ba0f9a9333e344211e3542ffc0c3340886cb6280",
     "paragraphs": [
       "¡Qué alivio! Me caes mucho mejor que Caius. ¡Ahora sí nos vamos a divertir!"
     ]
   },
   "ev0008.004": {
     "source": "21cd26bc5365adee1218962b7802df6e3ce39e6f9ff55b49a517c5a3ef68381b",
-    "state": "draft",
+    "state": "approved",
+    "review": "a710efa686c0a28f80e302b6ed8a3df0284c11aefbe2fe07401e3bcfc9f3c099",
     "paragraphs": [
       "¡Oye! ¿Qué insinúas? ¿Que conmigo no te diviertes?"
     ]
   },
   "ev0008.005": {
     "source": "cb9de739685a226e0cb2c7b6284ee14e10f3b4c51ad67f1412b7a1e572fd03e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "bf83ccd15b3853eaf77803193b1f4e86cada8d143893a643ab4e39b29f84d151",
     "paragraphs": [
       "Aunque ahora me preocupa Caius. De tanto mirarte, un día se nos va a caer al mar."
     ]
   },
   "ev0008.006": {
     "source": "46a11ae5cbce2cc80dc90afee32d3c46a7b76ba3958d388cd417246a145c563a",
-    "state": "draft",
+    "state": "approved",
+    "review": "e21453b6579a34d14b072b4b689c9894171c111d8ba6816272c39b66ec410243",
     "paragraphs": [
       "¿P-Pero qué estás diciendo?"
     ]
   },
   "ev0008.007": {
     "source": "d1ba629e9bc24e56a247210434108a1e4366b1a9f052d1a633a2adda021f1c32",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9e0c32a4468078ced5b186139a9544a75f87f155f0c65ec630da4c5726daf1d",
     "paragraphs": [
       "¡Lo que oíste! ¿Algún problema?"
     ]
   },
   "ev0008.008": {
     "source": "8dc8531e4c0d1032c11e8ed23ad53a2b23aac703bab442dc7b1b0050913fa4b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "41f5cbb567ecdc733b3802bff284808cbadf0c61f864d2aa708696f859cd992f",
     "paragraphs": [
       "¡Pues sí! ¡Claro que sí! ¡Es que tú siempre...!"
     ]
   },
   "ev0008.009": {
     "source": "2ac3acd772f9aa4e246b734cb490c975f3b35f4a426f71bed69072c77fbdaa4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "24ecef876a15aef3b0e1e629d4bf0b5cacbeac2897c504e93556b29cfb4ce8f5",
     "paragraphs": [
       "Sí, sí, ya basta. Bueno, ○○, ¡espero que nos llevemos bien!"
     ]
   },
   "ev0011.000": {
     "source": "d932cfb413b7fcfba509ddf5886a902e3d5114a5ca8ae499d8a21482c2278e6b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8141c5b8e4ec27564bc8be1af9886767371bb9ef34e78d197cfca5e41b771857",
     "paragraphs": [
       "Un día más sin nada que hacer. Los únicos encargos que llegan son de la tripulación."
     ]
   },
   "ev0011.001": {
     "source": "de2c1b26cfa94172bfbe5546f8f404305abc0e24b9a871d62cf827d72329db84",
-    "state": "draft",
+    "state": "approved",
+    "review": "89096b06cacef5f78a0e8e65836207f68d1712dbd88e310fd4d78b24c8bfaeed",
     "paragraphs": [
       "Unos niños no pueden dirigir un gremio. ¿Hasta cuándo van a seguir jugando a esto?"
     ]
   },
   "ev0011.002": {
     "source": "c9cca9d3f635b7c6a27ec22a1532035aa569144e714522241f67585930e6cedb",
-    "state": "draft",
+    "state": "approved",
+    "review": "9078c5a096023187de244f7f251b5d0ae0486a7b35603b07a87f8617d5248e86",
     "paragraphs": [
       "¿Eh? ¿Qué fue eso?"
     ]
   },
   "ev0011.003": {
     "source": "fff4c46df655e48962959be4910fa6bb897d3702852a5738541c909ecd6f03d5",
-    "state": "draft",
+    "state": "approved",
+    "review": "c28106fe2e1ce1fe9205bf12fb4f7908a2b607de442a20de3571753e59f4af0e",
     "paragraphs": [
       "¿Un cañonazo?"
     ]
   },
   "ev0101.000": {
     "source": "b9867183cfcad519278f0a047612342ba9785d89b8aa5ef8b4e5f9d48713b85d",
-    "state": "draft",
+    "state": "approved",
+    "review": "7f4a9c48735dc8c8ebbe24738506aa76af27b72fcfbac80fe6bddcd3eef6eef2",
     "paragraphs": [
       "¿Así que aceptas el encargo? Muy bien, te explicaré en qué consiste."
     ]
   },
   "ev0101.001": {
     "source": "2009d11e63a3533565004279c7711ae834fe77412619db83d91d7de125c0e663",
-    "state": "draft",
+    "state": "approved",
+    "review": "5ccd1c20d6ed03bd30c8495c88ba09030fcb42957076da1d1544f97998e4ef86",
     "paragraphs": [
       "Como ya sabes, un grupo aún sin identificar atacó un barco de Grandmanier."
     ]
   },
   "ev0101.002": {
     "source": "853d4f1868e1e21fbcfcdaa0b6bacc0be29faaea286c8d5c769a6dcb03f94826",
-    "state": "draft",
+    "state": "approved",
+    "review": "e98249598b976a9699e92aee10a3d256219dbaac0855fc621d4b1b4985ade991",
     "paragraphs": [
       "Vimos a un posible enviado de Grandmanier dejar el barco rumbo a la cueva de Amer."
     ]
   },
   "ev0101.003": {
     "source": "89b2d3760f3cd3928615ac259df20ad9444ae72ca676af58885a17ce05ad274a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c8b2c58ce302fe077cc19075abf9f9eed9fa00abd19dade3cc36f22803e138c",
     "paragraphs": [
       "Tu misión es ir a la cueva de Amer y poner a salvo al enviado de Grandmanier."
     ]
   },
   "ev0101.004": {
     "source": "0dc032829bb3b548d5c157ebe59ec8c6d7a3b665bab9ee9d2845a74d16558757",
-    "state": "draft",
+    "state": "approved",
+    "review": "c48654d4f388a8a5d4d9a2376879348319043a84ce90d8c3feb0c254f72cc11b",
     "paragraphs": [
       "¿Quedó claro?"
     ]
   },
   "ev0101.005": {
     "source": "db4da6d5bf63832a8c6f80752f51f4715b73889aadfaa50b1855baa6a9ccd6d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9404b29f7affd9de5e3122943fb6fd1aefc1c46853e7bdd4fabded7c96969db",
     "paragraphs": [
       "En ese caso, por favor, parte de inmediato al rescate."
     ]
   },
   "cv25_03.000": {
     "source": "ef6242e6c1d1a8b8410c5006af22bf3eaec6c1b7d525b11bf3d3aaddc2d695a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8c1cde38174bbdfcb739e2d1af5ae13bf662a96c572218c028d191a06edc4ef",
     "paragraphs": [
       "Suzu, ese plato típico de tu tierra... ¿Cómo se llamaba? ¿Sushi? ¡Estaba buenísimo!"
     ]
   },
   "cv25_03.001": {
     "source": "3f64e94923d6cf6c3136e0c7b26e945aa64cae2f21c8b6506cfaad4940cf3a2f",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bff3f0e7082b88f55aa6861bb0737f6d22005b7d26c53bc54f05ed368e2119e",
     "paragraphs": [
       "Me alegra que haya sido de tu agrado."
     ]
   },
   "cv25_03.002": {
     "source": "bc1dbb1f554987b887bfa4ffe4f673646048f4824c9d515d37bd478c75a993cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "11c6e992be6d49cb88f4a443a08be74f3bf08f4a442321c82174a18547e22306",
     "paragraphs": [
       "Oye, si comen el pescado crudo, ¿es porque en tu tierra no saben usar el fuego?"
     ]
   },
   "cv25_03.003": {
     "source": "938782d514084d1de698a54b109ae1442e0692d3fb6af160834846003c6f22c3",
-    "state": "draft",
+    "state": "approved",
+    "review": "66894eda5f2b763e1fc7d43c5322d51c5c8a6e8729ac74d4bb9fb525b61e7e41",
     "paragraphs": [
       "No puede ser. Sin fuego, ¿cómo cocinarían el arroz?"
     ]
   },
   "cv25_03.004": {
     "source": "0a50d0754a315fe4ab7184022bec4ef26611c08655d4b51e60208117a603bb51",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b57e387c72ed750957f2787c3c3012f4bb6066e871def4ec55ab8a9128c204b",
     "paragraphs": [
       "Ah, cierto..."
     ]
   },
   "cv25_03.005": {
     "source": "61bbfa0cfd3fedbc2cab6545bf4724e43606b1ae22c8eabb2ff19cc4ee5d76df",
-    "state": "draft",
+    "state": "approved",
+    "review": "e769e6a5591fe09afcba1578bb4bbaedded529a8d436aab118d0b27a45d9d2c9",
     "paragraphs": [
       "Su religión les prohíbe comer carne, ¿verdad? Es uno de sus preceptos tradicionales."
     ]
   },
   "cv25_03.006": {
     "source": "f5c52df90cb5ac22bca0fafc2e16b37db61be7c331eec513438fd4bfc080329a",
-    "state": "draft",
+    "state": "approved",
+    "review": "c22e14d471e131ab31cf547ccecdc117cff4ff96180d1d636c4b384410d9f928",
     "paragraphs": [
       "...No es así."
     ]
   },
   "cv25_03.007": {
     "source": "6ef0f4e18972c89f619d922a2c5cb2c16f240313c043fbdf82820b165535ac20",
-    "state": "draft",
+    "state": "approved",
+    "review": "c57ef9ba4123752d45e54bad9112aca4fbd78b4df8d7c6767c0ba69eefe19de5",
     "paragraphs": [
       "¿Ah, no?"
     ]
   },
   "cv25_03.008": {
     "source": "c4e0894eb3a90303a9b3ac5ae45cc710be272505e4192f9a3d8039be2344ea25",
-    "state": "draft",
+    "state": "approved",
+    "review": "90ac75daa377b4dc9817cdf77fea5601b793924878b3d97e92a3226381c3cfd8",
     "paragraphs": [
       "Eso leí en el diario de un misionero de mi orden que visitó tu país..."
     ]
   },
   "cv25_03.009": {
     "source": "1e97c4a17378cacaadd6191ace4240a5aa88f59f50d080d78d92f58c7eb048b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8f17a57806f1349d59d46d0997371fd7fac3f1c8623a5bb481b331b98c5f208",
     "paragraphs": [
       "...Yo diría que tienen buen paladar. Saben lo rico que es el pescado crudo."
     ]
   },
   "cv25_03.010": {
     "source": "abb87e4a13e81f55ca2195b7768506af61ac8eab37ae97ab483fca2c33589c3c",
-    "state": "draft",
+    "state": "approved",
+    "review": "0303d177ecbc4ac775020b3d13554e304cceebe221ad6cfb7b00f4ce110d19a5",
     "paragraphs": [
       "El señor Eugene tiene razón. También solemos comer aves y jabalí."
     ]
   },
   "cv25_03.011": {
     "source": "a1913f1561c599c85cf8087fdd48077be649fd5bccd3455f6cfc79b0a121eb3d",
-    "state": "draft",
+    "state": "approved",
+    "review": "8bfb3a562835bf94e8a946b49b7dd85193600f9d5ab7469b2b76c5687d687e58",
     "paragraphs": [
       "La prohibición de comer carne es de tiempos muy remotos."
     ]
   },
   "cv25_03.012": {
     "source": "2848ca5ec9e6d7759473e412c36f80484e4f016ab1188a1df0e238c98d1bdf46",
-    "state": "draft",
+    "state": "approved",
+    "review": "0ca96d7aa19b833085608ab7f108f719d5de417100d6daa20d96b346a3bdd258",
     "paragraphs": [
       "Tal vez el diario sea exacto, pero muy antiguo. Desde entonces llegaron otras culturas."
     ]
   },
   "cv25_03.013": {
     "source": "54e9f214363bc185620b29abe711d9d776b435a74d34126bd7d116c202c449f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "a0783da3d8aadcfed93094b2bead9e77d6f7b214b9d4f310da232ee8647c1516",
     "paragraphs": [
       "¡Vaya, Eugene! Quién diría que sabes tanto de tantas cosas."
     ]
   },
   "cv25_03.014": {
     "source": "24bcee1f730941e847f8c2901a789c94c198a59d72545563ae7b622d34e248de",
-    "state": "draft",
+    "state": "approved",
+    "review": "84fbb2c21fc818316d47996f07b9e99160e4fdb7d95d748648c8a8f038e2a19d",
     "paragraphs": [
       "...Hace años naufragué en una misión militar. Tuve la suerte de llegar a esas costas."
     ]
   },
   "cv25_03.015": {
     "source": "9ee897008b2ad52b3b32af2b25e6f8ce794b94f73f33395e9fde5f4bac3ec0f8",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8543b83c71a13594cfbf009b57627c1aa6fbfb77ccbb06bbaa313b22244c52a",
     "paragraphs": [
       "Así que pasé unos meses en esa región."
     ]
   },
   "cv25_03.016": {
     "source": "ca44c13664e111442501b6161c6f999099a3b495f5e3a47556a68379a8d3734e",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1e95e5a3099f1d2ec83a516646c5b521d098827127b2843ea8f895ace401dd4",
     "paragraphs": [
       "Ya veo. Con razón sabe tanto. Ahora me doy cuenta de que no basta con leer libros."
     ]
   },
   "cv25_03.017": {
     "source": "480abb9a0683c69849fe26acb100a1a7a65a07ce9055ac2fc2054ce79908ee84",
-    "state": "draft",
+    "state": "approved",
+    "review": "31e41a8b2e69b8937d633458785e9c794ca0cb7382f5cb0bf0e0db8935c80242",
     "paragraphs": [
       "..."
     ]
   },
   "cv25_03.018": {
     "source": "84b9c2aceee90f18594f571005d0c69eaeb09bfae6f3214ef0b89ab8a550767f",
-    "state": "draft",
+    "state": "approved",
+    "review": "cab863ce129ca496e3111ac787ddac57d59db90ee69d8611cd24a29eb4aa7fa1",
     "paragraphs": [
       "En mi tierra se habla de un monstruo, el Hombre con Cara de Gato. ¿Tendrá algo que ver?"
     ]
   },
   "cv25_03.019": {
     "source": "c57d1e681a0dba19622d8c0ace9ee0657941c2bce7ee99c927cb2cea472bad93",
-    "state": "draft",
+    "state": "approved",
+    "review": "f0b36442b6ef0bb76552c426d602eeeef968c72da0fc0b4aa301713023b37cca",
     "paragraphs": [
       "¿Será que, de tanto contar la historia del señor Eugene, lo convirtieron en monstruo?"
     ]
   },
   "boot.42abc0": {
     "source": "ba033e4d3f398dfbaea27914dd5d38032e8b18d14d075fc4463fd60430d2fbbb",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0fb85b40ed88c4ddd7c273548100296fdf3f05075b9b0e16d64d457ab8ef710",
     "paragraphs": [
       "Equipo"
     ]
   },
   "boot.42abc8": {
     "source": "3be3d17e056919a9a9c8218de99027df234dc2dc1ba87a9042a6c02e6e388c96",
-    "state": "draft",
+    "state": "approved",
+    "review": "0e0de6f71c3d7f265df1235fcb1bb70f500d04fc852331b4e562ca460060338c",
     "paragraphs": [
       "Objetos"
     ]
   },
   "boot.42abd4": {
     "source": "a2fbcee7114bf617268995efbd941afa9f1571034700e8c327b4bd5bd9755f57",
-    "state": "draft",
+    "state": "approved",
+    "review": "cf970d63843ca5cf87c3fffe8deafee1840ce22aa7816944d32220d9c26c4a3b",
     "paragraphs": [
       "Tácticas"
     ]
   },
   "boot.42abe0": {
     "source": "cf4a6501a67815776868a2f7598719c6fb87a27dbcbee3bf53e8a923ccaffd01",
-    "state": "draft",
+    "state": "approved",
+    "review": "814e046cd07eabbca93b14519148d342374727da34585d77c41a9ba1d20266a6",
     "paragraphs": [
       "Estado"
     ]
   },
   "boot.42abec": {
     "source": "1b1aefe112c22fb9fb06e06422d5c8aa0fb06f79356f76a382299db3d4687e53",
-    "state": "draft",
+    "state": "approved",
+    "review": "a671ac30fb15c901b85e375d2640d9ab07d387afe31563e5d183ece01a97dac2",
     "paragraphs": [
       "Creación"
     ]
   },
   "boot.42abf4": {
     "source": "6c38b3c038e359c82223fd9e1c8334042fd33d2c09bb3c9f08d5932a046e0a99",
-    "state": "draft",
+    "state": "approved",
+    "review": "910bb61618e56bc22a2b912221270dd8e8ab894ce7e28ae06959923608159edf",
     "paragraphs": [
       "Biblioteca"
     ]
   },
   "boot.42ac00": {
     "source": "803ab9ef5dfb7f538c2a8f82e682c24b590a54c964f37e8346fddab14cb4515f",
-    "state": "draft",
+    "state": "approved",
+    "review": "3ab2da35ca40a096137e0371a5faf8a4d0ced118e51bddbeb58cb9488c402e15",
     "paragraphs": [
       "Sistema"
     ]
   },
   "boot.42ac0c": {
     "source": "19193592feaca4cb3f58a9e5fa32e3ad96c9ba599402111b2d4ea2770e6ef6ed",
-    "state": "draft",
+    "state": "approved",
+    "review": "951742fa92227d32627c2ffad3eab30296c82d3872f3b7e9ffff29c3bbe271a1",
     "paragraphs": [
       "Misiones"
     ]
   },
   "boot.42ac18": {
     "source": "dd2774c086105e032d440a875c66791d18b522f337b6d94e8ae9d362ebb1164f",
-    "state": "draft",
+    "state": "approved",
+    "review": "a262d9f5ddee2bf9866a711f7c3561bfb643b30da060b096fee7e7fd3eecfce0",
     "paragraphs": [
       "Resumen"
     ]
   },
   "boot.42ac24": {
     "source": "02569039f79566316cecfdcb9327dbc4cfb1004bd0cbb49eb50e17306e7c4387",
-    "state": "draft",
+    "state": "approved",
+    "review": "e45be7712f37d0ef1d28fb6fd2e8264efec36f39f82fd1ddb20a2eecbaab16ff",
     "paragraphs": [
       "Bestiario"
     ]
   },
   "boot.42ac34": {
     "source": "7769bc0f03455a7e43be24bc5806a6589e71d44c98a094357b5fe30c38668f7b",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe3dcdf847ddcfce814e857e3191c0e889e4c322467f219f133983e9e5090732",
     "paragraphs": [
       "Tablilla"
     ]
   },
   "boot.42ac40": {
     "source": "b12290151d3a2f7aa4c4c2b2a4b9b6bb63984e2aeca417c1dffe4a936f554529",
-    "state": "draft",
+    "state": "approved",
+    "review": "54bb3d968c719402264ffb11aa6b540963387165da739a8705f77bd09f757240",
     "paragraphs": [
       "Guía"
     ]
   },
   "boot.42ac50": {
     "source": "9a65c11ed81d2fb91b704e76691676cef0ce8acdd08a8d370b1c2450eeb667e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "01e7ef3214429bdae55a15954e8fa310bb4455823d59ebf3061e5aee0be1d918",
     "paragraphs": [
       "Guardar"
     ]
   },
   "boot.42ac58": {
     "source": "f434eff52115f44ff3537b4e83edb3a4b3be4f77799dba1577b85b20e9f7add3",
-    "state": "draft",
+    "state": "approved",
+    "review": "62b516083a329b360ff0008be14450f624be0c12a2414bd98521e4d8374ad352",
     "paragraphs": [
       "Cargar"
     ]
   },
   "boot.42ac60": {
     "source": "eb95beaa843bccfd4e45f68677ffcceeca4747cb6d99b175261824f062c61715",
-    "state": "draft",
+    "state": "approved",
+    "review": "3f12e1fde439b259e0bb0925fda9b7dd44f58874fa344ee45e8eabfed40cce5b",
     "paragraphs": [
       "Borrar datos"
     ]
   },
   "boot.42ac6c": {
     "source": "6b7fcd40781fc6e24b583f94034e6e600d3344c9de4650bbcef616efa08032f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "5f5e0511e5296f5341b58f3218901674b0cb0569b0aec329341c6d2bfabc4fc1",
     "paragraphs": [
       "Opciones"
     ]
   },
   "boot.42ac78": {
     "source": "fb02b46b3ba15b8e53278bb51c1d76675102c3bb7642a2812fc6efc996bc85ea",
-    "state": "draft",
+    "state": "approved",
+    "review": "43302a7bda3d5e250bce587526c950cb65575e2c7dc9303a4b6546ed1c2d8665",
     "paragraphs": [
       "Ir al título"
     ]
   },
   "boot.42aca8": {
     "source": "605a1169907b5cf7b47a92199d23e9f725dee3a43543c4f4ac1d4a828d3be1b0",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0ddcf4d9a06cf58e1d359a144031cea79759c5302ae165ce74c079760b6d289",
     "paragraphs": [
       "Revisa o cambia tus armas y armaduras."
     ]
   },
   "boot.422764": {
     "source": "6760a0873f9efc97490a2e114a0beb54a45e6807b623e3ecd96dbf2258324862",
-    "state": "draft",
+    "state": "approved",
+    "review": "0eb971c848942224d86776210483fef75a58e9215e62d1d4a5261bee2e9d1e3c",
     "paragraphs": [
       "Elige las acciones básicas y prioritarias."
     ]
   },
   "boot.422790": {
     "source": "db0c96df2803c2403e5c2569285b1c054277f169b1b03a4361c2e6d96b687100",
-    "state": "draft",
+    "state": "approved",
+    "review": "217df108e3b2d26186da7c54a8e0f9360ffd2be949db1fec38aaaf0318c12479",
     "paragraphs": [
       "Usa un objeto."
     ]
   },
   "boot.4227ac": {
     "source": "867c2df290847030fcf3fd87169d479e9c6261088c52204e00ae30f89825439f",
-    "state": "draft",
+    "state": "approved",
+    "review": "83d012b9a83bf1de8053ef02cd663f8a2adc827e143d2a9a0fa2165b61df62b4",
     "paragraphs": [
       "Cancela la huida."
     ]
   },
   "boot.4227cc": {
     "source": "a77095fc93902d1c08c62dd87d3963f1ffddab0d8bb1694d0be61e2fa98210cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "73db4c740d29e56e5c95189cd61a4b12984f0f5d7d2564bd93b2f7d6b34147e6",
     "paragraphs": [
       "Huye del combate."
     ]
   },
   "boot.4227e8": {
     "source": "2fdeffaaf226623c8558d684e348db494915627e039006015973c3c57962d03c",
-    "state": "draft",
+    "state": "approved",
+    "review": "31054c5a7f184219816c12bbd23ed5cc3858986f1e708bd488e2c2ab1759e8cc",
     "paragraphs": [
       "Artes"
     ]
   },
   "boot.4227f4": {
     "source": "49ceda36f2e580fdc4a01aa09abed9e6b9a0118489878094e26c51b49d8b7485",
-    "state": "draft",
+    "state": "approved",
+    "review": "e159b95722c3efb3594dc3ecb6a2d26751245e6bccb1dc2303b2bd24eabc4616",
     "paragraphs": [
       "Elige un personaje."
     ]
   },
   "boot.422810": {
     "source": "61688b2e8d1c9dba42a54ac1dc023ba5fe4b52a0b364e3c2758fb99ef49758b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "b2e32dde4c128f5a14b13e7d72f640ed89bacfa5756d0fc51e58ee5091e07d1b",
     "paragraphs": [
       "Elige un personaje."
     ]
   },
   "boot.42282c": {
     "source": "c273daf7e0997dac34fc9a137346edb30ae259c4571934e31556466fd9f0d565",
-    "state": "draft",
+    "state": "approved",
+    "review": "7c56894b464e59c200b113d164392c5610b15c6d3683024f9d0f046109b3e730",
     "paragraphs": [
       "Tácticas"
     ]
   },
   "boot.422838": {
     "source": "12dabc9f248943bb832ef1a00ec3daf644ec85b3cf5693add7d4f0de9c1adae4",
-    "state": "draft",
+    "state": "approved",
+    "review": "b03377a6216a92afe32a1704b78edde668b95ab23419aa893d8c57fb97821c7e",
     "paragraphs": [
       "Objetivo"
     ]
   },
   "boot.4228fc": {
     "source": "1ab784da64cbba2cb6e93fa85e234f5dd4743c6924d7a5ffbcb4ac5141ea032f",
-    "state": "draft",
+    "state": "approved",
+    "review": "7fffdb80cf7c1d5e85a89c0092b9c050d46238bf30672f0af1e2e594d44408b7",
     "paragraphs": [
       "Balance"
     ]
   },
   "boot.42292c": {
     "source": "2e4353a1e56ef21dfc2ba89aded5fc77836df5204d1ae99329304b2be279e1d4",
-    "state": "draft",
+    "state": "approved",
+    "review": "3359aa42149d11a4e4eabed27e7309e4ee6411bb9817345d57ddebfa5f987019",
     "paragraphs": [
       "Tiempo"
     ]
   },
   "boot.422948": {
     "source": "13b8e53f9a6622c5601a6c4b0eb8b821a7590ccc42f907f9736d7326a32c7911",
-    "state": "draft",
+    "state": "approved",
+    "review": "4b23113b2a38a49352c3be446dd0aadc5d0a504b17ddfb0e6f8c8dec1ce16d3a",
     "paragraphs": [
       "Golpes máx."
     ]
   },
   "boot.4229d8": {
     "source": "3255a83a9d3f7f12ab2ff7fc95ed8204733aa3c4aba27c76295184f4c4a5f590",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a0270c34dc24bb04a0534be86446d51ab3baac84be3f85b3f6bf35567c01dce",
     "paragraphs": [
       "%s subió de nivel."
     ]
   },
   "boot.422a08": {
     "source": "397eac91e522c01dc08a267a05d98442707c4429628e04e9b7ddf789abceb41e",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e70e24dd7dc25129d8aa57942b79a35e8b3ce1553d6f6d6ec722b249601b836",
     "paragraphs": [
       "Nueva: %s"
     ]
   },
   "quest.0000": {
     "source": "e40f10928bad807a09650b70f8c518cb7fd30247457fad9d5482d2710f36fe3b",
-    "state": "draft",
+    "state": "approved",
+    "review": "e39e0f94a5cd3a7e2cb33a0ce53a255a26c37ccb3304cb205934c2725b54a5c3",
     "paragraphs": [
       "Rescata al enviado"
     ]
   },
   "quest.001c": {
     "source": "deeb6fbe65f83e4d53caf7c4bdfb45c40614d9cbc8dacac43220ea81f51692e4",
-    "state": "draft",
+    "state": "approved",
+    "review": "d9c38e463b21d04ca83d1e47a601e640ac5814a8221e920da572af49efb85e37",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0028": {
     "source": "860f0d3dfd4689aebe8721dae89abe328bc16a02270b3f084f07c3ebc1ba05f7",
-    "state": "draft",
+    "state": "approved",
+    "review": "5864790e86ed66ee9578d66711727a9cd8538cc834533e99d34a0474c4b66f9a",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.0034": {
     "source": "cee7c4c0106ddfdf00b41e4e3716409dc3eecda3cfd6a3dd1506d233a6ba450c",
-    "state": "draft",
+    "state": "approved",
+    "review": "bcac8f93656704fe73c1d737a64c71905f70b2c36213ad9eed2d1e3c3557b3a4",
     "paragraphs": [
       "En algún lugar del nivel 2"
     ]
   },
   "quest.0044": {
     "source": "f9e7bf9fdb17108a9257f25da6a0922cb724793970f4d100a1684f1f4a1a81e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "90741603ac657378b5d158d49df3e07d77019a5e810333a7857fd161fa29c2a1",
     "paragraphs": [
       "Observa la prueba de ralva"
     ]
   },
   "quest.0070": {
     "source": "f563638a4f42f357695450e1f1fb4b8fa5a987aaea8a5fef5f96e19198fba93f",
-    "state": "draft",
+    "state": "approved",
+    "review": "c332468ebe5c502e4b2b47cf63192b74191a95a46d418246fe38379f079f9a7f",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.007c": {
     "source": "6177e06344643c75981136ad0da5a8187df66b73718ebeb12e104d2363d06cb6",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a225f372f6ec95499edd5a977fa5ae4148b20350b3bad78a4ace55d02a9ef3c",
     "paragraphs": [
       "Paso ventoso del nivel 2"
     ]
   },
   "quest.0090": {
     "source": "60a1af3259904b4e664df079d93f88ef3d96cc0bd728af153a5c925400aea045",
-    "state": "draft",
+    "state": "approved",
+    "review": "b14cd756c9233227383d014ba58655c463b360ec82fbc461e78b9c4dc35f4602",
     "paragraphs": [
       "Investiga el origen del ralva"
     ]
   },
   "quest.00b8": {
     "source": "f2799cdc7a77e8026c06730cadab6c4565e7141c2ad1ad1fe1e8236ff686cb08",
-    "state": "draft",
+    "state": "approved",
+    "review": "c100d4bbb82f6f1a6d150924cef1d84df1672281e8fc594392d26eb2428eff49",
     "paragraphs": [
       "Jade"
     ]
   },
   "quest.00c4": {
     "source": "b018b90d9f1daee74847bcfe84a06ea5d4c32ae98acacc877aae303faa68d585",
-    "state": "draft",
+    "state": "approved",
+    "review": "e38e42efa427d8cf5259e5ea7c5a0872fbcca0af00be46cf663b8bbf6e146c80",
     "paragraphs": [
       "Extremo oeste"
     ]
   },
   "quest.00cc": {
     "source": "6c49d54a28d7b92c4a2f8fb6d4a6d3f4bee2d45dc36b7adea1ddd63f11f0c875",
-    "state": "draft",
+    "state": "approved",
+    "review": "93146f1be2e1dc413c1511daf8f7aca32a0c35d1326138ff1afb9ae13f917f15",
     "paragraphs": [
       "Ayuda con el experimento"
     ]
   },
   "qsummary.00546": {
     "source": "dc893c86317ff11985aea1167b32aaa2eddca4cebe5f62a1794fa3849d20f599",
-    "state": "draft",
+    "state": "approved",
+    "review": "f311cab9d5265495a70a3953167509a11c9a7d441550828801a42dce06469e17",
     "paragraphs": [
       "Atacaron un barco de Grandmanier. Al parecer, un alto funcionario escapó hacia el este de la cueva de Amer. El gremio quiere ponerlo a salvo. Ve a la cueva de Amer e inicia el rescate."
     ]
   },
   "qsummary.00631": {
     "source": "bde8e053a319871c5ba1c80f0840cf39cc5f4473ff1d5b9afb23109ab4295ac9",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc07d843ebb2e2d254e5b527cece5bbd0ab97d44b0612657f04b1d6b00703e36",
     "paragraphs": [
       "Hay un sitio ideal para observar la prueba de ralva en la mina de Perry, en $S. Escóltame hasta allí para que pueda analizar el ralva sin correr riesgos."
     ]
   },
   "qsummary.006ca": {
     "source": "fe9354d37ae0839369e61138706bd1af6b43dd7d4639aa8ea4660f668f62b3f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "48a35f519721e4b085e121299406fb7a3dd86807bb6f78beed8b54385c261695",
     "paragraphs": [
       "El laboratorio de Janis Kahn, inventor del ralva, está en la cueva de Amer, en $S. Ve de inmediato y consigue todos los datos que encuentres sobre el ralva."
     ]
   },
   "qsummary.0076e": {
     "source": "e8774ebb5ff4eb23303ea8b702c37ab0e46db800efe079fe4a0cef7ea2a4d048",
-    "state": "draft",
+    "state": "approved",
+    "review": "d2479dc78112ba2e76d3df2a68af6f81d4a22e99f7c755c710e6fbd740c28ae2",
     "paragraphs": [
       "Voy a hacer un experimento para producir ralva en la mina de Perry, en $S. Necesito que me escoltes hasta allí y me ayudes con el experimento."
     ]
   },
   "guide.000t": {
     "source": "f18a9cf919afa89a6718795358594702cf682712707695ee9592f84464a7a70b",
-    "state": "draft",
+    "state": "approved",
+    "review": "821be3758cdc3d9cffe8b51a5df085fd4548ce9a87c642d3e3e8822df8fadd30",
     "paragraphs": [
       "Guía"
     ]
   },
   "guide.001t": {
     "source": "0833d4b31b2a6a34f49d7257aa1b924caad5645d427dd008d86edb92a3aac7e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "c110dd40083f078a6a821f8d583ef6b126211560dda035b667c50531eb88f65d",
     "paragraphs": [
       "Guía del sistema"
     ]
   },
   "guide.002t": {
     "source": "eb4c1a63a9a82c0f48f847749352817724d7f5e8908030dfbcf4d98a08e02e86",
-    "state": "draft",
+    "state": "approved",
+    "review": "24c04f108b895f8b89048eabc82bc2b706da8bdb2d8142f5e545ce5892cf75c3",
     "paragraphs": [
       "Artes"
     ]
   },
   "guide.003t": {
     "source": "86aabf379b7a703c0a0fbb9857a62c510f33d2fe3bf4c92c0c2a3231c9cd44bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "5dc96fb994c8109742123ea1cd218e4da31e4450c425e591ab678221db81a6f2",
     "paragraphs": [
       "Asignar artes"
     ]
   },
   "guide.003b": {
     "source": "bcc92c11b0dd4d07c302565c5ebb838c171ea73e97ebe3a2ec2935996a2d759c",
-    "state": "draft",
+    "state": "approved",
+    "review": "3f6a10bb0fff7d1b8f5945da02c749456242f7bf194cf59e2922f8628baba2ee",
     "paragraphs": [
       "Entra en Artes desde el menú principal o el de combate. Asigna un arte a una dirección y al botón X. En combate, pulsa esa combinación para usarla.",
       "Ten a mano tus artes favoritas para llevar la ventaja."
@@ -786,14 +898,16 @@
   },
   "guide.004t": {
     "source": "889a009bd01a8bd0b92899157ceec06f3710edf09a69c1ae6e660bf1010755e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "448d369334b1e0603ab0b278b4ddfeb27e20106b8576a31e4cfb2986e2068503",
     "paragraphs": [
       "Grupos de artes"
     ]
   },
   "guide.004b": {
     "source": "c9a3885f8d3a6f453b0a436e7b0081a5be54410d06608d61c3562593ab028ffb",
-    "state": "draft",
+    "state": "approved",
+    "review": "2b82a5e4ab65cf77703af07a974f9ab7cf7da365a572bb838f4a753a5237a98e",
     "paragraphs": [
       "Puedes configurar tres grupos de artes. Pulsa L durante el combate para cambiar de grupo.",
       "Arma un grupo con tus favoritas o prepara uno para cada situación."
@@ -801,14 +915,16 @@
   },
   "guide.005t": {
     "source": "7fc735d67ae7b12804adabec5781a430fdb48d2144e39762894a3821823caffe",
-    "state": "draft",
+    "state": "approved",
+    "review": "cb4fa9bc217fe7ab98cd66efa993565bccf505e1995383ac9c30cf9249143ca5",
     "paragraphs": [
       "Controles"
     ]
   },
   "guide.005b": {
     "source": "af076bebf7e32ea7e8e4adb74939b5a1b42a58a6619bada7141f657b672af5c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "76cf365db5c763cf9c85905661ac24088d12153dc297bcaa8a9c6a5204c46439",
     "paragraphs": [
       "En el menú del mapa, abre Artes y pulsa SELECT para cambiar de modo: automático, semiautomático o manual.",
       "En combate, abre el menú y pulsa SELECT para cambiar el control del personaje activo.",
@@ -817,7 +933,8 @@
   },
   "guide.006t": {
     "source": "a19d3ac97d9fa80daa1d2e2f9834eb29c619eed648db20dc064f09c94ae4f2e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "f43dd4df7558f2349de60fdac9525f6346eb744e70c1c40775c5857bc49b393d",
     "paragraphs": [
       "Equipo"
     ]

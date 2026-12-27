@@ -1,4 +1,4 @@
-# Guía de estilo propuesta para el piloto
+# Guía de estilo del piloto aprobado
 
 Usar español latinoamericano de alcance regional. Preferir «tú» en diálogos informales,
 «usted» cuando la relación lo amerite y «ustedes» para el plural. Evitar regionalismos
@@ -48,4 +48,4 @@ aclarar el contexto. Conservar la pausa antes del remate. El personaje del jugad
 ser hombre o mujer. Evitar marcas de género salvo en variantes específicas del guion.
 Usar «encargo» para lo que alguien pide al gremio y «misión» para la tarea en el menú.
 Revisar en pantalla las variables con el nombre sustituido antes de aprobar textos estrechos.
-Estas propuestas siguen abiertas a cambios.
+El piloto aprobado sirve de referencia para los lotes de la fase 4.

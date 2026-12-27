@@ -1,7 +1,7 @@
 # Piloto de español latinoamericano
 
 [Abrir la revisión](revision.html). Las notas se pueden descargar antes de cerrar la página.
-Para dar una indicación puntual basta con mencionar el ID. Ninguna entrada se ha aprobado aún.
+El usuario aprobó las 120 entradas y autorizó iniciar la fase 4 con agentes en paralelo.
 
 | Muestra | Entradas | Prueba |
 |---|---:|---|
