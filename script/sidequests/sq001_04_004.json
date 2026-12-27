@@ -11,14 +11,14 @@
   "speaker": "すず",
   "box": "line",
   "jp": "消えかかってほとんど見えませんが\n灰で結界を作った跡があります\nここに恐らく…",
-  "en": "It's nearly faded, but you can\nstill see the ashes that marked\nthe ward. It should be here..."
+  "en": "It is nearly faded, but you can\nstill see the ashes that marked\nthe ward. It should be here..."
  },
  {
   "id": "sq001_04_004.002",
   "speaker": "すず",
   "box": "line",
   "jp": "では、ここを掘るので\n手伝ってください",
-  "en": "We'll dig here, then.\nPlease give me a hand."
+  "en": "We will dig here, then.\nPlease give me a hand."
  },
  {
   "id": "sq001_04_004.003",
@@ -46,6 +46,6 @@
   "speaker": "すず",
   "box": "line",
   "jp": "では、仕事は終了です。\n船に戻りましょう",
-  "en": "That completes the job.\nLet's return to the ship."
+  "en": "That completes the job.\nLet us return to the ship."
  }
 ]

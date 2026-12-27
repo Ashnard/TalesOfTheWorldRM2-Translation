@@ -32,7 +32,7 @@
   "speaker": "キール",
   "box": "line",
   "jp": "これは、恒星への引力の影響が一定ではない\nという要素が計算に入ってないのか…、\nそれともぼくの観測モデルに問題があるのか？",
-  "en": "Did I fail to factor in that the\npull on the star varies? Or is\nthere a problem with my model?"
+  "en": "Did I fail to factor in that the pull\ntoward the star varies? Or is\nthere a problem with my model?"
  },
  {
   "id": "cv19_01.005",

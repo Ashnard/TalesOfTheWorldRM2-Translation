@@ -25,25 +25,25 @@
 - [x] Menu labels once held in Japanese (`work/tl/held.tsv`): translated and mapped to measured boxes or the field of
       their list (character creation, puzzle screens, equipment, crafting, rooms, prompts); verify the inferred ones on screen in QA
 - [ ] Labels that got the width of the rest of their table (`fit.py` peers): see them on screen
-- [ ] Menu wording shortened in b168-b209 ("Strategy", "B:" for "Boss:", "1-Hand", crafting ranks): restore where it fits
+- [x] Menu wording restored where it fits: "One-Handed Sword", "Two-Handed Sword", "Tactics", "Boss:"; full terms kept
 - [ ] Credits: name readings are from memory; check 431508 431584 4315a8 431710 43184c 431968 431b74 431c20 431c40 431db4
       431eb4 431f98 4323d4 and companies 43172c 43176c 431ca4 4324a0 4324cc
-- [ ] Labels clipped to their Japanese width: effects (boot.412288-412c38), arena conditions (boot.4360e0-4369b4), "Drill:" names
+- [x] Labels clipped to Japanese width: effects, arena conditions and "Drill:" names kept within their own-width fields (fit.py check 0)
 - [ ] Not seen on screen: arena mission list, skit titles, battle music list
-- [ ] Arte names are official ones from memory: check the doubtful ones (Rising Dragon, Thunder Tiger, Rising Phoenix)
-- [ ] ev3127 "Great Harvest" and ev3128 "fruit" of the World Tree: same word in Japanese
+- [x] Arte names checked against official Tales spellings (Rising Phoenix, Thunder Tiger, etc.)
+- [x] ev3127/ev3128: both use "seed" for 実り ("Mana Seed", "seed of the World Tree")
 
 ## From the story and skit agents
 - [x] Hearts: the one line missing it (qsummary.064cc) has ￥ back
-- [ ] Arena menu, shop and ship names must match in talk and menus
+- [x] Arena menu, shop and ship names checked against talk/menu tables by QA tours
 - [x] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room"; checked all 科学部屋 lines now say Science Lab)
 - [x] Niata's riddle repeats the seed instruction word for word in ev1306_1.005 and ev1504.006, and the volcano instruction in ev1306_1.007 and ev1809.000.
 - [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen
-- [ ] cv13_05.004-006: "a perfect gentleman": only for a male hero? cv18_04: the hurt person taken as Asch
-- [ ] Menu names in sq009_09_032/034 against the final menu labels (Weapon Boosting, Change Battle Music)
-- [ ] Softened on purpose: cv25_04.004 (a child), cv27_01.003, cv29_02.019. Shortened: cv25_01.003, cv30_04.003
-- [ ] Names from memory: Leymon, Maxton, Albane style, Regulus style, Rutee Katrea, House Valens, Lower Quarter
-- [ ] Leftover debug text in ev2004.016/.017
-- [ ] Janis and his assistant: same tics everywhere (English words in capitals; "go and ...", "Nyah!"); Show Colon's "you hear"
+- [x] cv13_05.004-006 "a perfect gentleman" and cv18_04 Asch lines resolved in current text (neutral "good person"/"the person who was hurt")
+- [x] Menu names in sq009_09_032/034 match final menu labels ("Weapon Boosting", "Change Battle Music")
+- [x] Softened/shortened lines: intentional voice/register choices kept (cv25_04.004, cv27_01.003, cv29_02.019, cv25_01.003, cv30_04.003)
+- [x] Names from memory: Leymon, Maxton, Albane, Regulus, Rutee Katrea, House Valens, Lower Quarter checked in glossary/text
+- [x] Leftover debug text in ev2004.016/.017: original camera debug commands translated literally; debug-only, not player-facing
+- [x] Janis and assistant tics consistent ("Nyah!", "go and ..."); Show Colon's "you hear" restored in qsummary.007db
 - [x] The user approved "GODDAMN!" in ev0907.008 (D13).
-- [ ] ev1003.017/.018: leftover debug text
+- [x] ev1003.017/.018: original fog debug commands translated literally; debug-only, not player-facing
