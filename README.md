@@ -1,9 +1,10 @@
 # Tales of the World: Radiant Mythology 2 · Español latinoamericano
 
-Proyecto en planificación. **Todavía no hay un parche en español.** La traducción partirá del japonés
+Fuente española verificada en PPSSPP. **Todavía no hay un parche en español.** La traducción partirá del japonés
 y usará la versión inglesa 1.0 como referencia. El objetivo es aplicar un solo parche al disco japonés.
 
 - [Plan y criterios de aceptación](PLAN.es-419.md)
+- [Pruebas de la fuente y capturas](docs/es-419/fuente.md)
 - [Estado de la traducción](docs/es-419/status.json)
 - [Propuesta de estilo y términos](docs/es-419/estilo.md)
 

@@ -8,6 +8,7 @@ there. Extraction and insertion are the same walk with another sub, so they cann
 
 An entry: id, speaker and box where known, jp, en, and "bytes" where the space is fixed. A line break is \\n."""
 import argparse
+import spanish
 import functools
 import hashlib
 import json
@@ -331,7 +332,7 @@ class Insert:
         self.used.add(e["id"])
         if about["box"] in ("line", "choice", "row", "notice", "other"):
             t = t.replace("\n", "\r\n")
-        return t.encode(f.ENC)
+        return spanish.encode(t)
 
 
 def leftovers(docs):

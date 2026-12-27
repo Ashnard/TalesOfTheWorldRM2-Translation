@@ -22,6 +22,7 @@ import warp  # noqa: E402
 from warp import BASE, ROOT, psp  # noqa: E402
 
 import formats  # noqa: E402  (tools/ is on the path through warp)
+import spanish
 
 STATES = ROOT / "work/states"
 OUT = ROOT / "work/qa/jump"
@@ -70,7 +71,7 @@ class Jump(warp.Driver):
         def drawn():
             obj, tex = self.reg("s2"), self.reg("s1")
             s = self.read(self.word(obj + 0x78), 400).split(b"\0")[0]
-            self.texts[s.decode("euc_jp", "replace")] = (*struct.unpack("<HH", self.read(tex + 0xC, 4)),
+            self.texts[spanish.decode(s, "replace")] = (*struct.unpack("<HH", self.read(tex + 0xC, 4)),
                                                          self.word(obj + 0x80))
         self.hook(DRAW_TEXT, drawn)
 
@@ -385,7 +386,7 @@ def blank(path):
 
 
 def encode(lines):
-    return [s.replace("\\n", "\n").replace("\n", "\r\n").encode("euc_jp") for s in lines]
+    return [spanish.encode(s.replace("\\n", "\n").replace("\n", "\r\n")) for s in lines]
 
 
 def sheet(paths, out):

@@ -14,10 +14,10 @@ Los archivos `PLAN.md`, `glossary.md`, `docs/status.*` y `docs/decisions.md` doc
 proyecto inglés. Registrar el avance nuevo en `docs/es-419/status.json`. No reutilizar
 aprobaciones, capturas, partidas de depuración ni exenciones de cobertura inglesas.
 
-## 1. Primera tarea · probar la fuente en PPSSPP
+## 1. Fuente en PPSSPP · completada
 
-El validador actual rechaza los 16 caracteres de «áéíóúüñÁÉÍÓÚÜÑ¿¡». Python los codifica en
-EUC-JP con tres bytes que empiezan por 8F. Falta comprobar cómo los lee y dibuja el juego.
+El validador original rechazaba los 16 caracteres de «áéíóúüñÁÉÍÓÚÜÑ¿¡». Se comprobó
+la solución en diálogo, menú y combate. Ver [resultados](docs/es-419/fuente.md).
 
 1. Verificar el hash del disco con `rom.sha1` y reproducir el control base con
    `python -X utf8 tools/check.py`. Usar directorios locales para herramientas y resultados.

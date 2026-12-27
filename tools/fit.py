@@ -17,10 +17,12 @@ import shutil
 import struct
 import subprocess
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
 import text
+import spanish
 
 ROOT = Path(__file__).resolve().parents[1]
 BOXES, FIELDS, SHOTS = ROOT / "docs/boxes.tsv", ROOT / "docs/fields.tsv", ROOT / "docs/boxes"
@@ -49,12 +51,13 @@ PAIRS = {"items": "item", "artes": "arte", "titles": "title"}
 def widths():
     b = text.sources()[0][1]
     w = {row[0]: max(6, row[2]) for row in struct.iter_unpack("<HBB", b[WIDTHS_AT + 0xC0:][:4 * WIDTHS])}
-    return w | {0x20: 8, 0x3000: 8}      # as build.patch() leaves them
+    return {k: v for k, v in w.items() if chr(k) not in spanish.RETIRED} | {
+        0x20: 8, 0x3000: 8, **{ord(c): v for c, v in spanish.ADVANCE.items()}}
 
 
 def width(line):
     """Units of one line. Values the game fills in (%s, $M) count nothing: the Japanese has them too."""
-    line = CODES.sub("", line).replace("○○", NAME)
+    line = CODES.sub("", unicodedata.normalize("NFC", line)).replace("○○", NAME)
     return sum(widths().get(ord(c), 20) for c in line)
 
 
@@ -258,8 +261,13 @@ def problems(e, g, en):
                 for i, x in enumerate(lines(en), 1) if len(x) > CHAR_LIMIT[g]]
     if page_lines(en) > count:
         out.append(f"{page_lines(en)} lines, {count} fit")
-    if "bytes" in e and len(en.encode("euc_jp", "replace")) > e["bytes"]:
-        out.append(f"over {e['bytes']} bytes: the game copies this string into a fixed place")
+    try:
+        encoded = spanish.encode(en)
+    except ValueError as err:
+        out.append(f"cannot encode: {err}")
+    else:
+        if "bytes" in e and len(encoded) > e["bytes"]:
+            out.append(f"over {e['bytes']} bytes: the game copies this string into a fixed place")
     return out
 
 

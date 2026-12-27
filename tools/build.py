@@ -21,6 +21,7 @@ import fit
 import gfx
 import pmf_sub
 import text
+import spanish
 
 ROOT = Path(__file__).resolve().parents[1]
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
@@ -64,10 +65,11 @@ def patch(b):
                          (fit.WIDTHS_AT, 0x00000020, 0x08000020), (0x4A8E14,0x00003000, 0x08003000)):
         assert struct.unpack_from("<I", b, at + 0xC0)[0] == old, hex(at)
         struct.pack_into("<I", b, at + 0xC0, new)
+    spanish.patch(b, fit.WIDTHS_AT + 0xC0, fit.WIDTHS)
     return bytes(b)
 
 
-def changed_files(sub):
+def changed_files(sub, *, movies=True):
     """{disc path: new bytes} for every file sub changes."""
     new = {}
     with open(disc.original()[0], "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
@@ -79,6 +81,8 @@ def changed_files(sub):
             if path == text.BOOT:
                 new[EBOOT] = sign(patch(gfx.patch_boot(text.executable(b, "boot", sub))))
             elif movie:
+                if not movies:
+                    continue
                 n = pmf_sub.build(movie).read_bytes()
                 if n != bytes(b):
                     new[path] = n
@@ -94,11 +98,19 @@ def main():
     ap.add_argument("--marker", action="store_true")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
+    ap.add_argument("--font-probe", action="store_true", help="Spanish font test ISO, original movies")
     a = ap.parse_args()
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
     sub = text.Insert(entries, marker) if a.marker else text.Insert(entries)
-    new = changed_files(sub)
+    if a.font_probe:
+        if a.marker or a.only:
+            ap.error("font probe requires the complete non-marker catalog")
+        for key, line in {"42ac88": spanish.LETTERS, "42273c": spanish.LETTERS,
+                          "42abb8": "¿Qué?", "42abc0": "¡Ánimo!", "42abc8": "Pingüino"}.items():
+            entries["boot." + key]["en"] = line
+        a.out = a.out or ROOT / "build/font_es419.iso"
+    new = changed_files(sub, movies=not a.font_probe)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
     if want - sub.used:
         sys.exit(f"{len(want - sub.used)} entries found no place: {sorted(want - sub.used)[:5]}")
