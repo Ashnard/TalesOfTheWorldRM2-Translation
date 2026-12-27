@@ -93,7 +93,7 @@
   "id": "qtext.0111d",
   "box": "qtext",
   "jp": "ぐふふ。\n私の頼みを聞いてくれるのね。\nさ、それじゃ気張ってもらうわよ？",
-  "en": "Hee hee! You'll do me a favor?\nLet's see what you're made of!"
+  "en": "Gwehehe! You'll do me a favor?\nLet's see what you're made of!"
  },
  {
   "id": "qtext.01164",
@@ -219,7 +219,7 @@
   "id": "qtext.0160a",
   "box": "qtext",
   "jp": "俺さまの頼みを聞いてくれるって？\nそりゃ〜、ありがたいねぇ。\nんじゃ、サクッとこの依頼を済ませてくれよ",
-  "en": "You'll do little old me a\nfavor? Much obliged! Go knock\nthis job out for me, would ya?"
+  "en": "You'll do the great Zelos a\nfavor? Much obliged! Go knock\nthis job out for me, would ya?"
  },
  {
   "id": "qtext.0166f",
@@ -525,7 +525,7 @@
   "id": "qtext.020af",
   "box": "qtext",
   "jp": "おいおい、そりゃないぜ。\nせっかくの俺さまからの頼みを\n放棄しちまうなんてよ、泣けるぜ",
-  "en": "Aw, come on! Dropping a request from\nlittle old me? You'll make me cry!"
+  "en": "Aw, come on! Dropping a request from\nthe great Zelos? You'll make me cry!"
  },
  {
   "id": "qtext.02104",
@@ -585,7 +585,7 @@
   "id": "qtext.02279",
   "box": "qtext",
   "jp": "おぉぉ？\nおめぇ、それでもギルドの人間かよ！？\n一方的なヤツだな…",
-  "en": "Whaaat? You call yourself\na guild member?! Didn't\nthink to ask ME, did you?"
+  "en": "Whaaat? You call yourself\na guild member?! You're\nbeing awfully one-sided..."
  },
  {
   "id": "qtext.022ba",
@@ -657,13 +657,13 @@
   "id": "qtext.0247a",
   "box": "qtext",
   "jp": "目的：$Sにいる$Mを狩って\n　　　$Iを$Nつ入手せよ！",
-  "en": "Hunt $M at $S for $I. Collect $N!"
+  "en": "Hunt $M at $S for $I. Collect $N of them!"
  },
  {
   "id": "qtext.024ac",
   "box": "qtext",
   "jp": "目的：$fと$Sにいる\n　　$Mを$N体倒せ！",
-  "en": "Join $f at $S to hunt $M. Defeat $N!"
+  "en": "Join $f at $S to hunt $M. Defeat $N of them!"
  },
  {
   "id": "qtext.024d2",
@@ -759,7 +759,7 @@
   "id": "qtext.025ed",
   "box": "qtext",
   "jp": "ぐふふ〜\n$M発見！",
-  "en": "Hee hee! Spotted $M!"
+  "en": "Gwehehe! Spotted $M!"
  },
  {
   "id": "qtext.025ff",
@@ -1173,7 +1173,7 @@
   "id": "qtext.02c8e",
   "box": "qtext",
   "jp": "残り、$R体か。\nもう、俺さま飽きてきたぜ…",
-  "en": "$R left? I'm getting bored here..."
+  "en": "$R left? The great Zelos is getting bored..."
  },
  {
   "id": "qtext.02cb8",
@@ -1467,7 +1467,7 @@
   "id": "qtext.03487",
   "box": "qtext",
   "jp": "仕事終了〜。\nんじゃ、俺さま、\n早いところ帰りたいんだけど〜",
-  "en": "Job's done! Now, yours truly\nwould really like to get home..."
+  "en": "Job's done! Now, the great Zelos\nwould really like to get home..."
  },
  {
   "id": "qtext.034c2",
@@ -1761,7 +1761,7 @@
   "id": "qtext.03fce",
   "box": "qtext",
   "jp": "おっと、$Iを持ってるって？\nんじゃ、俺さまにくんない？",
-  "en": "Whoa, you've got $I? How\nabout passing it my way?"
+  "en": "Whoa, you've got $I? How about\ngiving it to the great Zelos?"
  },
  {
   "id": "qtext.04004",
@@ -1821,7 +1821,7 @@
   "id": "qtext.04207",
   "box": "qtext",
   "jp": "おう、おめえ、$Iを\n持っていただろう？\nそいつを、俺様に譲りな！",
-  "en": "Hey, you had $I, didn't you?\nHand that over to yours truly!"
+  "en": "Hey, you had $I, didn't you? Hand\nthat over to the great Zelos!"
  },
  {
   "id": "qtext.04246",
@@ -2643,7 +2643,7 @@
   "id": "qtext.064ee",
   "box": "qtext",
   "jp": "ちょっと、ちょっと、少しは俺さまに\n花を持たせようとか思わないワケ〜？\nつまんね、帰るわ",
-  "en": "Hey, hey! Ever think of letting\na guy have his moment?\nYou're no fun. I'm going home."
+  "en": "Hey, hey! Ever think of letting the\ngreat Zelos have his moment?\nYou're no fun. I'm going home."
  },
  {
   "id": "qtext.06545",
@@ -2685,7 +2685,7 @@
   "id": "qtext.0673d",
   "box": "qtext",
   "jp": "ふう、あなたに勝つつもりはないけど、\nこれで少しでも自分を磨けたらいいわ。\nそれじゃ、私は戻るわね",
-  "en": "Whew. I didn't expect to beat\nyou. I just hope I learned\nsomething. I'll head back now."
+  "en": "Whew. I don't mean to beat you,\nbut I hope I've improved myself\neven a little. I'll head back now."
  },
  {
   "id": "qtext.0679e",
@@ -2847,7 +2847,7 @@
   "id": "qtext.06f20",
   "box": "qtext",
   "jp": "ひょっとして、前のは遊びで\n今から本気を出すとか…じゃないよね。\nえ、いや、ちょっと聞いただけだよ…",
-  "en": "You weren't just playing before,\nwere you? You're not about to\nget serious now? Uh, just asking..."
+  "en": "By any chance, was that just play before,\nand now you're getting serious...? No,\nright? Uh, I'm just asking..."
  },
  {
   "id": "qtext.06f83",
@@ -3477,7 +3477,7 @@
   "id": "qtext.0818f",
   "box": "qtext",
   "jp": "え〜、もう終わり？\n俺さま、これから見せ場だったってのによ。\n…なーんてな、早く帰ろうぜ",
-  "en": "Over already? But I was just\nabout to steal the show!\n...Kidding! Let's head back."
+  "en": "Over already? But the great\nZelos was just about to steal the\nshow! ...Kidding! Let's head back."
  },
  {
   "id": "qtext.081e6",
@@ -3513,7 +3513,7 @@
   "id": "qtext.082dd",
   "box": "qtext",
   "jp": "うん、イケる、イケる。\n前よりも、力を出せるようになってる。\nそれじゃ、船に帰ろう",
-  "en": "Yeah, that's more like it. I\ncan feel myself getting\nstronger. Back to the ship!"
+  "en": "Yeah, we can do it, we can do\nit! I can feel myself getting\nstronger. Back to the ship!"
  },
  {
   "id": "qtext.0832e",
@@ -3579,7 +3579,7 @@
   "id": "qtext.0856a",
   "box": "qtext",
   "jp": "強くなれたかしら？\nそのうち、お兄ちゃんを超えちゃうかも。\nそれじゃあ、帰りましょう",
-  "en": "Think I'm stronger now? One\nof these days I'll catch up to\nmy brother! Let's go home."
+  "en": "Think I'm stronger now? Before\nlong I might even surpass my\nbig brother! Let's go home."
  },
  {
   "id": "qtext.085bd",

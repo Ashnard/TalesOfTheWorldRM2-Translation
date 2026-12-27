@@ -168,12 +168,18 @@ def prepare(movie):
 def encode(movie, orig, ass, bitrate_kbps, raw_path):
     frames, keys = ffprobe_frames(orig)
     plog = TMP / f"{movie}_2pass"
+    vf = f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir=fonts"
+    if movie == "ev3003":  # replace the baked Japanese title card (frames 0-194) with English
+        vf = ("drawbox=x=110:y=88:w=260:h=82:color=black:t=fill:enable='lt(t,6.5)',"
+              "drawtext=fontfile=fonts/LiberationSans-Regular.ttf:text='One month later':"
+              "fontcolor=white:fontsize=36:x=(w-text_w)/2:y=(h-text_h)/2-6:enable='lt(t,6.5)',"
+              + vf)
     common = [
         str(FFMPEG), "-hide_banner", "-loglevel", "error", "-y", "-i", str(orig), "-an",
         "-c:v", "libx264", "-preset", "medium", "-b:v", f"{max(50, int(bitrate_kbps))}k",
         "-profile:v", "main", "-level", "2.1", "-pix_fmt", "yuv420p", "-r", "30000/1001",
         "-frames:v", str(len(frames)),
-        "-vf", f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir=fonts",
+        "-vf", vf,
         "-x264-params", "aud=1:bframes=0:scenecut=0:keyint=250:min-keyint=25:repeat-headers=1",
     ]
     for passn, out in (("1", TMP / f"{movie}_pass1.264"), ("2", raw_path)):

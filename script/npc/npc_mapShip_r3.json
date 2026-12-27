@@ -879,7 +879,7 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "早く、実物のラルヴァを見てみたいわねー。\nぐふふ、聞けば聞くほど面白そうだし♪",
-  "en": "I can't wait to see real ralva. Hee hee!\nThe more I hear, the better it sounds! ♪"
+  "en": "I can't wait to see real ralva. Gwehehe!\nThe more I hear, the better it sounds♪"
  },
  {
   "id": "npc_mapShip_r3.126",
@@ -1110,7 +1110,7 @@
   "speaker": "ハロルド",
   "box": "line",
   "jp": "ニアタ・モナドの修復は任せたわよ。\n私はここで研究があるから。\nんじゃ、よろしく〜",
-  "en": "I'm leaving the Niata Monad\nrepairs to you. I've got research\nto do here. Okay, have fun!"
+  "en": "I'm leaving the Niata Monad repairs\nto you. I've got research to do here.\nWell then, I'm counting on you!"
  },
  {
   "id": "npc_mapShip_r3.159",
@@ -1411,7 +1411,7 @@
   "speaker": "ジェイド",
   "box": "line",
   "jp": "潜水服は優しく取り扱ってくださいね。\nちょっとの損傷で、浸水や水圧で命を\n落とした者も少なくありませんから",
-  "en": "Do handle the diving suits gently. Even\nslight damage lets in water or pressure,\nand more than a few have died of it."
+  "en": "Do handle the diving suits gently. Even\nslight damage can flood it or crush you\nunder pressure; not a few have died of it."
  },
  {
   "id": "npc_mapShip_r3.202",

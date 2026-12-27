@@ -549,7 +549,7 @@
   "id": "quest.0618",
   "box": "quest_place",
   "jp": "２層目の穢れ流しの場",
-  "en": "Purification Grounds, Level 2"
+  "en": "Place of Cleansing, Level 2"
  },
  {
   "id": "quest.0630",
@@ -3885,7 +3885,7 @@
   "id": "quest.2a98",
   "box": "quest_title",
   "jp": "穢れ流しの場の定期調査",
-  "en": "Survey Purification Grounds"
+  "en": "Inspect the Place of Cleansing"
  },
  {
   "id": "quest.2ab0",
@@ -3903,7 +3903,7 @@
   "id": "quest.2acc",
   "box": "quest_place",
   "jp": "２層目の穢れ流しの場",
-  "en": "Purification Grounds, Level 2"
+  "en": "Place of Cleansing, Level 2"
  },
  {
   "id": "quest.2ae4",
@@ -9567,7 +9567,7 @@
   "id": "quest.6558",
   "box": "quest_title",
   "jp": "オパールの原石の採掘",
-  "en": "Mine Raw Opal"
+  "en": "Mine Rough Opal"
  },
  {
   "id": "quest.6570",
