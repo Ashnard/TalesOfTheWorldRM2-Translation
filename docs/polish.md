@@ -26,8 +26,10 @@
       their list (character creation, puzzle screens, equipment, crafting, rooms, prompts); verify the inferred ones on screen in QA
 - [ ] Labels that got the width of the rest of their table (`fit.py` peers): see them on screen
 - [x] Menu wording restored where it fits: "One-Handed Sword", "Two-Handed Sword", "Tactics", "Boss:"; full terms kept
-- [ ] Credits: name readings are from memory; check 431508 431584 4315a8 431710 43184c 431968 431b74 431c20 431c40 431db4
-      431eb4 431f98 4323d4 and companies 43172c 43176c 431ca4 4324a0 4324cc
+- [x] Credits: name readings checked against the MS Wiki RM2 staff romanizations, ANN/Weblio/MobyGames/GDRI and
+       fixed in `work/review/credits_fix.tsv` (Ueoka, Dai, Matsutake, Murase, Suetsugu, Chou, Sakaue,
+       Matsumoto, Mizumura, Ohdate, Yanagisawa, Oyama, Iuchi, OeRSTED Inc.); companies checked (Onkio Haus
+       Inc., X-One Co., Ltd., OeRSTED Inc., Monaca Inc.)
 - [x] Labels clipped to Japanese width: effects, arena conditions and "Drill:" names kept within their own-width fields (fit.py check 0)
 - [ ] Not seen on screen: arena mission list, skit titles, battle music list
 - [x] Arte names checked against official Tales spellings (Rising Phoenix, Thunder Tiger, etc.)

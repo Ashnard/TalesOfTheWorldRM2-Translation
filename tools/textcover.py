@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 TAG = re.compile(r"\[([0-9A-Za-z_.]+)\]")
 
 
-def shown_ids(cover_dir):
+def shown_ids(cover_dir, known=()):
+    """Ids drawn in a marker tour; boot-pool logs carry the bare hex address, i.e. boot.<hex>."""
     shown = set()
     for p in sorted(Path(cover_dir).rglob("*.json")):
         try:
@@ -36,8 +37,8 @@ def shown_ids(cover_dir):
                 continue
             for tag in TAG.findall(s):
                 shown.add(tag)
-                if tag.startswith("boot."):
-                    shown.add(tag)
+                if f"boot.{tag}" in known:
+                    shown.add(f"boot.{tag}")
     return shown
 
 
@@ -47,9 +48,9 @@ def main():
     ap.add_argument("strings", nargs="?")
     ap.add_argument("--waive", default="docs/text_unshown.tsv")
     a = ap.parse_args()
-    shown = shown_ids(a.cover)
     idx = batches.index()
     ids = {k: e for k, e in idx.items() if e.get("jp")}
+    shown = shown_ids(a.cover, ids)
     waived = {}
     wp = ROOT / a.waive
     if wp.exists():
