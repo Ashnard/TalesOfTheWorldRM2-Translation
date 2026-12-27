@@ -27,7 +27,7 @@
   "id": "qsummary.007db",
   "box": "qsummary",
   "jp": "ウチで使てた、ハロルドという奴を\n探し出してくれゾな。\nこっちはそのハロルドに、\n謝罪と賠償を請求しないとならん\nゾなよ！\n大至急頼んだゾな。",
-  "en": "Find Harold, who used to work\nfor me! I demand an apology AND\ncompensation! Make it quick!"
+  "en": "Find a fellow named Harold who\nused to work for us, you hear!\nWe've got to demand an apology\nand compensation from that Harold,\nyou hear! Make it quick, you hear!"
  },
  {
   "id": "qsummary.00865",
@@ -111,7 +111,7 @@
   "id": "qsummary.0108e",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、一つ目の\nＡ・アンテナが完成したわ。\nこれをモスコビー砂漠２層目の\n太陽の門に設置してきてちょうだい。",
-  "en": "The first A-Antenna for making a gate\nto the spirit world is finished. Go set\nit up at the Gate of the Sun, on Level\n2 of the Moscobe Desert, will you?"
+  "en": "The first Aether Antenna for making a\ngate to the spirit world is finished. Go\nset it up at the Gate of the Sun, on\nLevel 2 of the Moscobe Desert, will you?"
  },
  {
   "id": "qsummary.0110a",
@@ -123,7 +123,7 @@
   "id": "qsummary.01197",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、二つ目の\nＡ・アンテナが完成したわ。\nこれを獄門洞の黄泉の国へ続く\n２層目の黄泉の門に\n設置してきてちょうだい。",
-  "en": "The second A-Antenna for making a\ngate to the spirit world is finished. Go\nset it up in Gokumondou, at the Gate of\nthe Underworld on Level 2 that leads\nto the land of the dead, will you?"
+  "en": "The second Aether Antenna for making\na gate to the spirit world is finished.\nGo set it up in Gokumondou, at the\nGate of the Underworld on Level 2 that\nleads to the land of the dead, will you?"
  },
  {
   "id": "qsummary.0121c",
@@ -135,7 +135,7 @@
   "id": "qsummary.0129c",
   "box": "qsummary",
   "jp": "精霊界へのゲートを作る、最後の\nＡ・アンテナが完成したわよ。\nこれを、ガレット森林区\n２層目の穢れ流しの場に\n設置してきてちょうだい。",
-  "en": "The last A-Antenna for making a gate\nto the spirit world is finished! Go set\nit up in Galette Forest, at the Place\nof Cleansing on Level 2, will you?"
+  "en": "The last Aether Antenna for making a\ngate to the spirit world is finished! Go\nset it up in Galette Forest, at the Place\nof Cleansing on Level 2, will you?"
  },
  {
   "id": "qsummary.0131f",
@@ -189,13 +189,13 @@
   "id": "qsummary.01983",
   "box": "qsummary",
   "jp": "$Dの\n$Sにいる$Mが、\nうちの畑を荒らして困ってるんじゃ。\nどうかうちの畑を荒らさないように\n$Mをこらしめてくれ。",
-  "en": "My fields keep gettin' ravaged by the\n$M from $D\n($S), and I'm at my wits'\nend. Please, teach them $M\na lesson so they'll leave my fields be."
+  "en": "My fields keep gettin' ravaged by\nthe $M from $D ($S), and I'm at my wits'\nend. Please, teach the $M a lesson\nso they'll leave my fields be."
  },
  {
   "id": "qsummary.019f0",
   "box": "qsummary",
   "jp": "村の近くの$Dの\n$Mが、\n村じゅうの畑を荒らして困ってるんじゃ。\nどうか村の畑を荒らさないように\n$Sにいる$Mを\nこらしめてくれ。",
-  "en": "Every field in our village keeps\ngettin' ravaged by the $M\nfrom $D nearby, and\nwe're at our wits' end. Please, go to\n$S and teach them\n$M a lesson so they'll\nleave the village fields be."
+  "en": "Every field in our village keeps\ngettin' ravaged by the $M from $D nearby,\nand we're at our wits' end. Please,\ngo to $S and teach the $M a lesson so\nthey'll leave the village fields be."
  },
  {
   "id": "qsummary.01a6a",
@@ -405,7 +405,7 @@
   "id": "qsummary.0308d",
   "box": "qsummary",
   "jp": "「$I」。\n世に伝わる「四大奇跡水」がひとつとされ\n大変、貴重な物じゃ。\n$N杯も集めるのは至難の業じゃが…。\nどうじゃ、出来るか？\n挑むなら、$Dの\n$Sを隈なく探してみぃ。",
-  "en": "\"$I\". It's one of the \"Four\nMiracle Waters\" of legend, and a most\nprecious thing. To gather $N cups is no\nmean feat... What do you say, can you do\nit? If you're up to it, search every nook\nof $D ($S)."
+  "en": "\"$I\". It's one of the \"Four Miracle\nWaters\" of legend, and a most\nprecious thing, I tell you. To gather $N\ncups is no mean feat, I'll grant... Well,\ncan you do it? If you've the stomach\nfor it, search every nook of $D ($S), eh?"
  },
  {
   "id": "qsummary.03130",
@@ -735,7 +735,7 @@
   "id": "qsummary.0564d",
   "box": "qsummary",
   "jp": "$Dの$Sにいる\n$Mが持つ$Iを、\n取ってきてもらいたいんじゃよ。\n他人が、偉大なるコレクターのワシより\n良い物を持っておるのが許せなくてな。\nこの前も、あやつが…、オッホン。\n頼んだぞぃ。",
-  "en": "I want you to go and get\n$I, carried by the\n$M in $D\n($S). I can't abide anyone\nowning something finer than I, the great\ncollector, have. Why, just the other day,\nthat rascal... Ahem! I'm counting on you."
+  "en": "I want you to fetch me $I, carried by\nthe $M in $D ($S), I do. I can't abide anyone\nowning something finer than I, the\ngreat collector, have, I can't. Why,\njust the other day, that rascal...\nAhem! I'm counting on you, see?"
  },
  {
   "id": "qsummary.05700",
@@ -1029,7 +1029,7 @@
   "id": "qsummary.07486",
   "box": "qsummary",
   "jp": "$Dを荒らす\n$Mの討伐だぜ！\nそうだなぁ、$N体くらい片付けりゃあ\n大丈夫なんじゃねーの？\nま、俺さまのハニー達からの頼みとあっちゃあ\n断れるはずもねえな！\nでひゃひゃひゃ！",
-  "en": "We're after the $M tearing up $D! Take\nout, oh, $N and that oughta do it.\nMy honeys asked, and how could I\nsay no to them? Heh heh heh!"
+  "en": "We're after the $M tearing up $D! Take\nout, oh, $N and that oughta do it. My\nsweet honeys asked, and how could\nthe great Zelos say no? Deh heh heh!"
  },
  {
   "id": "qsummary.0752b",
@@ -1137,13 +1137,13 @@
   "id": "qsummary.08229",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「魔法騎士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※魔法剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Magic Knight. Face this trial alone.\nQuest for the Magic Knight class only."
+  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Magic Knight. Face this trial alone.\nQuest for the Spellblade class only."
  },
  {
   "id": "qsummary.0831d",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「小覇王」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※格闘家専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and it\nshall recognize you as its master, the\nLittle Conqueror. Face this trial alone.\nQuest for the Martial Artist class only."
+  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Little Conqueror. Face this trial\nalone. Quest for the Fighter class only."
  },
  {
   "id": "qsummary.0840d",
@@ -1185,13 +1185,13 @@
   "id": "qsummary.089a1",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「二天剣士」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※双剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and it\nshall recognize you as its master, the\nTwin Heavens. Face this trial alone.\nQuest for the Dual Swordsman class only."
+  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and it\nshall recognize you as its master, the\nTwin Heavens. Face this trial alone.\nQuest for the Dual Blade class only."
  },
  {
   "id": "qsummary.08a93",
   "box": "qsummary",
   "jp": "現出したレディアントは、\nお前が主として相応しいか否かを試す。\n$Dの$Sへ向かえ。\nそこで待つ「$M」を討てれば、\nお前は見事、そのレディアントの主\n「処刑執行人」として認められるだろう。\n但し、試練に行くのはお前一人だ。　いいな。\n※大剣士専用クエスト",
-  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and it\nshall recognize you as its master, the\nExecutioner. Face this trial alone. Quest\nfor the Great Swordsman class only."
+  "en": "The Radiant gear has appeared to test\nyour worth. Go to $D ($S). Slay $M there, and\nit shall recognize you as its master,\nthe Executioner. Face this trial alone.\nQuest for the Great Blade class only."
  },
  {
   "id": "qsummary.08b87",

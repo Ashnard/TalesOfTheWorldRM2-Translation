@@ -1,0 +1,2 @@
+# Japanese intentionally left in the build (jp_left --known). Empty: all referenced text is English.
+# Unreferenced old bytes in moved-string holes are not scanned; developers' debug-room maps are out of scope.

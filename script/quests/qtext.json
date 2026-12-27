@@ -2121,7 +2121,7 @@
   "id": "qtext.04c7c",
   "box": "qtext",
   "jp": "ここを調査するのよ。\nそれじゃ、始めましょ",
-  "en": "This is where we're surveying.\nWell then, let's begin."
+  "en": "This is where we'll do our survey.\nWell then, shall we begin?"
  },
  {
   "id": "qtext.04ca6",
@@ -2175,7 +2175,7 @@
   "id": "qtext.04e8f",
   "box": "qtext",
   "jp": "来てくれてありがとうな。\nじゃ、手合わせを頼むぜ",
-  "en": "Thanks for coming. Now,\nlet's have that match."
+  "en": "Thanks for comin'. Now,\nlet's have that match."
  },
  {
   "id": "qtext.04ebf",
@@ -2217,7 +2217,7 @@
   "id": "qtext.04fe1",
   "box": "qtext",
   "jp": "来てくれたわね。\nじゃあ、さっさと始めましょ。\n遠慮とか、いらないから☆",
-  "en": "Oh, you came. Then let's get right\nto it, quick. No need to hold back!"
+  "en": "Oh, you came. Then let's get right to\nit, shall we? No need to hold back!"
  },
  {
   "id": "qtext.05028",
@@ -2241,13 +2241,13 @@
   "id": "qtext.050da",
   "box": "qtext",
   "jp": "たまには訓練がてらに\nこんなのもいいだろ？\nそれじゃ、正々堂々やろうじゃないか",
-  "en": "Once in a while, a little of this makes\ngood training, right? Well then, let's\nhave a fair and square match."
+  "en": "Once in a while, something like this\nmakes for good training, right? Well\nthen, let's have a fair and square match."
  },
  {
   "id": "qtext.05127",
   "box": "qtext",
   "jp": "待ってたよ。\nそれじゃ、準備はいい？\nさっそく、行くね！",
-  "en": "I've been waiting! Well then, are\nyou ready? Let's go right now!"
+  "en": "I've been waiting! Well then, are\nyou ready? Here I go, right now!"
  },
  {
   "id": "qtext.0515e",
@@ -2271,7 +2271,7 @@
   "id": "qtext.05216",
   "box": "qtext",
   "jp": "えっと、言っておくけど、これは\n競技みたいなものだから…。\nぼ、ぼくはあくまで仲間なんだからね！！",
-  "en": "Um, just so you know, this\nis like a contest... I-I'm still\nyour teammate, got it!!"
+  "en": "Um, just so you know, this\nis like a contest... I-I'm only\nyour teammate, got it!!"
  },
  {
   "id": "qtext.05277",
@@ -2307,7 +2307,7 @@
   "id": "qtext.053fe",
   "box": "qtext",
   "jp": "お待ちしておりました…。\nでは、お手合わせ願います",
-  "en": "I have been waiting... Now then,\nplease favor me with a match."
+  "en": "I have been waiting... Now then,\nplease do me the honor of a match."
  },
  {
   "id": "qtext.05430",
@@ -2397,7 +2397,7 @@
   "id": "qtext.0577c",
   "box": "qtext",
   "jp": "来たわね。\n本気で来てもよくってよ。\nその方がいい訓練になるから",
-  "en": "You came. You may come\nat me seriously. It makes\nfor better training that way."
+  "en": "You came. You may come at me\nwith everything you've got. It\nmakes for better training that way."
  },
  {
   "id": "qtext.057bb",
@@ -2415,7 +2415,7 @@
   "id": "qtext.05873",
   "box": "qtext",
   "jp": "ガハハハ、待っていたぜえ！\nハデにショウタイムといこうじゃねえか",
-  "en": "Gahahaha! I've been waiting for this!\nLet's put on a flashy showtime!"
+  "en": "Gahahaha! I've been waiting for\nthis! Let's have a flashy showtime!"
  },
  {
   "id": "qtext.058b3",
@@ -2511,7 +2511,7 @@
   "id": "qtext.05d45",
   "box": "qtext",
   "jp": "相手してくれてありがとう！\n英雄への道のりは、まだ遠いな。\nじゃ、船へ帰るよ！",
-  "en": "Thanks for the match! The road to\nbecoming a hero is still long. Well\nthen, I'm heading back to the ship!"
+  "en": "Thanks for the match! I still have a\nlong way to go before I'm a hero. Well\nthen, I'm heading back to the ship!"
  },
  {
   "id": "qtext.05d92",
@@ -2607,7 +2607,7 @@
   "id": "qtext.062d9",
   "box": "qtext",
   "jp": "…負けちまったか。\n面白くねぇから、俺は帰るぜ",
-  "en": "...I lost, huh. This isn't any\nfun, so I'm heading back."
+  "en": "...I lost, huh. This ain't any\nfun, so I'm heading back."
  },
  {
   "id": "qtext.06307",

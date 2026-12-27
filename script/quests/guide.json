@@ -1311,7 +1311,7 @@
   "id": "guide.124b",
   "box": "guide_body",
   "jp": "格闘家や一部のキャラクターは\n「投げ」技が可能です。\n　\n投げは、敵がダウン状態の時に敵の足元や\n特定の位置でしか使用できません。\n　\n決まれば強力な追い討ち攻撃ですが、\n使う場面を見極めて使って行きましょう。",
-  "en": "Martial Artists and certain\ncharacters can throw a downed enemy.\nStand at the foe's feet or in the\nrequired position. A throw makes a\npowerful follow-up when the opening\nis right."
+  "en": "Fighters and certain characters can throw a\ndowned enemy. Stand at the foe's feet or in\nthe required position. A throw makes a\npowerful follow-up when the opening is right."
  },
  {
   "id": "guide.125t",
@@ -1767,7 +1767,7 @@
   "id": "guide.167t",
   "box": "guide_title",
   "jp": "格闘家",
-  "en": "Martial Artist"
+  "en": "Fighter"
  },
  {
   "id": "guide.167b",
@@ -1833,7 +1833,7 @@
   "id": "guide.173t",
   "box": "guide_title",
   "jp": "双剣士",
-  "en": "Dual Swordsman"
+  "en": "Dual Blade"
  },
  {
   "id": "guide.173b",
@@ -1845,7 +1845,7 @@
   "id": "guide.174t",
   "box": "guide_title",
   "jp": "大剣士",
-  "en": "Great Swordsman"
+  "en": "Great Blade"
  },
  {
   "id": "guide.174b",
@@ -1875,7 +1875,7 @@
   "id": "guide.176b",
   "box": "guide_body",
   "jp": "格闘家+僧侶の派生クラス。\n　\n格闘術と気の力による回復術を併せ持った\nバランスの良いハイブリッドクラス。",
-  "en": "Combines Martial Artist and Priest.\nBalances hand-to-hand combat with\nhealing through the power of ki."
+  "en": "Combines Fighter and Priest.\nBalances hand-to-hand combat with\nhealing through the power of ki."
  },
  {
   "id": "guide.177t",
@@ -1887,13 +1887,13 @@
   "id": "guide.177b",
   "box": "guide_body",
   "jp": "戦士+大剣士+僧侶の派生クラス。\n　\n大剣士の攻撃力と僧侶の回復術を兼ね備える。\n　\n大剣による切り込みの力と、いざと言う時の回復術は\nパーティの守護者とも呼べる存在だろう。",
-  "en": "Draws on Warrior, Great Swordsman and\nPriest. Charges in with a greatsword\nand heals allies in a pinch. A true\nguardian of the party."
+  "en": "Draws on Warrior, Great Blade and Priest.\nCharges in with a greatsword and heals allies\nin a pinch. A true guardian of the party."
  },
  {
   "id": "guide.178t",
   "box": "guide_title",
   "jp": "魔法剣士",
-  "en": "Magic Knight"
+  "en": "Spellblade"
  },
  {
   "id": "guide.178b",
@@ -1923,7 +1923,7 @@
   "id": "guide.180b",
   "box": "guide_body",
   "jp": "格闘家+剣士+狩人の派生クラス。\n　\n忍術と呼ばれる特殊な体術を駆使して戦う。\n　\nすばやい動きとトリッキーな技が多く、\nその戦闘能力は未知数。",
-  "en": "Draws on Martial Artist, Swordsman\nand Hunter. This swift fighter uses\nunusual physical techniques called\nninjutsu. Its tricky artes make its\nfull potential hard to gauge."
+  "en": "Draws on Fighter, Swordsman and Hunter.\nThis swift fighter uses unusual physical\ntechniques called ninjutsu. Its tricky artes\nmake its full potential hard to gauge."
  },
  {
   "id": "guide.181t",
@@ -1965,7 +1965,7 @@
   "id": "guide.184b",
   "box": "guide_body",
   "jp": "「ダウンロード傭兵」とは、連動サイトから\nダウンロードした「他プレイヤーのキャラ」の事で、\nバンエルティア号の展望室で待機しています。\nダウンロード傭兵は、その人のキャラクターの\nLVや思考を引き継いでいるキャラクターです。\n自分のパーティに加える事ができますが、\n自分よりLVが１１以上高いキャラクターは雇えません。\nまた、傭兵が持つスキルには、効果が出るスキルと\n出ないスキルがあるので見極めましょう。\n　\n様々な装備、スキルなどで強化されたキャラクターを\nアップロード、ダウンロードして楽しみましょう。",
-  "en": "Download other players' characters\nfrom the companion site. They wait in\nthe Van Eltia's observation room and\nretain their level and tactics.\nHire mercenaries up to ten levels\nabove you. Some of their skills have\nno effect when hired. Try sharing\ncharacters with different equipment\nand skills."
+  "en": "Download other players' characters from\nthe companion site. They wait in the Van\nEltia's Lookout and retain their level and\ntactics. Hire mercenaries up to ten levels\nabove you. Some of their skills have no\neffect when hired. Try sharing characters\nwith different equipment and skills."
  },
  {
   "id": "guide.185t",
@@ -1977,6 +1977,6 @@
   "id": "guide.185b",
   "box": "guide_body",
   "jp": "「ＥＸダンジョン」と呼ばれる\n隠されたダンジョンがあります。\nダウンロード傭兵だけが、その入り口を知っていて、\n一度だけ、そのダンジョンに案内してくれます。\n　\n展望室にいるダウンロード傭兵に話しかけると、\nその傭兵が加わったパーティで\nＥＸダンジョンへの冒険が始まります。\n　\nＥＸダンジョンでは、よりレアなアイテムの入手が\n期待できますが、さらなる強敵が待ち構えています。\n準備を整えてから挑みましょう。",
-  "en": "Only download mercenaries know the\nway to hidden EX dungeons. Each can\nguide you there once. Talk to one in\nthe observation room to enter with\nthat mercenary in your party.\nRare treasures and powerful enemies\nawait. Prepare before setting out."
+  "en": "Only download mercenaries know the way\nto hidden EX dungeons. Each can guide\nyou there once. Talk to one in the\nLookout to enter with that mercenary in\nyour party. Rare treasures and powerful\nenemies await. Prepare before setting out."
  }
 ]

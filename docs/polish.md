@@ -1,25 +1,25 @@
 # Polish
 
-## Reviewer pass minors (deferred)
-- [ ] b001 / ev0003.003: hedge かねません ("may well weep", not "will be weeping")
-- [ ] b001 / ev0003.006: Chat's 皆さんの責任 -> "your own responsibility"
-- [ ] b001 / ev0005.001: "lacks too much for piracy" awkward; tidy trailing "really"
-- [ ] b001 / ev0007.009: "See, Illia?" -> "Come on, Illia. You should say hello too."
-- [ ] b001 / ev0008.009: "I look forward to working with you!" stiff for Rubia
-- [ ] b001 / ev0009.008: Panille's humble singular "I'm imposing on their kindness..."
-- [ ] b001 / ev0012_1.003: Illia's laugh "Gwehehehehe!" overlaps Harold's "Gwehehe"
-- [ ] b001 / ev0013_1.000: "hardly ever" weakens なかった ("never")
-- [ ] b050 / qtext.04c7c: feminine のよ/ましょ flattened
-- [ ] b050 / qtext.04e8f: rough な/ぜ softened ("comin'")
-- [ ] b050 / qtext.062d9: rough ねぇ/ぜ softened ("ain't")
-- [ ] b050 / qtext.0577c: "come at me seriously" -> "with everything you've got"
-- [ ] b050 / qtext.05873: "put on a flashy showtime!" awkward collocation
-- [ ] b050 / qtext.053fe: "please favor me with a match" -> "do me the honor of a match"
-- [ ] b050 / qtext.04fe1: "get right to it, quick" redundant; star dropped
-- [ ] b050 / qtext.05216: あくまで is "only/just", not "still"
-- [ ] b050 / qtext.050da: awkward "a little of this makes good training"; adds "a little"
-- [ ] b050 / qtext.05127: 行くね is "Here I go", not "Let's go"
-- [ ] b050 / qtext.05d45: literal calque "road ... is still long"
+## Reviewer pass minors (fixed)
+- [x] b001 / ev0003.003: hedge かねません -> "may well weep"
+- [x] b001 / ev0003.006: Chat's 皆さんの責任 -> "your own responsibility"
+- [x] b001 / ev0005.001: rephrased; fits three lines
+- [x] b001 / ev0007.009: "Come on, Illia. You should say hello too."
+- [x] b001 / ev0008.009: Rubia's "I hope we get along!"
+- [x] b001 / ev0009.008: Panille's humble singular "I'm imposing on their kindness..."
+- [x] b001 / ev0012_1.003: Illia's laugh "Gyi-hi-hi-hi!"
+- [x] b001 / ev0013_1.000: "I never let go of this book..."
+- [x] b050 / qtext.04c7c: kept feminine のよ/ましょ as "shall we begin?"
+- [x] b050 / qtext.04e8f: rough な/ぜ -> "comin'"
+- [x] b050 / qtext.062d9: rough ねぇ/ぜ -> "ain't"
+- [x] b050 / qtext.0577c: "with everything you've got"
+- [x] b050 / qtext.05873: "flashy showtime" collocation fixed
+- [x] b050 / qtext.053fe: "do me the honor of a match"
+- [x] b050 / qtext.04fe1: "get right to it, shall we?"
+- [x] b050 / qtext.05216: あくまで -> "only your teammate"
+- [x] b050 / qtext.050da: training line rephrased
+- [x] b050 / qtext.05127: "Here I go, right now!"
+- [x] b050 / qtext.05d45: "I still have a long way to go before I'm a hero."
 
 ## From wave 1 (items, artes, menus)
 - [x] Menu labels once held in Japanese (`work/tl/held.tsv`): translated and mapped to measured boxes or the field of
