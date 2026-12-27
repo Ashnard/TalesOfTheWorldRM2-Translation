@@ -48,6 +48,11 @@ def main():
     if (text.wait() | fit.wait() | lint.wait() or not ok or seen["script"] != 1653 or not tests()
             or not media()):
         sys.exit(1)
+    built = ROOT / "build/tow_rm2_en.iso"
+    if built.is_file():
+        r = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/romdiff.py")], cwd=ROOT)
+        if r.returncode:
+            sys.exit(1)
 
 
 if __name__ == "__main__":

@@ -53,7 +53,10 @@
 - [x] Arena menu, shop and ship names checked against talk/menu tables by QA tours
 - [x] 科学部屋: Science Lab everywhere (part 4 of the story wrote "science room"; checked all 科学部屋 lines now say Science Lab)
 - [x] Niata's riddle repeats the seed instruction word for word in ev1306_1.005 and ev1504.006, and the volcano instruction in ev1306_1.007 and ev1809.000.
-- [ ] ev2706/ev2204/ev2606: speaker labels name someone else (negativity of Anise and Chloe, Pasca Kanonno); see the labels on screen
+- [x] ev2706/ev2204/ev2606: on-screen labels checked in the emulator: the negativity of Anise shows "Anise?"
+      (normal Anise is "Anise"), the negativity of Chloe shows "Chloe?", and the Echo Flower memory shows
+      "Pasca Kanonno". All labels are English and intended; the script JSON speaker names (Receptionist /
+      Pasca Kanonno / Echo Flower) are extraction metadata, not drawn text.
 - [x] cv13_05.004-006 "a perfect gentleman" and cv18_04 Asch lines resolved in current text (neutral "good person"/"the person who was hurt")
 - [x] Menu names in sq009_09_032/034 match final menu labels ("Weapon Boosting", "Change Battle Music")
 - [x] Softened/shortened lines: intentional voice/register choices kept (cv25_04.004, cv27_01.003, cv29_02.019, cv25_01.003, cv30_04.003)
