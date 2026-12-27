@@ -63,6 +63,19 @@ def catalog():
 
 
 def wrap(paragraph, units, chars=None):
+    # Narrow the measure only while the line count stays constant. Avoid
+    # leaving a single short word at the bottom of a dialogue box.
+    best = fill(paragraph, units, chars)
+    if "\n" in best:
+        for room in range(units - 6, 0, -6):
+            trial = fill(paragraph, room, chars)
+            if trial.count("\n") != best.count("\n"):
+                break
+            best = trial
+    return best
+
+
+def fill(paragraph, units, chars):
     # Preserve intentional spacing except at a generated line break.
     out, end = [""], 0
     for token in WORD.finditer(paragraph):
@@ -102,6 +115,8 @@ def render(entry, group, row):
     if raw.count("#") != jp.count("#") and group.startswith("arena"):
         raise ValueError("arena line separators differ")
     units, _ = fit.limit(entry, group)
+    if group == "guide_body":
+        units = min(units, 300)
     value = "".join(x if x in ("\n", "$p", "#") else wrap(x, units, fit.CHAR_LIMIT.get(group))
                     for x in re.split(r"(\n|\$p|#)", raw))
     if group == "recap":

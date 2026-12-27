@@ -114,13 +114,12 @@ def boot_member(name):
 
 # --- redraws ----------------------------------------------------------------
 
-def redraw_telop(orig):
+def redraw_telop(orig, text="— Meanwhile —"):
     img = orig.copy()
     a = np.asarray(img).copy()
     bg = tuple(int(v) for v in a[2, 2])
     d = ImageDraw.Draw(img)
     d.rectangle((180, 122, 300, 150), fill=bg)
-    text = "— Meanwhile —"
     size = fit_size(F_BODY, text, 200, 18, 20, 8)
     paste_text(img, text, (120, 122, 360, 150), F_BODY, size, WHITE)
     return img

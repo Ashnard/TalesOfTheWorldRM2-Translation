@@ -4,6 +4,7 @@ Fuente española verificada en PPSSPP. **Todavía no hay un parche en español.*
 y usará la versión inglesa 1.0 como referencia. El objetivo es aplicar un solo parche al disco japonés.
 
 - [Plan y criterios de aceptación](PLAN.es-419.md)
+- [Piloto de 120 entradas para revisión](docs/es-419/piloto/revision.html)
 - [Pruebas de la fuente y capturas](docs/es-419/fuente.md)
 - [Flujo de traducción y pruebas de los tres borradores](docs/es-419/flujo.md)
 - [Estado de la traducción](docs/es-419/status.json)

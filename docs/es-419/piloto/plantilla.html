@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-419"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radiant Mythology 2 · Piloto de traducción</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1160px;background:#f6f4ee;color:#192f38;font:16px/1.55 system-ui;padding:0 3vw 80px}
+main{background:#123c43;color:#fff;padding:34px;border-bottom:5px solid #d5ac5b}main p{max-width:760px}
+h1,h2{font-family:Georgia,serif;line-height:1.1}h1{font-size:clamp(32px,5vw,56px);margin:16px 0}h2{font-size:29px;margin:42px 0 14px}
+small{color:#f7d594;letter-spacing:2px;font-weight:700}a{color:inherit}
+summary{cursor:pointer;font-weight:700;padding:14px 0}details{border-bottom:1px solid #b7c6c4}
+nav{position:sticky;top:0;background:#f6f4ee;padding:12px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;z-index:2}
+input,select,button{border:1px solid #bbc7c5;border-radius:5px;padding:9px;font:inherit;min-width:0}
+button{background:#14565b;color:#fff;cursor:pointer}nav input{flex:1}article{background:white;margin:12px 0;padding:16px;border:1px solid #deded8;border-radius:8px}
+header{color:#51646e;font:14px/1.6 monospace}header b{color:#9d551e;margin:0 12px}
+.trio,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trio p{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px;font-size:15px;margin:6px 0}
+.trio p:last-child{color:#0d4541;background:#eaf4ef;font-weight:600;font-size:16px}
+.trio p:before{display:block;font:600 11px system-ui;letter-spacing:1.5px;margin-bottom:8px;color:#657874}
+p[lang=ja]:before{content:"JAPONÉS"}p[lang=en]:before{content:"INGLÉS"}p[lang=es]:before{content:"ESPAÑOL LATAM"}
+article input{width:100%;border:0;border-top:1px solid #eee;font-size:14px}article input:focus{outline:2px solid #157b74}
+.gallery{grid-template-columns:repeat(2,1fr)}img,video{display:block;width:100%;max-width:480px}figure{margin:0}figcaption{font-size:14px;margin:6px 0 14px}
+@media(max-width:760px){.trio,.gallery{display:block}nav{position:static}nav input{flex-basis:100%}main{padding:20px}}
+@media print{nav,input,details{display:none}article{break-inside:avoid}}
+</style>
+<main><small>RADIANT MYTHOLOGY 2 &nbsp; / &nbsp; ES-419</small>
+<h1>Un gremio de niños</h1>
+<p>120 borradores para revisar el tono, los términos y el espacio disponible. El español conserva los saltos de línea de la vista previa. La columna inglesa sirve de referencia para comparar con el original japonés.</p>
+<a href="#media">Ver capturas y subtítulos</a> &nbsp; · &nbsp; <a href="#textos">Leer los diálogos</a></main>
+<details open><summary>Decisiones para la revisión</summary>
+<ul><li><b>Voces.</b> Kanonno habla con calidez. Chat da órdenes con cortesía y se toma su cargo muy en serio. ¿Funciona el remate de Keele en ev0003.008?</li>
+<li><b>Gremio.</b> Usamos «encargo» en conversación y «misión» en la interfaz. La propuesta distingue lo que pide el cliente de lo que acepta el grupo.</li>
+<li><b>Menús.</b> «Creación» para fabricar objetos, «Bestiario» para la lista de monstruos y «Tablilla» para la tablilla de los espíritus. «Balance» cabe en el título de resultados de ocho bytes.</li>
+<li><b>Nombres.</b> Se conservan Van Eltia, Grandmanier y los nombres de personajes. Proponemos «cueva de Amer», «mina de Perry» y «ralva» como sustantivo común.</li></ul>
+<p>○○ representa el nombre del protagonista. El juego sustituye %s por un nombre y $S por una ubicación. Algunas líneas son variantes y no se ven en la misma partida.</p></details>
+<details id="media"><summary>Capturas de PPSSPP, textura y película</summary>
+<p>La vista previa conserva el japonés fuera de la muestra. La textura y el video sin audio se presentan por separado.</p>
+<div class="gallery">
+<figure><img src="historia.png" alt="Diálogo"><figcaption>Historia · Chat</figcaption></figure>
+<figure><img src="charla.png" alt="Charla"><figcaption>Charla · El sushi de Suzu</figcaption></figure>
+<figure><img src="menu.png" alt="Menú"><figcaption>Menú principal</figcaption></figure>
+<figure><img src="combate.png" alt="Combate"><figcaption>Combate</figcaption></figure>
+<figure><img src="guia.png" alt="Guía"><figcaption>Guía · Controles</figcaption></figure>
+<figure><img src="mientras.png" alt="Mientras tanto"><figcaption>Transición · Textura de prueba</figcaption></figure>
+<figure><video controls preload="none" src="../../../work/es-419/pilot/ev0012.mp4"></video><figcaption>Cuatro subtítulos · 19,56 segundos</figcaption></figure>
+</div></details>
+<p id="textos">Escribe tus sugerencias debajo de cada entrada o indica el ID en el chat. Descarga tus notas antes de cerrar o recargar la página. No se envían automáticamente.</p>
+<nav><select aria-label="Categoría"><option value="">Todas las categorías</option><!--options--></select>
+<input type="search" aria-label="Buscar" placeholder="Buscar texto, personaje o ID"><output>120 / 120</output>
+<button>Descargar notas (0)</button></nav>
+<!--entries-->
+<script>
+const all=[...document.querySelectorAll('article')], part=document.querySelector('select'), q=document.querySelector('nav input'), button=document.querySelector('button');
+function filter(){
+ let count=0;
+ for(const row of all){
+  row.hidden=!!((part.value && row.dataset.part!==part.value)||!row.textContent.toLowerCase().includes(q.value.trim().toLowerCase()));
+  if(!row.hidden)count++;
+ }
+ for(const h of document.querySelectorAll('h2')){
+  let a=h.nextElementSibling;h.hidden=true;
+  while(a && a.tagName==='ARTICLE'){if(!a.hidden){h.hidden=false;break}a=a.nextElementSibling}
+ }
+ document.querySelector('output').value=count+' / 120';
+}
+part.onchange=q.oninput=filter;
+const notes=()=>all.filter(r=>r.querySelector('input').value.trim()).map(r=>r.id+'\t'+r.querySelector('input').value);
+document.addEventListener('input',()=>button.textContent='Descargar notas ('+notes().length+')');
+button.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([notes().join('\n')],{type:'text/plain;charset=utf-8'}));a.download='notas-piloto.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+document.querySelector('main a').onclick=()=>document.querySelector('#media').open=true;
+</script></html>

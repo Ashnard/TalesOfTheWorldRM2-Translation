@@ -46,7 +46,10 @@ recortes. Documentar la solución y sus límites antes de iniciar la traducción
 **Salida.** Una compilación de prueba acepta una muestra española y el control de publicación
 rechaza la misma muestra incompleta. El archivo japonés original permanece intacto.
 
-## 3. Piloto de 120 entradas y aprobación
+## 3. Piloto de 120 entradas · pendiente de aprobación
+
+El [piloto](docs/es-419/piloto/revision.html) y sus [resultados de prueba](docs/es-419/piloto/README.md)
+están listos para revisión. La traducción por lotes queda pendiente de aprobación.
 
 Seleccionar 40 diálogos de historia, 20 conversaciones opcionales, 20 etiquetas de menú,
 15 textos de combate, 15 misiones y 10 textos de tutorial o sinopsis. Incluir variables,
