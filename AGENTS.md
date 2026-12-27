@@ -1,6 +1,7 @@
 # Tales of the World: Radiant Mythology 2 (PSP) · Español latinoamericano
 
-Start with `PLAN.es-419.md` and `docs/es-419/status.json`. The commands and decisions below describe
+Start with `PLAN.es-419.md`, `docs/es-419/flujo.md` and `docs/es-419/status.json`. Use `--lang es-419`
+for batches, fit, build and release. The commands and decisions below describe
 the inherited English baseline. Keep Japanese and English fields intact. English QA results, approvals
 and release configuration do not apply to Spanish. Never package the English fallback as Spanish.
 

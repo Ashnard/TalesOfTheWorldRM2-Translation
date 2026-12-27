@@ -63,14 +63,24 @@ def run(name, scripts):
     return r.returncode and f"exit {r.returncode}"
 
 
+LANG = "en"
+
+
 def tour(scripts):
-    mans = sorted(glob.glob(str(ROOT / "work/qa/**/manifest.tsv"), recursive=True))  # manifest.tsv.retired is skipped
+    es = LANG == "es-419"
+    qa = ROOT / ("work/qa/es-419" if es else "work/qa")
+    story = qa / "story/manifest.tsv"
+    if es:
+        mans = [str(qa / "manifest.tsv"), str(story)]
+        if not all(Path(m).is_file() for m in mans) or not Path(mans[0] + ".build").is_file():
+            return "missing Spanish story or build-bound visual QA manifest"
+    else:
+        mans = sorted(str(p) for p in qa.rglob("manifest.tsv") if "es-419" not in p.parts)
     if not mans:
         return "no work/qa/**/manifest.tsv: run the visual tour and story pass first"
-    story = ROOT / "work/qa/story/manifest.tsv"
     if story.exists() and (ROOT / "tools/batches.py").exists():  # stale parts passed 116 unreviewed rephrasings (gloria)
-        for cmd in (PY + ["tools/batches.py", "chapters"],
-                    PY + [f"{scripts}/qa_gate.py", "init", str(story), "work/qa/story/chapters", "--glob", "*.txt"]):
+        for cmd in (PY + ["tools/batches.py", "chapters", "--lang", LANG],
+                    PY + [f"{scripts}/qa_gate.py", "init", str(story), str(story.parent / "chapters"), "--glob", "*.txt"]):
             if subprocess.run(cmd, cwd=ROOT).returncode:
                 return f"regenerating the story pass parts failed: {' '.join(map(str, cmd[3:5]))}"
     for m in mans:
@@ -84,13 +94,21 @@ def tour(scripts):
 
 
 def pages(scripts):
+    if LANG == "es-419":
+        files = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", "HEAD",
+                                         "docs/es-419/screenshots/"], cwd=ROOT, text=True)
+        if len([p for p in files.splitlines() if p.endswith(".png")]) < 4:
+            return "four committed Spanish screenshots required"
+        return None
     sys.path.insert(0, os.path.join(scripts, "hooks"))
     from guard_bash import page_shots
     return page_shots(ROOT)
 
 def polish(_):
     for name in ("docs/polish.md", "docs/bugs.md"):  # play.py --export files the playtester's bugs in the second
-        p = ROOT / name
+        p = ROOT / ("docs/es-419" if LANG == "es-419" else "docs") / Path(name).name
+        if LANG == "es-419" and not p.is_file():
+            return f"missing {p}"
         left = re.findall(r"(?m)^\s*[-*]\s*\[ \].*$", p.read_text(encoding="utf-8")) if p.exists() else []
         if left:
             return f"{len(left)} unticked in {name}, first: {left[0].strip()}"
@@ -192,12 +210,37 @@ def make_zip(patches, zpath, version):
     print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + {Path(ZIP_README).name}")
 
 
+def configure_spanish():
+    global GAME, BUILT, ZIP_README
+    import es419
+    es419.validate(es419.catalog(), complete=True)
+    es419.media()
+    GAME, BUILT = "TalesOfTheWorldRM2_ES419", "build/tow_rm2_es419.iso"
+    ZIP_README = "locales/es-419/README.md"
+    STEPS.update(
+        build=PY + ["tools/build.py", "--lang", LANG],
+        smoke=PY + ["tools/smoke.py", BUILT],
+        jp_left=PY + ["tools/jp_left.py", BUILT, "--orig", ORIGINAL, "--known", "docs/es-419/jp_kept.txt"],
+        boxes=PY + ["tools/fit.py", "check", "--lang", LANG, "--complete"],
+        textcover=PY + ["tools/textcover.py", "work/qa/es-419/cover", "--waive", "docs/es-419/text_unshown.tsv"])
+
+
 def main(argv=None):
+    global LANG
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--version", required=True, help="X.Y, used in the file names")
     ap.add_argument("--force", action="store_true", help="overwrite this version's existing release files")
     ap.add_argument("--skip-tour", action="store_true", help="skip the qa_gate and page_shots checks, for iteration only: not a release")
+    ap.add_argument("--lang", choices=["en", "es-419"], default="en")
     a = ap.parse_args(argv)
+    LANG = a.lang
+    if LANG == "es-419":
+        if a.skip_tour:
+            ap.error("Spanish packages require Spanish QA")
+        try:
+            configure_spanish()
+        except ValueError as exc:
+            ap.error(str(exc))
     out_dir = ROOT / "release"
     stem = f"{GAME}_v{a.version}"
     existing = [p for x in ("bps", "xdelta", "zip") for p in out_dir.glob(f"{stem}*.{x}")]

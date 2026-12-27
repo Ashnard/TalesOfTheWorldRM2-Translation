@@ -30,10 +30,10 @@ la solución en diálogo, menú y combate. Ver [resultados](docs/es-419/fuente.m
 **Salida.** Ida y vuelta exacta de los 16 caracteres, anchos medidos y capturas legibles sin
 recortes. Documentar la solución y sus límites antes de iniciar la traducción por lotes.
 
-## 2. Separar idiomas y automatizar controles
+## 2. Separar idiomas y automatizar controles · completada
 
-- Añadir una opción explícita `--lang es-419` a extracción por lotes, revisión, ajuste,
-  compilación y empaquetado. Es una opción por implementar. Los comandos actuales generan inglés.
+- Usar `--lang es-419` para extracción por lotes, revisión, ajuste, compilación y empaquetado.
+  Sin esa opción se conserva la ruta inglesa. Ver [flujo y pruebas](docs/es-419/flujo.md).
 - Conservar `jp` y `en` y guardar los párrafos en español por ID en `locales/es-419/`.
   Generar líneas según las cajas reales. Mantener los saltos obligatorios, incluido el salto
   final de las sinopsis, y el límite de 128 líneas. Proteger nombres, variables y códigos.

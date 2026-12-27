@@ -540,13 +540,15 @@ def pairs(names, out, lang2=None):
     return 0
 
 
-def chapters(synopsis, out):
+def chapters(synopsis, out, spanish=None):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
+        if spanish is not None:
+            entries = [dict(e, en=f"EN {e.get('en', '')}\n   ES {spanish[entry_key(e)]}") for e in entries]
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
@@ -610,6 +612,15 @@ def opt(args, flag, default=None):
 
 
 def main(argv):
+    argv = [item for arg in argv for item in (arg.split("=", 1) if arg.startswith("--lang=") else [arg])]
+    if "--lang" in argv:
+        argv = list(argv)
+        lang = opt(argv, "--lang")
+        if lang == "es-419":
+            import es419
+            return es419.run(argv)
+        if lang != "en":
+            sys.exit("expected --lang en or es-419")
     if "-h" in argv or "--help" in argv:  # also `batches.py split --help`: never run a subcommand by accident
         print(__doc__)
         return 0

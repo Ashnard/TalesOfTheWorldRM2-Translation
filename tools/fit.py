@@ -353,6 +353,16 @@ def check():
 
 
 def main():
+    sys.argv[:] = [item for arg in sys.argv for item in (arg.split("=", 1) if arg.startswith("--lang=") else [arg])]
+    if "--lang" in sys.argv:
+        pos = sys.argv.index("--lang")
+        lang = sys.argv[pos + 1]
+        del sys.argv[pos:pos + 2]
+        if lang == "es-419":
+            import es419
+            return es419.run(sys.argv[1:])
+        if lang != "en":
+            sys.exit("expected --lang en or es-419")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("what", choices=["measure", "shots", "export", "check"])
     ap.add_argument("out", nargs="?")

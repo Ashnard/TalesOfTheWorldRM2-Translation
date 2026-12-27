@@ -187,16 +187,22 @@ def main():
     ap.add_argument("what", choices=["room", "chapter"])
     ap.add_argument("n", nargs="?", type=int, choices=CHAPTERS, metavar="CHAPTER")
     ap.add_argument("--rom", default=(ROOT / "rom.sha1").read_text(encoding="utf-8").split(None, 1)[1].strip())
-    ap.add_argument("--state", default="work/states/debugroom.ppst")
+    ap.add_argument("--state")
+    ap.add_argument("--lang", choices=["en", "es-419"])
     ap.add_argument("--out")
     ap.add_argument("--frames", type=int, default=360, help="chapter: frames to run in the hall")
     ap.add_argument("--press", action="store_true", help="chapter: keep pressing circle (for scenes; in the hall it uses the door)")
     ap.add_argument("--every", type=int, default=180, help="chapter: frames between shots")
     a = ap.parse_args()
+    if a.lang == "es-419" and "--rom" not in sys.argv:
+        a.rom = "build/tow_rm2_es419.iso"
     if a.what == "chapter" and a.n is None:
         ap.error("chapter needs a number")
     name = "room" if a.what == "room" else f"ch{a.n:02d}"
-    out, state = ROOT / (a.out or f"work/qa/warp/{name}"), ROOT / a.state
+    target = Path(a.rom).stem
+    suffix = f"/es-419/{target}" if a.lang == "es-419" or target.endswith("_es419") else ""
+    out = ROOT / (a.out or f"work/qa{suffix}/warp/{name}")
+    state = ROOT / (a.state or f"work/states{suffix}/debugroom.ppst")
     state.parent.mkdir(parents=True, exist_ok=True)
     d = Driver(ROOT / a.rom, out, state=None if a.what == "room" else str(state))
     try:

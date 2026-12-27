@@ -32,7 +32,7 @@ class FontTest(unittest.TestCase):
                 spanish.encode(ch)
 
     def test_elf(self):
-        elf = build.patch(text.sources()[0][1])
+        elf = build.patch(text.sources()[0][1], es=True)
         start = fit.WIDTHS_AT + 0xc0
         rows = list(struct.iter_unpack("<HBB", elf[start:start + 4 * fit.WIDTHS]))
         self.assertEqual(rows, sorted(rows))

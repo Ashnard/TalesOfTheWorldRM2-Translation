@@ -398,12 +398,14 @@ def sheet(paths, out):
 def setup(rom):
     """Cold boot -> debug room -> chapter 9 hall (stocked; also next to somebody) and a chapter 4 dungeon."""
     def warp_run(*a):
-        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/debug/warp.py"), *a, "--rom", rom], check=True,
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/debug/warp.py"), *a,
+                        "--rom", rom, "--state", str(STATES / "debugroom.ppst"),
+                        "--out", str(OUT.parent / "warp" / ("room" if a[0] == "room" else f"ch{int(a[1]):02}"))], check=True,
                        stdout=subprocess.DEVNULL)
 
     def hall():
         warp_run("chapter", "9")
-        d = Jump(ROOT / rom, OUT / "setup_hall", state=str(ROOT / "work/qa/warp/ch09/end.ppst"))
+        d = Jump(ROOT / rom, OUT / "setup_hall", state=str(OUT.parent / "warp/ch09/end.ppst"))
         try:
             d.stock()
             d.step(30)
@@ -439,7 +441,7 @@ def setup(rom):
         raise RuntimeError("the game crashed on entering the dungeon four times")
 
     def enter_dungeon(wait):
-        d = Jump(ROOT / rom, OUT / f"setup_dungeon_{wait}", state=str(ROOT / "work/qa/warp/ch04/end.ppst"))
+        d = Jump(ROOT / rom, OUT / f"setup_dungeon_{wait}", state=str(OUT.parent / "warp/ch04/end.ppst"))
         d.run.ws.s.settimeout(20)
         try:
             d.route(f"start:90 circle:{wait}")
@@ -463,14 +465,22 @@ def setup(rom):
 
 
 def main():
+    global STATES, OUT
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("what", choices=["setup", "list", "go", "scene", "view", "regen"])
     ap.add_argument("args", nargs="*")
-    ap.add_argument("--rom", default=default_rom())
+    ap.add_argument("--rom")
+    ap.add_argument("--lang", choices=["en", "es-419"])
     ap.add_argument("--pages", type=int, default=6, help="scene: presses of circle, a shot before each")
     ap.add_argument("--window", action="store_true", help="view: the NPC window box")
     ap.add_argument("--texts", action="store_true", help="also log every string drawn, to NAME/texts.json")
     a = ap.parse_args()
+    if a.lang == "es-419" or (a.rom and Path(a.rom).stem.endswith("_es419")):
+        a.rom = a.rom or "build/tow_rm2_es419.iso"
+        target = Path(a.rom).stem
+        STATES = ROOT / "work/states/es-419" / target
+        OUT = ROOT / "work/qa/es-419" / target / "jump"
+    a.rom = a.rom or default_rom()
     if a.what == "setup":
         return setup(a.rom)
     if a.what == "list":

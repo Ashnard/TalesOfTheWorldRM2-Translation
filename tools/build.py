@@ -52,7 +52,7 @@ def sign(plain):
         return dst.read_bytes()
 
 
-def patch(b):
+def patch(b, *, es=False):
     """Letter spacing: the game makes no character narrower than 8 units, so i and l (3) stand apart. 6 looks right;
     the two spaces, 0 in the width table, keep the 8 they had. tools/fit.py counts the same way.
     The class list's name column is 60 px wide (fits the Japanese name, cuts "Swordsman"); widen it to 80 px, still
@@ -65,11 +65,12 @@ def patch(b):
                          (fit.WIDTHS_AT, 0x00000020, 0x08000020), (0x4A8E14,0x00003000, 0x08003000)):
         assert struct.unpack_from("<I", b, at + 0xC0)[0] == old, hex(at)
         struct.pack_into("<I", b, at + 0xC0, new)
-    spanish.patch(b, fit.WIDTHS_AT + 0xC0, fit.WIDTHS)
+    if es:
+        spanish.patch(b, fit.WIDTHS_AT + 0xC0, fit.WIDTHS)
     return bytes(b)
 
 
-def changed_files(sub, *, movies=True):
+def changed_files(sub, *, movies=True, graphics=True, es=False):
     """{disc path: new bytes} for every file sub changes."""
     new = {}
     with open(disc.original()[0], "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
@@ -79,7 +80,8 @@ def changed_files(sub, *, movies=True):
                 continue
             b = m[lba * disc.SECTOR:lba * disc.SECTOR + size]
             if path == text.BOOT:
-                new[EBOOT] = sign(patch(gfx.patch_boot(text.executable(b, "boot", sub))))
+                boot = text.executable(b, "boot", sub)
+                new[EBOOT] = sign(patch(gfx.patch_boot(boot) if graphics else boot, es=es))
             elif movie:
                 if not movies:
                     continue
@@ -87,7 +89,7 @@ def changed_files(sub, *, movies=True):
                 if n != bytes(b):
                     new[path] = n
             else:
-                n = disc.rebuild(path, b, lambda p, g: text.visit(p, g, sub) or gfx.visit(p, g))
+                n = disc.rebuild(path, b, lambda p, g: text.visit(p, g, sub) or (gfx.visit(p, g) if graphics else None))
                 if n != b:
                     new[path] = n
     return new
@@ -98,6 +100,8 @@ def main():
     ap.add_argument("--marker", action="store_true")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
+    ap.add_argument("--lang", choices=["en", "es-419"], default="en")
+    ap.add_argument("--preview", action="store_true", help="incomplete Spanish with original Japanese assets")
     ap.add_argument("--font-probe", action="store_true", help="Spanish font test ISO, original movies")
     a = ap.parse_args()
     check_rom.check()
@@ -110,8 +114,34 @@ def main():
                           "42abb8": "¿Qué?", "42abc0": "¡Ánimo!", "42abc8": "Pingüino"}.items():
             entries["boot." + key]["en"] = line
         a.out = a.out or ROOT / "build/font_es419.iso"
-    new = changed_files(sub, movies=not a.font_probe)
+    es = a.lang == "es-419"
+    if not es and a.out and Path(a.out).stem.endswith("_es419"):
+        ap.error("Spanish output paths require --lang es-419")
+    if a.preview and not es:
+        ap.error("--preview requires --lang es-419")
+    if es:
+        if a.font_probe or a.only or a.out or (a.marker and a.preview):
+            ap.error("Spanish uses dedicated output paths. Choose marker, preview or complete.")
+        import es419
+        try:
+            data = es419.catalog()
+        except ValueError as exc:
+            ap.error(str(exc))
+        if a.marker:
+            a.out = ROOT / "build/marker_es419.iso"
+        else:
+            lines = es419.validate(data, complete=not a.preview)
+            # None preserves original bytes, including explicitly retained text.
+            sub = text.Insert(entries, lambda e: lines.get(e["id"]))
+            a.out = ROOT / "build" / ("preview_es419.iso" if a.preview else "tow_rm2_es419.iso")
+            if not a.preview:
+                es419.media()
+    original_media = es and (a.preview or a.marker)
+    new = changed_files(sub, movies=not (a.font_probe or original_media),
+                        graphics=not original_media, es=es or a.font_probe)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
+    if es and not a.marker:
+        want = set(lines)
     if want - sub.used:
         sys.exit(f"{len(want - sub.used)} entries found no place: {sorted(want - sub.used)[:5]}")
     out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else "tow_rm2_en.iso"))
