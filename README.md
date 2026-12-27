@@ -1,4 +1,15 @@
-# Tales of the World: Radiant Mythology 2 — English translation
+# Tales of the World: Radiant Mythology 2 · Español latinoamericano
+
+Proyecto en planificación. **Todavía no hay un parche en español.** La traducción partirá del japonés
+y usará la versión inglesa 1.0 como referencia. El objetivo es aplicar un solo parche al disco japonés.
+
+- [Plan y criterios de aceptación](PLAN.es-419.md)
+- [Estado de la traducción](docs/es-419/status.json)
+- [Propuesta de estilo y términos](docs/es-419/estilo.md)
+
+## Referencia histórica de la versión inglesa 1.0
+
+The instructions below apply only to the English patch.
 
 Unofficial English fan translation of **Tales of the World: Radiant Mythology 2** (PSP, Namco Bandai Games, 2009, ULJS00175, version 1.01). Patch version **1.0**.
 

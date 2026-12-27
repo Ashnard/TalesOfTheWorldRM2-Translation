@@ -1,0 +1,19 @@
+{
+  "locale": "es-419",
+  "base_commit": "802bbfb",
+  "base_iso_sha1": "02ca9a344c7e76d080bc110aaad9447248bbf220",
+  "source_ids": 32018,
+  "spanish_ids_reviewed": 0,
+  "phase": "font_probe",
+  "milestones": {
+    "baseline_inventory": "done",
+    "font_probe": "next",
+    "locale_pipeline": "pending",
+    "pilot_approval": "pending",
+    "translation_and_review": "pending",
+    "graphics_and_subtitles": "pending",
+    "emulator_qa": "pending",
+    "release_verification": "pending",
+    "publication": "requires_separate_approval"
+  }
+}

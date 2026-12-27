@@ -1,4 +1,8 @@
-# Tales of the World: Radiant Mythology 2 (PSP) English translation
+# Tales of the World: Radiant Mythology 2 (PSP) · Español latinoamericano
+
+Start with `PLAN.es-419.md` and `docs/es-419/status.json`. The commands and decisions below describe
+the inherited English baseline. Keep Japanese and English fields intact. English QA results, approvals
+and release configuration do not apply to Spanish. Never package the English fallback as Spanish.
 
 Skill: translate-retro-game, project-local; `python tools/skill.py` prints its folder. Read its SKILL.md before ROM,
 text or QA work. Run a skill script with `python -X utf8 tools/skill.py <script.py> ...`.
