@@ -1,7 +1,7 @@
 # Plan de traducción al español latinoamericano
 
 **Objetivo.** Crear un parche xdelta independiente para la ISO japonesa ULJS00175 v1.01.
-El jugador solo necesitará su disco original. La rama `es-419` parte de `802bbfb`.
+El jugador solo necesitará su disco original. La rama `es` parte de `802bbfb`.
 La rama `main` conserva la versión inglesa 1.0 como referencia.
 
 ## 0. Punto de partida comprobado

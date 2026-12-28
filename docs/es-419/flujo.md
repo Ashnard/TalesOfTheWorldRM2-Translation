@@ -1,7 +1,7 @@
 # Fase 2 · Flujo de traducción
 
 El idioma predeterminado de las herramientas sigue siendo el inglés. Para trabajar en
-español, ejecutar los comandos desde la raíz de la rama `es-419`. Los campos `jp` y `en`
+español, ejecutar los comandos desde la raíz de la rama `es`. Los campos `jp` y `en`
 de `script/` son referencias. La edición se hace en `locales/es-419/text/*.json`.
 
 ## Preparar e importar un lote
