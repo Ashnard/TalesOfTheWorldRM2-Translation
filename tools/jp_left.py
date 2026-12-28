@@ -132,6 +132,8 @@ def main():
     uniq = {}
     for k, t in found:
         uniq.setdefault(k, t)
+    allowed = set(known)
+    uniq = {k: t for k, t in uniq.items() if k not in allowed}
     for k, t in list(uniq.items())[:120]:
         print(f"{k}\t{t}")
     print(f"jp_left: {len(uniq)} Japanese strings/runs left")

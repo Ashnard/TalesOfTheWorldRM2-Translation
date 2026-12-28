@@ -1,0 +1,7 @@
+# Japanese intentionally left in the Spanish build (jp_left.py --known).
+# D16: four suffixes of the developers' chapter-select debug-room screen
+# (non-retail; the same characters stay Japanese in the English baseline).
+mapShip_f3.001	１章 (debug chapter-select label, D16)
+mapShip_f3.002	４章 (debug chapter-select label, D16)
+mapShip_f3.003	５章 (debug chapter-select label, D16)
+mapShip_f3.004	６章 (debug chapter-select label, D16)

@@ -14,7 +14,7 @@
   "font_evidence": "docs/es-419/fuente.md",
   "media_evidence": "docs/es-419/fase5.md",
   "media_preview_sha1": "aa3e0d3840b71eb61f6460fbd99c5aa091260e4b",
-  "qa_iso_sha1": "8b30bbc47766da8a076cf8c3e4ffd35d4b7a3076",
+  "qa_iso_sha1": "1f6fcb68b7b5298f2392bc498220a75ea671b31a",
   "qa_evidence": "docs/es-419/fase6.md",
   "qa_manifest": "work/qa/es-419/manifest.tsv",
   "milestones": {
