@@ -1,840 +1,960 @@
 {
   "quest.4168": {
     "source": "b3f03614dd30be55f4f24e4d1f9c87610897011a552e5a5da6bc0d14d4fbbb4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "6383cbe53083d87bacc888bb5c112d544eb852255a3a7360211599418b03ed32",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4178": {
     "source": "a89003b0bb968b19d56a64209fca5b4186dabf4c6669a260a9762552881e195f",
-    "state": "draft",
+    "state": "approved",
+    "review": "6259a16f9689abc5f824006df2fbd454701be5925039d6ef48042bebb40da417",
     "paragraphs": [
-      "Caza de Bat"
+      "Caza de murciélago"
     ]
   },
   "quest.4184": {
     "source": "5d175f06eb3bb666a05cd93d21c55df4b114dfe75d27c01cc4fef619cec1582c",
-    "state": "draft",
+    "state": "approved",
+    "review": "ebb1fef226adb95605fa6017b41c8c1546f52dac336381e12cd079367da61ccd",
     "paragraphs": [
       "Puros celos"
     ]
   },
   "quest.4194": {
     "source": "2c4ad7ef7cf9450855c31c4ef83ff2c43032e30071d506a9c3431638b0267cfe",
-    "state": "draft",
+    "state": "approved",
+    "review": "db7468cbb55a3fac3b166d97325ec1e68054ab93b7fdcae5c78f219458a35a7f",
     "paragraphs": [
       "Jimmy el galán"
     ]
   },
   "quest.41ac": {
     "source": "83c89eeba1c35e4e9ed53c52282b71da8ad2f76911c16381ccb6ad5e574c3b6f",
-    "state": "draft",
+    "state": "approved",
+    "review": "8606ca6536ad2ea2082d997f5dc282cd85f28cd3b22f51f3b20bb5d54ca53725",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.41bc": {
     "source": "95cde975bbb114d2186766440d1691545fbeeaec7d2f7c5fe2e0f5be70c70e64",
-    "state": "draft",
+    "state": "approved",
+    "review": "60a57a762b16f9f524efea9584b531395e6770b5e0bb3aa8764e17fb63c68373",
     "paragraphs": [
-      "Caza de Ota Red"
+      "Caza de ota rojo"
     ]
   },
   "quest.41cc": {
     "source": "3d38886eabe87708ce39b5391ce470388dc4ae72707220cf39c1d35ac07ebfc6",
-    "state": "draft",
+    "state": "approved",
+    "review": "378fca6e6d37dcda2fa4a3528a3a1296f34254a233c350949bddcc5ff1430c07",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.41dc": {
     "source": "044a0bd9e97e27e9d382802fca006e4df5cb3a48939212e9bc4d622975d2741b",
-    "state": "draft",
+    "state": "approved",
+    "review": "b3b0c82a45361dc828e576b09afb09f40282f6560c98518b1cf64cfce8c9c16b",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.41f4": {
     "source": "bb91f9773a789696e7a3e14209f937377fb1ea4d2abe2b9868f6b010f7d9f2fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "f952c7f0b909c896dc733d67590b036134dfd135f351ed86f53b881eb0f986b1",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4204": {
     "source": "953e2ce308cce50f2b779309a52e59ffc6f43bf01989a80f534817ec96b7364c",
-    "state": "draft",
+    "state": "approved",
+    "review": "87f2dedcf26755188e770259f3a03ec61d1ca47e090d5dcb58fcff9ec46ac3bd",
     "paragraphs": [
       "Caza de Bobo"
     ]
   },
   "quest.4214": {
     "source": "a6cf39765414e7d8b789c486ee231c4cf718ed8f961b675fdd62883b71524ac4",
-    "state": "draft",
+    "state": "approved",
+    "review": "40fcf5bc2d4a6b915e52300e7afc0bb5afdbae2928adcb085b3d73787c003883",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.4224": {
     "source": "6b06bf9c0cda2218de934c85d5bcad1fb517caf9a44807933d369390aa2bda05",
-    "state": "draft",
+    "state": "approved",
+    "review": "e78fa260e7ecc49c2866e2809384d064ca208be1ce410fbaac3097fcf2526a96",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.423c": {
     "source": "7c491ceb565ebbb3b82adaddbf11625788fd7b77200014378a740b16789a5598",
-    "state": "draft",
+    "state": "approved",
+    "review": "10c916104716c956cc2e65b25b5f536bf90a5709f59149f662523b2ae1c9c349",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.424c": {
     "source": "0a824ac5becdc9f38e73257037daddd16073007c615e6a96ac3974d0c4c91226",
-    "state": "draft",
+    "state": "approved",
+    "review": "1ad3efe082f55cf917515713cf21c0096505462dfb0a49b9c07c5e03fc4d9ea1",
     "paragraphs": [
       "Caza de Muscipula"
     ]
   },
   "quest.425c": {
     "source": "3324f9b8e6483c1a3f1a6903f82b08ef059c1ac9d2378b50332763ca2a5bd54e",
-    "state": "draft",
+    "state": "approved",
+    "review": "78ff52a3dc0ed6c098351eeb5f72d3da3e3aec3e304d83a2663676d581c96a4c",
     "paragraphs": [
       "Emma juega"
     ]
   },
   "quest.426c": {
     "source": "c1ae271f40fa494e3e5cf590b067428bffc4fc1f687d068dea329030f1ec6a50",
-    "state": "draft",
+    "state": "approved",
+    "review": "0bc571c8207591bb3c1ed68f94cdbfc2f8ab6c2cc614fc6e45608616436ff57f",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.4280": {
     "source": "ee7ab912c8c91503071f158d5bf05c2799d099ebe188de461bb9126fe63df2bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "c21de3f68a3a5c70a449c0db8eeab237970ce592deccf99cfb6fdfdb4187a5f1",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.4288": {
     "source": "ea00ebc05d747a4f01435b8fbdf33cd0c5323727ff9483932880d2aa238816b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "a260268fd361f37a37ef46abd2adfc9a3e2abab7f9cf444d383f4e2343f749b2",
     "paragraphs": [
-      "Caza de Fossil"
+      "Caza de fósil"
     ]
   },
   "quest.4298": {
     "source": "8886d2076b12e98c2f6d0f270e299871cb6f5b724bfa5533cc1bcb72bebba40e",
-    "state": "draft",
+    "state": "approved",
+    "review": "5b8fdacec7919010e7e04d447e5b291d80067d96b49dd224c312b1aa2f931625",
     "paragraphs": [
-      "¡El parque!"
+      "¡Es nuestro!"
     ]
   },
   "quest.42a8": {
     "source": "26bdb145706d02cee1a99cd2db6bae40ddfdb5c2cd982a3b84aa1cc76a25b13a",
-    "state": "draft",
+    "state": "approved",
+    "review": "1a6857df45b3f69e39b6ae112eb9e6fdaec06699e1598aa6efe5b1dd39c68897",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.42c0": {
     "source": "e04ada93b284edbfdce41548affd8c65998833742343b82a9573a8f86bede67b",
-    "state": "draft",
+    "state": "approved",
+    "review": "741b12afe1de85f7615aa467e1580ebcc5966f6cb480bb9bc93b4db0027972df",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.42c8": {
     "source": "4a05b5140c4918a188e13eba04bd238a097a72f4b3dd3c77258e2b6b9fb0c2f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "a485388b8cd14e137ca9eba0c899d04e58d6591d46bf63bd30b82aa49011e689",
     "paragraphs": [
-      "Caza de Ice Wolf"
+      "Caza de lobo de hielo"
     ]
   },
   "quest.42dc": {
     "source": "4e60b9f330758a4243ae7d2b9333957c5a8fc8c50aa530eba4c29b5c5d59469d",
-    "state": "draft",
+    "state": "approved",
+    "review": "46cb77888028f6dc3f78aa4ef206e85f157f9fc25e70e5298483326e881be0a5",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.42ec": {
     "source": "5b09d7b200f51c4331f0a733c8b7c04edfef2c1fcd3bae892bcf095433eaf4b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c14ca7a4676270dbf59f10b90be2e1799897f8d324a98cbbd899284d2707348",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.4304": {
     "source": "888a68974aed59df06564a71648f5fe88fb4ffc1f975f64ebb71e2d6729351c3",
-    "state": "draft",
+    "state": "approved",
+    "review": "9ba59f009ccfad63145328f8eb58ef60f069543553377899fc09b172b265bffd",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.430c": {
     "source": "361ad0dd0ca6c5e5a07de036021a78faed6e4e8eedb49fb06b22608cde132e49",
-    "state": "draft",
+    "state": "approved",
+    "review": "29017df61fbf612a4cb77f4867d939dcd5250c877ea9720ea1efa3ea50ff6c17",
     "paragraphs": [
-      "Caza de Zombie"
+      "Caza de zombi"
     ]
   },
   "quest.4318": {
     "source": "0035ce15b59e2d7fe139e7f5a283dcb2e888e7da7eaab6efb1eb9311c039a371",
-    "state": "draft",
+    "state": "approved",
+    "review": "487b1a686fb73870df0209d29a5f6d75c5308180e935803a853fe497be904b06",
     "paragraphs": [
       "Nueva plaga"
     ]
   },
   "quest.4328": {
     "source": "56eef3a75546bbd7d6a74fee5cf629faf2bb063c2880a5eb97d782c27217b91a",
-    "state": "draft",
+    "state": "approved",
+    "review": "568ef2a00fc3c28ab0840a3059d6891fd13b857c0eed31403ac0b290d4516f01",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.4340": {
     "source": "ccb6248fdda1b9fb626136b4ac84ba1895884ca60fedfc7bb3291d0379f69abf",
-    "state": "draft",
+    "state": "approved",
+    "review": "83a9dbe3ae7bfce54a9305d10699ba8fbb826a99424a67260a5d4eda7c2ce955",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.4348": {
     "source": "8e569a798061f7100eb7e5dd48d44d5cf4734be7ec6f641e5f8fb6c0756ed1fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "54e345f3c2d9d6d45db9822ca1afafe9a26a9ae6bfdabad5ae5bff0a048707be",
     "paragraphs": [
-      "Caza de Night Raid"
+      "Caza de asalto nocturno"
     ]
   },
   "quest.435c": {
     "source": "72a527d015957bd7f6372773ae4daacc71cb9457dc6018569cf45a4dbf6cd0b7",
-    "state": "draft",
+    "state": "approved",
+    "review": "ab30385d1c1951817e9375f85dd4ee3b4bc1bddd57d15a9f92d91a3682c5f3ce",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.436c": {
     "source": "13b469c8dc706e59a54ff4da25c8561e0bd4cd88b2a6a0553bef6ee3bec69d90",
-    "state": "draft",
+    "state": "approved",
+    "review": "90f4e912565c1f70cc284813bebdb8d9c021bcb371c184f162dc2020246e58ae",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.4384": {
     "source": "a47f848101024e44f16da6863489b6de49cd6e75cbf7a0ffc388b8748f52601b",
-    "state": "draft",
+    "state": "approved",
+    "review": "ae8b5f3d1b052d76b42440a95b1fbf25b9d5aee79cc1a3c68b0ff3e11d379ea4",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.438c": {
     "source": "654a4f1d1baa2042ddf5a45954a7f9a35d7b1652ef285d8518ba02c102d44eb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "ec2db32ef5a2c4da1ed844f3b948640f28100eaf97d525e3a8f4269441382a74",
     "paragraphs": [
-      "Caza de Skeleton"
+      "Caza de esqueleto"
     ]
   },
   "quest.439c": {
     "source": "cf33ea811a020a44ea3d0ba1ad9720ef35082d4e24be6a91eb78a173547713dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "9b3fd40f3786d9adc73def65f7386661166eda08c731373507a2389541b9dda0",
     "paragraphs": [
       "Impuestos"
     ]
   },
   "quest.43ac": {
     "source": "54cde97993df24d5c32de8f5b117088280b9e378a65c62a7fade15eb35436934",
-    "state": "draft",
+    "state": "approved",
+    "review": "53327d5cc7a523293740e365250f282d78f506588840e5029857dd5e990a6ee7",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.43c4": {
     "source": "1d691faf7428db5d77f8a5cf526e9ad003b8238fb54d0305bad1c95d7fd148c3",
-    "state": "draft",
+    "state": "approved",
+    "review": "8f1d5d4320b94b7a73303a420bb99378e5de80d4673fe75c86b5ebbb4b599cea",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.43cc": {
     "source": "e204c2cdccbaae7f3c6e778f8b3dd2dabfb2541960cd0e6bed20a5d9b563388c",
-    "state": "draft",
+    "state": "approved",
+    "review": "d832259b6419a51ea3b189278e4c138ec05eda044d3c83bd7a5d8bd3c38b2a2b",
     "paragraphs": [
-      "Caza de Gargoyle"
+      "Caza de gárgola"
     ]
   },
   "quest.43dc": {
     "source": "34dcd0c548ce313147859d76e6ce592c023699cd778b404659b2aeeeeca4de6f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0befd8f58e2791969b7e0a447012ba156b014decfd94346a650ced49d8db8825",
     "paragraphs": [
       "Mala pesca"
     ]
   },
   "quest.43ec": {
     "source": "3e28097dba5d780e6e09e92d5519cf4c648ad9751745f8756e4692739db1a7f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "18227d5524ca12f6ffff7bc49d8e9f4699340e0352bf65d89712e95ce8f62b91",
     "paragraphs": [
       "Gregorio"
     ]
   },
   "quest.4404": {
     "source": "b2117fa1d47b46208a1d9cae7046bfb899e691914d3287cb3d413a9b84432f54",
-    "state": "draft",
+    "state": "approved",
+    "review": "814bd334b8dcc744c063f19a45a6624958024a5522069eed4e1b315c40de0658",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4414": {
     "source": "1bc1422d8eba64b10c57bb32a98d5439ff47536ddf3a25ab7a265ce18ae4c437",
-    "state": "draft",
+    "state": "approved",
+    "review": "983f8db582bdc77a45ae67f675b814ca2827c069cead6251c0312cf88ff7a542",
     "paragraphs": [
-      "Caza de Balmung Crab"
+      "Caza de cangrejo Balmung"
     ]
   },
   "quest.4428": {
     "source": "bb03577e5595f7862c98f52892eff580b02d99ba908ede446d9716e20d73031e",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a06c106ae25253212893e0ef4f57f44a04728e9a71ef8f7bffe31ffe8caceca",
     "paragraphs": [
       "Abre paso"
     ]
   },
   "quest.4438": {
     "source": "a8935b9141cfb27d1510e6c22d8c7e553c83e5d512275be9452012c7f79f2cb9",
-    "state": "draft",
+    "state": "approved",
+    "review": "db94a8f8ec25fd2eeeeb6513aec38ac7d37c22e0c3020ceb7e7a4c6095e28cbd",
     "paragraphs": [
       "Biff el matón"
     ]
   },
   "quest.4450": {
     "source": "4a2b7cd82658bf367038e2188902aae0418a45e69e981a6c79ea68c4331eda9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "a3b959b8cb94f5ca62387b1bb16b07ad8f58281f6599cbddbb3ec0079bcc5077",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.4464": {
     "source": "d06b6ab386024d86a919d3300dd662ca3776ea15621a2e88e370622512a5b7f5",
-    "state": "draft",
+    "state": "approved",
+    "review": "59509d2720dffab099fb825430ae49b6ba66bbb55472c54b40adf4140cb9fbb8",
     "paragraphs": [
-      "Caza de Gel Geko"
+      "Caza de geko de gel"
     ]
   },
   "quest.4474": {
     "source": "e221c4119e4364069c4b835adcf7a761b99356b272953bb16c6ee65264bc40f0",
-    "state": "draft",
+    "state": "approved",
+    "review": "fc0a3221a75f78f883b0dde39c6fe17992a300ee35e7a68507f18b0d5e9b6fc9",
     "paragraphs": [
       "Emma juega"
     ]
   },
   "quest.4484": {
     "source": "fdab1879a446ee53d2f954ae2e2d4ddf7674678214e31a6db8d48c06b9596154",
-    "state": "draft",
+    "state": "approved",
+    "review": "f6fa2dc2bf623f7b281c8a23e1093f0e9baf33dfb948a3e531592c53ba3163d5",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.4498": {
     "source": "a3b0d94a09ec206071932f0037a140cbb2e36c05cb00270c82372dad947f6fd2",
-    "state": "draft",
+    "state": "approved",
+    "review": "b48fd5c0d49b8980bd637027c0a87d0e9cb5091422bd8fbae02589d16dfad489",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.44a0": {
     "source": "51184157f0b796f27b490d23f4689e64bf0b132b903d295afe1f281ea7c14e09",
-    "state": "draft",
+    "state": "approved",
+    "review": "05d1fc336b4c50f0909efea88774383c6e8e7b0fe9e32208190cc045e5a7e37d",
     "paragraphs": [
       "Caza de Hilaris"
     ]
   },
   "quest.44b0": {
     "source": "3528b4af8c746c42b08c66c4cfbe6830c50d6b49f2e63ab601d80df1590d05ed",
-    "state": "draft",
+    "state": "approved",
+    "review": "78b20065e53217c642c1a3f20971e0d462c4b3aa3b620d9ca5ca462fe29fe100",
     "paragraphs": [
-      "¡El parque!"
+      "¡Es nuestro!"
     ]
   },
   "quest.44c0": {
     "source": "7ae47ddad3bb809ec21a6ea6bcf317e7add38e5c26713c6c3196946bac658184",
-    "state": "draft",
+    "state": "approved",
+    "review": "e623c7d701243735182b19fffedd49f33a59e35ec6c8d51c99e01a7efcaa507c",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.44d8": {
     "source": "f7f0af9e1e0356379d11e07d1151163345fab044fbcea3f7e6eae7190beab1ee",
-    "state": "draft",
+    "state": "approved",
+    "review": "bcdfa5047b7d796db145cb79dafd2956efa19baabaf1566b2509f717d0afdbff",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.44e0": {
     "source": "f9b8c2628b3520bc0fec9bf1637b5eb24c4abe9cda046066ce80247d1fda9780",
-    "state": "draft",
+    "state": "approved",
+    "review": "e16a0f7a0e668e7abc43fb2e114d941bebe4e6ddef8fd2f434367be44f257ced",
     "paragraphs": [
-      "Caza de Cactus"
+      "Caza de cactus"
     ]
   },
   "quest.44f0": {
     "source": "fea3b9bb2832153e6a6a829a5826658dd3d2e1111e6cda0799789227a7c1f0d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc09930cb7e5ae3ab1df8b188dcaed103709a88c2f4774701054100f84f91424",
     "paragraphs": [
       "Mal camino"
     ]
   },
   "quest.4500": {
     "source": "ea0ae3b782e94839211c0cc1c33c85778bf022a89d308028011bf1e4b3b02f65",
-    "state": "draft",
+    "state": "approved",
+    "review": "1b5522c00ba8acfc23dbbe853ae9628289406b79e7ddfae09e7c6cb467612c4d",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.4518": {
     "source": "81f907454ab396ab163e73e7aff4d947cc48aaee95ebcce02286bcdc90494a05",
-    "state": "draft",
+    "state": "approved",
+    "review": "5b7a2e419e7feccf19e263b1566cacf43d6da2bb5004d2c2e85f183760e5b3c3",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.4520": {
     "source": "5e08022dc0a073736c54669a694b720f8e5e292033929987b6507b305779ffea",
-    "state": "draft",
+    "state": "approved",
+    "review": "8c94aa18a2a261890450fb2f019263ee179154023258ed1b22decfad5b1aada8",
     "paragraphs": [
-      "Caza de Breeze Spirits"
+      "Caza de espíritus de brisa"
     ]
   },
   "quest.4538": {
     "source": "f2a8896aa35dc3ecefa0a22b494adff7833d79a2d243b2088cf9907be25213ab",
-    "state": "draft",
+    "state": "approved",
+    "review": "2bcda18beeb941a2c42abe6c0ca22619c8e624cbaecc0ec80cb67a2771d23919",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.4548": {
     "source": "fd1e0ab7d12087ece9666c86a4c9e6500acc1dc76046f54ef9ba4e24927dac74",
-    "state": "draft",
+    "state": "approved",
+    "review": "447fd18f313a4b6c46e73c8592b823fd301c8521521b517f17d65df33a546205",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.4560": {
     "source": "3b57b675a3f9a8e6980e16b7f59441ccc25e281106107cb3cc341af9387425be",
-    "state": "draft",
+    "state": "approved",
+    "review": "223bc2020798f403f1e017e5c58c825f81e298150ce1803e76da08225c541ec8",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.4568": {
     "source": "bacb1291923d81e3d10b1ec641dcf79fc2fcd06101708bcb1519af811bea2691",
-    "state": "draft",
+    "state": "approved",
+    "review": "4146db8b43b77f39c64a677d09bd70aa1d9b2c0bb49bf31c4f33e27e6a018183",
     "paragraphs": [
-      "Caza de Basilisk"
+      "Caza de basilisco"
     ]
   },
   "quest.4578": {
     "source": "1cb13baddb106df581969ca6ed71502df9b8e2169662c0d1457a39786d989bb1",
-    "state": "draft",
+    "state": "approved",
+    "review": "903815482dc716d84607e4db763782e8d2ec18a1260e92973ee5edfbfc6d6a4f",
     "paragraphs": [
       "Abre paso"
     ]
   },
   "quest.4588": {
     "source": "4679a56389421a0ec454b28e24ab236889ec2419a9c15032de285359d414179f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0bdd048fd093260261702eede6080982049fbd1fc0733a36584ef6a8c185b1cb",
     "paragraphs": [
       "Biff el matón"
     ]
   },
   "quest.45a0": {
     "source": "c19ecba5a1d45d902e2a6a2f4a3f71c8ca387862d8b721b28a3d4fd78a1a5877",
-    "state": "draft",
+    "state": "approved",
+    "review": "71352aab8257722a1bad60f3de88f7c4b628ec5fbcd4aae60133b9a4d6982c84",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.45a8": {
     "source": "c9c2ad13ceb6d5dde8dd52014a847985ef9ebe6229d14f5a1638c07449f4c919",
-    "state": "draft",
+    "state": "approved",
+    "review": "e2e4dc992a43e0421d5f65bc2a7b0831b2759046582de86c8baa83abe2e398a4",
     "paragraphs": [
       "Caza de Lowboar"
     ]
   },
   "quest.45b8": {
     "source": "2ca3c3c1f478c2a1238bb392f20d8a6f7dd83b683d589119331dde81e95d0dab",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7ed0c53914afad11f7adacbbefc69f0b7e8e96aec6a35343e3b80fa53ea08cb",
     "paragraphs": [
       "Nueva plaga"
     ]
   },
   "quest.45c8": {
     "source": "6888d1111007c13e0eb31f48c4c82595f96c41288f8916507d45696b523af03e",
-    "state": "draft",
+    "state": "approved",
+    "review": "9665ff86ecaeea4aeb301d8c5b1a34a15841c390e094b63cb5dcb0800236892b",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.45e0": {
     "source": "4539376e062bbc9fb7a9d79fa5818ee9951e77e8fbd3690ca2048bdb3a8d3acc",
-    "state": "draft",
+    "state": "approved",
+    "review": "c24e9b930fdcdea094f6b45acc7fd3176968c200d2a32efd70e11b620c199527",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.45f4": {
     "source": "ffe4ffe5d4833d7d49f9a291a0582194d9b86167b1632ea4be5c4649ab7e9d3e",
-    "state": "draft",
+    "state": "approved",
+    "review": "a290856df3f02048413635622d0f9916d4ba1673c5bf28d244e1dbc7c1ec7ff4",
     "paragraphs": [
-      "Caza de Wind Bat"
+      "Caza de murciélago eólico"
     ]
   },
   "quest.4608": {
     "source": "63a12eae807cb25cb495c12fc7be58a1bad9adbd5689c06335b8fa07e37f8b7e",
-    "state": "draft",
+    "state": "approved",
+    "review": "4a3f9f7c7e2a3e92a9bc7217bdb294a016fabafdc9a1ca8c1ecf56937c5d36d5",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.4618": {
     "source": "0032d98170dedb411cd83c19a0d2f962688b4ba16825a47c740ae6d0f0d40a98",
-    "state": "draft",
+    "state": "approved",
+    "review": "37004df0e32bec9ad6ddcb2ee4a3027d2bda5615c59acf25aaa1347fb3983be1",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.4630": {
     "source": "81c32ad6d1a8596dbec73b5441afe915eb1fa7cab9f3fc6f7aa4ba7c5655df75",
-    "state": "draft",
+    "state": "approved",
+    "review": "444db6dd62ea04a693d0acc9693550bad7a81ea3b8446d8a3253d36cedd20fe9",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.4638": {
     "source": "37fdb1f27deefe60e2c0dfaaf07a128e9c1fd32b3050ad3f9f9e95a5b6fce00a",
-    "state": "draft",
+    "state": "approved",
+    "review": "61c1bbcff698a713bff2000596c0c0ba880093ee302c5e8a57938f2ab6c6ebc7",
     "paragraphs": [
       "Caza de Wonto"
     ]
   },
   "quest.4648": {
     "source": "33b32eefe86856d639161d6a0814a484d94706009b64221c2bb17fecc2d7b352",
-    "state": "draft",
+    "state": "approved",
+    "review": "0ab3849194c58ecaeb196cb73814c83495a0376900e8503a9401e4d6727a39ea",
     "paragraphs": [
       "Por la plaza"
     ]
   },
   "quest.4658": {
     "source": "ed3006078a73cd7f140db00c7e7fb0bf457ecad9f48674fca2450b572aca9643",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd97331f75ac186c7f222c20190016429a01a945b775ce2094b8e424d6cf0a33",
     "paragraphs": [
-      "Bob, papá feliz"
+      "Bob, papá mimoso"
     ]
   },
   "quest.4670": {
     "source": "105834f636d1b7b16744fcc47bc26ebc802c969638b058315b2a30b53660a98f",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc080d908a21a75e629b5ac1cb0bc11c2e89f89affad28a3f65a1c78ac72bb5c",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.4678": {
     "source": "8f5fc3b6f5154cd6dd8326f0a98b9beb7256483e3d68f299ea705c5f6e7030af",
-    "state": "draft",
+    "state": "approved",
+    "review": "0501ccdc7c43bae6cebf1638e912f91cb18744df5879392cd0f9af20b1b7dd71",
     "paragraphs": [
-      "Caza de Ghoul"
+      "Caza de necrófago"
     ]
   },
   "quest.4684": {
     "source": "f44a9b86edda84261aa74bfa0a7029e7ecd26d394e85142c074279dea657dbba",
-    "state": "draft",
+    "state": "approved",
+    "review": "e17af8183097c98ededc21a88f9fe244666f7b325000e2459524532d28a6c2fa",
     "paragraphs": [
       "Emma juega"
     ]
   },
   "quest.4694": {
     "source": "f14023e53a15c4ac2fbe6e4255343bb25a65303c1209c5c335ac47c0f96a87c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "17f1bdb4f0bb98e9569dc944de55e3dce19a8e28d5e65465cfc5c72dbbc17786",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.46a8": {
     "source": "4603b10d06141e693fa0f1708bfaaa860c2f502397f37a126a33c8d6d6ec94e6",
-    "state": "draft",
+    "state": "approved",
+    "review": "5b3f37746feaad969f7627f210f68453bcee8d21cfc4c2fc2de5af2ffd8bc778",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.46b0": {
     "source": "a8ae28048749868bc50a2dbb0e76d7ac4b71b977e10aa4bd45f41483c66a6f2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "9733e5816d22add04b0ac071f4a4d40cf5b2bb12731f8d591a407e17d851761d",
     "paragraphs": [
-      "Caza de Poison Bat"
+      "Caza de murciélago venenoso"
     ]
   },
   "quest.46c4": {
     "source": "513be99f00732247a6cc9aee7fb01245b81eb737d1840e54f4182d6c14d7df25",
-    "state": "draft",
+    "state": "approved",
+    "review": "0339d5969a0345443ba3eb8417b9aae8de89001c46f5439608f7ee407fd92a7a",
     "paragraphs": [
-      "¡El parque!"
+      "¡Es nuestro!"
     ]
   },
   "quest.46d4": {
     "source": "dafb2dd22580a11469c7d7b7c0dc5d747fde14b9950afb3872263039dd701d54",
-    "state": "draft",
+    "state": "approved",
+    "review": "6d1e7fee61ad43457d70b8dbd24608a7625d2afaecef536795e4ce625d7cf8cf",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.46ec": {
     "source": "c66e0cb35629edfd1e393cb306e2bcc45c8e259663e302c2dac75a21566db0ad",
-    "state": "draft",
+    "state": "approved",
+    "review": "24d5da4bab298265d6946771f0171f6356ccb5dd91a7b5bb56df405c98d3de3d",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.46f4": {
     "source": "41dbfa454313e0be689550053a6539977bf35ec9cb1e9fa85a72a884a60ab9d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e316840003b2a41c32f06ffc130dd1612e909bc4a42707e51fa5c3f3644937d",
     "paragraphs": [
-      "Caza de Medusa Roper"
+      "Caza de róper medusa"
     ]
   },
   "quest.470c": {
     "source": "c07332856739580fc239597572d394d5ca54c66d215cda9e21fad401088b6f8d",
-    "state": "draft",
+    "state": "approved",
+    "review": "5472036c10976581c8ec08396cc04e3fb31fa12ca20dc8e10ed914ba4525ec3b",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.471c": {
     "source": "35055e7ddd4138ed7c401a2d67493823aff8d7a5621361c8dec457ce3e2aa480",
-    "state": "draft",
+    "state": "approved",
+    "review": "95732ae078e934b9c772e449ffed5ac99794c07e79712a5ddccb37f54424bcaf",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.4734": {
     "source": "11313875f79a73b6320bfeef682897af6c8c45dfa4da6cdab7d12edcb3727332",
-    "state": "draft",
+    "state": "approved",
+    "review": "88e2493e152dc8d3bd9aac1d2d52331f36616f19c51dac8f2790efca781460a3",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.473c": {
     "source": "6b726fdb6911abff59c68f5a5b33d842b0a9834a551390783865d1d1f96ad0dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "970b0da533421f82b990a744fa1673ab0391b3e17e9559fd8a85d50c7df3a5d8",
     "paragraphs": [
-      "Caza de Night Owl"
+      "Caza de búho nocturno"
     ]
   },
   "quest.4750": {
     "source": "a611d5b50b75eb1e1695b0c88b54795838a682e4d76d2f37fe951d2c42c908a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "b2c90a1097f2fba905ba78aaeefcc10da100326d132da17050ea007610f9feb5",
     "paragraphs": [
       "Abre paso"
     ]
   },
   "quest.4760": {
     "source": "a8691696a341574e5802e7ce75785d09321a25ba199cc5794572fa9603fa3734",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc05d7e1f16f1770cbd898a8b252eadc456c63f64364e70d5b086523385b5f9f",
     "paragraphs": [
       "Biff el matón"
     ]
   },
   "quest.4778": {
     "source": "10b2746090fdb7d6d5ea405c74ab3808b3e37819f5424c33da6f71364d08d1c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "c2c346adcabb76e162b63cf8ddadfdb1103750d6cb141c869c7a718603e0e38d",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.4780": {
     "source": "90845c5e04fea27be29d7f7c3a29d58644546c4e1f22e078a7a49d0a4b9638b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc9afcab466b3670b7b534a290975aa9812bbb9488c8851168c3afdfe0d09c33",
     "paragraphs": [
       "Caza de Chupan"
     ]
   },
   "quest.4790": {
     "source": "76db51f8382587fe7439208a6b36665504d857e73af1f61d806b9b3c0e41a425",
-    "state": "draft",
+    "state": "approved",
+    "review": "136b02ed34350f988f81d7345e7e56e18c53dae7ddc4ad5f8e316e4c42b3af88",
     "paragraphs": [
       "Emma juega"
     ]
   },
   "quest.47a0": {
     "source": "bb03e855910f70a9c0c6b5586dced0dd78915e478e38fa05379f5ef7ef6fc479",
-    "state": "draft",
+    "state": "approved",
+    "review": "d5e45f0bb709adfd542eb032118c56157a15a61e1e9ac8442f161161d092e003",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.47b4": {
     "source": "6c7ba16bbab2814d9a8b020aa8803d908b6e8f57abc50310eccfc4a7f3c098e4",
-    "state": "draft",
+    "state": "approved",
+    "review": "63273fc1fbb67a318eb65ab276cb6c739ba4b546c033cbf1846b85480faf2796",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.47bc": {
     "source": "81cf7f049915546be6b51ae448169ed81dba5ae9867678f9590455b677122242",
-    "state": "draft",
+    "state": "approved",
+    "review": "9abf38ffd79d9279eb09a3bf12bc2b78dee26643d14ccf9dd73f023d56c5eee8",
     "paragraphs": [
       "Caza de Dekapan"
     ]
   },
   "quest.47cc": {
     "source": "af692f2c7a7f57001c701e324653dfaa90d4dd0a5ddfdb38dc90a5cd13550dc4",
-    "state": "draft",
+    "state": "approved",
+    "review": "2dd08a29c1892f839247226dcf0fb3deccad58febb3c9b87ce70a7d1a93facd9",
     "paragraphs": [
-      "¡El parque!"
+      "¡Es nuestro!"
     ]
   },
   "quest.47dc": {
     "source": "b0c43dda0f17e8430b87c890cf1fa9a98d4e4d02ea79ac48083b718cdc5c5e91",
-    "state": "draft",
+    "state": "approved",
+    "review": "4955482a773787e9f9f6202f42e5eff2f2dd1d61925cbcd7e01539d2b0487388",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.47f4": {
     "source": "d8b8066dcb35943d3f50c3fc8eeb8e60c71a38bd7af8a0f2b66aff4ecbcbfa1f",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff0471c6ca7e4b3c33109eb8c9ea593459a533f4ccebad8ee5f0362ad60d5497",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.47fc": {
     "source": "87a8bb9246cb49b06d1e00789aaea318fd4baa4f93d37f467ff75752310ebca5",
-    "state": "draft",
+    "state": "approved",
+    "review": "5147cde5ab822cd3f600e99783a423960a648e944214a2615b0a46a089971ef0",
     "paragraphs": [
-      "Caza de Greenrockle"
+      "Caza de Rockle verde"
     ]
   },
   "quest.4810": {
     "source": "b4a4c898650fc53bbb7e5a355b50c8b0ba3b83dccb1339fdf8277926ef98e789",
-    "state": "draft",
+    "state": "approved",
+    "review": "82c9757487f7209a4399eed241d56b885acdb25f0d62223662041d73ee208dc8",
     "paragraphs": [
       "Puros celos"
     ]
   },
   "quest.4820": {
     "source": "8585317130471d93ef69ec89c4c3d73776368931ee5e7f5d274f52c688f696f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce643a263a9ad1bda57d811ed09e493e27f29651969356119109301e8c25bd1d",
     "paragraphs": [
       "Jimmy el galán"
     ]
   },
   "quest.4838": {
     "source": "9950494f71c882382b8faee9b2600372c0c9659dcbd89c301800312724a90b4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "33b2d57031acc3be6fc36a7f52aac677ee1acf221d2551a16323c78cf8be3fd5",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.4840": {
     "source": "973d530e8725bdd218c021da2bb8526f149357a227c26dc30035c76d5f7980f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "e760606182a80fc1cbe80b629f39be813b69f56db3111ee3688a3a75191df8f7",
     "paragraphs": [
-      "Caza de Salamander"
+      "Caza de salamandra"
     ]
   },
   "quest.4854": {
     "source": "0201d6e02f1e6446c56734bc4e32be3986f7272de043b2909a0427346bcb8503",
-    "state": "draft",
+    "state": "approved",
+    "review": "540bd791fc3eec41151193b5baa187ccef955cf449a2aae72c0418e635b9cd51",
     "paragraphs": [
       "En la tienda"
     ]
   },
   "quest.4864": {
     "source": "fbb88265e74acf4bc9e96191e481ad2c9a3e11980cb788448b5a5990835cba07",
-    "state": "draft",
+    "state": "approved",
+    "review": "b58b56fd18f38c6b9ccbeee7d0a2dff656c6db1fcdd83a60f835a17f4a79ee41",
     "paragraphs": [
       "Gloria, tendera"
     ]
   },
   "quest.487c": {
     "source": "7188698840a22f57278160c985fc7fc53fbbaa13625197c8784626cd9f08ccb3",
-    "state": "draft",
+    "state": "approved",
+    "review": "742e96250a951f9089d1fd5ef6111f47295e8baa0753102cf1ce103611fbc080",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.488c": {
     "source": "63dadb71fa98a4961ba53ce5f2dc4a80af1fe11d0f5ad19a603fe97759d9baff",
-    "state": "draft",
+    "state": "approved",
+    "review": "e2da56e4b7d655e9817943d455255d51416a4bfeb500b635215db54cb1cd5271",
     "paragraphs": [
       "Caza de Neconto"
     ]
   },
   "quest.489c": {
     "source": "66af310ff78c145552de976a3a97d6a65f02c04b10e0ba65228d657dbd673c8a",
-    "state": "draft",
+    "state": "approved",
+    "review": "c365c213af4636cb1eab2e586436b3bf61fbc2aa16db38640d692cd14164cbd7",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.48ac": {
     "source": "c34bc94d3c4f00832dc04dfa673abf25ed5dfbc2f84e4c555da04ff36ef6b4c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "1542e47a90e3deda58c7fa17369ba2206855a5dae37e4ab2e1c0cf40118d9d78",
     "paragraphs": [
       "Kanonno"
     ]
   },
   "quest.48b8": {
     "source": "d31594e778c80ab884b6d30a166a89a31a2de630cc82d5ce199adf74b96a99cc",
-    "state": "draft",
+    "state": "approved",
+    "review": "f606d2bd9e8df63c0f8960297b8c9030ff064dab70c6176487e199de0c5f539a",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.48c8": {
     "source": "07526f9ae949b0c0bcfa5fe74d664e0c47aeb7055b29b4d22febc94de1b7831e",
-    "state": "draft",
+    "state": "approved",
+    "review": "6f49d4bd89cbd39949be36b48b9fcaa30b6a80ee6a5fa72eae27144793b533e3",
     "paragraphs": [
-      "Caza de Flame Bat"
+      "Caza de murciélago ígneo"
     ]
   },
   "quest.48dc": {
     "source": "18bb63116bbda44fd76c8686765f08e8fdd970879cfdffedde8f63950bf3cdd4",
-    "state": "draft",
+    "state": "approved",
+    "review": "5537e41c925b3d7a0c87a03534c4d64e160aa68335b846d094f16858d276baeb",
     "paragraphs": [
       "Mal camino"
     ]
   },
   "quest.48ec": {
     "source": "7b06c971d7b9db0941df7801aea1aaee4edfec9eee464594b057aa78ea517bd6",
-    "state": "draft",
+    "state": "approved",
+    "review": "398052e9133fc6cf1c22023d3b614d33f4923499fd4399fe2cf681c3bc1aed4e",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.4904": {
     "source": "23503e661fa5c6d80589f7aad58f368d70cc156573e8c85283cd260e3ff88cc8",
-    "state": "draft",
+    "state": "approved",
+    "review": "79d21504eed2c2a82e9a99110f68a10ed7dd51bec932b2e302eb0de33d572835",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.4914": {
     "source": "4007d23c5c9bd5b68a9e4071f3f0b53e5f2c39850a1534261768f2a116045dbe",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8ac3dbf30dfce5acafd613f97393d972dc493821855fe28a5b66555e1adce1a",
     "paragraphs": [
-      "Caza de Snow Treant"
+      "Caza de Ent de nieve"
     ]
   },
   "quest.4928": {
     "source": "65baede9e1a7a4a7365e3942335b48604e268e0f91043f775119aa1ae3baa57e",
-    "state": "draft",
+    "state": "approved",
+    "review": "f68097ee50e00bd680efea889f13329fc659dd26b9a12efd861dffbe44ebf1ab",
     "paragraphs": [
       "Nueva plaga"
     ]
   },
   "quest.4938": {
     "source": "4ce6f0057225e403dc557268ea14b685fe187508b6f5b32121e3008db42c80e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "a0cd0c5db0db614f454d2da75dd0b0dd6161a152634432d055caf8f0e965ce8c",
     "paragraphs": [
       "Homer el granjero"
     ]

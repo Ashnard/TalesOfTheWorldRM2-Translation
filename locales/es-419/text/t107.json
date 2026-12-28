@@ -1,0 +1,1442 @@
+{
+  "qtext.03166": {
+    "source": "a8011e5a450d50932be9c38b82925837bf19f40c559b4ea8e711d18329cb5095",
+    "state": "approved",
+    "review": "5a10176b48e65c2ae41953b38a50501617712d7483da445931c1099aeb37ffa2",
+    "paragraphs": [
+      "¿Por fin terminó el trabajo? Estoy cansado. Salgamos pronto de aquí."
+    ]
+  },
+  "qtext.0319c": {
+    "source": "0ccf385cb74b7d39e1ba955d43a2be98ef83600b872930f2ba9a69bb9c03be75",
+    "state": "approved",
+    "review": "5b629fb9d4fbe3867673345cfaf22e75655ae6cc020bc76817aa9dcbf1d45ec8",
+    "paragraphs": [
+      "Con esto terminamos. Volvamos al barco a informar que está completo."
+    ]
+  },
+  "qtext.031d6": {
+    "source": "af48afe6376369d21f7ed367894f502aa3704afe1b75d50db88005b453b069b2",
+    "state": "approved",
+    "review": "88c4153d2698281e4270348a5a862b33658875a1dd1cfaca545e790bc9945f4f",
+    "paragraphs": [
+      "Volvamos. ¡Ya terminamos y tengo hambre!"
+    ]
+  },
+  "qtext.03200": {
+    "source": "21a59679518235e883a400f7bdf26db86bd85505efffecc8ed39369bb97dafb6",
+    "state": "approved",
+    "review": "63f3364205f4df23a784ede5da44465a48fec669d4ce3561a1cc03c1e3e8c1da",
+    "paragraphs": [
+      "¿Volvemos? Ya terminamos el trabajo..."
+    ]
+  },
+  "qtext.0321e": {
+    "source": "f27cc1e6536014d5a05815c5547bde984ba7b1c875b22544dadd79a4612a7d29",
+    "state": "approved",
+    "review": "90e0ea83f18df080248bfb5a0683622f19c4f24d8b5e5ae1b7e1864d3bb5d7d7",
+    "paragraphs": [
+      "Hicimos lo que teníamos. Acabemos de una vez. ¡Ay, qué cansancio!"
+    ]
+  },
+  "qtext.03261": {
+    "source": "180b6547b3ceedcfd844ee33641c65a54191080053c73dd20ba5aefbe60def29",
+    "state": "approved",
+    "review": "b61d3b3648548b1c27009fec9862129d508385d6287bc64173fb68a5a7ae40b9",
+    "paragraphs": [
+      "Ah, se acabó, se acabó. Vámonos a casa."
+    ]
+  },
+  "qtext.03285": {
+    "source": "a5e4225210461de5a4150096928d44cd073aacfe8aab145cffd8eb8f9f980d3f",
+    "state": "approved",
+    "review": "0a45b5d08bfffe3b208a4e48891e04a7c4ec62650922ca735702e9ba42367afc",
+    "paragraphs": [
+      "¿Así que este trabajo ha terminado? Ahora toca informar. Desplacémonos rápido."
+    ]
+  },
+  "qtext.032ca": {
+    "source": "7aace81fb94eb81bbe6679670a95942ce4c809da5b30d1b66b31e6914f2449ca",
+    "state": "approved",
+    "review": "3c8fddb011c2da3ee786bd61fe53939f22371371f0f50cf8299e10bd6cede44b",
+    "paragraphs": [
+      "El trabajo está hecho. Volvamos. Seguro te espera el siguiente."
+    ]
+  },
+  "qtext.0330b": {
+    "source": "c7d9385bff771041f4c9e0e907e402ff6ad8b24a7d980bd64af99811443b78ee",
+    "state": "approved",
+    "review": "6e2973c03237c5f55879bfb571dfe884a39c2186a8422937e16ad3349f5c12f8",
+    "paragraphs": [
+      "El trabajo ha terminado. ¿Volvemos al barco?"
+    ]
+  },
+  "qtext.03339": {
+    "source": "af0987e947682138628e3c853ef8564cbc0d28ed13ad3a9c7b062ca8fb2fdc5d",
+    "state": "approved",
+    "review": "2cdc59f11e2f9a7cf864aac5d92570b1ac9e256a4f84ff3d153d5bf9214037d9",
+    "paragraphs": [
+      "Nuestro trabajo ha terminado. Volvamos."
+    ]
+  },
+  "qtext.03363": {
+    "source": "232fef3bd653b62c3f4e9661276f6d7047f41991221a29178efed14ba08e3142",
+    "state": "approved",
+    "review": "aaf8412d59607f4d785f07ab93afb60390bc9e02eb41b3c22e67223428edf5b4",
+    "paragraphs": [
+      "Me alegra que el trabajo saliera bien. Volvamos pronto al barco."
+    ]
+  },
+  "qtext.0339b": {
+    "source": "cb4541708ff49ec9976d3ee8159e56dfd4cc2350f3d772dbab61a51d398d8adb",
+    "state": "approved",
+    "review": "d88726370cb851d9fb5fe8c6672036c321763fb5bf5d597f0bc2cac4be465cfa",
+    "paragraphs": [
+      "Ya cumplimos con el trabajo. Bueno, ¿volvemos?"
+    ]
+  },
+  "qtext.033bd": {
+    "source": "dc89a3f32ffc7ab2127b68b99921ab4e971d07cbe61657ab452912cdcf3ea213",
+    "state": "approved",
+    "review": "ae21b008241e208fca7c875b62cbb90ced79f69113eb8313acc94edc9434d259",
+    "paragraphs": [
+      "Uf, por fin terminó el trabajo. Volvamos rápido a casa."
+    ]
+  },
+  "qtext.033f1": {
+    "source": "d9b98f506b827b51cb7176cf8183a824ba991446eb98c48941bcf7e610c4432d",
+    "state": "approved",
+    "review": "68f849c00712cc004e929881a0ecc4d2a4c686f0b4a7acbe00ff5b37c907f35e",
+    "paragraphs": [
+      "Vaya, se acabó antes de lo que pensaba. ¿Volvemos al barco?"
+    ]
+  },
+  "qtext.03427": {
+    "source": "b79705b70bf1700dca39dbdd99ecfc935483373f9965867f96b3cc9d17692ae1",
+    "state": "approved",
+    "review": "959f842f3bf37a1bb1eddadc0bbb65274bf08957f6d25f1e1157ede2628cbb44",
+    "paragraphs": [
+      "Cumplí con mi trabajo. Nos vamos..."
+    ]
+  },
+  "qtext.03441": {
+    "source": "f11d85ad9e1fa66ecfc095eb6f9cf165dee5a824dcdbae7395b3c23becae4cd6",
+    "state": "approved",
+    "review": "043b7cf03e1150e6af98f43a18ede50aa51dd79758a6b0a20544335f8104b131",
+    "paragraphs": [
+      "Con esto, nuestro trabajo ha terminado. Volvamos."
+    ]
+  },
+  "qtext.03469": {
+    "source": "f7c88d49153128e96a6e7770e5da85448cdc81802185659c2300aeb6cb98d0ff",
+    "state": "approved",
+    "review": "6281ff9dab6aef25f6ca39a071415f4e9ce1e3a38054ca00c643508bc1eb8864",
+    "paragraphs": [
+      "El trabajo terminó. Vamos, volvamos."
+    ]
+  },
+  "qtext.03487": {
+    "source": "b08f8a17d5b697a4423d8e0f711445161f6973fa22e51bb8fc0caaa14d23a3c0",
+    "state": "approved",
+    "review": "8219308f02f6d05cb2b42f4e118ce2017f4407da686411993229dec98bdc33fd",
+    "paragraphs": [
+      "¡Trabajo terminado! Pues el gran Zelos quiere volver a casa cuanto antes."
+    ]
+  },
+  "qtext.034c2": {
+    "source": "645a3ff9242d858b4e30397276020c374c31d9afcffac6090a7d4d86bbbb4bb8",
+    "state": "approved",
+    "review": "7ad293ffc8d589ee9d9358d5054394ac0b47f3e27fb9d51aa9baaea5fb076a6f",
+    "paragraphs": [
+      "El trabajo ha terminado. ...Volvamos."
+    ]
+  },
+  "qtext.034e6": {
+    "source": "1c192aaa276feb4eccc9b73868642a5a2c4e6cbd1e78f1e1f6dfecaed611c71a",
+    "state": "approved",
+    "review": "a6f34fcf831fa0fb6dd02124fce7bf4f1c29f533f0359e428448fcaa6515f4d2",
+    "paragraphs": [
+      "Por fin terminó. Volvamos, ¿sí? Todos se van a preocupar."
+    ]
+  },
+  "qtext.03516": {
+    "source": "308504627a84075f8435a1d73c3ba33a0e69949ffc3ee344c7f337a745084eb8",
+    "state": "approved",
+    "review": "71ac44b4203dad838148a794e4319e5206776f10a0dc14079c3bae1a48247e60",
+    "paragraphs": [
+      "Nos vamos. El trabajo está hecho. Ya no tenemos nada que hacer aquí."
+    ]
+  },
+  "qtext.03543": {
+    "source": "f012be4fd08769b70ab300e0d8d9dceed7225b8a5e24d24eaeff98227f94c9bf",
+    "state": "approved",
+    "review": "61aa3bd49148df48f3416b745a22d1a446d05fe9e79fb7886330d1a64b8c1464",
+    "paragraphs": [
+      "Ya basta. Hicimos lo que debíamos. Volvamos al barco."
+    ]
+  },
+  "qtext.0356c": {
+    "source": "9c6bc5fb41185412fd72060b562fd61ef3285e60a658e848b42a9acfa38b0a7a",
+    "state": "approved",
+    "review": "d0a0358888b0650d5f0443ee2ab3ac53ff9ace8192660985aa5f8e2c28078ed9",
+    "paragraphs": [
+      "El trabajo ha terminado. Pues volvamos a casa."
+    ]
+  },
+  "qtext.03596": {
+    "source": "aad46cce1dae30faba5a6a4756a522ba91dc8f309e3123daebb4d75b5b256b5b",
+    "state": "approved",
+    "review": "3e2422dfd8355af7208d3e77f71846a6b915d2d6fd210c06b72906790acc444a",
+    "paragraphs": [
+      "Ya terminamos bien el trabajo. Volvamos pronto a casa."
+    ]
+  },
+  "qtext.035c0": {
+    "source": "86363f82ae5e8f622eac25d364b464cc266349dad273e3449a0a338b303bb804",
+    "state": "approved",
+    "review": "aa1c457525e4679b1b7a3027d5629dcd750203012a20987399b9babd3cd04041",
+    "paragraphs": [
+      "Bueno, el trabajo terminó... Regresemos sin demora."
+    ]
+  },
+  "qtext.035ee": {
+    "source": "770c327593effc72889a1d3481999db3538f4dc0ca2e61bd0c24476f5a227599",
+    "state": "approved",
+    "review": "1cf6d2cb799b6681720dc39aa3dedc599c6801067e6425d5e2b773e4e65b772a",
+    "paragraphs": [
+      "El trabajo está hecho. Volvamos al barco a informar."
+    ]
+  },
+  "qtext.03620": {
+    "source": "1a2e1123fce579b3af53754232e4731644017b2df466cd975a2521a1be884735",
+    "state": "approved",
+    "review": "1f30037ceaba3805a2cf491abae784e4d9713c6d9b816970231782fd4e81766e",
+    "paragraphs": [
+      "Por fin terminó. Vámonos; estoy harta de este lugar."
+    ]
+  },
+  "qtext.03654": {
+    "source": "eac0ef75b01ff490a491490988dc8b76bc0ee3085e1c779db1908e9e8852964f",
+    "state": "approved",
+    "review": "a1c6b398430181ae93fae8782a27cf972dcba159cfb2800c2109874b99a41104",
+    "paragraphs": [
+      "¡Ja! ¿Ya se acabó? Me quedé con ganas de pelear. No hay remedio, volvamos."
+    ]
+  },
+  "qtext.0369b": {
+    "source": "acb63ace5089e1f3b1b24477418d22f00a01f7818d5f49e981cd671920fe8924",
+    "state": "approved",
+    "review": "d8633ba0502eedd0395dd68dee1a316fd714c2db5a9121409f6d21493b03f223",
+    "paragraphs": [
+      "Ya hicimos el trabajo que debíamos. Volvamos."
+    ]
+  },
+  "qtext.036c1": {
+    "source": "c11e44813c5e620738241eef291d6aa4fb78c04fc672022694b7e65b49d638f1",
+    "state": "approved",
+    "review": "ec8b3fe09e7126eba3b63c830cfba4bc94fd00dc6b2fc15803e7d3c700ca3160",
+    "paragraphs": [
+      "Hiciste un buen trabajo. La labor terminó. Vamos, volvamos."
+    ]
+  },
+  "qtext.03702": {
+    "source": "5456678822c667c4094fbc2d698d3d9e1d78fa85269053b4ec20445bf766d4f7",
+    "state": "approved",
+    "review": "bc894c8bbf47bfd3a5a8c887ea61c4b3d5e06b8e7a2dbe49b0228b30e06fcc6d",
+    "paragraphs": [
+      "Por fin terminamos. ¡Pero el trabajo no acaba hasta volver a salvo! Regresemos pronto."
+    ]
+  },
+  "qtext.0373f": {
+    "source": "ef06a053a60def8c20657dbcbeda407c06824d09ff10de4436c12c1281c4f78b",
+    "state": "approved",
+    "review": "3792f18d40ed4561ac063d308364d118376de088a17e11d52200045f13fd68ed",
+    "paragraphs": [
+      "Por cierto, parece que tienes $I... Entonces, me lo quedaré."
+    ]
+  },
+  "qtext.0378c": {
+    "source": "067dd1143fa8df2eca868395e74e5763e8aa8b3762f7607520c38abd6d3258d3",
+    "state": "approved",
+    "review": "fb645744d2f24f06ebc6dacfab1ca9e866fb9dc5a3c5c8eb577b2a84fed16c5e",
+    "paragraphs": [
+      "Dime, ¿no tendrás $I? Bueno, eso también me sirve."
+    ]
+  },
+  "qtext.037d5": {
+    "source": "874539422c6ed362cacec09768ed1dac871cbbca0fc6878bb4b174df14bd6995",
+    "state": "approved",
+    "review": "14ce6ce6626ffd6382e09a9cfa6d5cf04d3faf02831b8ccee082414282234cd2",
+    "paragraphs": [
+      "En realidad tienes $I, ¿verdad? Sí, basta con que me lo entregues."
+    ]
+  },
+  "qtext.03816": {
+    "source": "f073fb420bf5777faae840cb567099a8393d5dc535985f5038b6e6ae19952faf",
+    "state": "approved",
+    "review": "8267a055200423650649aa710d972fb62e7054251ad846d178ba065ff82cafe7",
+    "paragraphs": [
+      "¿Eh? ¡Si tienes $I! ¡Pues me lo quedo!"
+    ]
+  },
+  "qtext.03849": {
+    "source": "c9a2f11f1fa7a2864b17431f05cf3da919bb686adb392272c47a153b95b6a426",
+    "state": "approved",
+    "review": "b1fd9fc15cbeac16305c6170e086d18741a7cf2ca3c1d70d77a32588d9f89584",
+    "paragraphs": [
+      "¿Que tienes $I? Entonces me lo cedes, ¿no?"
+    ]
+  },
+  "qtext.0387f": {
+    "source": "459300f7d9d927706e1e7f4c4639960e17b2692460cc8f6ed456c2cc85ae1df7",
+    "state": "approved",
+    "review": "5b6ad9f5e88403f647f8d6e4fa47472b481b50cc13e210fd5ebd466dd20c5520",
+    "paragraphs": [
+      "Así que tenías $I. Sí, el que tienes me sirve."
+    ]
+  },
+  "qtext.038c4": {
+    "source": "024f01a1887de872a048fbe2e6ffe8042327c9c9a6f5304a9be2564e0d3cbedb",
+    "state": "approved",
+    "review": "028c423217ce1611263e7ced261e718b37928e79a56b93f7ed1caec67dd31ea7",
+    "paragraphs": [
+      "¿Me cedería su $I? Muchas gracias."
+    ]
+  },
+  "qtext.038f5": {
+    "source": "759477b1679c72d298a8d2c8e295516aee6050a6241f2d1156610b1237f19d99",
+    "state": "approved",
+    "review": "f0f1a6cb64c8e46dbd38824bcc5223412b1ff73cd47f316c7b464fc5f86c9bc9",
+    "paragraphs": [
+      "¿Me cederás tu $I? ...Gracias, te quedo agradecido."
+    ]
+  },
+  "qtext.03923": {
+    "source": "f53e216208a38d236d9896ce6bcdfbc94ca9496e43379354de161fc4804fabe6",
+    "state": "approved",
+    "review": "3d5c9c44b984f6fef5bc5a445066f6bdcdf79cb685ab47923957ddb9149ff657",
+    "paragraphs": [
+      "¿Podría cederme su $I? Disculpe, muchas gracias..."
+    ]
+  },
+  "qtext.03963": {
+    "source": "a976e7a5c5d824962258ca47e878b6225861da03c25d25e044e2dc11926d2dc4",
+    "state": "approved",
+    "review": "b1e6782462503f818762c783ad510a1529ed1431b207fae920987086a9032e52",
+    "paragraphs": [
+      "Vaya, si tienes $I. Qué bien; entrégamelo."
+    ]
+  },
+  "qtext.039a2": {
+    "source": "809371c16ddc4f0cead9af1a2faca894179ad5b0a74a6894f8d9da12d0f349a2",
+    "state": "approved",
+    "review": "72c9c5ca0f167b03421942ff4c369800f993526c0929551960fae071240033b9",
+    "paragraphs": [
+      "Sobre eso... el $I. Bueno, ¿me lo cederías?"
+    ]
+  },
+  "qtext.039da": {
+    "source": "57044fc7011b9beb6d037b03ccd5852b4581f97bd32b0eade184245a03ef2f4c",
+    "state": "approved",
+    "review": "6512cc34f1999a9e26ef29313800d68decf2c4835b81d75097fe29688bb4915c",
+    "paragraphs": [
+      "Oye, ¡tienes $I! Pues me lo quedo☆"
+    ]
+  },
+  "qtext.03a15": {
+    "source": "a2653ab4d15fbdd7b591827160e1803fe552915e6f7cf3a56dcecd1380a1eb1b",
+    "state": "approved",
+    "review": "5909c91ca65673f5a72e3cb3cabfd5d1add39357f8aeb3e281a67841d2e946d5",
+    "paragraphs": [
+      "Ah, no, deme eso. Ese $I que tiene me sirve. Muchas gracias."
+    ]
+  },
+  "qtext.03a5c": {
+    "source": "0e9485cf5a7fca9696ba1469dc5de24109a8562256e405bb47df5c967d8d5856",
+    "state": "approved",
+    "review": "f8a94b8de1915437ea77528b207f6c669f0481d117f92077ccf918db181cbab9",
+    "paragraphs": [
+      "Eh, tiene $I, ¿verdad? Deme eso, por favor."
+    ]
+  },
+  "qtext.03a8b": {
+    "source": "64e007ec5f71b27392e62e064e29b3d1e31adcb0f8b6894d195741da75d7cf6b",
+    "state": "approved",
+    "review": "b1cb96bad36062ed937e38aae3c5a5e3d50004a11f04df8aaf70b96b518ac532",
+    "paragraphs": [
+      "Tenías $I, ¿verdad? Entrégamelo de una vez. Te irá bien."
+    ]
+  },
+  "qtext.03aca": {
+    "source": "c727acdf67e22d1316c39ce7f3520bd614569c38a37aa782d0d84446c74cfd51",
+    "state": "approved",
+    "review": "20f1287fe2f6365c8cdc8f3eb547f2561d69a1169a35343d94f8ba20f7204142",
+    "paragraphs": [
+      "Ah, sí, tú tenías. Pues me quedo con este $I..."
+    ]
+  },
+  "qtext.03b07": {
+    "source": "28a895ac353dcbac9b5df3d43190be6afbaa0f8cb3db1cffefe1b3edcd4524cc",
+    "state": "approved",
+    "review": "807d416b843e092ac7ce5e07949d553b14a092c7ce32cbf21f59af0ccac1d2da",
+    "paragraphs": [
+      "¿Me das $I? Gracias, lo necesitaba."
+    ]
+  },
+  "qtext.03b31": {
+    "source": "447e6e35feb034ae01c0afd9a1e04bd9f2d7d219413bbc7f833fd959652a1a4f",
+    "state": "approved",
+    "review": "c23b0eba42840b5ead75a29c4206290a9ed7a9c16567ebad277c79aa7b3777b6",
+    "paragraphs": [
+      "¿Que me cedes $I? Eso es de agradecer."
+    ]
+  },
+  "qtext.03b5d": {
+    "source": "58d8b57ba48128fd573b1b9ffea342fbe36de2c189a49999a903abccdec75cfe",
+    "state": "approved",
+    "review": "7bad5261d6c6fb2937a729ae1745f91762119b27d7a72be1aeef8370c4a1f8b6",
+    "paragraphs": [
+      "Parece que ya tiene $I. Si me lo entrega, daré el encargo por completado."
+    ]
+  },
+  "qtext.03baa": {
+    "source": "e3373817367c88ab36a26bc6d2f88f06c95a6f0cb7d3780c9c7d99ea24285901",
+    "state": "approved",
+    "review": "5b9e837fa4b854f9a57c613184a6450d58003d28970652feb734f71b5728a2f1",
+    "paragraphs": [
+      "Ah, tenías $I. No hace falta que vayas a buscarlo, ese me sirve. ¡Pues me lo llevo!"
+    ]
+  },
+  "qtext.03c0d": {
+    "source": "7e4c0def9c23feceebe852d0aacc211440179bda700e4ac974fe7c25a52b7b3f",
+    "state": "approved",
+    "review": "48ca6403211618c69a887c52c5f41a4800fedb2dfc339121eddb1fdb13bbd3a7",
+    "paragraphs": [
+      "¿Puedo quedarme con $I? Ah, gracias. Me salvaste..."
+    ]
+  },
+  "qtext.03c40": {
+    "source": "96b9e233003274ca55cbb3788960ad7014edd37c153d6cda60dd235d5d980d12",
+    "state": "approved",
+    "review": "b396b3e104c82b649cd21fb18520a5afb67c8c4ab8600d2a3500aeb8191df978",
+    "paragraphs": [
+      "Tú tienes $I, ¿verdad? No te arrepentirás; ¡venga, dámelo!"
+    ]
+  },
+  "qtext.03c85": {
+    "source": "66898ee2afd5f3fb1b4a87b1fbe722a4f3202f77737d3660ad16aca561693434",
+    "state": "approved",
+    "review": "aa5fd546484035434a32754ab7dfc2f4ea4d87b594605c08235563cf912f8248",
+    "paragraphs": [
+      "Oye, tú, tenías $I, ¿no? Te compensaré, así que dámelo."
+    ]
+  },
+  "qtext.03cc0": {
+    "source": "44574c0ce49bbf6203af74966eb4c4db6230248a507c630361352433aa67da9d",
+    "state": "approved",
+    "review": "db84e66c037a7dc6090e8e1377ed1ca6e37009eddc46741306dcd0b76bcd6d3c",
+    "paragraphs": [
+      "¿Que tienes $I? Si me lo cedes, mejor. Gracias."
+    ]
+  },
+  "qtext.03d05": {
+    "source": "17d5081858ff0b0c1e99dfe5f598c027fce213661853d7cee0074413f76692f2",
+    "state": "approved",
+    "review": "36b00d0d8527ed0d366d8323e7a4b2a74d357efb0ff6d882498bd3eaed099ed5",
+    "paragraphs": [
+      "Ah, cierto, debías tener $I. Si me lo cedes, asunto resuelto..."
+    ]
+  },
+  "qtext.03d50": {
+    "source": "5f301217e7518bc68d8f7eae0588a72a4bb5e6b6cc7b242fc23456b1b9d34e35",
+    "state": "approved",
+    "review": "fe5258f43df549baa44bff1dc5b166f2eaff22e7735d94b101fc88d5d2d8f3ab",
+    "paragraphs": [
+      "Ah, tenías $I. Perdón, lo necesitaba. Me has salvado."
+    ]
+  },
+  "qtext.03d93": {
+    "source": "1f9d764554e007655f462f676bfe8f79e04d5f9246d1ef30aa24e9d7b65b470e",
+    "state": "approved",
+    "review": "42bc7cb138cbd18b290272f72e0fd88246266c1e7e501cbdde7cf1df23714abf",
+    "paragraphs": [
+      "¿Entonces me cederá su $I? Bien, trato hecho."
+    ]
+  },
+  "qtext.03dd8": {
+    "source": "744fa30929777323ca19a74b78c7bd072b52e13d299e639fae730fc04404330a",
+    "state": "approved",
+    "review": "e7c9823bda7811fd6a4c6a5392afba086ce74426fe977c80137ad65e0da8dfd8",
+    "paragraphs": [
+      "¿En serio puedo quedarme con su $I? Muchas gracias."
+    ]
+  },
+  "qtext.03e1b": {
+    "source": "674d4b058708ccfe1b8f38db7fb589863b238cabd690937efcb75e4255385fb8",
+    "state": "approved",
+    "review": "356ecf0721a2c3103575b8dc6d2c7b693bb3a09ba6cd89dbbec561da673e3c38",
+    "paragraphs": [
+      "Vaya, sí que tenías. Pues ese $I me sirve."
+    ]
+  },
+  "qtext.03e49": {
+    "source": "16afdeeb6d0e675de770794be8ec4a199714c4f17d462511aa2d7576eda0282c",
+    "state": "approved",
+    "review": "f08939604fda0f6b2a8bcd5795a6906ffac0d948312f86f8a9f15f81f4c6c4a2",
+    "paragraphs": [
+      "Oye, oye, sobre $I... ¡Seguro que tienes $I! Lo quiero ya☆"
+    ]
+  },
+  "qtext.03e94": {
+    "source": "5f03f94db0ff4ecdbd0aa8264821aec4916a0d138d32392591e93c26acac0228",
+    "state": "approved",
+    "review": "020912350be5afd51ce95647d73a2892a6d57d87431adc62a893cb11a83fedee",
+    "paragraphs": [
+      "Oye, me gustaría que me cedieras $I. Creo que tenías, ¿no...?"
+    ]
+  },
+  "qtext.03ed3": {
+    "source": "8edab6dc23bb0cdedc029a4a5f310814ae25a9d05ec8b66ff309f16a014b3f78",
+    "state": "approved",
+    "review": "3915779ccb85d73a8f8b65412946ce4ae6fb77f284f87cb53a41da78fc06622c",
+    "paragraphs": [
+      "Ya veo... Así que me cederás tu $I. Te lo agradezco."
+    ]
+  },
+  "qtext.03f0a": {
+    "source": "428a19b83a3f8ac29f8b2120f5f5e941705a189f3daef68c5efe5e8fe62a8a2c",
+    "state": "approved",
+    "review": "c7b169a6428e6b97b9544d4368c1b00159309830c5f09dd08ad5eb5ae7d1d5c1",
+    "paragraphs": [
+      "Tienes $I. ¿Me lo cederías, por favor?"
+    ]
+  },
+  "qtext.03f44": {
+    "source": "beab1363666e0afa70c54037fe422203336cac2e623ec2d41eae82e8252ed1e0",
+    "state": "approved",
+    "review": "78c198e24c7d1c991107bb3c613933ed359faf161db3d42e442f8e21a9365b22",
+    "paragraphs": [
+      "$I... ¿Lo tenía? Disculpe, entonces me lo quedo."
+    ]
+  },
+  "qtext.03f7f": {
+    "source": "3ebc0f1e0b3601365467138409bfec7d10d78c173fb2fa1ab7935dcb99b607ab",
+    "state": "approved",
+    "review": "7e6d5c1b7792737a2044c4c10265fdc63b780cdaa7e2e27bdd7a14d5eecddeec",
+    "paragraphs": [
+      "Hmm, aceptas darme tu $I. Entonces, daré el encargo por cumplido."
+    ]
+  },
+  "qtext.03fce": {
+    "source": "2c6d83f4d7b027826c9714c18f36850d63c950494f4563cf6e8771e9e98f42fb",
+    "state": "approved",
+    "review": "66539411a3ac75a6466a8b86a7636effa39a6b7fdeba5d787513f41098afdb3e",
+    "paragraphs": [
+      "¡Vaya, que tienes $I! ¿Y si me lo das al gran Zelos?"
+    ]
+  },
+  "qtext.04004": {
+    "source": "9eb171da54925e5d7af7265b712f3aee596b6f27d71c2f45a1969d2bbe8842a6",
+    "state": "approved",
+    "review": "7ed3c6967319bcc59cf4f4b040a8c7e660d8262664f4e6a02ecb047c3100f074",
+    "paragraphs": [
+      "Ahora lo tiene, ¿verdad? Cédame $I, por favor... Lo necesito."
+    ]
+  },
+  "qtext.0403f": {
+    "source": "9511a4aa5b3c82d1a2228de369623b044b28160822a80032f7a6465e2cde7867",
+    "state": "approved",
+    "review": "276985fdaf5ba5ef9fb727b647a4221670a9109ac8d56377047290d303fe6f90",
+    "paragraphs": [
+      "Oye, si no te importa, ¡me gustaría que me cedieras tu $I!"
+    ]
+  },
+  "qtext.04073": {
+    "source": "e4f374a1287b3362cff930bc321d54b5f70dbf756dddad3dd8fb3d1b1bf40982",
+    "state": "approved",
+    "review": "821f5073f7e7685b7e33e4a8730ad595440060df6fd10879bbc67385c2298688",
+    "paragraphs": [
+      "¿No me cederías el $I que ya tienes?"
+    ]
+  },
+  "qtext.040a2": {
+    "source": "5dfbaa12457270f3373aeabbc54552af2d3f9efefb6253a28a217c64ccd8c82f",
+    "state": "approved",
+    "review": "b6a5f050ea7a7b4577f05d405dc936351de052ec4e87a263dc61ea54f3181fbb",
+    "paragraphs": [
+      "Quiero que me cedas tu $I. Por supuesto, te recompensaré."
+    ]
+  },
+  "qtext.040ce": {
+    "source": "c3827219d543d43f9167086846a94bc96214ba318d91e94cdfddfe47b33cfde9",
+    "state": "approved",
+    "review": "8ad91bd8fd2451d3461a0036c5aa2344a3c22942be7b70bf73fab12666d27360",
+    "paragraphs": [
+      "Tenías $I, ¿verdad? ¿Me lo cederías?"
+    ]
+  },
+  "qtext.040f8": {
+    "source": "fe026398856a8b135efb4077925ceaf5c7c4bede799130cdf9f0a78010ecacc6",
+    "state": "approved",
+    "review": "ceabd6a113171ccbdd3124afc946cbfb9af3376df5dce128108ef11ed1bd8e8f",
+    "paragraphs": [
+      "Ah, pero bueno, ¿tenías $I? ¿Me lo cederías a mí?"
+    ]
+  },
+  "qtext.04135": {
+    "source": "65df2500e0f5c2be43996efb9784016bcc4cfa67167804ec7ee4323dae1f64f6",
+    "state": "approved",
+    "review": "09b892adde97057ea544590d9a22db20253b5ae3b332f88ff26e791c283530f1",
+    "paragraphs": [
+      "Usted tenía $I, ¿verdad? Si no le importa, me gustaría que me lo cediera."
+    ]
+  },
+  "qtext.04182": {
+    "source": "97e3570e4cc1ccad4625c737520e8442c546524a29ec1c5b73ff19c947c9d454",
+    "state": "approved",
+    "review": "02b68dd0ed23d99ec51c21636a49ac7a32f10378f9fdb020025337462bbac911",
+    "paragraphs": [
+      "¿Tienes $I? Vaya, pues eso me sirve."
+    ]
+  },
+  "qtext.041b2": {
+    "source": "ddcaece9da05ca74245a1f5844928a6c5522c583a623d83669ec18bc936e37a2",
+    "state": "approved",
+    "review": "40d7cbf4be853a422c0c86bde1ba52e1d4f4a9752330fd5310874ae94dce63d6",
+    "paragraphs": [
+      "Si lo tienes, dámelo. Cualquier $I me sirve. Entonces me lo quedo."
+    ]
+  },
+  "qtext.04207": {
+    "source": "3440e1bba623eccc1b564d8dcff7c59f10f80bd5817db016ac9ee72ba3b1dfdd",
+    "state": "approved",
+    "review": "08e477c2e65418e4b7f566b56eba31d6229fc682feb1d68e75cc699559399a07",
+    "paragraphs": [
+      "¡Oye, tú tienes $I, verdad? ¡Pues dámelo al gran Zelos!"
+    ]
+  },
+  "qtext.04246": {
+    "source": "2c51d4b7c5ee727587863b846893989dbc124147025eab3368d051143087f251",
+    "state": "approved",
+    "review": "1296a12fdc4ecf4d42cbd906bc1527a0c71f2b38e3dad7b4ae2f38c8f6bc956f",
+    "paragraphs": [
+      "Espera, tenías $I, ¿no? Ese me sirve, cédemelo."
+    ]
+  },
+  "qtext.0427e": {
+    "source": "b7df901a57a06a992532f7d8204ddd01f5f8099e541f5210629c23bb95e77d01",
+    "state": "approved",
+    "review": "ae75749ff8d55b9b7b225085d75276c6929ac1ce03c9ca31d7bec0cfce406a4b",
+    "paragraphs": [
+      "Disculpe... tiene $I, ¿verdad? ¿Podría cedérmelo?"
+    ]
+  },
+  "qtext.042cb": {
+    "source": "dda7a5bf60f4ce9a4c6884e82aee8c4bab30a382a63cfbba3028c4d860383a4b",
+    "state": "approved",
+    "review": "ffa9b85ed50b9ede511bb6c7eff8cbc7b056fc8ad197452019fb91c506a19c1e",
+    "paragraphs": [
+      "Si no le importa... quiero que me ceda ese $I que tiene..."
+    ]
+  },
+  "qtext.0430a": {
+    "source": "57863980d2b65508be04cc4fa81ea1927c9b4783c6b8535802db881a9e9f65d8",
+    "state": "approved",
+    "review": "049abd1a6d804c623f2757aee57df74ed0fadc580e9d06084fbf7ddf191f0093",
+    "paragraphs": [
+      "Disculpe, ¿podría cederme el $I que tiene? Vaya, muchas gracias..."
+    ]
+  },
+  "qtext.04359": {
+    "source": "aeb31580ae76d40cf71e73d8653d9d5bb410f0383106725d24a61e102d786630",
+    "state": "approved",
+    "review": "87f1fea6af5da96e6cbcbc9b3b394c3e84870d89a6170a30a181d2ae26d7165a",
+    "paragraphs": [
+      "¿No nos cederías el $I que tienes?"
+    ]
+  },
+  "qtext.0438b": {
+    "source": "1ed5ce2849c7bfe00685863f08387e7d239d1f647d3b123c740340e6c82aff04",
+    "state": "approved",
+    "review": "c42afe74de7a9b2479677501404984d32490675d4e67034eb7ed944a66cf4d53",
+    "paragraphs": [
+      "Investigué $S y redacté el informe."
+    ]
+  },
+  "qtext.043b3": {
+    "source": "26048126743308c76311b350e818056622ac46c0d92155272e6f8a7bc06f81ce",
+    "state": "approved",
+    "review": "7226f651cb52fc43239ecc5b90b042184d8a9532fee231bdc9e076a787da4683",
+    "paragraphs": [
+      "Si no recuerdo mal, la investigación es aquí... Terminemos pronto."
+    ]
+  },
+  "qtext.043ed": {
+    "source": "5d5297d542340833e8c064a69be648cb8aada1c9d85f6afbe305f6110127c4a0",
+    "state": "approved",
+    "review": "10cb879489fd2c5d0a3d4d6f76fe2a902e8230b3b4102ead7a19c8eb56acb9a0",
+    "paragraphs": [
+      "¿Así que aquí es la investigación? Entonces, empecemos."
+    ]
+  },
+  "qtext.04415": {
+    "source": "efa6dd650726fca3bd6adcd8131c6757c06a380e868e7950896eff7787a1f388",
+    "state": "approved",
+    "review": "d6e74b7030502c3ad745b660235bdc4eb04b8dd8095d50056025518511816b51",
+    "paragraphs": [
+      "Es aquí... donde hay que investigar..."
+    ]
+  },
+  "qtext.04430": {
+    "source": "3bf82b2d2694e4b8636e43bea790de596c783869fa6e8ad89c759c897e632e51",
+    "state": "approved",
+    "review": "4cb1e38a93463d9163ef1b86c629039179a5b34c86d53a7c7525fd5d0b467ac3",
+    "paragraphs": [
+      "¿Aquí está bien para investigar? Bueno, acabemos rápido."
+    ]
+  },
+  "qtext.04468": {
+    "source": "4130f26e4109fad6cc34ec4bf0f0e531c71ab78156fd2405dff31ab2450ba2bb",
+    "state": "approved",
+    "review": "f46698cf09496536cfc99a6cb688e86b781ee23dc78a0725e6d598f3c78725f3",
+    "paragraphs": [
+      "Bien, es aquí. Empecemos la investigación ya."
+    ]
+  },
+  "qtext.04492": {
+    "source": "3e633512515edeaad2ca2f0eb54c9f18ec69de3bc83657cd76c9d183522e6c75",
+    "state": "approved",
+    "review": "269452c1977dcbc8474e62e492551238fd0fc7735afc13c6817dcdb7fdf1ee8f",
+    "paragraphs": [
+      "Este es el sitio a investigar. Terminemos rápido."
+    ]
+  },
+  "qtext.044c0": {
+    "source": "d3631c231df176cffc7395e5e8fb53dea3dbe69e20fe390bc6e0c1abf74846ef",
+    "state": "approved",
+    "review": "90a755eaca6df20dcf0ded24f5827ed7231334dcddb388104d90dc54da250ed2",
+    "paragraphs": [
+      "Aquí es donde debemos investigar. Entonces, empecemos."
+    ]
+  },
+  "qtext.044fe": {
+    "source": "4028b90b19d4b6c911510ea9ffb939a649246da4086ba8ffc6eb107b6f1ea27c",
+    "state": "approved",
+    "review": "0c723b983aeeb584c323051996a78a0aa2ca6c59d8c6283d6cbf01cea684d81e",
+    "paragraphs": [
+      "Aquí. Este es un buen lugar para investigar. Empecemos."
+    ]
+  },
+  "qtext.04534": {
+    "source": "c7940c78474e1cf1a69f40f57b87319c7825c10c4a60af333d59c2c52f6bf9cb",
+    "state": "approved",
+    "review": "03c5e49888e58e475e45974c345eb7acc082ef2e836a7b903720274cd4355994",
+    "paragraphs": [
+      "La investigación es aquí. Empecemos."
+    ]
+  },
+  "qtext.0455e": {
+    "source": "0818516ac0605590126f49ed2af78bdf8f9c282149f6b21ca5495a68c75237d1",
+    "state": "approved",
+    "review": "2eaf3205c299ff1ca2afacd5d72fd92b3bd99f5d9aab36e9a219b392006f9fc6",
+    "paragraphs": [
+      "Aquí es. El lugar que hay que investigar..."
+    ]
+  },
+  "qtext.0457e": {
+    "source": "bd415e7a2aa061ad267a2179cb15a77f9e5876d215bc3b376f33fa1ceec43484",
+    "state": "approved",
+    "review": "34716ff18e6640a0ed37c052bb6963a608761838f6546ba1d279f7c742014e52",
+    "paragraphs": [
+      "Sí, sí, aquí es donde debemos investigar. Bueno, ¿empezamos?"
+    ]
+  },
+  "qtext.045bf": {
+    "source": "7d0ab6a492e1c105d4ddd1f239422240b0b2a0b04202bcc86355f03e7f0c6b2e",
+    "state": "approved",
+    "review": "9b6401b517b1806814184e1e947aee3294b9a104698dc42d87013c118171b92a",
+    "paragraphs": [
+      "Sí, aquí es donde hay que investigar. Bueno, ¡a trabajar!☆"
+    ]
+  },
+  "qtext.04603": {
+    "source": "a730999de04f0d3dd5529c65f80178c948ae9c7bb3404d788263aa3da3082db4",
+    "state": "approved",
+    "review": "b8d1272b40ccb445fee09c31f837f4ea1e7d27f226a0ea32e36ff37a14ab325f",
+    "paragraphs": [
+      "¿Así que aquí hay que investigar? Sí, tiene buena pinta. ¡Pues empecemos!"
+    ]
+  },
+  "qtext.0464a": {
+    "source": "80329b80cbd7e2829a1f4ce940bb0c06e5a4d0dd16a00fee8e491ce7dd410464",
+    "state": "approved",
+    "review": "e04b6ba01cefd5e98ea7974513152ceb05aca6542856a5192a44e7c2f7f4bce9",
+    "paragraphs": [
+      "¿Será aquí donde debemos investigar? ...Sin duda. Entonces, investiguemos este lugar."
+    ]
+  },
+  "qtext.0469f": {
+    "source": "80ee9e07fefac4736dd2dde968026ed643afbb1897599b84ea278308a82edd1e",
+    "state": "approved",
+    "review": "7a28c37541f14720f79f00910674e4127c56b29130b6b447a275f8ff2a61ee8e",
+    "paragraphs": [
+      "¡Venga, investiga de una vez! Aquí es donde se hace el trabajo. ¡Ponte en marcha!"
+    ]
+  },
+  "qtext.046e4": {
+    "source": "fa3b71b4250ec47bcd063a4fb9bd65f8efd49aac1cff54747a31f0227eaa231d",
+    "state": "approved",
+    "review": "5260f75854283d83d353df7946f5d68c8a1d855ca1709916fcd7f725fb792fd7",
+    "paragraphs": [
+      "Bueno, este es el destino del que hablaban. Empecemos la investigación cuanto antes."
+    ]
+  },
+  "qtext.0471e": {
+    "source": "494ecc30b2bb020790c8f0d3b05c3336c5fbc4f6d9ef524394a744223049bc28",
+    "state": "approved",
+    "review": "13a021f1be5f09a20e7181fd98aeae185c62c2559321921dd36dd0758876dfc6",
+    "paragraphs": [
+      "Mira, ya llegamos. Tenemos que investigar aquí. ¡Vamos, empecemos!"
+    ]
+  },
+  "qtext.04759": {
+    "source": "a9b74a7adabefb90734495ba56c3e12a86fe3c40d3fe9befb3d866876f2bb1d2",
+    "state": "approved",
+    "review": "c5a6e4d543d6d7bc16c7f2553084cf1ce15d89d10f6a546a475c8bb7a14776e3",
+    "paragraphs": [
+      "Oye, no te distraigas. Aquí es donde hay que investigar, ¿no? Empecemos ya."
+    ]
+  },
+  "qtext.047a0": {
+    "source": "62f096b3fe76caec5e065deff65e463c9e7190bb9b463c4945cf60c61e2c862f",
+    "state": "approved",
+    "review": "9a877b931933c5dc0ca1d57b1b40ecc3470f41157c0192d2bfae94fd8faa509f",
+    "paragraphs": [
+      "Este es el punto que debemos investigar. Entonces, empecemos."
+    ]
+  },
+  "qtext.047de": {
+    "source": "c64ddc80ad8dde3fa4c8db5a3633aea79b030babe372a503583e0f1c1135259d",
+    "state": "approved",
+    "review": "adeb491ec08a2f0d44b6caf47b417a96152044b869b2932da54fd0631f404351",
+    "paragraphs": [
+      "A ver, ¿aquí es donde hay que investigar? Bueno, a trabajar."
+    ]
+  },
+  "qtext.0480c": {
+    "source": "a00a2379dc2de689112b2c280d74ef34835ca8ed12cf9c3fce1dbe6c6467b4bc",
+    "state": "approved",
+    "review": "b32cf777992396175e3bea667b0a87d63388e20e6fd7d46538835887233e6cef",
+    "paragraphs": [
+      "Hay que investigar aquí. Bueno, ¿vamos?"
+    ]
+  },
+  "qtext.04838": {
+    "source": "353e4e810fa3db767a7f2825a23c840773879a49c252d53161ddda0ce068a12a",
+    "state": "approved",
+    "review": "71cf18040b37b26f8f648dacce3d322b517681716e2c92a2ba00e610bb3447fd",
+    "paragraphs": [
+      "La verdad, no me apetece nada investigar... Y mientras me quejaba, ¡ya llegamos!"
+    ]
+  },
+  "qtext.04891": {
+    "source": "f734923f5845868513ef844ff611c953aa2a199342dc237476e28741d71ac131",
+    "state": "approved",
+    "review": "fbce6858aedc66dea305c6a0a818389c3503642b51ff9fc2fdc982ceba8c4a4f",
+    "paragraphs": [
+      "Oye, ¿no es aquí donde hay que investigar? Pues acabemos rápido."
+    ]
+  },
+  "qtext.048d1": {
+    "source": "bb9e7ed84b96740dd2039726a2878fb011183bc279a7f6005ddfdd0e2d075deb",
+    "state": "approved",
+    "review": "2fbfedbed98d87e1b4c974f369d9d26e0c420170d97d2d9e429fc9557363cfe0",
+    "paragraphs": [
+      "Aquí es donde hace falta investigar. Empecemos la investigación."
+    ]
+  },
+  "qtext.04901": {
+    "source": "3bd77dd934ea851241aa63eaba6e413a564abb157f137e465289c5a8d91427a7",
+    "state": "approved",
+    "review": "5a3c023f6fe0a260a47a7e8d188b6d6b04c7e233a2a4eddc5313cf9ccee2d013",
+    "paragraphs": [
+      "Este es el punto a investigar. Empecemos el trabajo pronto."
+    ]
+  },
+  "qtext.0492f": {
+    "source": "2b164f273cd64b8cfaaf4e1d6dfe7bac3a49bbe5a8efb01489117ed7448aa324",
+    "state": "approved",
+    "review": "5ce8f92926f52649cb75dbf9e3552266f6568d04fdecd21381f059e5dd57effa",
+    "paragraphs": [
+      "Llegamos. Esta vez investigaremos aquí."
+    ]
+  },
+  "qtext.04955": {
+    "source": "6ca4a250bfaa42e4d5bfd63e807c453611fea767e3be3ed8fd081ba8f8d7ebd0",
+    "state": "approved",
+    "review": "5ea6249d3a71f191bebe36f0b3ecfdbcf8db4ad0d80af38aced761885b492297",
+    "paragraphs": [
+      "$H, hemos entrado en la zona de investigación."
+    ]
+  },
+  "qtext.04977": {
+    "source": "b92049cee5f496765d8876504d20c6d3d6bc047721bcaf46e0562e87581a0adf",
+    "state": "approved",
+    "review": "72a9a0c64c03fb6143eb1ea98e56f124c6e7ef0e180ae90fa32ff0d8c9927a23",
+    "paragraphs": [
+      "Parece que es aquí... el lugar que hay que investigar..."
+    ]
+  },
+  "qtext.049a5": {
+    "source": "e5599dfefc593763e63d13373b19a47c4bc7bfcf4b6e98df1bdede0225d2681b",
+    "state": "approved",
+    "review": "1ddd7930d15b3ce925e0f6eeadbd9017763802a755956754e01c7424a653ffc5",
+    "paragraphs": [
+      "A ver, ¿es aquí? El lugar que hay que investigar..."
+    ]
+  },
+  "qtext.049db": {
+    "source": "abe09b4a3f8a8dd0d350d9fbb0950dfc4cd83efb152f16e5e6051e6f7ce0655c",
+    "state": "approved",
+    "review": "7213cb769e0c052fa92ccaceb963705b87c15252459d2bd10733a30fb7921a9a",
+    "paragraphs": [
+      "Oye, oye. El lugar que pensábamos investigar es aquí, ¿verdad?"
+    ]
+  },
+  "qtext.04a14": {
+    "source": "f6f37f7a1b18cdd88e5f2a621ee4b82c41e66e867bde69a7e099d7a1eb0c75ec",
+    "state": "approved",
+    "review": "0a819f3edd069d0c30e5b12cd2be72a98b7e9feba66c46b4faf914aa7837b867",
+    "paragraphs": [
+      "Llegamos al destino. ¡Vamos, empecemos la investigación!"
+    ]
+  },
+  "qtext.04a44": {
+    "source": "2fd55e200af07e1606432ccacb9ba39cbf305f88d1be9b094bcac97ec62d3309",
+    "state": "approved",
+    "review": "d9d7b0972306b536bebcf4e74d1024fe26ee130de9d28513f521fc313e9f6a97",
+    "paragraphs": [
+      "Es trabajo. Investigaremos aquí..."
+    ]
+  },
+  "qtext.04a62": {
+    "source": "b874c82f592bb7ca445dcff6b82407a6a7b8a3e47346f9159e2c40730521da75",
+    "state": "approved",
+    "review": "f2a6f771d284ca770d514ad4f42ad6f21ecb4a7c9a4f1966c6823d3565702474",
+    "paragraphs": [
+      "Hemos llegado al destino. Empecemos la investigación."
+    ]
+  },
+  "qtext.04a94": {
+    "source": "4ad6289daa06220af9dbb08260dab79ac01a5abd2bef5918a8065728fbfc71b7",
+    "state": "approved",
+    "review": "84701f8b9bade2e7a7170d47e2d1794a2ce642225f198dffce0ea1932841b7e0",
+    "paragraphs": [
+      "Así que aquí es donde hay que investigar. Bueno, empecemos el trabajo."
+    ]
+  },
+  "qtext.04ac2": {
+    "source": "fc50f923a8001bf2fe71a9bbcc69a3f1a5557c75613385efa0a7d879a8ae4d24",
+    "state": "approved",
+    "review": "15f0c258ce21a6bc6c98aea794945e9c7a6ef174ec03ec484e7fef58442c3678",
+    "paragraphs": [
+      "Mira, aquí es donde hay que investigar. Bueno, empecemos el trabajo."
+    ]
+  },
+  "qtext.04afa": {
+    "source": "d4ec0a3d83534c826f51fd7f1ecf342d0bfeaadab0b3fe8f1d5b2f68ce711a93",
+    "state": "approved",
+    "review": "6af2fb31fa565a65c2dd57a17eb2fc33f1d233ea372b77d902e2bc44f1714254",
+    "paragraphs": [
+      "Investigaremos aquí. Empecemos."
+    ]
+  },
+  "qtext.04b1e": {
+    "source": "1a46163170e6692002978115530b3359934b4fc3ac159c2120b7c54864e624aa",
+    "state": "approved",
+    "review": "3ed73be6114381da751fb742647e89b44098614db33774384f412979e9186d78",
+    "paragraphs": [
+      "Creo que aquí está bien, ¿no? Empecemos la investigación rápido."
+    ]
+  },
+  "qtext.04b4a": {
+    "source": "ec92b72dec4724910b7d2cbf86c2364121f60fc5d45671cf0f71cc63e7c9f232",
+    "state": "approved",
+    "review": "d1c108b5003e80040da3ae39345057d3d5ae0b440a75516254186a8d2eff363b",
+    "paragraphs": [
+      "Hay que investigar aquí. Busquemos un lugar adecuado para hacerlo."
+    ]
+  },
+  "qtext.04b7c": {
+    "source": "09b333545832457a1a163fed6b2f7f64a8b2a9ad4411ca7a3045743ce9025042",
+    "state": "approved",
+    "review": "784db9ead83d30c97fbab271c1d3249e07e0ec8d79381830959efc7b4deb28e9",
+    "paragraphs": [
+      "Basta con investigar este lugar. Empecemos pronto."
+    ]
+  },
+  "qtext.04ba8": {
+    "source": "c4b318adddcb01a1285dc975660ebe0905ebb0571693737050c727407867bc88",
+    "state": "approved",
+    "review": "f0f1ec4def640ac4c4693eba2a3586d9b60e317d4ea474588d17d70ee48e0b03",
+    "paragraphs": [
+      "Eh, ¡aquí, aquí! Vamos, investiguemos rápido."
+    ]
+  },
+  "qtext.04be2": {
+    "source": "1c2a9f1fd3d0eda5c7e57a49c3cc5cb52556ad0a30e61a20ca2b19952b05dc1e",
+    "state": "approved",
+    "review": "4f18f28e486f26fe99d9e613964f4a3638e3fb1dad73d611100b63ee74ea63e7",
+    "paragraphs": [
+      "Por fin llegamos. Mira, aquí es donde investigamos."
+    ]
+  },
+  "qtext.04c0e": {
+    "source": "3c2c2686c8265b7a45d486114a3d992f7b7b41dc9811dbd458549f413f516c5b",
+    "state": "approved",
+    "review": "c5fa5635d05b6e73dc1833a47a2e5902a77711db5716a29a9727b5d819d4ad3a",
+    "paragraphs": [
+      "Ya llegamos. Vamos hasta un punto adecuado para investigar."
+    ]
+  },
+  "qtext.04c41": {
+    "source": "f528505591a3a8a14df1b6b82954d69c53065205bcf7d4c8b1410c04e6c702bb",
+    "state": "approved",
+    "review": "9ae8a0b302d68c88ce361a1967fed1e321d1ec7a2546810cefcf6459ae7e5af5",
+    "paragraphs": [
+      "¿Así que aquí hay que investigar? No soy muy bueno en esto, pero hagámoslo."
+    ]
+  },
+  "qtext.04c7c": {
+    "source": "ba3358e4a014fb93381f7b1ed149ecdd7619920c7f64797d4079deed2c46656c",
+    "state": "approved",
+    "review": "a2aba8dec24ffd0f053d6de7c3a6f7abcc1eb8f1387f425228b216e43659c4c9",
+    "paragraphs": [
+      "Vamos a investigar aquí. Entonces, empecemos."
+    ]
+  },
+  "qtext.04ca6": {
+    "source": "cdce3de44329a4ffd6098effc7049174540190c928299cca61cf0c24e1e94bda",
+    "state": "approved",
+    "review": "201910073b56d1d9060e47f6aaa79c0b6bd060e0102a475b2dccc49990531af5",
+    "paragraphs": [
+      "¡Muy bien, llegamos! ¡Pongámonos en marcha con eso de la investigación!"
+    ]
+  },
+  "qtext.04ce5": {
+    "source": "6212323c8c742ab95a7a0062f85289788fee22d5c3f671c2fb090d2e99b05d3e",
+    "state": "approved",
+    "review": "a5a16914b8447280d2e3b1029e19a5705bdf66af05d5dc79645b70e31acf03da",
+    "paragraphs": [
+      "Llegamos al destino. No podemos quedarnos mucho, así que acabemos la investigación rápido."
+    ]
+  },
+  "qtext.04d26": {
+    "source": "fad525e25b2b8d8ea22f5bd291df37af706365b4b95ed4cf89ba55ebcb686aeb",
+    "state": "approved",
+    "review": "8868dc62e75308cf9b19c4889bb6f8aa4257019b6b49a0b70ae450eb5afd8b35",
+    "paragraphs": [
+      "La investigación es aquí, ¿verdad? Entonces, empecemos."
+    ]
+  },
+  "qtext.04d56": {
+    "source": "b74a6d0fb9385929e536d44e76a1e382d5d9100b6df409a4419d170c3a2936b2",
+    "state": "approved",
+    "review": "894c51cef4a599d29688ff6c4562d9c277b8de7198af812415b9abdf9695c96a",
+    "paragraphs": [
+      "Hay que investigar este lugar. Bueno, trabajemos juntos."
+    ]
+  },
+  "qtext.04d92": {
+    "source": "69126264014e05ba37e7c45a4223d7bdbd26311de020ca4ad39ac52156963573",
+    "state": "approved",
+    "review": "07cdd80d5f362657dea39890995c30fa3471355c805b85cbed27d4df777b12c1",
+    "paragraphs": [
+      "Ha venido. Entonces, empecemos. Muéstreme su poder."
+    ]
+  },
+  "qtext.04ddb": {
+    "source": "aa0f8e5df6c8dca3fdfd750613a79b51d53ab0e08ede865e98fac38eb1af0465",
+    "state": "approved",
+    "review": "a8b7d8cd172a1dbd463505eddcf6885c85958d9357cea6700362baa629c725a8",
+    "paragraphs": [
+      "Ya me cansé de esperar. Vamos, empecemos."
+    ]
+  },
+  "qtext.04dfd": {
+    "source": "e57cbf4968d749c91b4b4bac8982ed94d528ff662fcb7edc42cd328b77674e43",
+    "state": "approved",
+    "review": "2acd2edbd54dc12e618c8673eff827876ef7454bb823785a7281df4aba6ce3ab",
+    "paragraphs": [
+      "Me gusta esa mirada. Parece que ya lo tienes claro. Aquí voy..."
+    ]
+  },
+  "qtext.04e2c": {
+    "source": "bcb331b245f1809069bb59afe9e080e5711af95bb554397433da98ed40bcec85",
+    "state": "approved",
+    "review": "178b02d44cbf1ba0f8a583b69e3bfdaf7df09dd32d90c17e9061b4adb8073b99",
+    "paragraphs": [
+      "¡Oye, no me hagas esperar! Yo también tengo muchas cosas que hacer. Bueno, hagámoslo rápido y acabemos ya."
+    ]
+  },
+  "qtext.04e8f": {
+    "source": "3d97597c8a9c0a08f473d31525a05927c5f84e45b709d1745672faca49f2a2a9",
+    "state": "approved",
+    "review": "022b21e2b46b9a3933088e08b78405f9098b3d34911b9068bed637414726daa3",
+    "paragraphs": [
+      "Gracias por venir. Pues bien, te pido un combate."
+    ]
+  },
+  "qtext.04ebf": {
+    "source": "4e24250ff256d3ee091062a7462bf082de030cb50c5320c46835c71d7507fdeb",
+    "state": "approved",
+    "review": "f2b0faeb1bb234d3de25cdb03ae7a558f2bd17ff226ae5728469970cab5f80a3",
+    "paragraphs": [
+      "Te estaba esperando. Empecemos..."
+    ]
+  },
+  "qtext.04edd": {
+    "source": "d1c7c24de23fc50a6b3b982b33b669b91cf77d9a6059b2e8dd531bcc2a2288bb",
+    "state": "approved",
+    "review": "d38d49ff9e1feaefcb63ef3e35199f2204bf5dfc440622e049afbdc2bbad8068",
+    "paragraphs": [
+      "Para conocer mi propia fuerza, te pido que seas mi rival."
+    ]
+  },
+  "qtext.04f09": {
+    "source": "f2d31946d4cbd0388e86223d6769d8cef07d526830d0793f9a4542d52f14dc05",
+    "state": "approved",
+    "review": "fbef98f2f11f19d1fac4e11a623716d0a4badd3f748deef1fd910204e55b27d3",
+    "paragraphs": [
+      "Ahora, acompáñame un poco en este capricho mío. Empecemos."
+    ]
+  },
+  "qtext.04f42": {
+    "source": "d4933697105d67533a6bf506cbc2b82896ca9f43153460071f759aefe2f944a7",
+    "state": "approved",
+    "review": "346b16d4f3afbbba8001f8edc281a972403f6dc41e075a02da15c33b81d67b8f",
+    "paragraphs": [
+      "Eh, antes de empezar... una cosa. No te contengas, por favor. ¡Allá voy!"
+    ]
+  },
+  "qtext.04f8f": {
+    "source": "9b2348d8f3731792f694b1a583f0f43998c19ff2c24ebc252da6d2dbd2274b1c",
+    "state": "approved",
+    "review": "5c8f9c1b35dcdfd0d15d73f32a3f80943c0d150fe3334c016d1eab1c1cc57223",
+    "paragraphs": [
+      "Viniste. Muéstrame tu poder..."
+    ]
+  },
+  "qtext.04fb3": {
+    "source": "cf7e8df4938e9f052b4c2c1a68ebc73700bc708c25df45fe628979ba3a644385",
+    "state": "approved",
+    "review": "706d478112f968fff119bdedaa72a0525ac2f4ad4219e0066d6d8e8594919566",
+    "paragraphs": [
+      "¿Ya tienes todo listo? Bueno, te pido que luches contra mí."
+    ]
+  },
+  "qtext.04fe1": {
+    "source": "736a1c1d3fa51b5688d298532dad6da8133dd03acf6f4d95afdcf7ccfe942dad",
+    "state": "approved",
+    "review": "a0127ced373113f552909c486d89af3ac2ff1d3c5fd3fe1a9fd7862545008db8",
+    "paragraphs": [
+      "Viniste. Entonces, empecemos rápido. No hace falta que te contengas☆"
+    ]
+  },
+  "qtext.05028": {
+    "source": "91c23f6a29937eb12ec68371ff2da87a8933436f62373edac06964cdf8911072",
+    "state": "approved",
+    "review": "2870b0572a70918adb1886f53619e0f9f8d866e67c663b93f80c6055720ee3e5",
+    "paragraphs": [
+      "Qué bien que vinieras. ¡Entonces, sé mi rival, por favor!"
+    ]
+  },
+  "qtext.0505e": {
+    "source": "392ca8dd159d72e4b8cce6f9d0071f2518af2c21b4fba11053b39f5454168b55",
+    "state": "approved",
+    "review": "cc574065fac46b793b511416667a2306c72deeab1195d6d2d5d81dc32edc436d",
+    "paragraphs": [
+      "Eh, entonces cuento contigo. Yo también iré en serio..."
+    ]
+  },
+  "qtext.05094": {
+    "source": "608d035d10947afee65cc2501f054d06cb5adc299fe61027d3ae8bf69d90c931",
+    "state": "approved",
+    "review": "ca1768838d4ab99df0fe8ded7326b68f1cb6314239ea5d4d4a8eb9e3cb4a42ea",
+    "paragraphs": [
+      "Me interesa mucho tu fuerza. Vamos, demuéstrame lo que vales."
+    ]
+  },
+  "qtext.050da": {
+    "source": "7c4c3792414012df560b166125a3fd13f7eded1f125e6333a3c88fbbceecace9",
+    "state": "approved",
+    "review": "024f2d3dc5321b0853e82b955cce29bb8aa977a6a20a08b2d534f5270bb6290d",
+    "paragraphs": [
+      "De vez en cuando, algo así sirve de entrenamiento, ¿no? Pues hagámoslo de forma justa y limpia."
+    ]
+  },
+  "qtext.05127": {
+    "source": "33accd8552345a85968eefd58475f3b7ab902933476e3809f8356823a84d5f79",
+    "state": "approved",
+    "review": "a7309af907047b6b2bf2104cf6e746e78ef765923185c7e9f794b5a97908d476",
+    "paragraphs": [
+      "Te estaba esperando. ¿Ya tienes todo listo? ¡Allá voy!"
+    ]
+  },
+  "qtext.0515e": {
+    "source": "b754a25f86d1f994d019f93603875b8e15d7ca4ff69b5f64a5b552b6445a2432",
+    "state": "approved",
+    "review": "dda17a5e3d9bfed4919ad48c8f09868ea6e85f610c452438d7752b2c86287d94",
+    "paragraphs": [
+      "Por fin llegó. Yo tampoco quiero quedarme mucho aquí. Empecemos pronto."
+    ]
+  },
+  "qtext.051a3": {
+    "source": "a62b0093b11abd10bcf2ae0e3d58921e4063e83e5bdfd23f4589230cd7a36972",
+    "state": "approved",
+    "review": "19d421fe90f0e229a49f35bc1fd343e515bf1c69a0a32ccefd4411f164fe6a96",
+    "paragraphs": [
+      "Lo estaba esperando. Vamos, empecemos la competencia."
+    ]
+  },
+  "qtext.051cf": {
+    "source": "1a023e2ab327f7abf7c2eb832cf311372cd951ac770c1b9c5c310948e4e1930c",
+    "state": "approved",
+    "review": "7a0dcac13acd5fa71d76dd4fc0cae9647ecf4a4413b0cb6acc4d386fec5c2d59",
+    "paragraphs": [
+      "Oye, te estaba esperando. ¡Tengo ganas de ver qué técnicas me muestras! Pues empecemos."
+    ]
+  },
+  "qtext.05216": {
+    "source": "5aa1422f54cc414d664c40976b7afce642a7dbed5e8fffd88ed72866a8635e93",
+    "state": "approved",
+    "review": "7ea85721c9e5b579ff05d8a26591b52082c1243c6f10b9ad843101e77ff42090",
+    "paragraphs": [
+      "E-eh, que conste que esto es como una competencia... ¡Yo solo soy tu compañero, que quede claro!"
+    ]
+  },
+  "qtext.05277": {
+    "source": "21af126c8562d1c8ec633033b7e2fa8f7c522525aeb360461a295aabb192783c",
+    "state": "approved",
+    "review": "37124608a12636a2fbd0de7d2741b351ee7a3b87d5f2a68a2a72d7f79a95ce7b",
+    "paragraphs": [
+      "¡Oh, así que viniste sin huir! Pues te voy a mostrar el infierno. ¡Ji, ji, ji, ji!!"
+    ]
+  },
+  "qtext.052c8": {
+    "source": "706e74804857cf23d748da16961c3bbe182e16ae68c9e5078613f238faa11bd1",
+    "state": "approved",
+    "review": "b2b2c3df22450f5f439e33c892b3c9e0c19a6555b821e120149b9726023b2fe6",
+    "paragraphs": [
+      "Vaya, ya me había cansado de esperar. Pues empecemos. Atácame en serio."
+    ]
+  },
+  "qtext.05313": {
+    "source": "ddbc45ca081ffce39decd97b90efaedaea7c940410e878a6456387428aaa79e0",
+    "state": "approved",
+    "review": "b5628fcae9f209c83d40dcfa944437e818f66fb78b1e89d10611ed3ddce44997",
+    "paragraphs": [
+      "Me hiciste esperar bastante... Bueno, da igual, porque viniste según el encargo. Ahora, te pido un combate."
+    ]
+  },
+  "qtext.05366": {
+    "source": "fcdc3a0156ae0b4d1f1848df835706e2b53986b6611e4f7b4ed486d32f2ef584",
+    "state": "approved",
+    "review": "e86e67bae9996edfa32e3389e8a9dfc744dab4d67cb9e5e660c89c3b3cabec90",
+    "paragraphs": [
+      "Perdón por hacerte venir a un lugar así. No te quitaré tiempo. Empecemos el combate de práctica."
+    ]
+  },
+  "qtext.053b7": {
+    "source": "d18970b6ec6e707beb25aeade315d4fe6ad0afbdc2d0286dc7835210d6a969b4",
+    "state": "approved",
+    "review": "7f6e2dd72d7d1d026cb91a9bc88a0a5d2707b73f82a0d00d5eceb0a4c53c6068",
+    "paragraphs": [
+      "De vez en cuando, un combate así también viene bien. Empecemos."
+    ]
+  },
+  "qtext.053fe": {
+    "source": "a173e82baae1eb9fef685f2becd03ae1dca1dc998c4ce027eef316cab3268ba4",
+    "state": "approved",
+    "review": "09bf0dfce70092e94d9f501864d2ec3846237fb273a23f3e1ee68bfda5a177d2",
+    "paragraphs": [
+      "Lo estaba esperando... Ahora, tenga a bien combatir conmigo."
+    ]
+  },
+  "qtext.05430": {
+    "source": "a8f082d406ac81b5837bb3bc4c2d243b44dbf08947e17dd4b7ddf21c33e169d4",
+    "state": "approved",
+    "review": "f35dc15e9cf8411257dec668abc3e441d6d0656d2db9382fb98e9ebdfada7286",
+    "paragraphs": [
+      "Gracias por venir. Ahora, seamos justos los dos."
+    ]
+  },
+  "qtext.05476": {
+    "source": "16a21b8b693dcb49fc2f8d666da1746f8f9137515afeda186cf3b308bf517d25",
+    "state": "approved",
+    "review": "106078a22ff37fa5779b51d2b5bab6a1df58b9fb8c3a68a7ab5c72ec66ce9633",
+    "paragraphs": [
+      "Bien, viniste... Ahora te haré echar espuma por la boca. ¡Allá voy!"
+    ]
+  },
+  "qtext.054b5": {
+    "source": "0899d556aa3546b8b28eacec79631fe80fab3bb8041a01df160c61b08bcf0a14",
+    "state": "approved",
+    "review": "cce63582d73b194964023570384085487eaf239b394275d8478ea787826324bc",
+    "paragraphs": [
+      "Je, je, hoy no sé por qué tengo la sensación de que no voy a perder♪ Bueno, ¡empecemos!"
+    ]
+  },
+  "qtext.054fc": {
+    "source": "03721236706b50c229a8e50d0d56ee9d4fec8d38da52cc808de2a04aa1933b7c",
+    "state": "approved",
+    "review": "a0195b3b3073f129327b4660b986fbde087c0fb0414df12da59201ab1b56e990",
+    "paragraphs": [
+      "¡Me hiciste esperar bastante! ¡Así que tendrás que divertirme mucho para compensar!"
+    ]
+  },
+  "qtext.0553d": {
+    "source": "11c749043bdf23b7b91e70cd19e6656fa88f4a5b3f17a972e18ae5bf8419486d",
+    "state": "approved",
+    "review": "f25056df953d4e4ad0801d1fb30aae644970aca15c9bbcca1dff73451d46e5d4",
+    "paragraphs": [
+      "Quiero saber cuál es mi poder ahora. No necesito clemencia. Vamos, ven."
+    ]
+  },
+  "qtext.05574": {
+    "source": "42c16583c42b2b915351f90548fa14cc8a4e1b9191198078cbefa1309532e13b",
+    "state": "approved",
+    "review": "009fa70e8a6ad5159dba59348ca550d02c716c7205fbfac00a36507145c7f7ec",
+    "paragraphs": [
+      "Viniste. Entonces... permíteme probar mi habilidad."
+    ]
+  },
+  "qtext.055b1": {
+    "source": "f43c075e646b84e077284a9c6faa13cc3c11125e57e8bf012adc9fc5a86633c6",
+    "state": "approved",
+    "review": "db9a89d31fd990b380de05da676082543b081bcff9992e674f1396c323cf8dd1",
+    "paragraphs": [
+      "Te estaba esperando. Parece que ya tienes todo listo. Pues allá voy."
+    ]
+  },
+  "qtext.055e2": {
+    "source": "16099788bf8bc26e3f6aee7554b73bd4fd7f7f98be8523207842b18527c7530d",
+    "state": "approved",
+    "review": "6874bfd7dd5a88dbd9275da5c307abef264e76620b0cb154ff01332e21a24da9",
+    "paragraphs": [
+      "Sí que viniste. Muy bien, muy bien. Pues acabemos con el combate rápido."
+    ]
+  },
+  "qtext.05621": {
+    "source": "563b2f123a12ded258ccb441faf37909be0a045853f16e6f67e8f84c0b341b4f",
+    "state": "approved",
+    "review": "ba997d009cc5431115a13a2fc1833c6626b7c32bdbaa13fc4d4534708d6bb99a",
+    "paragraphs": [
+      "Gracias por aceptar el encargo. ...Ahora, a combatir."
+    ]
+  },
+  "qtext.0565b": {
+    "source": "5f39d4befbee0fab770508b661e95a42df55f8b04902ea82e93c146a028db960",
+    "state": "approved",
+    "review": "0d5288cd9fde758a46449f6d802f38117485e59958ede09ab3c00f1e61f66310",
+    "paragraphs": [
+      "¡Hola! Te estaba esperando. ¡Pues vamos a medir fuerzas!"
+    ]
+  },
+  "qtext.0568e": {
+    "source": "3b3e6b4ce8bedd5f8b2d070a8dc8f5ae02c4e85fdff64f90bcb1af5a84a24a88",
+    "state": "approved",
+    "review": "2438b3a56f3369cee8cda44fb24a2211d35de247c249f606c1e0fa5e4f6beea2",
+    "paragraphs": [
+      "Es un honor poder combatir con el Descender. ¡Pues allá voy!"
+    ]
+  },
+  "qtext.056d3": {
+    "source": "39911fb5f972174d179228c6e43db13f0c094cc2d54ebe721310b6f4948a6b2d",
+    "state": "approved",
+    "review": "dc20cf7a690fc9d565bb3e03883c4776fd59133ca6725fcd84be0e3574aadd3e",
+    "paragraphs": [
+      "Vamos, muestra tu poder. Seré testigo de tu fuerza."
+    ]
+  },
+  "qtext.05705": {
+    "source": "d81a03626445ed9f45ab75378a3c7680edfd627eb4569929aedd45671631e2e5",
+    "state": "approved",
+    "review": "18e02c41a942a717f0579f1a6eaabb09f97b54010d16ec68a54131a966bcad6a",
+    "paragraphs": [
+      "Vamos, luchemos. ¡Hoy yo también iré en serio!"
+    ]
+  },
+  "qtext.0573b": {
+    "source": "f555ec4817cfb222db2d59ae6263315df3dc05e2021900ff42ba5747d7e2cab9",
+    "state": "approved",
+    "review": "5aef2e81a17655a67a86b6cd3fed6832ccce1a700d7eec7b555f90b9aab23867",
+    "paragraphs": [
+      "Viniste. Pues empecemos. ¡Y no hace falta que te contengas conmigo!"
+    ]
+  },
+  "qtext.0577c": {
+    "source": "df90a944fdfb86a61d9114df7e707de699389750c4ab66cd7d3e9200f8c367fa",
+    "state": "approved",
+    "review": "484f9b8dc14c2e08dc1040167c5561ab25f15a9c55437a701e1ee55a2e264a14",
+    "paragraphs": [
+      "Viniste. Puedes atacarme con todo. Así el entrenamiento será mejor."
+    ]
+  },
+  "qtext.057bb": {
+    "source": "dce0c03b9b3dd2b7ebf8d238edd5dbc684cebacd6af77b95955a63e207ffeaf6",
+    "state": "approved",
+    "review": "99fb271deb641f962a74436a0e334ff579ad7b5fc1fce9f856c43af33c83dab3",
+    "paragraphs": [
+      "Ah, llegué a pensar que quizá no vendrías... Pues empecemos el combate ya."
+    ]
+  },
+  "qtext.05812": {
+    "source": "daf8e631732b6036a4bcb23e16a05337a751fe2ab564e509c1ced98f7407064b",
+    "state": "approved",
+    "review": "f9377be2eef9329459e9ef8e0df88a973b7c59e9df268f9bc06f88176b86f166",
+    "paragraphs": [
+      "Vaya, viniste. Mmm, yo iré en serio, pero ¿podrías tú contenerme un poco...?"
+    ]
+  },
+  "qtext.05873": {
+    "source": "4e2cff334fff86820ca4cb7fb2602e9ae11bc9332c9d90042dcc51370f6b9be1",
+    "state": "approved",
+    "review": "c9d102c6d71c0224d4c9a8c7700081a89889469148e5f9b6e5169e9ff1937c0e",
+    "paragraphs": [
+      "¡Ja, ja, ja, te estaba esperando! ¡Vamos a montar un buen espectáculo!"
+    ]
+  },
+  "qtext.058b3": {
+    "source": "794385de533cfd473864c536060232c6036399061e6743f4659e3a4e5f4ac47c",
+    "state": "approved",
+    "review": "da71ed1afa8aa30487364039057df6e4608127df7152665f2dd3f3f5c0d1d844",
+    "paragraphs": [
+      "Pues hoy es un combate de práctica. Si ves algún punto débil en mí, atácalo sin dudar."
+    ]
+  },
+  "qtext.058fe": {
+    "source": "a201ab379ade328605ed69f4a6bc13b60d95ba3eeb9c6f6b471380e93c835ebb",
+    "state": "approved",
+    "review": "4d4788b4a2497ec7fbe399a69ddd3d2e296e6d7e245034e0847142043155afd7",
+    "paragraphs": [
+      "Lo estaba esperando. Creo que no podré igualarte, pero lo haré en serio."
+    ]
+  },
+  "qtext.05945": {
+    "source": "c1c22eca8d69da0eb71a33ecf19534faf2c24d3d8005f19e6c40854584cef745",
+    "state": "approved",
+    "review": "5fec8c356ac1f052e70a212934b1291efd62f435bf4254521890fc083d078f83",
+    "paragraphs": [
+      "Perdón por hacerte venir hasta aquí. Si entrenamos en el barco, estorbamos. ¡Pues hagámoslo!"
+    ]
+  },
+  "qtext.059a8": {
+    "source": "d934f8ef6d4c37bfe1d0e3ff27911471445605629b7e5bd01e9f9acf635c9a02",
+    "state": "approved",
+    "review": "dcf085df4de089f98eff1394646e036102274cc6b3bdc9ce2d2082c5a98e4ce7",
+    "paragraphs": [
+      "Me confié un poco, pero estoy satisfecho. Bueno, volveré antes al barco."
+    ]
+  }
+}

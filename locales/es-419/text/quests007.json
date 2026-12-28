@@ -1,842 +1,962 @@
 {
   "quest.39dc": {
     "source": "787ff18ef8af2b6da25f9c6f41afd4d1d483f349a594f3ca4f31b0534ed604e0",
-    "state": "draft",
+    "state": "approved",
+    "review": "ccaddb1662e4ffbae7da2af10fe3936a86e23fad3cc2dc434daae85975b1cdbc",
     "paragraphs": [
       "Roberto, boticario"
     ]
   },
   "quest.39f4": {
     "source": "1b5ab256e69c2af538fcb07294e9df8c813947dfe1a704148fb940a4d378dc6b",
-    "state": "draft",
+    "state": "approved",
+    "review": "877d57655bdc42ed4976c246bfeae1d05e944e77254a705122cbbb29075f71a9",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.39fc": {
     "source": "5954a91f45d57134985d26f3c0ab29ee331a4f17eeb2e973f6002caeed48e6e7",
-    "state": "draft",
+    "state": "approved",
+    "review": "8d196c1cdaa1f4ffd8cfb311f123e6901c2454406cbab9696d324ec3e65638d1",
     "paragraphs": [
       "Entrega un tronco"
     ]
   },
   "quest.3a08": {
     "source": "c1cad4440992ffb08371a5e3e540847fc530af3a4d978f89c76387e71f54a88a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2b3d4d9786ba606ee93c78922d4640378ee77f9e21db15ce62856a502bba762f",
     "paragraphs": [
       "Nada se tira"
     ]
   },
   "quest.3a18": {
     "source": "881f51deb66f1d8af9c748d928390eb4b6a96897ac0f4322f16497ae96064f06",
-    "state": "draft",
+    "state": "approved",
+    "review": "a03af8077c1504194710f3eb34c86da7d6dcf1dad8b1c5631be28c3a8d145908",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.3a30": {
     "source": "abdee0e146a83d7896bfd2f4a68ca8285a3eab7f83832654420e3e6c67fb7e06",
-    "state": "draft",
+    "state": "approved",
+    "review": "271910f6e757f92015c7db054da2af58c44f14c01b6433e0e5f850627f3b153a",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.3a40": {
     "source": "8ce2a7c24b939fa8735b24e0fa843e3785c73f530513e25ddad51232cd537f98",
-    "state": "draft",
+    "state": "approved",
+    "review": "cd4a8dd60229d36087be5f243572c1b4860df25608590c17efe637523575ae2e",
     "paragraphs": [
       "Entrega trigo"
     ]
   },
   "quest.3a4c": {
     "source": "f0bae94832469ac29a7bf9394f4f639a6f53bf36b59a01faeeddc26255c44380",
-    "state": "draft",
+    "state": "approved",
+    "review": "6416e3f062023b361807cc3003307e9ce445608f78efcaf2d4f13a912e325363",
     "paragraphs": [
       "Cena para él"
     ]
   },
   "quest.3a5c": {
     "source": "7421204f9029fb6028a744c8fd5fc2d27ae7182c45a32af084569e2d63f64acf",
-    "state": "draft",
+    "state": "approved",
+    "review": "4d927a3673a5237488aee9e9a55f20e6186d40f8e136095de152d366b0308218",
     "paragraphs": [
       "Catalina la rica"
     ]
   },
   "quest.3a78": {
     "source": "eefc500db55f2f2441c69c57a6e2f7e40bd0183358df7f9b400bbc9e5afbb063",
-    "state": "draft",
+    "state": "approved",
+    "review": "7c899f56f827a7e82e00110e27c535196233c71ae1581cc54b4ce3b519221efa",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.3a88": {
     "source": "3943da8c9902b60836c052889ca48d172d03167f99fc4f2f25e47c3c2d5035b4",
-    "state": "draft",
+    "state": "approved",
+    "review": "87f2206d01bdf6072969e1ae04d827d5635e01e823619e2a313989e1d6ae1335",
     "paragraphs": [
       "Entrega hongos"
     ]
   },
   "quest.3a98": {
     "source": "3aa47a59e35199455f000a4fab5c20d085a10271b6a1460433164ef281d707a2",
-    "state": "draft",
+    "state": "approved",
+    "review": "fdff53c777c7ca02b5512e4a0bc87083971c0b72ca75fea355e81a8d527d3ada",
     "paragraphs": [
       "A cocinar"
     ]
   },
   "quest.3aa4": {
     "source": "2c32a6655b937f9801a4271fea2f387c314320d8ff8e587ad5e45e7551026895",
-    "state": "draft",
+    "state": "approved",
+    "review": "7818d63f91689dbad7b8b7c093df89323d7b38c72f66fba1e4ba4af4f8ad9716",
     "paragraphs": [
       "Doña Maxima"
     ]
   },
   "quest.3ac0": {
     "source": "9595ed357a1d96c9102b58de21b4c9c76eb0a9a4277d27930f0890634e0ae678",
-    "state": "draft",
+    "state": "approved",
+    "review": "239222890d225f721d7fc5e021666e9fafbe5d91ef1547d39670d20d9d353468",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.3ac8": {
     "source": "4bc2d95f30672ed8903752662b676f16d2acf801f5b47482627fa7feb895b014",
-    "state": "draft",
+    "state": "approved",
+    "review": "d7df14d39b99405189898463b494df4392d92948c8c5d51697ebc0c44f9fb620",
     "paragraphs": [
       "Entrega pasta"
     ]
   },
   "quest.3ad8": {
     "source": "d8dc1b3deae3da85b5f1fa93a5125c14cba05e6666a2e21c87deb6e86c4df9de",
-    "state": "draft",
+    "state": "approved",
+    "review": "802464ee49ac0e766ed0ed5ac79cbbd5248f79ff5f41d6c9c6b2a30fddda8b3d",
     "paragraphs": [
       "Sin reservas"
     ]
   },
   "quest.3ae8": {
     "source": "c5b66b1ab2e722a2011408980754f2bd5474014511ad5f52a466c8f8363ccf66",
-    "state": "draft",
+    "state": "approved",
+    "review": "05ee55405b404ab78d95aea910ba2a1ef71e6caa45298929e69e803c471f64ca",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.3b00": {
     "source": "9a19a3c555b0569b13df9293c17465183f517336cc80ddf8a18a77cfe2e7787b",
-    "state": "draft",
+    "state": "approved",
+    "review": "3c65fc63e3b6a566c8e55cc156514e308d0cfd1d6ffe25502d0fe43b97a3fd9d",
     "paragraphs": [
       "Entrega atún"
     ]
   },
   "quest.3b10": {
     "source": "792b20780e7833c51664ae8e2bca42ec3acabfc4ec45aa620b1c4feae60aae15",
-    "state": "draft",
+    "state": "approved",
+    "review": "1ecaf024436cf75efc19417055611d989142a910f250c058aa603033f16bbd48",
     "paragraphs": [
       "A cocinar"
     ]
   },
   "quest.3b1c": {
     "source": "a3335ed3f12e55d96a49d8f9341444d5d0e5213061e40647f31adcb2df30d3a8",
-    "state": "draft",
+    "state": "approved",
+    "review": "30e289a768b78b9838f60546858318e7b601cdd09859269852d1fa3798958c91",
     "paragraphs": [
       "Doña Maxima"
     ]
   },
   "quest.3b38": {
     "source": "e8d2f898434df338410d4f668d580c755150b8cf99b48a347ececb9f6517f2d4",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc4f7849cc932035ebf9b1416245d239c7d73a72501a598c6be80517324f96d2",
     "paragraphs": [
       "Fondo del nivel 7"
     ]
   },
   "quest.3b48": {
     "source": "cf678c474421310151950613add88ffde62940c73d76409cbd5a415d5c28ad8f",
-    "state": "draft",
+    "state": "approved",
+    "review": "d4958cc9146b4d00875ea6b29b22337408293abfe13d97e723bc7987ff8f99df",
     "paragraphs": [
       "Recoge cactus"
     ]
   },
   "quest.3b58": {
     "source": "98d728484603f6c54531c0e7788226d8c517e15c0e1018403904190479b86301",
-    "state": "draft",
+    "state": "approved",
+    "review": "fb834aaf64e69cd519e22397b4d7bb0a1337ef56774cc9a50b714eb08eb5aa3d",
     "paragraphs": [
       "Un alivio"
     ]
   },
   "quest.3b68": {
     "source": "396cc0b6a6ecf36e7fffb41a2a8c7dee3efa27ce756d3d38900dbabff167e22e",
-    "state": "draft",
+    "state": "approved",
+    "review": "b84870fab65af892380910c520b13842f170c54351560daf00e1c7402ef3924e",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3b80": {
     "source": "9938f068c1a724a10847b179520e6e12eb735e9e815e6c8e90530d81870a1313",
-    "state": "draft",
+    "state": "approved",
+    "review": "0de77b8762044e6c5928cd700aa09ac894d2db7046041b36cd4265a9f4208ebf",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3b88": {
     "source": "4a8bdfe56470923e14600116aac53bd9935984be6b8fefc7c02ad8c11f78a729",
-    "state": "draft",
+    "state": "approved",
+    "review": "eda9a6d34e5f746a1a0866c2d844b4ddb9d3b85b9f090122aa8b310233ffd46f",
     "paragraphs": [
       "Recoge plantas aéreas"
     ]
   },
   "quest.3b9c": {
     "source": "fbd46650a35092859aa12655fb4cb9c871b7c88be0a2c0f782d60d7122e235c4",
-    "state": "draft",
+    "state": "approved",
+    "review": "86193d30e629a594fbfbe00e80c1f711e213cf509e39c910b709ebf96f6a7970",
     "paragraphs": [
       "Un alivio"
     ]
   },
   "quest.3bac": {
     "source": "b8b53a067bd39e2be60b38035d980623b850777c4a1c930736b9349c38c6006a",
-    "state": "draft",
+    "state": "approved",
+    "review": "864dc4cbe87b77fc1cbf72cdb5da384b47df615cf14d5017e7b69a96bd841d05",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3bc4": {
     "source": "b50817422f2b9c70c820de3ce90185aa27b9021d41995b7fdd6157a123ce9dcf",
-    "state": "draft",
+    "state": "approved",
+    "review": "f0456ee6a48f100026db3b98d84c71765946ffbb410bde202d45f48ff3870d61",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.3bcc": {
     "source": "0274cd970e046adc624a0fc809542035b7a415ab9dd09f7e87678cb47c0c68c6",
-    "state": "draft",
+    "state": "approved",
+    "review": "eb56ba2962194d3ceeccaeb52ccab802bc225aa31c5a06d8d205cae6fb275c3e",
     "paragraphs": [
       "Entrega agua bendita"
     ]
   },
   "quest.3bdc": {
     "source": "240de7e4be819f9bfccb40bc006af112a0e5906f5a7a6848cd07da4d8e7d6592",
-    "state": "draft",
+    "state": "approved",
+    "review": "5502a6dfb72d066b3b64385293c29833c9a94cf1447e0774a388c40d24027a7d",
     "paragraphs": [
       "Agua mágica"
     ]
   },
   "quest.3be8": {
     "source": "86f7a597fc859865c78c0a32df8945dbb350c18f281b9ffd664247e00cddd98b",
-    "state": "draft",
+    "state": "approved",
+    "review": "c3e354c55f565bbdb0aabf4cd3987dc73a3a235c4f77918f2b819d8aa1b4604e",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.3c04": {
     "source": "1b12af8c2b0e694c641e4247b9abfd45351fb9ffb02d197d90307ae83b5476b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "8e952d9d2fd7fc2b4b775a19e4992696099e8bb11f170fc3ddb53e8d815aa1a8",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3c0c": {
     "source": "f60835445de1fad78705e292e44847f4ab5961a723b6cb645b175f692aac6f27",
-    "state": "draft",
+    "state": "approved",
+    "review": "464430dab304aeba926c12134d9f36617eeff5c0f911783647ea16c90380b43d",
     "paragraphs": [
       "Entrega agua de la calamidad"
     ]
   },
   "quest.3c1c": {
     "source": "26260e7a2d08c23536b58c78c3baf75eac92d349de39b68c4a1fbc1acbf3c8e7",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa04df2bbf69bfc7f1179e9aac145607973a309a5726eb191ef05ec38137f633",
     "paragraphs": [
       "Agua mágica"
     ]
   },
   "quest.3c28": {
     "source": "a4f3ec0bdf0a5a8eeaca939827bd4396ad08b249de69ba773f8c8df7f679c8ea",
-    "state": "draft",
+    "state": "approved",
+    "review": "df7369f1d99fa4dea7a34912a1d022e6d3279130005525b360189b328a1bfffc",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.3c44": {
     "source": "27b4072d758bae9740ca1ae8f0f8fc6e12271097d00d6498ff2606d9ee372e71",
-    "state": "draft",
+    "state": "approved",
+    "review": "66bcccbaa083fdb1706505c7efbbb0e87250d2956bd4d121e1b8cbf0fcb6d9fb",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3c4c": {
     "source": "2c7fc8260581cbb2fc2067e25d96a425fa010a5d90d2fc53627b6e24f1c20766",
-    "state": "draft",
+    "state": "approved",
+    "review": "c57f8a9aff6d408d510a1090037b1db1de69e05c3e00edf9d0304260215c0ea3",
     "paragraphs": [
       "Entrega agua de la armonía"
     ]
   },
   "quest.3c5c": {
     "source": "aca36e23d86b6d8e20ead954ac907af9632e5c97d08ce63d460b68a34ebad0ee",
-    "state": "draft",
+    "state": "approved",
+    "review": "23ca11e763b565252be84e2849a1bfb8578c85204022b274f6fd70244f6db3a6",
     "paragraphs": [
       "Agua mágica"
     ]
   },
   "quest.3c68": {
     "source": "c9f6af0eeffd537d96853357c07af0f68a0498e54a0cffb0e477e9ef34b9680e",
-    "state": "draft",
+    "state": "approved",
+    "review": "f279122fb0aa95f620da6f05c0d0b9062f0b61e56381314481b2dbaa40d58d3a",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.3c84": {
     "source": "5cfcb57305b4fdd03f0568087bcbe1c0a6901c5d2cb56385a8de1bf2191b3559",
-    "state": "draft",
+    "state": "approved",
+    "review": "bcb773fd0c9865f923fffb4aa17e635c88f940d91673d70f003e2bc4f3288610",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3c8c": {
     "source": "ae6291f178c3db7f0684ca063dfd729b87eba7a81f3f9ee9afc0bcefe687807e",
-    "state": "draft",
+    "state": "approved",
+    "review": "a236d24e34d647068b2286d689b5fc4c63f9b00a4aa1351faa5386eff404a746",
     "paragraphs": [
       "Entrega agua de vida"
     ]
   },
   "quest.3c9c": {
     "source": "9b142e96b8856558989da02e6b37a8f297a72c990f5fbf3de20abf7ae0c2449f",
-    "state": "draft",
+    "state": "approved",
+    "review": "9de412bf853a6ecc9ac565c06ae5ca1b25a3ffd3601a0e25dc0fb19d46d4e359",
     "paragraphs": [
       "Agua mágica"
     ]
   },
   "quest.3ca8": {
     "source": "cc0f9ddab95237dc3bae77b735f16439ebbb323ed2b64547a7c6b588b45d3920",
-    "state": "draft",
+    "state": "approved",
+    "review": "3aeac1b3abfdb86f1d84be3664b5dc65514c4e32ab311cdc2ba3f49a8cc3fbaf",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.3cc4": {
     "source": "7ca338ce10f07c4135123767892b82a7f229523d9eef6a3e67aa224c8b0e86ad",
-    "state": "draft",
+    "state": "approved",
+    "review": "dfd55a76261cb179ac8e544558d12a97163a788ff231586becd894069252bebe",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.3ccc": {
     "source": "e5e6b7e9563fbb8c9f900dc2b91b7575a60ecb0e59b1993ac0b6b6478b29d05e",
-    "state": "draft",
+    "state": "approved",
+    "review": "888edf34e1ed0cb501a8bfc0235bfa620b752bdea20eb5614947b95a84181f5c",
     "paragraphs": [
       "Duelo con Cress"
     ]
   },
   "quest.3ce0": {
     "source": "605fb75e3e897e69b62cd3b03dabc9f0246ab69be84b6549774dcc1865ac0bd8",
-    "state": "draft",
+    "state": "approved",
+    "review": "6660668a34f65d9a0e3c70af5e9f0e7c00673d99169f7952c00c3292e6aa2030",
     "paragraphs": [
       "¡Vs. Cress!"
     ]
   },
   "quest.3cec": {
     "source": "a5f29032ba317ec627682466d8fceaf582d775da9fd765849d7d54b92aa6467e",
-    "state": "draft",
+    "state": "approved",
+    "review": "be4d7fb2c41677e5201e31186b687df6a8e5ef9fcd11eebb9da98da37c74c100",
     "paragraphs": [
       "Cress"
     ]
   },
   "quest.3cf4": {
     "source": "d6045371358fb05e3d8660bc8353ee1444ad6c9a6706795624205188fc6a259b",
-    "state": "draft",
+    "state": "approved",
+    "review": "b6c7c844b2258654e464b385e4fe48b4185e083418f104253346fe61f109de73",
     "paragraphs": [
       "Cascada helada del nivel 1"
     ]
   },
   "quest.3d04": {
     "source": "4da0e70b1e316140e3ade2bbe7aaaf1fd599db1a8384e9f4c14e64173e393fec",
-    "state": "draft",
+    "state": "approved",
+    "review": "071213ac85a4cfff773485452d7fed60b4194491ca0f1580760d5e8d2cdfc6f2",
     "paragraphs": [
       "Duelo con Stahn"
     ]
   },
   "quest.3d18": {
     "source": "6147807fd52e6bc5a0233fe3d1b80c72d9520c1adde22993eaf6c888042c09dd",
-    "state": "draft",
+    "state": "approved",
+    "review": "92f2bed0da7c10bc03e929d8076fbf6894d340b07cb5df337420c5f9eaae1329",
     "paragraphs": [
       "¡Vs. Stahn!"
     ]
   },
   "quest.3d24": {
     "source": "65bc1429a39d0d40f70d3a1b793189edb12c1b96a3ab94c7f277fa01077d3a19",
-    "state": "draft",
+    "state": "approved",
+    "review": "de8c75de2656943a868dc57a406b47d275dc1c4cf4a575dbf653617770a5d2cc",
     "paragraphs": [
       "Stahn"
     ]
   },
   "quest.3d2c": {
     "source": "3ea0c553e73b2876fca6bdbdddd9ba98d0c160c4076d66a6f1c7a808bca95ba3",
-    "state": "draft",
+    "state": "approved",
+    "review": "af9a63a05a2603ae52fa5fea44e651108b306b96f4cf20f201fef1a948ce930f",
     "paragraphs": [
       "Río de los muertos, nivel 1"
     ]
   },
   "quest.3d40": {
     "source": "40692a62e29b29300eabff7bd4d2dbb905a7e4f437a3462270a06cd9715d6c81",
-    "state": "draft",
+    "state": "approved",
+    "review": "e77eed5e53b8c36bbe7fde8e49b16cac104fa1a086536f22ed64f6c683dcd8e4",
     "paragraphs": [
       "Duelo con Reid"
     ]
   },
   "quest.3d54": {
     "source": "10b03ef066e8249d4218898aeefba4a20dac5ed2f27628e50a6a0a789f3e318d",
-    "state": "draft",
+    "state": "approved",
+    "review": "a9097ef76058e935c4df30f48460bb1db8a340e4aad1b15a175495a40171d2da",
     "paragraphs": [
       "¡Vs. Reid!"
     ]
   },
   "quest.3d60": {
     "source": "520e05c11425fd889dab521637f301313cc09208b10c310b778f6910f36e321b",
-    "state": "draft",
+    "state": "approved",
+    "review": "efa974a6a8c93c16bf80ef373ed6f91db5a1771339797b51c9cd60038bc9ea9d",
     "paragraphs": [
       "Reid"
     ]
   },
   "quest.3d68": {
     "source": "b10d37d0a04a41060bf96c14ac550b2316d9eb73b4bab3ddca79d297d4a9a21c",
-    "state": "draft",
+    "state": "approved",
+    "review": "45b3f6d96fd77a6007df94cb1f1cd43f177845ca4c1b1e9c01ce640ea3c23f5d",
     "paragraphs": [
       "Extremo este"
     ]
   },
   "quest.3d70": {
     "source": "9ff99f89f76ed1542cca8c9a207cc74b342a1388f012653d2ef1d2c926f59e44",
-    "state": "draft",
+    "state": "approved",
+    "review": "872c43482f3e9335b5cb0439298144ba40317e6dcff4440763e9ed7dcb27b557",
     "paragraphs": [
       "Duelo con Kyle"
     ]
   },
   "quest.3d84": {
     "source": "4a475b71e0d13a8160f6d4919cda2a72574c830d9f30a2fd9fc19248fb4600dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "e4abee41eda1e3b4aaf22f128b6808f41f21b330695927b4598b3180e887d8fb",
     "paragraphs": [
       "¡Vs. Kyle!"
     ]
   },
   "quest.3d90": {
     "source": "ac57cf45388f24b8131f8532901c9ae4c51868da2ea583b6f279783ec8d6520e",
-    "state": "draft",
+    "state": "approved",
+    "review": "6762310e6a2f4d74a5651e45e65c9980f12ff3d8575adcfcfd82fc629cb1a490",
     "paragraphs": [
       "Kyle"
     ]
   },
   "quest.3d98": {
     "source": "11d235f2f5a0b3b2d9cd5858c16d16faf89cfe8125254638a36f62e2daf18554",
-    "state": "draft",
+    "state": "approved",
+    "review": "f81d68b81c9d79ecb5ff04732fcb99c913f1b8b58f736b128e180921a739a551",
     "paragraphs": [
       "Río de los muertos, nivel 1"
     ]
   },
   "quest.3dac": {
     "source": "dec82a027c5900c02bd7f17317721524ce0ee4cf444443eb6f92381da9ac5c43",
-    "state": "draft",
+    "state": "approved",
+    "review": "dcbd1f3a327bc3866c0811d284338ecad315cbe12b7f984cea3a83ba6dea9f4b",
     "paragraphs": [
       "Duelo con Lloyd"
     ]
   },
   "quest.3dc0": {
     "source": "01455199172dea6134d5285a021f9f1f6375998c18ecbcbda21fe4d311cb768a",
-    "state": "draft",
+    "state": "approved",
+    "review": "6407c4c75fb6bb073ef1b78162dce79f2370ecb319ffd683bba0b50114b4ba98",
     "paragraphs": [
       "¡Vs. Lloyd!"
     ]
   },
   "quest.3dcc": {
     "source": "0d68d8cfbc5982958b359ecc33b421d77b42a12c286257d2edb20578644da323",
-    "state": "draft",
+    "state": "approved",
+    "review": "7cac68baee7ad1165c3030e6a6c423db054b427f3549b924526824e491837df1",
     "paragraphs": [
       "Lloyd"
     ]
   },
   "quest.3dd4": {
     "source": "36d58dfc802d52fc5918f7849c2858ba523ffab034b8634f22e07bb535811307",
-    "state": "draft",
+    "state": "approved",
+    "review": "578a5c70eccc23d6afa127478ab8c271a537b140333f7e360d5c56160e73978c",
     "paragraphs": [
-      "Senda de moho del nivel 3"
+      "Senda de mixomicetos (3)"
     ]
   },
   "quest.3de8": {
     "source": "f495f639a2f86ddc539ed65e35ff4af567b7283d9b797a71b5907814d7ad3505",
-    "state": "draft",
+    "state": "approved",
+    "review": "62fc3fd4785aa15ac400e7099b83b3d92ed8ae21472b315c5643eda28dcf7b39",
     "paragraphs": [
       "Duelo con Veigue"
     ]
   },
   "quest.3dfc": {
     "source": "3da04d27787703626087851cf3b5088218245586ac1c47ef6930273f72c3ef08",
-    "state": "draft",
+    "state": "approved",
+    "review": "1cdcacafa63817f89a509dcc9f4e1d87f77781a9665acbe9e63fa52cc3d8bc02",
     "paragraphs": [
       "¡Vs. Veigue!"
     ]
   },
   "quest.3e0c": {
     "source": "adacf22855e005ab8031958b564b3acebfe2048b50b3d9cf208f1ef959970dbd",
-    "state": "draft",
+    "state": "approved",
+    "review": "57af0a5914bc14207d9c2a55110a1443e0166beaad2095269391e86473689e12",
     "paragraphs": [
       "Veigue"
     ]
   },
   "quest.3e18": {
     "source": "fb7db9a96d6860c7ac6b922abe46d34587a3c5bdc77e0981aa58b73955d6d698",
-    "state": "draft",
+    "state": "approved",
+    "review": "bfe3c7d77ab537d03e09eda4e03cc9e027bbb813eb8af8a6324192b7ee7e7b64",
     "paragraphs": [
       "Sala este del nivel 2"
     ]
   },
   "quest.3e28": {
     "source": "de3f3316d9280a3a961d5d8681e6ff7f31ce1134708693db97668d83b59159e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba7162ceb50b2c484e30793befdb2fdd3d324c39be057d6ed63c97db66949a8a",
     "paragraphs": [
       "Duelo con Senel"
     ]
   },
   "quest.3e3c": {
     "source": "4326ad772183a3f2784037ebf9fc009adcbeb18b47b1848888e4d8fe72b88392",
-    "state": "draft",
+    "state": "approved",
+    "review": "320953fbfec0d2acee080fee86472b7d50f0d4db3d42a40918218db9ead158a6",
     "paragraphs": [
       "¡Vs. Senel!"
     ]
   },
   "quest.3e48": {
     "source": "b80ef0c7771dbca0df4416c1b04b6a5cddc49f106fdf8f1b830a00d14e0742e6",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1e9caa2df3d87e5577a3c40774b773eae360582bebda3715c1c9659d9554a12",
     "paragraphs": [
       "Senel"
     ]
   },
   "quest.3e50": {
     "source": "59a0a41a0c70ff52477b62e171ea34a712e12a1b474874c294c88206276ad91a",
-    "state": "draft",
+    "state": "approved",
+    "review": "1482b58e4c7b595bb54148bbcb9995bf8bb2bbc75fa05fb196be4f712dbf4f12",
     "paragraphs": [
-      "Senda de moho del nivel 3"
+      "Senda de mixomicetos (3)"
     ]
   },
   "quest.3e64": {
     "source": "41bda1484d62a074a50bf4d9944e05583f398e66a935f634759c126b03cad0f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "3cd1d95f4b5d7f24c1102c051dc2750658ef06e812d1e91eb2280bbefff78eaa",
     "paragraphs": [
       "Duelo con Luke"
     ]
   },
   "quest.3e78": {
     "source": "b5abe60704d9b403643438ffd749c9a4ac7c162de9770bd9881918bf192b9bbb",
-    "state": "draft",
+    "state": "approved",
+    "review": "f5d20674cf598dbf166c02bec67ff1ee6256b3f9b9cabe74e84eb3dfa759240e",
     "paragraphs": [
       "¡Vs. Luke!"
     ]
   },
   "quest.3e84": {
     "source": "805b6606c25ffdcbb759eac9c1ba618e17aa82a8e73a0cfeaa87cdaf4b649d8e",
-    "state": "draft",
+    "state": "approved",
+    "review": "6502eb68c96e9eb898d01a5d146cac398f174bb82f0f500ab88f53145a2aa346",
     "paragraphs": [
       "Luke"
     ]
   },
   "quest.3e8c": {
     "source": "14f4916cc1182a094197fe480351150b05a51024c166e3f92d01ad16bce4fab8",
-    "state": "draft",
+    "state": "approved",
+    "review": "692a5a84faa5dac01a62dc5e1ea486bade940fd80291eaa8289c648c3b224759",
     "paragraphs": [
       "Extremo este"
     ]
   },
   "quest.3e94": {
     "source": "3e041d5ecc2115a8991e1f91d388568d96ede21a13f564164b90d8cf933dea8a",
-    "state": "draft",
+    "state": "approved",
+    "review": "7170fdb9b0e36a30c86c86be61390d811f7d1d867a93a9ee6821cae58d03b00e",
     "paragraphs": [
       "Duelo con Caius"
     ]
   },
   "quest.3ea8": {
     "source": "a211d434362cadd2651e3112e375b4790a5368fb808ab27dfdf9d1380e0f0ebf",
-    "state": "draft",
+    "state": "approved",
+    "review": "f08cc9b501a87422fe73c371bc41ef04264c6c199be700fc06d2df9054d1d812",
     "paragraphs": [
       "¡Vs. Caius!"
     ]
   },
   "quest.3eb8": {
     "source": "1c405379e94ab10a97155fb254501b46f88cbed9c6a686b279854435e574d7fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "869c14b2705520fb69cdf44cf5dede340bf8341d867ca18c999354d6b2cccdfe",
     "paragraphs": [
       "Caius"
     ]
   },
   "quest.3ec4": {
     "source": "60fb7bb9203555e47b196cf1b5bd8db897e2caa5e560a852931722d1dbfb1b53",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d96424b1687687c8843b2b3dbb4790462ba101145b137915975c778c7acd0ba",
     "paragraphs": [
       "Sala azul del nivel 2"
     ]
   },
   "quest.3ed8": {
     "source": "6af8ab6c72480d19ac08066a9fc7aecd98cd8bb1164b94a2bf8c23799983d021",
-    "state": "draft",
+    "state": "approved",
+    "review": "017dd37bdb971071c3fe1dc2416705beac183e8ebcab281af55edef781e25851",
     "paragraphs": [
       "Duelo con Ruca"
     ]
   },
   "quest.3ee8": {
     "source": "7cb2cccecd693dbba998d5c4e6c2affcb5758b4c3ab0e014778a4cbef0d509d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "0d1923b29e6648fd423d9561703895af20d383ea4d3d46c3cc3ed354c4781c73",
     "paragraphs": [
       "¡Vs. Ruca!"
     ]
   },
   "quest.3ef4": {
     "source": "6038d7b9656ebc8a8ff42386b692a1a5a8db122ab112aca61d9bce46e664163d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d31bd899f5698b75fc89d8d41274253d2b5f504541d0c59bd813566347bdbf5",
     "paragraphs": [
       "Ruca"
     ]
   },
   "quest.3efc": {
     "source": "946b72add25324837e56cafbc41c14c7ee4786066ab78c1e97607cc4134e1816",
-    "state": "draft",
+    "state": "approved",
+    "review": "360a4b0a89aeed233dcc39c5abb17a38b8ee7700cc8c91dd5b8409b073ca32d5",
     "paragraphs": [
       "Sala azul del nivel 2"
     ]
   },
   "quest.3f10": {
     "source": "66da4ca1705eb8fe41515e30b5fabf85b46d09faeb6fc075416ba0a707f48f92",
-    "state": "draft",
+    "state": "approved",
+    "review": "16c7457f1a5c6f2a21258c524f529e08dda864d77a2724cceff41c7ddd93b62b",
     "paragraphs": [
       "Duelo con Yuri"
     ]
   },
   "quest.3f24": {
     "source": "0670b6cbaff02e5e4c7a99cf7eff09e5195de240b564d11c9ba585fbd083e799",
-    "state": "draft",
+    "state": "approved",
+    "review": "a72882af65fe7f040d87c7b1615d8eedf830617d64f553571d3bb23ed73178f2",
     "paragraphs": [
       "¡Vs. Yuri!"
     ]
   },
   "quest.3f30": {
     "source": "83c020c8627bec2cd899f84e519f6b60f8b07468e2544e9030895b82406e6378",
-    "state": "draft",
+    "state": "approved",
+    "review": "b3f48a7c11bf31205149e64db31e83407a2c5f65ec5e9c860aa99995e571513c",
     "paragraphs": [
       "Yuri"
     ]
   },
   "quest.3f38": {
     "source": "f698e929a8c5076dbfbe49b2edea5330c6ece1556deffa1e1e20f849777f310c",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa20a24c27c173c6e4306439c6aea7b471893f4d7ea3eff3adfe64a3c678d6b8",
     "paragraphs": [
       "Cascada helada del nivel 1"
     ]
   },
   "quest.3f48": {
     "source": "48c120f8c2858bc1faef6bd2c9d21f365a5bdcc014f1ee46eee106a13d3def5c",
-    "state": "draft",
+    "state": "approved",
+    "review": "019d772e2cee8ec83c95ad90abbb07784872058ec451c59f27fc74614c18290c",
     "paragraphs": [
       "Duelo con Kanonno"
     ]
   },
   "quest.3f5c": {
     "source": "84e6c460ed7338419e7627a909214fd1254a0efd0b975b33125403c315b913e4",
-    "state": "draft",
+    "state": "approved",
+    "review": "969d42101b14bc54f3f8f42bc59f02bd62b238c5fa505f9d0dc3ba611be37c9e",
     "paragraphs": [
       "¡Vs. Kanonno!"
     ]
   },
   "quest.3f6c": {
     "source": "8afebffbf31954a6ce6966552494cec65e6572c55d2439699b475bfac3eb02ef",
-    "state": "draft",
+    "state": "approved",
+    "review": "eaed31078da7c08262d3ba44948c122dfdf8048e6844e25215f6d34ab8888858",
     "paragraphs": [
       "Kanonno"
     ]
   },
   "quest.3f78": {
     "source": "60f01515a385c3620b0fa6591a342eafa00014c082c56bebd33bc01da07cc35f",
-    "state": "draft",
+    "state": "approved",
+    "review": "58c78c99196fceee987dac8e9fcfe7de15d8d1730389f43e3f50eb33496ff15a",
     "paragraphs": [
       "Sala oeste del nivel 2"
     ]
   },
   "quest.3f88": {
     "source": "42786e2f876c5ffd7dda6a420dd5b337127cbc09725e27cef5ff78554775448c",
-    "state": "draft",
+    "state": "approved",
+    "review": "d5013cdf45e6e452141bea577d781ed9afd2c1ad521c09e7bbe6ec261735e64f",
     "paragraphs": [
-      "Caza de Wolf"
+      "Caza de lobo"
     ]
   },
   "quest.3f94": {
     "source": "468b70cd6f441da0075dfd1a2231fb598b4ab41a62820ff216fd3ccff2591f5f",
-    "state": "draft",
+    "state": "approved",
+    "review": "8480610b85c5dba69b84c339c7a056c9f1ca4c12572307b302d0d0d9c0dac027",
     "paragraphs": [
       "Por la plaza"
     ]
   },
   "quest.3fa4": {
     "source": "5e1010753b402f3714751aed8013094d1128d856413a1b4a8f76f211b900ec90",
-    "state": "draft",
+    "state": "approved",
+    "review": "c79a4d71ec32d4747a2d8feb79299be0717ab00bd6b33b30e9947a2eb807f9a5",
     "paragraphs": [
-      "Bob, papá feliz"
+      "Bob, papá mimoso"
     ]
   },
   "quest.3fbc": {
     "source": "2bf92e2fdf5cbd60d7e0f4da4426a53e53a37ff5dda0245618ab0810ab1df432",
-    "state": "draft",
+    "state": "approved",
+    "review": "b4b55470bafd145196e898b12b7fa895196e47e9e6f36207c1675cb50e0225ea",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3fc4": {
     "source": "b87b1196b7adcdd8e103f98416a09800c23d7f00b38040a9a8efef122b472cd0",
-    "state": "draft",
+    "state": "approved",
+    "review": "084bee96f0a7a3296822a4c7e449c48c32927732c4166fb2cd7b8d971ac8e14d",
     "paragraphs": [
-      "Caza de Petit Puri"
+      "Caza de Puri pequeño"
     ]
   },
   "quest.3fd4": {
     "source": "bfad3aae4fe670edfd08683e64ed1af82e68cad445ebb27238f4eff3284c47b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "51a7daa3e55d7d5d5698207b9f623ac59e8ce75b7164e0199599f379ee770201",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.3fe4": {
     "source": "5fcbaa79fd2ecaf7affc309433e5c1519772bd57d669f79dc7d3b8fc277c938e",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d1e826c1b02eaf28ee28972b91aaf6ad9b1313a569589215b4c3e62ac6be2e1",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.3ffc": {
     "source": "7e14f99aae940dfb61d1f955bb123608b8735865558c8ec724152ba652c727f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "fda5e6148740b4a18d4ec5c96843e0608c17431a530554f9a45632b4d6b6748a",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.400c": {
     "source": "48e30d009fe5ebc8e148ed17417ca11b12293a560c7b935b3c0d60ac816ecc7f",
-    "state": "draft",
+    "state": "approved",
+    "review": "f57088e59aa6b5be9ab3df643137597e1847e9adf7b1794ee7f382dd72975ae4",
     "paragraphs": [
-      "Caza de Killer Bee"
+      "Caza de abeja asesina"
     ]
   },
   "quest.401c": {
     "source": "e539858997f7375e7791d9d8bad731006b25757358ae648bf4e77379d4d31f6a",
-    "state": "draft",
+    "state": "approved",
+    "review": "f192be565cef7dad84a4a26e319d0e1e1c8701b6be76ee2c5ddc594584cbd1d5",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.402c": {
     "source": "6f71d22a103bb3c80c069700e36419a1099df7b852129b5e98f3ca032aac2739",
-    "state": "draft",
+    "state": "approved",
+    "review": "819817f478799bedaddc38c2e0d1152ebfe02f5793cbfac74e65d8d7158ad20a",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.4044": {
     "source": "365d94b8a8da7b7e712d1ab6e1ad63e2f853a24855f631196b386539fc3de803",
-    "state": "draft",
+    "state": "approved",
+    "review": "e83f94b83f48f43dd88a49f6b4daa974ea5354822440c776e1f5873fddfdd4e6",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4054": {
     "source": "153d2b1f93783a0e5928be57408cf0e85099130225346ed80bbd433bbaf10cf7",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b6db6d663ad5625d1c1aef09cccaef998d5b569185922e09b238c2e976e3f34",
     "paragraphs": [
       "Caza de Otaota"
     ]
   },
   "quest.4064": {
     "source": "3aaddf814686d423dd3330e400b328545f11bc649c100264b3a7dc8a49070c24",
-    "state": "draft",
+    "state": "approved",
+    "review": "4aae064f635cffea61a618e443a8774849c38ad4a2213dfa7d566a831502e965",
     "paragraphs": [
       "Emma juega"
     ]
   },
   "quest.4074": {
     "source": "502471eff9973494ee4e0199a955cef2d66a5378a95a5557732ff5b55a4c5c69",
-    "state": "draft",
+    "state": "approved",
+    "review": "52aafa06944e552119742f01ae5c56d54878d2b7a597434ead004d5c4c59d3bb",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.4088": {
     "source": "8b40859f808a4e6d933ec05f25e8cc78a55da601a14ab8b6b0fe45450ed2a44f",
-    "state": "draft",
+    "state": "approved",
+    "review": "bf6c3020324224ec88bca2ab41dd5494ca85fc8a62b35da0a87927aa784308bd",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4098": {
     "source": "33574a7d0875eb4c3cf53a927ea91b2c3121b3ef8feb58f990bd70c34f3402b2",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b4eb760ad18750ffe2d47f1f153867982a8cd644b07323db7fb8abd9cd5f2f1",
     "paragraphs": [
       "Caza de Rhinenail"
     ]
   },
   "quest.40ac": {
     "source": "24e4704990d1575016f835ef3b4c23d3523cebff777e57147493b1bf06736920",
-    "state": "draft",
+    "state": "approved",
+    "review": "cf732dc8fb6aed67480c42b084e503df3d47aa16d6757db1da6970f1c94f1586",
     "paragraphs": [
-      "¡El parque!"
+      "¡Es nuestro!"
     ]
   },
   "quest.40bc": {
     "source": "7ae5999e960b1ce09f92c8901f73b16b599f53ebb580047bd137a432cdf7f500",
-    "state": "draft",
+    "state": "approved",
+    "review": "0f38b0a603df1d8744833577cf36a0f19bae9ea93e55327d7b0e4f41231b21cc",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.40d4": {
     "source": "fae6f8c7e03b3798f96ae349a3b42d4810e1c2767369bd95b927f2edeeff63c1",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ac8f1dc8ec23f3ad682a8e5f5d02c8cb247b3168469a3fbe6832821c9f9dae3",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.40e4": {
     "source": "d6d099c211b45bf5f79031b9b39ce0e88e468f947f918e4e4eb7f60c0f107061",
-    "state": "draft",
+    "state": "approved",
+    "review": "361d54f69aaf19976085b9d590b7fe9f22534f0dc11130e5921355db6e909769",
     "paragraphs": [
-      "Caza de Axe Beak"
+      "Caza de pico de hacha"
     ]
   },
   "quest.40f8": {
     "source": "a9fb2a5515519f6423fcd06c69c7342342e5c3a1aa5af31cb8b2d304ced02841",
-    "state": "draft",
+    "state": "approved",
+    "review": "3110aa252065e4a2b79d4098efd9be9235142805dcc706924e4fe7c5ea11f53d",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.4108": {
     "source": "497914bb449cd5378cf93735a350749b452e8cfa36a626e0e4592e527acf9e03",
-    "state": "draft",
+    "state": "approved",
+    "review": "24b1429eb4cf85568754e6ad5d2281abc2dd431775bec42bb3db8631d88d30fc",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.4120": {
     "source": "cf31358f7ba58000d7c06355c37141266ad35f048a909ab090fe3d16bc960a17",
-    "state": "draft",
+    "state": "approved",
+    "review": "8da2ae09a04cbc0023b98a68d1dd57e83a9eeedc6634324c1f749bec83966fca",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.4130": {
     "source": "41a4d687615545d167f207e213a058a13ca55bdd8f7634efa847762d3b781b60",
-    "state": "draft",
+    "state": "approved",
+    "review": "506a92ceea6ef797b5f6944a1badc26a1e0836b80c901f3cfa1b7b31674ba231",
     "paragraphs": [
       "Caza de Rockle"
     ]
   },
   "quest.4140": {
     "source": "8a3ca964439dada69d9c7ec3a06a9f5b64935950e27f0cf47456ef032b0add58",
-    "state": "draft",
+    "state": "approved",
+    "review": "dbd353338a7d41dedff2b4f8bc03daf90a1ac540435e0946cf63e1123838dfc7",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.4150": {
     "source": "46f96a81ec878acfa45b352eae67abde0dd21e13b9edc0623fe0f128f9cefc1e",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e13941e9343ed5427f9bb19b25219171d4eb3c5a813962f63dad8771e561ecd",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   }
 }

@@ -1,840 +1,960 @@
 {
   "quest.30d0": {
     "source": "c3ec35d15c2e372e10f3c89099d2081baa47b23adf5cd0cd3d9e43c0257cc388",
-    "state": "draft",
+    "state": "approved",
+    "review": "72399fbed30e11a93517c6d7400e2efe578311f411df3e5759398c3900761fb4",
     "paragraphs": [
       "Entrega hoz de plata"
     ]
   },
   "quest.30e8": {
     "source": "293d8df1e2af1222bca794e1fff827d990b076ce44af78a79585e1839e7312e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "2033bddd04d60270482ee8950ceb925cf70bd8248b5121f78b522c5d873c257e",
     "paragraphs": [
       "Muchas hoces"
     ]
   },
   "quest.30f8": {
     "source": "d26dd481b0f6ef8a1095b10983daffc5aab6b3a41fdcbc1c0accf3f05f921f49",
-    "state": "draft",
+    "state": "approved",
+    "review": "985f62dd655ccd22e5a45e2f700487e2929fa3d981dd73289079d1f5deca622b",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.3110": {
     "source": "cb0661be555d789584b6d88085bc50f9ae1a60d2d6e053a723ff4c10cbe140b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bb65572a991819a32439cecc57ec72f0f59a757c2697dab729f336658e28cd8",
     "paragraphs": [
       "Entrega llave de oro"
     ]
   },
   "quest.3124": {
     "source": "12aa21587852a835f1d5aa36a64cb3b85fe49151b839724b60bf8eee6001be46",
-    "state": "draft",
+    "state": "approved",
+    "review": "40dd212692425c7ce804803ad29d4c83efeb9ef307e8fc33a6ffc81a21c14dac",
     "paragraphs": [
       "Llave rara"
     ]
   },
   "quest.3134": {
     "source": "8a10445d170342bcb8f3a986e92b2faad44d218cf796ab5eed587d4e1c2349ad",
-    "state": "draft",
+    "state": "approved",
+    "review": "a836702c0443f3870eab70cea7ea5de5ecc31f1c8adcdf0d93475e8fcae25c99",
     "paragraphs": [
       "Biff el matón"
     ]
   },
   "quest.314c": {
     "source": "28d41fe071ac4b1d66352f14279b581e927faab037165cd1ec17d986875e2f0e",
-    "state": "draft",
+    "state": "approved",
+    "review": "fdbd169fc98bd3e0e0192a12f894aefae9eabd5e1d804861f864ab8351c7845a",
     "paragraphs": [
       "Entrega pico de oro"
     ]
   },
   "quest.3168": {
     "source": "4f46c8dda7fe9a96c324c0533bb0e9ff9aa5bc2b474bfa6fdf2eadb601658d01",
-    "state": "draft",
+    "state": "approved",
+    "review": "8ce7b48f5ecbaf617b412bedc144023d986e9734352f8fc1c15e232155af98ec",
     "paragraphs": [
       "Fiebre minera"
     ]
   },
   "quest.3178": {
     "source": "fcd6e2f552f3915a00ca75f059cc600ce9610505941f1f024f8730210e83f6b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c3c1a88e429177421ab4f02ff5f7b2c5d847b591fa7a37359d70bd52d935fb8",
     "paragraphs": [
       "Biff el matón"
     ]
   },
   "quest.3190": {
     "source": "28211552a0afb5414ce0677098add149a07636b6e2d22b46314a1a41dd615ab0",
-    "state": "draft",
+    "state": "approved",
+    "review": "1cb8b176c408f29fa3ca2de96790f886180c8d4f95b0975da2aae01da99317e9",
     "paragraphs": [
       "Entrega hoz de oro"
     ]
   },
   "quest.31a8": {
     "source": "8635c7a802092314e256000cbd75ec9fd7c5eef53b22df8ecb6400df717e3820",
-    "state": "draft",
+    "state": "approved",
+    "review": "153e0ebe8603d37ab16b692aa4e6ba87b006221296377aef37b88ea2d5e0e7c0",
     "paragraphs": [
       "Muchas hoces"
     ]
   },
   "quest.31b8": {
     "source": "b7db7c36601d89afe1ae5ce85dc3b3f1bdf64932f1a932d89fb2b85110261097",
-    "state": "draft",
+    "state": "approved",
+    "review": "b8e6688dee72a4e9a2c393504f56359fd0d60d4f10194f0d579d3c92a798eb7e",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.31d0": {
     "source": "bbbb4f3be8bec46ae3c95befd489ff117a8c8e834704bb5c4e37936f537b2873",
-    "state": "draft",
+    "state": "approved",
+    "review": "0a99b0608be3d2567f9a756d9da50cf8f4f9aaa83841d0695b509bb5e22e338d",
     "paragraphs": [
       "Entrega un broche rojo"
     ]
   },
   "quest.31ec": {
     "source": "5964c04a53716fc1d227bf365a6690d1b1d9d538629ab5f1a1923c1d58d33f49",
-    "state": "draft",
+    "state": "approved",
+    "review": "831e0d794c0788d5599c92d28ef7573d2d2d753e0931099e9fc8444236e84260",
     "paragraphs": [
       "A juego"
     ]
   },
   "quest.31fc": {
     "source": "7007f7d14d734a06517b827767f84f82f45546cb5c73c551751d684c9525db13",
-    "state": "draft",
+    "state": "approved",
+    "review": "fada755b0bfe5ba5740bb7f76cb3b0c465742e8695894bb110f16bf7f464dad6",
     "paragraphs": [
       "Liz la alegre"
     ]
   },
   "quest.3210": {
     "source": "9a25037eac75e146ba9224f77d4c03e3e86c757e38da9f9db1b5017042bd0949",
-    "state": "draft",
+    "state": "approved",
+    "review": "541c1f7484de33fc6c9a779a620767b54573e11a079145a4fd3f26b9b4202eda",
     "paragraphs": [
       "Entrega un broche rosa"
     ]
   },
   "quest.322c": {
     "source": "9b33883be2bf3dd8cbb252972f8382ea1152dee2ff16b7288444f0c8141a5ce3",
-    "state": "draft",
+    "state": "approved",
+    "review": "974b21aee8b3e30861064a07e74725f04ee95a6e9b3a690829583888190718b7",
     "paragraphs": [
       "Un regalo♪"
     ]
   },
   "quest.323c": {
     "source": "93e93b4ffd2f974191142fa2fb2e999c16dc02df4727728217988a9400734bd6",
-    "state": "draft",
+    "state": "approved",
+    "review": "f4db494d46932c4dd100cc68e6e3b36b7a8f481411bdd9154e65cba3b049137c",
     "paragraphs": [
       "Jimmy el galán"
     ]
   },
   "quest.3254": {
     "source": "29562141f43862b9dd7eb7255a69d446561e71574c2578af1abb31566196c0f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "e0254f097ce8110e9d229f2ca1e18cd95dc9f1b7a2bf02371cfa719703fda4d2",
     "paragraphs": [
       "Entrega un broche blanco"
     ]
   },
   "quest.3270": {
     "source": "ccc076134db49e591f4c9301cc2c428ef600786b92937ba521eb53fa2e2f248f",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe5efc058731f5666e330f882fbf874d920e2645167b54e6bb3ebbad48fd50ca",
     "paragraphs": [
       "A juego"
     ]
   },
   "quest.3280": {
     "source": "bd2d406dafc8bef5106f714eee5e3824daa171f725945d4eb3fee6f2a171d77f",
-    "state": "draft",
+    "state": "approved",
+    "review": "530f92bef4e35c7365d992654bc9d58821bfc7593f987e3f640561751055e8bd",
     "paragraphs": [
       "Liz la alegre"
     ]
   },
   "quest.3294": {
     "source": "9961ed00fb7d7d01959a2768620b9902bf34612dd7612dfc9f1cab47af637737",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a501f4baaaee60237f7c5013ae63eca8ace005f4490f0265eb3086600c13d8f",
     "paragraphs": [
       "Entrega un broche negro"
     ]
   },
   "quest.32b0": {
     "source": "e997dd876e8693838091251f67a92baeba6c287609c7dc08ca8c9ed478534893",
-    "state": "draft",
+    "state": "approved",
+    "review": "58218f69eac16c13e92c1723047d2ae70bfe927d1daa5d3d2097a5cfc7aec4fa",
     "paragraphs": [
       "Un regalo♪"
     ]
   },
   "quest.32c0": {
     "source": "81a931a4d9c80900a5f1eafb18ab916ec9dcb66ef6f140d0277b49753568d124",
-    "state": "draft",
+    "state": "approved",
+    "review": "8e1a1874d33548491157717d37e85f043e025e910586093e5fae35c7b3d0fe1e",
     "paragraphs": [
       "Jimmy el galán"
     ]
   },
   "quest.32d8": {
     "source": "b2a747a4faecf6663cc384f2670f541e0cce41b9c4bb4348bae2f0f99f51517e",
-    "state": "draft",
+    "state": "approved",
+    "review": "ca4ecada7c2d21b1932b7af3b183e75f4d60c3ea6f3ae587c22a1d13a90f5cd0",
     "paragraphs": [
-      "Entrega horquilla de concha"
+      "Entrega pasador de concha"
     ]
   },
   "quest.32f0": {
     "source": "12b9865988f66f4bbf46ca66115f97064f80d34272a19437a722acb66f703ac7",
-    "state": "draft",
+    "state": "approved",
+    "review": "7429ed9d7e3dcd000bb4d2145251be3bd17e5ce3e5fa8034d4bd42708ba9d6c0",
     "paragraphs": [
       "Gran éxito"
     ]
   },
   "quest.3300": {
     "source": "064e0fc041d9710993b71ef776106b6a8466df666ef3a7929c1e3f83cbcec7db",
-    "state": "draft",
+    "state": "approved",
+    "review": "7852915dd7a94c1b772a7e4962547c65e976849494ebaddd184db051d204b1d2",
     "paragraphs": [
       "Gloria, tendera"
     ]
   },
   "quest.3318": {
     "source": "683d69b30b296568fd4057b6973af032909134e95db23b863e9b6c0f1c2e48f4",
-    "state": "draft",
+    "state": "approved",
+    "review": "4a2bed5e6cca2ab99cc732172fe3daf9938a61d2b5702a1815157e984dc9c293",
     "paragraphs": [
-      "Lámpara de rosa del desierto"
+      "Entrega lámpara rosa de arena"
     ]
   },
   "quest.333c": {
     "source": "31a36922d66695530d62c35b37082b1be6429c586d3be0c3be5ca506642abc5a",
-    "state": "draft",
+    "state": "approved",
+    "review": "c7a7dc6f822dde89392575681b084899f7d3285f0a24b753c3e338aa4b202ea3",
     "paragraphs": [
       "Gran éxito"
     ]
   },
   "quest.334c": {
     "source": "4d0c1bb60a4798dd01c3f50c981de2446a15ecaa7457cbd163ac89ab142c69eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa425fcbdea69437f564901daa9f6eb6e86a638d7c2473492fef8b669371eb5b",
     "paragraphs": [
       "Gloria, tendera"
     ]
   },
   "quest.3364": {
     "source": "72af1f49fcda86e6dc30905d3231d747a4ae4157751a76466fbeae78739cd636",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b91a6f902275fc820703202cd28723375d54b2c35e96ed108379cab7b1e74e4",
     "paragraphs": [
       "Entrega mineral de cobre"
     ]
   },
   "quest.3374": {
     "source": "57ab1935d9a25055a8c506e9f27205084a97b228d183d727a0372354d73fb0e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bbb8877793a22ceca7337bcae509b3ba2c5d5cacf148f26883d497a378b836a",
     "paragraphs": [
       "¡Urge cobre!"
     ]
   },
   "quest.3384": {
     "source": "d8acbeb2ddcd9a0e42413af459ba6d9f2f9ffe302e25e81e9fd678df2e904d12",
-    "state": "draft",
+    "state": "approved",
+    "review": "053cd7e847c18a4a8348ff0eda5f78c45040b628d980049ab5cce1f37d4385f8",
     "paragraphs": [
       "Smith el herrero"
     ]
   },
   "quest.339c": {
     "source": "a3a4ee77eeb6de944d879b10f930030300c22b34e86c019a4243150993165cb1",
-    "state": "draft",
+    "state": "approved",
+    "review": "873f59b8d0c6165b4f93110bf9daaef0ae833eace0681fe67d0904dd19f94d8f",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.33ac": {
     "source": "2a2d9304420e1617681237f8a205aee113fdd9e4dfe66a18e4a21221edfe51b4",
-    "state": "draft",
+    "state": "approved",
+    "review": "618d286841fa3412ebe54ae8448828c4c6c1d1ad829f49329749c884dd0ce8e5",
     "paragraphs": [
       "Entrega mineral de hierro"
     ]
   },
   "quest.33bc": {
     "source": "7bd66cec62977491761d5fa7c2ae3ef4c0091a9cd74e3187255b4e2e91b8feee",
-    "state": "draft",
+    "state": "approved",
+    "review": "3702bebdb0e04950533069eb8e4ca1070c036ee8a3559477b107092a8f8ded67",
     "paragraphs": [
       "¡Urge hierro!"
     ]
   },
   "quest.33cc": {
     "source": "ca6db9c3b52985f951d2db49a0521bd2dad2c24c8cc10e3f6719697ac975f03b",
-    "state": "draft",
+    "state": "approved",
+    "review": "9cc7e9d01924aa4d8b5bc92f57fa3d8dc65e85f6d795223a15554858b872c888",
     "paragraphs": [
       "Smith el herrero"
     ]
   },
   "quest.33e4": {
     "source": "9ff3eb4361d21b6c391c3a18275b8d040eaa10a9f0621aa9fc42b28a296b4fbf",
-    "state": "draft",
+    "state": "approved",
+    "review": "87c47f1a540f3677af9cc12bedde4b033505db3b322d101d58b41ee0f7319575",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.33f4": {
     "source": "3555f78b2727fa419b4510d8e7c838dffe644e826abaf8daf6be0e187fd828f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "90d33cd4e00cd4b0e1be1dd71a17bcb3d09555c922a2c407d133accc5a7b575b",
     "paragraphs": [
       "Entrega mineral de plata"
     ]
   },
   "quest.3404": {
     "source": "08f7780d288ba188ce6953c67fb4c0c9f808fd9721ac727e1e29997d28552d3a",
-    "state": "draft",
+    "state": "approved",
+    "review": "89c6972551a3959fd984618ded809a2dc44eafb7eba569a8ff3b1b7e54a6228e",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.3410": {
     "source": "f8457ac81f922cf86d59770abe64dedf80f7130f329c639798c6f5b47cb5f216",
-    "state": "draft",
+    "state": "approved",
+    "review": "a3ce2fe10583702b49fd810acd093f6fc19f3bd0bb2a66dada08db455d6dd902",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3428": {
     "source": "efe87c4a9af55216a5f71ec0f34ebce36bc7e607175b3e4fe75b9d689f92b5e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "74014178e6fd67c66396b31cfede2cd712cedf78de1fde645ca6580470a3e95f",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3430": {
     "source": "f7c3124041f22b8e86f7b55b5a6beacb18b850b4fe905001092d643de3b609c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "1303609d16823011437c13d175fb715bdffa8301e13383a44d05d1abde5e8c5c",
     "paragraphs": [
       "Entrega mineral de oro"
     ]
   },
   "quest.3440": {
     "source": "e37038e46490cb64ea51ba4fe9b151b3b76fa43350acf9178541216d26121b87",
-    "state": "draft",
+    "state": "approved",
+    "review": "842eccd65f154fdb19972bd974e8dadbe5bfd714ac8666ba19573a42b3779f80",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.344c": {
     "source": "9bf621632a88b7cdb08f1ea8550dafd8be5778814cd85947c8b96b8a81ae27cc",
-    "state": "draft",
+    "state": "approved",
+    "review": "9d208b653688c1f2b2480cc8dd75751932f62eb44f26444cfb974a7ed22e6410",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3464": {
     "source": "72f8d0d60fd666dced247277d391e5820b17341d9050c8b5d26de9640610e2f5",
-    "state": "draft",
+    "state": "approved",
+    "review": "e13c85411f77fcb3f3801f43702382e15346c370b83d78b9c4dc25cafcb991bd",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.3478": {
     "source": "9d7e39f908fc469a4710aa7c877077c4b33fb1b8de9525efdd02ebce1d0355eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "da3e8d441caca085e754dae62f36cbe0525e5bf5d325bc6dda0caa72224f4423",
     "paragraphs": [
       "Entrega mineral de platino"
     ]
   },
   "quest.348c": {
     "source": "d50be84e526582a00a511a0f02f4512cb891b05ed43e4960d2304f9276e61a6a",
-    "state": "draft",
+    "state": "approved",
+    "review": "44181b950f776d179b8a82770e27cb19d3d34c27587044f165f65af92f0cb8d7",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.3498": {
     "source": "275ca563776742c0b1bbcec550119741d0e3ffec7f7608ea8cd26c6706dcaf61",
-    "state": "draft",
+    "state": "approved",
+    "review": "6fa0cdfc48d6d354a8f3d9f88a643e0b257b3af10212cfbc4aac411980fd4681",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.34b0": {
     "source": "91bacbd9d9539c4e0881840e9044dcbaca494c06a20a4258132689c8535ec1dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "183903e03b7292904fd8bc3de636e3841f1a847154303f38585219520ca241fb",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.34b8": {
     "source": "c72b38e6fbe5f2c04f8b8caf676ba66ac327223b445f8a02a38315214642a9e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "773f72dcd894e704a0426afa07c450aeb08912e4d5f3f737be2544b434786a7e",
     "paragraphs": [
-      "Busca mineral de mitril"
+      "Busca mineral de mitrilo"
     ]
   },
   "quest.34d4": {
     "source": "c3acf841e9dc0c4f0d03b41ac896024f756e1a17fa361070120fa7cb0317d5cc",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9c2dd1148d7b6f55c0dfca8385dfe2aabd562020866a521e0651f9045bc3c4b",
     "paragraphs": [
       "Mineral raro"
     ]
   },
   "quest.34e4": {
     "source": "7d3f147829526ca4a10cf837ee5268ea407be685c7059e12151037b0cfe67464",
-    "state": "draft",
+    "state": "approved",
+    "review": "96adc6f6e1282df0f0a18993b98e81a3b8d539c98e1fa7e14b18573c56e366af",
     "paragraphs": [
       "Smith el herrero"
     ]
   },
   "quest.34fc": {
     "source": "475c6bffa7e1867cf9d90c32dadc3a6baea020373c0cbaa80e386547b8fd591e",
-    "state": "draft",
+    "state": "approved",
+    "review": "709beea344466a49de70fd8084ef425954cea9308b315831a01ae210af287c94",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.3504": {
     "source": "1a48b0f17e219db4cac36ed3daa39200fbb04f3773e070cc057f001d941e65de",
-    "state": "draft",
+    "state": "approved",
+    "review": "b69040da17b7ab59d6faa116467df081f85309159817980a59d983912cea7b44",
     "paragraphs": [
       "Entrega ópalo en bruto"
     ]
   },
   "quest.351c": {
     "source": "bce251c1191effd7baa765f7e4753789e2f790fbdf102f27f3518dae65107d6d",
-    "state": "draft",
+    "state": "approved",
+    "review": "d968dff46f2a3b9ae3b2506bb9c016f10089cc2c4dd9f88b1684d21f195a95fd",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.3528": {
     "source": "e319d9a8d63a82ad7355a15bef10374e483d431cf043e602ba17d57610766676",
-    "state": "draft",
+    "state": "approved",
+    "review": "65655c8b3f2526b4d9b39c9224e2e45abfd0b667ca846fdde43f452cdda444ab",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3540": {
     "source": "48f24edffdb520d36c82838ffc988c7477a46c50c64a734f9f44c61c6776ee27",
-    "state": "draft",
+    "state": "approved",
+    "review": "7177a32de692ffc6cad67c1acafdb483a1cd4d2ce2072180a0c9a306b5bb8bf7",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.3550": {
     "source": "fb58f1b71387241f7f9984b8d1e0bd0be216706c1373b9eb0d3f7ac426e2654d",
-    "state": "draft",
+    "state": "approved",
+    "review": "8cfa43b2f0ac4bb06a890322a98f93619e37f621b207f0c367896550d03de409",
     "paragraphs": [
       "Entrega amatista en bruto"
     ]
   },
   "quest.3568": {
     "source": "ef4f2c706dda2e41bfbfa89194fb3bcb3dacd6b18b99adf7dc9fc2920694a44a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2a61c1d0f7213eb6b2b00b7296eb73d7535c26fd7b00433097e5468008e37ee9",
     "paragraphs": [
       "¡Gemas ya!"
     ]
   },
   "quest.3578": {
     "source": "9dbc229ab680598da17c90e3ce47f77e8aca4925e89d6c73ebe2225a4742e161",
-    "state": "draft",
+    "state": "approved",
+    "review": "965e71572bffd82e0e0bd0a23749c47de0287585a73107f54202e7c5e4a099a5",
     "paragraphs": [
       "Mira la joyera"
     ]
   },
   "quest.3590": {
     "source": "17d5b1f48394409976851f999421b1b8cac973257c95ef81730c7c9e4d26c6ba",
-    "state": "draft",
+    "state": "approved",
+    "review": "df59a8df5e4c0986ea31a1d556279ba5c82afaffc3fbf1dfae0dab4a498536a4",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.35a0": {
     "source": "3f698707dbededc742f89d1e7bb1cd0dba51f694171cfb022a14d2cda6eeca2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "7df213c486cec39948100cf6a4608edac564e5937378ead58e4dd1b958bb3c6a",
     "paragraphs": [
       "Entrega granate en bruto"
     ]
   },
   "quest.35b8": {
     "source": "7446b2677cc5db0fbc11da7628cdea9535c4c998524da2d987c2e58d3cca27d1",
-    "state": "draft",
+    "state": "approved",
+    "review": "1cd1ebea642b17a8c8d4122b0dc4af575545f1777a3441e860a693272b4b34bc",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.35c4": {
     "source": "90ee538d341128bbe154908c396a256b4c4ba659e699fed8f0e2f9fda54b3d18",
-    "state": "draft",
+    "state": "approved",
+    "review": "3fe310aed70b6d9e1f35c3057c04103de9dd64da13e2220ea3f534a62ed370f0",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.35dc": {
     "source": "541fef4789fac28921b38d52d850c760a64a72085beae57983a5a8082cff76e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "124f1b28db86631597fcc440d78fd41a90dd0f664ddd203b5b0a25bd84416a34",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.35ec": {
     "source": "e21e8c40c108d6226be00b0aa0d8e6469bf4512eb82b1a17623489e7a9b68ca0",
-    "state": "draft",
+    "state": "approved",
+    "review": "9157423e9e02dadafb031bda28273f45f98e6369347b8b2db4d0511d4f93f034",
     "paragraphs": [
       "Entrega aguamarina en bruto"
     ]
   },
   "quest.3608": {
     "source": "4151b598019a0bd039dae8d2007307018769e9ee69d61d05aa762c55a9c5a3f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "bd2ac9e7e03997f0a40de81371ed2bd344c920b30e23095c7d437cfa5d64a2ef",
     "paragraphs": [
       "¡Gemas ya!"
     ]
   },
   "quest.3618": {
     "source": "fbcd9e0c6c437298e47fb777bfab0a6cd508339682113b24bb990070facec14f",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba143b7ac44bc11962ebf457f2a585dcd82d74673d259fef016bf3b16af9f9de",
     "paragraphs": [
       "Mira la joyera"
     ]
   },
   "quest.3630": {
     "source": "bc1677974283537d13a497ba630f373f013c495d7d3590df2aee6a5fe3f18ef4",
-    "state": "draft",
+    "state": "approved",
+    "review": "7475c69a0ccaa82f7cc4803b7ac5f8323eaa8064190a63f6ba926602da40ccbd",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.3638": {
     "source": "b8158640eab1ec12134fc583dbf66c10e1aff2d711159dcaa91a83cf8c823b50",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6e480427cc27ee508fdf518887b9ee0b3d4a6b6de5f54d8db8cc7676aa4037b",
     "paragraphs": [
       "Entrega esmeralda en bruto"
     ]
   },
   "quest.3650": {
     "source": "8d2f3b7426d93282298b2f73e311babf76ffd3df560b10407470efbd07da9e59",
-    "state": "draft",
+    "state": "approved",
+    "review": "25633884745300d5f41904256f28ddf9b81d6e3bc6e95b0f54bbae6afa58c465",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.365c": {
     "source": "dd222846b43b9940a84eacadddd70279d7d378715688cec07c743754c063d0eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "64264837cc9a877af8dad9f6913b36f8da38877aa88015c20b6229fc8d708453",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.3674": {
     "source": "5c88a52f4409ae0636f73ad0c488f2bc23de89533cb16cc4507b6a543bb2c1b7",
-    "state": "draft",
+    "state": "approved",
+    "review": "99171c7abfb1438088f0a3d41461c9b26020659d52fa4900cd72a21372ec61f0",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.3688": {
     "source": "1cf5719084aa4c98e3c018633d11c66547c83fa450be4e47c2313f9f10f004c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "dffaad31eecbc41972f517ddeaef27d67fdefcebcf92a85991e008c0b56b0aae",
     "paragraphs": [
       "Entrega rubí en bruto"
     ]
   },
   "quest.369c": {
     "source": "6dfeb39879cd72a516d3cc99545bc162cb52b8b311ba5a5d4a981779f09b7de0",
-    "state": "draft",
+    "state": "approved",
+    "review": "caaaa1c7fbb77b386fcf59618632da5a90775c8986e9bf783fa3982194606d14",
     "paragraphs": [
       "El oficio"
     ]
   },
   "quest.36a8": {
     "source": "40b172a7fab81e57706c5c6085f04fd041063979a6e7b1de118ab4fbb48b5841",
-    "state": "draft",
+    "state": "approved",
+    "review": "3a7eef16b4be543207265071d296282012cb346a5beb15840787e88ed0e358b1",
     "paragraphs": [
       "Elle, aprendiz"
     ]
   },
   "quest.36c0": {
     "source": "ca870533ce5a13b44bebfd8f3798dbeb41a6809cf9a45880a3b0c43b02673bbb",
-    "state": "draft",
+    "state": "approved",
+    "review": "ccb784691c01c3bb08a55b33b8d111b14a7c38d9ae920bc098cc1e413cf03ac3",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.36d0": {
     "source": "1108950d2036bdff1c3545db235f331aeaf82d9c90906f6b879b0ed77292c142",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8e435b4e8b9cc2125734b0dcc3fe4269e8df22f36f52ab04db092d056966ee9",
     "paragraphs": [
       "Entrega zafiro en bruto"
     ]
   },
   "quest.36e8": {
     "source": "3897ce7cc991cb4add7b8e1eb6de2be344af7563000a71d54c846d5e04efc575",
-    "state": "draft",
+    "state": "approved",
+    "review": "a898c408d0d0a1128949601c19a1fe6b0e71a1bddcbe7dead4087b0ed54457a1",
     "paragraphs": [
       "¡Gemas ya!"
     ]
   },
   "quest.36f8": {
     "source": "226b043367b8a64ccc1ba1f772c3c33e888700397ad817795b3305835ed33e11",
-    "state": "draft",
+    "state": "approved",
+    "review": "a2c094e4d850edf2869449a12cf11448178037d060da540915c90f7e75bdeebf",
     "paragraphs": [
       "Mira la joyera"
     ]
   },
   "quest.3710": {
     "source": "4592e0c82d0006498f5100a8819212b73aaee8ad6bc26d770f306cf068301471",
-    "state": "draft",
+    "state": "approved",
+    "review": "d2f65845018959954a572bb43e717d264ac29d6877f237201347c5c537d74b3c",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.3720": {
     "source": "467e86c60be638cfbe306bdb1b470cf9e323c88f9062dba9d605bdb3e102ce4e",
-    "state": "draft",
+    "state": "approved",
+    "review": "d42b579c26f95ca754c5fa9eedcbc37c6047939222f6546a8194e0d035e5e811",
     "paragraphs": [
       "Entrega lavanda"
     ]
   },
   "quest.3734": {
     "source": "20f1ef3316d26db120a275202f8bb623ac9f4eec79b9ca512894d54b8731657e",
-    "state": "draft",
+    "state": "approved",
+    "review": "72b7f140e3a5e95458146a71860d1c31fdbdf50bdbad3d53546cf19850fffd6e",
     "paragraphs": [
       "Sopa especial"
     ]
   },
   "quest.3744": {
     "source": "0c7ac5adddee2387a1f1285c3ede536d95f9499f2d948294fc1f63e576441ac5",
-    "state": "draft",
+    "state": "approved",
+    "review": "45b4845ca6e376731d2049e6edf462440511b83e3345e106e3b85b5fe5b064b0",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.375c": {
     "source": "7530d16f685396e4d7f4e9f592a066f755e6533e88e71913ebbd80c62dae80fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "32c1d69a0bd4baa56ee6819e18bea3c90f95a61eb441131ced01c51cf6872f1c",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.376c": {
     "source": "3f29beef6145cc623b060cfb1feb9ead897ce3614e2c885e58d3068f94534173",
-    "state": "draft",
+    "state": "approved",
+    "review": "2bdb4e16aaf6ff86ea8901ee749bb9c90b20e8ea1dde7c50e0a2f50a786c0421",
     "paragraphs": [
       "Entrega albahaca"
     ]
   },
   "quest.377c": {
     "source": "f65486d5119619e3792bf6d8c952c13d2e89aee984ef0dc35ba85ba4c49a33ef",
-    "state": "draft",
+    "state": "approved",
+    "review": "382beef03a7bdb87f544dd92710122fbab18c6ee75cb0b5ab13e9f90835dc2ca",
     "paragraphs": [
       "La teoría"
     ]
   },
   "quest.3788": {
     "source": "163896f373ab5a03f8f8f12fa1bd5a722e316018c05caf2391ca90843564f52d",
-    "state": "draft",
+    "state": "approved",
+    "review": "b0600989410ed8bd2f6059fbc176fff5f50d81734a2e7ce7bf7ba1fa6998ffc8",
     "paragraphs": [
       "Roberto, boticario"
     ]
   },
   "quest.37a0": {
     "source": "84c8fcdf611494ed50dab0a4d506277a28f26acfe5f3cef0c16b78819fafccd5",
-    "state": "draft",
+    "state": "approved",
+    "review": "4d757414ca7a9f8e0a00f16a002ac9ed04e6cd095abaf2bdd786a147d039abda",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.37b0": {
     "source": "6a5801df3cbaa9bf7692522b386c14d957aedd1e40fd599e319cebceacbdd2f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e4a52d1bc604aa9a0f6af8d07650872f0c613e11cbdee69cbe045d882d691a7",
     "paragraphs": [
       "Entrega verbena"
     ]
   },
   "quest.37c4": {
     "source": "c063c7bfd985c968a7987231cce8651c4b0af207a9e6747fbe2b8eef337bc392",
-    "state": "draft",
+    "state": "approved",
+    "review": "dea6c66e2ddc1e3a79c8a5254cc004f564269d98008bd6b40d1176e3015dfd10",
     "paragraphs": [
       "Popurrí"
     ]
   },
   "quest.37d4": {
     "source": "2aeca9d25629490f40086691fc8c306035a1c69a988fc4cfc8a791808ba430b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "10bbd7a38e0e03b080ae54ae397a0a895ef79e7cf54262cc5db12627ac080cea",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.37ec": {
     "source": "43d22f5274da1741e87cbe4dde83a71673026414fa7518bc5cbf3d06937cc7c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "ddbc457f5b7c0998ebb6c8e63adcf9d6c25ad80c88da99bfce4d180ec7a3b391",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.37fc": {
     "source": "c5b1a327ff3ac325ff24bf4aa13f87ae81fd06443d51f7be51ef061ae4904a9f",
-    "state": "draft",
+    "state": "approved",
+    "review": "eba1b2ab6f5d4f1f9646729fb0e2f3271b3829c8440d8fc2bfb134a908ca6cc2",
     "paragraphs": [
       "Entrega ajedrea"
     ]
   },
   "quest.380c": {
     "source": "b76a6d31a9354f76547581e9196cf815c23bef654b41269ad14cda22814fd40d",
-    "state": "draft",
+    "state": "approved",
+    "review": "00f4a397d8626f5f426a58cca357ad03a0d1e5abbdbe0506f80be506dfffa26a",
     "paragraphs": [
       "La teoría"
     ]
   },
   "quest.3818": {
     "source": "b7d4fbba5fe34fab7d868808232dc4383bda6b900bf8fd5cdc119b403e1641ac",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5a353392345895741215c50cb70330da2b8d82f8e255d13b0ed1b397fc189da",
     "paragraphs": [
       "Roberto, boticario"
     ]
   },
   "quest.3830": {
     "source": "a12c9f7f203028b9d9bec2bdcfec2097e8cd5257a21aa36cb169e36b8d1dcb1f",
-    "state": "draft",
+    "state": "approved",
+    "review": "62a99ad839f446f08fc77e8b2a7956eefc7f7e593fd872f9d2e2acc20cef7eb4",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.3840": {
     "source": "63e5fcf0b60a1f49f27d66656def8fe77898e49d8ca04882a73ae98df2325505",
-    "state": "draft",
+    "state": "approved",
+    "review": "4bdecf4aabb0bd83ffef4643a238cbbd5f91cfada703f82d12dda6a288d4f75e",
     "paragraphs": [
       "Entrega salvia"
     ]
   },
   "quest.3850": {
     "source": "acce7d217c86bef41407a2edad7813e9b2211fc140813274c12a18e6a2ed8fac",
-    "state": "draft",
+    "state": "approved",
+    "review": "30c7f283d09eab1fbd1b12183b0f9228d0790d876c7d8947508f5ae7956affdc",
     "paragraphs": [
       "Sopa especial"
     ]
   },
   "quest.3860": {
     "source": "f443d7a5355c5e77a1edb7654214005695924198d38977c6d6372f76fdfbd1cd",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff996d3ba7c0375edf6f1582a078e3355cc3cafbcf032cbccf6f5a16baa16b64",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.3878": {
     "source": "eab276defed5b434e07dbf4ee2bddf61ccc4f3e205eef95594f5ff6c503eecb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e5a59a4ecef2dc4c6085955a3df9ac7035caa745100d913a70396c941acf4ab",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.3888": {
     "source": "87e6f67fc44b4815f73a2762f5316a4b633328e2e3ad33b33cbb5e16ab62de70",
-    "state": "draft",
+    "state": "approved",
+    "review": "c66bf95636418123434def1d0f104c28add42440cefb0646fe53e33caf677aa1",
     "paragraphs": [
       "Entrega lavanda roja"
     ]
   },
   "quest.38a0": {
     "source": "2bd6c9307d87904a204c31d8c5f2ed634b5a94ae45fa12cd405a8cc296ccb1c7",
-    "state": "draft",
+    "state": "approved",
+    "review": "7209565ebf22b60c12372ce5198aae67fef0a1ae27e6c20ae9c069c85516e84a",
     "paragraphs": [
       "La teoría"
     ]
   },
   "quest.38ac": {
     "source": "6337485c634fe47c8dbc132532251e4ec2ebb5ce21305b4b724fcbd33d0a01c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "6d532b7e1073c1bfd805240825f6407ef992f8833924866ab20571aa92edcb1b",
     "paragraphs": [
       "Roberto, boticario"
     ]
   },
   "quest.38c4": {
     "source": "e8838ce85ad2386312390ab07a3a61cbaaddcd3b80e6bcc081c2c5e8f0a9e96d",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0a8f806b4d76abfebc442cc40d34786e7d21c01f9155c27c99ed196b2724521",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.38d4": {
     "source": "3ef3bef7030ceca8d8f8d9d287fedb70c3865ac8600b69ac3096d893063ed265",
-    "state": "draft",
+    "state": "approved",
+    "review": "f11723c60a3aa7f34958296f66296d9a90b5c5a6e4bed25f18df7c7e966ef247",
     "paragraphs": [
       "Entrega albahaca roja"
     ]
   },
   "quest.38e8": {
     "source": "7658479ff2df5898c3b0cda9bd1557e27a7b05e4549de0a5639a0b6938f4b8b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "d15a940c689fc75647f783d8b92e5c76da7e0df010a2e3a5014e3a385f8317b3",
     "paragraphs": [
       "Popurrí"
     ]
   },
   "quest.38f8": {
     "source": "2f0d6a1626825251ee304536f6606a7f34fb90b57b4d792e3f0496206253834d",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa53a4d1b1e7dcd60640314144add3d6582072e177948567ef47214ecae40e83",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.3910": {
     "source": "7d6555045cb797014a97c9dc7ac108a4d6841480b1775630e327bb736a664bb1",
-    "state": "draft",
+    "state": "approved",
+    "review": "493b43a5d926ff1a4acb8c8f02989e68e60e355ba977e311cdbcaac5298bec6b",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.3920": {
     "source": "032f0e18772c8ce87df3ea9e70b7e861fec220c49923a26036902fc44ba6366f",
-    "state": "draft",
+    "state": "approved",
+    "review": "6853cda5946af600278b737cdaf851f28682f2ee0e0bf72f2f2c1bd04d4b036d",
     "paragraphs": [
       "Entrega verbena roja"
     ]
   },
   "quest.3938": {
     "source": "edaf0bf5ab367e54bbdcca630da956628b99cff1369a6d4a2d835d81cdbf83df",
-    "state": "draft",
+    "state": "approved",
+    "review": "4f8b003f7c023e0db00d0688192a55f60948f369795c9ed9f3b47882aaa5cf90",
     "paragraphs": [
       "Popurrí"
     ]
   },
   "quest.3948": {
     "source": "a6836fa66b75547ad5c2d57a32d84cac4347a328a3ce82f871f609e27e1d0d22",
-    "state": "draft",
+    "state": "approved",
+    "review": "11a81ae00f19be10f59e290e212cb1e13cceb57a6021a494b36facfaba99731f",
     "paragraphs": [
       "Molly la audaz"
     ]
   },
   "quest.3960": {
     "source": "34f8269eb02ae5322363548dba9dc9e60d2d496c3f3315f1c7db35713448c6fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0cebd1036dc00c4d88fe535ec4114a9827808de84d019aceed20ae7d912a9b8",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.3970": {
     "source": "a97de7ee278746c1253f1d21b29d896ad8a3c8064985c9e1d51b35782eb21060",
-    "state": "draft",
+    "state": "approved",
+    "review": "104f0e7524b19410b0490e53c77da066c36c54ff22bca114eb8217b3a54a6001",
     "paragraphs": [
       "Entrega ajedrea roja"
     ]
   },
   "quest.3988": {
     "source": "ed931e4b6d7eacd01c046af9a854ebf8e596a8f7eae7369b0260f8a989e91f9f",
-    "state": "draft",
+    "state": "approved",
+    "review": "ee1501e6cd6fcb25d2bb539d333ad79e716536e3680e9266edaaf2311f3e5f73",
     "paragraphs": [
       "Hierbas"
     ]
   },
   "quest.3998": {
     "source": "40ad4c5fa32989fe347d729d570b6df6ceeca1c6ebe27d5331d988e11a280bb4",
-    "state": "draft",
+    "state": "approved",
+    "review": "f3e41c098df30e41ff067abefc93b08d1d7fcbd93cb8470744001ac6bc3506ac",
     "paragraphs": [
       "Roberto, boticario"
     ]
   },
   "quest.39b0": {
     "source": "335a6783d54cff8940b9ff0d80ea459a27086ebf30acc11be1aff2586bf35d57",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9776cbdf3fcf9b0bc0457d08c44444a014b1826072e5f0be711b3fc0cc6cca6",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.39b8": {
     "source": "f2cc3c1c5ff45afab8007a393d37102a7cf88fda8c364ce3facbb0f7853a63b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "97258c0d9249748828737eb3772b370aef24eb8e62ce357da0fde9571861e2fb",
     "paragraphs": [
       "Entrega salvia roja"
     ]
   },
   "quest.39cc": {
     "source": "0bcb984383a8c38d4b9b6469b10a796d7d726461b1b69560b9044b1ccd6436e7",
-    "state": "draft",
+    "state": "approved",
+    "review": "a76b32e8239b6607f9795e9cee48d37bb659a6033d539667e9e84f8320f738a6",
     "paragraphs": [
       "Hierbas"
     ]

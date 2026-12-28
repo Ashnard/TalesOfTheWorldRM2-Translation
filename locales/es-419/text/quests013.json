@@ -1,842 +1,962 @@
 {
   "quest.640c": {
     "source": "729100bdf9e446854392c79d6dccf00b4360df002c21257d2173814d22095089",
-    "state": "draft",
+    "state": "approved",
+    "review": "412191d6f7b5e9c772df09d9e3bb0ce502027911954674e232538c6eff1ed404",
     "paragraphs": [
       "Lilith"
     ]
   },
   "quest.6414": {
     "source": "81954a565488808af6505b8803e9f2b38dc8180b2df91a71ddcb517700092a9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "a679b1d90c12409cd96ed40c9465a63552fccc65c5be7880dbb5e6c9e2d89103",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.6424": {
     "source": "35c96ef02b4761551455a3e1ae6dd777d3e933e9aba6b450c0a5e9d86800e4d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b102c0a1e226471f5f916aed3f768749ebb780e8ca63288ab3232d38b786aaf",
     "paragraphs": [
       "El paraíso de la carne"
     ]
   },
   "quest.6430": {
     "source": "2c22e2990957bf7481e48199f7e8f78b46ba47d8894361d4a059f249d0900165",
-    "state": "draft",
+    "state": "approved",
+    "review": "89dcae6ed73a8661062e928f99d5c39ba50119e4ee658e3a2b04e6606a508af0",
     "paragraphs": [
       "Ruca"
     ]
   },
   "quest.6438": {
     "source": "00a982bf6125c4544069d5aad96a8015b8014b0e05c2d7fbe3871c6e2afd7fcb",
-    "state": "draft",
+    "state": "approved",
+    "review": "2257077971f56a4ef2f812f8470ad1b2d856f88a50f66f59f8aaa9b932e95e65",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.6440": {
     "source": "9df798c94cfa48a141cd1eed63cdd5d7a4c67161a16281429c583d33ec3b4958",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa9d11122998fefb4d68a22b9364e7c4d3c7fdf3dc4306008eaac4cf0ffed415",
     "paragraphs": [
       "La queja de Annie"
     ]
   },
   "quest.6454": {
     "source": "0ea7148309292fe6dc5097350c20c74a7bd44bee520695df1f56d417a7a4c8fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "dadec795905c7b5a4507b44ea65023556875c726a68276bab92c2a348aef4f29",
     "paragraphs": [
       "Annie"
     ]
   },
   "quest.645c": {
     "source": "fd6739355cb9dd283b3da3f8fcd782e478d2a129c1b39827ce56dc6ee2d5e259",
-    "state": "draft",
+    "state": "approved",
+    "review": "124d2058b743d52e33adba3e09d167197398c821ded59ec85a7911191449404e",
     "paragraphs": [
       "Cascada helada del nivel 1"
     ]
   },
   "quest.646c": {
     "source": "849d1e24683a8ebbafd4a8cb9152404b2e5984ed2c3f81ce966183f4e14d4484",
-    "state": "draft",
+    "state": "approved",
+    "review": "91807673441f49f1258d92ba729d7f07a9abf92a18320fcefca520556af95c0b",
     "paragraphs": [
       "La cocina de mamá para Ruca"
     ]
   },
   "quest.647c": {
     "source": "df47b3f2e0847ef66436c3b6b5462c8c9c34af5eb4221630ce05accfbb5979a3",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba7c87193149fdc004d6892380e18e7f29df7e2cfdcb1d27de1c19542684f99c",
     "paragraphs": [
       "Illia"
     ]
   },
   "quest.6484": {
     "source": "dee44bdfc35e090107b8e47bd493507e2e4ef9da0e5921d74fd4dab4417f7e6f",
-    "state": "draft",
+    "state": "approved",
+    "review": "93cb3dab0ce84f60b813e50971ec8db969456646892e85e38e7d0d4d65cd8c72",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.648c": {
     "source": "82ae6f8f09c212e4d0a4d4123d010358a4253cf4da064465133d538d57003f38",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5b50c5927e69c08bc18dcfe325145d5d33998ebae948c6c1299b93a1d6d458e",
     "paragraphs": [
       "Agua sagrada de Gokumondou"
     ]
   },
   "quest.649c": {
     "source": "dac58f4e0fec4981b05fc0b3c9c742c77d109475677ab12796b6fa2f4eabba34",
-    "state": "draft",
+    "state": "approved",
+    "review": "a41af25beff6090b8eea1e324e875bb5d835220a2d4bc28ac8142f5fead16a0c",
     "paragraphs": [
       "Celsius"
     ]
   },
   "quest.64a8": {
     "source": "7d2dc63cd8107d0768213f4365942e27ccccb96c81f3f2b87449caf8ead5747f",
-    "state": "draft",
+    "state": "approved",
+    "review": "10014ee8d535c82645c1273dd6a127fb6770861e029038e780ff9863675f30ee",
     "paragraphs": [
-      "Puerta del inframundo (2)"
+      "Puerta del inframundo nivel 2"
     ]
   },
   "quest.64bc": {
     "source": "ef3111f158bafa6fc96d7eaf9346269e71f24e4d2a151e82d2305a0d9ada1be2",
-    "state": "draft",
+    "state": "approved",
+    "review": "7537f0079a3dcabf74969bfff6f5df79dfaa0695e6d226acb55976e0fccdfd29",
     "paragraphs": [
       "Informe de Grandmanier"
     ]
   },
   "quest.64d8": {
     "source": "93ae3e882ea06ccd7bae8cfa732bda56bd269829515471fc3dd16c7b498da11d",
-    "state": "draft",
+    "state": "approved",
+    "review": "db83b8c7dca086bfbec6a3994046216713385c08e7cc550d12e3a9c1a7b229dd",
     "paragraphs": [
       "Luke"
     ]
   },
   "quest.64e0": {
     "source": "b634e9073767efd205881294b1b0b6894049ec9cffcc97be607d1d1f5063f205",
-    "state": "draft",
+    "state": "approved",
+    "review": "8030f448a7bc9f0a94de439e91d572015cf6e8a1b6b2d2ab59b8bf622b2182b5",
     "paragraphs": [
       "Cantera del nivel 2"
     ]
   },
   "quest.64f4": {
     "source": "e8e8734b76a57f61d688d27a94567142d02d59bba10fbad9caafc52d8f03c609",
-    "state": "draft",
+    "state": "approved",
+    "review": "98b1d3826286b57f9fa41e1ec80c853db9e0c5ecbcb3467beccfcab5eacc649e",
     "paragraphs": [
       "Repara el Van Eltia"
     ]
   },
   "quest.650c": {
     "source": "65b442ca364ad27003384a22ee6131a4eb1881cdfed6e77026ffd4014ce353ad",
-    "state": "draft",
+    "state": "approved",
+    "review": "927eaa7f19957c6d8183f521a9dfd92e39c8be38dabc134677a9a2593aa13f20",
     "paragraphs": [
       "Guy"
     ]
   },
   "quest.6514": {
     "source": "86afc6fe95dfef6d07536435f06053af69f8518550d29e477570128551abc2dd",
-    "state": "draft",
+    "state": "approved",
+    "review": "24c3663f9c3a314250483861a80faf8736098774e66c087fec44ae5799151bf5",
     "paragraphs": [
       "Trono del nivel 2"
     ]
   },
   "quest.6524": {
     "source": "ecac0b2e9622b96858d4da92bdf689560108074dba05246c792cff16fb95aa46",
-    "state": "draft",
+    "state": "approved",
+    "review": "40b86431c61c5afd2d699f62d90a5c64b2b0ee5d2c9317a35dcc06866841ea93",
     "paragraphs": [
       "Envía ayuda de emergencia"
     ]
   },
   "quest.653c": {
     "source": "64ddf47576fd32f01c91aa62d5fa185cd382d2d857a9a2952675bad3ed191026",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c524497509a949b0db7c3a37b7498fbeca90a5a82fd5c7ba223d727c1fabacf",
     "paragraphs": [
       "Woodrow"
     ]
   },
   "quest.6548": {
     "source": "f02707ff08b0c0064dc6eccea3b7cf92028dbcac7880f9921c9e3076fc1f4044",
-    "state": "draft",
+    "state": "approved",
+    "review": "bce502bd2d3eb46b4c36155ac21106a8d3f624f62debbfbfaa31448828250242",
     "paragraphs": [
       "Extremo este del nivel 2"
     ]
   },
   "quest.6558": {
     "source": "868f3199de5efd1caedc2e033f9d0cbc42eeabfca72dc176e53fdba69d78b6c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "41c4371a645f1e6be9874d026790ed7fd30c3906809f0af89a02a1d7fa4bc708",
     "paragraphs": [
       "Extrae ópalo en bruto"
     ]
   },
   "quest.6570": {
     "source": "32fb5dc02fb9ae6dac5e2d76a44212f1ba6bd58b5698bacd146b7f01bc5e53b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "23152344ea94d2d6baf0aca25ceb1a85f0e1b1c0e3da7ca0a6f775c1964f8a97",
     "paragraphs": [
       "Veigue"
     ]
   },
   "quest.657c": {
     "source": "f4f3e5c155188f224168ab85977f250e11384d2e0b873209cdf5258824ba9259",
-    "state": "draft",
+    "state": "approved",
+    "review": "09da9b909a02fcd077b3dd6113a7afbadd28f9d15c569df09ce897f5e4cd716c",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.658c": {
     "source": "3a46a057caad704a71b3e1b5bc684c058c907529921b8741a4f8fce9297dcfe3",
-    "state": "draft",
+    "state": "approved",
+    "review": "0b7e4acea5477a17449d2b41c0c14705b58b8666acc01986171543aabd8aefe7",
     "paragraphs": [
       "Recoge hongos con Kanonno"
     ]
   },
   "quest.65a4": {
     "source": "a20267aade03954b6c2e1dbcfb6592ac4dc179d571681cac31eccdec40a2b358",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1134a8ff01935c1fdcb690151a910aa62c6952eac322f0f3dfdaa2a2cf3cf99",
     "paragraphs": [
       "Kanonno"
     ]
   },
   "quest.65b0": {
     "source": "56041bdbc9bd30efde90eef0777b987cd7cd7ef43b3f8ed1e4f8e7563d1a5041",
-    "state": "draft",
+    "state": "approved",
+    "review": "801efb0b95f80edf8c488c9a2b89c335d4accb8a58eee5b6f168616419d8d7ff",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.65c0": {
     "source": "687649a0d8fe28aeff54e5a3f531c877b5723d15ec53e2ef8083a988eaa37511",
-    "state": "draft",
+    "state": "approved",
+    "review": "171215fcfe7f2593af27fe9e95539792abf3dd32198d37b85dcdeda4ed6d4b68",
     "paragraphs": [
       "Raine investiga las ruinas"
     ]
   },
   "quest.65d4": {
     "source": "082572db4dba4d82b6a0badaa6e10fb2c1f0286a7b2809c4bd05ae70e1f17485",
-    "state": "draft",
+    "state": "approved",
+    "review": "a0c20dd5ad33e9805879562c96637128593a7c13a3b2b7826a86d2b4ebd75987",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.65e0": {
     "source": "73cfac8b01336656d6f7e606fdd156e810047990b93c7ad448fa67c56b2432c3",
-    "state": "draft",
+    "state": "approved",
+    "review": "e64e89d3d69c75c2f9739049112a0be5247a0718b5c8b6576cc2ccb4e2f08c8b",
     "paragraphs": [
       "Sala del Árbol, nivel 2"
     ]
   },
   "quest.65f4": {
     "source": "5466a5019db60e7f77ccbe9034855641cbfab7b36f810d8392e807394be7daf4",
-    "state": "draft",
+    "state": "approved",
+    "review": "e237b7783364db6350f4fb5f94c776262b2b8b05acdd946d5b6ef06aa53a5633",
     "paragraphs": [
       "Busca la sustancia misteriosa"
     ]
   },
   "quest.6608": {
     "source": "e329a5332cd2acd1ad53e317dc5f07a63468409d5ff67b0c67715205cc51e557",
-    "state": "draft",
+    "state": "approved",
+    "review": "0d7841993bbdceb062e6a5ead35ec6d53397673c93132bd59aeeb17400d59acf",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.6614": {
     "source": "548f5bee3ce807acb2ca23b9e05fd719e76e64536ef194b1ddf5f4f800dd6ba5",
-    "state": "draft",
+    "state": "approved",
+    "review": "42f7869f6fdc128dc4f95b1afe6bf31cf3192d566d1b99cb98069309b0ed528f",
     "paragraphs": [
       "Trono del nivel 2"
     ]
   },
   "quest.6624": {
     "source": "776afdbe185ffb7c853bf7ef3b4034a6b636551ed873bc5695c9736e7758519e",
-    "state": "draft",
+    "state": "approved",
+    "review": "be640575493dffe544e1b74acbbf4ed9c2d6f1cc41945415340ae77cdbd129e5",
     "paragraphs": [
       "Philia estudia a los monstruos"
     ]
   },
   "quest.6640": {
     "source": "b367cad4dd2406beb2d17404698a45e8c64a53e032c6b98fe15cbf2810d5aa7a",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a851044c6d19c3cc8d5ff77de6937f3fe406296668332897ca48fdbc6987019",
     "paragraphs": [
       "Philia"
     ]
   },
   "quest.664c": {
     "source": "2a3c268be62f1e5033202906185eacffacd7f0fd540348005ca95e3b10a1ee95",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8252342eda7982d81cecc1708cad27ce668cec73a3d48f663ae955df7869234",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.6654": {
     "source": "f72dfaa74d9023b58447ea98c1dcbe0cb4c3efce2e8851b3dddd0360ccc9690a",
-    "state": "draft",
+    "state": "approved",
+    "review": "9b04761f5f4a8f9acba51756cdfffa395df14ca84e38bdb0ac927dbb257a4687",
     "paragraphs": [
       "Un encargo de Harold"
     ]
   },
   "quest.666c": {
     "source": "d29760b3a17d666fa49e509adac3006d2de3d2b300ba7b9abfe158f7cd888640",
-    "state": "draft",
+    "state": "approved",
+    "review": "8772b06d3617c5d99d85a0dd50c038b5b9d739f1177cb81015f87387659e5626",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.6678": {
     "source": "1e2ea13008986b2b775892eef80fe4867c506083bd807a7bc02aebbfa8c0611f",
-    "state": "draft",
+    "state": "approved",
+    "review": "609e359d30718e39fe62895ce2c12f866ae0508c6421ad61b17fcbca26db8cf8",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.6680": {
     "source": "c8b7d42559a7d9d77ec7da87cf8f11d56a0e8a54dc77084ec47b1781938367e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "f7cf5cd821df2c6cefb97b9371e61fcd421e251de38f05f5f6c4ebbcd9eacedc",
     "paragraphs": [
       "Apoya la tesis de maestría"
     ]
   },
   "quest.6694": {
     "source": "34fdf590ad7835c02ccec3df00d41a2b95418575cbd097052071acfa822286af",
-    "state": "draft",
+    "state": "approved",
+    "review": "855afd3602e737b2f4a04f9bdbee3712e7582302817c1c29086284835accc412",
     "paragraphs": [
       "Keele"
     ]
   },
   "quest.669c": {
     "source": "a11162866020289184b2167c581d398cc4f1050120754a358f9a0b6bbf909dee",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1daf3dd0209e2d10ba892160912dc2e2e0905ee59c63e220a069bf34650845c",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.66a4": {
     "source": "2e5f18bead4d6cbce933e54997ea6ef25148097f5692c0b9be1027039440fbf1",
-    "state": "draft",
+    "state": "approved",
+    "review": "4bf45daecfc82171d607e52edfd1cf9cd4651af2242e0b40e0257ab6a82244c9",
     "paragraphs": [
       "Salva al jefe de Awayuki"
     ]
   },
   "quest.66bc": {
     "source": "37b874bfc009f734db786535aa2ca7e1bdcaca080ac5864bf06a5924e307c4db",
-    "state": "draft",
+    "state": "approved",
+    "review": "e1cbce0ef3fbeb03167858a85cfcf615816e4e994dba5d82468074aea445948a",
     "paragraphs": [
       "Suzu"
     ]
   },
   "quest.66c4": {
     "source": "65dabeb5d0f13c0d3faa0162804384a047c83cfcbbd98ada500a6b59c96b4dc7",
-    "state": "draft",
+    "state": "approved",
+    "review": "4b6b2f427d35876881b595ce6b1e383c0663e23e4b39b171e198c1043cc0f6fa",
     "paragraphs": [
-      "Puerta del inframundo (2)"
+      "Puerta del inframundo nivel 2"
     ]
   },
   "quest.66d8": {
     "source": "aee139f594c4841ce7734494bb97c2a3c4361c578ac2d9a815128d1e329c44da",
-    "state": "draft",
+    "state": "approved",
+    "review": "089ada323ed3b59a8b55c93b7c80633a7f37b1b462ba3560cfe6afb2b20abb79",
     "paragraphs": [
       "La tarea de Presea"
     ]
   },
   "quest.66e8": {
     "source": "6d8de4f110413bd3b20d52a47f39cfe23e6c561db805fef5d395a9f3646c7f54",
-    "state": "draft",
+    "state": "approved",
+    "review": "6fc6a813199576cdc6a5a1bc67187e17fdf750f1bb4df5ba7a6cc91745eb37c1",
     "paragraphs": [
       "Presea"
     ]
   },
   "quest.66f4": {
     "source": "501583a1f5635b8ff70cbf556820b742953688230413385a6c677a01fc3cd8e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "edd0a8afd85e4841c7451c52b3823a2fdfad69b5fe66e09eff40c9f8c810cafb",
     "paragraphs": [
       "Sala azul del nivel 2"
     ]
   },
   "quest.6708": {
     "source": "00dbe0b7a2c5ac7bde3c568cf09afad0ca531f9c2ad4670184f92038e6afa149",
-    "state": "draft",
+    "state": "approved",
+    "review": "23c0df1f18851c900a06dc2006bd4223eff305abb7ee7c6f362df17dc2522e77",
     "paragraphs": [
       "Cuaderno de Lloyd y Colette"
     ]
   },
   "quest.6728": {
     "source": "cbbbd1e831b3388bb3eab0709440568845d60ac7dc306d023ae7a358ec850615",
-    "state": "draft",
+    "state": "approved",
+    "review": "a0c9e4ed01d7b8930d3ac849cf4b0215a0acc72dcce79561533737c1808d0a09",
     "paragraphs": [
       "Lloyd"
     ]
   },
   "quest.6730": {
     "source": "535bd900750b31ab6a30eb5245dbb3cd43cb87dc02d479710045997f1c64ee85",
-    "state": "draft",
+    "state": "approved",
+    "review": "8052fb88d4da6775e38d0282d3cd7b752962bf92301c3a8f83b87c5b08cdd02c",
     "paragraphs": [
       "Punto de reunión 1, nivel 2"
     ]
   },
   "quest.6744": {
     "source": "557d09df78b258b528dd70181b5b9646d2355bf49cb9d4d50732cfaf5588232e",
-    "state": "draft",
+    "state": "approved",
+    "review": "d2a0f66f3ce697bc1c929c4fa27945caab8c2eb8c8978a1aa566b28b00677b39",
     "paragraphs": [
       "La pareja de Nanaly"
     ]
   },
   "quest.675c": {
     "source": "55006c9a203dce55515c2f3008d655a3c20c366a0645b34c9cbfab7d93e9f22a",
-    "state": "draft",
+    "state": "approved",
+    "review": "89cacd51ba09965d90504f50722841f0b429cfc47c9d9fc2fc24d27b68188127",
     "paragraphs": [
       "Nanaly"
     ]
   },
   "quest.6768": {
     "source": "56579305a1407e7a8dfb413cd4e4e493625330aeda15400a0727c7de694ee138",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8bf80c3ab4360c1d4b2e977c5eba8dbf898a36fa6b925f227c9de1a7b6c8e94",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.6770": {
     "source": "2f00e274ed40aab6bc29ed052014331253aeeeaadfcd7a60a852a611c0c76a54",
-    "state": "draft",
+    "state": "approved",
+    "review": "cdfb443275fdf69d9b70990debf3c2f7d2e11cadea66abac4f0d71d9587adb5b",
     "paragraphs": [
       "Entrena con Kratos"
     ]
   },
   "quest.6780": {
     "source": "4456d67968afd0ad497033316b89579a83601087d47abdf750c3624f30ea3fe1",
-    "state": "draft",
+    "state": "approved",
+    "review": "88fdc2a59d80047b40e04f4cd2e6e4da8523b6889204efbcd20f426831fc4e5a",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.678c": {
     "source": "3c6493a193c451998feb2efd5adb2e76a78fbfb690a37bee1a3ad9ac7dfb2819",
-    "state": "draft",
+    "state": "approved",
+    "review": "cfb97e8fa267491bbfea4836f020f09716a4d74642af10315f7809552af318d4",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.679c": {
     "source": "55f5f587c1a39de559a47d4d14a854d0ba7881634b2c3c224453ff7d02f02bf1",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc8822d298fa907cf432bcf32bd8f65b2858c906a8ceed5dceafa53ea100de74",
     "paragraphs": [
       "Entrena con Asch"
     ]
   },
   "quest.67b0": {
     "source": "8325437b216a651fb7e539b8d92aec05879939d24feb840f5557c0825ee8f444",
-    "state": "draft",
+    "state": "approved",
+    "review": "79f025ce2a901df1851c38ad09dff048af7e778f135485cb003dd04b7f652579",
     "paragraphs": [
       "Asch"
     ]
   },
   "quest.67bc": {
     "source": "67d4885d70dcfd5580291587f44186256e28225a830c81b23d70f875a2193a91",
-    "state": "draft",
+    "state": "approved",
+    "review": "694f2f2ac198c48035a56a70d54e5609dd0f5b9676b3339e336c96bcf2f22980",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.67c4": {
     "source": "72c8fcb5846ec8ffe00c280d0680e87dbf10efc4275471f3707e789f800ff0d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "e60b6a8c2e1b3d533ff8c1c1dbc2d76fb29ab1d4fa0ce52f23422573c56911f0",
     "paragraphs": [
-      "Caza de Axe Beak con Zelos"
+      "Caza de pico de hacha: Zelos"
     ]
   },
   "quest.67e4": {
     "source": "ceaa0978d59ea97d72cc2bfb4f3076562808e0d8792332c628292be61c1f0bc9",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe71649b1ebdc175e86e4f235fcbcb22c8865c889f7d66b45479ddf2f77141f7",
     "paragraphs": [
       "Zelos"
     ]
   },
   "quest.67ec": {
     "source": "cf12c2cc11ad682325eb4b50da909548eac1e1d804c087b1113d2584acb89286",
-    "state": "draft",
+    "state": "approved",
+    "review": "d023f910c4c654f14ac6dd35346b3f0c3b879b352bad346b35ddaae254848854",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.67f4": {
     "source": "93820814977547d1e4c4e75912009e826b3e0cfec0cc5156908c58e5c50d811a",
-    "state": "draft",
+    "state": "approved",
+    "review": "47aff106b7bb0f3715d756f0ec8edc0ea2c210290a8154ed4790c8105f12a9a1",
     "paragraphs": [
-      "Cacería para Caius y Rubia"
+      "Caza para Caius y Rubia"
     ]
   },
   "quest.6810": {
     "source": "12137b3301f4ade479a2f351162b1386d1ba9245d2168da67f0b1bcc1d1502fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "62e5357508228eed4d979458a5e62f7d8e03628f8a250a89b5261a1707c86f77",
     "paragraphs": [
       "Caius"
     ]
   },
   "quest.681c": {
     "source": "01dea1fa744506b4630df18c607d8b09b168061725707f762e22352520c377cc",
-    "state": "draft",
+    "state": "approved",
+    "review": "94697a6ea250f67c32ce7b36a58343e78b24cbd1f0d1bf30e837c507b9a253a1",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.6824": {
     "source": "251b31d273cad189f576691403371b296c14e2a50357b38d94f7920c477eabc9",
-    "state": "draft",
+    "state": "approved",
+    "review": "292e76dcc0fbad0d088272a654e70b6700baec7c5ec727d35b2465bde55456c3",
     "paragraphs": [
-      "Caza de Skeleton con Leon"
+      "Caza de esqueleto con Leon"
     ]
   },
   "quest.6840": {
     "source": "4533b3d6d192c4755437fffb94ba2a8ffaa44a4b8ecb9984cd85e099145a8509",
-    "state": "draft",
+    "state": "approved",
+    "review": "784e171fa1df7bda58a1e39c8b4c3463e43bc58aee54781f76f6e2bd741e1422",
     "paragraphs": [
       "Leon"
     ]
   },
   "quest.6848": {
     "source": "4f4c46718f2de2581e51c4877ca3bb08c40c28f3f32bf9ed1debff26a1e1079c",
-    "state": "draft",
+    "state": "approved",
+    "review": "4c2c292000197e2b8b2c90a9deb6290eecdf9a101acf610d9c8097a1c6442432",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.6850": {
     "source": "6576c9c9cf14ec177872a39bb3d07f0b6936835e453b14d6fbe21c56926e5379",
-    "state": "draft",
+    "state": "approved",
+    "review": "56f49593518a8865d9a317bf3e62c2375890fdc02adf5670b013f7dc98085302",
     "paragraphs": [
-      "Los músculos de Kongman"
+      "Kongman entrena los músculos"
     ]
   },
   "quest.6868": {
     "source": "d99117f8658e9161ba15ee4aa81af405b74f1ed3dc58b86c9dc4ada51faf1ab9",
-    "state": "draft",
+    "state": "approved",
+    "review": "056c3435b0a9677422fc37876f7340798ae64cfb80c68e6019a038cb2cd6b2bb",
     "paragraphs": [
       "Kongman"
     ]
   },
   "quest.6874": {
     "source": "e7adc7bae9678f8a5a165ecf33765697b948f4b1478c80ae6fcfd73d101e83cd",
-    "state": "draft",
+    "state": "approved",
+    "review": "74053d0c0ddaba49a3fcaeae61069b98e2e89f55d332aff2dcb887fdf0144052",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.6884": {
     "source": "83ce18844c1c8965291523300960d25c2c7a09129c15506bbc76c693fed92211",
-    "state": "draft",
+    "state": "approved",
+    "review": "d6ed3686f4a1aa2b5b005ef1af3f47458663b09a228e4b299566df51d016978e",
     "paragraphs": [
       "Entrena con Senel y Chloe"
     ]
   },
   "quest.689c": {
     "source": "a7330848a59ee48d1828dd0c9edfa6072c9f2dad4a855fcd5fef48007f06f78f",
-    "state": "draft",
+    "state": "approved",
+    "review": "5fa7cdb45f94b38f0575ad4e2684fd12c2cc531747fee760b80095fe5a19e775",
     "paragraphs": [
       "Senel"
     ]
   },
   "quest.68a4": {
     "source": "14d41b2a9939721958e7e71effeee2f4e8a518645476ab0f0ab1b331820fa8f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "9c33cdb68ba15b86ab147091fe1931f8ab1a80548d50124b4b9f6ba21d6a5196",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.68b4": {
     "source": "784b87dbcb4efd06de0922d926129ab74e85848c47f0546dc94d65a37904fa19",
-    "state": "draft",
+    "state": "approved",
+    "review": "e836348bf720a680a9fad21306f3a91f69924e29b68315aacd6f713b56e37292",
     "paragraphs": [
       "Órdenes de Grandmanier"
     ]
   },
   "quest.68d0": {
     "source": "8240346b975f43ca0a65e300cc1e0c603aa772a4bfdeab66a29772c9ed4f1e0a",
-    "state": "draft",
+    "state": "approved",
+    "review": "394ce1b1073ccadf045d48884a4f33d54640b24dd085f43eafaca1a2489da84f",
     "paragraphs": [
       "Jade"
     ]
   },
   "quest.68dc": {
     "source": "c8c57c45353e8ffd1866a570f938cab320a111bd08a184d902459aad98ae24a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d9813744bb7cf8854a4c477776fe132e947419fd00229c34f1583faaa7279c8",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.68ec": {
     "source": "eececa53023504953dbf07649cd9d4251d182a7f396234ecf6cf8ef549e82413",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d37faee0d0d8b756e9daa27c5ae9c90b42f83c705035618b7086d22678c3acf",
     "paragraphs": [
       "Entrenamiento de Mao"
     ]
   },
   "quest.68f8": {
     "source": "ffc53641755d128a58714a0708799cccbd56cb47ba803a40c7420e76ffc2b107",
-    "state": "draft",
+    "state": "approved",
+    "review": "08d1df7a7e094409cdc39cf44143c722f2883642d9ad4fb0add2efa6991b221f",
     "paragraphs": [
       "Eugene"
     ]
   },
   "quest.6904": {
     "source": "9234a69337b208e0cd7668f6e36c7879618fd61ca6fb373223e628fa757c8544",
-    "state": "draft",
+    "state": "approved",
+    "review": "940e1013241534863df641c50d2a539e924c0165584357922a367feaea11de38",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.6914": {
     "source": "93017d91f869777a7a342a98eb8a128ef34d8c4523b7b262efe8681ff39b9766",
-    "state": "draft",
+    "state": "approved",
+    "review": "8bd9691f9577435e9976ada7b72de387ac9410bc71175353a1a26ea4560e512f",
     "paragraphs": [
       "Yuri echa una mano"
     ]
   },
   "quest.6924": {
     "source": "6e20044e5bd95de003ec5adfc933b6f572935187e8a143c84d529c6b692096c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6c91b0c745a5924249e61ec758d806125599372789f3d72ae9a7141220ed2c8",
     "paragraphs": [
       "Yuri"
     ]
   },
   "quest.692c": {
     "source": "306e06e19bba432f9a2b8e3c5da491c74474993825965c10aaad66a870c601c0",
-    "state": "draft",
+    "state": "approved",
+    "review": "eece23e99a44e9f1fa8652e464eac0e651d0f24c725779b54de54a2f42a5e48d",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.693c": {
     "source": "4c70e879cf21f3ba8b117507200004d944d883e537de6af7365bb2c27d775843",
-    "state": "draft",
+    "state": "approved",
+    "review": "92e7cbe0e9dd9a84e66584eecf8ba0b66295ad58e46968af30c496507b7e24b6",
     "paragraphs": [
-      "El duelo de Asch y Luke"
+      "Mira el duelo de Asch y Luke"
     ]
   },
   "quest.695c": {
     "source": "e3341920a744d022cc1e7319fd12ec20eef83557dc9418a2a76e7bb45d2e8d25",
-    "state": "draft",
+    "state": "approved",
+    "review": "777cb431aabdf5199cdb4d1e04fc368d30aa2106962d35612f124d5f177c349f",
     "paragraphs": [
       "Asch"
     ]
   },
   "quest.6968": {
     "source": "300d926a42391763e6427b8b3fbb63e95b354f3cfb2d8f70021a612d71bc6bcf",
-    "state": "draft",
+    "state": "approved",
+    "review": "d6bec7609cbeb197f16e9c11a7db5a999b660c759cf656fbaa3610349b9c1a7b",
     "paragraphs": [
       "Sala azul del nivel 2"
     ]
   },
   "quest.697c": {
     "source": "f45ca859b87bfeaddae59643d2e433c60be331e2a944ea55d1ae2f7c854bb5a2",
-    "state": "draft",
+    "state": "approved",
+    "review": "c816c5a093a3c30cbecb4e1526d266010935e409475b2e21d371474365ca7cec",
     "paragraphs": [
       "Colmillo demoníaco de Veigue"
     ]
   },
   "quest.6990": {
     "source": "79f0fae599b9c9b4674bf42559207c300616a05d04900feb203bf9c9de341fe8",
-    "state": "draft",
+    "state": "approved",
+    "review": "6ab55e71b090215acee7cebacbadccfa3762bb217eae00a6c019c09e49b8ce7c",
     "paragraphs": [
       "Claire"
     ]
   },
   "quest.6998": {
     "source": "264290dbe818f24661bcc9e8e0a5718380e703c7c0ab51935b3c8af321b48e5d",
-    "state": "draft",
+    "state": "approved",
+    "review": "435ed988dd6d1a2ea068c499f677dd976abcb704780c045fcda984dc119921d9",
     "paragraphs": [
-      "Puerta del inframundo (2)"
+      "Puerta del inframundo nivel 2"
     ]
   },
   "quest.69ac": {
     "source": "343af3bed1160be1e016fb6772d4b6a2e715fb767f93abda5c364a0ae3cc10bc",
-    "state": "draft",
+    "state": "approved",
+    "review": "99aa759c37975dd90f9b2404fca5925b5bc42623512276039a3b9cb3480cf36d",
     "paragraphs": [
-      "El pedido de Panille"
+      "Pedido por correo de Panille"
     ]
   },
   "quest.69bc": {
     "source": "19999d14b6fbdd9bc762cdb027ab242af0aee62a9d9c69b45f7ddea9fea9307f",
-    "state": "draft",
+    "state": "approved",
+    "review": "d9299c40a29ed986dcec03e3e7bf0bbef0b85fbdd0bcc574717a97cda72f44a3",
     "paragraphs": [
       "Panille"
     ]
   },
   "quest.69c8": {
     "source": "14d75378ba31af381da5d8904bde9533c12b1390efff86741823317414701835",
-    "state": "draft",
+    "state": "approved",
+    "review": "6268dacc851627b2c16776b3ca9783dbdaa9068adcb6d63a36a16085983d3619",
     "paragraphs": [
       "Extremo este del nivel 2"
     ]
   },
   "quest.69d8": {
     "source": "4f01c90022c2f6d6cbe132f83913c7070e47369ecda4571b2f79ee27ad5de259",
-    "state": "draft",
+    "state": "approved",
+    "review": "abf128a1caeb231d93ac8a350755988d41c18ae17778d7324f0e98c7f7d0352e",
     "paragraphs": [
       "El recado de Panille"
     ]
   },
   "quest.69ec": {
     "source": "9abb7fcb2c5ae81fc6684b18afc6c2859bb91f275f0eeb4bee9b692067d2ff19",
-    "state": "draft",
+    "state": "approved",
+    "review": "185834a52d7054c6d77e633f20c1202e3409ba8198f590cfa3b2eca7e98650e5",
     "paragraphs": [
       "Panille"
     ]
   },
   "quest.69f8": {
     "source": "f1eb690941fd3d24d3a184a81f18a26cd9e461c2d6d20d0764d811a550451bcc",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe4cdf70603ff24208d7d071f7767875cd88a0f0bca669fd2ee1a2b14b7da7a1",
     "paragraphs": [
       "Laboratorio de Janis, nivel 3"
     ]
   },
   "quest.6a10": {
     "source": "36d98a3e804d799ccf8d06e0ab1c88e7defeaa3220f2c655e1a47157e87c1191",
-    "state": "draft",
+    "state": "approved",
+    "review": "9ca90b04fa09767fc33acfca55469543897362028224ef2a617864fc59087b00",
     "paragraphs": [
       "El pequeño placer de Panille"
     ]
   },
   "quest.6a24": {
     "source": "ddb2084cbbdce179bd6fdf8ae6c51df8a3df8e40d5f5dd3217714410821c98fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "e3ea5d2a12ed99c9a925f4a7221225c9e8e29265c493349adac701c97245692b",
     "paragraphs": [
       "Panille"
     ]
   },
   "quest.6a30": {
     "source": "292c08b7d8ebaa18651400ca8049c42e8c4103c27674561725eb30dc8dd3a1f8",
-    "state": "draft",
+    "state": "approved",
+    "review": "af0e42df3a4491ea3b9446e3d01fbee424d6a343f796f2e6bc554b6b84c4aa11",
     "paragraphs": [
       "Pasillo este del nivel 1"
     ]
   },
   "quest.6a48": {
     "source": "b01c70fd7d0411816432a84852eb69cde8a7d05307143b91a7938285a284ef27",
-    "state": "draft",
+    "state": "approved",
+    "review": "0e3d450bb9bffac449b345f4af96ae63667bd9d5d030c6e65e02ca23d0de7000",
     "paragraphs": [
       "Remedio casero de Panille"
     ]
   },
   "quest.6a5c": {
     "source": "8bd16f19eb095c31c16f673b2c22b7f2a4064486d1b8d18ec709314b914d4d59",
-    "state": "draft",
+    "state": "approved",
+    "review": "827754836e685de3a2603f5aadce5a1bc87ce03ed8a0b7eca78a78f4d9891085",
     "paragraphs": [
       "Panille"
     ]
   },
   "quest.6a68": {
     "source": "a3fb44d949db76a6c2888ccc22dca10d55e1a1074466875ced8b97cc41a1e888",
-    "state": "draft",
+    "state": "approved",
+    "review": "557e78d574cb846723c10c1ed8b13f79f08d626b1f703aae9657f180ac8c1a5e",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.6a78": {
     "source": "ff7fda5f993858c86e05e3e51e175acacdd830803fefcd7afd3b3a9e72de3b26",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba16ad510c57d05c7667bce5a6c4e6166100d83bc8dffa427d1855786487560f",
     "paragraphs": [
       "Arroz con piña de Panille"
     ]
   },
   "quest.6a94": {
     "source": "596270ca0f4e8af8bb826280edab584cc6e403007f502e5286b5b202af4f831d",
-    "state": "draft",
+    "state": "approved",
+    "review": "a4fecf6669f028e4b0d1e8b23ba109e1977aa3fd54f4f34ac3d15d893292e579",
     "paragraphs": [
       "Panille"
     ]
   },
   "quest.6aa0": {
     "source": "4cc5b24ef850447b09531ab0201bc2ad084f08f4fee30ad9d27c122dbd02f92e",
-    "state": "draft",
+    "state": "approved",
+    "review": "77ae7d316d1434a93415df93d5615a1bc8268e95121f65c5608a62434a6f730e",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.6aa8": {
     "source": "a2fe6c5bd2bd5b616e8cdffe5b9639d458ed1f0c6cd9476b1cac24b5f7346b64",
-    "state": "draft",
+    "state": "approved",
+    "review": "a51246d965e4c96b53b9b40018c1751a84c26b5a0895e087af9b32bff5b46d8c",
     "paragraphs": [
-      "La puerta a lo radiante"
+      "La puerta hacia el Radiant"
     ]
   },
   "quest.6abc": {
     "source": "075fad58d40715a9ca40e64ffa1725d6a3963e3a97c1bf546077f78a4301996f",
-    "state": "draft",
+    "state": "approved",
+    "review": "f97dd4ecf594ac87783d33a0181901f07681b73b00559c2d2c7e671189de7f11",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.6ac8": {
     "source": "6ad6ab9a8f450521732aa224f85507b581e872e2abc964e642f9744f4afc551b",
-    "state": "draft",
+    "state": "approved",
+    "review": "f1f0643ae735559c3184e0379051e7c1a84a4c82d58cd4b4297818ab68f2770a",
     "paragraphs": [
       "Sala del Árbol, nivel 2"
     ]
   },
   "quest.6adc": {
     "source": "9a726e49c421bc276c788841964ce924d4e9c63e1a0a8386354672672182a485",
-    "state": "draft",
+    "state": "approved",
+    "review": "f9c5a34265ee3976f07382114b74bc84992d60a6317417136f42ba753af3005c",
     "paragraphs": [
-      "Luz radiante: Guerrero"
+      "Vasija radiante: Guerrero"
     ]
   },
   "quest.6af0": {
     "source": "c9985b3c7bf1dacabf73de162ccf35b5292141bc3141fc80178d3d475a9a4e8b",
-    "state": "draft",
+    "state": "approved",
+    "review": "c4ce5f513fcbabb22646ea091fb2839239b4aa94596a7e572e3bbd2a3b68e26c",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.6afc": {
     "source": "610974772b3b28ae4861ea54fe9fb0c6e7a9365a2b47dc09953ebcb71480cdb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "ed3ebe14a818787d792eca71059e2b3a84cc4a58a2e719c0779e529b0ce4207b",
     "paragraphs": [
       "Cascada helada del nivel 1"
     ]
   },
   "quest.6b0c": {
     "source": "ae4b4486c9ac3df1e8734f502a2bf245ab164d55a83286f3e25b1ba28cd1250f",
-    "state": "draft",
+    "state": "approved",
+    "review": "05e96fc55acd79fd674d9c07a79861637772fd69124800808805311cceac1fad",
     "paragraphs": [
-      "Luz radiante: Espadachín"
+      "Vasija radiante: Espadachín"
     ]
   },
   "quest.6b20": {
     "source": "27c8d17592059de850eb017fd587c15488b3dd2db0ea32bd9cd76189f8c763c3",
-    "state": "draft",
+    "state": "approved",
+    "review": "c22af93093d753fb8cddce891e3ec5b65032cd7f088ff1c7c639ad7ec198da5a",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.6b2c": {
     "source": "76f9a3df2fb388a5f7bc70dc1815f06aaa95b8a719d2363b485ce97dd2e41992",
-    "state": "draft",
+    "state": "approved",
+    "review": "471c790b670c8e4ab0149730cc6bc973dfa28861d5f74ed6c278a3dc2bf007bd",
     "paragraphs": [
       "Fondo del nivel 3"
     ]
   },
   "quest.6b38": {
     "source": "9bc6cfd2fbf6cac003c8ed219da48d252e4d249677b65d05996f6f795b20603b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8ca577f6504254e77ffb05887acf5161151d1de57bcdcc48d369bd448f422e47",
     "paragraphs": [
-      "Luz radiante: Hoja mágica"
+      "Vasija radiante: Hoja mágica"
     ]
   },
   "quest.6b50": {
     "source": "5351ca38411ccf35f6727d5a8b286fef4a0148b926f233edabc4497278aab160",
-    "state": "draft",
+    "state": "approved",
+    "review": "2aa2db30aa81aa160206ab966db8f449ea7db951bba6395483afa75268c75969",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.6b5c": {
     "source": "7432e92ff2f12e75d1d72260eee17893fac512caf776c0316535c9e6ce427891",
-    "state": "draft",
+    "state": "approved",
+    "review": "c82e9cccc16d482ac9857db15e69445a6c846717b303edba4faf03762efe63b2",
     "paragraphs": [
       "Sala este del nivel 2"
     ]
   },
   "quest.6b6c": {
     "source": "8b4c62d86774c6b438158f13dda51c83852561dca5da93c018cfb1a5daa55366",
-    "state": "draft",
+    "state": "approved",
+    "review": "09e23b1ab8b628704e0d79f47c0f310a62e142a3a94872827f90310fef5df393",
     "paragraphs": [
-      "Luz radiante: Luchador"
+      "Vasija radiante: Luchador"
     ]
   }
 }

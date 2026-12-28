@@ -1,2102 +1,2402 @@
 {
   "boot.42a08c": {
     "source": "86fb1f2432e443d78802910c50a45e66189f04dce4579cb1b9427d723e860e10",
-    "state": "draft",
+    "state": "approved",
+    "review": "8787f24274c7bf604fec1324957ecaa3dee3353931c1b6f3f9cf14a8e7765326",
     "paragraphs": [
       "Valiosos"
     ]
   },
   "boot.42a09c": {
     "source": "a0d36a10f1ef25cad2b85beee94be010926a63eca5d98ed43860492e574ff128",
-    "state": "draft",
+    "state": "approved",
+    "review": "e8c9876920c18bd6c732ffefdab9ca58954252e147e653d3b1e5b60762897fc3",
     "paragraphs": [
       "Acciones prioritarias"
     ]
   },
   "boot.42a0b8": {
     "source": "139ce4a7dd8eb87731dabff5882381743c8457daacd20e1d48700a4297974a40",
-    "state": "draft",
+    "state": "approved",
+    "review": "6ef063427fa38674e07b3927a34716bd5cc381782098c6e9a4d9cb8b9f596e80",
     "paragraphs": [
       "Equipo: espada 1 mano"
     ]
   },
   "boot.42a0d8": {
     "source": "7e81319764520a43a27519b1ce7fcd5ba6644b677fae286c8dec74a5ceb25c31",
-    "state": "draft",
+    "state": "approved",
+    "review": "be1714ec577d5824c380af5fdba091961408666b4a8dc2b514e9571fb99cb0a0",
     "paragraphs": [
       "Equipo: mandoble"
     ]
   },
   "boot.42a0f8": {
     "source": "e61231ceafc5bc9e92917654b4389c87b271c64a53478a06a49dedbf70c3bd64",
-    "state": "draft",
+    "state": "approved",
+    "review": "86ff7a0e2853a92da7bf2d29da4fc06984ec90396aa060e4f001f57a0ddb9354",
     "paragraphs": [
       "Equipo: daga"
     ]
   },
   "boot.42a114": {
     "source": "b352144857f27b348f125b765dba8851e7d448f45eec3392c32443bf07460101",
-    "state": "draft",
+    "state": "approved",
+    "review": "16a717e949daefe2056f3b5734274c528aa795b2cb7c4a0314c97128a19cc925",
     "paragraphs": [
       "Equipo: hacha"
     ]
   },
   "boot.42a130": {
     "source": "e3feec92891328427ea2e05fb8e1ad423db9461e84d1fcb08e7bc5311425b6ae",
-    "state": "draft",
+    "state": "approved",
+    "review": "af20e0c223163663c3f018e6cdde0188104c1520ad9fb73177bcda05d88c7921",
     "paragraphs": [
       "Equipo: bastón"
     ]
   },
   "boot.42a14c": {
     "source": "8f65115fdfeb7f1e9b7f8f8ea511759053e5f23f7ea42f99efe93aaf494499a8",
-    "state": "draft",
+    "state": "approved",
+    "review": "c8c004b7ee2a623a0ced6429442b0177a1080402cc926a7fcae28e3e1c162af6",
     "paragraphs": [
       "Equipo: puños"
     ]
   },
   "boot.42a168": {
     "source": "d8b5971f78f177011651930261443f434b411e1835f91966d3759d74664e7bfb",
-    "state": "draft",
+    "state": "approved",
+    "review": "3ebe63b5d9f4b35ffd4d4223f9425cf2ebce6f287b31970f3d9d3fa700cea0c0",
     "paragraphs": [
       "Equipo: arco"
     ]
   },
   "boot.42a184": {
     "source": "433875ea1cdc9063fce2fb9e04b2c0dce1a2732c7d029acfa5e32e7135f89551",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b1265091f368a65cff1133dd953c4599675aa211bfcf02fb353a267c1c8f38a",
     "paragraphs": [
       "Equipo: lanza"
     ]
   },
   "boot.42a1a0": {
     "source": "bc29623470a59d63393d9ebe5f687c293a5075f500f3b4a3eea12e59b9f5ef1f",
-    "state": "draft",
+    "state": "approved",
+    "review": "dbeaec11edf8885d0eea269cd91e64c5abb1c2cc2de5ba0821c01b574caf480c",
     "paragraphs": [
       "Equipo: bolsa"
     ]
   },
   "boot.42a1c0": {
     "source": "572c31bfda8ac334b384b0f8c315dc2a5a1609aa017c2586446dadddb41e8cba",
-    "state": "draft",
+    "state": "approved",
+    "review": "c8f788305f6a8515957e6644e25b706213ffb734e437c85d4789b1d4097a0508",
     "paragraphs": [
       "Equipo: kendama"
     ]
   },
   "boot.42a1dc": {
     "source": "5e87511b3a6e73895d3dd351d1c674264b0dce478fe12fc14c6650654753b1d4",
-    "state": "draft",
+    "state": "approved",
+    "review": "6317350d510af59406ca3549a8a528b313fa8413ce78f568e3a0fdee919be68b",
     "paragraphs": [
       "Equipo: tonfa"
     ]
   },
   "boot.42a1fc": {
     "source": "53ffe3634621c19ccd007338ebe61422ea77bdc389ceeac82fdde1632504c9a8",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1f22732818a93f4399546c5d1b3274817f5376934a15291db528ca370f4cadc",
     "paragraphs": [
       "Equipo: chakram"
     ]
   },
   "boot.42a218": {
     "source": "152273e08c024d774556f7996c4e8244346d2aa5f7f3b90abe4ce52973d18ab8",
-    "state": "draft",
+    "state": "approved",
+    "review": "0fcf8723848f57628de1085de6a432e3338adb9baf942b2079e1140fb834d33d",
     "paragraphs": [
       "Equipo: útiles de aseo"
     ]
   },
   "boot.42a238": {
     "source": "4991b9e16e2704d91dbb68ce7ad9d357617a063cff1200efe36f4a63a87fb04a",
-    "state": "draft",
+    "state": "approved",
+    "review": "b24fa92c24229efbde6f7d6b8c05f3747d63cd6997569386d7e3cdb5d3c914e8",
     "paragraphs": [
       "Equipo: pistola"
     ]
   },
   "boot.42a254": {
     "source": "2fd17537053a1e33ed0308aa7c8e6d16dfa1e4db53fcc93b67a19d30dd153496",
-    "state": "draft",
+    "state": "approved",
+    "review": "f48b79c4cbfc97b846e829a0309a207792a615eccc2771f47f7395d80d9ebdc5",
     "paragraphs": [
       "Equipo: cucharón"
     ]
   },
   "boot.42a274": {
     "source": "8bb765b35d50a18d2d76f07399f3f26bada9c1a57ae9a5430f842e6dfd7b426a",
-    "state": "draft",
+    "state": "approved",
+    "review": "978a26898fa5e1f91456c9490d0007aeaa2d2d52dd54ccf678889103a46f880a",
     "paragraphs": [
       "Equipo: armadura"
     ]
   },
   "boot.42a290": {
     "source": "5217364433975e9e153ed0b830d8fd5b6477baf582152e36ae2cdc92e03c375b",
-    "state": "draft",
+    "state": "approved",
+    "review": "6c0b65bc23b45da88a8401fb13e9ea0645435473ba6368fcbd97aac5cf0eba2b",
     "paragraphs": [
       "Equipo: ropa"
     ]
   },
   "boot.42a2ac": {
     "source": "3b5a683d6fdb8eaef38f42e566174233ea0911531a7fee7470908755cc594ebb",
-    "state": "draft",
+    "state": "approved",
+    "review": "603365fbbd844ac7d01660512d2ecd680f17b71bab6033b21e55d57849699e6c",
     "paragraphs": [
       "Equipo: túnica"
     ]
   },
   "boot.42a2cc": {
     "source": "58534e0c22bd2743018c02a82c7729d49f4d829c35f385d52b123e843d70bd41",
-    "state": "draft",
+    "state": "approved",
+    "review": "ac5c2ef37677977ded9f32c897112bc8550ffec1ce7c9dd254dc44183e17298e",
     "paragraphs": [
       "Equipo: casco"
     ]
   },
   "boot.42a2e8": {
     "source": "ad5f84385823487e6a9ae8ee21ade01da914c4f0ff2e880858082ca3750dffa1",
-    "state": "draft",
+    "state": "approved",
+    "review": "1ef17ca52eaee464952b676019587c4a9d8ab3a99b48c89ed53be44075b687fa",
     "paragraphs": [
       "Equipo: sombrero"
     ]
   },
   "boot.42a304": {
     "source": "0aa2da9bf599538b00c549738ea1d94be99c0d8b44fba856c09b1b30ff8bc3ba",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd0ca9d38bbaa8572bc472c270c9b65bd94a053ac36413ae711a0bfed4b6582d",
     "paragraphs": [
       "Equipo: cara"
     ]
   },
   "boot.42a324": {
     "source": "0ee5ea6279b155796e06df3b7031ca161e1ecb22fa6dfe21fd22395be90d64f0",
-    "state": "draft",
+    "state": "approved",
+    "review": "564b711b4f1b5d98fab2fb2b1cfdb9d91c5ea953968cb5dc1c3b936fd0964164",
     "paragraphs": [
       "Equipo: guantelete"
     ]
   },
   "boot.42a340": {
     "source": "da22a40e9bdaa2129357d88e1ed9fbcd206ad60292ab8339de3ee940b8290fbe",
-    "state": "draft",
+    "state": "approved",
+    "review": "de10da8a8974ee5f69c2ef7f4a0ef013be87e0dfe4e447049b0f62995655bd87",
     "paragraphs": [
       "Equipo: botas"
     ]
   },
   "boot.42a360": {
     "source": "5c7bb887eb648937812657fdc4b167fcdf08ac1155f50dcfc38c68f1f29c7731",
-    "state": "draft",
+    "state": "approved",
+    "review": "a97302f87f5eb6482f43f0645ef7c5934d3d66abd1b0ce028e681d7316c046ad",
     "paragraphs": [
       "Equipo: escudo"
     ]
   },
   "boot.42a37c": {
     "source": "1deb1d461d02464d9c7ce1e7982fa800812f78fd6ed0a07e68b4827540f14c9c",
-    "state": "draft",
+    "state": "approved",
+    "review": "e2601dc76d4ada28497cfb51344e9eefb5bbf41bb5295838c50837bcd7ac7dcb",
     "paragraphs": [
-      "3 min para el tope"
+      "3 minutos del tope"
     ]
   },
   "boot.42a398": {
     "source": "bf38851b049bfed6321b291b5cb23cfb64cde0662f9d62b0bae6c7c8befc4873",
-    "state": "draft",
+    "state": "approved",
+    "review": "712ab665152d1a2d76b0ab1be443797a03fb4b8fb7bbece8df007a00df6f242c",
     "paragraphs": [
       "Peleas: MAX-3"
     ]
   },
   "boot.42a3ac": {
     "source": "da4224fa0739013a85868d172513a15f7e1667d73a5fca8da00cd2b038773019",
-    "state": "draft",
+    "state": "approved",
+    "review": "085af83f3f48be3683671a40e1f4d685df95e0c088a353aa61ca246ba4fed40b",
     "paragraphs": [
       "Bajas: MAX-3"
     ]
   },
   "boot.42a3c0": {
     "source": "a4060eb38852c121c0557db6fcce0bc7f9fc1935658a6ff4f07bb2b69cf2adb4",
-    "state": "draft",
+    "state": "approved",
+    "review": "4dd331450bfd525b4046b44086f04b4c1c22061f783d474c3562451388c5cfdd",
     "paragraphs": [
       " usado"
     ]
   },
   "boot.42a3cc": {
     "source": "122acae3d0d8648d9366d2cc43765e4917525f68d8f1ae3d48aeb96fbbb37bb2",
-    "state": "draft",
+    "state": "approved",
+    "review": "7c1e3b404ccc76e6c421f24b19faf477cab16986d25a353636a84ef3b89d2282",
     "paragraphs": [
       "No sirve aquí."
     ]
   },
   "boot.42a3e0": {
     "source": "01d31dd3f10b1c321bd51fb5bf57c464ff157d1b502a1ca085eff0d1cd2c0bd4",
-    "state": "draft",
+    "state": "approved",
+    "review": "204933502b3ff9f811840cb4b7fa3d071a5697ee6e32ec162835e64a874c004a",
     "paragraphs": [
       "Se quitó el equipo incompatible."
     ]
   },
   "boot.42a410": {
     "source": "1bf1f37762bc3dbf928d7e7e051fe8ffd69beb50dd6308453974e43207ced7de",
-    "state": "draft",
+    "state": "approved",
+    "review": "adcc0a3a25d1088cebda717ed282201c3c32a8bb6afc9077c59302153e381706",
     "paragraphs": [
       "Viste \"%s\"%s. Obtuviste \"%s\"."
     ]
   },
   "boot.42a448": {
     "source": "aae4a5fb27e55e68353d4ee3735e49ea132dbaa0a6caf52fd17f2b9cfbddcb17",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c0f39cffa1e172888a84216a200dfb5d63935cbd95827df01ae62f28866bc2f",
     "paragraphs": [
       "Viste \"%s\"%s. Obtuviste %d Gald."
     ]
   },
   "boot.42a480": {
     "source": "ee9c813ab8b8e40d6ec981fe51e354f3468b07f420e28575f62f8f8086fbe365",
-    "state": "draft",
+    "state": "approved",
+    "review": "85f97c41de0c6f0775e4b622820925538b005d1d0be305cd2398cce062a5135a",
     "paragraphs": [
       "Viste \"%s\"%s. Ganaste %d de Grado."
     ]
   },
   "boot.42a4bc": {
     "source": "d3eac121b212930be825287da287d71e18990543c04936f9ac86e8000fd1094d",
-    "state": "draft",
+    "state": "approved",
+    "review": "6a25fbe8d6092731a5246d19885822d7951fcb1e7d964c6de84796d246d03ebc",
     "paragraphs": [
       "Viste \"%s\"%s. Obtuviste la acción prioritaria \"%s\"."
     ]
   },
   "boot.42a4fc": {
     "source": "ac97fbc157d019de0c7aa8de594fde87382229b19e9439eb2690fd6be30f9529",
-    "state": "draft",
+    "state": "approved",
+    "review": "c584329084703cf00e960a88e2b85ba03865759dc5c4c7d4660f7fc57f4b8c3d",
     "paragraphs": [
       "Viste \"%s\"%s. Obtuviste la receta \"%s\"."
     ]
   },
   "boot.42a538": {
     "source": "c92307d128c4c0d934c951106544fc7a60bc656f1e89b4d12f23aafb748a93ef",
-    "state": "draft",
+    "state": "approved",
+    "review": "601fcbac437278eda5c310962cff111356803145efceb0ffefafc71f12e19be9",
     "paragraphs": [
       "???"
     ]
   },
   "boot.42a594": {
     "source": "7206678596b33d99c9eda3844b7b5a0250fe97fbd8f3c3ff3445cacba1f51bde",
-    "state": "draft",
+    "state": "approved",
+    "review": "f1d5550c38d262388793b186e9d26065bee2580475f26918de8b2f1f423a0e40",
     "paragraphs": [
       "Elegir ranura"
     ]
   },
   "boot.42a670": {
     "source": "e90b3666d05142ec0771eae569586245ebef77b07d874dc37079a01380ef555d",
-    "state": "draft",
+    "state": "approved",
+    "review": "1d09c886b42ededbfc2d627d82e87ba28e9d94d69f9ffc91d722c576a43e4436",
     "paragraphs": [
       "Equipo"
     ]
   },
   "boot.42a690": {
     "source": "38ad0574f7bfa9079e85380402b2ff6143173a40728f93011103ad4ec593dfc7",
-    "state": "draft",
+    "state": "approved",
+    "review": "beb593a03222ce1b278b8c766104f0b1a3b10b3d6ce360ae460110eb128aec98",
     "paragraphs": [
       "Anterior"
     ]
   },
   "boot.42a69c": {
     "source": "85f34796d39bf712f0d473732b15f5cb560929c706af6956c2d4aefccedcd544",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f5862fb8e544d38e517615060af7833abd2dbb8a0128ec9c78548df0749f703",
     "paragraphs": [
       "Próximo"
     ]
   },
   "boot.42a6a8": {
     "source": "10cec57f47e38fe3ad5cea095525b88cb1b067f727e4bbe31ff7b8ff1642bf40",
-    "state": "draft",
+    "state": "approved",
+    "review": "7628261c13d379bb8486044e0003127b6959d04d11eea31b2ed8752871f02cbf",
     "paragraphs": [
       "Mover"
     ]
   },
   "boot.42a728": {
     "source": "c855d6cbb8302e81005aba4bf842776785c401174bee6cff35c8d40298b520d5",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e80369ab6eb69fb842195312545fdf7da8a2f1534c23805147cbb362771b931",
     "paragraphs": [
       "Pista"
     ]
   },
   "boot.42a754": {
     "source": "dab92b1341f399a8a23f5fea2ee0dc46d17de410560c9fc8f60b25ad47f69d18",
-    "state": "draft",
+    "state": "approved",
+    "review": "7fde73fbd20b162f275cc115721fa6edc6190129d5b5eebe1a595d21f52435e5",
     "paragraphs": [
       "Cantidad"
     ]
   },
   "boot.42a760": {
     "source": "aecf8b6ca39b40102bee0c0a165065e57483394845eb4409e0a42cf2aa7dbc5e",
-    "state": "draft",
+    "state": "approved",
+    "review": "a9fc30b7417c948d1217a207cd8b4826f11456efb5b4c97bd1dcdcc5b0150d11",
     "paragraphs": [
       "Retirar"
     ]
   },
   "boot.42a76c": {
     "source": "c7223c8ee56eae77482a3c2f2a790f7cb34a25029b8fe3ad31fdb257e71926fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "d88b1986b22db86afc54f059f6c7f012dbf6a75ff23c0473ee719ed99fda1e28",
     "paragraphs": [
       "Ítems"
     ]
   },
   "boot.42a778": {
     "source": "c65f6c167a81663905d89d7ad741f4bca73349aa878ece19b118a89b6be2a5a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "ad0764dfe64d7a0001ed4cc88f6f43e454d208e54fb0d9b41478ba30e8d85ff5",
     "paragraphs": [
       "Fijar"
     ]
   },
   "boot.42a794": {
     "source": "813d3a9f28291a656979c0aa8e752dd918b21125fae37628d320a940fd3ed26f",
-    "state": "draft",
+    "state": "approved",
+    "review": "a06947dcda7fb1fa9b964b7d0609932a4ca1df628e77c0e93e162912dd4d7d57",
     "paragraphs": [
       "Sacar"
     ]
   },
   "boot.42a7a0": {
     "source": "d8ba45238a7bb6a01775eb3e1f1227ab47a5f48172bd4ae78e0cac631da21d31",
-    "state": "draft",
+    "state": "approved",
+    "review": "915e477a3ccd70238120995e72ae8d7b3a1ca8984c54c6c96ac2f1485dfdc02c",
     "paragraphs": [
       "Abrir"
     ]
   },
   "boot.42a7ac": {
     "source": "b4d2307b3c349dc5269deadd645ccea3c7862d0d40d4109952a135331f04093c",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0ee44ae68818ee69ca8172af21f4299bc83780bdbd2b5a39b6b0c3753c71ddb",
     "paragraphs": [
       "Girar"
     ]
   },
   "boot.42a7bc": {
     "source": "710a3cccca1cfa561a72cb2cb73ace11568d7af8aee0b97520635a85ee265cc3",
-    "state": "draft",
+    "state": "approved",
+    "review": "9a16f46f259370b6476a707fd1b177a4824674451c1d08f7baaa86bd581008e8",
     "paragraphs": [
       "Sin título"
     ]
   },
   "boot.42a7d8": {
     "source": "68655735ebd4dee6bba642848b430c0d62e24c0b24ffae30231bcf7f82e9dd0a",
-    "state": "draft",
+    "state": "approved",
+    "review": "35dd92f42b10b75054c955c3b721cd7d224c4416ddfea164d7281d791a9bc486",
     "paragraphs": [
       "Almacén lleno. No se guardó equipo."
     ]
   },
   "boot.42a808": {
     "source": "ec6ffcd3b893ae14cc3d4aa715f473600841cd55219811aa26007755648ece04",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f1fd6b8486f28517799b030e5cd898a10afe6cca35e8babb6f6f741a54a534a",
     "paragraphs": [
       "%s lo tiene equipado. No se pudo guardar."
     ]
   },
   "boot.42a838": {
     "source": "4d5894c7f1791e9d7181e52262185a25e9d1b90dc392ceba8ef7abda50ced7e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c695e5f5a6e6dbd91aaa00cc8852e50cbb0955e8e0618814c462946a8d5c444",
     "paragraphs": [
       " guardado."
     ]
   },
   "boot.42a848": {
     "source": "19d91c75a7727a7e03f572f7dfcdfa151a9d9a28f95952ac7dd878bbe9ae3b7f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0aa280632c17754ff88caa06513577ffb274466ecb5c82e61ace77dc2e9550a4",
     "paragraphs": [
       " se sacó."
     ]
   },
   "boot.42a85c": {
     "source": "4b91447300701fa0e6e26d78d3850772f29a7a1cd0b856269e54772b665efad5",
-    "state": "draft",
+    "state": "approved",
+    "review": "d06382e956d26f895d7b36bf37a3cb1aa3476567ae7f08758e2ac118215a94e4",
     "paragraphs": [
       "Bolsa llena. No se pudo sacar equipo."
     ]
   },
   "boot.42a88c": {
     "source": "691570b74a77cc2eda118103979e6ad71be25a8d063e6bbb24f52e0f3746f1f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "ca5587f93980cc2607f211e6571a110c1d895c3501d345f85a220e57f8fb6059",
     "paragraphs": [
       " se abrió."
     ]
   },
   "boot.42a8a0": {
     "source": "233dd84344567dd7024243530d6c62692d23c3155c5f9e0f10be4b4ae42e3cf4",
-    "state": "draft",
+    "state": "approved",
+    "review": "2eec4054d37e27e0417411ef52893658d03aa42f799e572ee875f2c528f5621c",
     "paragraphs": [
       "No hay espacio y no se puede abrir. Retira objetos para reducir su cantidad."
     ]
   },
   "boot.42a908": {
     "source": "35afe111fc04aafc53c8222bcd5923af8d1b80cbf3aa809f12ad218d918d8be7",
-    "state": "draft",
+    "state": "approved",
+    "review": "59d37b0035ac9a9cac299878a7f7108cb2613f40b12c86506c4d322dacd01c63",
     "paragraphs": [
       "%s: ¿quitar equipo?"
     ]
   },
   "boot.42a920": {
     "source": "a7853870e84a8130543a74c409bdc1eb860b802e1bfcae8d5affea573cd9eb2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "feda5310ecc5161d9ea89f30c8209c030e428ffccee6d9b96ee93d757b64730e",
     "paragraphs": [
-      "Objetos llenos; no se puede quitar el equipo."
+      "No hay espacio; no se puede quitar el equipo."
     ]
   },
   "boot.42a958": {
     "source": "43daa33ea6e8c18f99f89081115034ce8e1613e79c53521b8842737ba875b259",
-    "state": "draft",
+    "state": "approved",
+    "review": "6613f8f2f556573c868d9cfc594ed2428e85a69132725e1e8bead67b3920f529",
     "paragraphs": [
       "¿Está bien?"
     ]
   },
   "boot.42a96c": {
     "source": "794c2c5cd8d38b44a8a3e8876288ea3cb1726cea7999afa60fc0b0a1b90d390f",
-    "state": "draft",
+    "state": "approved",
+    "review": "673d4fd4c799f169f19d3bff0da95a3cc1b1863fde49bfcd8e5a0a0369449e0b",
     "paragraphs": [
       "¿Tirar?"
     ]
   },
   "boot.42a97c": {
     "source": "ccf3b5f9afdc0263053fd508ab5a4fd7555c07f6214ba461deb2ac7219bfb4fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "90e3f4570fec6a398b8050034cfba08c2344f67f78460de9354c86cdf404647c",
     "paragraphs": [
       "Es valioso; no se puede tirar."
     ]
   },
   "boot.42a9a4": {
     "source": "cebb42c2cef854f37599248eb48684082737e33c012238a4d46c0e9b0ff94fea",
-    "state": "draft",
+    "state": "approved",
+    "review": "2ddac6344dc6cf4f0555adaa007e3b3d18688e2c329d4e773363fe4bc7e438c5",
     "paragraphs": [
       "No se guarda aquí."
     ]
   },
   "boot.42aa04": {
     "source": "a674edc74e5c3eeae4d338ae1a7338e1de125abcf12748437e94900b615e4503",
-    "state": "draft",
+    "state": "approved",
+    "review": "2a812e45b0dd21f07f2c8a31aee0c47b4ccf9c4e8fc08505b7eec697f6137ddb",
     "paragraphs": [
-      "Nuevo título: \"%s\"."
+      "Título obtenido: %s"
     ]
   },
   "boot.42aa80": {
     "source": "a87e57b317250399644b83223e235451f8ce39af80053a99de9d1aa166d8c439",
-    "state": "draft",
+    "state": "approved",
+    "review": "54b823f8ab7a2c2578e4c11ebfd344a3a1e5649947e09c58377ac6e8542e1bc9",
     "paragraphs": [
       "Si cierras sin guardar,"
     ]
   },
   "boot.42aaa4": {
     "source": "93b994fb404db1267b93de7c18058113b14a5a4cd9fab1dbec5de7904de7d39c",
-    "state": "draft",
+    "state": "approved",
+    "review": "33e0d54decbc23daf7ee6f4cb8f33a79fda8cb1ae4c3f2a9f6d489dec4f60b47",
     "paragraphs": [
       "se perderá el avance,"
     ]
   },
   "boot.42aac4": {
     "source": "21dd5f294540042d150f3fce1fe71493dc40b1ca14aa352b3cc1fec54996fbef",
-    "state": "draft",
+    "state": "approved",
+    "review": "00662299f462d88d26e1b6bc06b52477193344c97f4d512d62837cc3782cbcb0",
     "paragraphs": [
       "¿Está bien?"
     ]
   },
   "boot.42ab14": {
     "source": "665de765d677f28af8d544f0075d496ea9b08069488b2bb1d44159aa9b68ddbe",
-    "state": "draft",
+    "state": "approved",
+    "review": "bbb1c5794ce31bd7939047953214b23517c409498ba92947826e69da6c4bbe13",
     "paragraphs": [
       "IA"
     ]
   },
   "boot.42ab1c": {
     "source": "bde2b84ae87e7a625a7f04a11dd7cf771eb23237d68c1245b12d904a8e0cce49",
-    "state": "draft",
+    "state": "approved",
+    "review": "3e274c5f3da2aadb24d4eece96ec0d488f9a51e868ee955838751e78d018615f",
     "paragraphs": [
       "Tablilla"
     ]
   },
   "boot.42ab28": {
     "source": "8359fe4417d0663797a2c497cea39ebfc4d338679a436289afccbe5128b1fa53",
-    "state": "draft",
+    "state": "approved",
+    "review": "88e5f16cae581dfec6be6fecb82124e96db26e8716068747a08ef2f91107d5a3",
     "paragraphs": [
       "Hierro"
     ]
   },
   "boot.42ab30": {
     "source": "8c2052035393157f4722b4d61f8d528c795151c67a9ca406a8966c74fa110906",
-    "state": "draft",
+    "state": "approved",
+    "review": "8eb1a28b95ab524b1275550fa65213bafcd525efd3764248cb9daa136290eb26",
     "paragraphs": [
       "Gran maestro"
     ]
   },
   "boot.42ab38": {
     "source": "99b57899bafc47556e2bd54286386360e5fa4d36876813aed26d8c5ed7e8c7e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "aebee493419c7c1824aad43719fb8309c242e334f08897f91c575e8b41c92558",
     "paragraphs": [
       "Experto"
     ]
   },
   "boot.42ab40": {
     "source": "8f1d4a03b4282ca7151b857fd1f072762d8961fdfd43a893343bdef0c449367a",
-    "state": "draft",
+    "state": "approved",
+    "review": "ecda97a0a164ae4776dbb8d6e6894e485618bbfecd8a05ac9baa796f489ce6f7",
     "paragraphs": [
       "Artesano"
     ]
   },
   "boot.42ab50": {
     "source": "8919b258af8441ed9a0292086906b4ea0d9030c7e810f49c921ebdc9acbe862a",
-    "state": "draft",
+    "state": "approved",
+    "review": "67617f7affd9de7c2d17cbb28f9b3703ea5e27166d379ff1bf13d1339891fd27",
     "paragraphs": [
-      "Novel"
+      "Peón"
     ]
   },
   "boot.42ab58": {
     "source": "68ddf177df0c422bd9802ce76d8711f44e932ab0f8f89f8620ecb6390002e22c",
-    "state": "draft",
+    "state": "approved",
+    "review": "0332babbfd2820f281acbe6badd7a0ce2c295e1cf13fafc19d3bfe8d70bf8d92",
     "paragraphs": [
       "Junior"
     ]
   },
   "boot.42ab60": {
     "source": "84ea3426fdbfdc5fe559c36f0896cbaa4dcce6fda357a6aff00333e71e093582",
-    "state": "draft",
+    "state": "approved",
+    "review": "cfc1e1b6ebfb7ae49890f0f63044780d5f343ae71964d448738f78636467ac67",
     "paragraphs": [
       "Listo"
     ]
   },
   "boot.42affc": {
     "source": "bee18ecb73e073ee810b8865e8ed6f87dc72c8754f1bd626cc191bd242997cc6",
-    "state": "draft",
+    "state": "approved",
+    "review": "24882ecd88b23dabae3fe4b96799b9255fa5a9897ebe1c362c0eebf1cad863a7",
     "paragraphs": [
       "Sal del juego y ve al título."
     ]
   },
   "boot.42b024": {
     "source": "7eb535a8ee04fc67c3eb7dd31f4c03ec87099e3c7ba4c62b016cbdcb9e1a6258",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc0d9e11e0cb51dcdcc4921b9010d054f7cfce97525999f306dfd06279a59b5b",
     "paragraphs": [
       "HP"
     ]
   },
   "boot.42b02c": {
     "source": "17b9571fceac54657ea894b1161098b56c9609624553dc7eba597580df512774",
-    "state": "draft",
+    "state": "approved",
+    "review": "07092b3ee69435ba7f70ae40730e50eed4e141cc265b326f1f5eb07f536f188a",
     "paragraphs": [
       "HP máximo"
     ]
   },
   "boot.42b038": {
     "source": "187a0faa1668db9cd917b9e81201ffa2f6f7fb053d62aa7cbd87bcbeaa1a61d0",
-    "state": "draft",
+    "state": "approved",
+    "review": "c9ba271191d86981f847bda4029e11a9da34cab0f64451d162630897128cdf53",
     "paragraphs": [
       "TP"
     ]
   },
   "boot.42b040": {
     "source": "e8b3525aa4f900da3ca6895c7ec46746249d3abd217dcb2bcbff828b9ae67741",
-    "state": "draft",
+    "state": "approved",
+    "review": "4b282f6be0689c5887748eb5ad8b2d246bd0f20c0db1adecaeba6486a73ac837",
     "paragraphs": [
       "TP máximo"
     ]
   },
   "boot.42b04c": {
     "source": "03268124a7055d32c0053ae932a0ec96d993618692745742acd57cdc6101d357",
-    "state": "draft",
+    "state": "approved",
+    "review": "4c791a0799a65c9e6398d5c62f8cf5c75d8c5780a70c4bcbda384efb240b5b76",
     "paragraphs": [
       "Ataque físico"
     ]
   },
   "boot.42b058": {
     "source": "1222d0334c94e985baf53627f926618e25f23bbcdadce1b7a981b813f21fdea1",
-    "state": "draft",
+    "state": "approved",
+    "review": "6912899404d134af54b962279655dfc637c99d0a5202bd50fb9edc45365579ce",
     "paragraphs": [
       "Defensa física"
     ]
   },
   "boot.42b064": {
     "source": "5194aa87b9f5b2ab38cbb455d3636a184c0d0df2e79834d5714e83e99010bfcd",
-    "state": "draft",
+    "state": "approved",
+    "review": "bf34ca3439010d58be3fb7c99f9124f12f52677133ea8cd1279f285e8bb66101",
     "paragraphs": [
       "Ataque mágico"
     ]
   },
   "boot.42b070": {
     "source": "06fa575d888641e9b4ed0c319132a59f6e3249e63995e3cd8e4bea4b13bc8046",
-    "state": "draft",
+    "state": "approved",
+    "review": "7631eb3d0a27286e8255f5feb014a5b554608c6c79ccf49d858a5a07056399d8",
     "paragraphs": [
       "Defensa mágica"
     ]
   },
   "boot.42b07c": {
     "source": "d301477cc7bc3d69f1f3556dca705787840b2ccca883f3126838fe3742b16108",
-    "state": "draft",
+    "state": "approved",
+    "review": "fb3a1be278abd20738bd871638ff76b375a568e4aa19a527a5d1b1e10567c816",
     "paragraphs": [
       "Agilidad"
     ]
   },
   "boot.42b084": {
     "source": "9960a1550fc424c66aeefe9d1142c557c1fc67cc1df7d989263aed68700baf9e",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a315b9f5779fbe2b3bae1fb61605f0d891662696e95df7e3f991d0e24fbcaf5",
     "paragraphs": [
       "Suerte"
     ]
   },
   "boot.42b088": {
     "source": "70782b0f0a0a9430cecc15c8cc9576015b3f7190f8c2069fc0543078f5f387c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "b23707a679c9424970e32b102a2fca3ecc64e64afe89b4efd47168f9aa29b9b3",
     "paragraphs": [
       "Nivel"
     ]
   },
   "boot.42b090": {
     "source": "c01c56a5e388381293f0ccd2a7ba64cf83f35c0fcc6dcc9588ff0b8adaaaf054",
-    "state": "draft",
+    "state": "approved",
+    "review": "6473a362936cb25a8881c80f225d980ebb6512211f940280031607e2c14de638",
     "paragraphs": [
-      "EXP"
+      "Experiencia"
     ]
   },
   "boot.42b098": {
     "source": "5799b5b6fd5e264a099e2993d67ad415b763ce1c401ea1d0400cd05e1e443e53",
-    "state": "draft",
+    "state": "approved",
+    "review": "b314fe9fbdedd7ecd5ed13a1464db271facc433267b7679bc2a51f692cc8d98e",
     "paragraphs": [
       "Sobrelímite"
     ]
   },
   "boot.42b0ac": {
     "source": "b66c91657bee4510f57f79acf270deaee0be0a031848f29a3d92604dde7fd18c",
-    "state": "draft",
+    "state": "approved",
+    "review": "bf73af1cdeff1bc0496cebf0d3257ad9f19367dcef2dd203119b2a4480d8a128",
     "paragraphs": [
       "Espada de una mano"
     ]
   },
   "boot.42b0b4": {
     "source": "5cfbf2c8cda84327e86aa4a6e290ad6aec803ba29e2e6904cae92c6117801ab6",
-    "state": "draft",
+    "state": "approved",
+    "review": "cfef961ab0aaf64a1ee87e766cfc4518f1c18d626af17ab93249663d65194a0b",
     "paragraphs": [
-      "Espada a dos manos"
+      "Espada de dos manos"
     ]
   },
   "boot.42b0bc": {
     "source": "2358a723f7967e67c299e06508d116e00f85ca4c50dc376b8350dab448422b77",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bbaec9c763c4133dce1f880d3597fe769b0d33662dd1525e719aed3082a2bc5",
     "paragraphs": [
       "Daga"
     ]
   },
   "boot.42b0c4": {
     "source": "7236b4d930b814aefd4ddfaab09fc733a6069eca35db93a3f3085dc6f301b11c",
-    "state": "draft",
+    "state": "approved",
+    "review": "917b9421981756eb550931bb6cb3fc797bba967745608c26cb9b9b9d1cb91e2f",
     "paragraphs": [
       "Hacha"
     ]
   },
   "boot.42b0c8": {
     "source": "79569c5f3cd9b02d633d4bb201dacec8caed37c01b3dac92645da142e9ee2cc2",
-    "state": "draft",
+    "state": "approved",
+    "review": "0f0f4b230955383484466ba1c292c8ec946391967e9dffc6f6a8073092b3d0ce",
     "paragraphs": [
       "Bastón"
     ]
   },
   "boot.42b0cc": {
     "source": "683aea8066be188e69b88fc3a90583f367cd986c0d17f7ebb7b3d4fc69729615",
-    "state": "draft",
+    "state": "approved",
+    "review": "8ac640437b4d44ad5a5416f1a00ca5c6ac7cabc60adec43785c1720a7ca37e93",
     "paragraphs": [
       "Puños"
     ]
   },
   "boot.42b0d0": {
     "source": "eab4246da30a0f5b3a74018c66c1a811ef7fca5c1ebe000996858d38dd861c1b",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e491626c7f65e97dcf2428ce229455ca3459c1c2f92adb1aed74ae1875396f4",
     "paragraphs": [
       "Arco"
     ]
   },
   "boot.42b0d4": {
     "source": "5f1554922e7996f33338f85c29fdba4c13dd2f4759d3b4a1c87f91ca99dd74f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "4542a2739aa0dee9fa3f03e462e95d02f06ffe3b6a953969623a55e402cb9220",
     "paragraphs": [
       "Lanza"
     ]
   },
   "boot.42b0d8": {
     "source": "916481f7b3a3262e069b37b6d3218f660a36f48754cbf3768072dcafbdf2182c",
-    "state": "draft",
+    "state": "approved",
+    "review": "2adc6821c2d268dd266b9925f414d355947093dc43635adcad2bb93fb868b21c",
     "paragraphs": [
       "Bolsa"
     ]
   },
   "boot.42b0e0": {
     "source": "7d2a6aadf5abf10cb5d38c812a9d3fbeb691c5d1beb7b5764a36ec310063f3d7",
-    "state": "draft",
+    "state": "approved",
+    "review": "347557935aae53ebefc5cca8c3453ce246421f3a58a9e677d9a35d81c327faa3",
     "paragraphs": [
       "Kendama"
     ]
   },
   "boot.42b0e8": {
     "source": "dbcc6a8fe136ca52a549925217c5462abef98a7a90a7a3b38484238267d5aa2e",
-    "state": "draft",
+    "state": "approved",
+    "review": "820a945914e3699004339417130339b6141c21057480775ed8a9f6947a2e286a",
     "paragraphs": [
       "Tonfa"
     ]
   },
   "boot.42b0f4": {
     "source": "63d0092d98f4587a398f1272ca026ce3782ac1b226ebfedf979a19a53b41d249",
-    "state": "draft",
+    "state": "approved",
+    "review": "22d925ccb2615d11e1995d526207ed500b32346d04ac75e8647c04430cddba82",
     "paragraphs": [
       "Chakram"
     ]
   },
   "boot.42b0fc": {
     "source": "020dade04113336dc22fbc76882c13ab6f1fdeb2f8f733701037a62cf76978f4",
-    "state": "draft",
+    "state": "approved",
+    "review": "fd93e5d0913bb6508e764b33abc8cd973e6d327ac3bb3e914122e633544a8076",
     "paragraphs": [
       "Útiles de limpieza"
     ]
   },
   "boot.42b104": {
     "source": "7bc9abbbc854e39937f34b06b9c7f572cacf2bba60100f1ee098443edf2e08ae",
-    "state": "draft",
+    "state": "approved",
+    "review": "cacbbf8aaff1531d1f65dc6c5038a8d60c2ede4377eabb960783beea870b029d",
     "paragraphs": [
       "Pistola"
     ]
   },
   "boot.42b10c": {
     "source": "d1bc59abb8c0be6ccda50ba2efaf29fd650a2d92855749f93ffc73db7bbdd1a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e78f4e0b782cab3133595e9e35540dfcc62d656af31692e38b982d0424d19a8",
     "paragraphs": [
       "Cucharón"
     ]
   },
   "boot.42b114": {
     "source": "1cc0fd011dfb8988f51c71d487a659e7221062f5a80e3798a5b68c2b81b3272a",
-    "state": "draft",
+    "state": "approved",
+    "review": "b97283eca34fbd4418e4d630f7bbe24db817c2c45980afe80d752ab2ac72ee93",
     "paragraphs": [
       "Nulo"
     ]
   },
   "boot.42b11c": {
     "source": "52910b671522ef31f6586cb7625f0c54d6259344202ae2cf9b7c0de5c7be4af2",
-    "state": "draft",
+    "state": "approved",
+    "review": "f4613280d92df2a17284a9b6f2ab413ae03b8c8a145f0ab5e54a7b98847ced76",
     "paragraphs": [
       "Cabeza"
     ]
   },
   "boot.42b120": {
     "source": "b0422db9b93b486ffaa175380b7c3ef500a9fa0bf24a9876caf19a01ddaed657",
-    "state": "draft",
+    "state": "approved",
+    "review": "1d70b1fabfe49d264442f8aae8d912389e277171ee0c25acd5536320f88640e4",
     "paragraphs": [
       "Cara"
     ]
   },
   "boot.42b124": {
     "source": "9933f81421630f0faabd2d80a348febd52695c0dfe82270fc1b78040db0eb90e",
-    "state": "draft",
+    "state": "approved",
+    "review": "266d27af4169a0d1f6a66e007e4231b7c5b28553faf60f2230809b4912fd09b3",
     "paragraphs": [
       "Brazo"
     ]
   },
   "boot.42b128": {
     "source": "2d8b5089cdc5e0cdfc75609ad8a762dd62f8a39ff5f2aaf7d4aff876213dc12b",
-    "state": "draft",
+    "state": "approved",
+    "review": "3025ba645ed23a659b45c0cd7ae0662aa85ef1eb58a08125ffef7e68daf60dfd",
     "paragraphs": [
       "Pierna"
     ]
   },
   "boot.42b12c": {
     "source": "42303ce67e67614d40714b7721769f0b6be0edcfe890ca093e71f3ec2b0ef2e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "345db629780e060e504384c9f71947fc60a15470bf9744fd109350169f29b4cf",
     "paragraphs": [
       "Cuerpo"
     ]
   },
   "boot.42b130": {
     "source": "4ba99c8e7744d3833de8d255589140bb244eef03c186ac24f859d2cc46a1220f",
-    "state": "draft",
+    "state": "approved",
+    "review": "a25f5abe4153dee166197ce1f67fb9bd8c46913cf417c2c6e40197d5a057a9b6",
     "paragraphs": [
       "Escudo"
     ]
   },
   "boot.42b134": {
     "source": "6c2e19a2174a0a61f4e4522af1544f7278b70c1afef873866af7f3107e77aaa7",
-    "state": "draft",
+    "state": "approved",
+    "review": "4309073b8ec067bf9f58ee5d5b02d507914201ebd42eff0c9ca7787e8d3c3f2a",
     "paragraphs": [
       "Accesorios"
     ]
   },
   "boot.42b13c": {
     "source": "537564f84fa97c3d594a6435555632cb96af96ff57f8694aaf7bbc10ea34df2b",
-    "state": "draft",
+    "state": "approved",
+    "review": "853d4989a881d41c12302d0871e0828127333d86f553836f944d60390590b858",
     "paragraphs": [
       "Guerrero"
     ]
   },
   "boot.42b144": {
     "source": "ce18b18fb8c0d9791f9f2aac31f89594ff146dfdb5e42d4cc2de173a41cb30ab",
-    "state": "draft",
+    "state": "approved",
+    "review": "b707d8038c86cfad5e45e9302ae2053cfe1a784314818da4edb9c216dd00b333",
     "paragraphs": [
       "Espadachín"
     ]
   },
   "boot.42b14c": {
     "source": "92cd0997bf52c4ee6e19065ca9ca418bb4d2f248162c98ce5d777405102f97c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "96653b457459bd66f79b26623829b30bb0c44e87f709999f46902c87856eb5fd",
     "paragraphs": [
       "Hoja mágica"
     ]
   },
   "boot.42b158": {
     "source": "818a1a399bb38648d8e1effdf87edc93d9f28b50034500528d2da7e7484cb83a",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b8b68311417702c005a9088b6bb258168d711b4b44998b23a19c1edc67d8f96",
     "paragraphs": [
       "Luchador"
     ]
   },
   "boot.42b160": {
     "source": "78a7d777c323550f05c37967d4bc08203fc2df579e6ab8a2db279fd44f7f431b",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b007221a9a11b3cafe85df332ee0547cde97c4eb1d29ac2bde4c5310f67ce73",
     "paragraphs": [
       "Cazador"
     ]
   },
   "boot.42b168": {
     "source": "051d64e92267e31f975c3e5a9edd24373d2ffca13cc96891ffcbe702341ab4a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f702b8c66a3af848e0d688ae8bdd171b317cd6904b236348a97e5d84aa220b5",
     "paragraphs": [
       "Ladrón"
     ]
   },
   "boot.42b170": {
     "source": "20c847084fa52bc7953fbb0a5eeeb02783b6addce7da36d6f136e50e42d4531d",
-    "state": "draft",
+    "state": "approved",
+    "review": "657f857ab4d0a4e8c389c201b45ca5ec9ed5e564ba72eb5f09276257247aabb7",
     "paragraphs": [
       "Ninja"
     ]
   },
   "boot.42b178": {
     "source": "94bdf55941deb046133a337605d29afb9c15ca1800c5042474a44e752586bebd",
-    "state": "draft",
+    "state": "approved",
+    "review": "c0fe98c5d2158d482f8646e31c1ca13b7ccb57800a556ebbdb5ae883fa9c1fa8",
     "paragraphs": [
       "Mago"
     ]
   },
   "boot.42b180": {
     "source": "de6aff3685ff7b9e2b127438a38377d979297a28d98753b442eb68af30134997",
-    "state": "draft",
+    "state": "approved",
+    "review": "127548983c3d77cced23a26239eae486b021e1dbb4f94ac6b412a3748b620f74",
     "paragraphs": [
       "Clérigo"
     ]
   },
   "boot.42b188": {
     "source": "1dd05d1e934f29d87daaf3e7b7e43fd11523b728f5929500c734bbee85bc94b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "e375e96d2bbacb72cb0d84104feca6351f216b1114fb9fd6030a2933980f2ed0",
     "paragraphs": [
       "Obispo"
     ]
   },
   "boot.42b194": {
     "source": "4f100a661a22e5debe078ce457609e9cc3872ce7bfeed6f800cfbb162eb58927",
-    "state": "draft",
+    "state": "approved",
+    "review": "debfd1c70a951c87b6f207e93af73fa5ab785df51890f5b98801d9342f6a36bd",
     "paragraphs": [
       "Dos espadas"
     ]
   },
   "boot.42b19c": {
     "source": "3e756be846855e85df0ab33fe98b745aeb3631d73c6964a33103322999c747d5",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7d4a0d5c406a3c943b84a8a434455971a8d39af4173159da3d8fc698dda70d7",
     "paragraphs": [
       "Espadón"
     ]
   },
   "boot.42b1a4": {
     "source": "5d16245c00f2cc713c6140edf312ba225c03896629a4bd9f8056366a0d82d93c",
-    "state": "draft",
+    "state": "approved",
+    "review": "4a79f69d79f842cd8c4d83a452fb2f0298acd3057d93c75060339225621be0c6",
     "paragraphs": [
       "Monje"
     ]
   },
   "boot.42b1ac": {
     "source": "84a983c8bcb37a5b1deb72d0a4d83f773642a2c790593bc8dcb5a9e59e3288c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "4666d31b50b1a88766ea75457673bee4c30c66b1da7d99b12c2847fee2edd2a7",
     "paragraphs": [
       "Pirata"
     ]
   },
   "boot.42b1b4": {
     "source": "87cb81ddb4033fdc40ee630e038e7d5cfe2fa66eb8276ea45960c524894c3c89",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c6998da4b8eed7e9c10c86741fce159f1af8029ba82bd79dc4754325cfa6b21",
     "paragraphs": [
       "Paladín"
     ]
   },
   "boot.42b1c4": {
     "source": "19c732e9d931124a3c677add029a8b36966b9232b23d6f762fab3aaf25b40f2f",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1202dcfd8537171d78955f4f009c57db36c6d6181bc44050772596f4a09633c",
     "paragraphs": [
       "Defensa"
     ]
   },
   "boot.42b1cc": {
     "source": "dd0d4f427931fe74d0e8a0485a272eb45c5fb2638d9d9f8d3dd5aba99d897d7a",
-    "state": "draft",
+    "state": "approved",
+    "review": "795d36ca25c02e39b427167e78127c7f6017d319e01aa131b493cde91fe4a987",
     "paragraphs": [
       "Curación"
     ]
   },
   "boot.42b1d4": {
     "source": "36c6789fe28222dda3e3a661604a46b514d3f54c2c4a70c12a46bcb180d0e5d7",
-    "state": "draft",
+    "state": "approved",
+    "review": "0fb65e60e1d6f0f48cc65c9dbca2f771ebda3f22f405d1075acf06f174f386b4",
     "paragraphs": [
       "Apoyo"
     ]
   },
   "boot.42b1dc": {
     "source": "82c6dfe611118130bd8a85d4bb5b0861fbaf05fcb8301066f1c89dc6f9f62d21",
-    "state": "draft",
+    "state": "approved",
+    "review": "fed33056f62e1ea5dd8b02de8253ebf8a9256a42b557ec15a4c4665c9e470ad1",
     "paragraphs": [
       "Otros"
     ]
   },
   "boot.42b2e4": {
     "source": "2160b484fadb0d6b35a396414a73cf83d42163f597e62de882ae20e6a5e74d5b",
-    "state": "draft",
+    "state": "approved",
+    "review": "4569e26672720ca86c0f4de73e3c27a240c45c6d52aa2477b4cff0adde23b73b",
     "paragraphs": [
-      "Gladiador"
+      "Artista bélico"
     ]
   },
   "boot.42b2fc": {
     "source": "dae89c4a1833bcec55f0e580bb63118e297f2df99e95b33df5e91dcfc3af3de6",
-    "state": "draft",
+    "state": "approved",
+    "review": "7960159cdd2943a8a4229fd0d488db84be113bf80a44ea0d2a3e2d00cf7298ba",
     "paragraphs": [
       "Por vencer"
     ]
   },
   "boot.42b3d8": {
     "source": "16629a4cb14625a2d78138ba49b5f47426a304388fee5479a129847487f521f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "0d9c862546acfda97349281cf85d1efad1ea2628d53209124b323a0e95284175",
     "paragraphs": [
       "Lid"
     ]
   },
   "boot.42b3e0": {
     "source": "d1515394e4dee8fe1bdea2e5c3b6a15d13d9b4b26747ac9d50cd6c582c480d8c",
-    "state": "draft",
+    "state": "approved",
+    "review": "fdc3ef53ab32b487c60e893052a27632f5c528598ab66ad98a41bdcca3c70e72",
     "paragraphs": [
       "A luchar"
     ]
   },
   "boot.42b54c": {
     "source": "c444618d71399be24c2880d8ea677dd6f43d8c213e526ac5125988a112f293fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1383104fbb5b02c326361729987dfadf49f24c1ff540e90a655345eb6bf9ffa",
     "paragraphs": [
-      "Espada, abre paso"
+      "Corta con espada"
     ]
   },
   "boot.42b58c": {
     "source": "1c9bfabccc1d6c74dada3fe1185a29ea6e859e17baf2877815f616bc01244f34",
-    "state": "draft",
+    "state": "approved",
+    "review": "67e6be07ef3fe839e608c93bae090326815e7f763a49685deafe319b6853a06d",
     "paragraphs": [
       "Cueva de Amer"
     ]
   },
   "boot.42b5e0": {
     "source": "6debc14f53c27ac3d55b6b3913d1dc653bd134c5afe134929a97a8df9ac19492",
-    "state": "draft",
+    "state": "approved",
+    "review": "24dc007969823e9d784d79bd8bf22ffcbcc229469f06c15a41d66fe844abd81f",
     "paragraphs": [
       "Niata Monad"
     ]
   },
   "boot.42b618": {
     "source": "64e0e6ba15238832e67d38f40887b901e4a1a617b5932a18715b62acd139c1e4",
-    "state": "draft",
+    "state": "approved",
+    "review": "39bf93fb91521e2ebe3cc0f2285e7de61a0e76edca9cfb4a9bca6cca6efdf0ad",
     "paragraphs": [
       "Nido Negativo"
     ]
   },
   "boot.42b62c": {
     "source": "894b451964fe885e0b6a41f9f7c5d3eb33d5f856e60348560b6df4ba5add915e",
-    "state": "draft",
+    "state": "approved",
+    "review": "510b84cecc92f80f1f71ecfde72fe3c6da086a295b7b1cbc2f5658e48d2d7827",
     "paragraphs": [
       "Cueva del Árbol"
     ]
   },
   "boot.42b638": {
     "source": "10894125c6202c775960737aa2221f23fa7424f350810298c1e8fd7cfc117d69",
-    "state": "draft",
+    "state": "approved",
+    "review": "08455aa4976cbf6ca20287a78dcb178000deafbd35d791585500314354a6a321",
     "paragraphs": [
       "Mazmorra EX"
     ]
   },
   "boot.42b768": {
     "source": "02358f3f3a023cfb7459d1a7760ee5c67566713371014258a2b9f82e2b716b48",
-    "state": "draft",
+    "state": "approved",
+    "review": "dee3e6df525eef48d5b91f6b84196e4102bea7b7e7619df8a861c9a59cf3e8a6",
     "paragraphs": [
-      "¡Soy un campeón!"
+      "¡Soy número uno!"
     ]
   },
   "boot.42b77c": {
     "source": "7e42a39bea555457f0fb7f378660e503ea0804eaf02d7aafc6eb9143228ea1de",
-    "state": "draft",
+    "state": "approved",
+    "review": "501531daf714a0342062fa7f4018ed590db3b94eb957bf48e5108f9335b29baa",
     "paragraphs": [
-      "Tales of the Abyss - Batalla final"
+      "Tales of the Abyss - Batalla tardía"
     ]
   },
   "boot.42b7a0": {
     "source": "37d899e91c82e46442f13a719aee6a9afaa175a4456e3ac32c65ccd9a504bd3a",
-    "state": "draft",
+    "state": "approved",
+    "review": "7f4d17fde03418a68a7ac324a76950f04f41b0b049c1031858713ca2d1585020",
     "paragraphs": [
       "Tales of the Abyss - Batalla normal"
     ]
   },
   "boot.42b7c4": {
     "source": "090146b0cad1e10de6a81ff5490b1777a3d2af6a1fb9257b6ccf1b83f58ffeb3",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d09e854f288d943698964f82bbd0079e92f6518f2604e430b458cfd308ba20d",
     "paragraphs": [
-      "Tales of the Abyss - Batalla intermedia"
+      "Tales of the Abyss - Batalla media"
     ]
   },
   "boot.42b7e8": {
     "source": "10fdae32e6b39ff363c28ee5abd71e9784076fdea250471d9b43db2532640d03",
-    "state": "draft",
+    "state": "approved",
+    "review": "dc0ee65fa57421b22e8bc4bcf1ce01fff71496c1c45179d3a006df5e2ca5500e",
     "paragraphs": [
       "Tales of Destiny - Batalla normal"
     ]
   },
   "boot.42b810": {
     "source": "796be173b29e5a7f24768ac3fa83a9a6e6bcec2c1673ea5bef8410493f78165f",
-    "state": "draft",
+    "state": "approved",
+    "review": "d6fe8ac4fd6168bbc6e8a465e13d25d109a089d485c8ea9098ed52b44bddc520",
     "paragraphs": [
       "Tales of Destiny - Batalla contra Leon"
     ]
   },
   "boot.42b838": {
     "source": "2be02f1465c1d4e7a39afa457f033d4660412c72eea24d8f0a2d2ccc503afc0d",
-    "state": "draft",
+    "state": "approved",
+    "review": "5dfa75d09258f8936b07816a28de75a70a4507a846a23f2fd659278476dea114",
     "paragraphs": [
       "Tales of Destiny 2 - Batalla de Barbatos"
     ]
   },
   "boot.42b864": {
     "source": "80f778495b330b7269240f7b8d8220af8330d7c9743e67849f59f8527194f0df",
-    "state": "draft",
+    "state": "approved",
+    "review": "a79cfa186eb1e2ace0f7f1e6229f59fa451a4fc8e3593f6113e5cb30359df8d8",
     "paragraphs": [
       "Tales of Destiny 2 - Batalla de subjefe"
     ]
   },
   "boot.42b88c": {
     "source": "cc6e90ad703f1d845a5150e5805c15e84cc446a0ee5dbde3493facd52ca8696b",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a889b570032ebf4783cedcc8642ad661b21e3d751928816c735bb85aaeb0939",
     "paragraphs": [
       "Tales of Destiny 2 - Batalla normal"
     ]
   },
   "boot.42b8b4": {
     "source": "0bc2bfb055c1b0053c06cd5a43030b078a00e587ce851bcfef2a7b6d129d4df2",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d14c582c077e041ae34aa6fbb0f5c0704bd8245833efb6444710d2b27d9a697",
     "paragraphs": [
       "Tales of Destiny 2 - Batalla del pasado"
     ]
   },
   "boot.42b8dc": {
     "source": "fd40d7828701687df35236b2b36ac1fe6d7f350ff5c2a663cad79a1bc4bd4912",
-    "state": "draft",
+    "state": "approved",
+    "review": "b54224369e3848516b40760b2bc138b7412f1c9b88454d881479ba82b17fb7af",
     "paragraphs": [
-      "Tales of Destiny 2 - Fortuna, inicio"
+      "Tales of Destiny 2 - Fortuna: fase inicial"
     ]
   },
   "boot.42b910": {
     "source": "1d7a758d8f02ea87d07b553b7ca9de43643d71b0cd608f393015188abec7191f",
-    "state": "draft",
+    "state": "approved",
+    "review": "52d89cde59faa66396cd37c45bf2ebbdbbf9267b5a40a4297d8d3e33eac6d1f2",
     "paragraphs": [
-      "Tales of Eternia - Arreglo de ToP"
+      "Tales of Eternia - ToP: Batalla (arreglo)"
     ]
   },
   "boot.42b940": {
     "source": "4f4ee736130bdd043a95784a85aff41e466dfe9f337848bf77e2eb28d3a79bbf",
-    "state": "draft",
+    "state": "approved",
+    "review": "187fd1517862a8357cd0429f72a9d66f4dc0637d4dda5980d311d8926b045d84",
     "paragraphs": [
       "Tales of Eternia - Batalla en Celestia"
     ]
   },
   "boot.42b970": {
     "source": "2c253b74fd8c88557b74ce6087283d423db19435a068b99ba423bc52239f04a1",
-    "state": "draft",
+    "state": "approved",
+    "review": "3f7537fbb1bf75e70a9408d6c1cfbef4180415ad8d5468e9cf574d902a1a3e4f",
     "paragraphs": [
       "Tales of Eternia - Inferia y Celestia separadas"
     ]
   },
   "boot.42b9ac": {
     "source": "4362acee239eaaa457608f68f001fef8dd03b2f7ace47e4eda65515906fd5120",
-    "state": "draft",
+    "state": "approved",
+    "review": "d9cbd49e57f38872387ab8afe7901492cae097e55e47a07683d2249ad6dcdcd8",
     "paragraphs": [
       "Tales of Eternia - Batalla en Inferia"
     ]
   },
   "boot.42b9dc": {
     "source": "56b32a7638e147ad8932f15576a5da54d7a4b4eb87ce6149dd76a0f35ff71730",
-    "state": "draft",
+    "state": "approved",
+    "review": "00a77975e2a1d92f5dadfc839515372efad71edc104eee5296b36080a5499473",
     "paragraphs": [
-      "Tales of Eternia - Arreglo de Dhaos"
+      "Tales of Eternia - ToP: Dhaos (arreglo)"
     ]
   },
   "boot.42ba0c": {
     "source": "eb564ecfd4d9b20877ae54ec006adc43086bb2a1c5e3a2d83358481ab1198c9c",
-    "state": "draft",
+    "state": "approved",
+    "review": "959e1f17c2591597a082688f0fdb10d1e22f0082f818df7c08098d6800293c53",
     "paragraphs": [
       "Tales of Legendia - Batalla normal. Arreglos: Go Shiina"
     ]
   },
   "boot.42ba44": {
     "source": "bc064c0a9098e2bfc60c02de78dfae94bc7d2e54216833bfa8c0aa34ca842c88",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b78f3edbd49efe818d3f8d61942e6cc467e932ec8b54227fe839382413ad0cb",
     "paragraphs": [
       "Tales of Legendia - Batalla de subjefe. Arreglos: Go Shiina"
     ]
   },
   "boot.42ba7c": {
     "source": "e94dfe49ba8a0fb78df3b6b997c5600eef4f59a33a719f4e0e06da91374de087",
-    "state": "draft",
+    "state": "approved",
+    "review": "a3fddcc7a05ea95208840ea418f26564eaa16fb70bfd103ffc0f31db4f1ed593",
     "paragraphs": [
-      "Tales of Phantasia - Batalla espiritual"
+      "Tales of Phantasia - Batalla de espíritus"
     ]
   },
   "boot.42baa0": {
     "source": "5fd3d1d20b5733a74d2a234ac76d9641f415cff90319bafea1bdd07bbf514cfb",
-    "state": "draft",
+    "state": "approved",
+    "review": "69da81ea1cd9b9355c23f07ca3e810b9db5dfa1eb8685ed444439d227de20147",
     "paragraphs": [
       "Tales of Phantasia - Batalla de subjefe"
     ]
   },
   "boot.42bac8": {
     "source": "7c0879d62a64d2d87ed81f33f2f31aa70add8973790ccceb8666655beffd5347",
-    "state": "draft",
+    "state": "approved",
+    "review": "df788d0d687afa65594dbcbf64ef764f7533c6738497d3e9b28cb24f963cc9a9",
     "paragraphs": [
       "Tales of Phantasia - Batalla normal"
     ]
   },
   "boot.42baf0": {
     "source": "7667a7c2d436fd1b66ebdfbbe463899d1434fa4d4bb4ce0095127a6de2a31172",
-    "state": "draft",
+    "state": "approved",
+    "review": "f1f7f830790ba8e82413e43d869cf4ba5c5410809050d2a13d623a52483cf84a",
     "paragraphs": [
       "Tales of Rebirth - Batalla normal 1"
     ]
   },
   "boot.42bb18": {
     "source": "20aa7bf70252c511368539007d5ce3b68880a6bd2facb7a773078e59ea94b010",
-    "state": "draft",
+    "state": "approved",
+    "review": "221df9d63b5795eb22019288a09966244ce0b6457d022a4057284f2487c79365",
     "paragraphs": [
       "Tales of Rebirth - Batalla normal 2"
     ]
   },
   "boot.42bb40": {
     "source": "07428c366583d60cfdefe061d2f83ad017642ceb86a73af9834d0e4a266b9098",
-    "state": "draft",
+    "state": "approved",
+    "review": "c2b017e011382b6ef441480b02b562c5779c110d42758f80ba6a72e2f05778ca",
     "paragraphs": [
-      "Tales of Rebirth - Dominio de Yuris"
+      "Tales of Rebirth - Batalla: dominio Yuris"
     ]
   },
   "boot.42bb70": {
     "source": "ee4f0f92315517d4f237c4f3aa35ba4372bef75f0edb2159d19caf1a4939ca05",
-    "state": "draft",
+    "state": "approved",
+    "review": "2dba83434b779c0cabd36bcdd8768336e0e864bc3555403f5160ca3a7ff039b2",
     "paragraphs": [
       "Tales of Symphonia - Batalla contra ángeles"
     ]
   },
   "boot.42bb94": {
     "source": "1caff48cfde6d2a3a3c24b06b2fac32c384b451b26dcc33b73d1657e88a81fae",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0e1c2be3fc553aeebc99d4e19b26a866d580cfb389b46de9a94fe2cccd7d4b0",
     "paragraphs": [
-      "Tales of Symphonia - Jefe humano"
+      "Tales of Symphonia - Batalla de jefe humano"
     ]
   },
   "boot.42bbbc": {
     "source": "8212b0bbdb7189bac4a6f33f258458ce6ecc45ecd9687c407fe198696355144f",
-    "state": "draft",
+    "state": "approved",
+    "review": "8d40633bc248f936ffae970d8fc33cdb7ca059280175ecdf9e2b50639d25ab52",
     "paragraphs": [
       "Tales of Symphonia - Batalla normal"
     ]
   },
   "boot.42bbe4": {
     "source": "b6ab6ce2b39e6fff48a1e3bbe4a2a09efbf48454f8daa37487218da3a5b763a9",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5da8c9bf22f928b1f70a320c83725f0c334907f3c25982a6dfbee28d75772c8",
     "paragraphs": [
       "Tales of Symphonia - Batalla en Tethe'alla"
     ]
   },
   "boot.42bc14": {
     "source": "04dba60a18e4c1950d57275eb084e0400e906a1bab4ca6dcec5623418c54b5f7",
-    "state": "draft",
+    "state": "approved",
+    "review": "bfdf564151e8dad4289bc707740273bea996856d4da16b9411b8ced0e19a08fe",
     "paragraphs": [
       "Tales of Symphonia - Batalla contra Kratos"
     ]
   },
   "boot.42bc3c": {
     "source": "7616a59eda64b4b6053928d238b2ec7bbf13de833b9d113c8a37262d2007f2f0",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e2e1f75743d4b6a5ee7e9707b8dcb26aafcec951e5d1cd6778de3893e6b209d",
     "paragraphs": [
       "Tales of the Tempest - Batalla normal"
     ]
   },
   "boot.42bc64": {
     "source": "ff278d6cb4946e7d37bc1a26eb42c6dc78e3e4193e980898a367c37a9033036f",
-    "state": "draft",
+    "state": "approved",
+    "review": "96dc5cd75f2e8d21d99b8a7c097c12f60631897ca3c862aab5e571b335f6c37c",
     "paragraphs": [
       "Tales of Vesperia - Batalla normal"
     ]
   },
   "boot.42bc8c": {
     "source": "1b1ba703790f291c4a15269c45a296013f103eb3b7094c3c6083ef4069310198",
-    "state": "draft",
+    "state": "approved",
+    "review": "02962470fc8eaf74779753826eefaf25b57c5008f7d30563b17ca2adb95105bf",
     "paragraphs": [
       "Tales of Eternia - Base de enlace"
     ]
   },
   "boot.42bcb0": {
     "source": "4f6ce937a02a0e15521bb14d716626039e9237fa87df6b60786c7216fc2ecd8b",
-    "state": "draft",
+    "state": "approved",
+    "review": "69af9bf178606b4e22dd150ff01af9878f8a453d173d7fa1fce306cd8e3b0181",
     "paragraphs": [
       "Tales of Eternia - Cabaña de Chat"
     ]
   },
   "boot.42bcdc": {
     "source": "4ceae1cf282692e717b45d8bbd174cbc3a8a06503ed49f3d8c18a47c1cca2187",
-    "state": "draft",
+    "state": "approved",
+    "review": "91455b4f4ea7d26604941e15aba0dbfef937bac61d10de191b73972ebf4a2fcc",
     "paragraphs": [
       "Tales of Eternia - Van Eltia en travesía"
     ]
   },
   "boot.42bd10": {
     "source": "f8768029a8968f17ffd916ec23fa7d091b107a73aa52aa1ffc1bd2869cf8ebab",
-    "state": "draft",
+    "state": "approved",
+    "review": "a9a5cc3b2643ed1d19ffe74e0fce6e11e3f4d10e7fdae4ed31106f0d3e826858",
     "paragraphs": [
       "Tales of Eternia - Interior del Van Eltia"
     ]
   },
   "boot.42bd40": {
     "source": "5f8871956b57979d46a75f698ed7a54a72f9dc438fd3489a14e8a3c912eaccbe",
-    "state": "draft",
+    "state": "approved",
+    "review": "b650e70dae5101c87ee55a5d9d29df58fe09349894cfc9fc3332d9198ce7b105",
     "paragraphs": [
       "Tales of Rebirth - Tema de evento"
     ]
   },
   "boot.42bd64": {
     "source": "bf955820039737762e2ad3c35ae53c4ae8d6b1672ff0dc3ef1f8fac80f212cf5",
-    "state": "draft",
+    "state": "approved",
+    "review": "423b3916eb9bcecb8acce7f57dbb2ad57e777b572492586eba8709ba4149fc01",
     "paragraphs": [
       "Tales of Destiny 2 - Tema de Barbatos"
     ]
   },
   "boot.42bd98": {
     "source": "345714520c59286f7793962c0abf4724df06dcab8d0233665454e456b33800cd",
-    "state": "draft",
+    "state": "approved",
+    "review": "5c834315ae2089127d7662e2a08a0d3d0cfa69133c217df8b71ac77fc1a4a322",
     "paragraphs": [
       "Tales of Symphonia - Tema de Raine"
     ]
   },
   "boot.42bdc8": {
     "source": "52fd0e10908090e541cad48a82bf7a05c4295382d2eb1d2a2873ed2490faa3e0",
-    "state": "draft",
+    "state": "approved",
+    "review": "5570a9571829b81720b95bf18dd51b02d18aadfa00e529690b6a0e78302d8f56",
     "paragraphs": [
       "Tales of Symphonia - Tema de Zelos"
     ]
   },
   "boot.42bdf4": {
     "source": "969c561c5bf612d9796529125c10b67b12b84bfe480e14424761b0b57e4d151c",
-    "state": "draft",
+    "state": "approved",
+    "review": "a10c4131617786563ff53061bb49b457486bdd676aa6e67c3648cc5e8ae9e2cd",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Gede 1"
     ]
   },
   "boot.42be20": {
     "source": "ee0c50fcb319d34e6d006b1cbb484e23e4e806807dfce0ac99ceceefb40c31b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d68519db9fa310c6a0edc057a2ad42f10d7a99b90223cc465090f26215bda3e",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Gede 2"
     ]
   },
   "boot.42be4c": {
     "source": "011304994d3d882380c0c7b029713e3352931e5eee5449d0fe8c5a4f0f3c095e",
-    "state": "draft",
+    "state": "approved",
+    "review": "14dc6eb505b0474c54c4a2bde116629580d4fd0d3db28d83742a41bde6b084c4",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Panille"
     ]
   },
   "boot.42be78": {
     "source": "be68c4a4ea0888e7dcf58934a1083c4ef2d9a349998f55d30b503851ac5c44e0",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f8112f7da1a260af15f6a740ebac4300c663f3997c40273fc0a8765aef82e4e",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de evento"
     ]
   },
   "boot.42bea0": {
     "source": "a979af96069d0e449a1d5e887b48c432183fd8eb8bdce2109dfbbb18a350f527",
-    "state": "draft",
+    "state": "approved",
+    "review": "a109bbe79e11bf20486f47906b1cf12ad9243351b29d6f4bbf0b429291db5b61",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Kanonno 1"
     ]
   },
   "boot.42bed0": {
     "source": "ba40be6dad981eafcc0f49ef998e2cdb6039168934d3e4d60792c8577014620b",
-    "state": "draft",
+    "state": "approved",
+    "review": "6c943103477f9bcf08ab9c7a11085e43bc3f230cff35e523194ab3384f7f90fa",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Kanonno 2"
     ]
   },
   "boot.42bf00": {
     "source": "0cb80298ad956e1330dfc3ff3b244257adcb2dd9d47459786c1b0d3e6dc3433a",
-    "state": "draft",
+    "state": "approved",
+    "review": "8af016d8d3253895a6a0d203fa84dee7a67a1ffdf5844ba0141f6e586b45031e",
     "paragraphs": [
       "Radiant Mythology 2 - Tema de Kanonno 3"
     ]
   },
   "boot.42bf30": {
     "source": "a635b4ffb204d26daea08633a6e28119d914184a13f16b0a89c87855683893f3",
-    "state": "draft",
+    "state": "approved",
+    "review": "960beca3b59a92a71144546c47bf41d7b550204622a2a33be4afca6a6247ef8c",
     "paragraphs": [
       "Radiant Mythology 2 - Pantalla de título"
     ]
   },
   "boot.42bf58": {
     "source": "74892400225975563efb288455af176778d007c21ac5d158d75e847dfc534c48",
-    "state": "draft",
+    "state": "approved",
+    "review": "cba9a94064ba498aaeef7b0a50600e521836b9b2e01c83e8ffe337d91a5284c6",
     "paragraphs": [
       "Radiant Mythology 2 - Creación de personaje"
     ]
   },
   "boot.42bf84": {
     "source": "a3371ac00385dd29a89641c9fd20e5da331312a447d0449280fc6180066bfb11",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a61e770d361b75b3f1261e6a2ffc24ec7015388fd67a75748819f60b93bb1b8",
     "paragraphs": [
       "Radiant Mythology 2 - Modo extra"
     ]
   },
   "boot.42bfb4": {
     "source": "df2a36a0e8c78126995abfe00e3e71e34362278dde89675d75de54401cc1693b",
-    "state": "draft",
+    "state": "approved",
+    "review": "157739d1ef174fbf7eb9c8062b769ac39d46d47227f3314953025c4f75fec806",
     "paragraphs": [
       "Tales of Innocence - Batalla. Arreglos: Kazuhiro Nakamura"
     ]
   },
   "boot.42bfe8": {
     "source": "6342030b040ec58601033e2cbe7a4d07ec234c805e8e280ee1bd00142fb0e5f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "2f5e223cb63d32873be3dcdb014825740cee77a6cad6d5f8a7d06d4238c4eedb",
     "paragraphs": [
       "Radiant Mythology 2 - Mazmorra (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c028": {
     "source": "d54223ccd7a59df0dc4533d5314c88f40648dd7362b6724efa5b41865acbebd8",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a88a0a5de9178d49354f32c3d6f2ca359a16974a6b9864f4897377bbd107669",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 1 (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c068": {
     "source": "5ed4860aaa1c63aa5cbebdc00660bd5291bed851f3737ac28b1038207a0dbbb2",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0145017b684b73834d7736f2b0ef2c3f6ab24170013a67c59175bed74b3b5bb",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 2 (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c0a8": {
     "source": "5b097da322016ced229c2ff9d3197533f4f8e744b57105557ff7c27cfff5ecd0",
-    "state": "draft",
+    "state": "approved",
+    "review": "6c58fea25f45fc7238fc16ee4cb92104c1bb0b7d6282977f74ae2109249e5b8d",
     "paragraphs": [
       "Radiant Mythology 2 - Subjefe (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c0e4": {
     "source": "4a7d1221b49b3156c86ff045add5238879bcb6cff7b3ef62d90a2b31d05460c6",
-    "state": "draft",
+    "state": "approved",
+    "review": "3ac973af34f00bac4ceb00dfcefbfe5ea8f7b6e72498caf8c04438cab1bbbf1b",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 1 (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c124": {
     "source": "06f2f1dfec821bf54fa2d4eee3fa29a1916bd1a872d3d404c9712b87578fe903",
-    "state": "draft",
+    "state": "approved",
+    "review": "5bfe9c1291eb657a0dc81edc3198e6c11b1cf08eb64ced4e86b9d76c196bb3f3",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 2 (Kazuhiro Nakamura)"
     ]
   },
   "boot.42c164": {
     "source": "b5bd45b956e52d96e128bec65c7a6a0a8133078622297026556b4512d36f283f",
-    "state": "draft",
+    "state": "approved",
+    "review": "9823b51d14b0d026a8f0cc3b182b57d95340bcf9809028c8dd7869b958fbe4e8",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 1 (Go Shiina)"
     ]
   },
   "boot.42c1a0": {
     "source": "c72ac9a02f89741daa5acbe4a672360856951b10aef314636a3f0c84bc04dee7",
-    "state": "draft",
+    "state": "approved",
+    "review": "ecd2e42bff91e87b1a47f049232aff4b1f1b7bc5c1256aaa2fca474d97182c0b",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 2 (Go Shiina)"
     ]
   },
   "boot.42c1dc": {
     "source": "63661e11d5dfe69a94b58ad2ffd792027622e5c7b383698667d7d62cf8857aaa",
-    "state": "draft",
+    "state": "approved",
+    "review": "5793c2b798e9ce48495648d744465ae3e4b587e6e063242a97823e9cdaef4551",
     "paragraphs": [
       "Radiant Mythology 2 - Subjefe (Go Shiina)"
     ]
   },
   "boot.42c218": {
     "source": "032c8e82a03cafe0ef34d6472d8d84bb27fc6fe5ed757988ed48f51ff8647c58",
-    "state": "draft",
+    "state": "approved",
+    "review": "f32a3c0e8b4f9d05eb65d0be258f9aca581edd772f1bfa2fe3a63f676d98a283",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 1 (Go Shiina)"
     ]
   },
   "boot.42c254": {
     "source": "46112bfc8d3e6ffe9f5dce5a8c31e8ee07e4e38d36ee306c5fd957d3789a7d51",
-    "state": "draft",
+    "state": "approved",
+    "review": "8ad302cbfa18c601eab71d599a235b4a81428862364ec0e7d807ae4fe84e8a13",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 2 (Go Shiina)"
     ]
   },
   "boot.42c290": {
     "source": "42fcd41b6a0afc6d1d74d3b777411885dbb3807faa3462a43f5e58e6fe4b4633",
-    "state": "draft",
+    "state": "approved",
+    "review": "84f4300e088effa8c9b7613956307e4ddc2700ba14213a31e1f63db9359d1f80",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 1 (Motoi Sakuraba)"
     ]
   },
   "boot.42c2cc": {
     "source": "9fd8f7ddb664888c27a53bd82126d2bc7538725c63b8edd55736b6160eaaad87",
-    "state": "draft",
+    "state": "approved",
+    "review": "9571b4d1a92737afc9692621dceeb77dcfece92d4f7cbe744025ee94c3e5d5ae",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla normal 2 (Motoi Sakuraba)"
     ]
   },
   "boot.42c308": {
     "source": "8aff13712616b1ab96711a47e348afd561429b25b1b50925f4b2680505496bf9",
-    "state": "draft",
+    "state": "approved",
+    "review": "31a709b1a02ede42939e837166960be0564552d1afbc4c22a2cbafb69c7ded24",
     "paragraphs": [
       "Radiant Mythology 2 - Subjefe (Motoi Sakuraba)"
     ]
   },
   "boot.42c344": {
     "source": "9230d8a82edf2a1c72832381d18804844cba11b114e592e9e1e8972086d31327",
-    "state": "draft",
+    "state": "approved",
+    "review": "30e51fe953b481f6e4cb7e2177e77cd403dbc71a0331c5658733d4b05beb586d",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 1 (Motoi Sakuraba)"
     ]
   },
   "boot.42c380": {
     "source": "1541b8db0482c5a0de8ea93a40d839f948a10030b9c08168badd0cb6dffe13be",
-    "state": "draft",
+    "state": "approved",
+    "review": "3cc75634e394db55598defdbb3caccd7c614fe3b71a7e5d776adbb37941f6996",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla final 2 (Motoi Sakuraba)"
     ]
   },
   "boot.42c3bc": {
     "source": "cf6f1e336209c9a1c7cfc8e3bc3db7fc9c9b06c2c4c904b022b416c77c068b4e",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc01ad6d200dce5de199453b3d85bf64c63099f1f1e0fffd5eda2d08860ee06f",
     "paragraphs": [
       "Radiant Mythology 2 - Batalla Radiant (Motoi Sakuraba)"
     ]
   },
   "boot.42c3fc": {
     "source": "b36f8f7fc471071fd6750096af7f1e5b953a83e0e5d49ebdb828866d474841e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "a505e5a8327d70f782dda75a089b838863c419d62e6f0a9b4bb3b8bb32869ae3",
     "paragraphs": [
       "Tales of Destiny - Arena"
     ]
   },
   "boot.42c420": {
     "source": "6895a8f150a3249c7a68c7ec670c5cd2726f473d9bff1a0e7c100a333159943a",
-    "state": "draft",
+    "state": "approved",
+    "review": "e3f4482802d5b6908f596d6b877b2a431f9d9eb7e2afd7c539026448200f3f30",
     "paragraphs": [
       "Cota"
     ]
   },
   "boot.42c428": {
     "source": "7912a19ad97fae75cd284451e97991789d8f016738ad32055233f3830f827bfd",
-    "state": "draft",
+    "state": "approved",
+    "review": "3bb7cf7bf958b52c85e55fffaaff063b36e330d3aa6224765e348b023b7f15e7",
     "paragraphs": [
       "Manto"
     ]
   },
   "boot.42c434": {
     "source": "cce3e31230502e5a448baf7def2460583cd00142f4d195b9d3b63609fe4b2874",
-    "state": "draft",
+    "state": "approved",
+    "review": "e3f99d178fac597cd6ee81e8dd7f86ad893c2d2c69ac97d682e0fff23c9b23bc",
     "paragraphs": [
       "Gorro"
     ]
   },
   "boot.42c43c": {
     "source": "dfbf5f77bcea93da1308772d99051a59b498bd9011850beea051d638407e20a5",
-    "state": "draft",
+    "state": "approved",
+    "review": "a6e95fba716f4b61d6e04efdf8d3ad9859eec8a5aeecd73a9b48124d272f84ba",
     "paragraphs": [
       "Cara"
     ]
   },
   "boot.42c44c": {
     "source": "164eaf607887fe0035cfdb830733b98ee23a19767329ebefc7ebe8cbbaafef74",
-    "state": "draft",
+    "state": "approved",
+    "review": "9194819ca80100751274fdc5bcd33a1864544d11d7ce08e58b872023265d0ba2",
     "paragraphs": [
       "Botas"
     ]
   },
   "boot.42c454": {
     "source": "f9da51749a1134e422d85f85975c9946c68aa414584246f511c7888007f7c483",
-    "state": "draft",
+    "state": "approved",
+    "review": "e259e355de9402ccffc73aeb8a04962036873c15a3806c55fe94b8e56946b64b",
     "paragraphs": [
       "Cueva de Amer"
     ]
   },
   "boot.42c464": {
     "source": "93a7a219d77471a35bfb3a2e3e0d8e07940a6b452f5becc2dd2f135fd4461706",
-    "state": "draft",
+    "state": "approved",
+    "review": "2bf70bb7dd3e9dda07baffe3c9408a31ea098e5edadf20765497fd8728866372",
     "paragraphs": [
       "Niata Monad"
     ]
   },
   "boot.42c474": {
     "source": "a38d8eae82212163bfacccb630ceb7ef66cacbac59930c36c862af5c0a8275da",
-    "state": "draft",
+    "state": "approved",
+    "review": "a36e2bf79d1808fac27338037a233ba47bc9029583d01977ac996dc9421fab32",
     "paragraphs": [
       "Nido Negativo"
     ]
   },
   "boot.42c488": {
     "source": "8908993b84bc9511bb066d9c334ea9d34aedac97aec975df0b4aac761e1dfb4d",
-    "state": "draft",
+    "state": "approved",
+    "review": "e11acf3929f8f7dba83fa7ad54313d3408925aaba244e704323212e4542ab712",
     "paragraphs": [
       "Arena"
     ]
   },
   "boot.42c490": {
     "source": "b2b5a54d21837c2b39b3c2ed55e0eb1c58eedf976abf23cb87fd88e28c825f8d",
-    "state": "draft",
+    "state": "approved",
+    "review": "03be970ce4b608cb538021d4d13ad4ebf299cfd869efe4ad913c943a7ae3f0dc",
     "paragraphs": [
       "Faltan %d niveles para equipar."
     ]
   },
   "boot.42c518": {
     "source": "306771552abd1efbdb460f627c5619ecea200fa2c34607609013a2f6deb83d88",
-    "state": "draft",
+    "state": "approved",
+    "review": "754f73c31bb58ab27733eea3e9aa0e4a84720eaad9005f9dacc183fccc36fb7d",
     "paragraphs": [
       "HP/TP +%d％"
     ]
   },
   "boot.42c528": {
     "source": "5837010803e11176c507c457a12e9a830a511ed4e6bbfe9c60c7eb49454d2b52",
-    "state": "draft",
+    "state": "approved",
+    "review": "04f832a656e3edb89d91100743404f9c1c7a61d975b5f16f233f015c0ed76fe6",
     "paragraphs": [
-      "HP+%d％,TP+%d％"
+      "HP+%d％, TP+%d％"
     ]
   },
   "boot.42c548": {
     "source": "d36dd8bed08b65f1d1223115395708562c6e8e37a3c4f9d39f82e6bef75ea4da",
-    "state": "draft",
+    "state": "approved",
+    "review": "a869724adef3a73d716b1361c05c8f75caacee4c46f8fd596d4e254a26b655e9",
     "paragraphs": [
       "TP +%d％"
     ]
   },
   "boot.42c55c": {
     "source": "0914371d5a16285d2efc4c31db243caf10226f8513a0a2c3ffaf791ff6ef8837",
-    "state": "draft",
+    "state": "approved",
+    "review": "d60a67b8076e66c09582ea209c7ccb9cc1175022f473f60bbc150ff54f369d34",
     "paragraphs": [
       "Débil"
     ]
   },
   "boot.42c568": {
     "source": "78f9180fa76cc961b56031a140dff018c98632c10ea8008b039b478728245342",
-    "state": "draft",
+    "state": "approved",
+    "review": "a76ab3fa3d8f3f00770281a77c21afac6c5f7d2a5f5227f6a17d7d3b40f09f13",
     "paragraphs": [
       "Mareo"
     ]
   },
   "boot.42c574": {
     "source": "0c6c3f384dbe311f215ec14cebe826fad46708125f6e7e211cc8b3d4aa2d4ad8",
-    "state": "draft",
+    "state": "approved",
+    "review": "d5fa70300402f618b4fbaf148d0d2c51cac8baf43a2e0f313b5d464519a9ed65",
     "paragraphs": [
       "Sello"
     ]
   },
   "boot.42c58c": {
     "source": "b571766e977cb8db246ea93c35c683847913e831f7ece09ebb85f6a1510c3447",
-    "state": "draft",
+    "state": "approved",
+    "review": "2950176fcad140fb4e4fda6485915e2a06a139a59a0eaa84a312146e8387c132",
     "paragraphs": [
       "Helado"
     ]
   },
   "boot.42c598": {
     "source": "527906ccb00682536481c6ef629afcd82ccb3c1b3cbcd598e68865b3c1a7fb58",
-    "state": "draft",
+    "state": "approved",
+    "review": "c21c53cfe62f44d642ec9dddc763690c4d1e8bf58d873011df1f232e4ddcc4ad",
     "paragraphs": [
       "Piedra"
     ]
   },
   "boot.42c5a4": {
     "source": "890b0f738df1c57aeb77981a9b36bea6817a086be6634bb71b15fe0a103b69a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "30156831fdb4b88369d99514edd683dcf8beab6195e95d7932762347e5cfb18f",
     "paragraphs": [
       "."
     ]
   },
   "boot.42c5b0": {
     "source": "117f57fd19baa35f37d81002e2ef90bf6f7f3d1b2a09511300507e40dc6b0cb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "17e907ce7977b979e26e55877b6b564385925128cc65d8a8ae21555a734d46e4",
     "paragraphs": [
       "Caído"
     ]
   },
   "boot.42c5bc": {
     "source": "eabb9f8c32f91ef28c438dcfb3a3d79ecbd6461d4fffab0a32646d9b56db399d",
-    "state": "draft",
+    "state": "approved",
+    "review": "16226c25d7fa3ca3a75b0a3b60ddecdb27605247d11ecc44420e82c78ef8b5cf",
     "paragraphs": [
       "Pericia: %d"
     ]
   },
   "boot.42c5cc": {
     "source": "c9db8cbfde2fad8c95497175bb257748f2622916d5256c48e5dc155264c91423",
-    "state": "draft",
+    "state": "approved",
+    "review": "9deb3c347b0e7fb88d40ad46cfd11b4b6ddc369150cd990c080ce83ece8fc0c3",
     "paragraphs": [
       "Muestra texto despacio."
     ]
   },
   "boot.42c618": {
     "source": "e789a53aa4287434600f25dd3490e81f33058928ad3ac6e3b1407e57f4f10eda",
-    "state": "draft",
+    "state": "approved",
+    "review": "22ad35b022cf6534b99624275ded05032cce61196630841546a25bfdb961ae02",
     "paragraphs": [
       "Muestra texto rápido."
     ]
   },
   "boot.42c638": {
     "source": "ea08e44e1e5a54aaf8300dddb8a5cdb37547a056dc89fdcba58e4de9b75288e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "366e990be8b946aa3e34795016a676c52ed2e9619c3b5a145b310efe5ff94c65",
     "paragraphs": [
       "Muestra todo el texto."
     ]
   },
   "boot.42c658": {
     "source": "b65c71d29d1447308bc0fe7aa921b8d67b73e2c3ce408b35afa9bcc0154af3f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "5eee8307e5c0339adbc7c6c09f2e0e3ba1daaf4a6743cd16660e1f8e32224b43",
     "paragraphs": [
       "Dificultad normal."
     ]
   },
   "boot.42c66c": {
     "source": "4d732faadd3526f77e81a68aabeda1f2402451975879e8b8a731dc9ddbbf4c51",
-    "state": "draft",
+    "state": "approved",
+    "review": "e1021d68bb870064b81d2a390184ed095895312cacfea496097982ed4f2f7482",
     "paragraphs": [
-      "Cambia la dificultad y la tasa de objetos."
+      "Cambia la dificultad y la tasa de botín."
     ]
   },
   "boot.42c6a4": {
     "source": "e8130a31505cb56bfa3db12ae05ffcd7f0e43e842ac0a9eadd9b4e7b70dcdb8b",
-    "state": "draft",
+    "state": "approved",
+    "review": "158f2a96f6f460dc14185de396b7413c3356fdf6bc0c2ba41ecbdfa6e0ca0ef1",
     "paragraphs": [
       "Cambia tema de lucha."
     ]
   },
   "boot.42c6c4": {
     "source": "8f01c6b9dce8a9684d45de0c2afe4ee45dd15e6dab07a01fd20259edfd1888e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "279efbd7a152d3273bac4aa0a9e4ec43e50128c79ac59bd6ab0df168c45bfa38",
     "paragraphs": [
-      "Cambia tema normal."
+      "Cambia el tema normal."
     ]
   },
   "boot.42c6e8": {
     "source": "a09a594d08fecfd9a75422b24aca4d1b389f67341d3ea918ba34effdd2ad1b16",
-    "state": "draft",
+    "state": "approved",
+    "review": "e2b42efa44b1599db5e661d4fa20a988f7c9ec9d5773b590c1fd699d110812e7",
     "paragraphs": [
-      "Cambia tema de combate normal en la historia."
+      "Cambia el tema de batalla normal de la misión."
     ]
   },
   "boot.42c720": {
     "source": "61ead97a7e1740fc90c9f22e8e87b0b431f5de27fcefe6b93527dd018ccacff3",
-    "state": "draft",
+    "state": "approved",
+    "review": "0b0f776f886141699e1d1ffc590e5b43d34e821caedc8291e7da9f8a76cab0c8",
     "paragraphs": [
       "Cambia tema de jefes."
     ]
   },
   "boot.42c744": {
     "source": "d6e4b4a1a59303e963c75a02c12eeda20000549ab80d8e353ff5035650b581d0",
-    "state": "draft",
+    "state": "approved",
+    "review": "cbfabefbfd783cd93c735af07b7ae91698cd9ad8586511c4da93c41ab5957776",
     "paragraphs": [
       "Cambia tema de lucha final."
     ]
   },
   "boot.42c768": {
     "source": "d1c77ae16da436b8a8542c78e0d1644bcd9969923cc12eb21a18e7a653b7a77e",
-    "state": "draft",
+    "state": "approved",
+    "review": "048d2e687da8ace317ca9ea2def3e289c02113ca6d61e6fafa6917c3b5f0d3c6",
     "paragraphs": [
       "Voces de personajes en combate."
     ]
   },
   "boot.42c794": {
     "source": "e26faaef1cc484ba26a2a0b9f36212c72f7902bf4aa6bc152719788141849518",
-    "state": "draft",
+    "state": "approved",
+    "review": "202422c2d8b69e0ed73ac113934b2e29249429a5feb4015cb5840d7549d952a5",
     "paragraphs": [
       "Sin voces de personajes en combate"
     ]
   },
   "boot.42c7c4": {
     "source": "ebdbe315c33bfc081dbd1127a2e71313dcaee612f0c2fbeeab6e985574b389e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "28e1132f121b8415d93beacf8fa0c9ddd822a30909c1e8a060ccc650d8bc49fb",
     "paragraphs": [
       "Reproduce voces de personajes en eventos."
     ]
   },
   "boot.42c7f4": {
     "source": "5ba5cb8816023898b12e3b351a2f6c4231712a452e842b6045a4c729fb4b7107",
-    "state": "draft",
+    "state": "approved",
+    "review": "770b387340d10e1da8317443f9a71ea792fde5084eea835e573c8a2b0a13362a",
     "paragraphs": [
       "Sin voces de personajes en eventos."
     ]
   },
   "boot.42c828": {
     "source": "1b8059f385db63ec1584059c3b164933f5ed05d3a44bcd3800f7366b496ed486",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e22288854a92a3f6e0e4102baae6d6c5d42ef913c84ba2ac946f1944f840a20",
     "paragraphs": [
       "Activa cámara en encuentros."
     ]
   },
   "boot.42c850": {
     "source": "0e13e53ae59eaf4e46cacba4cc165ac14d4e3442f107ed7cf3603f74780d8a00",
-    "state": "draft",
+    "state": "approved",
+    "review": "7428dcd9e58cbcaf384eb1f088b07251b5bdaa281265d4f51793349d7fb7ad1c",
     "paragraphs": [
       "Sin cámara en encuentros."
     ]
   },
   "boot.42c87c": {
     "source": "21ff213115f1d4daa8196bd6053edd728bfdb0bf648fe579645d1df725199107",
-    "state": "draft",
+    "state": "approved",
+    "review": "838bbc4579a6c53bea454545063b5d1a488a6bd2c697d2bcf8a16effd4405c42",
     "paragraphs": [
       "Mapa de mazmorra por defecto: vista amplia."
     ]
   },
   "boot.42c8bc": {
     "source": "6c255b1b45fe3d7bbc82c2658c8c3e1b8a5ea8fd0af5427d05da82b2502f8ff5",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e7b2eb6bb1eccacef34c5ff017639a65b9d5248bb004ef6ce0b20accfde2f82",
     "paragraphs": [
       "Mapa de mazmorra por defecto: vista media."
     ]
   },
   "boot.42c8fc": {
     "source": "0c8b8b618888ace73d66b4dc601cbc00417cc8249d321360e929ea414279ec10",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce051bca992db613f6eaaaf84cfc620fa68e33299da7019852539bedb30c865d",
     "paragraphs": [
       "Mapa de mazmorra por defecto: oculto."
     ]
   },
   "boot.42c93c": {
     "source": "4cedeb3cc84dc8570aba073d9547dc2c7d9c6b4a3ace815976fe2c2c6ebc1cf4",
-    "state": "draft",
+    "state": "approved",
+    "review": "5c6131004cdeb44d643aadc33627ac09a0e8ca1806a1d84960b1c1d27a80022c",
     "paragraphs": [
       "Cambia tu nombre."
     ]
   },
   "boot.42caf8": {
     "source": "65723ebed5815486eb43aa4ac53da59c29880022e503af918dde4205b6d27ef5",
-    "state": "draft",
+    "state": "approved",
+    "review": "46e1e8988cb753360f4795355c68c28ae4c390dc831ddab4fae26ac4a840b123",
     "paragraphs": [
       "Sí"
     ]
   },
   "boot.42cb00": {
     "source": "ae57f9b07c8f8b54cc12434cdf370deadf48775741db09cddac226c12650a1da",
-    "state": "draft",
+    "state": "approved",
+    "review": "bdbb81f970af9e3f935188e3a135dc14bbb6f167a5afc238d0457be8831b1f05",
     "paragraphs": [
       "No"
     ]
   },
   "boot.42cbe4": {
     "source": "5352482b439303b018025a51963217459dabde67075bad6f5a1d6bedf5c97039",
-    "state": "draft",
+    "state": "approved",
+    "review": "17ef0e1dc93c6c417035d922161cb8f635582e78c672c898cb33740f160952d3",
     "paragraphs": [
       "Atajos"
     ]
   },
   "boot.42cbf4": {
     "source": "6be7422d1f330a467645a809b28c4353438f9f208858f2b6ca9af1a638c39a4e",
-    "state": "draft",
+    "state": "approved",
+    "review": "efea49bed9b921a354936438fc370e1983024df6137c260c568e51ec1e163aa4",
     "paragraphs": [
       "Al Van Eltia"
     ]
   },
   "boot.42cc38": {
     "source": "0b35cec974e21dfaed0c3d343e173a4ef4556ef3831070fb979b407c2a24faff",
-    "state": "draft",
+    "state": "approved",
+    "review": "6f3f6c41bc9e78eba4face9555f35b4d76547271bfa45f6f4da352186be7e7e7",
     "paragraphs": [
       "Ya puedes viajar a %s."
     ]
   },
   "boot.42cc58": {
     "source": "024b5d51b426b558e25d9dc7d4bb641d2c97b1f98d6123541b198cdf0fd19428",
-    "state": "draft",
+    "state": "approved",
+    "review": "bde68aab7fa5e3f7b669d3e26fd34ea279a8d8180683dfa098dd9974dd31da06",
     "paragraphs": [
       "Al Van Eltia"
     ]
   },
   "boot.42cc6c": {
     "source": "7cdd6b613b737386f077a14d69a0a79b96d8563c9c1a14d435e96a4e38292516",
-    "state": "draft",
+    "state": "approved",
+    "review": "388b2d5584c4b4ebd5f635ffe3b381e7f7573605c4ddc78f0f32219b0d9981dd",
     "paragraphs": [
-      "■ Datos"
+      "■Información"
     ]
   },
   "boot.42cc7c": {
     "source": "171722fc30a2a68e74c2cfcb1e78a2a1e929b482b324b83c8e060dc8649e872b",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd1c9a302f7f7dbdf095646b98bc37458d912559aa7dcc3ceb0ab7822ee4e7bb",
     "paragraphs": [
       "Elige mazmorra de destino."
     ]
   },
   "boot.42cca4": {
     "source": "a151038c1bb614ac8ee753e53ab92c96c0b1ad8852ebd8f14bea0f6ffa069346",
-    "state": "draft",
+    "state": "approved",
+    "review": "f2680ca31a40c840b305b10d00aae4102285da8ad9b279d80e507edab5df3661",
     "paragraphs": [
       "¿Volver al Van Eltia?"
     ]
   },
   "boot.42dce0": {
     "source": "ee19a13835b45536487b7453b39922aaa33ed8a13691368a73d07e30ac86ff59",
-    "state": "draft",
+    "state": "approved",
+    "review": "4511d3a6ab04cb703bc569c6a2548d79b8041bd7d1dc07fef7ee5ce051a137a5",
     "paragraphs": [
-      "Nuevo título: \"%s\"."
+      "Título obtenido: %s"
     ]
   },
   "boot.41e4d0": {
     "source": "3267ed0c58b533602a8719a20eda8327bf92e8ce7b3bb3a6436c2e558a23d6a2",
-    "state": "draft",
+    "state": "approved",
+    "review": "4efd260f73aa68b3d078faeb81e5451577b7b383d209b9735075245ada884f9d",
     "paragraphs": [
-      "Puente"
+      "Timonera"
     ]
   },
   "boot.41e4d8": {
     "source": "b8d3457335d9efbdd3657967ebb712b319782153c59b35e1772a8070a67506f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe1e5975ae301f76df224da87f3a4b76605975322e464ba00d1adcca10d0d65a",
     "paragraphs": [
       "Cubierta"
     ]
   },
   "boot.41e4e0": {
     "source": "29cc44061d9684b2031c77a55f054e9ef5baafd653e03fd70eef16ce704da847",
-    "state": "draft",
+    "state": "approved",
+    "review": "ca4b42c6cb359b2f7785430d5a952e6ae1685fa3321bec8ab8158c3ddc29f580",
     "paragraphs": [
-      "Salón"
+      "Vestíbulo"
     ]
   },
   "boot.41e4f0": {
     "source": "880c076c0a65dfc1bd77237413febe703dd89d745b1367cc5827ab83e251e465",
-    "state": "draft",
+    "state": "approved",
+    "review": "26edc4c772016d137943535f7cbd421a7913863f33f23ef3888297f54f2b8eaf",
     "paragraphs": [
       "1F Vía 1"
     ]
   },
   "boot.41e504": {
     "source": "07080f99d73fb22998108b06ca64f22b6fdb4c1bf7fb16682a7ed60edd3ba64c",
-    "state": "draft",
+    "state": "approved",
+    "review": "14b46809b1840ed8d20916c28875c649c7b8ed6b5fa417e5b852492b0e2a161c",
     "paragraphs": [
       "Tienda"
     ]
   },
   "boot.41e510": {
     "source": "e743e55d2fc2788ab8389b33ae6f33b32b396d77559333529c36fc820fcd9c4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "32185a90fe191725aa40e6956e69b8e9f3541080d2fa73796b2bf24d01872d3c",
     "paragraphs": [
       "B1F Vía 1"
     ]
   },
   "boot.41e550": {
     "source": "0c7f43e038ac2c84897ffd871583a76e2306c795c8105270a8903e84a31846d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "49c4f23e4833510516b54597f469845e2d74b8d34cd41d7cd0b22e09da22d5e1",
     "paragraphs": [
       "Mirador"
     ]
   },
   "boot.41e558": {
     "source": "ae64d6a02b2cc1bc4629802d2294ecaf693800ed1908463214ab5381495126fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "00ba73de00064619c99f9bb3d8874a3e3897086f04f19d9f4cd5c7abaebb7c92",
     "paragraphs": [
       "1F Vía 2"
     ]
   },
   "boot.41e564": {
     "source": "1dfcec940226f5a2a107d6aca1aea238acbc7b6d60b87456adc6d4201af1b132",
-    "state": "draft",
+    "state": "approved",
+    "review": "51b06f919e02e9eac2025923e5d507be5dc86db2df23892929be00c2068e8ef1",
     "paragraphs": [
       "Enfermería"
     ]
   },
   "boot.41e578": {
     "source": "65a00d3c12d715e37d6f8811fb6005310e3faecd2064788432063ce406d609d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "fd88e29e2515ed8060326b3c6d4a814bc3ab0d430dfe866f1cd8e8e16ea3034d",
     "paragraphs": [
       "B1F Vía 2"
     ]
   },
   "boot.41e5cc": {
     "source": "c605847b32a0e69cc94e13051b6552b270a4dbc20ff36c40f0632a40ab7fb5f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "cea46e40b785ae4ad144635eccbf6807b12bc12a352054b4ba98df684fd9d1f2",
     "paragraphs": [
       "０"
     ]
   },
   "boot.41e5d0": {
     "source": "81b1464443efcafa53da2773ed7bd6b5062bece5a72dfea62a49690d56cfe382",
-    "state": "draft",
+    "state": "approved",
+    "review": "e6c4ba62b7e5ebf048cbd608f899f854be438e29c62804261a08c3f208901777",
     "paragraphs": [
       "１"
     ]
   },
   "boot.41e5d4": {
     "source": "916218652312d5f7f83d07970334318a356925a401f4acc7f704169053a0c120",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8e2633800cfd0120b2454cbce1cc338f60a359f02e11bef6f542aedd9b18996",
     "paragraphs": [
       "２"
     ]
   },
   "boot.41e5d8": {
     "source": "5340ab1a4081f8c0eb05601ff3f4bb668dd0e66ab5611043431acd6728d0d940",
-    "state": "draft",
+    "state": "approved",
+    "review": "db24a36f98a75086caa6a5e6af3297945edb8780daf1022fccec0fac3d8eebdc",
     "paragraphs": [
       "３"
     ]
   },
   "boot.41e5dc": {
     "source": "26b0ba581e70439db6e96697607814f448d86b9a43a2defa3463a307ac94a7fa",
-    "state": "draft",
+    "state": "approved",
+    "review": "0f47e221932639fb9afc313b1eacf00ecf8df051af04d373f363700803a74de1",
     "paragraphs": [
       "４"
     ]
   },
   "boot.41e610": {
     "source": "666d99c885972fc2debe98db33d9e87ee2322a4d904a6caf8ec8f765094909fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "48af29ab786deb76ba195dbbb15d0755a9c6173bece8d06346e1d686c365214c",
     "paragraphs": [
       "Otra partida"
     ]
   },
   "boot.41e620": {
     "source": "c2e3af791d21f9831de7b3d3de08d653558a13dac5e67aece33cd797087b0c55",
-    "state": "draft",
+    "state": "approved",
+    "review": "ab53b6a1fccfb5441f841d5cf30baff3ce533cc0e808ad287d79d00dac478406",
     "paragraphs": [
       "Continuar"
     ]
   },
   "boot.41e630": {
     "source": "ebf63baf4c34db61dcb8ce31936e82dabb6cdda6ef7bbea5a8a79f7077767f1e",
-    "state": "draft",
+    "state": "approved",
+    "review": "f351e1450843e0615cf0ee3a4d0dc28bed29c8c1c5fef1877c0f40efb3891a53",
     "paragraphs": [
       "Mapamundi"
     ]
   },
   "boot.41e640": {
     "source": "45ab55554f82b8a869e7bc2a9e6ff81fe0af8adef3d9784f94705280a0385b27",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7c866e648671e4bacf38956410d429c513574d1a00a59e1ac0e2110286e3995",
     "paragraphs": [
       "%s Tiempo %s:%s"
     ]
   },
   "boot.41e664": {
     "source": "2aa76e605829e7a27062077351349177701c168ac58f3e37fe9bf3caf96ab1b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "6eccecd9759b9c011363e5bdccc29476f94bfde83bf3695c0c313c2571a5bd53",
     "paragraphs": [
       "%s Nivel %s HP %s TP %s"
     ]
   },
   "boot.42ece4": {
     "source": "4466ef1dbedf20f968237765695d75ee22439dc587c4b4b7d0fac5eadf469f94",
-    "state": "draft",
+    "state": "approved",
+    "review": "17655b61102db71bc48dc230f380917f8ceb7699c0852bb590b98d84d8dd78ab",
     "paragraphs": [
       "Jugador"
     ]
   },
   "boot.42edb0": {
     "source": "796a4a824c03c6c1f52acae0bdd01e5090c345a4d92430a3805658f7b46bbd75",
-    "state": "draft",
+    "state": "approved",
+    "review": "376853e8bbaa15d358b1a0dbe491e76680ffb18f6280ff2f7300eaa5b3b6dd75",
     "paragraphs": [
       "Para conectarte a la red, debes crear una carpeta de descarga."
     ]
   },
   "boot.42edf8": {
     "source": "29e7b52f24b6f740dde0bb3c650ab351bc0925c0f527f44dcd306f69ec2c0211",
-    "state": "draft",
+    "state": "approved",
+    "review": "8d118407a7c3b26dec6cfff68ad29377b3d1e60c7f49ac17d3cdd3d393e17ae2",
     "paragraphs": [
-      "No se detectó una Memory Stick Duo."
+      "No se detectó la Memory Stick[TM]."
     ]
   },
   "boot.42ee4c": {
     "source": "bc2fd788524eebe8089c0272d4ee852dd56923d5a049a65f9b2f842ffbbf6212",
-    "state": "draft",
+    "state": "approved",
+    "review": "7121d7498a7869368ed2e6e38b7534b1940b7ff1bc649966553b616337dc51fa",
     "paragraphs": [
       "Se detectó una carpeta de importación dañada."
     ]
   },
   "boot.42ee78": {
     "source": "d27bdbeebd8e7b40764f638c9eb0c29f50deecdf7993c5009c8fe036a0b21d55",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b703b4b2d0d6abf562f3aabb849e49cd1164e83f43f777d72496864a151c3b2",
     "paragraphs": [
       "Borra la carpeta desde \"Eliminar datos\" y reintenta."
     ]
   },
   "boot.42eeb4": {
     "source": "0c44af67cb10597c134fc36038b0d5d5112cc42d93cf2870a69bd190d33ea21e",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9d34387736aea2c767125513053e70edceefad1b60b0e6a5002edcce45b1e5f",
     "paragraphs": [
       "¿Crearla?"
     ]
   },
   "boot.42eec4": {
     "source": "3887f7f1f49d2b36e62d3d1e4c5298128822d11b06a3b8faa26094436cc96a15",
-    "state": "draft",
+    "state": "approved",
+    "review": "81dd19faab6b3baad2c05f209fe6da62cb13caca4550f8a5884713cdb58b466e",
     "paragraphs": [
       "Datos del sitio de Tales of the World: Radiant Mythology 2."
     ]
   },
   "boot.42ef2c": {
     "source": "8dcf95bfbd014e6ae87755dfa042a731cce21b15303e3c6383e6922a780b37fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "e277956c7e55d8d8b566638eae25de2602738e40408df8562ac279273152fabc",
     "paragraphs": [
       "Carpeta de importación"
     ]
   },
   "boot.42ef4c": {
     "source": "e75766274e183a8d8f00853e2a5b2d77208151943b8db5e042a3308eb573a67d",
-    "state": "draft",
+    "state": "approved",
+    "review": "9a9ba86ec080d15b5430e038050ccc3b37679b494f1848ff3537760fd8610bce",
     "paragraphs": [
       "No se creó la carpeta."
     ]
   },
   "boot.42ef70": {
     "source": "40a355e8c03bbc82b5adf67e2b319592b0060ccb4f0ea0fccb9c32802a22329e",
-    "state": "draft",
+    "state": "approved",
+    "review": "96c5879f9835ce758b335cac7a2f072aada01d3e3924013e017f18fdaafee7bb",
     "paragraphs": [
       "Carpeta creada."
     ]
   },
   "boot.42ef98": {
     "source": "3936452c6f4af9a1e5175a69888c987b6b53e65bdb6a565d46391ccaf0ea6e0a",
-    "state": "draft",
+    "state": "approved",
+    "review": "b6edeafd5f44d49daeec40594fc6aeb170dc06112f39bbd0587cd164638e4c5d",
     "paragraphs": [
       "Cargando datos de ID"
     ]
   },
   "boot.42efb4": {
     "source": "e020da108adec939fc563529384914297da462ace5807b30235d7f005c384fa9",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e1016ef07a5e840760a6d680f29eb8fa5ae7a3788de04ace1293a5e70571617",
     "paragraphs": [
-      "No se cargaron datos de ID"
+      "Datos de ID no cargados."
     ]
   },
   "boot.42f004": {
     "source": "82cb182706a5b062c7625fa5e561b7b8a7f774aa36ec21ab5290d67d4214f433",
-    "state": "draft",
+    "state": "approved",
+    "review": "583913bd3a8de1ad529a89f8cfa899d4d2db51bbfda22e4f8f8ea5abfc6e5934",
     "paragraphs": [
-      "Iniciando el navegador... No extraigas la Memory Stick Duo durante la conexión de red."
+      "Iniciando el navegador... No extraigas la Memory Stick[TM] durante la conexión de red."
     ]
   },
   "boot.42f0ac": {
     "source": "639d9fa1d01c70dceb15bdb77fdb25344954f6212aa4368b63fe93af1cd9f1f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "580adc37916851923a2c48287cc9c361e60660384fbc05c84a60ca953c79b318",
     "paragraphs": [
       "Tiempo agotado."
     ]
   },
   "boot.42f0e4": {
     "source": "620a947001a1663bb071c41c2968a028b90279e026d640d059428500240e7f74",
-    "state": "draft",
+    "state": "approved",
+    "review": "beae0ceaff78995baa4cf31f818a247e475ab2912e6786f8ba40e59b659b554c",
     "paragraphs": [
-      "No se detectó Memory Stick Duo."
+      "No se detectó la Memory Stick[TM]."
     ]
   },
   "boot.42f150": {
     "source": "06b7af87425c667ad0b8e7bdc931f9b984cfaf3ce61b4ff7d30cb2c7d94dcac4",
-    "state": "draft",
+    "state": "approved",
+    "review": "24f201f5e974ba006e6df7221f0d15de378912de88fac5bc734508e81d76e5ea",
     "paragraphs": [
-      "No se cargó EX Attack."
+      "Falló la carga del ataque EX."
     ]
   },
   "boot.42f258": {
     "source": "b9bad1baa7ee3685a2398b647c09a3b8ab992c97171d829550335ce8a46e4aa3",
-    "state": "draft",
+    "state": "approved",
+    "review": "22f94f1b13eb328d9dfdb4423d78b601e191e19c5b2fd99a0f1774fb17a00327",
     "paragraphs": [
-      "Se cargaron los datos de EX Attack. \"%s\""
+      "Se cargaron los datos del ataque EX. \"%s\""
     ]
   }
 }

@@ -1,0 +1,462 @@
+{
+  "boot.42ae2c": {
+    "source": "18aa6ef060fe10911facecc479661a526472b5630310513f124a93126d6f2c82",
+    "state": "approved",
+    "review": "8b073b2b15e4b9d18a8e5017694b0e9fe5d092e283e14a3f3d09442618460d06",
+    "paragraphs": [
+      "Puedes pulir gemas y mejorar armaduras."
+    ]
+  },
+  "boot.42ae50": {
+    "source": "b149031fcb16d1895b5dca48094175f7396b7245a5abe6db59979de527e623f6",
+    "state": "approved",
+    "review": "a4c7be7c02df34b1647984b44bf2030b5040f361a3cdc833a4a21036151969c2",
+    "paragraphs": [
+      "Puedes fabricar objetos con materiales."
+    ]
+  },
+  "boot.42ae70": {
+    "source": "7bb7c2ed0914c0842783ca07cb7b957d7150f503d58bd8252823f70a857392f9",
+    "state": "approved",
+    "review": "73a839095fd6407b2bffd42c780b94690325cc9bd675c41f643fcecb7e5a74ef",
+    "paragraphs": [
+      "Puedes ver las misiones que tienes aceptadas."
+    ]
+  },
+  "boot.42aea0": {
+    "source": "923790306390d305bd0bd540008baad62ce652e024a707bcdf8fad410ca3f18c",
+    "state": "approved",
+    "review": "f6a45c6de7b2fbecf8e53c00b4c2e9fad04300918e44a88f74eb49c3391a4b56",
+    "paragraphs": [
+      "Puedes ver el resumen de las historias vistas."
+    ]
+  },
+  "boot.42aed4": {
+    "source": "67ffbda317190e9a19adcb8871a1938ddab88c444cae425b2ebe1bf5739bfd0f",
+    "state": "approved",
+    "review": "5dc9d64062cad036eaf19f6b89e872cbee649d8e29be6d0864ff7e313159b0e4",
+    "paragraphs": [
+      "Bestiario: monstruos vistos o investigados."
+    ]
+  },
+  "boot.42af0c": {
+    "source": "7ca635bff1ac7194445cedac140440fda2154b8b16dfaf9853ded1c71cb23730",
+    "state": "approved",
+    "review": "67dc8f3d14ed45f243337d62654c7f94b8938e7e4f6940725937e0e7bd82c594",
+    "paragraphs": [
+      "Consulta tus fragmentos de espíritu y diseños."
+    ]
+  },
+  "boot.42af38": {
+    "source": "57286a6c3d5a8850e33d5e2ba7f346d8bba0ea43b6794792307470664dd9caa3",
+    "state": "approved",
+    "review": "6e4f15eb20a56f381638527e960b0fc0f26119893eb0e2508e84cb8288731629",
+    "paragraphs": [
+      "Consulta la explicación y controles del juego."
+    ]
+  },
+  "boot.42af64": {
+    "source": "c89b831f936294795630c566ae39f30c6cbfe5c5028721ed3de89753cbb43ba0",
+    "state": "approved",
+    "review": "c91624e17b167fe0ed66093383a4c919708e44ecc67489b3c3b41071a3332728",
+    "paragraphs": [
+      "Puedes guardar tu partida."
+    ]
+  },
+  "boot.42af88": {
+    "source": "4b6e4227f7bc6597cbdb144b97c0326798dbb58623be911d302c8842428f7e9f",
+    "state": "approved",
+    "review": "9cb4c308298322458702bbb33445d42755265db01dffe99165994e5d427b8920",
+    "paragraphs": [
+      "Puedes cargar una partida guardada."
+    ]
+  },
+  "boot.42afac": {
+    "source": "ea7e717c3a9e772c2a10930ed47275f9b29056357b15cac8045c9aa9be212205",
+    "state": "approved",
+    "review": "7b2edb646ca82f4776350bf23d3ec76e9d13f8e1ee5411bf930980cdc2398d2e",
+    "paragraphs": [
+      "Puedes borrar partidas guardadas y otros datos."
+    ]
+  },
+  "boot.42afdc": {
+    "source": "ba83e458740272d23afeaa99dd4bdd46ef4457e0bd68bff98265631d61b233c9",
+    "state": "approved",
+    "review": "54c8e025ce3e4ccb8606299e31da2664619f013854fcc6f0e45e3de035409999",
+    "paragraphs": [
+      "Puedes cambiar las opciones del juego."
+    ]
+  },
+  "boot.42b1bc": {
+    "source": "47c63de0dc386448ccedc18e832c06434df5ad96fc75a5aeb232b508731c50e4",
+    "state": "approved",
+    "review": "c8ea26c1a78f6b7ade77e0e30f43b062c904e389a9710f460b454c4944250877",
+    "paragraphs": [
+      "Ataque"
+    ]
+  },
+  "boot.42b560": {
+    "source": "b04e2ab56c282a3f8c3de6816cd8339c87957673cdc031b52c380086ddc45844",
+    "state": "approved",
+    "review": "9f9d18d3006b349463b13ced97d485da5b05509e6bcdf1cdec854270ebb63636",
+    "paragraphs": [
+      "Bosque de Coral"
+    ]
+  },
+  "boot.42b5f0": {
+    "source": "371ce899d50ddaf65e818e7205f43ea6e15599d513cc9d016ed2fa316ed7d1ff",
+    "state": "approved",
+    "review": "42cdfcd1a3e54f4666eb4e9ef916a5e05bc3ff0dfb3cbd065d43584b5fd8c1a2",
+    "paragraphs": [
+      "Nido de Mixomicetos"
+    ]
+  },
+  "boot.42c424": {
+    "source": "d0fa5ff36a07135fc1bf477f523d545fe1a6341fbf3260a73a9cb2aeaf6f7613",
+    "state": "approved",
+    "review": "13e009d484a60adcb8763af144fa97604a4902bdcd199914d542c17e2ba1cc4e",
+    "paragraphs": [
+      "Ropa"
+    ]
+  },
+  "boot.42c430": {
+    "source": "6fea04788578d42cbb37bcaaf172ab2277cdfbb17680dcce1ea262b95ca7782f",
+    "state": "approved",
+    "review": "eadfd9966f639f3805d115aed201a3c9ce650d76f018156f39f3c3122fe67c1f",
+    "paragraphs": [
+      "Casco"
+    ]
+  },
+  "boot.42c444": {
+    "source": "6afd8a4d3f5a8e13bc3f9d989edc0d72833ffb2002382807d80e65fa3c008415",
+    "state": "approved",
+    "review": "5620a50493766d30bbf47d6a46abdfbcce661fbbadca7aa5dce27123efe71432",
+    "paragraphs": [
+      "Manoplas"
+    ]
+  },
+  "boot.42c4bc": {
+    "source": "141b170eed05783f4c9f4852512aeda23bba10935aaea966ce24cc99740be513",
+    "state": "approved",
+    "review": "b1020e2c1c156f1c60d8cadc66186a7e6465806f54c66de664e400f0980e37e0",
+    "paragraphs": [
+      "Consumo de TP: %d"
+    ]
+  },
+  "boot.42c4c8": {
+    "source": "7261b9ca887672868cea591f4e6982e02e67238421a82835e22b88dbcd3eabc6",
+    "state": "approved",
+    "review": "2b0c8ae5094c519fe85e7d715da4a18ab6de6ab5a7214d582be89d62b1f34832",
+    "paragraphs": [
+      "Acción básica: %s"
+    ]
+  },
+  "boot.42c508": {
+    "source": "dd1879084806251e6a4726a7b1c5e6c164bb6212e6b219f78b943ed3b5e8e4fd",
+    "state": "approved",
+    "review": "b607ed1beeea623128850a32c3d7f363e852548c926d6f2719eed834dbc3d9c8",
+    "paragraphs": [
+      "Para todo el grupo: "
+    ]
+  },
+  "boot.42c53c": {
+    "source": "97f7d4b0ccf8e345184c107420873b52659959030fdccfa7f67a1bd2b29d3d9d",
+    "state": "approved",
+    "review": "fb13235d5da5a41bb84c132459c4d39eed5e60256502fb4429d341a514ac2ee8",
+    "paragraphs": [
+      "HP +%d％"
+    ]
+  },
+  "boot.42c554": {
+    "source": "6dd06ba04467aebd09a838ce97650a5c6e5ce9f76080865c4c86c801c9cbc220",
+    "state": "approved",
+    "review": "b9146ea56da0fd37f487bffdd6fb625717a8ede14568a972af2b504a8d780621",
+    "paragraphs": [
+      "Veneno"
+    ]
+  },
+  "boot.42c580": {
+    "source": "b45b91aba289b27fa8270440999583d78ecd591eefd456943d9ad1a005d9a3a3",
+    "state": "approved",
+    "review": "f12f0563307a3cf86fd84f456977fbc9846bfad4ffa231bdcd50c179be0a9a52",
+    "paragraphs": [
+      "Parálisis"
+    ]
+  },
+  "boot.42c5a8": {
+    "source": "e95480eb8bf6cff898cf3c0ce0ce73a36b0cf2d31302e2bfafbfcb98e3c1cc4f",
+    "state": "approved",
+    "review": "7fc3ebd48d72ecfaf271e8e31a7c7a80d6af95ba6c452f4d31527aad572b310d",
+    "paragraphs": [
+      " sin efecto"
+    ]
+  },
+  "boot.42c5f0": {
+    "source": "df4cfa2d42714205dfa07fc5beb3160c92341aa69e632e670875496c8a62c5a2",
+    "state": "approved",
+    "review": "3902bb1ee9d425d2ee0384df0aead7a44e411de2527ac1747987b1b00aaa7d46",
+    "paragraphs": [
+      "Muestra los mensajes a velocidad normal."
+    ]
+  },
+  "boot.42cb0c": {
+    "source": "34cf08589d4f587c9325fa383595f501d11f4f4fc89805d023376965a518376c",
+    "state": "approved",
+    "review": "5fc9d771e0e41f81f6c2ae1d5c6a5aac5756d5d009d64885a1929076d80aa0c8",
+    "paragraphs": [
+      "■ Verificar"
+    ]
+  },
+  "boot.42cbdc": {
+    "source": "71763e9a13e372ec9b5b7841f85885ad216348ce93cd48ac9d26ec1f14e432d3",
+    "state": "approved",
+    "review": "e13f8419f35fd789d9d4e74b8298900ddb9305ba2b54883ec5ed6a8506747d11",
+    "paragraphs": [
+      "Mover"
+    ]
+  },
+  "boot.42cc08": {
+    "source": "2160edb9b384a99b8e4b9dba17b9db0aa8d1d165a5df7ef6dfad106882a65c07",
+    "state": "approved",
+    "review": "15bac711d8581b983b89bc05dd61af4fe43722ae94d59e60dfb7546417125476",
+    "paragraphs": [
+      "Seleccionar"
+    ]
+  },
+  "boot.42cc10": {
+    "source": "54006f217ee628adfba627474b9156f9e6a9288e9dd90e87df9437cf5d6e0fd5",
+    "state": "approved",
+    "review": "d5e81cc57980154ed6dbf411fcf1150fdd6af49ea20842491e7a3067aaedb171",
+    "paragraphs": [
+      "Aceptar"
+    ]
+  },
+  "boot.42cc18": {
+    "source": "d1a569d50911bc86b93e149967c7fd0ca72dfd37983a2bb6c6b9d94865d41fae",
+    "state": "approved",
+    "review": "8ba83d995bc601c1aa9019f7c5924f978b3d23440f807a4b360aedef6f709383",
+    "paragraphs": [
+      "Cambiar de piso"
+    ]
+  },
+  "boot.42cc28": {
+    "source": "81d9f5c7655ff309ae6b07f9ff2afba5269f4833eabaf8de561513609c057356",
+    "state": "approved",
+    "review": "ef690b668b61d7f868c7d593db4f219ef0ae9e7602965ac540c6426b89fbeb16",
+    "paragraphs": [
+      "Mapa del mundo"
+    ]
+  },
+  "boot.42ccc4": {
+    "source": "654997eed0a6a6416d0d2b68bbf1256fa6ae174bebe331bbf567dba5c8b55dfa",
+    "state": "approved",
+    "review": "8cb48df6fe1036284aea5a6690b314204bca5d1e94ca543e1eda0dc2bd3fb8e6",
+    "paragraphs": [
+      "¿Entrar a %s?"
+    ]
+  },
+  "boot.42ccd8": {
+    "source": "6dc17f046748a181cf7eec75bb39a0c7c88b14150f20744f9b856c64bee6f0b0",
+    "state": "approved",
+    "review": "1d23bf4a5dfe8c27dec337040ade70df9ba58e220d7478b2e6b1e064a722ff94",
+    "paragraphs": [
+      "Entrar"
+    ]
+  },
+  "boot.41e4e8": {
+    "source": "4fb0a02f45e1199b9ace81b6010c2e3dc9d7a2a11906d52aed2f7f9f0cc85e84",
+    "state": "approved",
+    "review": "34e2f17ed57407cea7e9a9ed16579bd39acebdbd31d4e2ad83c8a1617d7fe2e6",
+    "paragraphs": [
+      "Sala de motor"
+    ]
+  },
+  "boot.41e4fc": {
+    "source": "202c8c46379adb495234d9ac85d3425ee60c5a2959950e7ab0e5b725055f566d",
+    "state": "approved",
+    "review": "8071beadeb782aadf42aef09f99f3f49aa0497ba4b5b42cddb9bbe002de5351c",
+    "paragraphs": [
+      "Comedor"
+    ]
+  },
+  "boot.41e520": {
+    "source": "3451f1b75e02c2a278d60bf22d574f16850a5f97362b82dbadabdf022dfc6a2d",
+    "state": "approved",
+    "review": "1209250f12e4448917ee2c269901893ee5d997a42b462d7b7b3c94427a854bdf",
+    "paragraphs": [
+      "Camarote 1"
+    ]
+  },
+  "boot.41e530": {
+    "source": "cebe0c56eeee58514c35c834cd1602befb1148194546fe4e4b818d02456b1fac",
+    "state": "approved",
+    "review": "3098987696e642a0083319ed673e5959db62d9f7fcbea2030b0abe40a4e8bad5",
+    "paragraphs": [
+      "Camarote 2"
+    ]
+  },
+  "boot.41e540": {
+    "source": "1c2a289cd209fdb0baa731e5396f83906266c41cb2f54f15948c87d0e51b3ff9",
+    "state": "approved",
+    "review": "bc057c37314c826a6a95ddf72ef39e485d2bddcada500f663faab0b44995232d",
+    "paragraphs": [
+      "Camarote 3"
+    ]
+  },
+  "boot.41e56c": {
+    "source": "5c3d0aca334cac04720bfaf47961dc60e5cfae1ec24c15f109eb4a3312ad436a",
+    "state": "approved",
+    "review": "afada75a83b10bc32154849f601d1763d24288757964f24b99206124da3b99e6",
+    "paragraphs": [
+      "Laboratorio"
+    ]
+  },
+  "boot.41e588": {
+    "source": "4328e2e1d4a5cee1992e4ebc9bcb14676a378269a4ba1a9ba1fec6c9bfd6f7c5",
+    "state": "approved",
+    "review": "31d48b62cd26c7c94ee8f1f0b451eae620794ea0d5caae5ad8dffc0807854866",
+    "paragraphs": [
+      "Camarote 4"
+    ]
+  },
+  "boot.41e598": {
+    "source": "a87372eaf2b677036569166ac3fc11265036032b06fd98f4655276cbe42ff2c3",
+    "state": "approved",
+    "review": "2c240534057bfe870a479a9f817ab74767aefae242becac97dd8f3a01141916c",
+    "paragraphs": [
+      "Camarote 5"
+    ]
+  },
+  "boot.41e5a8": {
+    "source": "00ad052d341f7bb6817507310e853ba3cf11f6b4667ac15738613192a8bca17c",
+    "state": "approved",
+    "review": "b7541307c353d8238b74be0678cad5f8e23ec4e86647042bc18b22f220623dea",
+    "paragraphs": [
+      "Camarote 6"
+    ]
+  },
+  "boot.41e5e0": {
+    "source": "3816ef98ea813898815ce38a3f5a6d847163f70b388ff2137f37225601614169",
+    "state": "approved",
+    "review": "0c63a928eb60482bdfc36da14256848d7164519f8f5fc48db3bebf9980570459",
+    "paragraphs": [
+      "5"
+    ]
+  },
+  "boot.41e5e4": {
+    "source": "e0b9a79586e8b4354bdfbf2a3962f6f7d5e63a128237f4b63f44234c784d75c1",
+    "state": "approved",
+    "review": "e00478c896abd3ab946a3df58fa165c3d2f72f0912c97c3f1306324c4a605adb",
+    "paragraphs": [
+      "6"
+    ]
+  },
+  "boot.41e5e8": {
+    "source": "dd424880221940a67492ad670a7d82bc50973f7fd1c3733335fb2c9e6275ce0f",
+    "state": "approved",
+    "review": "0307422519d18cea033d2e66e864ae85c2be40c22c922cdb650b0f47a84a18a0",
+    "paragraphs": [
+      "7"
+    ]
+  },
+  "boot.41e5ec": {
+    "source": "cfacb03f182e3ad9ca54e02eeeaf9ba58b63f2774a5cf3419788986f3106c10a",
+    "state": "approved",
+    "review": "4b73869ed0a4dae04f2b7c11383f94ce0549a89f22dd40ffc35000f5266a7dfb",
+    "paragraphs": [
+      "8"
+    ]
+  },
+  "boot.41e5f0": {
+    "source": "63c2afefc3c6b76662e59eff3fb2bb9b09a3798b79669fc413e7ecee23764a43",
+    "state": "approved",
+    "review": "56ea1f6919d73cff672604e9a8d278c9d70f18ac35156425b400bd5dd483b9ca",
+    "paragraphs": [
+      "9"
+    ]
+  },
+  "boot.42f114": {
+    "source": "3d54ba24f35b24857ce2c3ce43a5d6677b48fba5f99d177df9d7c426f3c5a15f",
+    "state": "approved",
+    "review": "b10709a033c8bd035cb99063508a3c37c3441c1b1d44f3665e0cb7a6c628098f",
+    "paragraphs": [
+      "No hay datos para el ataque EX."
+    ]
+  },
+  "boot.42f2a4": {
+    "source": "96cb45407f8648606ff82d0d9108774d3ab63c20d3a212e671848701114b9cca",
+    "state": "approved",
+    "review": "7120b1a5a9f670911cde1830440416d0db05b2f7a0cecb84993756692361e1a1",
+    "paragraphs": [
+      "Conexión de red"
+    ]
+  },
+  "boot.42f2b8": {
+    "source": "71d0bf693cc6f11a654c9cb5baf948af96e31b8838c9a03eacbd4b64c3fd91d4",
+    "state": "approved",
+    "review": "02882ae01c8cc67ff43cf77a1fe392264ca725f94538a4d76a86c228088197db",
+    "paragraphs": [
+      "Se conectará a Internet por LAN inalámbrica."
+    ]
+  },
+  "boot.42f2f4": {
+    "source": "29bdb01be256db4c9413c89d306da506bf0bb4ef4d47f937f56fe78c774773b5",
+    "state": "approved",
+    "review": "c278ef5b06efdd483f60843e4608dd0e53b3d0016aba9776b2c89e5caf7a26c6",
+    "paragraphs": [
+      "Exportar"
+    ]
+  },
+  "boot.42f304": {
+    "source": "04bbc3483bd63287d500bbef981bb5a7a352a33b13c2153470b911752ca1f86a",
+    "state": "approved",
+    "review": "3a47c6635245193b416fb7b36364db193fc827707b751fb532e654c532cf7cac",
+    "paragraphs": [
+      "Crea datos para subir al sitio."
+    ]
+  },
+  "boot.42f330": {
+    "source": "2ed734368fd5dabd18cef313686fc839331a6555646e1df08c6eab947ac9c7d8",
+    "state": "approved",
+    "review": "e9b7cf2f4e3063c6eea6bf1d75fe25b0ac1661f00e8f4efde3a8e5b9d093a0dd",
+    "paragraphs": [
+      "Importar"
+    ]
+  },
+  "boot.42f33c": {
+    "source": "98e07bc12ac143cceafa264a477a57164c80713011a9d9e7e68d89ee9c523950",
+    "state": "approved",
+    "review": "da6d7a2fbe62acf2a0b29398de5e7ec1e2c4cb809e1c74329357d0e774928f0f",
+    "paragraphs": [
+      "Aplica los datos del juego anterior o descargados del sitio a tu partida."
+    ]
+  },
+  "boot.42f394": {
+    "source": "3ce5f0d741e098add061fbceffb6d9899563cf6593f1c4c7d3b4071fe4145a98",
+    "state": "approved",
+    "review": "1a84f278c656509cffc2a51cbba54d2b6bd6dfcc065cc042a95b1e0f07980dd1",
+    "paragraphs": [
+      "Borrar datos"
+    ]
+  },
+  "boot.42f9cc": {
+    "source": "4426128c24c1ee5314ce30bab214854205a8975645fd46a62485c2c390121c77",
+    "state": "approved",
+    "review": "d98e3eb6bec78367dffa2b4602bb094bf90efe5f344c53392b4216947418d84c",
+    "paragraphs": [
+      "Radiant Mythology 2"
+    ]
+  },
+  "boot.430628": {
+    "source": "c2f941127b9d4b0817ee63cd3fe70c4d2761f6b47b0ec355e77242a9ce2c1201",
+    "state": "approved",
+    "review": "8d3189c9008d51b1c65843dee5418ad17aebc4a04925c06089b81f92262236c3",
+    "paragraphs": [
+      "¡Felicitaciones por terminar el juego!",
+      "Después podrás crear una partida con bonos de finalización.",
+      "Además, crearás una de estas dos partidas:",
+      "- Repetir las misiones de la historia desde el principio [Nueva partida+].",
+      "- Seguir jugando desde el estado posterior al final [Continuar]."
+    ]
+  }
+}

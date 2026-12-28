@@ -1,0 +1,1202 @@
+{
+  "sq009_09_022.000": {
+    "source": "7f3e9b2054ef7b2370bc611ad7b30a7d558328e442dd0b521a6d0f8bac12d978",
+    "state": "approved",
+    "review": "97a54c7817ddc9b4adcee494d51da730163511e9d699a0b63838aab8f2641580",
+    "paragraphs": [
+      "Ya tenemos la \"harina\". Avisa a Chat en la sala de máquinas y listo. ¡Qué rápido aprendes!"
+    ]
+  },
+  "sq009_09_023.000": {
+    "source": "ca33e84b8ec7b9b2f64aa4e8666cb703b34b61d1df34c72e2f11f977ef20e33e",
+    "state": "approved",
+    "review": "55b77e9277806200805607279e473ded014b047b24aa2cc4ee528e4795922cda",
+    "paragraphs": [
+      "Ya juntaste \"puntos de grado\" y la \"Tienda de grado\" está lista. ¿Le pido a Kanonno que te explique?"
+    ]
+  },
+  "sq009_09_023.001": {
+    "source": "3a34d229d597cd4cb021c20e199bfa051e2ac3e2a570f163f660d6818d157dae",
+    "state": "approved",
+    "review": "80150141131e5643a42b1832910feced5711bf5b7259272857ee9cca6d23ebf4",
+    "paragraphs": [
+      "Kanonno. ¿Podrías encargarte de eso?"
+    ]
+  },
+  "sq009_09_023.002": {
+    "source": "94ad26eeacfe81cc58a24ff0bc25a76a8a5c542af611b79b26dc52fbabcd5d45",
+    "state": "approved",
+    "review": "0cd0b7f79be819a5fd47eae6a27ada5f1d2a1d7e5ad33a919abcd3941cee631f",
+    "paragraphs": [
+      "¡A la orden!"
+    ]
+  },
+  "sq009_09_023.003": {
+    "source": "30aa8c9c0531c48f7aa1391d484b0cba87f3609b0fe354942f76ae63d09ab9ea",
+    "state": "approved",
+    "review": "8352a8028371a851ab136d6cb53e62169187556e93bd9a3c8be11d93bb2abc54",
+    "paragraphs": [
+      "¡Muy buena respuesta! Entonces, vayan los dos a la \"Tienda de grado\" dentro de la \"Tienda\"."
+    ]
+  },
+  "sq009_09_024.000": {
+    "source": "64fe1b44b1fbabf585f299c00c83fdd2f4a8b4e1528c782faf5786cfed882e5b",
+    "state": "approved",
+    "review": "7292cf6ef1ebdc13b17dea3cc816811246e052b10266374adc7140153a7d2abe",
+    "paragraphs": [
+      "La \"Tienda de grado\" está dentro de la \"Tienda\", en la primera sala del \"Piso 1: Pasillo 1\"."
+    ]
+  },
+  "sq009_09_025.000": {
+    "source": "1e9ac55f2aaf11c5ac84cd3ae001666d05e23a4bbe3616f51d9d4d9552122588",
+    "state": "approved",
+    "review": "56953c7bf4a034b1764e3769715f5031a95531cbf5a22a114327cdb4d1bcab9b",
+    "paragraphs": [
+      "La \"Tienda de grado\" es como las de \"objetos\" y \"armas y armaduras\". Puedes comprar en cantidad."
+    ]
+  },
+  "sq009_09_025.001": {
+    "source": "855fa2c40b965e1a0f89b5329b47f7f0eb7b27fc84939cdc79594d3043c14f1d",
+    "state": "approved",
+    "review": "883d6b3c41780e9a7cd6633af8af139dec1bde9aed59d5569c8440778cff4ffc",
+    "paragraphs": [
+      "Lo que la distingue de las otras tiendas es que pagas con \"puntos de grado\" en lugar de Gald."
+    ]
+  },
+  "sq009_09_025.002": {
+    "source": "a1ac73a2dd0353d7f70b3e0ffe89b0684634ab8d1f167c3df8d1582ee2092a2e",
+    "state": "approved",
+    "review": "b903aff34668609230c8c547308ebaed449ae25b445a63980b6f04eaffe70291",
+    "paragraphs": [
+      "¡Todo en la \"Tienda de grado\" es muy valioso! Ojalá acumules Grado para comprarlo todo."
+    ]
+  },
+  "sq009_09_026.000": {
+    "source": "15846b92438efd00787b0058af6d47949665b3221e1d35b84b54c2c34bcc1f55",
+    "state": "approved",
+    "review": "e99dc13e561e42dda704053ec66456fa8f2575faf499d4ef18522f90ca754949",
+    "paragraphs": [
+      "Por cierto, Panille dijo que tenía algo que pedirte... Vamos un momento a ver a Panille."
+    ]
+  },
+  "sq009_09_026.001": {
+    "source": "9a02ad3a8ea29e65b0a8b551c7c2fcf8fcc91b5c965a09ca35c1f60f24bd0f14",
+    "state": "approved",
+    "review": "55386500533a4138944aa6260940ecb754e3c5a5c2c4e5888f2e114d117b98b5",
+    "paragraphs": [
+      "Panille está en el \"Comedor\", al fondo del \"Piso 1: Pasillo 1\"."
+    ]
+  },
+  "sq009_09_027.000": {
+    "source": "650f9955d9bad1731a6485a04329ae092975d5fa272a2d3c24a14a8231f97f6f",
+    "state": "approved",
+    "review": "7d8f5c49cd38c0083d9a2989eccddf729e8840810e5adbdd5939d79e6f30b4e7",
+    "paragraphs": [
+      "Panille está en el \"Comedor\", al fondo del todo del \"Piso 1: Pasillo 1\". Bueno, ¡vamos!"
+    ]
+  },
+  "sq009_09_028.000": {
+    "source": "2c25adbcd79aa89c063bb39d2a6ada9cf1a7877d1d8d5ff35fdde9dd3c2d863a",
+    "state": "approved",
+    "review": "e031f88931a9bb0fd89f8da4c6b06ff6bae2ab7adf07bfbe6fac9eb645fc1924",
+    "paragraphs": [
+      "¿Cómo va tu clase actual? Si quieres probar otra, usa el \"Cambio de clase\". ¿Te explico?"
+    ]
+  },
+  "sq009_09_028.003": {
+    "source": "4503437401a32a0922605ff842bde3aa56cf6ee7da3cbb37722cb987ff011e72",
+    "state": "approved",
+    "review": "d9f0a93623f312b47d0ce4a72281c1d5e8e1d941a59d2e59a1815a73264a5e1c",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, háblame y elige \"Cambiar de clase\"."
+    ]
+  },
+  "sq009_09_028.004": {
+    "source": "366553525853aad3bc7e19729412aa155137944ca80ba44620e0eb7c48655d56",
+    "state": "approved",
+    "review": "bb13dfbfe1a40b5e20ec00135f8739fbca7f4102ddc096b2a4d0dc909b1bc7cf",
+    "paragraphs": [
+      "Pero cuidado: al cambiar de clase no se conserva el nivel. Piensa que cada clase tiene su propio nivel."
+    ]
+  },
+  "sq009_09_028.005": {
+    "source": "269b0dc238fd1fc303d22d17d9a6b6d01a308860ce373d49fb0af253f69d97be",
+    "state": "approved",
+    "review": "67a4126ecd7f003df081a517419e18e492cc3844111750fcaac4ef4c7b64b268",
+    "paragraphs": [
+      "Un \"espadachín de nivel 5\" que cambia por primera vez a luchador pasa a ser \"luchador de nivel 1\"..."
+    ]
+  },
+  "sq009_09_028.006": {
+    "source": "8a91302536316df315c8cf73da58ec1ba0e0bc9ca4592d8431e7680117390ffd",
+    "state": "approved",
+    "review": "c2d1901d49c0abd5acf0738b6e389297bf33f8e6b9d32c87577425fdae8c8e6f",
+    "paragraphs": [
+      "Si vuelves a \"espadachín\", aunque el luchador llegue al nivel 10, retomas el de nivel 5."
+    ]
+  },
+  "sq009_09_028.007": {
+    "source": "13a90018bbc53066f6659ed17ab6c5df97236fb6f37d597b51e70fa1724ba36e",
+    "state": "approved",
+    "review": "f23913fd1a1f4f0730eff74a4c5cb7dbe79a6d9e85effae8b4c406aa784d15dc",
+    "paragraphs": [
+      "Eso es todo, ¿te quedó claro? Probar varias clases para ver cuál te va mejor también está bien."
+    ]
+  },
+  "sq009_09_028.008": {
+    "source": "c618f3b9ed090c38a000c2526764d897b5b080af98761af419725d80f092425a",
+    "state": "approved",
+    "review": "f8e59a4f5b0a612c3997ee47e0b2fca92248c43461179d14d358828ac0aa670f",
+    "paragraphs": [
+      "Ya veo... Bueno, si quieres cambiar de clase, dímelo cuando quieras."
+    ]
+  },
+  "sq009_09_029.000": {
+    "source": "4432172b0d68776b334db1b43d2c98093ae6bec6d188a35ff98c02220b4e785a",
+    "state": "approved",
+    "review": "a890c13eff152d5732a232387dfc33d64a06ca644e623f79941d77db7c3c3795",
+    "paragraphs": [
+      "Creo que ya sabes cómo formar un grupo, así que te explicaré acerca de la \"afinidad\"."
+    ]
+  },
+  "sq009_09_029.003": {
+    "source": "044eafa9ec830af4d0c23afa124e0aed9652eb016d8671d120ee0d0765000e56",
+    "state": "approved",
+    "review": "2c8e406e548db304c6ad29ea2315b0f841c9aa8e360646568b596ffeb6ec890d",
+    "paragraphs": [
+      "La \"afinidad\" son los puntos que la gente del gremio tiene hacia ti."
+    ]
+  },
+  "sq009_09_029.004": {
+    "source": "3bace52f30d7a725efdff4d020b63c3dcff7b98ccbcc633964efebd2e421e43e",
+    "state": "approved",
+    "review": "adb41733fef2346531009b13ec5564a67da8bc10848a9a63e00dfdafbe0ee691",
+    "paragraphs": [
+      "Todos los miembros de este gremio, incluyéndome, tenemos algún tipo de \"afinidad\" hacia ti, buena o mala."
+    ]
+  },
+  "sq009_09_029.005": {
+    "source": "87224770f33ecf113950f90ab3ca16bc46949676fcc9abd7c141b189c1bd27fd",
+    "state": "approved",
+    "review": "7868ba8b740fd78bc50c381ca2fe25bf98416665a6dd4cf837c7adc9502c7270",
+    "paragraphs": [
+      "Si quieres saber cómo está tu \"afinidad\", háblame y elige \"Consultar afinidad\"."
+    ]
+  },
+  "sq009_09_029.006": {
+    "source": "b935d4618d406c43e686d3a734e28469fe6b990db003c2d887474d793600647d",
+    "state": "approved",
+    "review": "339ad5365d4eacc5584c0c52ae6fd925bc30f72b2d924ed950255312c797d03a",
+    "paragraphs": [
+      "Si tu \"afinidad\" es alta, puede que alguien te pida consejo y surja una nueva misión."
+    ]
+  },
+  "sq009_09_029.007": {
+    "source": "1ac822585ea27d16109f113aae76fc995f2b67a83b25ff007b2a9fd825ac142d",
+    "state": "approved",
+    "review": "f8111d3b3883594261efb3e6bc7af57dfb70a3f90956e8bb7dc3acfd563aba54",
+    "paragraphs": [
+      "Para subir la \"afinidad\", lo más rápido es hacer misiones con ese personaje. Trata a todos por igual."
+    ]
+  },
+  "sq009_09_029.008": {
+    "source": "b6b9cb48956e90b0d82527fadaffd8b3dfd8a5baafbe9597c3093be506c224dd",
+    "state": "approved",
+    "review": "a3697c3766c92aae84855977a24bbc053d5f675612f35fe642d374e1ac983ba7",
+    "paragraphs": [
+      "Si te preocupa la \"afinidad\" de los demás contigo, dímelo. Como capitana, es natural saberlo todo."
+    ]
+  },
+  "sq009_09_030.000": {
+    "source": "8585a2ae937d18bde4ad8c2084910c7476f3513a33e7ad69524fff192a6dbc58",
+    "state": "approved",
+    "review": "6bf9c96946f9d0d4aa71ce5292f89a4015fc79478790b1acb1ca77005f0fe957",
+    "paragraphs": [
+      "…¡¿Esta es una \"Tablilla\"?! …Así que de verdad existen... Es la primera vez que veo una..."
+    ]
+  },
+  "sq009_09_030.001": {
+    "source": "73f74d5fa1da519f34a90800cbe026ccbe60833616f9c17dca0b74d63c064621",
+    "state": "approved",
+    "review": "ddb848092a6ff45f6e8ec66470521cc4faf949e1255f5671f02485105d76c7a4",
+    "paragraphs": [
+      "El \"cofre verde\" casi nunca se encuentra. Se dice que esta \"Tablilla\" es la llave para abrirlo."
+    ]
+  },
+  "sq009_09_030.002": {
+    "source": "54acd48ae4d43dff50f87affda04f3adcad8446bf7741371d9f9a83a3f2d70b6",
+    "state": "approved",
+    "review": "efee474712b800662313b009defd3f0944d56142ed7bc826ed25baf48c3f0fba",
+    "paragraphs": [
+      "Oí que al resolver el rompecabezas de la \"Tablilla\" con \"Fragmentos de espíritu\" se abre el \"cofre verde\"."
+    ]
+  },
+  "sq009_09_030.003": {
+    "source": "e4f7c2b2befc4fb539343dd9bc82ecfbe887419241ff6b8734e1b372ef65d368",
+    "state": "approved",
+    "review": "d597866650af27f3bda920fad98f3b53532639de55b04f6c5af1490508bb8922",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre la \"Tablilla\"?"
+    ]
+  },
+  "sq009_09_030.006": {
+    "source": "949f414a39504bb195346e90d1ca82cbbb6ac7c33603d3ea212e9b71211a3c06",
+    "state": "approved",
+    "review": "87cd71b6aee883c84dd418bf6f9b8a1bc9af15d9f392cf1272df63fe8e5dfb4d",
+    "paragraphs": [
+      "La \"Tablilla\" es la llave para abrir los \"cofres verdes\" que aparecen rara vez en las mazmorras."
+    ]
+  },
+  "sq009_09_030.007": {
+    "source": "02cd910f8dc32ee207305ae6cec55b50fcf3f1758d7456ddd0d0fce72005f0ec",
+    "state": "approved",
+    "review": "a60f73b4723cfacd1db7d4fca137d7a88fe16cd0b97dfa9b659a9901d9adf879",
+    "paragraphs": [
+      "Con \"Fragmentos de espíritu\" en la \"Tablilla\", tocar el \"cofre verde\" activa un rompecabezas."
+    ]
+  },
+  "sq009_09_030.008": {
+    "source": "6cd1942412ff20f655b4cd9299f1bb14ac9a2fac424494bf22a249c50b42ae4a",
+    "state": "approved",
+    "review": "e038637432ce6867b94e28b567bb121f832c8402320ed3ec8a388bcace9f7d5f",
+    "paragraphs": [
+      "Al resolverlo, el \"cofre verde\" se desbloquea y podrás obtener el tesoro de su interior."
+    ]
+  },
+  "sq009_09_030.009": {
+    "source": "6057e9e5c06f5ab319c0556a99d60dd24fbe38e6395ed4dd1271b16be913c6da",
+    "state": "approved",
+    "review": "570af48830cd5385868a992491e3c62dde2697c39ff04c199faec15353873d20",
+    "paragraphs": [
+      "Puedes ver qué fragmentos tienes en cada mazmorra en \"Tablilla\", dentro de la \"Biblioteca\" del menú."
+    ]
+  },
+  "sq009_09_031.000": {
+    "source": "a865a7cde1ddf4a0041cac1392394eb34ab7d61badacbcaa80295330745452b5",
+    "state": "approved",
+    "review": "88602307dd25c2f57e4377fd2c70b0985defb55558db039d196f5ca684e591bf",
+    "paragraphs": [
+      "Por cierto, ¿conoces la \"Arena\" que está al suroeste de la cueva de Amer?"
+    ]
+  },
+  "sq009_09_031.003": {
+    "source": "76d961c976a68ec5fe50bcd9512762404a41321bd4fa196aa5403da08bb85fce",
+    "state": "approved",
+    "review": "4b8ac8c16d348b857d00171e45cce360b744e2b8a91fb9ccb89d4fa65aff10f8",
+    "paragraphs": [
+      "Bueno, como perdiste la memoria, es normal."
+    ]
+  },
+  "sq009_09_031.004": {
+    "source": "f733e9a9381e96337c4cecf027e1498254c0336941a9a11d27669a07748e7a29",
+    "state": "approved",
+    "review": "920870a2572b9f24fed28afbe1128ac63d2b46373eddcb752d33e58451158d1a",
+    "paragraphs": [
+      "La \"Arena\" es el templo donde los guerreros miden fuerza y técnica para decidir quién es el mejor."
+    ]
+  },
+  "sq009_09_031.005": {
+    "source": "6aeac8d2e46bea521d65f8be20a688d91ab5e8a8bad40af8a1e5856acd0bdc4b",
+    "state": "approved",
+    "review": "16af2827b59b0de9968325a1046a0a26dd6edbafc9042cdbb1d0219b6bad6833",
+    "paragraphs": [
+      "¡Soy fan número uno del campeón! ¡Su fuerza insondable es increíble! Es el ídolo de todos los guerreros."
+    ]
+  },
+  "sq009_09_031.006": {
+    "source": "a84242c46ab9957351143cc3c203374c169ccfe47dd8b5e99001dee64044e5ba",
+    "state": "approved",
+    "review": "dd352ec598538b639078ee65f7b4afcd59966d15068a0beb0786f366c7bf6f76",
+    "paragraphs": [
+      "…Aunque es cierto que el campeón es tan fuerte que nadie lo iguala y los torneos ya no emocionan..."
+    ]
+  },
+  "sq009_09_031.007": {
+    "source": "b73cdca7a83f1e838d7831983d7a591e954572975768e076e2c5a5eeaba3ddb5",
+    "state": "approved",
+    "review": "b3477dc0467be71b046c9c09f49afa08bb5ce57fdb52c6820e497a9cf1f725a9",
+    "paragraphs": [
+      "Si apareciera un retador con una fuerza comparable a la suya, seguro que se animaría de nuevo..."
+    ]
+  },
+  "sq009_09_031.008": {
+    "source": "31395d0cbf399a7acaf9704feb86ee7bf9006e12e44f718cd655e92fe4f281d5",
+    "state": "approved",
+    "review": "60a6187b0a33bdea05e899b7803ac32c196901992b67e1eb196a6690a59e8f7c",
+    "paragraphs": [
+      "Jo, jo, así que ya lo conocías. ¿Te vuelve algo de memoria? Si te da curiosidad, puedes ir a verlo."
+    ]
+  },
+  "sq009_09_032.000": {
+    "source": "39e4eb868efd3b646b51802103d1753ef3e40ff230e4eaacf4abbe5128673278",
+    "state": "approved",
+    "review": "0e5f4b6cf859afd9ede11beab9a8d10de9be5bea957aecf3cf7f790680bb52d7",
+    "paragraphs": [
+      "¡Te doy la bienvenida a la \"Arena\", el templo de los que buscan la fuerzaa! Te explicaré sus reglas."
+    ]
+  },
+  "sq009_09_032.003": {
+    "source": "a0f9f92a1a7cf40fa0ce3c30da962a21a947caa9656a5b279fe5577d1406c952",
+    "state": "approved",
+    "review": "f5f4723ff3b56d67c7bb8db9474b1581945035a70c40e7ef6f97696c28c278a6",
+    "paragraphs": [
+      "¡Por supuesto que sí! Entonces, te lo explicaré con calma."
+    ]
+  },
+  "sq009_09_032.004": {
+    "source": "49a8535d75719dc39c46fdd0a9dda059710d85e769e3c65e885315505ed3c1e9",
+    "state": "approved",
+    "review": "0767584f5c7673536241658f0f891abc323a204d031316e6fb1d1a68cab04920",
+    "paragraphs": [
+      "Es sencillo: peleas en combates llamados \"misiones\"; si ganas, pasas a la siguiente y repites."
+    ]
+  },
+  "sq009_09_032.005": {
+    "source": "bbd739bb13d902accf32931f592bc62befc696bf3ac36d52f216e5447b329014",
+    "state": "approved",
+    "review": "5932d7598ac4f823e4824a5f36e1682fc81a8355f1fdf6ff83f0121a2e13454a",
+    "paragraphs": [
+      "Si ganas \"misiones\" sin parar, puede que aparezca un rival inesperado. ¡Hay sorpresas para ti!"
+    ]
+  },
+  "sq009_09_032.006": {
+    "source": "154090d4056ea5e0d9208d9748accd32884e5b7d2664c45779b939a66d221dc5",
+    "state": "approved",
+    "review": "f6ffdd6fbd6a1468e8f74c61ccc1da3434dc00f53784585302ef473de8a211f6",
+    "paragraphs": [
+      "En las \"misiones\" no ganas EXP, pero sí obtienes objetos de los enemigos como recompensa."
+    ]
+  },
+  "sq009_09_032.007": {
+    "source": "ab79418ecd7ed541127133606f0dcb14991680d06718eca67843e385ec77a4d2",
+    "state": "approved",
+    "review": "bf8e058e4af353cd03e6c06fd08ada6d652ca8d505bce1db20a6e308b2ccf953",
+    "paragraphs": [
+      "Además, con \"Cambiar tema de lucha\" puedes elegir tu música de batalla favorita para las \"misiones\"."
+    ]
+  },
+  "sq009_09_032.008": {
+    "source": "24f0c3f186367a877f72faf9c14fd1cbee1a43894e01995fe3a82169bc43937f",
+    "state": "approved",
+    "review": "8d961c39538200fcb79ae17c95b67a05036083150bec55f2f1e36c1976e9c004",
+    "paragraphs": [
+      "Puedes elegir cualquier música de batalla que hayas escuchado al menos una vez."
+    ]
+  },
+  "sq009_09_032.009": {
+    "source": "7439b9f3a6db9740315076a3e72bde696c85e1a3ff7344bbebd0df4f068cac7c",
+    "state": "approved",
+    "review": "f477930857af0e44b3bf6d5bb59fc6a592882a2fca748f97e651a3c223011447",
+    "paragraphs": [
+      "¡Apunta a ser el próximo campeón! Si tienes confianza en tus habilidades, ¡anímate a intentarlo!"
+    ]
+  },
+  "sq009_09_032.010": {
+    "source": "006d3e111ca682867edca3f79b211e82ee9dd051daff2a8501c4a133fa8b2394",
+    "state": "approved",
+    "review": "a3a57e3d3529c6667752d9fb032ade4d9d30be322b6f8d7ed7ff4c7b5124e54a",
+    "paragraphs": [
+      "¡Ay, ay, ay! ¿Ya lo sabías? Vaya, vaya, discúlpame. Entonces, ¡disfruta de la \"Arena\"!"
+    ]
+  },
+  "sq009_09_033.000": {
+    "source": "d23ec574dd0d60de96a888d8915154a238d32ba058ecef9aa4f4e783f8ed93ea",
+    "state": "approved",
+    "review": "05e2fccec1972ff3f139c06ef5be5273f521e10177c8889e456eed9eaeca98fa",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre los \"mercenarios descargados\"?"
+    ]
+  },
+  "sq009_09_033.003": {
+    "source": "a08d5232be9e2e40936f52cc62bff7815c8c7d9ba7c31c4ad625afd2a5bff105",
+    "state": "approved",
+    "review": "9cc893bfd054cefb1ae81a995eac0bce9eb372af5cfaa00ff4be7e20a593456b",
+    "paragraphs": [
+      "Los \"mercenarios descargados\" son personajes bajados del sitio vinculado y están en el \"Mirador\"."
+    ]
+  },
+  "sq009_09_033.004": {
+    "source": "3f175709f93971b8993163bc0b8bb0a2205324bf7340e1a3a9f99731441926a0",
+    "state": "approved",
+    "review": "a2bfffec0d24eaecb204872e950526f59d8093fd3e519fdcb5a55599f939d82e",
+    "paragraphs": [
+      "Puedes sumarlos al grupo, pero no puedes contratar a quien te supere en 10 niveles o más."
+    ]
+  },
+  "sq009_09_034.000": {
+    "source": "ed2c7da6fade3817063fb1733a591e9913e0de523bbdc152e26c3845ec1f8754",
+    "state": "approved",
+    "review": "b5e34aa167b222b71f0ac6c0fa1a888b9732b4a3630dbc89f0cce35fe264443b",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre la \"Mejora de armas\"?"
+    ]
+  },
+  "sq009_09_034.003": {
+    "source": "27cb97415c667c5f396483c996d4f2abade4c9e0f4ee99d44447e7f9a38de3e2",
+    "state": "approved",
+    "review": "bbd154e0e631ce6669eb35980ab61cff93b8efe4dc6854ddef75f53f951925f3",
+    "paragraphs": [
+      "Si consigues una \"receta de mejora\", podrás usar materiales metálicos para mejorar esas armas."
+    ]
+  },
+  "sq009_09_034.004": {
+    "source": "eb10af3402ffc319bf771fb9ea8f3134edfb7409c74fb2b4d71282ccd0983618",
+    "state": "approved",
+    "review": "9f4afe6ebf1609810c3c791d4a273945a90828794aa80caab63f2aebc0cf4725",
+    "paragraphs": [
+      "Por ejemplo, la \"receta de mejora\" para una \"espada de una mano\" es \"Mejora de espada\"."
+    ]
+  },
+  "sq009_09_034.005": {
+    "source": "0c30089ba7c540942fa27644316a2172b2ac8331e87b6a60df7b6e81441b9c6f",
+    "state": "approved",
+    "review": "875479b70f803e6e732bf600490620f073c079eebfff1c434f92bc0f8e43f119",
+    "paragraphs": [
+      "La \"Mejora de armas\" se ejecuta desde el menú △, dentro de \"Creación / Herrería\"."
+    ]
+  },
+  "sq009_09_034.006": {
+    "source": "5f0a03d67f38992c1f6215953bf62db2f24153c65e98e7a706f193a6f0485995",
+    "state": "approved",
+    "review": "9535dc5741fb95fe0d009ff4681b33871ec43e3999c990d1598225056200e528",
+    "paragraphs": [
+      "Al mejorar un arma, a veces gana una habilidad. ¡Intenta mejorar tus armas siempre que puedas!"
+    ]
+  },
+  "sq009_09_034.007": {
+    "source": "e1dd40ec98c86c1465e300d442d19a97641bbb81a3075c1d7842aceef9ecff3c",
+    "state": "approved",
+    "review": "93f7fece2a4b8230c0e6f180e06b2bfffa1c825d45b37b9013f5873993670404",
+    "paragraphs": [
+      "Si te faltan metales, usa \"Fundición de mineral\" en \"Creación / Herrería\" para conseguir más."
+    ]
+  },
+  "sq009_09_035.000": {
+    "source": "55b60b07ca149aaf5193ac3b56d962a36efbb70bcf8b16a95cb5ad89725fe6ba",
+    "state": "approved",
+    "review": "43ecb030b96a5845941830ac2c5504219d5bfe7d204f543b311339cd93830a03",
+    "paragraphs": [
+      "Vamos a saludar a todos y luego le reportamos a Chat... A la \"Tienda\" podemos ir después."
+    ]
+  },
+  "sq009_09_035.001": {
+    "source": "44254b2fcfd8fbd102c94f82d95d4613f909022a34c1d655c3d3d1c1ea282d80",
+    "state": "approved",
+    "review": "76159adce999cdda2060a32d1177c11314fbd2734bbca8a4b793fc76ba62522d",
+    "paragraphs": [
+      "Parece que la \"Tienda\" aún no está lista. Mientras tanto, aceptemos una misión. Primero, habla con Chat."
+    ]
+  },
+  "sq009_09_036.000": {
+    "source": "7aaa39616532d6966e6b4d501367c29eac66dc4243496478ec286914c6d0e2f0",
+    "state": "approved",
+    "review": "0a1640f2e96f5988f24f458cb69736423448d8794928e43f6b22ba9f623f84c6",
+    "paragraphs": [
+      "Bueno, con esto ya terminamos todo. Entonces, volvamos con Chat, que está en la sala de máquinas."
+    ]
+  },
+  "cv12_03.000": {
+    "source": "47570110c102b5aa83459d9c00ae1c87ed1b0a26b495e84d641cad994a0fbfa5",
+    "state": "approved",
+    "review": "5f98f660f058ac45c234b4ed6cce763355a8531431395f638cbfd56252d70d2d",
+    "paragraphs": [
+      "¡Hermano! Voy a mandar una carta a casa, así que rápido dame la que tú escribiste."
+    ]
+  },
+  "cv12_03.001": {
+    "source": "8dc30c19e22683350f2f9c91beaed64e45c77c2f6e3ea499507044dc97057f2c",
+    "state": "approved",
+    "review": "ea6711fc3d321d4a8b2572683993bd023278bbb44feeeafc52d900bb1fe17748",
+    "paragraphs": [
+      "Ah, perdón. Todavía no la he escrito. Discúlpame con el abuelo, ¿sí?"
+    ]
+  },
+  "cv12_03.002": {
+    "source": "44a4fe9a2267e532a5be5c9d9c32bceb8bd804ce4aba51d7fa845ff18606cd67",
+    "state": "approved",
+    "review": "2f3ee782e8383069be858b2ec1c41824c3b2ac4f9bf3207019aafe7bb6d5713d",
+    "paragraphs": [
+      "¡Ay, no, otra vez!"
+    ]
+  },
+  "cv12_03.003": {
+    "source": "365e5823aaaaed08612b2a1623411bab7e982dd7c590953276b90d61cc79ef6f",
+    "state": "approved",
+    "review": "ed83d8c97f846a8076b607b4f7ce13ca72a3d450377957d45f388563f2be1e5d",
+    "paragraphs": [
+      "¿Cómo es el abuelo de Stahn?"
+    ]
+  },
+  "cv12_03.004": {
+    "source": "84efed2d3cbcefa808fa0c9c4c58d7cae44108709323be7a75f84a2519dd2dd2",
+    "state": "approved",
+    "review": "38dc0dd5b14efc6f49e7b11436d382f464f1ae17d83f9b093d7b944e21525d58",
+    "paragraphs": [
+      "Ah, fue soldado desde joven. Era muy bueno con la espada, así que parece que llegó lejos."
+    ]
+  },
+  "cv12_03.005": {
+    "source": "91915e7c415b41f747df08b6408b07b24440d7939c04db1e248ba911f3a2694b",
+    "state": "approved",
+    "review": "d09ec10ad313523dfb3743ac2a80fd3770a28c73cd60b07ad3b55a42faad39fd",
+    "paragraphs": [
+      "Así que la esgrima de Stahn se la enseñó su abuelo. No me digas que a Lilith también."
+    ]
+  },
+  "cv12_03.006": {
+    "source": "39edc96285653b336ddac457cac0f916fe397b7674a0237a5f113b4191853867",
+    "state": "approved",
+    "review": "7f07d31e8076eb7907441bf88d0d3716f7786b9a7e716244c0854a995b8f40e8",
+    "paragraphs": [
+      "Así es. ¿Y qué tiene?"
+    ]
+  },
+  "cv12_03.007": {
+    "source": "d3bb07e70200db1d781833ccfc5885cac7f3eb48f7387c768e3cb4582b53349f",
+    "state": "approved",
+    "review": "a5dd3f221984179d743ee8bf5b2e17ec5139fb62024fe8010bf8829b6316e575",
+    "paragraphs": [
+      "…Creo que tu abuelo sería un entrenador de primera."
+    ]
+  },
+  "cv12_04.000": {
+    "source": "85f01abb22b4bd4cef697757a0d1c0739acc0dfa7786dda3f0cc297fb6513e5e",
+    "state": "approved",
+    "review": "15aeed95baa2a753668a0ffb96dd32fd03480d581ca869c76b147b9857495083",
+    "paragraphs": [
+      "Entonces, hermano. Ten cuidado de no quedarte distraído y dejar que te rodeen los enemigos."
+    ]
+  },
+  "cv12_04.001": {
+    "source": "fbdbd2e15bb01ce7312479827141561f1d3fec5cb6de4bbe102aeec084bb38f9",
+    "state": "approved",
+    "review": "533b69bced4ce56db682b7c18f1d3781581e3725b7f4a20c04cdfb82fc48b645",
+    "paragraphs": [
+      "No me mandes. Más bien, esto es peligroso, así que vete a casa."
+    ]
+  },
+  "cv12_04.002": {
+    "source": "e01afdbade6da2849785a278c7c70025cb29d604c5647ac9dd8f1d87c158b29c",
+    "state": "approved",
+    "review": "2f2a6dc64dd0077acbf4953af3cf68e093eb7536402424b6267192902162117d",
+    "paragraphs": [
+      "No subestimes mi fuerza. Con una sartén, un cucharón y un pez luna, ¡hasta te ganaría a ti!"
+    ]
+  },
+  "cv12_04.003": {
+    "source": "d1371a7fcd4a5ad54ae1ebb5dc7f0ce756aa6adcb9d31ad1b1adeb8a8cf4365f",
+    "state": "approved",
+    "review": "37e3da42335b00749f6964ed2c2c3a965f1190982916d4bc6c4f0498dac44aeb",
+    "paragraphs": [
+      "…Y a todo esto, ¿qué es eso del pez luna?"
+    ]
+  },
+  "cv12_04.004": {
+    "source": "1472dce6ed7054ba07820f1254ce8872c404b4026d44686f01c76a133a714ec8",
+    "state": "approved",
+    "review": "cc29c219f5aabda3d219649e2853cca0c88d21cc1cd2cc6ae8b6852a8e95db25",
+    "paragraphs": [
+      "?? Un pez luna es un pez luna. Es un pez..."
+    ]
+  },
+  "cv12_04.005": {
+    "source": "96fe7f404b17feaeadb96da134178114a8f75c785fabaa8ef493a79b7edaadd2",
+    "state": "approved",
+    "review": "fb68f21215e676e3042cf6e49693a9f5faa0887893013ef950df4ca5d31ef1f3",
+    "paragraphs": [
+      "…Mejor olvídalo."
+    ]
+  },
+  "cv12_05.000": {
+    "source": "004fa659ca076239378600be343b12f5269cef231dd9d6c0a81c93f38bcb6a3b",
+    "state": "approved",
+    "review": "7ab3b429052ca1a952e24ffd5b8fbee1c307236ba5dc0a496525328f52654fa7",
+    "paragraphs": [
+      "Oye, tía Lilith."
+    ]
+  },
+  "cv12_05.001": {
+    "source": "b4e09d4ab7d51eae487f73025ca250bad559163b3dc56d32b61cf625ef4260ca",
+    "state": "approved",
+    "review": "0a2db2ef6cf545a678b8a95bfb44a7582922d2949f787a5e653157045b2b584e",
+    "paragraphs": [
+      "…¡Kyle!"
+    ]
+  },
+  "cv12_05.002": {
+    "source": "2bad88795760070b2df9107fae46a61350764e32e7fe788810f5b70ebf313126",
+    "state": "approved",
+    "review": "03d043b80f623a2897a2a41f797b9f9f7bfb29b3b2429e7d39fbba43acd10442",
+    "paragraphs": [
+      "(Ay, metí la pata...)"
+    ]
+  },
+  "cv12_05.003": {
+    "source": "197123485f6797dde025d248c5698f83d2d69bcbce0f35b01dd65c3ef5e08b93",
+    "state": "approved",
+    "review": "f5ad86176683b26d6f604fb0dea248547f38d1546617756c353e17271c178941",
+    "paragraphs": [
+      "¡¿Cómooo?! ¡¿Me dijiste tía?! ¡Kyleeee! ¡¿En qué estabas pensando?!"
+    ]
+  },
+  "cv12_05.004": {
+    "source": "bc89e9160d9d7b67b09743ed1e1833e5daab4d9906ec55e451bb3784d174800a",
+    "state": "approved",
+    "review": "0a4e681b4dff50c66672113796c9f518e860807381ae95e41da938fa4fd92fa2",
+    "paragraphs": [
+      "¡C-cálmate, Lilith!"
+    ]
+  },
+  "cv12_05.005": {
+    "source": "a72a80acf79408ae81b6f9647d4dd124bfd915b2f17d12eece1661a5135c78ce",
+    "state": "approved",
+    "review": "fc0fc93c4da0b7f9573bfc95ef54beedbe124574619dda0df89d5fa675e698d8",
+    "paragraphs": [
+      "¡P-perdón! ¡Lilith! Es que, este..."
+    ]
+  },
+  "cv12_05.006": {
+    "source": "ce9501d7c9ebd3e4759083f833c8198a14afc4515c4ce037bc5bab1497f7474d",
+    "state": "approved",
+    "review": "38b6ff9607591f7f482025eec7764ced459df0f9e336ca885d117f27035bcc08",
+    "paragraphs": [
+      "¡Ah, es cierto! Estaba acordándome de una tía mía, y se me mezclaron las cosas."
+    ]
+  },
+  "cv12_05.007": {
+    "source": "d9e60d6dc899cb2b42688486fffe8a73326b54d58969fa8cb6d692f05422bb57",
+    "state": "approved",
+    "review": "33b39dc75b39bffd68791717476339f91f3697b1c540ddebb9bd081585c7ecf3",
+    "paragraphs": [
+      "¿Ah, sí? Bueno, entonces está bien... Pero si lo vuelves a decir, ¡me enojaré de verdad!"
+    ]
+  },
+  "cv12_05.008": {
+    "source": "bec6f700ab2048c8dbd2ab354a894783a45fe63c805b3ef7b9693a8ab8220d3f",
+    "state": "approved",
+    "review": "781e88b048c31d85da6d72806e0bc1128b74df00dbe5ebeb200119e5f008f49c",
+    "paragraphs": [
+      "Ay, ten cuidado. Kyle..."
+    ]
+  },
+  "cv12_05.009": {
+    "source": "fd459ee28476cb7a385ebfdbd7aa362ebe83a8ddfcc544e1e557af359e19da67",
+    "state": "approved",
+    "review": "090daf72042b43935bd9cdfc33227a2d73143f54711a42f3f79226b27e31e0d4",
+    "paragraphs": [
+      "S-sí, lo tendré. Uf... qué miedo da la tía..."
+    ]
+  },
+  "cv12_05.010": {
+    "source": "a7ecd68ca044bb7ddc2eb4f237da7680c2ff0140098ae254ccf638e9cfa9d187",
+    "state": "approved",
+    "review": "f955188952f3e0c416e78ef4ee08f3637c2f4410789a8a49aa4a5f19655d5544",
+    "paragraphs": [
+      "¿N-no habrá escuchado eso?"
+    ]
+  },
+  "cv12_05.011": {
+    "source": "1df0e4956939308116202ac24e8a275fa2d4d73f90d9c806772b1ce6d2d649da",
+    "state": "approved",
+    "review": "07a77bda29aea3f2134eb714ce9951b738e76de397809da3e282693e96564f5e",
+    "paragraphs": [
+      "…Creo que no, tranquilo."
+    ]
+  },
+  "cv12_05.012": {
+    "source": "538e1e423f947c873c213d0e2e9a3af5ebffdf577b71daf3dc35ea00963c0e6b",
+    "state": "approved",
+    "review": "5918962effb886163c1b813de42073d53157096b67681afe7989a558b57f5a27",
+    "paragraphs": [
+      "…Prometo no volver a hacerla enojar nunca."
+    ]
+  },
+  "cv12_06.000": {
+    "source": "e2d98e3a01e9dd5ec7076ab6341c4efd7da239b889dcd9ebcf6dcf7e64d92607",
+    "state": "approved",
+    "review": "b415917183496f17c840f97550a22d9aba1e6317d1439d0d6a1f1c80ec3c4dc5",
+    "paragraphs": [
+      "Te pregunto solo para estar seguro. Lilith sabe cocinar bien, ¿verdad?"
+    ]
+  },
+  "cv12_06.001": {
+    "source": "c14f62158694d480f0831e47f0abfd338c8e77ece088dbe2d09487abd11363c9",
+    "state": "approved",
+    "review": "27d9617b346ee477ecf7f74c4431dac2f15ad148313efb4db116d2ebaa21a771",
+    "paragraphs": [
+      "Eso creo, ¿por qué?"
+    ]
+  },
+  "cv12_06.002": {
+    "source": "ed5e28dc8058b90272588c15e370bd42a28ce75d91393be2697b403ff2ac590f",
+    "state": "approved",
+    "review": "245e653b2b2101a84d3dfc6eae9a07d566c389377e32c8e15fea24f405742150",
+    "paragraphs": [
+      "No... es que si no cocinaras bien con esa pinta, sería un engaño."
+    ]
+  },
+  "cv12_06.003": {
+    "source": "cf013195b864303bf46602b827a589d46d610b6393e902fdfd6751d1d9996b2f",
+    "state": "approved",
+    "review": "cd5c5a830a8d48adaf17c299e67be7e11539ebfafc7a1ce7254f9abad793436c",
+    "paragraphs": [
+      "Pero quizá solo se viste así por gusto, ¿no? Uno nunca sabe."
+    ]
+  },
+  "cv12_06.004": {
+    "source": "248f65d8ee875ff13d76d440832cb3dbd29ba7aec58286197498337a008dd0e0",
+    "state": "approved",
+    "review": "f350085d57e002ddaca1b74d27f9f4f67795521e395c021b8ee5cdcc520514c7",
+    "paragraphs": [
+      "Bueno, me visto así porque me gusta, pero de verdad se me dan bien la casa y la cocina."
+    ]
+  },
+  "cv12_06.005": {
+    "source": "6b1077cab279f35553d76601dcf03dadc9c39196f70ade19f45f2bd76dfadfea",
+    "state": "approved",
+    "review": "11a34663eb36171a30d107de023311c8e29d09e8e324065c621bf0f1e4242411",
+    "paragraphs": [
+      "¡Ah, pues aunque no lo sepas, Genis y yo somos muy reconocidos por cocinar bien!"
+    ]
+  },
+  "cv12_06.006": {
+    "source": "c2ed3e26683f6fbb794459b43c7f7e68bbe5d4e84adeabcb983fe1bc91173c1e",
+    "state": "approved",
+    "review": "a329cea3dd4d29d08a055245515fa773b4a709dd26ae91e3eb3bc99793725f02",
+    "paragraphs": [
+      "¡Sí! ¡Déjanoslo a nosotros!"
+    ]
+  },
+  "cv12_06.007": {
+    "source": "e7a3c65ca2efdf5226017c4677c264951dd81488f5289bdbce2e7bd6cfd17821",
+    "state": "approved",
+    "review": "36a5920fb686e00a86526dff1434942e429b0df79ec1290a84772e35fc7a04e8",
+    "paragraphs": [
+      "¡Entonces, prepárennos algo la próxima vez! Intercambiemos nuestros platos estrella."
+    ]
+  },
+  "cv12_06.008": {
+    "source": "d8a819e26cedd10c1e7e77fe58768701f9ae83667aaaf150109d55a323f2b4d0",
+    "state": "approved",
+    "review": "af1b9aad34ba34c327b31f1e9b84e97a79fa0a0b00072dc530e10bfeae3a0d35",
+    "paragraphs": [
+      "¡Buena idea!"
+    ]
+  },
+  "cv12_06.009": {
+    "source": "03c1b9e1a3b2980934950a4e0479c99ef577bb63406f2c732a0b142fbc14da7b",
+    "state": "approved",
+    "review": "9f4e1fd6a8ae96465383936f2075cb84718525db15dfdf22b5edf16e08128f56",
+    "paragraphs": [
+      "¡Lo espero con ganas!"
+    ]
+  },
+  "cv13_01.000": {
+    "source": "357f149de5ca4e08b20b02ddca090da0f34502822aeb87b08b4c34b6c145f972",
+    "state": "approved",
+    "review": "d398090d7b5a43e79d8e15f7bfb0cc19fbd684694c6952f40e4c2607e2bf0e15",
+    "paragraphs": [
+      "…¿Qué? ¿Querías algo?"
+    ]
+  },
+  "cv13_01.003": {
+    "source": "cafa6de2c7dd57ce7070c755f82699659c99b4513173cc21e8d68e2ae6952752",
+    "state": "approved",
+    "review": "3545ba3a4db63b270dea539e93aa99d428f48c63d424de272289f9aa4618a6aa",
+    "paragraphs": [
+      "¿Yo? …¿Por qué tengo que hacerlo?"
+    ]
+  },
+  "cv13_01.004": {
+    "source": "e64bd5e8192b5852794391c798c48786e88137ed0c9646cd4bd27f35f4fa35a2",
+    "state": "approved",
+    "review": "e3733d067d49872e5a7a6e84abfa05c1349b76ba8ea503cb6fcb7009d7fc8688",
+    "paragraphs": [
+      "……… Bueno, está bien."
+    ]
+  },
+  "cv13_01.005": {
+    "source": "da8aed23c963b6989d84c75dfb0af1f63952d2c7bc974d0f74d671caf0a8d131",
+    "state": "approved",
+    "review": "22ca222782f9d908f0170c827908200c9a142e0dd1e12c215f8deafbff253208",
+    "paragraphs": [
+      "Entonces, no pongas esa cara de querer hablar."
+    ]
+  },
+  "cv13_01.006": {
+    "source": "b2d086b34a78078e296e3647382b0e0c463e2ca4c82479b2d97f1e28ad427aee",
+    "state": "approved",
+    "review": "6b3b48ac1f0582e699778369675b73dbfc5fd7a67f6410631a24dce91fe09495",
+    "paragraphs": [
+      "Quieres saludar, ¿no? Está bien, te concederé un poco de tiempo, pero solo un poco."
+    ]
+  },
+  "cv13_01.007": {
+    "source": "ab33621a4da94bc8bbd94680052d723ff3b422f89f3e3ca512160c04bd5b59df",
+    "state": "approved",
+    "review": "ffce98427e7cfa913f67f120caff398e95a9d8a758340e74c79654955d9b21fb",
+    "paragraphs": [
+      "Soy Leon Magnus. Como ves, soy espadachín. Nunca nadie me ha superado con la espada."
+    ]
+  },
+  "cv13_01.008": {
+    "source": "71d40a477863cc96d61fd20167e095378810b894787736fcd7ba60668c744d3c",
+    "state": "approved",
+    "review": "35be3cde320f06be39a2d8c79d8819266ea9f757cae25db1fe6130e080b597d0",
+    "paragraphs": [
+      "…¿Qué tal? ¿Estás conforme con eso?"
+    ]
+  },
+  "cv13_01.009": {
+    "source": "99b10ce406edc1366c3e1a469807f1c55f738718142ec36fb764202b855752d8",
+    "state": "approved",
+    "review": "ba15ead0bdf777bfdc57fe7bcc7411f027d6f001b53c223d7a7b6b6975009209",
+    "paragraphs": [
+      "¿No te quedas a hablar un poco más con nosotros?"
+    ]
+  },
+  "cv13_01.010": {
+    "source": "0dd31d1a29f82a67b20083641dc680d8dae3b8eeb71ea1363f6a569a38d1d733",
+    "state": "approved",
+    "review": "6f248441ae6fc242c4847edf0952c8856b97079c72597be50b0f09a6f83f60e1",
+    "paragraphs": [
+      "Estoy ocupado."
+    ]
+  },
+  "cv13_01.011": {
+    "source": "8f54cfbed77461d51b205fb487224b02e1573ac167e5e5f8986aa57a2e74f925",
+    "state": "approved",
+    "review": "62d9902d79c1927c0bc315aeede8a053e1f919e6e5cda531a6fdea620382b9a0",
+    "paragraphs": [
+      "Creo que también es parte del trabajo conocer mejor a tus compañeros."
+    ]
+  },
+  "cv13_01.012": {
+    "source": "6a2664cdb72ff3cbb21281d80ec0602abb5a6796455cacd31942f38c88c1e04e",
+    "state": "approved",
+    "review": "59b542a72044f044137d547ca970ca67d06e7c62f311d993a95bc0cbccccfc7d",
+    "paragraphs": [
+      "Así es. Vamos a enfrentar dificultades como compañeros, así que conviene conocernos un poco..."
+    ]
+  },
+  "cv13_01.013": {
+    "source": "46286248a4dc40f64a7c917d420315beb793ad81b63c1fc987d8c4edcfbdad8f",
+    "state": "approved",
+    "review": "ba219095da5859f3ac6cd3b3bb34fa296429dd2f91f272e85053dbcae288bec5",
+    "paragraphs": [
+      "¿Compañeros? Hmf... No se hagan ilusiones. Solo estoy aquí porque me lo pidieron."
+    ]
+  },
+  "cv13_01.014": {
+    "source": "f7da6f60134bd6a220ab005ed31e2514f98b23a2a0fc6aa97b891d8518afbf54",
+    "state": "approved",
+    "review": "851b35e4ae4789f2e546f9adc233541e77207cb023a84ece07aa55d7063608fe",
+    "paragraphs": [
+      "¿Qué dijiste? Tú..."
+    ]
+  },
+  "cv13_01.015": {
+    "source": "3e7662e453fa1ca58bac7b81a30d205c73ce11eeb055cf396a4086ce59c74146",
+    "state": "approved",
+    "review": "226d18cfe50cddb5ab082d6fc6cd1c8caeb03dfd522cb7143ce236eb77d13c48",
+    "paragraphs": [
+      "Vamos, vamos, Senel. No te acalores tanto."
+    ]
+  },
+  "cv13_01.016": {
+    "source": "cae1580e8d308a3af76ab1ffa8b9040817a3f36e12893f432bb4219b3422014f",
+    "state": "approved",
+    "review": "b9dcea90f67cf0c5945cff98b0d45b1f379accb0a2813fdc62975313d8435a27",
+    "paragraphs": [
+      "Y tú, Leon, no seas tan arisco. Puede que algún día tengamos que cuidarnos las espaldas."
+    ]
+  },
+  "cv13_01.017": {
+    "source": "b8db7ef4185d328eab84cc315bb89726df4134347648c109ff8d12c6305b110c",
+    "state": "approved",
+    "review": "b7fb3ba16121983661a46d194a8433c84f8530373c9ea379b80fa13c56929607",
+    "paragraphs": [
+      "…Tienes razón. No quiero que me apuñalen por la espalda."
+    ]
+  },
+  "cv13_01.018": {
+    "source": "0570f79d7d5261a09aa7e74dc6a023905fab8b8641d141f6a6b0967478d6ce32",
+    "state": "approved",
+    "review": "7750a76606b8694f3007e58181f1b1f858da53158c718343cbc7115653355272",
+    "paragraphs": [
+      "…Nadie aquí haría algo así. Confía en nosotros."
+    ]
+  },
+  "cv13_01.019": {
+    "source": "c1f3e3eb25a67c22638e90f17439d64128003ad5da3f83903b4038aadee456b1",
+    "state": "approved",
+    "review": "6f61c97979eba005ffef11209516caa00e82334af0200d361638bde579c6de8d",
+    "paragraphs": [
+      "Sí, confía en nosotros. Y todos nosotros queremos llevarnos bien contigo."
+    ]
+  },
+  "cv13_01.020": {
+    "source": "b48a8b6e1608d4a7f41add015a0e436c5d74026368c78c3165e7e9ad15c0148b",
+    "state": "approved",
+    "review": "28ffdd4776f3062a4a3333dc1735d0220d82b7c05cdc37e30bf06b2f88eb0d9e",
+    "paragraphs": [
+      "Hmf... qué gente tan ingenua. Al menos, procuren no estorbarme."
+    ]
+  },
+  "cv13_01.021": {
+    "source": "4f7becff75be7b61b28480927129224778c8520d33c5a33b603a202af27a84f3",
+    "state": "approved",
+    "review": "74bd4e731693e31f0545bfa97cd047c8e01eee821a7cc855148f3a016a651b0a",
+    "paragraphs": [
+      "…¿Qué le pasa a ese? Parece que se esfuerza a propósito por caer mal."
+    ]
+  },
+  "cv13_01.022": {
+    "source": "15d7c7e9bbda826af98086a2370699b7728a1acf43ffb23091b77638be69e2f6",
+    "state": "approved",
+    "review": "890e285a2b6581bbc9a4538378b58c847b25ac5df049f170afd185b115344928",
+    "paragraphs": [
+      "Quién sabe, algo le pasará."
+    ]
+  },
+  "cv13_01.023": {
+    "source": "8b063875330d59b547216b72bb817cec921404c98e87e3ea4fd71af9da5a381d",
+    "state": "approved",
+    "review": "2191fc691fda1171d051e903702eabfcb63a645f52bf9554bdaef5a173f112e1",
+    "paragraphs": [
+      "Quisiera llevarme bien con él, pero ¿lo lograré...?"
+    ]
+  },
+  "cv13_02.000": {
+    "source": "dec573c1537cae61d330d02e8d44377b32cbd50b1dc711ac28a09d7b55a36437",
+    "state": "approved",
+    "review": "96a6909be9440c90ae73b8b776742ae95d6954ea15ac4a4385a5470180f669de",
+    "paragraphs": [
+      "........."
+    ]
+  },
+  "cv13_02.001": {
+    "source": "00bdb1e0b80df43d75af8bdb06bbedfe8b1d1764c2d6342c635d7be67ef97b53",
+    "state": "approved",
+    "review": "62721a29040ece3718a304460f67a334d8759a82284567c10f2d55c73bd373e0",
+    "paragraphs": [
+      "Maldición..."
+    ]
+  },
+  "cv13_02.002": {
+    "source": "d2104df130a7d6cb4ee3a274f1b7c6c37e795a3a5dbb693228c08120b7e9326f",
+    "state": "approved",
+    "review": "48f7e66fbfa7e974518e802d5bdba589ad1d79f67810fa0583176e997c4886c3",
+    "paragraphs": [
+      "Urgh... estoy fatal... Uf... estoy mareada, mareadísima... ¿Así se sentirá la resaca?"
+    ]
+  },
+  "cv13_02.003": {
+    "source": "7d2a43f92ba60dbb7e870cd5def9535bcbebd9fbab0f7d6f08e045163d7c03ee",
+    "state": "approved",
+    "review": "9b4e1509c4058a8fdb023f61044f4fcda9953aee681dfb82ab5140eab0e06c6c",
+    "paragraphs": [
+      "Vaya, aunque esté en el aire, un barco es un barco... ¿Eh? ¿Qué te pasa, Leon? Te ves mal."
+    ]
+  },
+  "cv13_02.004": {
+    "source": "80a4779d811febd42c3a92dbfed45fd4936152bf36a0976219a4e3c154ac54bb",
+    "state": "approved",
+    "review": "22527b09d037546432ed6ab8bbdda4603cd5cf48a398d3c29b80bb8811061c2d",
+    "paragraphs": [
+      "C-cállate. No te metas conmigo..."
+    ]
+  },
+  "cv13_02.005": {
+    "source": "94e235f5daf1bb57d6707c31327df5723d6c537b017cf196186f7274284db32e",
+    "state": "approved",
+    "review": "748a6e6b1e55105f7b93ea42d32f7b3ca5f31965d6d01d62a5a44a33ddd0313f",
+    "paragraphs": [
+      "…Ah, ¿será que tú también eres de los que se marea en barco?"
+    ]
+  },
+  "cv13_02.006": {
+    "source": "7a1b88eab4e71e1425565a4e7d9fb6d0005bada20dd78e2c48928cf1d3ecf12d",
+    "state": "approved",
+    "review": "33344c8d79a8079f9beee17e0e28661750ebecd73e46f67b30763408324e0e16",
+    "paragraphs": [
+      "…¡¿Qué te importa eso!? Ugh..."
+    ]
+  },
+  "cv13_02.007": {
+    "source": "8b2b8c0a170faeecd86f1e163300715e71c9a9e17f28b61387114c0da7fa1f15",
+    "state": "approved",
+    "review": "4a6500b3cbb2897308451518f1dd4526b3c593c5238706a29d959e1065ed868c",
+    "paragraphs": [
+      "Ay, no puedo más. Dos mareados mirándose a la cara se potencian y me marea aún más..."
+    ]
+  },
+  "cv13_02.008": {
+    "source": "4c185b9a5094ef4c378600aa60c242006c9c4fc1af0288f63aaa793f477bfe5f",
+    "state": "approved",
+    "review": "da87782302d8657728ceab7a91eb1123ddd42436d82f11cecfbb13f8291ca95a",
+    "paragraphs": [
+      "De acuerdo. Llamemos a alguien más..."
+    ]
+  },
+  "cv13_02.009": {
+    "source": "ac9fa2d57a4e2b9316134489cda0bb0c02100ca08d8c7614308b8e080b20316d",
+    "state": "approved",
+    "review": "2ba0d4ce385df81295ee8e9eabcf811b51bad8a2948b04f616b82e682f0e960a",
+    "paragraphs": [
+      "¡Oye, Lloyd, mira esto! Si das vueltas y luego te quedas quieto, ¡el barco se mueve un montón!"
+    ]
+  },
+  "cv13_02.010": {
+    "source": "d00d20eca0fdb488b3379a304709d60db712f64a6e1dbd6cb500773ce9c4650f",
+    "state": "approved",
+    "review": "04fdbca669fb132b92446ed6aba764f2d1b51e2df3d264edffd42e4cb485cda7",
+    "paragraphs": [
+      "¡¿En serio?! ¡Voy a probarlo!"
+    ]
+  },
+  "cv13_02.011": {
+    "source": "56177fdd790825ae27e46deeba42d441044fa068f3cd2b61d1e3d3b5a2ed3e15",
+    "state": "approved",
+    "review": "cf10e162c3e05f2cfed437bd28abff5fa073399113152a9334b83517c12385eb",
+    "paragraphs": [
+      "¡Uooooooh, ¿qué es esto?! ¡Todo se balancea que da miedo!"
+    ]
+  },
+  "cv13_02.012": {
+    "source": "23971078a5d381c13d1bf6b122b130e1825603b0997882d88318f83b27556f02",
+    "state": "approved",
+    "review": "5a4b619b3419cdd828a668c84f73ef04ef102a6a659046839d0ff53b63162e1e",
+    "paragraphs": [
+      "¡Ja, ja, ja! ¡Qué divertido!"
+    ]
+  },
+  "cv13_02.013": {
+    "source": "b02536d636b6b7b969c48768b29e23c8f5d415d93a3a8de91e077c5ea8bbae34",
+    "state": "approved",
+    "review": "dc7b401902b9f795f091d16c038b8e41074f7fbc48a34b0ebe7d66096a6b61b6",
+    "paragraphs": [
+      "…¿Q-qué son, idiotas? ¡Esos dos...!"
+    ]
+  },
+  "cv13_02.014": {
+    "source": "7596b2bd247d8e778122c21ab09209aed05ba9c4ad4988dcbc1fa781aa13f38c",
+    "state": "approved",
+    "review": "dedd1d70030a7db18fc55ba7124708db303cff9725b631c56e1fea32ebd3b80a",
+    "paragraphs": [
+      "Qué horror, solo con verlos me dan ganas de morirme..."
+    ]
+  },
+  "cv13_02.015": {
+    "source": "f37d8d2faf92121d9a1c64c08ae4045612d4f550297b64cf40594812df63e58d",
+    "state": "approved",
+    "review": "dcdd8f7a632dd503cb23a67f5a0e6182248e6118ef3985a7fb08b0c51e04d73d",
+    "paragraphs": [
+      "¿Eh? ¿Qué les pasa a Leon e Illia?"
+    ]
+  },
+  "cv13_02.016": {
+    "source": "ad1b6dd9d0498b57d9855923cb4b044f795656d4d615f9ede8105c1043ebeb20",
+    "state": "approved",
+    "review": "df7c4dfcd47beb3eca52e2a58336d73e5288ff969748bf7a50cf298daf7a8f0f",
+    "paragraphs": [
+      "¡Y pensar que íbamos a dejarlos unirse!"
+    ]
+  },
+  "cv13_03.000": {
+    "source": "029fe8b271ddf9a776973df3c924b3d933ce54e74d36f87a67f6663da18ab7a4",
+    "state": "approved",
+    "review": "81edda22ca56fe5c7d8ed12928091a99109253719745ce14b3bfd932ddc387e8",
+    "paragraphs": [
+      "¡Listo, ya está horneado! Pastel de durazno, receta de la tía Poplar. Cuidado que está caliente."
+    ]
+  },
+  "cv13_03.001": {
+    "source": "4fff36c4371c0f190efe33c6b666f38daf7f4ad033ac9a9b257a705dfef5a36d",
+    "state": "approved",
+    "review": "d8fc2809decd6e21f964b718cd195fec0bba631ba291af7737806639dca0a138",
+    "paragraphs": [
+      "Lo que debe tener uno es un subordinado que sepa hornear dulces."
+    ]
+  },
+  "cv13_03.002": {
+    "source": "14182e2903c809080cdbd6e4d31c202a92bb35c6682b39db98ee8e9b7bd0d184",
+    "state": "approved",
+    "review": "ebf5ae49e97a8fe839c08da5349c467ba89ad8652d2c26ab435e3726f2e7b4c6",
+    "paragraphs": [
+      "¡Guau, qué rico se ve! ¡Chat, trae el helado!"
+    ]
+  },
+  "cv13_03.003": {
+    "source": "33affc8959672311040b7c75c55d7d1d0d78a020d6c0ddbae418b9f509bd8e61",
+    "state": "approved",
+    "review": "89079983ea16f7802891172eec580b389c218edc8f829e944ee4d1c64c2d1c83",
+    "paragraphs": [
+      "¡A la orden!"
+    ]
+  },
+  "cv13_03.004": {
+    "source": "3388f791bad30aa78b7edce5aebfbbff2284182a3402bfe1bbcd523eb6de86bd",
+    "state": "approved",
+    "review": "d380a1911288015f4d8f7820d93fc0565b97512147140930cb8d49216fba27d7",
+    "paragraphs": [
+      "¡Oye, la capitana soy yo! ¿No está al revés?"
+    ]
+  },
+  "cv13_03.005": {
+    "source": "3e93ec2442cf0cfb293052e8f83a042a498517b7058f94d7beeab36a2afdedbb",
+    "state": "approved",
+    "review": "af2e2dbbfb036204dd39822cfe0fe91a40307ea01137cdea7af4b868433a118e",
+    "paragraphs": [
+      "¡Se va a enfriar! ¡El helado sobre el pastel bien caliente es lo más rico!"
+    ]
+  },
+  "cv13_03.006": {
+    "source": "c37136489c02d3262648d05303f834a7b5f414944abc856038018c8f9d416100",
+    "state": "approved",
+    "review": "b87909ed7e1b0ab5b50b6346af4516a9ff29db460732c9f39ad2dbc6d57d864f",
+    "paragraphs": [
+      "…En serio, cuando se trata de comida hasta pareces otra persona... ¡Guárdame mi parte!"
+    ]
+  },
+  "cv13_03.007": {
+    "source": "187021b4d9c83672d675f2d76fc45b7a2a07f746073560b935e4493d75b33a80",
+    "state": "approved",
+    "review": "1896673c72e02d7c2336ede416cfec8a6edf4b561db3a9eca1ae5b1ef12ce9e7",
+    "paragraphs": [
+      "Vaya, Leon. ¿Tú también quieres probar?"
+    ]
+  },
+  "cv13_03.008": {
+    "source": "7ac4e030c9d6259e9b6b00c66894b377f49674c2bb1866a47bd80755328355df",
+    "state": "approved",
+    "review": "7b347251a1c27f8d629916ccf80c6aea836389d7857b86de8ad33dd83fcb4b83",
+    "paragraphs": [
+      "Ah, no... es que..."
+    ]
+  },
+  "cv13_03.009": {
+    "source": "8dd4321242493867b4cfad0b86f671cf6bc975af4a711c595e6d4cc9c4c62ed0",
+    "state": "approved",
+    "review": "31d905cafc11f120673f6b5953fcaa0ec2bd4c30c03367e5b10a93ff0d0f789d",
+    "paragraphs": [
+      "Si te quedas mirando, Reid se va a comer todo."
+    ]
+  },
+  "cv13_03.010": {
+    "source": "303e0f398d88d65afc2082c0fac66c4a23b8ec155c44ce47a575356953e98377",
+    "state": "approved",
+    "review": "fcbc016cd17b4f95bb7fb610ecd6cffbc9ab2d13240227c8262f68988523b6e9",
+    "paragraphs": [
+      "La capitana también adora lo dulce; si te quedas con las ganas, seguro te arrepientes."
+    ]
+  },
+  "cv13_03.011": {
+    "source": "cae9f3bf69599f94ad54b989e843b51f8c94a30f3f63b0f7c8769db20aa3a03a",
+    "state": "approved",
+    "review": "af27fbd47b07639385541574de9bffe03befe731cb55da5109245fabd14db561",
+    "paragraphs": [
+      "Acepto un pedazo."
+    ]
+  }
+}

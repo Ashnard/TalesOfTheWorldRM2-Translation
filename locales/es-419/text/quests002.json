@@ -1,840 +1,960 @@
 {
   "quest.1078": {
     "source": "71829443c4f31a9d48f76da9ac4387d541db64d87b9c4d39951cf0e4734af3f4",
-    "state": "draft",
+    "state": "approved",
+    "review": "7195045401e5e12c143f564b6096178f0f34168e2c22894da9fc55eadbef9611",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.1080": {
     "source": "6409569b532047cbeda401aab9ce79b7d231191422369d99057eca7edb9053a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "9472a2cc8d32815324174bbc8604325ff8b4ce85f3dec3ff3a9c208ce957d855",
     "paragraphs": [
-      "Plaga de Mandragora"
+      "Plaga de mandrágora"
     ]
   },
   "quest.1094": {
     "source": "bc92283df3f00abbcf7497001977e9fdfbd920284784ddf2e19e367fed0a8c95",
-    "state": "draft",
+    "state": "approved",
+    "review": "bda8e5170d04ca560fba1f2f7e2990864746eed37dce82e39cc36f6d4e9706be",
     "paragraphs": [
       "Horda feroz"
     ]
   },
   "quest.10a0": {
     "source": "d295d4c358e3f7b3c8622825cb313e8f80348ccc72839dcb8b770d552e97e670",
-    "state": "draft",
+    "state": "approved",
+    "review": "7cf9aa775004223d98e825d1016dc7c56c4225ac0fa73be5604e66046645757b",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.10b4": {
     "source": "7a3568d83f32758bd43d59f87a2a98d1a486cf35aab10f0cae73eeb261247855",
-    "state": "draft",
+    "state": "approved",
+    "review": "e17ba6cc20a26daaaedfad1bae81ec550996f3d0bf16ba48162397918effe490",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.10bc": {
     "source": "e37329747b7b1a01dbc4aeb746922c86607809e62c3f2265d9bae7ecb6d8f5e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "2ae02b7094e42f97da77bdedc0f3e90260d799fac1c76d7bf3dc63f0ca2fae01",
     "paragraphs": [
       "Caza de Uriboar"
     ]
   },
   "quest.10cc": {
     "source": "0aa0f80612504dd29c6e4017be2d1eed693330dad82b8f254adb46a54f4b4c29",
-    "state": "draft",
+    "state": "approved",
+    "review": "5630aecd9cda6e9351f56d47de254662b5f52599d0290edb55c83b3b4e93cbe4",
     "paragraphs": [
       "Por la plaza"
     ]
   },
   "quest.10dc": {
     "source": "1029e903debec415617e93667d12d454cd235f438bc8b25687036807d41fcb1e",
-    "state": "draft",
+    "state": "approved",
+    "review": "7ddb46dea13ef0ec6c31992a4e549163ed4938078cc05716d9d8486282b091b5",
     "paragraphs": [
-      "Bob, papá feliz"
+      "Bob, papá mimoso"
     ]
   },
   "quest.10f4": {
     "source": "3403374541deb2b66d12144055a8422ad988bd114face173094c7e7f812723d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "fddc789228d8f3c3d078117db4736a69d539340ebb319ecc66d740890d9a6fdc",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.1108": {
     "source": "89b65a633a5388da1a73fffede12bc8051d2337e7faa6b7781fc98e1895e1aa0",
-    "state": "draft",
+    "state": "approved",
+    "review": "f99b706d2c262d9661e24341558067bdeae345275691c30be9a2156fc7593b06",
     "paragraphs": [
       "Caza de Booboar"
     ]
   },
   "quest.1118": {
     "source": "917e30f6ce5813ecd827253ab92474fd7e9457fdc96c0f35271acbc4696421fa",
-    "state": "draft",
+    "state": "approved",
+    "review": "92231954d22065e66ba01a7b6da2647441607803b9d3c56519928552ac2283b6",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.1128": {
     "source": "4edc1e5c4fc280f1b1136fb470558fc58e4891499205cbe6b6adfe0ce9493a81",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f8d1f0be6c3fb1ba9d4d482fd052800a1ddcb9e2f9cc7c41256e5c70f70d059",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   },
   "quest.1140": {
     "source": "f1e703fb221eb313129faa19e3d09471e6e26a33ea182d640b78dd85ccca8294",
-    "state": "draft",
+    "state": "approved",
+    "review": "74554ab51e768b42945eedb575cf2ec1747bd06495209f8a0513fa1b0dea96b0",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.1154": {
     "source": "1bb77b4b8c102c2d28f8fc6b85ccd4c626abc52bdc638fb3c5f28a8eb8485445",
-    "state": "draft",
+    "state": "approved",
+    "review": "ded20763fd8150bb1197ac07124f437e1af125b65c5ae282d65a0ab1eeada618",
     "paragraphs": [
-      "Plaga de Wind Spirits"
+      "Plaga de espíritus de viento"
     ]
   },
   "quest.1170": {
     "source": "baf563fe1cddc764e0a161ee223595350e1be224c786c5ce5d23126d12076a5e",
-    "state": "draft",
+    "state": "approved",
+    "review": "35114f2ab4164a3135e2d3b71ed818fd54beb4c2e3d18b9b71c982d80fe15bce",
     "paragraphs": [
       "Caza secreta"
     ]
   },
   "quest.117c": {
     "source": "942f714f58bc0dde01a634a4814a3eef2dfe1fe300a3aabe914f5801a76d142d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2cb79d8c5ec8d2425d3e755da1233aff72c845f766fe20886b56080545052567",
     "paragraphs": [
       "George, el cliente"
     ]
   },
   "quest.1194": {
     "source": "38779c2b078886474b5af60ed6d359d0c53aad552bfc0acd2766ae23200bda96",
-    "state": "draft",
+    "state": "approved",
+    "review": "4503b42d6a79ee3e6211e54fd0b78838a9fc99865e50002682a06b8b0e780b46",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.119c": {
     "source": "8590bf51ae1e470eb15c4ab990a56f4fca5101d820f767e385bf9ce4e15ed320",
-    "state": "draft",
+    "state": "approved",
+    "review": "fd938490e4664ab2b5cd57c9a1357fed7073d22ad467138e8347cf49e830edf2",
     "paragraphs": [
-      "Caza de Negative Plant"
+      "Caza de planta negativa"
     ]
   },
   "quest.11bc": {
     "source": "687d4e637a41aa73a38f8449fa1a8f173bc90879303beb14e3d0b8605caec6c1",
-    "state": "draft",
+    "state": "approved",
+    "review": "83aa2cfda40d705802ab5fadcc55bfea1f5e4887a84ac3724fc6bdee19c1d5cd",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.11c8": {
     "source": "924a11e8811a83e9024abd93b4e2d1ab4d31018cae7f349b87e8280487e07c78",
-    "state": "draft",
+    "state": "approved",
+    "review": "fcb6f71e865be9b2676986bcaf276d63a604aba4ddfe84def3f0b088dd96b9ae",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.11dc": {
     "source": "339da33f5e42bf24a415cbda9ca107b78afca40fe92a7315839cf7a2f6285590",
-    "state": "draft",
+    "state": "approved",
+    "review": "bbd785c9c0e7110fa7f2a04b42e9069c199b28c1ab4badf9213c07eabc054d55",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.11e4": {
     "source": "71890c7e4c76d56add979dfe3b5e7041778c9cc1dcdfcaac595329dbfaa50d7c",
-    "state": "draft",
+    "state": "approved",
+    "review": "ad06e14d5536c79c220f42b9e0799c3dbc4e4a63f1582be877444ce9a0a501be",
     "paragraphs": [
-      "Caza de Death Seeker"
+      "Caza de buscamuerte"
     ]
   },
   "quest.11fc": {
     "source": "a1e37d1fc5cc2e0b99bdee0b904ef6f64e35d88d75ca75535b9820645447b605",
-    "state": "draft",
+    "state": "approved",
+    "review": "7dbcbdecabcd831eaa7ff98b3ec094b8813274934bd24a1b55676a32dad4d7e1",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.120c": {
     "source": "7a964ddfbc1969a3dbf3e6cebf9cec46e2e154a820f645480222d778f01102aa",
-    "state": "draft",
+    "state": "approved",
+    "review": "4208815f9c4aa852caff432d7ef22395e2f47d5af59bf6ea751a95b04b8e3b05",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1220": {
     "source": "653d369d7a4d4af04e43d42aaba65b47f6df4747cb291a3301729a35e946b4d2",
-    "state": "draft",
+    "state": "approved",
+    "review": "b394af5f06f4f239b6eaf75bd7cb6defad18012bb8ec1aaeef7d021e8cbe81aa",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1228": {
     "source": "eeb8e0a0b48296399b2e960c9312cb5c7970ced14c14b4e9a57f5164870ed17d",
-    "state": "draft",
+    "state": "approved",
+    "review": "127ff9b6696d07068db6f7c53add7975fecef4f3a9401183952a1467c57234cf",
     "paragraphs": [
-      "Caza de Tyrant Tortoise"
+      "Caza de tortuga tirana"
     ]
   },
   "quest.1244": {
     "source": "036730d99ce38f3a06117a30907c2a77813507d8ea5f4bef93526ad232b3b3d8",
-    "state": "draft",
+    "state": "approved",
+    "review": "05b30c154780bd040d23b0fa51619d0b057c2b9da157a46b269ab225ed991b26",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1250": {
     "source": "abc74e63d43306479c9680d66f113a030637d07f635420a244bf505bd06766ea",
-    "state": "draft",
+    "state": "approved",
+    "review": "72f6f7c1bf873e7574fbeec64acae16a34aa6fbcce060d065fe8ba414b7842b7",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1264": {
     "source": "f4bd7daadb4ce771e66b48615662386658302daf14985fc8b8572bf49df88ad4",
-    "state": "draft",
+    "state": "approved",
+    "review": "aaf3628ebabfce197c50ba906e822670157e3c6602b5de7cf6f75653c4746e6d",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.126c": {
     "source": "098a4dd3fe48ac1d931bc9442bf4acc4cad09ae41b29d2d24573200b379f5a52",
-    "state": "draft",
+    "state": "approved",
+    "review": "0640287c74eefe88fdb1bb28bc3400b033c80e386c2cde79c0976cb71f85fb04",
     "paragraphs": [
       "Caza de Rafflesian"
     ]
   },
   "quest.1284": {
     "source": "2324a163db81ab1dcaaa7b2550c8c68709eb148136209953d0815d485af81ec5",
-    "state": "draft",
+    "state": "approved",
+    "review": "42eb48403c0c14f9a925276e5080856eb5b967a8cbc06006f204b6e8bf074a2f",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.1294": {
     "source": "89233aa8c62682b73ec7be2922793b82f10b18b894f97e4c662e0fca637fcbc0",
-    "state": "draft",
+    "state": "approved",
+    "review": "8e0081f8e5e7be394b2132d4bbb4374623999e1723112dfdc980fd2183eaa504",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.12a8": {
     "source": "f5bab059087c29417271ee8b9a78975afc04e1f408f494882376d4565f01cf2c",
-    "state": "draft",
+    "state": "approved",
+    "review": "e945296565781f97ff86517b258d63ec4ad2f93dce5b8d777bb9fb381d6852a8",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.12b0": {
     "source": "63cdc6f59354be43d796a34fa7ec2ac1a3840e6524a65421828fa5ea305279c0",
-    "state": "draft",
+    "state": "approved",
+    "review": "c0ecedcfc0a618ffd199ac68748633ea863ce99baa8759149af8c9cc792ae8a9",
     "paragraphs": [
       "Caza de Heterodoxa"
     ]
   },
   "quest.12c8": {
     "source": "0881f9ad747a38ed8bbe0b693d23b690a0d4a7cff0a2eadfada9d4288719800f",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ed430c1906cf382291fd535c95178173f37534300d844458643be67c2a6afad",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.12d4": {
     "source": "55daef63373dccc66c814a0b89febe64384ce40383b90bafdddf501a8d3a5e3c",
-    "state": "draft",
+    "state": "approved",
+    "review": "31864f006e0a30bbd0847f4304195e3ac88a0afdebc9cfffb4add9f2054608c0",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.12e8": {
     "source": "c320fd53598b944e26033ecd16ce82e76e2703a2307fc5a30a610ffab4dc4f3d",
-    "state": "draft",
+    "state": "approved",
+    "review": "bccffb65552681873032cc63622445c63c199b6a7a32a8347bfc07fa2fa290f8",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.12f0": {
     "source": "0d39c5dad04274e1599244435f2972cc78f504c495e1e77094b3f590dcc12c6b",
-    "state": "draft",
+    "state": "approved",
+    "review": "9c87c984ab569f59265312f80fba1b28423cdc8ecc71df2b6c50de5344ab0923",
     "paragraphs": [
-      "Caza de Death Bee Knight"
+      "Caza de abeja caballero"
     ]
   },
   "quest.130c": {
     "source": "4dc03ba0620c888ac63b6969082f976402c22512657c22ff253e811e4f9cfc7f",
-    "state": "draft",
+    "state": "approved",
+    "review": "299e917f9b22cd15823d0a999e1405ff77e581c1d29f5d46ccf9fcefd28fb8c1",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.131c": {
     "source": "a9ae5be23ac8d97f95f98c65f73f7c138bb7ed66fd6079872538cb7e36ac5bce",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d654c652edf1f0ed7fccdefcddb9a0fe1dbbce2c8fac0ea236589e32834c8fe",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1330": {
     "source": "440ec2123ea0de055513f7f5f66013c281a1dea114072573d77697847f96b4e6",
-    "state": "draft",
+    "state": "approved",
+    "review": "3a1ba57004c70986d6c1a6635c2d2457f1c7a928d91f4bb1786047144eae2643",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1338": {
     "source": "a2acb336e6bcb41ffcbb465e5f9abaed709c78521d385beccccba1105bf3b1d8",
-    "state": "draft",
+    "state": "approved",
+    "review": "18f9768ef139a697b9caa79d6fe2e2f0bed995fa4e48f98ac20dcb5f4c2e7c3d",
     "paragraphs": [
-      "Caza de Drake"
+      "Caza de draco"
     ]
   },
   "quest.134c": {
     "source": "01f3ea1cc11b20b85a49f4d69910e3774a67b930a1849094fe4efccdecbc2597",
-    "state": "draft",
+    "state": "approved",
+    "review": "8d1eae1c27aac77009c936d7925c22c070423d20537fa46da7cd8248704a68ad",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1358": {
     "source": "7b34ea885bfe40104dea4cd4969df63135f35c717524bb7ee71a562edd7c9230",
-    "state": "draft",
+    "state": "approved",
+    "review": "465d11c4e29d82138b9fb67e479d48b4469b1801f69bf2b779dadea0a4671eb5",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.136c": {
     "source": "b53219a8178f1172af9d4ec1ae84430595f1a8a2de1069b52b9b4966e7add3e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "c71eab18512fbc3e751e0cd70e3d36155fa48ca1e38fd187049793126981ffe5",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1374": {
     "source": "ba39ace584f5f13958c61c0c11bd9f5721cd03f1c7f433f06a7b343e6d70a988",
-    "state": "draft",
+    "state": "approved",
+    "review": "5cb9a48c0e8a8ed85122d7f695f074b6141eb37004db3c884fc90d37431398a6",
     "paragraphs": [
       "Caza de Corynthis"
     ]
   },
   "quest.1390": {
     "source": "77049e2191198ebe5fbc5faa8cb678ba2784d0814d5c9f230d09d89f09d57f6c",
-    "state": "draft",
+    "state": "approved",
+    "review": "8c5328cca2b7c06115b3e6e2112df573d36678267c85815fcc25c13417696469",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.13a0": {
     "source": "115ae2431613e1b06cfa15cf6595a077006fd02053977ff82e620d79e2b5f818",
-    "state": "draft",
+    "state": "approved",
+    "review": "3a220d669afe1844b8ca3ea8bb59cf724a44e5f1e10baf049bcca1343e9c8553",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.13b4": {
     "source": "fad6b42ea0290e7e3fefdabda8ac97196e582d03b83eb41a223ed72b49f68628",
-    "state": "draft",
+    "state": "approved",
+    "review": "df7c90bfd95d72fd048ac95890da95d0493f2c40d1400ccc765b6281d1ccc65d",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.13bc": {
     "source": "e418d5c69c6d939a95db19addec36b8dc13907a66c12c18baf856bee80f03a59",
-    "state": "draft",
+    "state": "approved",
+    "review": "84d8b6482b3b3f33ca0cc546829b5e54eb80ba6534ab4e1eba895d9cdcdc8fc9",
     "paragraphs": [
-      "Caza de Fire Spirits"
+      "Caza de espíritus de fuego"
     ]
   },
   "quest.13dc": {
     "source": "923fe699f7446b318089b45abd444a5a07b066d0280060f1fc1518d1f953e48d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2f2cb59fc59e15c23b4a58f073974a8e1d931488b7453866f1712d78ac52290e",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.13e8": {
     "source": "c4c9e3a28a5599a769d5071847faca4002f056b1702ac3e6bf282c24c7fa7a76",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6f9244ae28798f3df43a6594ea084d7d563b0d6c958e1cbb175f33f929a822d",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.13fc": {
     "source": "6e844a3775f443c8731fac7b994cec6eb26944041001ec926ade54f2bbd75136",
-    "state": "draft",
+    "state": "approved",
+    "review": "15ebccd943486d8e35a640dc2713575705928912229fc150725b5a131581af3a",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1404": {
     "source": "30c96117170974276518cd12d077c06c8d66048c6d323f0368b1d866f9fd3585",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b3289d03e9df2a42b4a681e14deb02ffe0526858d0c1ddc13ae8f4ac372c72d",
     "paragraphs": [
-      "Caza de Lava Golem"
+      "Caza de gólem de lava"
     ]
   },
   "quest.1420": {
     "source": "f200ccc328cfba30b62b85ad93d6cfb83996734fdc73e5674df8e75e0ad45954",
-    "state": "draft",
+    "state": "approved",
+    "review": "c014ef4081ba41e9d654eb5c7a76ea1eb50279d9d0a45ec2ead334dd5464450f",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.1430": {
     "source": "a6452160c5557b90469e16852bd2a07e306b7e4ae80d0e7ed0ed06accecd6ab0",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b7cd64fd7386034bf69aa6494bbe50ca62dc37639c9b19e0f389a376dd265d2",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1444": {
     "source": "7095aba4120cbe30fa424bdc4ff88029054fbbe5fe24c570307adb04ef4fcc2b",
-    "state": "draft",
+    "state": "approved",
+    "review": "84122a710c9ad02fdf591102b694133e9172470cfb37efc534a116167864a1f6",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.144c": {
     "source": "4e058b7b798407395263b9f673f728092c77607f106d62629dce10e735571640",
-    "state": "draft",
+    "state": "approved",
+    "review": "4aaaa2c60a51de67730801fe778b80d22f6ef5b4b9a9578cdc5996d62260d5db",
     "paragraphs": [
       "Caza de Grassruda"
     ]
   },
   "quest.1464": {
     "source": "cceb7e693d24fc3437cdfc5151f2467583355348d4d4ae3706b7654de7f0f068",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8d5a57cfd96ee55cda24a88f452eb16c8f4bb33161bef51cf7734558f24d9b4",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1470": {
     "source": "c41ad65a8b51629e9f5c4e87413e543da24626451ea074e54338c0824b722396",
-    "state": "draft",
+    "state": "approved",
+    "review": "30f2dc0aae610bf6672efd03913cca29bdca8e1a3e4b639ee7734b4692d8fcdb",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1484": {
     "source": "79ea967aa3c39f3033befc9de4688431833094f5998ae00d7ed22755175d7be5",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bbe0f6f144e668075459042c83eb75431e40708a847dbc99f49175c4e94e3e8",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.148c": {
     "source": "c9ff4422f8205a50f98f6d395dacf8e0cd76dc55c8a06e588c6bdfe586935318",
-    "state": "draft",
+    "state": "approved",
+    "review": "042443ca628024e02bbc40d9259866e3746fd15fd9cec41b24e53059057d3be4",
     "paragraphs": [
       "Caza de Yeti"
     ]
   },
   "quest.14a0": {
     "source": "dbcb721a123ddd8b113fc2cb46c8a2a247e0a8c65a77160465ac19d48e38bca5",
-    "state": "draft",
+    "state": "approved",
+    "review": "59305d51ef9145af89f3fd07221381643f15e0a6b0ac1558fdc404f9c73f0dfb",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.14b0": {
     "source": "b9c24a240c1ae0dd7dbe9eb6a0571c44f2e5ac775ceefce09ef5339a828d2b29",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c5aca45face83b0355c73e20e3d1a660e3c9f64ee6b9d9c0f1b99ecfb56093b",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.14c4": {
     "source": "935e0572a2922e1c183e87daa7ca265d6441e799741397206ff47326ba6422c2",
-    "state": "draft",
+    "state": "approved",
+    "review": "7ecae1f83a5a57173edc5803d62df5acc8323105117841339c0fb9d6f813d18a",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.14cc": {
     "source": "ff1f23c4bafb90daf5247fc5d1abd55190a902f0894993461a939f0167c10413",
-    "state": "draft",
+    "state": "approved",
+    "review": "ebef710122cd727cf79958b1b8a78c23df0bac6fa2a8303a7889aee2f2663d88",
     "paragraphs": [
-      "Caza de Blossom"
+      "Caza de flor"
     ]
   },
   "quest.14e4": {
     "source": "f1c11afdffd1b85c0f571343c7251cd1d55a83c1f932904485706759b1c56168",
-    "state": "draft",
+    "state": "approved",
+    "review": "19b07e72fdb95a7883d8a4d76b7a67c5094d30623b3832ac697839099a2a8d29",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.14f0": {
     "source": "d66138ab9811560bee4e19327f3b98360461330d8607a15218177d347977ccfe",
-    "state": "draft",
+    "state": "approved",
+    "review": "e70c15419a0fe0a68fa6bbe94c90a01a49fee1b72d8400722a8f7ddc87482c86",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1504": {
     "source": "60ce74cbcb894bac2b64dc8a5414b3855dbfe3bb9980bac2e045319800e33461",
-    "state": "draft",
+    "state": "approved",
+    "review": "aa623353d2432aeaf44a12850a1c68b8a835e7e467fd240d7b3956a27ce338c0",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.150c": {
     "source": "8fac243b3911c2d5757e7f59e26740848ba2e823b12005a4431fceef786a7eee",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f2d72726fb7214e382cb148d8837badfa804240a3f962452cc91b6ba609768f",
     "paragraphs": [
       "Caza de Jabberwock"
     ]
   },
   "quest.1528": {
     "source": "192d436376df82ad7a474d5c50c2c44852a1f3a92973387c060c204535fd8510",
-    "state": "draft",
+    "state": "approved",
+    "review": "67c17d745e032fd44c28dcf656ab6265dee88a05f736d24ba3c1d275664d61e2",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.1538": {
     "source": "6316b8329ec77bd2f855d3fc7891b04311db473ac25c812d95e2e0d605aba8a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "20be1b8df2631197f50866683b2980d6b2239bb36f788f7a162c876e67abd58e",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.154c": {
     "source": "6b533c684042aeac644efed29c4c83761481c1140cae65759ff92e990dd8482c",
-    "state": "draft",
+    "state": "approved",
+    "review": "e5a35bf404ebf8457683b0d2a99ccc730647b462e91c4c71e5a93c923c2bdecd",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1554": {
     "source": "98a02737facbce7fa9549f27d0472433e315b784e2866be36a7b0dfd62254988",
-    "state": "draft",
+    "state": "approved",
+    "review": "734603eaf26120cde5bc99cd4e0f81715bcfa92cb1b3131c865a8a36ad3db8e9",
     "paragraphs": [
       "Caza de Grellhorn"
     ]
   },
   "quest.156c": {
     "source": "7b0934f2888e164a21d7b3f8aa4141e89edcc656bf772a21541ddb2f09c8129a",
-    "state": "draft",
+    "state": "approved",
+    "review": "5e15398fe4301d7a16e5336a069e4cdb46ceb3baedee8dbaf87e4fe50dd3e50e",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1578": {
     "source": "cae0a90c1a2a861ea9cb6937dca69b1eae0eb19ddadab12a98bedf61b3ed0182",
-    "state": "draft",
+    "state": "approved",
+    "review": "23e4d6ae6683b1ffe8eb88b6fd19a298400f707b357c97e76b784cb52009fbe8",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.158c": {
     "source": "b8d7f45b474c03d06cc7d38d98d9995fdfe69b9a0614b307c1fad138a0916fa9",
-    "state": "draft",
+    "state": "approved",
+    "review": "c4451f6c77318b11346a8bbcacd443cd5301ba0b24d3089a37ff84fcdd69d496",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1594": {
     "source": "795defbfc6e9b691316a8c6a4a128c0ea3d7ca805e3dc893a48dd156b8a94015",
-    "state": "draft",
+    "state": "approved",
+    "review": "1bd9edea47234540ba01a47199f21a6de80cd1091bbabe0f0bd51e503ba70244",
     "paragraphs": [
-      "Caza de Temple Battler"
+      "Caza de soldado templario"
     ]
   },
   "quest.15b0": {
     "source": "9fdb9dfa361f93ae65c9bf106f314e6af5ad4a94e7c49055db6fc3fceb58346c",
-    "state": "draft",
+    "state": "approved",
+    "review": "15f4d2e5b0ccbd4a5e9f024b573a6501b376523841f997829b4c6c15f826aaf1",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.15c0": {
     "source": "cf6e7788a7153abd6511259fc9ea81abfa3308964a248d2edee4a6fe1851ce20",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d3cd1f7d70327dfdf4332f30fb55af4b2c14b40b46d6fd48634d77950e2a4e5",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.15d4": {
     "source": "97d998c634a178d8262294bd7031f8ffc5cf931de75228e08b66fb2d30734440",
-    "state": "draft",
+    "state": "approved",
+    "review": "ebc53ee5325da0dcdcdf35422a60dc3ac30a3ef93948afa76cab6bd9338269bb",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.15dc": {
     "source": "12d2b6f75d44bbcbfe3891ffdea4264a3f68a7e06b450ee77f13b030cebd225f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c3196cc50064a8be9815ece1f2a74d2c494826ee60c41805403b28ec43b7771",
     "paragraphs": [
-      "Caza de Negative Scissor"
+      "Caza de tijera negativa"
     ]
   },
   "quest.15f8": {
     "source": "4987a4a07c7ba5855ede583ba0ccdfbb36cc17ee3f4989f44c2ef03615e24042",
-    "state": "draft",
+    "state": "approved",
+    "review": "752bdec638ede0203fc59abeeed07925c3244f8336c1364ba5a8b6e75a7245d5",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1604": {
     "source": "3fe56738f4d23da4312870289deab1dcb45ddd9e1c033dd6298219bbaffb0340",
-    "state": "draft",
+    "state": "approved",
+    "review": "815d244e1c4359f05f4360c838e6f14ab7022dca4c56bd3d56067783050c2e60",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1618": {
     "source": "5e772a2bebb533c034dae42aa1eec1edca480af3362055707c5ca82db8bf00af",
-    "state": "draft",
+    "state": "approved",
+    "review": "adbf2a98faf7cc3bc91b8726be40af76daa66dce8e0595470952b903300b3492",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1620": {
     "source": "f48a55780f26f676d7be523a0459b0c29117d4a9de7675c4ac81a725e1e60afa",
-    "state": "draft",
+    "state": "approved",
+    "review": "4d33ada3498f99c21f819e0a201aaeece0c14d3d24977f945030cc3bb73efdb7",
     "paragraphs": [
-      "Caza de Leviathan"
+      "Caza de leviatán"
     ]
   },
   "quest.163c": {
     "source": "358fbbbd5e4c49c110c40fa49ee675a253b4076ec46bf7edd884e40244aed2c4",
-    "state": "draft",
+    "state": "approved",
+    "review": "c704c03918e59e4e51aa890f7ba4a80cdcb048e9e592dd9e7b7572fa40bda01f",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.164c": {
     "source": "2655afd0750e2dc958d9875d8aa54629ab4e6be1b964cef5e16e75686a8db58a",
-    "state": "draft",
+    "state": "approved",
+    "review": "87443df61ecd12908ba5fda73fef239f563f491a78079748a45bb776e9c5d968",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1660": {
     "source": "69e75e4af8911ae223bf95017cff7eb16ae98b9cf5536cdff37dcb92f9c7a69e",
-    "state": "draft",
+    "state": "approved",
+    "review": "183499bd40be06d1b79d0fc5d614a52c8ee897a76f03e388cc6cea92df1e2744",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1668": {
     "source": "1f6e957cbe1a168691dc3c01287f44fe0c8363afae40493b79127128dd81f486",
-    "state": "draft",
+    "state": "approved",
+    "review": "4c948f7fb244c43d520b138d7e5793b9cb4c061f1eb5c1d75f751c95eb1f1072",
     "paragraphs": [
-      "Caza de Sandworm"
+      "Caza de gusano de arena"
     ]
   },
   "quest.1680": {
     "source": "d7f185b2a9fa4745a2bd5e7ecd8a8ebc28bc0c81a759c4ffbf5e698436f040d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "d01ff17217e45d19e6a18b4860392d6973eb4bb795ef422335d3136c88412fcc",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.168c": {
     "source": "90dc775f1269e01c8cc8cee35efab2cd2ebc7f569f07e7941339ff42532cb007",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a0777c3b297e3074f3f14f17b481b1512307dabd792df877c3bd4742ec9d114",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.16a0": {
     "source": "365c291caba44175cc840e28c4102e283cedeeaac01fe203bda9452aa6c2cfca",
-    "state": "draft",
+    "state": "approved",
+    "review": "53092f5e0b606c18baa30aae0168f1d28b44386c919124b59b4841ba951ce160",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.16a8": {
     "source": "d73597d3fa4202c9e1486c4df183a151071e6df19fb32d089a9c06a9417490eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "3d0cc98548a8190801b5ae96533413c4bab49dd0eb83f8c22eca4c7ee1c4a0aa",
     "paragraphs": [
-      "Caza de Garm Wolf"
+      "Caza de lobo Garm"
     ]
   },
   "quest.16c0": {
     "source": "8c85a611d1f4546030a15bb2f6c21a4037e99bae441ebd751a6e42fea732de36",
-    "state": "draft",
+    "state": "approved",
+    "review": "e0e252a401bd53df64852115c01bea68131a46194c3884cadb5445c2e23a9c45",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.16d0": {
     "source": "eea43097aa41597907bfe9142cef3c23bf157ac20d33921cdb77ceb6df806ef7",
-    "state": "draft",
+    "state": "approved",
+    "review": "464192943abc067d032059436f951822c68c59cba2c4b1deefc4680d2d94f105",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.16e4": {
     "source": "fb7616c46be8dbd3a5709df68319800a8c031cbdc883c07680330351bfda32e0",
-    "state": "draft",
+    "state": "approved",
+    "review": "2e0aab447ca7d4b1e195e3ada750f75c63030e565cd33b8ddbde5cf37ccd4dcb",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.16ec": {
     "source": "333819c314ab3305fd7c5134ec4c9d60630d960653f537e869557b9f22f80fe9",
-    "state": "draft",
+    "state": "approved",
+    "review": "05a678c908e13b1bd44125eec9b746cb2aa494d217b62b57d590c9c470a2bf4b",
     "paragraphs": [
-      "Caza de Wood Golem"
+      "Caza de gólem de madera"
     ]
   },
   "quest.1704": {
     "source": "3aa297413a3d3f01e01734e1007629148d2339c4bbcdfc61596fb4e00c093c65",
-    "state": "draft",
+    "state": "approved",
+    "review": "3113b9faefb928d66c5f3c5d9d515c1efe3709df319f628d779663943b9b38fe",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1710": {
     "source": "6316ec9f7dbd9b07bc9a5c9b088dc1d261ef83cce3f67c03974198d0c1159ea0",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f2e2dd6c225d72aa1358a48b1ab511f7c2ff5e9a440ffb497e5170cebc7b049",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1724": {
     "source": "9c500db9b86977e0c6b518d0fd0f6147ec0e3c6709689366a32f6cdb0016a0f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "51b56e153495218dcf94d692b5e74c1d43ccb5ba935cd60ee2f3819ee8f56447",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.172c": {
     "source": "8f44a9541467a159c110f344f1aa7be50eae838946daddd50a9e72ed73b9dac4",
-    "state": "draft",
+    "state": "approved",
+    "review": "d9f3ebaed7f08a7ac92fea5dd8321dde989c34dce9449479dfce9ed3d0818ea9",
     "paragraphs": [
       "Caza de Woodruda"
     ]
   },
   "quest.1744": {
     "source": "a23f0b0c096955d7f0088faf79d95f9104f5d81c87def3495d1be3ac0ccb6f86",
-    "state": "draft",
+    "state": "approved",
+    "review": "c826d7bd010c46dcc7e924d5295b0f89426bf59e5edae231c22344f50835dba1",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.1754": {
     "source": "5a9afe57ccd4d8afcbefe0788943cff2fd402f594a5048fa839b64f4a0fd7894",
-    "state": "draft",
+    "state": "approved",
+    "review": "ae4a59bfeebb0844ea6c3a6380c8151866a943bbd1d8cafb69050c1fe6edcd44",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.1768": {
     "source": "feca4a1478a5ede48aafe8e42d22af857ac9a38bb9bad431388d64e7cb2ce2af",
-    "state": "draft",
+    "state": "approved",
+    "review": "9e5659b8222cf4164e68c6c2ee7b1c4571b3e5a179b92d2c7f9f693a8836f05f",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.1770": {
     "source": "a616fc33d32039afd96d1753108b7744014c4f847bfb707d331425d8bb2ed098",
-    "state": "draft",
+    "state": "approved",
+    "review": "18572d12919aa8e23b6a494afc92bba0bfb572ca6f31c8478800b454e68b591e",
     "paragraphs": [
       "Caza de Cyanolanthis"
     ]
   },
   "quest.178c": {
     "source": "1af283c38cc8cff61fef0ecb0a92189c426dc5ddfe65f0848dae539c9ab5254b",
-    "state": "draft",
+    "state": "approved",
+    "review": "9177fa26101a5e11781ba7bef150316490312ce19c04402a90a34bf8de01890d",
     "paragraphs": [
       "Mal augurio"
     ]
   },
   "quest.1798": {
     "source": "ad178a98d8eb2e07c546db485ad49fe8e4090d04a5665a2df8896b082336fa9c",
-    "state": "draft",
+    "state": "approved",
+    "review": "79b50a26e2820be9c775239538ddffef05a5b30c8bf7340b4d9b3b2790a67b09",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.17ac": {
     "source": "274729cee97736bd14c02cd01629c892224c330f424c894af4c25024ea02c943",
-    "state": "draft",
+    "state": "approved",
+    "review": "d2b180ecf1bb0c9e3a382e8370e997fa687c4b9ef1d20579af94d26130666fe9",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.17b4": {
     "source": "3ff0782a8769ece31660819b2b92d6d0c0b5f715038713c9da9affc7ba055f97",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce92d993766af2e6deb939da49801694a1189061ccbab34ac836a249023b8c49",
     "paragraphs": [
-      "Caza de Armored Boar"
+      "Caza de jabalí blindado"
     ]
   },
   "quest.17cc": {
     "source": "65faeae0e34f023cf42a5374fef386a176fa65b2ac2f4adde0e30dd32b450943",
-    "state": "draft",
+    "state": "approved",
+    "review": "33fd13f46b626674142d6f7de57ef585a7cd71733424b85cef6967697e1d12d8",
     "paragraphs": [
       "Nuevo líder"
     ]
   },
   "quest.17dc": {
     "source": "e1bc95403b5da5c817e30b26cd6392fa33b98b4a6b6df287614345b8624fe21e",
-    "state": "draft",
+    "state": "approved",
+    "review": "e6023b3cccecabec56c21ac9133a9ccf4f4dd024de55e13f99b8f0fd79cbc64b",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.17f0": {
     "source": "f99fcfa9688ef4172c02acc5c5eeb204b6a4432d670a55577f42f69db3c7bbed",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c5db7d60ef423f6c7c1389e2eb99be8c9ecc496e851d6e22119579122a4eebe",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.17f8": {
     "source": "b8b91db0cb08ac6d04e94ddf7c143904b719acc4db8e9e593692e8feb804f342",
-    "state": "draft",
+    "state": "approved",
+    "review": "40aeb1ce9206e76958b7a6e93076c6aa07ee0b79dde2384fcd4a275ac58592c6",
     "paragraphs": [
       "Entrega filete de Wonto"
     ]
   },
   "quest.1814": {
     "source": "ac09ba040fb1d5adef3c531bb8c0b81bb64785662398d090da92b6065d4b6e32",
-    "state": "draft",
+    "state": "approved",
+    "review": "840a9f052a4c963edf4540a6335f097d9d1bc41f70509fccd1a0d17f0e512a60",
     "paragraphs": [
       "Plato estrella"
     ]
   },
   "quest.1824": {
     "source": "a21de22e626cbaff67ef022fe69d0c3c3e9cf0cc0c8d6f1280157624f7a456a5",
-    "state": "draft",
+    "state": "approved",
+    "review": "9d289a47a4981ff587a392032c1d8106757b8b927044c72e11096ab4b178b3e5",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.183c": {
     "source": "a01ae500ff9d4b7595e70e2f9dac54d126c776594a68e0388fcb3187af5d9f0b",
-    "state": "draft",
+    "state": "approved",
+    "review": "2617d3199eaef21b72585e6eb7b80fa041aa477ec8e6f96e26c3e3c8aa2122e5",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.1844": {
     "source": "3319e7b9ffe846074c2f6d08fd38b8451adee8073d92664a44b61c3d4525b665",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6fd6d6135cfe2d32e3ac66e2a7581a3c86e40d0e8e480469487374055e9962e",
     "paragraphs": [
-      "Entrega huella de estatua"
+      "Trae la almohadilla de estatua"
     ]
   },
   "quest.185c": {
     "source": "4dd90c32c674d1b59347cb334e9dc2472e1483753851a05308456bdd14556ce9",
-    "state": "draft",
+    "state": "approved",
+    "review": "6968518b54d2313a19d7b9b5f0ba4d88a8d23be3cb6fb9c2c7a58f08086e1015",
     "paragraphs": [
       "Su amuleto"
     ]
   },
   "quest.186c": {
     "source": "5eb5f6f2605f9210562e2546927ee11617484b5a3c50c3de4f6e59e000c7dd9b",
-    "state": "draft",
+    "state": "approved",
+    "review": "e59d6501127ddf79455cb92016d52f5171dce36f855d7140558ef8c8a2c80bc6",
     "paragraphs": [
       "Molly la audaz"
     ]

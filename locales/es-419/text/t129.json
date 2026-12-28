@@ -1,0 +1,1202 @@
+{
+  "sq009_02_011.015": {
+    "source": "4027c20e06a7a6bf6c227949a946131eef706cd54355ffcdd4bf2e08c57bf24d",
+    "state": "approved",
+    "review": "ff77ee70ad9cca7375369e6a40255d103bbd693b14108e56b4592889d1161a5f",
+    "paragraphs": [
+      "Un \"nivel recomendado\" alto hace difícil crear y fácil fallar, pero no temas: de verdad estás mejorando."
+    ]
+  },
+  "sq009_02_011.016": {
+    "source": "2d2a0c0f24e5c76bf9673d5ebb5c6436e7e4f9628a7721e53c62be8f4adf9079",
+    "state": "approved",
+    "review": "46c0f5dbcfdb5b85f581e399a04dc1c1b0bbca2a3f6311b312c4b6e5c2c8e6d8",
+    "paragraphs": [
+      "Hay más recetas aparte de las que te di. Irás encontrando muchas mientras trabajas."
+    ]
+  },
+  "sq009_02_011.017": {
+    "source": "7aab7f6c8a170b40a5a2d7cda94c7860baec818631588fa69b2d2e6ccc650260",
+    "state": "approved",
+    "review": "bdc5c294e536174c2e0630473270bcf1a44b613bb90fee20c9a26900818dc252",
+    "paragraphs": [
+      "Bueno, ¡haz tu mejor esfuerzo en el trabajo!"
+    ]
+  },
+  "sq009_02_011.018": {
+    "source": "37d788b2316f480be52838d9b7e69b3dcdf960a88342de674c1d3066b9818fa7",
+    "state": "approved",
+    "review": "67e51f3ac9f4235a6125db40ec6dbba6afeb97771a72b6beb0c45d840bdc8039",
+    "paragraphs": [
+      "Ah, sí, ¡tenía otro regalo para ti! Me encantará que lo uses con gusto."
+    ]
+  },
+  "sq009_02_011.019": {
+    "source": "f8f62222b0b7957aa2b69fc76bcdd456adba5d9323df77a424c4c3c0d8e96ca0",
+    "state": "approved",
+    "review": "77d3db5414462615a013280ff746a142acaefe9caa698f581f160dfad8711a1f",
+    "paragraphs": [
+      "Elige \"Retirar equipo\", ¿sí? Lo dejé ahí dentro, así que pulsa el botón Círculo para sacarlo."
+    ]
+  },
+  "sq009_02_011.020": {
+    "source": "b77f53f2cda815dab15a372b2bb1f656f029a27071163579b2076fa952fad911",
+    "state": "approved",
+    "review": "b5f0d25f61e8fe54f5198fec63cc94c4bd42be32f2e0a19d11112e02ad4c3b37",
+    "paragraphs": [
+      "Cuando se te llene el \"Equipo\" o quieras recuperar lo que me dejaste, llámame cuando quieras."
+    ]
+  },
+  "sq009_03_001.000": {
+    "source": "556ebeb834b5346180c15889c38793eb9fcf023b3d95e5368637d769c8ed7571",
+    "state": "approved",
+    "review": "9ac6321a8f2c3eae68bfa86a67fbdb31c03d4944e1663397ff6c800b1e8a1e5b",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre el \"equipo raro\"?"
+    ]
+  },
+  "sq009_03_001.003": {
+    "source": "cbcadfcc102ed2d308369fe2b3f8ecf2976013dc4b14de17019dcffcca9673c9",
+    "state": "approved",
+    "review": "ad927d7ad4d47d1dc78b97b3ab3dd3c1809d6712d5b9d73aad61873ab4df856e",
+    "paragraphs": [
+      "El equipo que se muestra en azul se llama \"equipo raro\" y tiene habilidades ocultas."
+    ]
+  },
+  "sq009_03_001.004": {
+    "source": "7b876cb1d7449d51d7ecf3518a6b41d551d4ed2056f07abd81389f1bb314014d",
+    "state": "approved",
+    "review": "089c6f5984d3dd4ad84ba5cd0c4dd9b89c7603573c22d56620da47768fd1bf7b",
+    "paragraphs": [
+      "Pero para dominarlo puede que necesites más nivel que con el equipo que aparece en blanco."
+    ]
+  },
+  "sq009_03_002.000": {
+    "source": "00a96efe7dc9dc578b70f080cfcf6122fe73b930ee5b27a8f6ee704b4d880b77",
+    "state": "approved",
+    "review": "0d0a3b89b82c544bfb2131ecc02ed6d440fc9e594e172cf883ab6a0cb20bd7d2",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre el \"equipo único\"?"
+    ]
+  },
+  "sq009_03_002.003": {
+    "source": "208f1f983091ca81adf2e01ad390329efa3e45880c744fc201e61fffb6a3d91f",
+    "state": "approved",
+    "review": "6d4c51c0a591576beb9912582a1dcf8ea33f42b9a98aa1c747d808d1962707ca",
+    "paragraphs": [
+      "El equipo que aparece en verde se llama \"equipo único\" y tiene más habilidades que el \"equipo raro\"."
+    ]
+  },
+  "sq009_03_002.004": {
+    "source": "48b821e2fb8eb95241a2860d8530a12d3f6fa0269e754ca6bdfe66abe3a4db5b",
+    "state": "approved",
+    "review": "0d85b443d00f1d352e248b642932b76591c207a616fc9d53fa907c214e546433",
+    "paragraphs": [
+      "Pero para dominarlo puede que necesites más nivel que con el equipo que aparece en blanco."
+    ]
+  },
+  "sq009_03_003.000": {
+    "source": "f84ec9f4668de9f8c1a42e62a4c15ed66c84262a9143c4c7050da2d1722826cb",
+    "state": "approved",
+    "review": "f7a0afd407560ac5938ac7de03a9922a3a6b59947c067fb54a882049fee9e36a",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre el \"Infinity Jam\"?"
+    ]
+  },
+  "sq009_03_003.003": {
+    "source": "86356bb7c737fb5c2834738b8381fcde1ef87313db7aff1b21fc1da30f7a3ad9",
+    "state": "approved",
+    "review": "866eff8fa9d13350df9a6a71ea16c39f6795caae7da8c889057e44834ba66cfb",
+    "paragraphs": [
+      "Durante el Sobrelímite, pulsa los botones L y R para activar un \"ataque en cadena\": el \"Infinity Jam\"."
+    ]
+  },
+  "sq009_03_003.004": {
+    "source": "76e498e1114d7f5ee3648b33afa5fec405153a7540cd99f00f6f18c22cefd09e",
+    "state": "approved",
+    "review": "ffe5bb53043b16e9641c9ca81fdc0c2aa66b1bdaf4e61aba8cfc48c2ef6ba120",
+    "paragraphs": [
+      "En el \"Infinity Jam\", el botón R cambia de personaje y atacas sin parar hasta agotar la barra."
+    ]
+  },
+  "sq009_03_003.005": {
+    "source": "76a317ede163bc408e701d5de898f7d09cd14b6f9250dd712dded4d923b39b60",
+    "state": "approved",
+    "review": "15e170e4496b18da073a22d6af5196d9feaab49784b009779c62d8ee13ba9152",
+    "paragraphs": [
+      "Si enlazas bien los ataques, la barra aumentará y podrás atacar durante más tiempo."
+    ]
+  },
+  "sq009_03_004.000": {
+    "source": "f42355c45436ee4a701f96297a4af903877633c1284c8c18b98d8bd96a555014",
+    "state": "approved",
+    "review": "0c4127550a0f9e4a4fd9146ebb06a22804f20233f1cabad1567b76adbf82ba68",
+    "paragraphs": [
+      "¿Quieres escuchar la explicación sobre las \"artes místicas\"?"
+    ]
+  },
+  "sq009_03_004.003": {
+    "source": "ddf45b9189c035c63e0ae7fc1fb9f5e4293e7e525c1b39a625f4169745aba045",
+    "state": "approved",
+    "review": "382daaf18338f35828aed8bef3f758ce359a69e270f49d99f98a4bf63c36a9ba",
+    "paragraphs": [
+      "En todas las clases, puedes usar las \"artes místicas\" desde el nivel 45."
+    ]
+  },
+  "sq009_03_004.004": {
+    "source": "fd933d7d3a577f64920b04e2b9acd645c30e4df7627a50beda35d37a3ab5dac6",
+    "state": "approved",
+    "review": "aaff7986de73f77c597219e41edeb0e3e927c8a12b1de29e265ed79301c89233",
+    "paragraphs": [
+      "Durante el Sobrelímite, mantén pulsado el botón Círculo mientras usas un arte arcano o un hechizo."
+    ]
+  },
+  "sq009_03_004.005": {
+    "source": "75299907ad1685459ed64741cba8f759ae880b82c06664ea022095537ecfda17",
+    "state": "approved",
+    "review": "81144c859201b3e0f6e0e4474d8c7eeeffac0b1f606104af2e8152f1dadd4d8d",
+    "paragraphs": [
+      "Los personajes de Tales y los mercenarios también podrán usar artes místicas desde el nivel 45."
+    ]
+  },
+  "sq009_04_001.000": {
+    "source": "d4bcf032368c31bc22ff213400c6587f6f55d88b659f619969d74f5bafc81c4d",
+    "state": "approved",
+    "review": "fcaf2af228d9cb70a0422437aab5cace0c6432e4d180605788a84598c8bfa431",
+    "paragraphs": [
+      "¡Ay, ay! ¿Estás bien? No debes esforzarte demasiado."
+    ]
+  },
+  "sq009_05_001.000": {
+    "source": "02da79ad02eb04e34480d6987ae0a801cf4684a54d8645be1184da1202943fb7",
+    "state": "approved",
+    "review": "8b19dbd7253fb34943c7324a00ac5b2daa41a12f5b9b12180fcf485f4dd0e6f9",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_001.001": {
+    "source": "856d2ff66c17325d6e7d904d3e4c6141fe40de0367a10b6b5e4a1de67230a476",
+    "state": "approved",
+    "review": "6a1671fc1e19abf5d621d2dcd0ce587617caca90b1f4f4eabcc5deb174a965b2",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Dos espadas\" desde ahora."
+    ]
+  },
+  "sq009_05_001.002": {
+    "source": "fa61264d1ed1b950459b2e0a6f98b2384e425d6402eeb8f4d2005d2cdef53d13",
+    "state": "approved",
+    "review": "f99ea478c314bbbf2006f8c38359bbe21f715a59c95aeaa6211fa04990d1ad3e",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_002.000": {
+    "source": "16ac5c424cb72be1a56aa027c3258b929fd2f88de0d7517aae8c42f551a249fb",
+    "state": "approved",
+    "review": "c0fc38956cb7f2026f81cc888fbb3bae1b91792c1d3062c7ecb535b91dd209a0",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_002.001": {
+    "source": "d8c72310a7fd74ee72472490efb795ab7523205ceaf00bd9712a46244e5151ee",
+    "state": "approved",
+    "review": "3cebeac21933e6a43750d1293efbe4c4f0511b3c4b1d5d48be88c45be71be027",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Espadón\" desde ahora."
+    ]
+  },
+  "sq009_05_002.002": {
+    "source": "e45543e62c06f26dd0ba8885cb5e45035c45a31a5d15173b5720f18b2c94eadb",
+    "state": "approved",
+    "review": "3908ed1f3774170bd8de53617617d6bdb25eeeb8c677e3f9776443d8e01937be",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_003.000": {
+    "source": "1dccb2c677ce4e0a2ff8983da4f1ba2f34fca87b19b43f5956b91404afe7ba42",
+    "state": "approved",
+    "review": "70a9a753ca2149787e7a8dd2a2b113e217f68d8de1844273d102461abdada91a",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_003.001": {
+    "source": "fbe20537b1fddee411051f8700ef04698ceed50f8a5647088b67c19f2546dff7",
+    "state": "approved",
+    "review": "3466d6db848f8d433a06b1dce492c7f9aee46d5acc660c3028671c4c1ed2843b",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Monje\" desde ahora."
+    ]
+  },
+  "sq009_05_003.002": {
+    "source": "2b25113efe7a23adf14c37ae874e93db24558ce535e8a4ee95ca77c9c5129af8",
+    "state": "approved",
+    "review": "8e37a781e6ba44a9d7394e81dda6b25eb147c480f3da8d0125c985e0fed65991",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_004.000": {
+    "source": "b7935383f0e168b4643838d9fd2f6a30998d1de670fda1fb1615f27f6dcec628",
+    "state": "approved",
+    "review": "b68e6094d921f27e21e6dec09536395fd0c06608e43da805221c70e69dde7474",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_004.001": {
+    "source": "31107f6970c5c15fe8476da16d30ee83d81ab67e3a7d1bed434e3caca7868d1a",
+    "state": "approved",
+    "review": "90e7026d417df16e2207deb90d252c61aca26dc1c2d8019d0f0b2290f5e2cc2d",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Pirata\" desde ahora."
+    ]
+  },
+  "sq009_05_004.002": {
+    "source": "afb7f62384a80b99f9ade2e0e69061925b38c8519e9a65e0ddcfcb89a140862a",
+    "state": "approved",
+    "review": "60cf16dc4ecdc33c2f82ff931942d9cce0aad86162d56a3b3cbb1b789f1e9122",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_005.000": {
+    "source": "6a7d783c863f3b8028b102a1a7c9f484bf2c08c1acfdb16d71008608ce87babd",
+    "state": "approved",
+    "review": "e7184c5eb66087c03b964a668c6f21dfb525360dd716a0309c68cf14df6e94e9",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_005.001": {
+    "source": "ab1202348d6acd0cdf35edb3bbe3ec0db921d3586ec56c5e9f6abec1f2f439aa",
+    "state": "approved",
+    "review": "c68b04a7aa78b04e447eb68eca57cb3180e7233b81e31a7a8c0f8ba8116a416a",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Obispo\" desde ahora."
+    ]
+  },
+  "sq009_05_005.002": {
+    "source": "0169f5204a4e7e330ea7aae269239b3c22a247ebbd29ed5d7a1637c4f50376dc",
+    "state": "approved",
+    "review": "638d4e8c8b6dd166c24994f3cd947a60a392c808bf6e0a303bde226c7ec24fce",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_006.000": {
+    "source": "0ff67273700c3e1e48f92df84e1177b15903bd430c7cee7c10579f3fb8467c39",
+    "state": "approved",
+    "review": "33c0267ba72dee86e62890602ef44ee55de7d5c6581406590be9f5843daae845",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_006.001": {
+    "source": "43b269eb4cd5b09c16cb4b29d917a08484d4d844e54e4c5bf975582e1b5a5970",
+    "state": "approved",
+    "review": "5b0b271230022e4f1492883dfe9c989e3e5f7151f5a1cf3ecc265c9b4da9ce77",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Ninja\" desde ahora."
+    ]
+  },
+  "sq009_05_006.002": {
+    "source": "7e7b3631a8bd8d8de2631cd9acbb0a452c4c051798a26aea387c54c79f51555e",
+    "state": "approved",
+    "review": "66396a68a76bf9e37720c296b5e7c930214d74f39244dc385b4f54bb82cfc85d",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_007.000": {
+    "source": "7f546fbab9ffb497a0092aacd0b45b2d9cecb99522d8539f75599cbe7121c25f",
+    "state": "approved",
+    "review": "b33e9309cee8130bbc590fabd70fd7837b50bf3ac68a8604085cb8267c5a99ec",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_007.001": {
+    "source": "9c2819f3ec04dd0db2d95f7b5721bb2f9ef6f35ea4d8f299739f027ac1f40994",
+    "state": "approved",
+    "review": "bc19eb7f408629c6289e8d60d6ce20a155b4c971df8381f96b8ba5457afc77fd",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Hoja mágica\" desde ahora."
+    ]
+  },
+  "sq009_05_007.002": {
+    "source": "379b35c34adb08ec4d95e54beef2f22bba6123fee32e02a2c1c217287306ab7c",
+    "state": "approved",
+    "review": "a552b328e72adc654f9d491cbddaac951bb20db5ee12f83de9253eb500eb6c5b",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_05_008.000": {
+    "source": "5cb54d01209d9831e1c7a66f7d67616d4c2e1257cde90b1dca818fbe41817eca",
+    "state": "approved",
+    "review": "ec393a734370806ada38dfd7beb49f2855bef3bc72fa307de791f9f93753c538",
+    "paragraphs": [
+      "Ah, ○○. Tengo algo que comunicarte."
+    ]
+  },
+  "sq009_05_008.001": {
+    "source": "9f090c26727e30fd4ffabc0a94a4a08a22293839e1115584d32ebfb3b9de38dc",
+    "state": "approved",
+    "review": "a98155b070908ceea80beb091559bf2356e463fd32d810eddd6a6dc6f0b3a91e",
+    "paragraphs": [
+      "Como líder de Ad Libitum, te autorizo oficialmente el cambio de clase a \"Paladín\" desde ahora."
+    ]
+  },
+  "sq009_05_008.002": {
+    "source": "a22d0cee9f0633e8ea04bf53cfa3e5e7e220f4fd29c66be45867a2d8aaf47ee2",
+    "state": "approved",
+    "review": "29cc13b0d4692ce023aacdc85121c66585fd650ded5ec229c952a10f1b7c66e8",
+    "paragraphs": [
+      "Cuando quieras cambiar de clase, vuelve a pedírmelo."
+    ]
+  },
+  "sq009_06_001.000": {
+    "source": "edaae68efc22512d42141008d238a023dbafa1525d6519e394b0796a801e42ca",
+    "state": "approved",
+    "review": "aef3dd989f1531dedc05477f98a7b74bd7b4f4b49f5b566e520c5d8b32a8b8f8",
+    "paragraphs": [
+      "El trabajo de hoy es exterminar \"Otaota\" en la \"cueva de Amer\"."
+    ]
+  },
+  "sq009_06_001.001": {
+    "source": "df3acfca08a5ae49435cb1d02deaa73435922181583eb11c26549c9aa2c26c36",
+    "state": "approved",
+    "review": "fb593b7049f1f1c7b516ee26c67d3d2df1e58e4f68c1717e38ce9fa65d2ee6d0",
+    "paragraphs": [
+      "Pero antes, compra equipo en la \"tienda de armas y armaduras\" de la \"tienda\"."
+    ]
+  },
+  "sq009_06_001.002": {
+    "source": "dd58d88fe3da8ff3750e140fe0c44338ee3a7e82ef16ecc42f40bec0e29cac05",
+    "state": "approved",
+    "review": "e4b9e4d1ee4c74109949da387993c4d5509034cf3ad1bf2bf8b2e5ff18e3bb5a",
+    "paragraphs": [
+      "Para equipar lo que compres, abre el \"Menú\" y elige \"Equipo\". Así la batalla será más fácil."
+    ]
+  },
+  "sq009_06_001.003": {
+    "source": "3eba83bd868f18f572d355c139ff6ba28879f5c3b83132f93370f98ffb4f6879",
+    "state": "approved",
+    "review": "6c573d7a97f7741e46b47bf8a76c6a287eed28de5f47cf6897adc6150eabd75a",
+    "paragraphs": [
+      "Bueno, cuando tengas tu equipo, vamos a la \"cueva de Amer\"."
+    ]
+  },
+  "sq009_06_001.004": {
+    "source": "90f29c915396621f92a43386da6a95eb74b2acadc4ff4064051e77364d1ec5be",
+    "state": "approved",
+    "review": "f863a427c19cdce52619aa6000c44fd0ab69e7bfe0964519069bb931a746d45c",
+    "paragraphs": [
+      "Ah, tengo que darte esto."
+    ]
+  },
+  "sq009_06_001.005": {
+    "source": "e1a4bdca1a239e15823bc4259462a460488d8310cf79da647e2d019ce4910ac3",
+    "state": "approved",
+    "review": "f515f40e478a522467ab373646422d11e8233e091df4b7de8f278e86886af729",
+    "paragraphs": [
+      "Es tu pago por el contrato con el gremio. En la tienda del barco consigue equipo y objetos."
+    ]
+  },
+  "sq009_06_002.000": {
+    "source": "7bb05d96a7851e97a1234001865a42d2d7987dc905c7bf33c8a30035825e659c",
+    "state": "approved",
+    "review": "95c006079c3e51e14f7d87d8dfc29b38d270b1cf62c7e7e27c4488dfa2b1ca22",
+    "paragraphs": [
+      "Nuestro trabajo es derrotar a 3 Otaota que están en los niveles 1 y 2 de aquí."
+    ]
+  },
+  "sq009_06_002.001": {
+    "source": "b0f6def3e23ff95b5321e4f3461529d41ee08dc3f3e53f17b6f3c7d2c9fc6e68",
+    "state": "approved",
+    "review": "1054c9ce0ddcb60545d975c7b2f0f726370db0ea2e705f3fb4678ef0c624a69d",
+    "paragraphs": [
+      "Bueno, ¡primero busquemos a los Otaota!"
+    ]
+  },
+  "sq009_06_003.000": {
+    "source": "59efac04fe5e6b1874b4659195c98ee05605577f63879258e9ecf2195b288c9b",
+    "state": "approved",
+    "review": "ac8cb9ad0aca77836663a42423178f4bbab516628d01adb4c9afc4fd1968396a",
+    "paragraphs": [
+      "Oye, mira. Es un <Nombre del monstruo>."
+    ]
+  },
+  "sq009_06_003.001": {
+    "source": "cc87572a0a9c2ab01e1ec5feafaca0d385851da2d7ce9229bc71716f1a7be5af",
+    "state": "approved",
+    "review": "2a5ec099abe05f7a8f90609b95d3c805cd884e89df003c5762983d850c798e21",
+    "paragraphs": [
+      "Si tocas a ese Otaota, empieza una batalla. ¿Ya tienes todo listo?"
+    ]
+  },
+  "sq009_06_004.000": {
+    "source": "8b5fa6238e75c2f75e84c2ddd1590f658a21b3f19dd34cc1be9c318e7c15da71",
+    "state": "approved",
+    "review": "2eed2a7ee4f3a290258ed7b87fc5119d6fcf28a62f5b4f57b7b31cb5d83cf8c5",
+    "paragraphs": [
+      "Creo que ya vamos por la mitad. ¡Esforcémonos un poco más!"
+    ]
+  },
+  "sq009_06_005.000": {
+    "source": "df57049f8b114efde2ba8586b862e040ac67e3abb5dc42bcf88325e4c4111907",
+    "state": "approved",
+    "review": "1db0ddd08a04efca056a4a92c3e131b19bf36a8f4c35ebf075ca77cc58ffd2f1",
+    "paragraphs": [
+      "Por fin terminamos. Bueno, volvamos al Van Eltia e informemos a Chat."
+    ]
+  },
+  "sq009_06_006.000": {
+    "source": "c0716cd2bf0137451a1cfe11e13ea0d9dbb0b4cfa144a5893a84e2e7cd003e8a",
+    "state": "approved",
+    "review": "2d563833266c481e8d0349b3dad17a32c83d769e8328c89235a3f5f3e718c147",
+    "paragraphs": [
+      "Con esto, el encargo queda completado. Buen trabajo."
+    ]
+  },
+  "sq009_06_006.001": {
+    "source": "55f7c3632032069f0a206a62dfb6520bf7c6cf26480ac4a039adb0b51a8160f8",
+    "state": "approved",
+    "review": "2729a5f46c4ff755326f94587edca2a82c796861b7e49a6fc66af482aa9c036f",
+    "paragraphs": [
+      "Buen trabajo. Con esto termina la caza de monstruos. ¿Ves? Es fácil, ¿no?"
+    ]
+  },
+  "sq009_06_006.002": {
+    "source": "70fcae60630374154606a1b2a05f4ac02106be27d180a27042c3e2688f53bd9d",
+    "state": "approved",
+    "review": "38c4f74df4d25a95e92dd6501be2cdb6f7d4a6470c733a004b220e617fbe3362",
+    "paragraphs": [
+      "Puede que ahora tengas muchas cosas que aprender, pero poco a poco te irás acostumbrando."
+    ]
+  },
+  "sq009_07_001.000": {
+    "source": "707a8ebdc397800d96b329d37ea67ad0fa0a5cef0f205216f3444db2060bfc8c",
+    "state": "approved",
+    "review": "276f5d63029693aaa7834c603e6d29e346b6774d30138a079b4d0dc3c1daa071",
+    "paragraphs": [
+      "El trabajo de hoy es usar la \"Hoz de cobre\" en un \"punto de recolección\" para obtener \"trigo\" y entregarlo."
+    ]
+  },
+  "sq009_07_001.001": {
+    "source": "7421eb64b502cf153886255510579235e98dfb345108b022e2f771212460d1e2",
+    "state": "approved",
+    "review": "e14144b4d912fb0f55e33ce2a79a48ee379e1ab448832bd148865400216cce8b",
+    "paragraphs": [
+      "El \"trigo\" se consigue en los \"puntos de recolección\" del \"Nido de Mixomicetos\". Primero vayamos allí."
+    ]
+  },
+  "sq009_07_002.000": {
+    "source": "a39ec4405e6b349d02b5eac6188e0792b1b0fd93527f46636460c164a246a2c9",
+    "state": "approved",
+    "review": "a1be8273c6119eae6817ed99ff9fc429dcedbc5c98e6f3484d5825860b9a8866",
+    "paragraphs": [
+      "El trabajo de hoy es conseguir 2 unidades del \"trigo\" que se recolecta en el nivel 1 de aquí."
+    ]
+  },
+  "sq009_07_002.001": {
+    "source": "85d98d1e43de4092c09133161237d666dd70a8cfc13654d8a85c324dc02e1fd5",
+    "state": "approved",
+    "review": "64c790b6d437745470a25e6e4a265cc95caed25301ec0ee23b6cfb1ed221b5a6",
+    "paragraphs": [
+      "¿Tienes la \"Hoz de cobre\", verdad? La necesitarás en el \"punto de recolección\"."
+    ]
+  },
+  "sq009_07_002.002": {
+    "source": "3a3911377c8dd818026b3bbffbd38f2925706c1d1d2a6ae2f013ca2314412cfe",
+    "state": "approved",
+    "review": "37f5a61c31d076e59f63da0104341fd946c1d3cdeda619815981b5ee5fb11511",
+    "paragraphs": [
+      "Los \"puntos de recolección\" son \"hongos grandes\" de lunares rojos y amarillos; es fácil hallarlos."
+    ]
+  },
+  "sq009_07_002.003": {
+    "source": "88fe21cc2de0c3a7d1b4826f712eb18a016a88a4798186335909894c613b4c82",
+    "state": "approved",
+    "review": "bef98d97f84de2501f7aad74f1778ba7d2dfbb1764997465167d9ba197cb8837",
+    "paragraphs": [
+      "Mira el \"mapa\" arriba a la izquierda: los sitios para recolectar o minar llevan una \"marca amarilla\"."
+    ]
+  },
+  "sq009_07_002.004": {
+    "source": "603c0368c93d5c3de29f6d4b350b138c04fb59eb3bb64d445c59d6be7ee93c87",
+    "state": "approved",
+    "review": "8e14ad95c01069a54a77b15a025e17c9ce5e536b26b115ea6b8a541027dce04b",
+    "paragraphs": [
+      "Si vas a la \"marca amarilla\", encontrarás mucho más fácilmente los sitios para recolectar o minar."
+    ]
+  },
+  "sq009_07_002.005": {
+    "source": "774ddeb2e5a9330099e6a7582daa5a0d339d770331a40ec7a23c89c6703deca9",
+    "state": "approved",
+    "review": "fc3c4d2e1e9d78340dc7e1fe83324b5fdcaf8b9e131188f11db25f562a0cd4ae",
+    "paragraphs": [
+      "Por ahora, ¡busquemos un \"punto de recolección\"!"
+    ]
+  },
+  "sq009_07_003.000": {
+    "source": "4b4d0a3abf1055a76b2b30d9c739a174410cf4d19526fdcaeacca1eaa5f7e023",
+    "state": "approved",
+    "review": "345cf3ec435cfc11f304ee537de5ed352416de41b7ab85c89761888d215dc268",
+    "paragraphs": [
+      "Por fin lo conseguimos. Volvamos al Van Eltia y démosle 2 unidades de trigo a Chat."
+    ]
+  },
+  "sq009_07_004.000": {
+    "source": "e6d8a6631878a36164c43d4120601152741c753f0c8a5a00a9f73017462234ec",
+    "state": "approved",
+    "review": "3718df295a525c6953ba0c8a7cfa980a7e58b03f3d4e9b10e63964a78cc604b8",
+    "paragraphs": [
+      "Buen trabajo. Ahora entreguemos 2 unidades de \"trigo\"."
+    ]
+  },
+  "sq009_07_004.003": {
+    "source": "084f54c37ddb09f02ab271f1285bb3b6b6f06a8858b635bc89642fc3c7f41467",
+    "state": "approved",
+    "review": "4c5ed422d87049f0a5799558d602f57f1036fd19bc3b7e0c955506c0915d2558",
+    "paragraphs": [
+      "Entonces, recibo esas 2 unidades de \"trigo\". Buen trabajo."
+    ]
+  },
+  "sq009_07_004.004": {
+    "source": "b5fc3ce15ac67321af66e5f4622b3182806f44197f33898ebb31c7905ef682ca",
+    "state": "approved",
+    "review": "ab24f21336083deb8d078f74d5c104b6bd246546d4b06bced4b622e85f24b113",
+    "paragraphs": [
+      "¡Este trabajo terminó! ¿Le tomaste la práctica? Todo trabajo se aprende poco a poco."
+    ]
+  },
+  "sq009_07_005.000": {
+    "source": "ca950116c9e25f5c3a226cec4f1d1f79694c060d815ad70265b6d180e28b3078",
+    "state": "approved",
+    "review": "5305c8063dfb7ac27b49c304cea805563ffc63ae152b582047972366f050ea4d",
+    "paragraphs": [
+      "¿Eh? ¿Tienes 2 unidades de \"trigo\"?"
+    ]
+  },
+  "sq009_07_005.001": {
+    "source": "cdd24fc97ba4bf9b09054f995fd2d2da2e401a46ed11ec4eb2c83c5e85dad3bd",
+    "state": "approved",
+    "review": "7fc4905dff65c8239b17972232625cc0510c35bcb4df9bb635225079eeb1243c",
+    "paragraphs": [
+      "¡Qué increíble! Es que ya lo tenías listo antes de que yo te enseñara. Parece magia."
+    ]
+  },
+  "sq009_07_005.002": {
+    "source": "aa071d8bd842f2f97be3708b3763b4bcc2b05eaf03af80d8fb617752beaba1a0",
+    "state": "approved",
+    "review": "ae94f41e4674b9dc26e4f3a7bcf1c01d3829b6d8dbf92cbef8eb072a1fe17fe3",
+    "paragraphs": [
+      "Entonces, dale 2 unidades de \"trigo\" a Chat y el trabajo habrá terminado."
+    ]
+  },
+  "sq009_07_005.003": {
+    "source": "9f6a71bc14e4264197f2e952a1a0457d5853f16d18e728ee30851f13d211b28b",
+    "state": "approved",
+    "review": "069b4ea8fb2eb1a4a111d61a8b563b0b7f330aecc7167b3cf3929b9099260709",
+    "paragraphs": [
+      "(...¿Habrá algo que yo pueda enseñarte?)"
+    ]
+  },
+  "sq009_07_006.000": {
+    "source": "bdf7c82811505a281410dfe48eaaa98bbdf56b985db3b0937b872c428a503f78",
+    "state": "approved",
+    "review": "46cf50b45ee6e11b8cfae9905801b528d7b7d0223c10ed8133c47b1cfc73d6e3",
+    "paragraphs": [
+      "¿Eh? ¿Se te acabaron las \"Hoces de cobre\"?"
+    ]
+  },
+  "sq009_07_006.001": {
+    "source": "18a8a669b5dd7d5d206f80573ee5fde80e143f9bd13e56c0d368292758dc5702",
+    "state": "approved",
+    "review": "f9f67cbf49c6c3d450e0f562b30b1ff3f62651142b39fab0d955ef0587ed2939",
+    "paragraphs": [
+      "Entonces te doy la mía. ¡Toma, usa esta!"
+    ]
+  },
+  "sq009_08_001.000": {
+    "source": "13ead0d295b5540571ca7fa7ab8eee586f89fff1ac1f54a3b90f069cecdac8e0",
+    "state": "approved",
+    "review": "0410169c286c82ee3252f6d94982f545d4bec3c99b10952bc7bfa80cf2e5f3eb",
+    "paragraphs": [
+      "El trabajo de hoy es transformar \"trigo\" en \"harina\" y entregar esa \"harina\"."
+    ]
+  },
+  "sq009_08_001.001": {
+    "source": "3f36a65a1b842674ab3752fc1b975f76496f8e46b170a00e7dd3fbbb59ba0c55",
+    "state": "approved",
+    "review": "515bd81b776db765cf3324ddb3960827d4403170d766d818dce469530a8827f5",
+    "paragraphs": [
+      "Para convertir \"trigo\" en \"harina\" se usa la receta \"Cocina casera: básica\"."
+    ]
+  },
+  "sq009_08_001.002": {
+    "source": "8984f3c5d2ba90ca52badf6292969d991b6245107932c0b834ccd4d69a7e7b5c",
+    "state": "approved",
+    "review": "14a798b1da2f814407832d84b6eac020f29a45c66543ca29234ea7bfd935a1e6",
+    "paragraphs": [
+      "Abre el \"Menú\", entra en \"Creación\", \"Cocina\" y elige \"Cocina casera: básica\" en la lista de recetas."
+    ]
+  },
+  "sq009_08_001.003": {
+    "source": "e9f9bdba8c69fa004f02c5a3a639f1fd97e86ea120a30ec5c515fc82f8e7e799",
+    "state": "approved",
+    "review": "4a6753ce3ca151a93902295345f45f9384c958991a56edc7b7362be1ffbbf51e",
+    "paragraphs": [
+      "Si te falta \"trigo\", recoge en el nivel 1 del \"Nido de Mixomicetos\" con la \"Hoz de cobre\"."
+    ]
+  },
+  "sq009_08_002.000": {
+    "source": "764222772722219c40bbe4c84169dd23457891a8a886d162a6992fbb239497b7",
+    "state": "approved",
+    "review": "dac6d9c8c5d63efdbe2fb79297bc1f2db0800f6e6a4d2f5b591c2e89aa0f0b18",
+    "paragraphs": [
+      "Primero consigamos 2 unidades del \"trigo\" que se recolecta en los niveles 1 y 3 de aquí."
+    ]
+  },
+  "sq009_08_002.001": {
+    "source": "abae3ea0cce946e950abb974bb59b2482f82216c0ca9293deec6f7cb1dc01000",
+    "state": "approved",
+    "review": "abea6553b6e209bb79766773f2cfd29af0d9c59db03f1faaa070d0f38236785e",
+    "paragraphs": [
+      "¿Tienes la \"Hoz de cobre\", verdad? La necesitarás en el \"punto de recolección\"."
+    ]
+  },
+  "sq009_08_002.002": {
+    "source": "917aaf8144483df0cb89b4fc7b9630242939c0fdb42f10da4470c05a10fb6f17",
+    "state": "approved",
+    "review": "d43efded0dde0b1189092c65eaa128366e4857558978e3ca2bc601dd8d50a507",
+    "paragraphs": [
+      "Los \"puntos de recolección\" son \"hongos grandes\" de lunares rojos y amarillos; es fácil hallarlos."
+    ]
+  },
+  "sq009_08_002.003": {
+    "source": "086cbffc9ed390d45a0e973e6122253e277da1bb8f9c5d41a329285f33c1e0a6",
+    "state": "approved",
+    "review": "d86afafe321fc68103b8928805ea31686db5e2f36516d2028ccf318b4a0dac6c",
+    "paragraphs": [
+      "Como te dije, ve a la \"marca amarilla\" del \"mapa\" arriba a la izquierda y lo encontrarás pronto."
+    ]
+  },
+  "sq009_08_002.004": {
+    "source": "340c997463a55a4a6a75ea2a97b4ca51fa90c2c5d824ab069b8658e7ef050e24",
+    "state": "approved",
+    "review": "33b2b058946933e00dab7e300c7044d685b9b566bb4d9e106faf6145974ba88b",
+    "paragraphs": [
+      "Muy bien... ¡Busquemos el \"punto de recolección\"!"
+    ]
+  },
+  "sq009_08_003.000": {
+    "source": "79bea17ea51af30a1385966461ce3d3b10cb3081f4d1d7b993a45461cd349bfb",
+    "state": "approved",
+    "review": "9f7d10be21fb051a6421324b61fc616e57387473692ba1cb4f5bc59db73fc193",
+    "paragraphs": [
+      "Ah... ¿Ya reuniste 2 unidades de \"trigo\"?"
+    ]
+  },
+  "sq009_08_003.001": {
+    "source": "c23232adf42da28a5aa45a65e23939f0bf74bacc4f41accb97050674f1fc4fe1",
+    "state": "approved",
+    "review": "6b47cbe12aa2c1d4753cb9ee53c7fcc1b242cf759e9d6deac0e9038a34d08eea",
+    "paragraphs": [
+      "Ahora toca la \"Creación\". Usa \"Cocina casera: básica\" para convertir el \"trigo\" en \"harina\"."
+    ]
+  },
+  "sq009_08_003.002": {
+    "source": "141d60eb37981e5cdf67952bc05d394e391846be5afb98f122770511f68505d2",
+    "state": "approved",
+    "review": "82f90d078f6687fc89a569ae215efc5729e8ed2373dc4691b12670c54d4130ff",
+    "paragraphs": [
+      "Abre el \"Menú\", entra en \"Creación\", \"Cocina\" y elige \"Cocina casera: básica\" en la lista de recetas."
+    ]
+  },
+  "sq009_08_004.000": {
+    "source": "693d3e85034e9bdaf4e3b0be5625c9d5a9e0e27ab6833b8640f04abe3d1e2855",
+    "state": "approved",
+    "review": "b3f5b7eac4414bdc2d41f80b1d953e4cb69a3221e94b2c06d0b30e99250571bf",
+    "paragraphs": [
+      "¡Listo! Pero el trabajo no acaba hasta entregarlo. Vamos, démosle la harina a Chat."
+    ]
+  },
+  "sq009_08_005.000": {
+    "source": "f26014c5d5ff12524be82fba159a73b2925dfdc9e4eb8c367c47bd219cb2136c",
+    "state": "approved",
+    "review": "0f9ffaa97a2809982aee82773738bb660a919f9852ad627a4d867875deb38939",
+    "paragraphs": [
+      "Buen trabajo. Ahora entreguemos 2 unidades de \"harina\" y este trabajo habrá terminado."
+    ]
+  },
+  "sq009_08_005.003": {
+    "source": "fd520c83c1a784994f87ced66ac8c9943ef7aee0089a4d0f0e3b6438bf2a9992",
+    "state": "approved",
+    "review": "e18bfff4479ae15a64183999749498bbb0af6e330a354bafbd192ea1e9904571",
+    "paragraphs": [
+      "Entonces, recibo esas 2 unidades de \"harina\". Buen trabajo."
+    ]
+  },
+  "sq009_08_005.004": {
+    "source": "f42cdb9e2fb1f2e65c7f8d0a7167aab0f394cfb9b8cd8955215e15835696cbd6",
+    "state": "approved",
+    "review": "e8f9e117c059ec17aad9307be291a843d478d6d95cba32a27b13dbc500d63cef",
+    "paragraphs": [
+      "La \"Creación\" es algo dura, pero con práctica no habrá problema. Tal vez se vuelva tu especialidad."
+    ]
+  },
+  "sq009_08_006.000": {
+    "source": "692851770dc312efb6061d074c0a71c207b60f1fbc57e30452b61f126e77151d",
+    "state": "approved",
+    "review": "0cc991d0a604c4702d5eff488fa6f06f6bd0667b9dc73299e8631da6ac94d85a",
+    "paragraphs": [
+      "¿Qué pasa? ¿Se te acabaron las \"Hoces de cobre\"?"
+    ]
+  },
+  "sq009_08_006.001": {
+    "source": "0aa61c5407870f93c6c3380cf22230a3eb40002fd65851fbd12790662ebbfb71",
+    "state": "approved",
+    "review": "a90d1604210882418a68f4f9eba071d51f291f400a9199f0f987d840a7e748ac",
+    "paragraphs": [
+      "Entonces usa la mía. Toma, aquí tienes."
+    ]
+  },
+  "sq009_08_007.000": {
+    "source": "174daab4f408c7127ea8b400090461c038467a24e97152ca181577c29c7f652e",
+    "state": "approved",
+    "review": "1003430d5a0da91385fbcdeb9fdb8fa0e5750d65674dcf33ef333a4642f68793",
+    "paragraphs": [
+      "¿Eh? ¿Tienes 2 unidades de \"harina\"?"
+    ]
+  },
+  "sq009_08_007.001": {
+    "source": "f4249255153845fd32e006b8354ef97c98452fed358e368f94dc80a63812ad41",
+    "state": "approved",
+    "review": "b640ab18acbbccc7d7adb457a4ea4c0928c7d8b41101ce78823a48ada7607e0a",
+    "paragraphs": [
+      "○○, ¡eres increíble! Ya la tenías lista antes de que yo te enseñara."
+    ]
+  },
+  "sq009_08_007.002": {
+    "source": "ee608e4b71df2b1ab010beb6508d7589e8e6b426f1c0cad7b36ff9d11d6f02a3",
+    "state": "approved",
+    "review": "3c03948f7ba8be1c5ceac2dfad55eedb55e6f73aa2c33548f766c20867d14a6f",
+    "paragraphs": [
+      "Entonces, dale 2 unidades de \"harina\" a Chat y el trabajo habrá terminado."
+    ]
+  },
+  "sq009_08_007.003": {
+    "source": "849d958f0d88012d8adf870b773379ebecb63d724353b96fd44e07dd30278de7",
+    "state": "approved",
+    "review": "2371e8ef437dd8730e78d1b57de0877a8aeaa20c08f7f545d4c024ee4f2ed6d9",
+    "paragraphs": [
+      "(...¿Habrá algo que yo pueda enseñarte?)"
+    ]
+  },
+  "sq009_09_001.000": {
+    "source": "dc2ff899df42fbc34d16e71ead353c13ec9f37504c3507c931fd1e6f2c8cb147",
+    "state": "approved",
+    "review": "667c2004f8a1d0b7d354b93f4d4d01a304c736266e1924ce4763be2cf17bf606",
+    "paragraphs": [
+      "Primero vamos a la sala de máquinas. Allí te daré una explicación sencilla."
+    ]
+  },
+  "sq009_09_002.000": {
+    "source": "da90f47d5518dcc3b7efdbd4471f19b401603ec9ded698bf95ff8ca428d52cf8",
+    "state": "approved",
+    "review": "d39acdf58390c7c006cd784430d5a65365ee8262ad2250c132355dd348565960",
+    "paragraphs": [
+      "Antes de trabajar, saludemos a todos. Parece que les daba mucha curiosidad que cayeras del cielo."
+    ]
+  },
+  "sq009_09_003.000": {
+    "source": "f5b938cf20a70280fce1a1df2da2ec9843cf4607208177b264473efc5ef9c738",
+    "state": "approved",
+    "review": "c270922dda2496f71d67be4b2774930a51a9212f6815f9eaae01101573925aa7",
+    "paragraphs": [
+      "Pulsa el botón Círculo frente al timón y aparecerá un menú para ir a cualquier piso o al Mapa del mundo."
+    ]
+  },
+  "sq009_09_003.001": {
+    "source": "041bf02ad62667603e31129ec64cefe81543a6c8224a240a202e845b9f737931",
+    "state": "approved",
+    "review": "914550d8d179eb3154a2bb7f1b596c7f2b008a6454e65fd66ea45c9a7c5cbab4",
+    "paragraphs": [
+      "Aún está en preparación; espera un poco. El botón START abre el mismo menú, pero aún no está listo."
+    ]
+  },
+  "sq009_09_004.000": {
+    "source": "57c4999d5511d1d8104ac0e7d555144b497a8764822805cfa4ec0699e081de3d",
+    "state": "approved",
+    "review": "ed44329cab96961be7749c2bbfbf7dd4e6fe9b0b33503a5ca927c872712162d6",
+    "paragraphs": [
+      "Ya saludamos a todos, así que informemos a Chat en la sala de máquinas."
+    ]
+  },
+  "sq009_09_005.000": {
+    "source": "21dc637141aba8a8c1d34519eeb99ad377c9c8da8ed9351d860374b568d28d1a",
+    "state": "approved",
+    "review": "3ad727c632a37864cf874094fa6968102b0318a62e3824444d82239f986bb06c",
+    "paragraphs": [
+      "¡Ya llegó tu primer trabajo! Estoy segura de que te irá bien. Tengo ese presentimiento."
+    ]
+  },
+  "sq009_09_005.001": {
+    "source": "35d42b449bbcfffd4ac0d8ca954c1837cd9e410c70d95afbd785f42750a8fe69",
+    "state": "approved",
+    "review": "55569506687482ee676c68f87f3aa654dcc8bc5f8787f9f7643f2cac5a25871c",
+    "paragraphs": [
+      "Quien no trabaja, no come. Voy a comprobar si sirves como mi subordinado."
+    ]
+  },
+  "sq009_09_006.000": {
+    "source": "d7333a621a70adeacdfdc69f4b744c18c4f7e955133d1a9eb2846c3c553fe5e6",
+    "state": "approved",
+    "review": "f649036bac7e5ac18ecb458696e835ffb1e08c78000ddb260f4423aaf12cf94a",
+    "paragraphs": [
+      "Puedes consultar las misiones aceptadas en \"Misiones\" del menú."
+    ]
+  },
+  "sq009_09_006.001": {
+    "source": "497df085bf503b430fc74ac6185fb190e2b5382430146ea48284263eaa4c31d1",
+    "state": "approved",
+    "review": "ba1f90c8e8626b21570677ce1cb924167352cc4c86c9b07b72645e6c65f33958",
+    "paragraphs": [
+      "Pulsa el botón Triángulo para abrir el menú y busca \"Misiones\" dentro de \"Biblioteca\". Ahí está todo."
+    ]
+  },
+  "sq009_09_006.002": {
+    "source": "d40f4cc277bfd4598ab5012197f99f15d78f5ba698369ed6fcf54bc14bae10a7",
+    "state": "approved",
+    "review": "044db26d3eaa52159ce3ed00fd1ea2954fc6148f21a6808cd8e460ae71a60b7b",
+    "paragraphs": [
+      "Con izquierda o derecha cambias la información; úsalo si olvidas una misión aceptada."
+    ]
+  },
+  "sq009_09_007.000": {
+    "source": "2385ef9a142c87f9c032d81d86c28d5d99ad168c13519b27ea951d6ea75db609",
+    "state": "approved",
+    "review": "e3d930d34d190443f3615a24e81018afce7e8f3027cdee8c206d9f9fc373e95c",
+    "paragraphs": [
+      "Este barco también tiene \"tienda\". Es la primera habitación del \"Piso 1: Pasillo 1\"; vamos a verla."
+    ]
+  },
+  "sq009_09_008.000": {
+    "source": "c0dc1e9bb258a2e18e280c822f9ea82673e924d07366d467d9029fed0aaf01c9",
+    "state": "approved",
+    "review": "54572fc9fbf59357d58c7e3e08f941540fc8049fe4e7f528af536346168cce75",
+    "paragraphs": [
+      "Esta es la \"tienda\". Pulsa el botón Círculo frente a la \"tienda de armas y armaduras\" o la de \"objetos\"."
+    ]
+  },
+  "sq009_09_008.001": {
+    "source": "12793eecf49cb8ddaa5f9668c784465426608d482f91177402f0273668629904",
+    "state": "approved",
+    "review": "006d233015f3a847cb3f95306271392dccadb741b1c0fc153448f158eebce9f9",
+    "paragraphs": [
+      "Usa tus Gald para comprar lo que quieras; si no te alcanza, vende lo que ya no necesites."
+    ]
+  },
+  "sq009_09_008.002": {
+    "source": "66e5197d2c82b058a3bc3e5d4e3a9b5046c0f89d32a31656c925bc14fbe91d06",
+    "state": "approved",
+    "review": "1c5c1a73c54b7295509b97fc9d24eb79e7e73edd52f5c22cb320e737a0f30131",
+    "paragraphs": [
+      "\"Comprar\" y \"Vender\": arriba y abajo, el artículo; izquierda y derecha, la cantidad; y luego Círculo."
+    ]
+  },
+  "sq009_09_008.003": {
+    "source": "6ad15fef5d5f4f23b77be718ba8568efbaf664f7e28b214813abf71aa187485a",
+    "state": "approved",
+    "review": "8d6a016fe2c5cf321deda2971245aebfdc1f2d5685a4ece785b28127b830d20e",
+    "paragraphs": [
+      "Si fijas la cantidad de varios objetos de la lista, puedes comprar o vender todo junto. ¡Muy práctico!"
+    ]
+  },
+  "sq009_09_009.000": {
+    "source": "f947c8a80f3e4a5745a4feda6041c3ff7d0ceccd16d8bb1a6a089973b0cc7b2a",
+    "state": "approved",
+    "review": "14caab51433077f74cb7ff0e9d25ee43595693a2fd27a7c380d3219c5b5f4f87",
+    "paragraphs": [
+      "¿Encontraste el equipo que querías en la \"tienda de armas y armaduras\"?"
+    ]
+  },
+  "sq009_09_009.001": {
+    "source": "2f24e84d48213908c94d831b103930c44075d55e309f7ec3fa461d676a02a44a",
+    "state": "approved",
+    "review": "26edd63cf2d2d2f87f71ccf1ec166fe19b18c31720aeb05e8f222c9cfa63114b",
+    "paragraphs": [
+      "Armas, armaduras y accesorios no sirven solo con llevarlos; equípalos en \"Equipo\" del menú."
+    ]
+  },
+  "sq009_09_009.002": {
+    "source": "5c7f887f64c6da15ddca517bc7e476d5305aa362703272c516c55aa7f78535b4",
+    "state": "approved",
+    "review": "2baf3ff8a2337183044730bb3ff4d5ad66306b794d14f0597b5be9006c114e40",
+    "paragraphs": [
+      "Pulsa el botón Triángulo, abre el menú y elige \"Equipo\"..."
+    ]
+  },
+  "sq009_09_009.003": {
+    "source": "7b838e3209fb6f6a7d0b338b6cab29db518b268d8abe8fad864b216ed0633919",
+    "state": "approved",
+    "review": "f9f9f494e1d5379da81dd8edcd283a23ca7f3cef9d6e48b3d547aff649e598df",
+    "paragraphs": [
+      "La lista de la izquierda es tu equipo actual; la de la derecha, el equipo que puedes cambiar."
+    ]
+  },
+  "sq009_09_009.004": {
+    "source": "bcc390b9cf23573499188e47b4c718d609d09c9ab10d21ecb8105dad61920917",
+    "state": "approved",
+    "review": "36fafca14e39c2768ef604a9d97a39e3022149eb9c2d26b13a62ac4495421416",
+    "paragraphs": [
+      "En la izquierda elige la parte a cambiar y pulsa el botón Círculo; luego elige el equipo a la derecha."
+    ]
+  },
+  "sq009_09_009.005": {
+    "source": "77d726f81631b56fc7ca18ee84eec4ad0b6c28354926d8465537da8441799589",
+    "state": "approved",
+    "review": "1e8e2194114e16498fc1066da626eb56e0f0694e6706ac1da2f276b944583d26",
+    "paragraphs": [
+      "Pulsa el botón Círculo en la lista derecha y listo: ¡cambio terminado! ¿Ves? Es fácil, ¿no?"
+    ]
+  },
+  "sq009_09_010.000": {
+    "source": "34c1dd7c08584dcb9c99119d525799dfe40d9a03c202a9b004b1a011d21f56dc",
+    "state": "approved",
+    "review": "44a128bf3168f49a9544481f176de25e4a2017d6bd4050432d08be1cbebd1a75",
+    "paragraphs": [
+      "Todos los objetos son útiles. Lo ideal es reponerlos a menudo, según tus Gald, para no quedarte sin ellos."
+    ]
+  },
+  "sq009_09_010.001": {
+    "source": "656baa310d0284aea0494d6c594431b50f00b0c69472fdb490711f3c6a65d69b",
+    "state": "approved",
+    "review": "9a7ebef3cf5fabbc125ca0c6bcd8a90b5c26fa2bb2f88edaa87bf54ffa7683a2",
+    "paragraphs": [
+      "En \"Objetos\", en el menú que se abre con el botón Triángulo, puedes revisar tus objetos."
+    ]
+  },
+  "sq009_09_010.002": {
+    "source": "853ca4a8e07b169e0e5798e8a787d32d95512ae741216ae1c124357f20b1dcae",
+    "state": "approved",
+    "review": "8d48d77ac455c6ea0d193a261ed4cc7fe6b78cdf3091185ff839967d774f6b18",
+    "paragraphs": [
+      "Los objetos de recuperación, como geles y botellas, también se usan aquí. Es importante, no lo olvides."
+    ]
+  },
+  "sq009_09_011.000": {
+    "source": "6ffa84edc7b963623ce800e24d619936d548d4c4e623592fb70305fbf465e39b",
+    "state": "approved",
+    "review": "3010034274f049b026dd574ff07573b7e157be4b1f97ffb4d8cd34fd9caef431",
+    "paragraphs": [
+      "Miremos la \"tienda de armas y armaduras\" y la de \"objetos\" antes de irnos; usarás mucho las dos."
+    ]
+  },
+  "sq009_09_012.000": {
+    "source": "908853a808bfb23d1370d29e8c9e5d1c44dd0ad69c09b103d6f2793ad11723b2",
+    "state": "approved",
+    "review": "fdab3d6696b898984664aee4dbb5639aaa1e0f6c753b2e207d72484a64aee6bb",
+    "paragraphs": [
+      "Primero veamos la \"tienda de armas y armaduras\"."
+    ]
+  },
+  "sq009_09_013.000": {
+    "source": "94e9748c5f5207065700ee26520db874457ef05ed7c79e042f1fe5381b2447ce",
+    "state": "approved",
+    "review": "e81d35dfd8bac50525380f69a9905cdba18f6d61bf629772579a8de7f356ad93",
+    "paragraphs": [
+      "Ah, esa es la \"Tienda de grado\", pero aún está en preparación. Te avisaré cuando se pueda usar."
+    ]
+  },
+  "sq009_09_014.000": {
+    "source": "7d6b0a7eea17d78175fb0e9a37e1da9628f14e2eb59c11868b8ad7119700a9e9",
+    "state": "approved",
+    "review": "b4ae036eb7b88ba086f54b28e30559a5f06bf06edc78c4629ad25c813f4cad7e",
+    "paragraphs": [
+      "Bueno, ahora vamos a ver el \"Mapa del mundo\"."
+    ]
+  },
+  "sq009_09_014.001": {
+    "source": "23adaf68febe0e4309d7e099154edfa75f1341d508c68a92d343a4aac9404389",
+    "state": "approved",
+    "review": "c9ffaca1bc2aee7dbf406f40f1edea0ae689e4c830b51ef8f9c7fa514a5cb7bc",
+    "paragraphs": [
+      "Pulsa START o el botón Círculo frente al \"timón\" del puente y elige \"Mapa del mundo\" en el menú."
+    ]
+  },
+  "sq009_09_015.000": {
+    "source": "8971db06a3a5df1a53ca2c4bb1aa98d9b848a0a2f0f8726f0a9f5584b480ca52",
+    "state": "approved",
+    "review": "41514e6a867725f0f57855c771634168c2e3147745e1ec4196448241691b1546",
+    "paragraphs": [
+      "¿Te explico lo de \"Artes y magia\"? Aunque se va a alargar un poco..."
+    ]
+  },
+  "sq009_09_015.003": {
+    "source": "e17e9af2d67f9508ee32bc47a3c16c9ab0d6a6c9a2b0851efbf89ac84af5bf30",
+    "state": "approved",
+    "review": "1f1bcf5b5d52251687668a06c03b5b9de2998282a9226221a3418079b8df7495",
+    "paragraphs": [
+      "Muy bien, te explico."
+    ]
+  },
+  "sq009_09_015.004": {
+    "source": "a988d474750d4822a767fac4327aa8e3fddabc349d47a78dcb101d7e0816b501",
+    "state": "approved",
+    "review": "46c25c7f5d9e8540b7f3977f91c90a5e7dd2bd17eddfa0a284056142ff9af992",
+    "paragraphs": [
+      "Pulsa el botón Triángulo y luego el botón Círculo en \"Artes y magia\", lo primero del menú."
+    ]
+  },
+  "sq009_09_015.005": {
+    "source": "8f0393de6e518359a7f7b31c1c65212bf97547ef59bed61ee7b2e2e81950e372",
+    "state": "approved",
+    "review": "b5dcf5b480d10558a959295ea7472c06d933318bc220ce10c935ab910f9e04ef",
+    "paragraphs": [
+      "A la izquierda aparecen las artes y hechizos registrados, y a la derecha, los aprendidos."
+    ]
+  },
+  "sq009_09_015.006": {
+    "source": "44eb74948af3bd908daabee26967d4287dca59981896732d89841e5b72187546",
+    "state": "approved",
+    "review": "fea1e47eb07257de5fff9ab436c4d74890f89896e50bc53c048d59f12c9c1b25",
+    "paragraphs": [
+      "Algunas artes y hechizos aprendidos se pueden usar aquí; para usar uno, pulsa Triángulo."
+    ]
+  },
+  "sq009_09_015.007": {
+    "source": "5d1f8f6a19f516ba69675c8dd266f7afbdf20440e4f0dddc68fec491cef6e632",
+    "state": "approved",
+    "review": "43feb250ebbe0f769cedf3628b02c913769a80eab35819286b123a8d967db8b2",
+    "paragraphs": [
+      "Las artes y hechizos registrados son los asignados a cada dirección con el botón X..."
+    ]
+  },
+  "sq009_09_015.008": {
+    "source": "e9bda37635fe5b4dd730e05f585b4347787d65ca5dedb627442638f509143bda",
+    "state": "approved",
+    "review": "649a4f698dfadff40728e741262138288b323dee2b6d2467598e762b96581ea5",
+    "paragraphs": [
+      "Haz esa combinación en combate y se activará el arte o hechizo. Es útil asignar los que más usas."
+    ]
+  },
+  "sq009_09_015.009": {
+    "source": "4616b0baed491db26916be3b875e6c27953df3b2e270b35d492e27bf522fcbd8",
+    "state": "approved",
+    "review": "b48b84e860f364bb3ab4bc6cf6e4b57d7c41a752697cc27156fd40031ee4df85",
+    "paragraphs": [
+      "Puedes asignar artes y hechizos en tres ranuras, y durante el combate cambias de ranura con el botón L."
+    ]
+  },
+  "sq009_09_015.010": {
+    "source": "b9ed785f316f936260bd816e62a342587acc597fb3a34b6a41a64ad5f1e1ce5a",
+    "state": "approved",
+    "review": "cd0760f065b115c7ef1fc5d190a93f34e21cef0d6a9b698566768242973bf2f1",
+    "paragraphs": [
+      "Cada situación pide artes distintas, ¿no? Si usas bien las tres ranuras, llevarás el combate con ventaja."
+    ]
+  },
+  "sq009_09_015.011": {
+    "source": "38e4159b64baf9029ce3a6dddf33ae1e16ab225a08c90258efde9c04513c8692",
+    "state": "approved",
+    "review": "75533e8efc07f5fd54f65a28d2b35c0aa7710e1e187e17317b08c61e42f762de",
+    "paragraphs": [
+      "Fue largo, pero eso es todo sobre \"Artes y magia\". Tú puedes; seguro que sabrás dominarlas."
+    ]
+  },
+  "sq009_09_015.012": {
+    "source": "344e7b7855aac76c72fde27adbf05e39ad3d8b04a6d7683010215f39a229c7fc",
+    "state": "approved",
+    "review": "10c11ba3bf83db10651a08b9f5d09801740df333548ec04e7a27b0c5b6a7ce80",
+    "paragraphs": [
+      "Ah, ¿ya lo sabías? ¿Será que tu memoria va volviendo poco a poco? Ojalá lo recuerdes todo pronto."
+    ]
+  },
+  "sq009_09_016.000": {
+    "source": "23d56f984b37cd7c76d0c8467de9ae4533957a8ea1218bd8019f3c74384c4b72",
+    "state": "approved",
+    "review": "73ab986442c39726196fb26527dc5fc905a731a93d10d6b57109402b24c31ee1",
+    "paragraphs": [
+      "Al tocar a un monstruo empieza un combate, pero procura que no te tome por la espalda."
+    ]
+  },
+  "sq009_09_016.001": {
+    "source": "e4fbe2126e0f0d4047e240098a2d54df9e5ea79efbfabc496d545a6cf353fc0c",
+    "state": "approved",
+    "review": "89b4467063334dd461edf0062f6a5802b6bcf36a852c0a6e6de61535d5efe91b",
+    "paragraphs": [
+      "Si te ataca por la espalda, tu \"formación\" se desordena y el combate se vuelve desfavorable."
+    ]
+  },
+  "sq009_09_017.000": {
+    "source": "07a4caf19e1518ef6d995c9aaea637e6e79ecd25eb5ce51e2677682064648ae8",
+    "state": "approved",
+    "review": "b329f9349d9d3529881a3318da55afe9aff6505cd17af7ed859d6f70d1a8a9ae",
+    "paragraphs": [
+      "Más adelante acechan monstruos peligrosos. Creo que aún es pronto para ti... Volvamos."
+    ]
+  },
+  "sq009_09_018.000": {
+    "source": "7014192d5ce1c0bd53ca5e1bae807355e07ddf9cefc6530244fc1438e26a4e1d",
+    "state": "approved",
+    "review": "68f710dfdca3f4a4406242fb61d716a5ab1e0fd2f53cc94ab035f486908db88f",
+    "paragraphs": [
+      "Al informar a Chat en la sala de máquinas, ¡misión cumplida y encargo terminado! Vamos, rápido."
+    ]
+  },
+  "sq009_09_019.000": {
+    "source": "94edba88362f138badf199728c5ea89606ac559b820a4076e6ecb38a1117d7de",
+    "state": "approved",
+    "review": "f273699a917862d1fefdbfeb45e89928dbaa3c127f494753c4eab4fdbc3b670c",
+    "paragraphs": [
+      "Cuando recolectas en un \"punto de recolección\", ese \"punto de recolección\" desaparece."
+    ]
+  },
+  "sq009_09_019.001": {
+    "source": "d37ed4b1bf73e837b30ceb93619dbab53e308273db5b544202c1979599d2d263",
+    "state": "approved",
+    "review": "5eeede739f883a3310d795e7d84c0ae9b4f6b0630ba2833028743514672c04db",
+    "paragraphs": [
+      "Pero a veces reaparece, así que esperar un rato allí también mejora la eficiencia de la recolección."
+    ]
+  },
+  "sq009_09_020.000": {
+    "source": "a35ebaf6c80c0b5001746c364aef4c8f621283e9a440e639f7f01dc041f1b65c",
+    "state": "approved",
+    "review": "8694ceb0f5ce045eb70e6cbeb6a20a2c3fa68d8e0396a321ac51c50e97b32d11",
+    "paragraphs": [
+      "Vamos, informemos a Chat en la sala de máquinas. Así habrá un encargo más completado."
+    ]
+  },
+  "sq009_09_021.000": {
+    "source": "c923d6fab8e41d6699a5de0b3ffeea53430a9f96341cc49cf4a64b673be946c1",
+    "state": "approved",
+    "review": "946c54a6103c604f981353d044d6df27a6ad73a274b2ee4c43618243aed1f6ca",
+    "paragraphs": [
+      "Al crear \"harina\" sube la \"pericia de cocina\"; incluso si fallas, esta pericia sube."
+    ]
+  },
+  "sq009_09_021.001": {
+    "source": "1bccf4299a5c126883d95ca4ac55d96a06c34cb7ef5d0a9a7d95017a6f721fe3",
+    "state": "approved",
+    "review": "7e1aa26dbd25e12a758a81add7e3cb9885a650f948c461a3fb45b0427d5f3e74",
+    "paragraphs": [
+      "Dicen que sube más fácil si intentas un plato con una \"habilidad recomendada\" alta y fallas."
+    ]
+  },
+  "sq009_09_021.002": {
+    "source": "dca43c5fc6c0116729ec1087863ed1ed0fafbb77eccfdab79f89ce6494bcde7d",
+    "state": "approved",
+    "review": "b4e9a31206c53a62faf70efdd71dcd478c6ac4bd90e76bb839730b621d03e80c",
+    "paragraphs": [
+      "Así que no temas fallar; prueba a \"cocinar\" una y otra vez."
+    ]
+  }
+}

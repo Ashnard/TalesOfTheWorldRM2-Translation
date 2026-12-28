@@ -1,840 +1,960 @@
 {
   "quest.56ec": {
     "source": "0e9a12ed2d019291619ba8dc782d9f2cec02effe1ca4f050bca7b89e61a39998",
-    "state": "draft",
+    "state": "approved",
+    "review": "03aed746965933abd717364df2abafe09b3e3bd46b6d166079c303ec61b14f33",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.56fc": {
     "source": "863249eee839469f050c8fa1ad312bcfe6c0cdcc110b45c939ffae99cf4ebce1",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e216a99ad6bccfc5cc4292e7cf4061ef3e6e7b3c1d641fd79af86d46bedf345",
     "paragraphs": [
-      "Caza de Red Roper"
+      "Caza de róper rojo"
     ]
   },
   "quest.5710": {
     "source": "994e914c429cb6bee95b705f1c53c30b66f55d8b723feb82cbd736a1985768c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "3501b7db2c9419af02126581c7dfe8e808167b1014e63bdd44703c029dbc626d",
     "paragraphs": [
       "¡En trío!"
     ]
   },
   "quest.5720": {
     "source": "54ff3fb89eaae645379b14fa5412cff4a0211ad14db4d56fc2b020c90b21041e",
-    "state": "draft",
+    "state": "approved",
+    "review": "34a1411c3039bb77140a0411d77bf18fb9f5fd07c7cfec69d399deeaf33fc20d",
     "paragraphs": [
       "Annie"
     ]
   },
   "quest.5728": {
     "source": "525662b6517d3c12981e31ac9f4db245aff785177edf22b7e86cc64d20e1368c",
-    "state": "draft",
+    "state": "approved",
+    "review": "b41cd3a0543761f4265444ca4f82d8c7c84f298181e56154a0e5c6479c88e03c",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.5738": {
     "source": "9feb06ae2506f93ce9de8998180198ff7b90c575ba1c04c43e5dd27fb009b8cf",
-    "state": "draft",
+    "state": "approved",
+    "review": "d318f53f60efe95bdcd0f6a7ce06048e454f1856e8d5d1f8436fe0c2ad8d34e4",
     "paragraphs": [
-      "Caza de Wyvern"
+      "Caza de guiverno"
     ]
   },
   "quest.5748": {
     "source": "45b34fb2c6bae22b45d6d34865066da33194f0736090980d5e9d98cad2faecca",
-    "state": "draft",
+    "state": "approved",
+    "review": "3695ebaf50641c6f5e1c8bac5a513ed9d75fab021b06fb65934dc0395aeca1a1",
     "paragraphs": [
       "¡En trío!"
     ]
   },
   "quest.5758": {
     "source": "f5496d455532bf7dacb0ced1ddff969b6e03ddc7d2ca98a469724acac7bc6233",
-    "state": "draft",
+    "state": "approved",
+    "review": "39f501e9c92067c402afde8fbc0deec7814e8140003c77b1a80efc3a1bb42b24",
     "paragraphs": [
       "Reala"
     ]
   },
   "quest.5760": {
     "source": "63e0fe4d91ee160e6874344ea5eb6e25724dcd2c651df5afcff5bce88c1873bc",
-    "state": "draft",
+    "state": "approved",
+    "review": "4cc82a39976b043c6c8e6f24e2554401f3c84ad6497ff9e3b5c75c4448b2f1e3",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5768": {
     "source": "76e710dc4980b1e8040e809f32c4daf2f4fa6cac4668d7ccb6187ed052524c35",
-    "state": "draft",
+    "state": "approved",
+    "review": "0621a64dc1fe638d4abed790eeab20fea9532bb16d85b09f57727db205a41cb0",
     "paragraphs": [
-      "Caza de Red Roper"
+      "Caza de róper rojo"
     ]
   },
   "quest.577c": {
     "source": "18d4d24ada8c405b54fb9d760c3a48aed77c5ab66f16aaca03a53cec718e3477",
-    "state": "draft",
+    "state": "approved",
+    "review": "86f5a18300ac3127ef990fc37a937b0e912a25685bd45fa0a3948642d086b5e0",
     "paragraphs": [
       "¡La capitana!"
     ]
   },
   "quest.578c": {
     "source": "8f731752e609a598e355bbf10711ef46ae0c0d259953c7fcf382f5d635bb8180",
-    "state": "draft",
+    "state": "approved",
+    "review": "118a28959c3a33d120775f9b5e87ffee16a45028e832332f8755017682921655",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.5798": {
     "source": "57be5d4f508b38ac9f943873c5b335692fbb47eb0dac0f5f4a8b0c57f191523f",
-    "state": "draft",
+    "state": "approved",
+    "review": "19960c6b7f9e300a85992268c9b1db1f3b4e969da0817a8a3a92d701beedb84a",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.57a8": {
     "source": "51961d4f31d89ca4adff2fcda3336c440b6b6224cc21c5b52613a8c5cc2733d8",
-    "state": "draft",
+    "state": "approved",
+    "review": "432b59f303970e9ba28e4081a5c60f319d724526dd59daaab420a22a28eb8329",
     "paragraphs": [
-      "Caza de Night Raid"
+      "Caza de asalto nocturno"
     ]
   },
   "quest.57bc": {
     "source": "5a9e8068afaf03f917b05cbf49b696f4d40ed52ba4238b21d1024b909c9b3b8b",
-    "state": "draft",
+    "state": "approved",
+    "review": "c67fdf1c2bc6fa5f9fa9d95afa152c8d58577c430f0cba17c25c2282bd2cb71c",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.57cc": {
     "source": "7cd41d6652ecef2a7dd840e5da44121dd740630b9674a06e7db75615d5965eaf",
-    "state": "draft",
+    "state": "approved",
+    "review": "1eca71b934e6b444e703523a6123e3481989f547d5f5f05bfe38dfb440f8c413",
     "paragraphs": [
       "Luke"
     ]
   },
   "quest.57d4": {
     "source": "84253c9b3cb09160e755c553390d5961301153450d92d3169aea080bfcfd3e22",
-    "state": "draft",
+    "state": "approved",
+    "review": "65022f43cfefb0507de7a2397b473aabd0000335cba78edf26a02025d5216bb4",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.57dc": {
     "source": "35d81ac07677497a9c2c04a046a9b78a9ec3660a5418a51fb9a81fc0a5de49fc",
-    "state": "draft",
+    "state": "approved",
+    "review": "da15b5716fd5f7ef063f5968819e4a1be0ecd1a238608eb3c6507c87463a5802",
     "paragraphs": [
       "Caza de Rhinossus"
     ]
   },
   "quest.57f0": {
     "source": "76dfd4e359cf17823a3cd92ce513e321b9139c73cf990f3e468a6d92330ff610",
-    "state": "draft",
+    "state": "approved",
+    "review": "1a312459c723de0320b1183eea414cc7adb5f766a6a4574eaa5913fdd9fff786",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5800": {
     "source": "c3cbb61eac2f34d1683b6d7eb02a0210c9239ffcd65539b3bd074d95d230cfe1",
-    "state": "draft",
+    "state": "approved",
+    "review": "1a97b4b9c1d2bcb9f4203299e199a4042da6eaacfb5d63730760a75e306360c1",
     "paragraphs": [
       "Tear"
     ]
   },
   "quest.5808": {
     "source": "06dfb2f4025e6472d93520df9992fd89dcd00575a824b0848732f205d6cc5ec4",
-    "state": "draft",
+    "state": "approved",
+    "review": "c624956a0c2eab8ad19c1e3104b932c48c6b7891f23a9772101d50abc2a2eb4f",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.5810": {
     "source": "6cb7cf60b5454fd70d31180836c257ef21a57785168093868af36dfab5833a65",
-    "state": "draft",
+    "state": "approved",
+    "review": "8cce0edc1ed31df316b5f62ad438bcee8d76f2b3bc36ef53467207d3c60c7709",
     "paragraphs": [
-      "Caza de Guardia templario"
+      "Caza de guardia templario"
     ]
   },
   "quest.5824": {
     "source": "73de2e9de581024de87b4b71068dfb754397123f8fd6c7ee21711e2be76549b4",
-    "state": "draft",
+    "state": "approved",
+    "review": "4910b18ab7f63d2b66588be4976d8582474afa8dca7d079dd2a76ff82a53f423",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5834": {
     "source": "b7e698d1d3d14a56e1f95122857bced6d4eae61d53acc3446be07320270ba3d6",
-    "state": "draft",
+    "state": "approved",
+    "review": "296273eafe01b73c6a2755069bec116150277a575d33c3eb4006842d1b043682",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.5840": {
     "source": "bfa81fca7240c604f6899569934e821a9f966a63a882a37afbf08f1ac4cab7d8",
-    "state": "draft",
+    "state": "approved",
+    "review": "7f10ec3c1cd684a39c7718759ff081cb801eff817a5740ac22a538ab1e2f1eb4",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.5848": {
     "source": "b1b07eb6eedc0bffc8f4832ffa5f3d94827a03c3e2c7bed87aea4b55bc9f21ae",
-    "state": "draft",
+    "state": "approved",
+    "review": "c48aa062e258b5f7449abfb226c348cfd4cca61dfd39c8bb1cbc0a25b2ffee33",
     "paragraphs": [
       "Caza de Muscipula"
     ]
   },
   "quest.5858": {
     "source": "bac384e59e6a626bdc7f2d9bd12d5bfc4d4dd32887591ad3b1c2e0aaa9522918",
-    "state": "draft",
+    "state": "approved",
+    "review": "4b1f4b20551defef5648c43e788aee4543dca0c0dc3010bf63fdf4c05fd10330",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5868": {
     "source": "be8eecd60859ecea63ae1e39776e6ce0e09280e87da7026a66836e4546313e94",
-    "state": "draft",
+    "state": "approved",
+    "review": "1db39219481b0c70360992a3f1ef693329e088ed8b1b251d4946b42a589106a8",
     "paragraphs": [
       "Caius"
     ]
   },
   "quest.5874": {
     "source": "93f84bbb4f5763edde24c59dc103f514e94e719341d35234a5cfcdf88d3d8aeb",
-    "state": "draft",
+    "state": "approved",
+    "review": "4afb0066af3c4efebbc12420795d771e69d9a110b7d4a581e28c523d1da99a83",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.587c": {
     "source": "b8dfd31e92aba624b6d8c86741960d05c9b5e8a8842dea5ea911ee7158c3a685",
-    "state": "draft",
+    "state": "approved",
+    "review": "2f5eabea180ed21cc091d622f50909a8e3c8e9ec12f8eafc30035079367f3900",
     "paragraphs": [
-      "Caza de Flame Bat"
+      "Caza de murciélago ígneo"
     ]
   },
   "quest.5890": {
     "source": "2407467016d132024213862af8d97ea5512fbefc5b1c8a7198c96f150d42a268",
-    "state": "draft",
+    "state": "approved",
+    "review": "cb7f8e7268991b8c875e42ec13e41a9bc74a748f1d6f3f951cd4aab2f05901fc",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.58a0": {
     "source": "467c52bd579d231d364a1b364b09b3efbadd45c326375f16c4a3653d133dfd7d",
-    "state": "draft",
+    "state": "approved",
+    "review": "7545dfbc48d12cc537dc03f24c3bfdda6e8471dd7477888cd13533456bfefae3",
     "paragraphs": [
       "Farah"
     ]
   },
   "quest.58a8": {
     "source": "985691f290f9445b6ada4b0e8a894ea08535c06cbba046fb5535e94579952bba",
-    "state": "draft",
+    "state": "approved",
+    "review": "8fa7ccd30a206db2e0640bd578665cae04117780d43d1ff77852e4dc5ceb2c5c",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.58b8": {
     "source": "e05878d21f40c296175c7489e832d43691d863b7b7024c525d161208d7cc2f2f",
-    "state": "draft",
+    "state": "approved",
+    "review": "9cfaebffa87d5d1048ee238ae59286757fd5c86691c48329037863fbef5eaad6",
     "paragraphs": [
       "Caza de Poltergeist"
     ]
   },
   "quest.58d0": {
     "source": "1190bfcae04e7c2258785654067e95ef2e40df9c37ea1d5a034b16487b399fd8",
-    "state": "draft",
+    "state": "approved",
+    "review": "5afd397ca0ec798b32dfb7b14845e4bd240b1b8a87090b2ac2e13ca23eeb4e68",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.58e0": {
     "source": "2936f9131b772fd5e8b5a3cd8ade9256f94bb3e82008727b209a981184c0a829",
-    "state": "draft",
+    "state": "approved",
+    "review": "52caa6e013e6d0b837c90a053a61ad81a82ccf587c51a25bb311f7720d77f57a",
     "paragraphs": [
       "Kyle"
     ]
   },
   "quest.58e8": {
     "source": "981a0722603830814c47c923ecb4b109bb9641a0c42dd2cfb208f578e30c625a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2b83033dca21e3b7a76c955398d3b24087c90f6a4cfa2779965aa2a1fe17b382",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.58f8": {
     "source": "176a93ddca80d3bc3e7586ba43a31c1b31bcaf60bef4fddb68344634d3bfce79",
-    "state": "draft",
+    "state": "approved",
+    "review": "08b0c099552032acea92007186c0eeb9115ce9e98c6c12beca8136c95290e754",
     "paragraphs": [
-      "Caza de Wyvern"
+      "Caza de guiverno"
     ]
   },
   "quest.5908": {
     "source": "ef5d1e985941b998a4b20e5c6df01adfecba8e49f12526ed404dca4b6e64bde1",
-    "state": "draft",
+    "state": "approved",
+    "review": "6566ea206a7f89d10ad58aa73b84ad9818e6cab295ce906c342b00ea936d4e9a",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5918": {
     "source": "7a37e4b3631bc8ae92ce8c96f63bbe47a6b204e8f593b0c72a2179cf0cfe07a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a65418e83eba8270d5e29d3742525fa2dbe69144bbc80fb5d9ec7cc85e84cf1",
     "paragraphs": [
       "Rubia"
     ]
   },
   "quest.5920": {
     "source": "437ef0a36651bbaa573f4f304b1e471b111c86ad3078c33fb8e21c05e4b6daf5",
-    "state": "draft",
+    "state": "approved",
+    "review": "956e032d51d287360d89d0233365c5d9a907626138427da52b19969f0dc88645",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5928": {
     "source": "54861fd4671e996cd67ca1a983ca840efbd17b096a6b4d351fabe82ad51f48f8",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d6f7d5e8e52eff2d88d96a88ebe44e01ba5364525ccc40a18e52d8504ab7f54",
     "paragraphs": [
       "Caza de Booboar"
     ]
   },
   "quest.5938": {
     "source": "a4fcf316e184535d4a745dcc5428c9b629dd5bd28efe3038fe2d8a6687ff5791",
-    "state": "draft",
+    "state": "approved",
+    "review": "e083b3da49ca4639a10cdcc729c0f58e6b5f2b80d85a589d7c5b6bdaf1667d2f",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5948": {
     "source": "6aeaf41441be42d4526e14a1b2668e37c16c89ae30d42181a0b86eecd38b8ef1",
-    "state": "draft",
+    "state": "approved",
+    "review": "47e4c35cc117ece86d9151995d0df238c95fb42b1b6abff8fceb9a5869c527af",
     "paragraphs": [
       "Asch"
     ]
   },
   "quest.5954": {
     "source": "3a09f9afb8da413f0aaf792fcc9b4aff14002f0561430cc20444045fb88f5530",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e95704644b1ed5f5acec1d2101d38c004c7df74efb6b5fd5ffeffcfb32c6a00",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.5968": {
     "source": "bace3ba30ad3bc37ab8060bcb0d92273e93a528257e4706b85e8a46fe12de918",
-    "state": "draft",
+    "state": "approved",
+    "review": "f707c1dc35d014f35ecdbfe90b04835b984564ded90fedca790c59b63e9c60c3",
     "paragraphs": [
       "Caza de Sharkin"
     ]
   },
   "quest.5978": {
     "source": "87a6f2065cd0b31826022d97e862bc4c50aee73327c255c3e0e1267698a47037",
-    "state": "draft",
+    "state": "approved",
+    "review": "77c65b469a6a5725b3b1a0d204dbecce7f25121cc4a273b4bca27c372e41c583",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5988": {
     "source": "b88459e731b8798a31027654606f9cdce395a5408f0a38f2a3de580e2226ba28",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e71887ad26c2ed9bbc40e427918a864f4919107b4d33fc10d154aa9341bcb9c",
     "paragraphs": [
       "Chester"
     ]
   },
   "quest.5994": {
     "source": "9e0dbebebad2f33e2fcffe45307d70c4a8a6417cb1301436113dd2d5eee62141",
-    "state": "draft",
+    "state": "approved",
+    "review": "c8146e33a0d5292d1ca3e330537397b971359b35faa14cce837f8758fe611656",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.599c": {
     "source": "91c2beb459c0de1dbc3ce8b5a263ee2d5e585cebbf0dd1aecac16d9dfcfe0be0",
-    "state": "draft",
+    "state": "approved",
+    "review": "6fc4d88eedde33b391b70ee5ee1571e02389a85433d10fa1b8867999f963b81a",
     "paragraphs": [
-      "Caza de Ice Bat"
+      "Caza de murciélago gélido"
     ]
   },
   "quest.59b0": {
     "source": "6385188fcad61a91fe683b26243d34ea2a23e4820ba2265fa2dfbe8523c98df6",
-    "state": "draft",
+    "state": "approved",
+    "review": "700db80abf31d7d26bc901e39c32d5ebb93f1aac5164fa3b395d4dccf1dcd79a",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.59c0": {
     "source": "e4bfd07ec96a8e189158a567fbeb57e1b79cb49824d87ad1df305b7f03d429f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e2d360bef528c64816314290d47bc0e928d1460d846a4c21f3f311d05d5f3d6",
     "paragraphs": [
       "Senel"
     ]
   },
   "quest.59c8": {
     "source": "efbb8071ac48077e8f10b11c0eb7245b1d8c2e58528e2f00a5a22ef19c0142e6",
-    "state": "draft",
+    "state": "approved",
+    "review": "56611bdcac6ac0ea4a701ecb8f6a784d0a21c493a3032a8a7bd5e1872e861208",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.59d0": {
     "source": "ce99d5f55230124d3f0e3cf5857eccc297b4d98315410c6347b60091551f86e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "3f7e26fba47fa7e66929a298c514e1984c11e11f5b1ff74a75a9f54a6cc71339",
     "paragraphs": [
-      "Caza de Greenrockle"
+      "Caza de rockle verde"
     ]
   },
   "quest.59e4": {
     "source": "a7be7e656784fc57335090ae8feed329fe7aef4403623bb8bf055317e3488a43",
-    "state": "draft",
+    "state": "approved",
+    "review": "bfee903be8da451e40093379a3e95c1db10fd8280c9964000f1a35a34d0006c8",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.59f4": {
     "source": "788fffbe84bbde0e55a45efca418846c25b1ce292e1e183831cbb8ab8627fd05",
-    "state": "draft",
+    "state": "approved",
+    "review": "79f67be8299b2776a989a9ac134aa5f745fc1cb0375c22c2ff3889225c95963e",
     "paragraphs": [
       "Woodrow"
     ]
   },
   "quest.5a00": {
     "source": "c1d2b9ab70d46b77543b7cc763ed563ae633909d96b4e8379a93d973fe961d1e",
-    "state": "draft",
+    "state": "approved",
+    "review": "408dda8d3208fa40065501fc2621bd2c264efdf022900dc33a5ddbc06c9688d1",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5a08": {
     "source": "04ef219bf2dd7bb3e0fce965c3db2df7f58f271fa56d790427940b2fd14b585b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8491f69fabfb073f67ba004328f7b7bd3d86d1618ce6b791e2ea329903836334",
     "paragraphs": [
-      "Caza de Basilisk"
+      "Caza de basilisco"
     ]
   },
   "quest.5a18": {
     "source": "00b3ca8033a8d7ad3fa605d9af0d36bc0842b09017b3b5f01773e8a00e8a6e08",
-    "state": "draft",
+    "state": "approved",
+    "review": "b69380e22cbe994208b0365954211e03bd21120574b9c636ffe4f31ed350a5ff",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5a28": {
     "source": "6b8ffaa1a5135d42842b3cf0cec51e9bb89432e7c1e8cb0f36ab3070f06799a2",
-    "state": "draft",
+    "state": "approved",
+    "review": "6ad9f61f1d404a7bc191ef461c52195f8d7ffec284d97b846639159c5e4a6e31",
     "paragraphs": [
       "Presea"
     ]
   },
   "quest.5a34": {
     "source": "f17dc91bbde8138c640703c58bec6412daf6f987bf392807081931d0b3a7ba44",
-    "state": "draft",
+    "state": "approved",
+    "review": "d447627f60d9a100e9ace372be7a4ad2d1785d54af8c1b31bbdd63396fa3a286",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.5a3c": {
     "source": "6006c1b4216fc555b7ea2c15b8e5ae1dbfa6ed05d927cadf78741e915fea6477",
-    "state": "draft",
+    "state": "approved",
+    "review": "715aa9ff3c5bd6bf8a0d9ec7c174c0e8eb52970dacadd11f2592e1fbd2545d2e",
     "paragraphs": [
       "Caza de Elenossus"
     ]
   },
   "quest.5a50": {
     "source": "cec3011732a2326cb22e9d9d0117b9451ebf81242e0603e8f4fd74cbd709c55a",
-    "state": "draft",
+    "state": "approved",
+    "review": "78e08823d708507cb5604dc025162ba9bf5c4763f83c2b77d73a2529d7ee8efb",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5a60": {
     "source": "b97ee5722984c45a8de2dc729377b35c3515c7c13885993c0d783d3f4a515553",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f87e17857d0051e01b449c8b343c215743216fde6489c13970b7faac27639ee",
     "paragraphs": [
       "Lilith"
     ]
   },
   "quest.5a68": {
     "source": "31871ab010c4449a6943371d9c881d62194df4b9ce6d5fa17428eb173d79a18e",
-    "state": "draft",
+    "state": "approved",
+    "review": "efe3502acce09b7bbe7d60ad93a90bfba5272be94f9e656f1b6549a9e5ba0169",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.5a78": {
     "source": "077e06be1893849b015fc80e24fe029ee24c0c46ddeb8022759e2ee816eb3ea1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e1c1b1e6b5bd2e02c7790191ebacd45a31d2e88732d32d3fbb25a4c9e6a9d452",
     "paragraphs": [
-      "Caza de Ghoul"
+      "Caza de necrófago"
     ]
   },
   "quest.5a84": {
     "source": "f74b10918575df82a222e374e35ce0697f12861dfd9fb5c1045df82c40489af4",
-    "state": "draft",
+    "state": "approved",
+    "review": "890fbbdf3a08d2600aed6aa7bb2fa1aa616128d54115ee20c81245c2bf839f6c",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5a94": {
     "source": "1d8ee5435c5f9f835aaf35ac876d0ceb555e2ba4f74b729951922c42ae69829a",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff440b588a72a3155d63534199655a00ff26853551785abf142a85121c347baa",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.5aa0": {
     "source": "c07ee6eec46adf38a6cbdaca94a6785b78ab97afb04a7ed302b87f6ad1a7b23e",
-    "state": "draft",
+    "state": "approved",
+    "review": "20828c0d0352bcd6e158c22936f317613516589687814328b9bd5dec4d70fd28",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5aa8": {
     "source": "9d79ec371110e90abaea3c5db3b7793307529cd34c4122613c18becf08086587",
-    "state": "draft",
+    "state": "approved",
+    "review": "a290672ac92c581285cd6d3107f07ae9da113b00f81a5a3abbf0872b1e18e846",
     "paragraphs": [
-      "Caza de Wind Spirits"
+      "Caza de espíritu de viento"
     ]
   },
   "quest.5ac0": {
     "source": "34be6ed9c79224b7630e5dac94a1938cbd55efa27c5fdbfb1fa2a79b3970981d",
-    "state": "draft",
+    "state": "approved",
+    "review": "3774b98a8d7b5d101db15b99c64f696757824615f31f60b33b5ed619a138c24b",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5ad0": {
     "source": "4b7cd87f15eb445b805e45e94922fbca1c035a6dbddfbed0a4d8a283dd375538",
-    "state": "draft",
+    "state": "approved",
+    "review": "a1d8fa9b0a9ab354959b0a09f2994a1b3f8c949e35ee37e4f14026cdb84bb531",
     "paragraphs": [
       "Philia"
     ]
   },
   "quest.5adc": {
     "source": "97da0533cf6ad04996b24ac678807a3605dd6d8dcac3331ed3f03e4339663f9d",
-    "state": "draft",
+    "state": "approved",
+    "review": "8c446958b4a5e52bce1cfaf6c103888c5280686f8fd0ae8b151af3f5b667290e",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.5aec": {
     "source": "ab1f5d92e42165d80805afa84fdf02ed023e73b2ff8d6433affa7e4ee6474882",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e5507329da037a11b5118364605350f68cbc3722fe6c49180bf774a75b84d7b",
     "paragraphs": [
-      "Caza de Night Owl"
+      "Caza de búho nocturno"
     ]
   },
   "quest.5b00": {
     "source": "28f2d06489d712827a584f6088429a2ca715ed52be302bc7f8308abd60c45074",
-    "state": "draft",
+    "state": "approved",
+    "review": "bd5741b1d5fe4168ee50bf9ce04b91e4f2aae406badb13e51cd6e3bc731e2638",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5b10": {
     "source": "79aa79a9acf5a1170569caf9384074832c6402e9c3d2b785f1335d01a76ed7a3",
-    "state": "draft",
+    "state": "approved",
+    "review": "80ea82a9e9d86170891ddf68a9358c02c6fb1548b313289764774b12b94809be",
     "paragraphs": [
       "Suzu"
     ]
   },
   "quest.5b18": {
     "source": "a8a3808592e0b70339c23686a5dd821a39f601b589020bd304c1ca273cae4530",
-    "state": "draft",
+    "state": "approved",
+    "review": "5bf9cb80d981a0c5d927739bb249ccdbb08dd56ed1538edc32234a9a9cf5e2bb",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.5b20": {
     "source": "67e377187cf46325c3bc00c5110c860afd9522c56dfd83353431a09c688ce11d",
-    "state": "draft",
+    "state": "approved",
+    "review": "79d880222a870a99e8febb9ff332b7d89f1dfc110950031577452bb6d3484bc0",
     "paragraphs": [
-      "Caza de Medusa Roper"
+      "Caza de róper medusa"
     ]
   },
   "quest.5b38": {
     "source": "f295b31f55f3e5b4dcf3e818c74259611cc1d34fe920b1da97e60d380a96e086",
-    "state": "draft",
+    "state": "approved",
+    "review": "f140291da025aa5ca1917f4a8c6ec33d4543719a59c04f85ded58803818011e8",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5b48": {
     "source": "2a71205c6fdba3fb1afde0e52692ed0ba6d2e1eca92f359ab9e3e7f7265ad69b",
-    "state": "draft",
+    "state": "approved",
+    "review": "d994630722945d4d62fcb705138452e215a1f8883870446f020a5ddda2cf861b",
     "paragraphs": [
       "Estelle"
     ]
   },
   "quest.5b54": {
     "source": "f63d753e6a68d19ff0c473eb1cdf7a5b976e86cbad15ad706d0674e21de7f077",
-    "state": "draft",
+    "state": "approved",
+    "review": "2b67e8d8e539bd4655aabe6665ac70c31ae8ea917632c77432c9a562f3957941",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.5b5c": {
     "source": "b244dee8e77cb3f92920b12b079e2f3c7917e846f9829327f4a75343881de365",
-    "state": "draft",
+    "state": "approved",
+    "review": "a5a705fea8d9a9f4701b259005bbb5fbd5ef84f6495d27601171eb6bcadaae2b",
     "paragraphs": [
-      "Caza de Skeleton"
+      "Caza de esqueleto"
     ]
   },
   "quest.5b6c": {
     "source": "71e1fe833adfa59f34a3ca30e1f756988ac50eca7cd2cb17db6657057057b7ca",
-    "state": "draft",
+    "state": "approved",
+    "review": "dedc9d0ef8b8c31948c2980518decd268839534a3f14b2c34ba84de3585e89b5",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5b7c": {
     "source": "c167fb306e0d669d76a838ba73f8299c7dd7f31ef2c1a109093963d81001a9d9",
-    "state": "draft",
+    "state": "approved",
+    "review": "4bdf1630f595a750aa6f4926bfc45f2451a42c19c14e6a46e096f3b866d1bb0b",
     "paragraphs": [
       "Ruca"
     ]
   },
   "quest.5b84": {
     "source": "61de860bbae531827f3fb581b41fad80343880f915f52dd9d48af31067f01cdc",
-    "state": "draft",
+    "state": "approved",
+    "review": "a66bae1df1eea73d9332ff280b343ceae3cfc454f74a57a29b8295c2eea6be2d",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.5b8c": {
     "source": "1c3f56c1db4394ecafb8c783ccdd2832135a9a227fdd53bd9e8fcc58a3d36288",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d40688cc4786bf595f0b899c59953829fa34047da97f1eafdc4df89c659938a",
     "paragraphs": [
       "Caza de Garuda"
     ]
   },
   "quest.5b9c": {
     "source": "0bf6f82792ace9ad45d0a5de848a322c9da220f15d0a3c547646b4092c6f293b",
-    "state": "draft",
+    "state": "approved",
+    "review": "e84526c550cf471d3f67fef9e003dfd4dc035a5cf902ea9cbed44b9bf3801d5c",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5bac": {
     "source": "26873a30a16a94817e818481ad5b312b98c427bda9bdca0a95b63f01e4974e18",
-    "state": "draft",
+    "state": "approved",
+    "review": "5530bb49faff6ffef0f45d05ddf8c94e43e33abc012cc44570f012aa40868fa5",
     "paragraphs": [
       "Rutee"
     ]
   },
   "quest.5bb8": {
     "source": "4dc936f8e6caca4850cd4808cacada09d5c5b68e7963c6f21636f9a667eb0ff3",
-    "state": "draft",
+    "state": "approved",
+    "review": "9c266efffed035c58600ea5a3d073a0a0d851e4e34f539b01d66379324cea2a9",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.5bc8": {
     "source": "75d86402816cc8fbd5e0b08429a4c17c42e3a9aab4a610789a3e8261dafd1dee",
-    "state": "draft",
+    "state": "approved",
+    "review": "519a2a153d6fbec39b60401920d442d74452ec59a0c5df9f9a75aa9ea95dd156",
     "paragraphs": [
-      "Caza de Skeleton Warrior"
+      "Caza de guerrero óseo"
     ]
   },
   "quest.5be0": {
     "source": "5e9c791f56219da72f3be59a03ff277b5db0ffa4da6e3942b47185f5cca94f75",
-    "state": "draft",
+    "state": "approved",
+    "review": "82bfcd6a6e24bca5691b85e65eef782a50d1f5750a68b65de9c79ff6f9ab2963",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5bf0": {
     "source": "17825d61d00a470f1c92b86fb93bef13636346bd66f563e7294e53bace26e49a",
-    "state": "draft",
+    "state": "approved",
+    "review": "e74d0fa9483b9c0df60a6a16acf307967a2651681142494ae79cc5881be9adf7",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.5bfc": {
     "source": "30e27abcc8f1c6f14bdc7e4a6731b67bb6a4294c2dcb47c9c9707c1f9f4b1ff8",
-    "state": "draft",
+    "state": "approved",
+    "review": "c14dfe39ee3f4d12709fb39403e3aa8d0fda4750bc3128a668311cecd4076c87",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.5c04": {
     "source": "f5fde75013b008117f7b032150f3551aa74a9b919b7ddcf5efeaa74b8a477b2b",
-    "state": "draft",
+    "state": "approved",
+    "review": "c20d8bd54dfab53992a157ffecb9c16e6a482c929252cbb3d6dc175535e2b4e7",
     "paragraphs": [
       "Caza de Zaza"
     ]
   },
   "quest.5c14": {
     "source": "56029d1010db54031d8fef32e4d6d25a71914f6b002420ae71cd81e015162d4f",
-    "state": "draft",
+    "state": "approved",
+    "review": "569c141a07d6d46851b593b7123b5151b0718bb51496851393120ff859c5447a",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5c24": {
     "source": "3a637b86b9a3764485c069266541d269f9ef84a935fb6204a70290bdfdd49e31",
-    "state": "draft",
+    "state": "approved",
+    "review": "1394f3e34578a327879db852e915af000740547d5b6e51f576ac9d7e7c16d27d",
     "paragraphs": [
       "Anise"
     ]
   },
   "quest.5c2c": {
     "source": "c05a9d7f19a998b6f6ff4694ffa7bfa37d694c73e3de3c27dd62f53b3abf509d",
-    "state": "draft",
+    "state": "approved",
+    "review": "e308d87aeb6cbfb25276fdd1fdd6636849c83338d6cd0c6262ec68e1c3ac2b74",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.5c3c": {
     "source": "77c05af8524b5922dd23b5e8e821c96a3c1f22c26bc0d2f3ac0a2b3825d61a51",
-    "state": "draft",
+    "state": "approved",
+    "review": "c7cabc63c93b4ddd4951f13d8a5a20c770fec27a9dcf145e2d3aae2b9b6f36bc",
     "paragraphs": [
-      "Caza de Fossil"
+      "Caza de fósil"
     ]
   },
   "quest.5c4c": {
     "source": "b09cd9fd6bef55009721659509fbf9ca91b6052a56f3c021b13ad1e6032c7d2b",
-    "state": "draft",
+    "state": "approved",
+    "review": "e34ee7227113922bc0777fd014ee55999206863cbee05c5277340c6ef1e9d90a",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5c5c": {
     "source": "cddf3ba1b43a508b4b01ce9cf3f262dcb7530a882e7a33d606bc746a9a7378f8",
-    "state": "draft",
+    "state": "approved",
+    "review": "24666608be47810aec56a000b8bb373cc41ea10e3008cb6e4e90b336ae4cf352",
     "paragraphs": [
       "Reid"
     ]
   },
   "quest.5c64": {
     "source": "b04ee210cbc94b1d129e7f9c3be0c8d7e9274f86fb432e37a66ba9f2ba02b677",
-    "state": "draft",
+    "state": "approved",
+    "review": "028d2d3a17c05f81bc322d5d8b1446298b6c75894b9b28af9d559828630e3b86",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5c6c": {
     "source": "b9167cc8ff115fdfad522d19fb17c8ba6d0d943bee90ddde0d8a235cafd30ea0",
-    "state": "draft",
+    "state": "approved",
+    "review": "d51073d0ad2de1a028bb7f57f1cd21579b8522a520aaf695598f9eb1ddbc3869",
     "paragraphs": [
-      "Caza de Poison Bat"
+      "Caza de murciélago venenoso"
     ]
   },
   "quest.5c80": {
     "source": "fe748c4ed0d2f65ee41d3277086a4342077cd3bb8658d6d6424383adb273e051",
-    "state": "draft",
+    "state": "approved",
+    "review": "5e232373036a57181af9a922549fb8a00cb7ae4311d739be5c8165f87f9c762e",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5c90": {
     "source": "a162719505965f2f5228cfe08eab0dfaf0007f0040968befacad46bad6de33a3",
-    "state": "draft",
+    "state": "approved",
+    "review": "7fb53c487b4ba5595a9d4428b2b456b175dad8212b71fb5ad6a4efed980d011b",
     "paragraphs": [
       "Illia"
     ]
   },
   "quest.5c98": {
     "source": "e942e3afb72c4766805f0165121060f9cc5b6a19dc4c91640d19b532a018d441",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1f25009d7782a748a34ebfe5583b264331590cdd2663df5e1ff6aefe91e3e58",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5ca0": {
     "source": "e2fc3ff61e129d88e161c400794cd209f3199d956a1f0d1ec44b5d3aab94f6f8",
-    "state": "draft",
+    "state": "approved",
+    "review": "2f440228ab54f676e3e1be187a7df8fc3d95d8031bdfe30e79820047a22e6f24",
     "paragraphs": [
-      "Caza de Hatchet Beak"
+      "Caza de pico de hachuela"
     ]
   },
   "quest.5cb8": {
     "source": "4fde0f7e1a7bfde82781a3a2b6fd9c2d0edbd1b918b2017e964f37750d86ad9f",
-    "state": "draft",
+    "state": "approved",
+    "review": "0320b25aa040f96c9f025570fd91f63fc0cb907e38b9c0eb7d2a40abb05faed8",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5cc8": {
     "source": "3a72143728f575ef10c08b0118b54def936213b928f2987ee45fc6f0927425f3",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e55ae9a67689856cb7ae6b8be346681b37b9e3997ba8e1f3e39d09f1886fec1",
     "paragraphs": [
       "Keele"
     ]
   },
   "quest.5cd0": {
     "source": "3dfb1f543855adc1057a3b666bf32325c711ca36586501b13c4add58c9495898",
-    "state": "draft",
+    "state": "approved",
+    "review": "00e893a2b8da88b73cd1accbd8c8bbdf0ce7ede3cff63fed6e293f67f01cd463",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.5cd8": {
     "source": "36f5f78f9534e736519e762fe0cc35ed8c71ca634f9bd4f221cb0996249b6081",
-    "state": "draft",
+    "state": "approved",
+    "review": "b2a91ac5757824de336b73a16562df4a1f9c30b864cfde3402c954f60f9db12a",
     "paragraphs": [
-      "Caza de Stone Golem"
+      "Caza de gólem de piedra"
     ]
   },
   "quest.5cec": {
     "source": "592c3cfa1bdc66533afd95a28a3a57bd0005e4e47b1523dd31b29dfbff8ab7b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b5f3a13401369805c9e38c8b05d45d7f4a7d50749c4d34fd47cd668ed41f48b",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5cfc": {
     "source": "6ea24ab74fd01e9f97e5f2c4cc9c4feb4b0b23ca69dc5953e1489b3674d18bdf",
-    "state": "draft",
+    "state": "approved",
+    "review": "4a0a5b24b36a86037d507e4dd5a3215532c7eb67aaa71283829e6971c50bed9c",
     "paragraphs": [
       "Guy"
     ]
   },
   "quest.5d04": {
     "source": "0c1d298578d3c17df8817ee692920b73e12fbc3dd52e9008ff27fb754c60c240",
-    "state": "draft",
+    "state": "approved",
+    "review": "8771daab9f36785fbb92ba48a5212fcda937175ff723b8ed15c1f5577569a307",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.5d0c": {
     "source": "f2bc1ed320dba031289eb019cd529e4f858f5faf7de8dcd75bc8fe57df6e7cfd",
-    "state": "draft",
+    "state": "approved",
+    "review": "01d634aac6fbfa74f96a5ea6ae3671f5d897b8abb7bae0e02ee67232f21f4724",
     "paragraphs": [
-      "Caza de Green Roper"
+      "Caza de róper verde"
     ]
   },
   "quest.5d24": {
     "source": "246c98c856c5943738b995e96ec56f438199746714a2b7b245dd6637c7674fcd",
-    "state": "draft",
+    "state": "approved",
+    "review": "875fdbcc392aec483582e1e6b691ddc0dbfc33352d40747f291dd7ba278f1470",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5d34": {
     "source": "278a2a0270278ec6d071eb7e2368aa710c5642cf0580264ac05b27c6d7b89fbf",
-    "state": "draft",
+    "state": "approved",
+    "review": "20075cb67eb33a7c25d6336ff7f5d43cdc5350d2db160b0c8de24e907222265d",
     "paragraphs": [
       "Zelos"
     ]
   },
   "quest.5d3c": {
     "source": "5b2da88cc531ebe2fb9be1836178921a7f6fbfdfdacf0d3a78827e2a3d5df515",
-    "state": "draft",
+    "state": "approved",
+    "review": "6eec3e000c54f814dce3ce26db4fcc4764ab0b89806efa55fa8c2b0c7fca1fb4",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.5d44": {
     "source": "35029b7d7326463085efab56a48a9201cbdb91c3994de5f0c97a3e529d430fd1",
-    "state": "draft",
+    "state": "approved",
+    "review": "84f7fcb09c3955ec5f900b24edfc022aacd6b2445985a9dbe8763518a500307b",
     "paragraphs": [
-      "Caza de Treant"
+      "Caza de ent"
     ]
   },
   "quest.5d54": {
     "source": "10e6b3c4ea415552d32ee91cddfcbe873c887867df2a2842c4dfc91ffc58ec40",
-    "state": "draft",
+    "state": "approved",
+    "review": "5cd558a008134c0cc61fbc520ea0dad1a7965495a3595d95643a66a7a76d40f1",
     "paragraphs": [
       "¡En pareja!"
     ]
   },
   "quest.5d64": {
     "source": "a42a77e839d5d556a8ab8754626d9242996b89cfc6c88a783e83e3a31e37a62d",
-    "state": "draft",
+    "state": "approved",
+    "review": "12134f393f5702f35d18e349d57420b3e639b00e1cec82a547c59c8256442398",
     "paragraphs": [
       "Arche"
     ]

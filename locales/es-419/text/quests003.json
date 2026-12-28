@@ -1,840 +1,960 @@
 {
   "quest.1884": {
     "source": "293b76824e49bd50e8fbdae77c4e5e469d57420ef494321b5a875c88188f7f78",
-    "state": "draft",
+    "state": "approved",
+    "review": "5bd210a0c4ad9fd32699302e189151b36a6855f3dd632b55d1ed32e330d83b55",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.188c": {
     "source": "0399928f42b05142bc7785c6b16daeb8287d00db40bebbdf323cdb424ace90e7",
-    "state": "draft",
+    "state": "approved",
+    "review": "9e9856a40ca24e5e660ea982dd7f63ad70a56187bae95aa85241e0e99addf24f",
     "paragraphs": [
       "Consigue gelatina de Otaota"
     ]
   },
   "quest.18a4": {
     "source": "0e8404f87af5ac7396b7392b6f413dd25aba8ce82df091d658eecdecf2ae0ba8",
-    "state": "draft",
+    "state": "approved",
+    "review": "ebcb2f8033b1c4d6e83a8808d231d71a3a6e93f945c5a56238759d143dea784c",
     "paragraphs": [
       "Sin reservas"
     ]
   },
   "quest.18b4": {
     "source": "b34d26cab62fa353d4285f692d29b98efa08d25c75aee7065e69db04ac73274c",
-    "state": "draft",
+    "state": "approved",
+    "review": "5eeff6626a98c41cf58862a5b3d0008c6f549b6783bcc934410736a403aa932e",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.18cc": {
     "source": "68d36b284155757cc232721bf02ac7c3ff87e7daa2d7966411c7e6636446d387",
-    "state": "draft",
+    "state": "approved",
+    "review": "952cee3d5e6a4d5c12415e0b094a6a0790760fcd018f6a84224245f35a5e9b21",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.18dc": {
     "source": "1322c1b5d31eb5658d312ae498058294bf8b13fd5e5f47035664dd92de5cd9a2",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f97ebdf8362eaefad78bc0b5f6a2252c18d3aa84bef05171d056133610d547e",
     "paragraphs": [
       "Entrega cerdo delicioso"
     ]
   },
   "quest.18f8": {
     "source": "b531e2717a61865f336aa45610e60ca146f412395c64b0765591d35e96db1c6d",
-    "state": "draft",
+    "state": "approved",
+    "review": "6cd59724069360c3ecd0325ab7d4d2a2fe4bd1c982c834900a000af02a215a1b",
     "paragraphs": [
       "Se agotó"
     ]
   },
   "quest.1908": {
     "source": "d86dd46321eba91972610fcbee5b1d3eabf470efe1dabb5245670301dfc015fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "49e48eb8f95ad7e0fc096a8dc368204a282fbc7b33291505fa262280cc281877",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.1920": {
     "source": "d9b407d99969ab46295d9a078fa21e61f16f5e2d7c5e070622458a3435214923",
-    "state": "draft",
+    "state": "approved",
+    "review": "2361d3f76d77e3a8b518806f4f60685a467fb111417cf1d860e9a3cad24741b7",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.1934": {
     "source": "6ae9e7b91cb9ea2b9680eab75633d544711d676dca7d0a6f735047785bbdc985",
-    "state": "draft",
+    "state": "approved",
+    "review": "e6b4c46af0dcc1ea96871e5fb25a86da844e1f0b4dba7a25843904ae4a586fa1",
     "paragraphs": [
-      "Semilla de Treant"
+      "Semilla de Ent"
     ]
   },
   "quest.1944": {
     "source": "c69a6e4807415601271d8a757bf27044ca75cce731e5baeae418241ce218239b",
-    "state": "draft",
+    "state": "approved",
+    "review": "94a8639d53aca18717d1f8cffa409c883684a70124fd7841102f5a9dcb1ec900",
     "paragraphs": [
       "¡Agotado!"
     ]
   },
   "quest.1954": {
     "source": "85775530ed7742176d7d7ed4a81c79c34639a576ac83477899855ade482da412",
-    "state": "draft",
+    "state": "approved",
+    "review": "80ab2bacffa591f84555033ea1249730eef0579179dd01fff224ab85979902b8",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.196c": {
     "source": "dbff10b67ec4216ba4a62456c896a1cf898b9e40e0ed3105360275bfba5743a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "9fe0bf656dd186e9d81c370fc1277bbe5b0cb26a00647591207d3f146ad132ce",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.1974": {
     "source": "2627bcdb0e7fab1e3a54fc9f147ed5c34b6c0f11100a3e5e6d52d450b55497dc",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8e21f7ff93e8d2461320140bc4d7ecaa8bb7973169fe3f9b0e48fecabd2aae2",
     "paragraphs": [
       "Entrega queso curado"
     ]
   },
   "quest.198c": {
     "source": "e69e4a2400218af8f89dbfc6dd638b6dfb2874fc070a6a05c134adef6ee58603",
-    "state": "draft",
+    "state": "approved",
+    "review": "806bd3a50beb83c3bb4fd99883e3cc44fbaa6d7660d6f4aa79cb29b9649c85ee",
     "paragraphs": [
       "Buen negocio"
     ]
   },
   "quest.1998": {
     "source": "0e657c6152f9d393d6ae39c1c9099f2574a7f0ec3d1d1600b2d6c7761f4400db",
-    "state": "draft",
+    "state": "approved",
+    "review": "56247fa7e7a8078c1e747945b0e7f0ad68ff7d9cf39a427eff3aa752d839f37c",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.19b0": {
     "source": "026b98c7c6dce14f58129dcd5e4488c3d5498daab6757d842c395c774803c343",
-    "state": "draft",
+    "state": "approved",
+    "review": "f4d0aa6c8c28eb43f6a7abdbe689cffdc08d899b9c842d40de7db66460559a7e",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.19b8": {
     "source": "6e18af4941faaaa608dbc10db2241a598ea5ca5c3efdf9e9d8d426f2f8854f88",
-    "state": "draft",
+    "state": "approved",
+    "review": "e446979d3599b6348daf7174dc75e2703c3232eae5a5577d52f7b9f8259d6dca",
     "paragraphs": [
-      "Entrega pollo picante"
+      "Entrega pollo extra picante"
     ]
   },
   "quest.19d0": {
     "source": "12c84dcd91dbf27c2e2729efb3a686f3b55fb068f7b6d58f3cf1dc53effe3fc1",
-    "state": "draft",
+    "state": "approved",
+    "review": "4bd317e3111e79843730dd3c723ff02fb204ee0531d1cf08a1eeb1f9f80e130b",
     "paragraphs": [
       "Plato estrella"
     ]
   },
   "quest.19e0": {
     "source": "a8cfcadd2ce6b976010803d6012b28bc1a974ffb45372a91be383c6c4051e827",
-    "state": "draft",
+    "state": "approved",
+    "review": "e6e8038d320b4fbfc619f93fb5d737327f1c5267e6f7399b1c9bc5e180bf24c0",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.19f8": {
     "source": "f01b2b7ec52fc15ff9e3365bad11ebd502fe9ff387cd8003d31d79a113354441",
-    "state": "draft",
+    "state": "approved",
+    "review": "350a3e15acedae3cf8738929e94ac719781ae0037e2b985c3a9849f7f4474fa2",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1a08": {
     "source": "edd5ef7caba544dbf1c3e4903db1e647e8cff46d72c9b4916afcb224578a9c4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "5fb263dd5cf98368f96c42c9caa06c0f4a76aec1d76f84e6597264d84d20f7cf",
     "paragraphs": [
-      "Sangre de Flame Bat"
+      "Recoge sangre ígnea"
     ]
   },
   "quest.1a20": {
     "source": "69a4d25be14df618f4708be81856c26abdb47f170b96e2ea5c6cd4eece7b2192",
-    "state": "draft",
+    "state": "approved",
+    "review": "02a0591d2ff5677e6dd1e182245471c596150184599e37a404ddd9dc76b785a2",
     "paragraphs": [
       "Por la ciencia"
     ]
   },
   "quest.1a2c": {
     "source": "0fd563fbc5fe98cbd2e922930f4a1e44a2c3ce8956bf7cc8957e03cc6e12ef47",
-    "state": "draft",
+    "state": "approved",
+    "review": "a828b03ae5dbed9d273dee93652be61c97f140ae569c6fb14204fe080bf8638e",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.1a44": {
     "source": "cc3f007b0f1c0c0f7996a59e4bbdd33e0848e730e2288e3497b5e7108a61eeb6",
-    "state": "draft",
+    "state": "approved",
+    "review": "a28b058253bb4baf699851ee690cd1adb7b769f043c30fa7a9a191f66de0a495",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.1a54": {
     "source": "5ac14b4eb9bfb6c23d9c520f93ddc9a1239a3bbb22c96f72266800fda30d8212",
-    "state": "draft",
+    "state": "approved",
+    "review": "8f3788998c4ef50df1bad1581c68fb592b590974aadf24df6213d2159d6c0deb",
     "paragraphs": [
       "Entrega un tentáculo"
     ]
   },
   "quest.1a64": {
     "source": "d0a9fd56c0741e4065b4cd9b78f27e5b1c5e5b342ac59821f93130d35ce836d1",
-    "state": "draft",
+    "state": "approved",
+    "review": "047768868bed508a5fc71dc5f58e7177d4cb0d5ab1185f7a22462423ad610f7b",
     "paragraphs": [
       "Coleccionista"
     ]
   },
   "quest.1a74": {
     "source": "2ec29d9f88b00b689fd2c0ce02bb56007909ea0c79ad52de0ae7fc6d76aaaaa0",
-    "state": "draft",
+    "state": "approved",
+    "review": "514ce27a33366c25fe883f8cb26d372099344c53bbcc8c1b15e65581a80bae60",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.1a90": {
     "source": "883c20082a3aacd7fd152979bd01bc5537ed69a53a1711da81262c702b6990af",
-    "state": "draft",
+    "state": "approved",
+    "review": "947db2aebb4df6eefc25b62a1813612bdb1e86a38d7cdfe000ddf7bb2a7ce709",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.1a98": {
     "source": "3cef4dfd527bcf72f34394167742caa40898d23d29c7d3cd294eca75adb83572",
-    "state": "draft",
+    "state": "approved",
+    "review": "812b01bc740b4a05744910019b9736d4089cb5fd7b0ef0637c6ed9f76969b364",
     "paragraphs": [
       "Entrega bulbo de mandrágora"
     ]
   },
   "quest.1ab8": {
     "source": "4401e857e581aa5133990d9ad040a7de35ebaaf20a42da9cf64eb9e7ca19bc12",
-    "state": "draft",
+    "state": "approved",
+    "review": "efd3009ee999cf7d4f569d0f54aa5d4abaf2385b00a9680fd0c390ef326e7928",
     "paragraphs": [
       "¡Agotado!"
     ]
   },
   "quest.1ac8": {
     "source": "233c608d94f59a887c0cda116932ca3b8a1751165eb3fafc8bc1d03c131caa9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "70458aee7c8c6a9aacb2a7e469b9ecd4d08aaf0a1a23e7dda797f3bb83c1c58a",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.1ae0": {
     "source": "7a9853652f21510f8975debc20a87c71172c2e6425081dcc1de04524c6deeeea",
-    "state": "draft",
+    "state": "approved",
+    "review": "87e084494f1036996b357abee8b26ddae01a80cceded655793cdea651f5e69e3",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.1ae8": {
     "source": "0309dc81b0eb9cd91b395a4f739f087f12befb4a9059ebd89a6816b8e00fe71d",
-    "state": "draft",
+    "state": "approved",
+    "review": "dfd7a3968320fa669a04a508b21cef8a9659c2b4d272426e77bf8700a053f174",
     "paragraphs": [
-      "Fragmento de Mirrorgoyle"
+      "Trozo de gárgola espejo"
     ]
   },
   "quest.1b00": {
     "source": "4447e5976f7d60ff39daa79e250d46a38e1eb8aa6c292bc3c220f07bd9351025",
-    "state": "draft",
+    "state": "approved",
+    "review": "23cc2bfda4a06930ce379ba0e1dd840fc72e3360aa37e62722a7b863b22fc5a1",
     "paragraphs": [
       "¡Qué joya!♪"
     ]
   },
   "quest.1b10": {
     "source": "2ecac887f73f485e7ed152ca4b5af2ae4ddac96cb819f327ce2ca7c96158dff0",
-    "state": "draft",
+    "state": "approved",
+    "review": "bbf7fa1ea5875380cd6e83f740179d95c4099b27c3aaf49cd4cea54b0ff49d9f",
     "paragraphs": [
       "Liz la alegre"
     ]
   },
   "quest.1b24": {
     "source": "edd778f07abb0ad778f363a7a71e56edde2730f37702788e6b86126c5ab30cbc",
-    "state": "draft",
+    "state": "approved",
+    "review": "fc7ea978c570c0aa1b929ef37206dbe2a6096918a18dafa8bdb271c36f0131a4",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.1b2c": {
     "source": "b0a0df602fbf4c359238a78f5ec1c66c0d24147b32fdaa7fddc7d20aa8f64a2e",
-    "state": "draft",
+    "state": "approved",
+    "review": "8c1b73b04a056f18d7c74453d193b087e395a29e059167d4cf389fe3b3b737b8",
     "paragraphs": [
       "Consigue pollo insípido"
     ]
   },
   "quest.1b40": {
     "source": "305513c65300f13087d967e772127ac982255041a4d5ba632a3a25f1cfd5e7a3",
-    "state": "draft",
+    "state": "approved",
+    "review": "9b0c84c5e041ccc752a0c5785207dd6791c1d623b106d08d1cf990c07ff17d44",
     "paragraphs": [
       "Sin reservas"
     ]
   },
   "quest.1b50": {
     "source": "74b0db935942189f08379cec21000e10e5b0edf67cf767ffdfd12b074b83d863",
-    "state": "draft",
+    "state": "approved",
+    "review": "53fae1883e493c14bff978cf9873c5b1cc16582e77cb488d32a22fcb14a29d8a",
     "paragraphs": [
       "Melissa, posadera"
     ]
   },
   "quest.1b68": {
     "source": "ee623867426704e0b11239353f39102bd207cb66e6c5a06cfcd41e7c215bb84f",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f8b5948b184417a6ed502b67046a0f0e31475b9d72727060d3c2bbebe5dfa17",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.1b78": {
     "source": "93f3eda27f3a0fddeaeec4ba4f09cc90a30666363e65f124f29c2a3b84647cf2",
-    "state": "draft",
+    "state": "approved",
+    "review": "8c231b3bae1c49b9ac72acb176bea1b024b5ae08d9fbb349ed9b6e7c72a7f6e2",
     "paragraphs": [
       "Entrega abrasivo"
     ]
   },
   "quest.1b8c": {
     "source": "e50cae7dbd095a9cd44658b2c04fe7fc8da35fcdd3ba86949ef562fec4bf081b",
-    "state": "draft",
+    "state": "approved",
+    "review": "0880ae766294665c3b898867011fd39610d5d3e085346302fef8c041cb9c6292",
     "paragraphs": [
       "¡Abrasivo!"
     ]
   },
   "quest.1b9c": {
     "source": "2e29e54bb2a5a403c580797c71e3e3b898d1d0606922a10d1d001ef83a218f50",
-    "state": "draft",
+    "state": "approved",
+    "review": "7887e27c4cae4754da1c202403e169e8c8a6b0947b9a0553eaba6cedca0b816b",
     "paragraphs": [
       "Smith el herrero"
     ]
   },
   "quest.1bb4": {
     "source": "dbd112763db23cebc6b4096cff8210dc64fedb6327711812d781470f4077ded9",
-    "state": "draft",
+    "state": "approved",
+    "review": "d6a6b8ab4da9321051630bed1003953e9a21986950baf4eacdd6cb69c7450f00",
     "paragraphs": [
-      "Hoja de Petit Puri"
+      "Hoja de Puri pequeño"
     ]
   },
   "quest.1bc4": {
     "source": "ec1931ca42fd50f3380a5916d20d866fa7c9f1fe8f127ce405fb9378f3a82538",
-    "state": "draft",
+    "state": "approved",
+    "review": "febe5e192897b1b12a10b97423f62a9e47c3621d9a68ae43cf7f60031ca7da1e",
     "paragraphs": [
       "Buen negocio"
     ]
   },
   "quest.1bd0": {
     "source": "35cffb761fe22fc44cb50e3aa6d6f76ec41cb4e42c34c9df8088cb58a43b34d7",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce1c83eb864fb7f43b675b1f6f3ca7111f8c989601171b77303bb3b0521e2104",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.1be8": {
     "source": "ee70f30c6620f146ba9e66c7cb162677a62046908e82c09f452c2f8ae27fcb53",
-    "state": "draft",
+    "state": "approved",
+    "review": "156aa082a2ecda9943459f2bd640b40653681cbc068200b5a75b448ddf47478e",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1bf8": {
     "source": "1555f1752c6cb3b319316601fd807d8d49218217f339f3b1283a8a63482569fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "643bff1ebceedbbe9a555a0a723cf45cb59acd1ee9a6b28f92206a08e646c69d",
     "paragraphs": [
       "Recoge un tentáculo de fuego"
     ]
   },
   "quest.1c08": {
     "source": "38aa1e09ce5c078078e320c7b0892939a450d6c7cb52b13b89ee7e743604a218",
-    "state": "draft",
+    "state": "approved",
+    "review": "067931da2b5c370c86d688a26ef243ac60cf4d6d90298df7790b8ed9d83c57d4",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1c18": {
     "source": "b3c7a97d688a103ac5ca3c255fcc5cbc9d5f87ac19f1d6ec51cb01ed77c96808",
-    "state": "draft",
+    "state": "approved",
+    "review": "0f7968a0157a6e77112101c2ea10cf26745e052372221b9bb3078c4627cc7439",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1c30": {
     "source": "3410522657a2da6b5cd16d3bf324d4bf3b2cb04960ece13cb50099087028a9bc",
-    "state": "draft",
+    "state": "approved",
+    "review": "7089f34786d80a3fc37ccfe49540bef14e644c6de3fc4cc828256ab089b71266",
     "paragraphs": [
       "Niveles 3 y 4"
     ]
   },
   "quest.1c40": {
     "source": "032eee186335ee3e491046e04b853722593c54ba88533ab72744c9d4a7e99611",
-    "state": "draft",
+    "state": "approved",
+    "review": "0d30ff465848a11f1885dcee5dfe764ec053cde293f3dff4001b1a30ee357845",
     "paragraphs": [
-      "Colmillo de Elenossus"
+      "Recoge colmillo de Elenossus"
     ]
   },
   "quest.1c58": {
     "source": "b7830e6843f123936ffe1f47ac6c5897fb2c1f43ad29e9a4146add01a137faa0",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b32f9631b99d82f829fa7f4af7a471a3c1364283023cb4c63332be719fff55a",
     "paragraphs": [
       "¡Qué alarde!"
     ]
   },
   "quest.1c64": {
     "source": "66bb230c555153cceaf24b6cec9e449a849bf05a174fe32cf32f4bab927f0cfe",
-    "state": "draft",
+    "state": "approved",
+    "review": "ae30c4784faa076366fb757d84217c49d608ce110087377b7f33df9bbf17e39b",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.1c7c": {
     "source": "aac6b38864b10d004cac3c972c6cf5e07ef957c3ec607249ed24b2ac39235b34",
-    "state": "draft",
+    "state": "approved",
+    "review": "4c42fb00b3e9c9564cfdc9effdc58726c8788d9c6259799b9b84797ac281a113",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.1c8c": {
     "source": "70dc46ecb42196ebf32e2a7798aa8f1226ee27b6844a22bef4db9c9f54dd45a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "246b66171fac55d22bbf6e392b7cb5ecfd3cee1d0c35fb9d805e81d9440384d7",
     "paragraphs": [
       "Recoge un caparazón"
     ]
   },
   "quest.1c98": {
     "source": "4465674419448a04ad6fc588e70896047cfa35a6a17de8adcf848cbc7d4f735e",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b1e0327b9686aea36674ea216dc72178860b81183d4cb836b0572a372ed4322",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1ca8": {
     "source": "be784044d0df813e1407b1778dde6ebb7d43ebf2dcd356d714ef24404cc63f2b",
-    "state": "draft",
+    "state": "approved",
+    "review": "d16507ad6268ce231bb3f4d1c5ae1a5c86d88e838b01e8dabe04e40c020825e8",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1cc0": {
     "source": "4140d9e6faf0c1aa1195efcd688d32a54fbb8caeec0b0ac647797ff53994b233",
-    "state": "draft",
+    "state": "approved",
+    "review": "241047691c2010cb3c52e7a6394ff95d3ce4ec766624c7af2f93a02d7a6f44a4",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.1cd0": {
     "source": "bd955739af5213718ef51aad7386dab2b0d2b6e6aca519420511eac05798f1cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d2b5232610f0e414dd31c17245ffbfcbea16df6358ad009c6f028abefe65aac",
     "paragraphs": [
       "Recoge colmillo de lobo"
     ]
   },
   "quest.1ce0": {
     "source": "7f4a5988cc36ed52f56fd498608ad41fe76a3afc7a87621ef4c0d1bbd4ab5a42",
-    "state": "draft",
+    "state": "approved",
+    "review": "a23a49bbacf17d8c4ca1646fbf37220416ec6182a1fbddef432cff1732b65285",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1cf0": {
     "source": "5ada8d1a5ce234ecd480404c64ed5f551d7f292aa2760dc274278743ef9f810e",
-    "state": "draft",
+    "state": "approved",
+    "review": "a71233096be6e4a26b0fc4d703504a907fca02ac27c65ff06684b92c7f395ce1",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1d08": {
     "source": "52bdd5743725c65da8784a1ae83b90a04d684db42b2db7f078c960a4812c2391",
-    "state": "draft",
+    "state": "approved",
+    "review": "97dddbbebc2a93494a2f5cc460442def002dd4fd36323e6eb397df6f005702ac",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.1d10": {
     "source": "9aabb73cc7ccf4791ec92d143f5475bd7c2f5698f60e3692eef9149178d22bae",
-    "state": "draft",
+    "state": "approved",
+    "review": "a494948d58e1d1c5b4777c6ce6094c8945a3f0a1c8ed94cd8d0adf6c5c1eac20",
     "paragraphs": [
       "Entrega pico de hacha"
     ]
   },
   "quest.1d24": {
     "source": "bdc93c4813ddf6317b92c0cf89ba3e74e79a84263dbdaa6cb9300a78950e91b9",
-    "state": "draft",
+    "state": "approved",
+    "review": "200b74143b176767dcb97e97c7ae0b53ea63b67630c644f80a99ebcb42898ce4",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1d34": {
     "source": "cace9c0e6489beca3b6a309691614e8f2ecad81988568b54471277c404414415",
-    "state": "draft",
+    "state": "approved",
+    "review": "bfbc1d81d879f94369370446174d5fe57fd84e3f7a6aac0d51121d7f9f16bbf0",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1d4c": {
     "source": "ba6aa18bb5fd570eca98f16feb485f5293b6b7c2839e8d527aaf3695df46880e",
-    "state": "draft",
+    "state": "approved",
+    "review": "5e8dc54449cf999b6453bf89d9f302330e123a552e2d27f451cd98ce5ce7539d",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1d5c": {
     "source": "403257908dc6d2e459df3dff53df1bc0321a9b442215c7b668cc27c98635333f",
-    "state": "draft",
+    "state": "approved",
+    "review": "12eafab71db8f4a47d5a0df6fe98167d1f78190144da911820a12f557fc7c01c",
     "paragraphs": [
-      "Entrega pinza de Crabs"
+      "Entrega pinzas de cangrejo"
     ]
   },
   "quest.1d78": {
     "source": "7e60137d621376bbbc06334f415063609b65caffff77ddd1e7bd3a5971a96e3f",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a5672f95a8983a780ee238914671d5eb6d9f61ec5d060bc2dc4aad676545181",
     "paragraphs": [
       "¡Qué joya!♪"
     ]
   },
   "quest.1d88": {
     "source": "9a65305295937c48187e7b14d89a055b35cf0171af8723b7197c0fd31dcadb90",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc55cf459e9b822946fb6155a8b7a19dd00922d1193f532ca89d40667dab3d15",
     "paragraphs": [
       "Liz la alegre"
     ]
   },
   "quest.1d9c": {
     "source": "d501c81252bd7d773a3ea2e96a4f8fe66c5f26a735a664c33ed1caebea5970a7",
-    "state": "draft",
+    "state": "approved",
+    "review": "2de5e113937a21bb6699a72f0e0ff5c1bfcf0d88a273d0163f24c9dbb474d211",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.1da4": {
     "source": "2fdab32f7184de66ecfa342b37fdae32469a082b87b5c0b75f33da2a15b905b6",
-    "state": "draft",
+    "state": "approved",
+    "review": "ef697f08196281a8d7fdd830b12e3df434e8f8bf088b5f8ceb6d5c7c22e95e0b",
     "paragraphs": [
       "Recoge lengua de Gekogeko"
     ]
   },
   "quest.1db8": {
     "source": "c5d3e1079f2a4e28a7bed846a91d085fa72beeeb0405922f8c58c4d3436403db",
-    "state": "draft",
+    "state": "approved",
+    "review": "c97017998b0739ce5d312252b3f139bcf3490201792c7d8b89d4f7131d1f0d1f",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1dc8": {
     "source": "93f2c973a2125aaef8fa2a382fde4b42a26ca5e8949efa02691ed1dd45792e7e",
-    "state": "draft",
+    "state": "approved",
+    "review": "42a78df51b8ab1a31e4b83ac745fad33c4e313074e4b5a2660f762845df290fe",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1de0": {
     "source": "9b75326cd4ba773bf1534078f891ee018a9a32d14b67f4df02892ed36360cbf3",
-    "state": "draft",
+    "state": "approved",
+    "review": "5c68a3f0695426821c1545877ec9552d6137596636943ab7710c06d6620a2aa0",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.1de8": {
     "source": "2cb70be94c8ed5afff43e8e5b560b208bf27827a82485a74a4ebfa04365688e7",
-    "state": "draft",
+    "state": "approved",
+    "review": "962fa25610575d029bc5b0924e475be496bd66334d1f03eaf30fc56fb0855773",
     "paragraphs": [
       "Recoge espina de cactus"
     ]
   },
   "quest.1dfc": {
     "source": "5004cf4fa6e4033754341ccaa39d3db5459f3615b22de6d82077a604ad2fc9a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "3c90f9afafbce382417d265abf1e1ba992bd1f21b7e0061528aadc7381722e8b",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1e0c": {
     "source": "442eac18309af5346efbeeafabf57e0a599705067cee4c072f7967189ec47d2e",
-    "state": "draft",
+    "state": "approved",
+    "review": "690997c885580e4868210297731efa514b8f7af3ab06f2689e799b222f8bb5ef",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1e24": {
     "source": "0b3c317827b3719b227d9c99ba1cd2e5bd8c6fa6662ae167931dfa41c72054ca",
-    "state": "draft",
+    "state": "approved",
+    "review": "e5af4d658bc12c753ce822312756eef8e192434bb6a78501c5aec39b6f34d74c",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.1e2c": {
     "source": "b6fd946bd9e1282ce5b5ee797a2ea776f0557d68cbc708322fcd8b79146e5c54",
-    "state": "draft",
+    "state": "approved",
+    "review": "1b95d6a4e6cd1fc5d96ceb54113c69df577107afeed8c8b51149fee9e5f00ae4",
     "paragraphs": [
-      "Semilla de Snow Treant"
+      "Entrega semilla de Ent nevado"
     ]
   },
   "quest.1e4c": {
     "source": "4d0a349a349da5d2bcacf9fd0cc79857d47708fd6db3a2ae142b35f3d5408b9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a4380a872128b7fe4a6fe22edb58298535f94db5068f4cd9f18ef4b87b35150",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1e5c": {
     "source": "c767bd6fe9c6174120949f7ae1dfa03cb243e540d6c97968c6920c1b1996e949",
-    "state": "draft",
+    "state": "approved",
+    "review": "9ddc948ae120eb483239efefd9a27aef707b3e37aba8fe12b018603be5138c91",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1e74": {
     "source": "1c802ca4e1ba5ef62161ee13f2f60fd6f2ffd214228871a27fe703e25950b1a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "c63047ff3813cce7721865540b93b0bc3f3e64c445f4b8caf9549d847d3b96e0",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.1e7c": {
     "source": "dc5f616f0b9e36d7a6ee2bc51dd5406cf1010b96900c4f33939dbe0a76e6667b",
-    "state": "draft",
+    "state": "approved",
+    "review": "88eadfd17dc55a54a4a48358598fd33f83a378736b3098f93cd43b8c4de2f1e3",
     "paragraphs": [
       "Entrega un trozo de estatua"
     ]
   },
   "quest.1e90": {
     "source": "b11d43fa254ba552d569a9aabe4a63e13ae74758b70b55a5d5d5126208bc93ce",
-    "state": "draft",
+    "state": "approved",
+    "review": "c684821351a0b368710e5374b424e8d4522e63a8522ab2453d933b76558acaf6",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1ea0": {
     "source": "6a56c62f2d1515d6b38308be0ef060baf6cbb249c1afb6ba835b1da30f2f8552",
-    "state": "draft",
+    "state": "approved",
+    "review": "f9718d66e26eae48b038d6287979b6723ed0a36bcb722337d2a1d97c7008693f",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1eb8": {
     "source": "f5a7ec0c57e23bd567dff71e745715012c60d127782758f13548008db3581be9",
-    "state": "draft",
+    "state": "approved",
+    "review": "f27391ed3c337273419fb535b532204e2732f74b6065ce3a8fd934145e00afe9",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1ec8": {
     "source": "f83d56b420efcc7d4274ae61adbec54f30fc09c6836b5bb033ae15c355f5e513",
-    "state": "draft",
+    "state": "approved",
+    "review": "85254e877e5a9794bcc0eb7fe996a29973b13060720d032a827c7954563e1553",
     "paragraphs": [
       "Recoge un tentáculo espinoso"
     ]
   },
   "quest.1ed8": {
     "source": "73b4ed46dcc55bf9e64c8370517724e206ca00f8c73483e981c5fc74455d80af",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7b6e8a3475d1dbaa874d3a8704b9bd0a1da60b79479d36e3dc1faf6beffd96c",
     "paragraphs": [
       "Coleccionista"
     ]
   },
   "quest.1ee8": {
     "source": "4763c9d373d8f03a5e582b580966770d270a25d6ee6a46fa47403a1ba1a9ac9b",
-    "state": "draft",
+    "state": "approved",
+    "review": "a3c99c549a4f5b34effa73dd6b5e4cb10632ee409daf26af65162ce66517e65d",
     "paragraphs": [
       "Freud el sabio"
     ]
   },
   "quest.1f04": {
     "source": "80790af20a156cd4333859716261adec3c74fa623956663cadfed83674d1cbd2",
-    "state": "draft",
+    "state": "approved",
+    "review": "e52750ec616a7f8e0bcc746c4bd11f378dc6eaacb19c3a343b4d6f0a3ae4e871",
     "paragraphs": [
       "Nivel 4"
     ]
   },
   "quest.1f0c": {
     "source": "9123896f54256f52634149469be4e97fa35cc94bc019fc2430499b8ec912dba9",
-    "state": "draft",
+    "state": "approved",
+    "review": "20670e2128d51204768eca27fdcdf2af1ab9a828ca1dd7c39cc5439230e6a21b",
     "paragraphs": [
       "Sangre de murciélago"
     ]
   },
   "quest.1f1c": {
     "source": "25984140291bc6e5fdc055af5cd1abbb4e05c75880066927a22de77cf60ab5f1",
-    "state": "draft",
+    "state": "approved",
+    "review": "4914b8f84d2dac9116695b2cbd92849406ca61e8fe2c76774d3cc36545068383",
     "paragraphs": [
       "Por la ciencia"
     ]
   },
   "quest.1f28": {
     "source": "f4e093b2efd73886b13795368ca06c2ca25f3c8dbe8ec8a53c8e1569df516cc4",
-    "state": "draft",
+    "state": "approved",
+    "review": "f96ea8a2d119e460c62782dff6bb72992889608d33b0f44dba438aefe96156bf",
     "paragraphs": [
       "Tendero Geppetto"
     ]
   },
   "quest.1f40": {
     "source": "f26d3281e1431b35ed642b375bc510f2438670fc6389192febb1013a01c01674",
-    "state": "draft",
+    "state": "approved",
+    "review": "0099a8a3906ea705f1547337f551bead09a3a472cde59e9d33c139a7268b4b23",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1f50": {
     "source": "4c6e7e54e21ef03f79376167c8c67f939e4a5477e049b9eb133fe9db2e6ac633",
-    "state": "draft",
+    "state": "approved",
+    "review": "6284a898fbe828972cfc3d40105813ae24fb64522cec7a43fcc9921f5214373b",
     "paragraphs": [
-      "Entrega aguijón de Killer Bee"
+      "Entrega púa de abeja asesina"
     ]
   },
   "quest.1f6c": {
     "source": "82a529099510805940be09e686a3dc2ca86db533c8ccfed8355232c2fba9aa86",
-    "state": "draft",
+    "state": "approved",
+    "review": "4f4f5bdb99f793bc933f32a48a19a9a81870cfd3eb82eb637c0d49ea11952af4",
     "paragraphs": [
       "¡Magnífico!"
     ]
   },
   "quest.1f7c": {
     "source": "6808fdad54eeefa866e9aa764ad5382708a58e0fafacaeeaf6183d5d4e512fe8",
-    "state": "draft",
+    "state": "approved",
+    "review": "f36bba925359f21c1dfc84ede914a5b69c497328e86630a0e075d3131796b9d4",
     "paragraphs": [
       "Pierre el noble"
     ]
   },
   "quest.1f94": {
     "source": "ce6214141d0030733796e3d40887f681f0d31d40332be3c5aed1311d071da233",
-    "state": "draft",
+    "state": "approved",
+    "review": "36bbae8e657e4ade610add65c73e0ec3b53e07981da7a8ed6e02cb2300351d7c",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.1fa4": {
     "source": "0e27f5f11cff6ee35d11c6b13cf31d02941eb3823daeb717425684f2f27280b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "8641713bc51fe55cdde183a51ea37dd4153836e951464c8df37efe07fa2fa4ca",
     "paragraphs": [
       "Entrega un ala de Garuda"
     ]
   },
   "quest.1fbc": {
     "source": "a2d8824a19377600b8690450227a7608c1615492adf7fb22bc2f7aef60e41fc9",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1d71cc490643beb7c5b4d972ed55aff412c6078474c7131b3bd102583f40c68",
     "paragraphs": [
       "¡Qué alarde!"
     ]
   },
   "quest.1fc8": {
     "source": "e085689554cd50e3a963547bf2466ad51121846e91171d4abffdab652e2f3e66",
-    "state": "draft",
+    "state": "approved",
+    "review": "2978bf57feb8dc3188efccb98fae72f8ee99e93b6f0ac82f48d15e1e7a4aad71",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.1fe0": {
     "source": "b6d40775358aad4d1ce5d2f7954db243f56f44f5ff33f85fab4cdb50dca547f3",
-    "state": "draft",
+    "state": "approved",
+    "review": "c88b4997c38fb937be4d7801e2f9a51e3ff86abcd939be34075416485e3b2ef9",
     "paragraphs": [
       "Niveles 4 y 5"
     ]
   },
   "quest.1ff0": {
     "source": "7e674d687570a5d7466e9a0a8c6b7353e3be31a37d14172eae3a4678df3aab70",
-    "state": "draft",
+    "state": "approved",
+    "review": "9efa5316a571dbb7ecd1d58d026f82a8345455c6f955d080affa9f38194a194f",
     "paragraphs": [
-      "Investiga a Negative Plant"
+      "Investiga a la planta negativa"
     ]
   },
   "quest.200c": {
     "source": "434988ec0bcf8d638e2ef0322d140538a9aef5fa699fd1886d8c41fdf7b25503",
-    "state": "draft",
+    "state": "approved",
+    "review": "9ee281d6bedc23e3be66b49e9bb25fc9037d8100228957518da247aeb937ad17",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.201c": {
     "source": "558d1c2cf042b58dbb16e783494496784b6fe03697596d31cc7293e930beaf2d",
-    "state": "draft",
+    "state": "approved",
+    "review": "6d47ac98a994c94ee6caf6d840515bb4456246b6e1e5a0257d3d0ac74616dfef",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.2034": {
     "source": "3bcbf1f946f69d1c69a6d9344f9358e7b4a08d076311321d5acf702f63d5950a",
-    "state": "draft",
+    "state": "approved",
+    "review": "412796e42f6a3a1114cecb0a613d9713220ce734c1fb67218f83e804465a2360",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.203c": {
     "source": "4dcbc0c732b501a350d3a110f460e5e2362ee22d5c468034ae5e9e0d7a90d378",
-    "state": "draft",
+    "state": "approved",
+    "review": "2d113bc047930211a1eac2e62e14a038a87daa287905d6ed120296abbdecff4b",
     "paragraphs": [
-      "Investiga a Death Seeker"
+      "Investiga al buscamuerte"
     ]
   },
   "quest.2050": {
     "source": "28e2a65a9f186677159500d4fbb77e7584f5d8d16fb9dea76bfc1410d55e773a",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1edc00cf96d96528a85cac978949392f4ae8f060177b7b6e82582f3d679fbdd",
     "paragraphs": [
-      "Testigos"
+      "Avistamiento"
     ]
   },
   "quest.2060": {
     "source": "2f9eef8652fcb3566d8e19fe52cc421e78ab826c6d66d5859104b072663c1319",
-    "state": "draft",
+    "state": "approved",
+    "review": "332f31d690eba5a65d2609e44a55b75e17adae71f8a8753075125ac35c582931",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.2074": {
     "source": "c3c6e3350153f633baf06f9f47e868009095650d2eed2a70c1fe1628512fb0c4",
-    "state": "draft",
+    "state": "approved",
+    "review": "2933464b06f379137364686ed76c9ccd7971fe5ad15fda7e5d6b650f61d90d93",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.207c": {
     "source": "5f77104a3fc66c74154799af35beab881fdffb6772434ae98799cf1d744a97b4",
-    "state": "draft",
+    "state": "approved",
+    "review": "e0a6f55ec2d373378b8b0ab790d19f00b23a7a88e94945cba5001465c7d4f84d",
     "paragraphs": [
-      "Investiga a Tyrant Tortoise"
+      "Investiga a la tortuga tirana"
     ]
   },
   "quest.2094": {
     "source": "7cd1fa98241471522e533e7abdbaabc9d98bd0cc485d9e094f96e263642d9e66",
-    "state": "draft",
+    "state": "approved",
+    "review": "c24ed6f9011801a19f8771cea18350adadf6155985019dd8e14a2b702546da92",
     "paragraphs": [
       "Tarea difícil"
     ]
   },
   "quest.20a0": {
     "source": "965bbb06829473dfcf1f3c48f2a5a55a4527bc34fcaa9af854f61d898a5a533f",
-    "state": "draft",
+    "state": "approved",
+    "review": "2a200e330500fcb114bd4a6c5cc8d35f66e00d3103f893c42dd4ab6084ce36fd",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.20b4": {
     "source": "1c88a957252e97ae16ead22ec854a14a538f04690b8b8d6bec6cab01567619e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "498b6fae2852be80f72ee3a932bc6798a76e5473de19bb781d5bed9a7f140eb7",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.20bc": {
     "source": "a50c00d6d8f24e7ca732d294aa9893baa547cc830bbad64ddb8be2fc899eaaa6",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0e5e4cab43f249d14d1cdcd2609d8ce0b0dd8cc0d97aeeb6b8b441f203939f0",
     "paragraphs": [
       "Investiga a Rafflesian"
     ]
   },
   "quest.20d0": {
     "source": "6bfc039a02bf7ccc80d9108d53b53e0eb66011b19602965e6a9b68c6248eaa44",
-    "state": "draft",
+    "state": "approved",
+    "review": "94e7dc68a45338c1fcc60c2f0641476ea434524c729ec500db672472854be48b",
     "paragraphs": [
       "Tarea dura"
     ]
   },
   "quest.20dc": {
     "source": "7e50526d443ee220f680eccf63ed93a80caafd4c7e70cfbd135a2843f0be08a5",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b29e6380f248b89530a2919e3ec968ab28e4ae0d1c3970bed48c49d1efa3c17",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.20f4": {
     "source": "0e50098b290dd5bdbe0808e0006b5e01e3d33c42d832c619cb45a4a98db8ddab",
-    "state": "draft",
+    "state": "approved",
+    "review": "3d4d487b78034aa9bce5dd07b8331bf80ad4ac9bd9053e835fbcde4784edd144",
     "paragraphs": [
       "Toda la zona"
     ]

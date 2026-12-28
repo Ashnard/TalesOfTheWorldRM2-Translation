@@ -1,1260 +1,1440 @@
 {
   "npc_mapShip_g1.081": {
     "source": "89c6a45cbd4bb8abeebb3278adc8cdcfbc3e453b60428bb292695fdce762aed8",
-    "state": "draft",
+    "state": "approved",
+    "review": "80b0ff81ca22f8a389a5fdb602d76f093f3286a587f18bfdc9b356368d3c3c01",
     "paragraphs": [
       "Vaya, ¿y tú tienes amnesia? ¿Qué es eso, una nueva forma de ligar?"
     ]
   },
   "npc_mapShip_g1.082": {
     "source": "00c0f8528ee8ff41e0732e224f05bbd8c911b65b788d62388c4718bb976cac53",
-    "state": "draft",
+    "state": "approved",
+    "review": "af44cdc37b22a55fed018d7503ade1b3788da3c6f22e4eabae1ab6b8ccfcfb73",
     "paragraphs": [
       "Oye, Raine tiene buen cuerpo, ¿no? Aunque quizá Tear le gane. ¿Y por qué me miras con cara de desconcierto...?"
     ]
   },
   "npc_mapShip_g1.083": {
     "source": "4f6f26fe7493cab708709dcd492327ddbe2b34a5d372b00220affd5301498c58",
-    "state": "draft",
+    "state": "approved",
+    "review": "4f78697b92ca1bd3f5aa0a79855e70f72d4ab518a01493eb0758fc9ff3754497",
     "paragraphs": [
       "Y bueno, ¿a qué lugar divertido vamos ahora?"
     ]
   },
   "npc_mapShip_g1.084": {
     "source": "3f515f13e1745a27fcf8774a2b869247646e405a4de006f570623291b665b5d1",
-    "state": "draft",
+    "state": "approved",
+    "review": "acb864a721239e0dce18d5be6f34637b8a503b3b4c5f80ff586824884f1d670c",
     "paragraphs": [
       "Este barco se mueve poco y es bastante cómodo. Creí que Illia estaría vomitando sin parar, pero parece que no."
     ]
   },
   "npc_mapShip_g1.085": {
     "source": "c51ca18e6d1ee1f8c65625d79ca01f844f82aa25e7649f64c269c3a151f87d29",
-    "state": "draft",
+    "state": "approved",
+    "review": "97d984b2f9ccb8a9e6ea12c65182d95a8eea481064f0ef19c95b8901b0fb7d1e",
     "paragraphs": [
       "Deja de quejarte y ponte a trabajar de una vez. ¿Eh? ¿No se supone que tú vas a proteger el Árbol del Mundo?"
     ]
   },
   "npc_mapShip_g1.086": {
     "source": "fe249d7416830affecdd6ea3211882c39cf1a354240e501154338bde0cd6aadc",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1c938c49915d68778ae56f7901f5d0b20b13093a72cc0153129202456d9199a",
     "paragraphs": [
       "Tienes cara de tristeza. Bueno, no es asunto mío. Pero si quieres ocultar algo, mejor que no se te note en la cara."
     ]
   },
   "npc_mapShip_g1.087": {
     "source": "19a6372d973b530cd6a68a3b1367f4daa13f44ff8a6dd2477b5d976abdb3db25",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e1207c8785363421d7d449c8cb23905e446288148db95cca05a72407e2624c6",
     "paragraphs": [
       "Una herida en el Árbol del Mundo y ya arman escándalo con que si se acaba el mundo. Ya se arreglará de algún modo..."
     ]
   },
   "npc_mapShip_g1.088": {
     "source": "2e58d069bdcdd5eb321a5bcecd58e9aff48b0c878be0eded8583496205187880",
-    "state": "draft",
+    "state": "approved",
+    "review": "1dcd48c485458eba721c71a081963b58b2691d5c4adc523477559f9cef933c1a",
     "paragraphs": [
       "La nueva enseña bastante piel, ¿eh? ¿No crees?"
     ]
   },
   "npc_mapShip_g1.089": {
     "source": "fe3fa6d8ef45cbce8fd1233fdc75e238caf173e2c1ea5439e33bf0c985078491",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f9b79e62e308715e9f67244e364e8bd377b6cd21c00901ac5a6aeb3d172339e",
     "paragraphs": [
       "Creo que iré a dar una vuelta a la cubierta."
     ]
   },
   "npc_mapShip_g1.090": {
     "source": "3da5cac21e9532cfd389f289ceb5a463b9963ddb815a0a35897003fd2eb020a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b32a1184f34420cb33bb6b1972233efc7a34196c65d408ef5307fb320199663",
     "paragraphs": [
       "No te preocupes por Ruca. Es fuerte cuando se lanza. El problema es que hasta que se lanza es un cobarde."
     ]
   },
   "npc_mapShip_g1.091": {
     "source": "cf7db869d9ac267867d631348cfd4bbac01858815a2490937b1b9126922eaf4c",
-    "state": "draft",
+    "state": "approved",
+    "review": "75d8323de3e10f12fdfb2c5872397f02758be3cbc49e90a079a4030bae765065",
     "paragraphs": [
       "¿El Descender? ¡Ni idea! En vez de eso, cuéntame algo más interesante."
     ]
   },
   "npc_mapShip_g1.092": {
     "source": "59e57c1960a48233389e6a0eb45ea1f22f4bcdc5ab313fda39c1bed3d79dfc86",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1e8e10cfb981e438c29f12f32403f51a9a4dfc61eb8bc99fea166463f76c51f",
     "paragraphs": [
       "Vaya, ¿el hijo de una buena familia se perdió y hay que encontrarlo? Qué fastidio..."
     ]
   },
   "npc_mapShip_g1.093": {
     "source": "f7e9716829f5dca851a81dec514157fdd0293f3aa77bb5e8550f889ba3a62a69",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a1ccd8a8894eed4f7614c6f73dbade26dc658273d98f87d5edbe50f5079e8a3",
     "paragraphs": [
       "No me caen bien los tipos puros que no tienen nada de malicia... me dan ganas de mancharlos un poco."
     ]
   },
   "npc_mapShip_g1.094": {
     "source": "293d57bb8b77dead582aca50dccaf4b372af3ca5e6b297859eb87107920631de",
-    "state": "draft",
+    "state": "approved",
+    "review": "42771a9137dca1a815b88b05e51de92fa9df2fb246d7d60b304ddaaf35eb6ed4",
     "paragraphs": [
       "¿Cambiar de clase? Supongo que se puede, pero yo no lo haré. Si tú quieres, haz lo que quieras."
     ]
   },
   "npc_mapShip_g1.095": {
     "source": "11938e97f19b5df41fb07bf65ab26269075f1e9a320dc674760421cf7d7cfaf5",
-    "state": "draft",
+    "state": "approved",
+    "review": "89836cef96137e4501f23cf63d28c0b0053aba6c6f9f025073c01707b7b26486",
     "paragraphs": [
       "¿Ruinas? La verdad, no me interesan mucho."
     ]
   },
   "npc_mapShip_g1.096": {
     "source": "17b5a18f86aca0e6b6c57ea4c9b44a10f86002e4dcc262cda5810fee2f47fc68",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1737281e0f19056256017c154408870faeece31d663c3e9ac054486cb57778e",
     "paragraphs": [
       "¿Conoces los mejores sitios del barco? Habrá alguno para espiar el baño, ¿no? ¡Dime...!"
     ]
   },
   "npc_mapShip_g1.097": {
     "source": "d31d62814c8bc6dfe0c447f5af12da3164c15598fb42708afad9b1fe75d911d1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e562ae7141eb06f0ff7ed074ee5b92e79aa26f49247c3cd197d1c5eec4674e44",
     "paragraphs": [
-      "Bah, ¿aquí también hay una maestrita sermoneadora? A Ruca le gustará. Vaya, en todas partes hay quien enseña."
+      "Tch, ¿también hay aquí una maestra sermoneadora? A Ruca le gustará. Vaya, en todas partes hay quien da lecciones."
     ]
   },
   "npc_mapShip_g1.098": {
     "source": "18f5f3da334caf097a7f5527cb084bad7834ac9a6f15706492f91a65ac9395fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "43f514f3dca282497b9da4c495357a4f7dec7393d8c1b221f78457e29fef4b00",
     "paragraphs": [
       "¿Hay alguien más con quien sea divertido meterse? Por ejemplo, tú... ¡Ja, ja, ja!"
     ]
   },
   "npc_mapShip_g1.099": {
     "source": "92d1c39646bcfbd73ae67395092a8c3a6c7de4b991eca90ea0ae8b370de78516",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5b1af210bb67ff5db46844cfc618d50a23acc27322825e89e4b80ce06df51b3",
     "paragraphs": [
       "Ruca no se hace pis en la cama, pero lo otro le pasó varias veces... Bueno, ¡es que está hambriento!"
     ]
   },
   "npc_mapShip_g1.100": {
     "source": "dd17a473f806555df1888470822e2559e03c54412910787c07a2cc0b6bbff458",
-    "state": "draft",
+    "state": "approved",
+    "review": "f8c7b3b601f5e6105bca594f7c97f2cb47f283da858fba87f551d4332236134e",
     "paragraphs": [
       "Fuaaa... Viviendo aquí, uno pierde la noción del día y la noche. ¿Y qué hora es?"
     ]
   },
   "npc_mapShip_g1.101": {
     "source": "3f35f5812f57c1f469368e2374aff0bc7c7cdf0d0cb550c0eb787b4111049409",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c8bce1f1795ca0482b89e568cd44011dc16782a372f6c2ddb4c7a07d1893fed",
     "paragraphs": [
       "No esperes siempre que los demás saquen temas, de vez en cuando habla tú también..."
     ]
   },
   "npc_mapShip_g1.102": {
     "source": "3cdcc3297cc5b0ecdf97e4f55fc6c0c62e05c1506f846ec2a5940451e4ddbbf5",
-    "state": "draft",
+    "state": "approved",
+    "review": "d4b2b0cee7de70ac891828c4d33273327801595378148cb682af4e2bcf267b7c",
     "paragraphs": [
       "Ay, qué aburrido estoy. Ve a traerme a alguna chica... No, contigo no se puede."
     ]
   },
   "npc_mapShip_g1.103": {
     "source": "62ef8cea5bc0de75b1239638980a6a757d5e5f1c69660f1a939cf84af098e0a8",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a1f2bceb550fb30f95766fddea34842d8c3047bcf8601addf137d2486d239cc",
     "paragraphs": [
       "Bueno, al menos con Chloe teníamos una pista, así que no te apures. Solo hay que traerla de vuelta, ¿no?"
     ]
   },
   "npc_mapShip_g1.104": {
     "source": "668386bb128e6198d62bdf3715fa6584617c1a3c5491145597fa2436e73cf921",
-    "state": "draft",
+    "state": "approved",
+    "review": "b30599c0eaf9481d68ea839bc6354a373b6bf0baa9742a26741e630ed3da72bf",
     "paragraphs": [
       "A los demás también los encontraremos pronto. No es que odien este lugar. Confiemos en ellos."
     ]
   },
   "npc_mapShip_g1.105": {
     "source": "d7ad920b2a71b063f5730a1e046b1606cabd7ec2bb8dd8447a7b6a538dcdb1ed",
-    "state": "draft",
+    "state": "approved",
+    "review": "69fb2aff0eb4fdc3ca4f39a627acb9e2984e6b7736197a09dc48985c23485d44",
     "paragraphs": [
       "Deja a Farah en manos de Reid y Keele. Para estas cosas, lo mejor es que vayan sus amigos."
     ]
   },
   "npc_mapShip_g1.106": {
     "source": "edfc3de8d02afdc8f9b1148f74c31384c87b77101944a78013ae3ac759b9676f",
-    "state": "draft",
+    "state": "approved",
+    "review": "5645de35a95c12e74665994d012dabf4f3ccabe818efd55ddafa261bfab54f06",
     "paragraphs": [
       "¿Desaparecerás cuando haya paz? Dicen que así son los Descender. Si puedes, acuérdate de nosotros, ¿sí?"
     ]
   },
   "npc_mapShip_g1.107": {
     "source": "27fdb95eb983e7a402cf3c87b238ed6cc30d2c78c40e231d019f72c06080060b",
-    "state": "draft",
+    "state": "approved",
+    "review": "809fae847b4915421b4296d4582feb9f6539e476327084307560162f2bab7997",
     "paragraphs": [
       "Ya sé: cuando acabe todo esto, agarraré a Ruca del cuello y lo devolveré a su casa. Hay que hacer que sea buen hijo..."
     ]
   },
   "npc_mapShip_g1.108": {
     "source": "b646fe76db5f69541466c8d241b39abd2871f080bf8fcc23fc1cd3c235cb5933",
-    "state": "draft",
+    "state": "approved",
+    "review": "eba6d74ae6dfcb2a23d81ec77afbb57bebac810be0dff26048ccec9815a48466",
     "paragraphs": [
       "Piensa en cómo se siente Panille. No quiere que Kanonno se arrepienta. Puede despedirla porque confía en ella."
     ]
   },
   "npc_mapShip_g1.109": {
     "source": "93ce2e8560c44fa87fa46ff641910289825af271be653af0f5c8db84a233320a",
-    "state": "draft",
+    "state": "approved",
+    "review": "6cd1362525bf483a516775d10561f2fa2956ef773e42c51526f0e26d61f4792e",
     "paragraphs": [
       "¡Vaya, qué gran hazaña!"
     ]
   },
   "npc_mapShip_g1.110": {
     "source": "5456c67a9e8cd8facf59022f2d2c00d357cb6497513b478caa1f84a321e0c43e",
-    "state": "draft",
+    "state": "approved",
+    "review": "4925883159ba3b61671c23a58aa1455ad7a0060c899e4323945a1016053a2787",
     "paragraphs": [
       "Así que Gede es un tipo con un deseo gigantesco de suicidio en masa... Qué ingenuo, ¡y qué asco da!"
     ]
   },
   "npc_mapShip_g1.111": {
     "source": "f463495c77883188429c73e19a941dd81c2900a89bd5fcf4326cb378da3063b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "305b5baa0d80f29b2f08b1d84e533b394194c7c41113f07cdc3ef03c432efaed",
     "paragraphs": [
       "¡Bien, eres un amigo de verdad! Volviste con nuestros recuerdos, después de todo."
     ]
   },
   "npc_mapShip_g2.000": {
     "source": "cb79db25690838359a8fd5c214af13467c6304f9625660e0f8b4c4c232d0002e",
-    "state": "draft",
+    "state": "approved",
+    "review": "390acc14539921e2adb019eac44916fdc0241183c6fd11bb13825849c799b232",
     "paragraphs": [
       "Si un enemigo se cubre en combate, atácalo con golpes consecutivos. Así podrás romper su guardia."
     ]
   },
   "npc_mapShip_g2.001": {
     "source": "a4c0d9e46f37f42eae91aaf6acf197a61928773a1d82358a748217cc11be6ba6",
-    "state": "draft",
+    "state": "approved",
+    "review": "b399dd851f3267ab3a0e9944083b8f46d876ec84fcb943cd5d1d471d0ecd0142",
     "paragraphs": [
       "Aunque Genis y los demás por fin llegaron, jugar dentro del barco queda algo estrecho, ¿no?"
     ]
   },
   "npc_mapShip_g2.002": {
     "source": "049a50c365489ada410cc09f1d80cb238d2e411601d37fbff06224e8fd04324f",
-    "state": "draft",
+    "state": "approved",
+    "review": "ac3c1dd19b9df5efbed9086f22ebbeab5e59b671b0fbcceea4c388318576e40b",
     "paragraphs": [
       "¿Aprovechas bien las ranuras de artes y hechizos? Si no las usas, revísalas en el menú."
     ]
   },
   "npc_mapShip_g2.003": {
     "source": "c6887f4253ca5946cddee78e7f991e7f1f885cd655129c3a1f75b5d0971e2e1b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8f663b306f080a952a2e4a184c356c72849af0e5d0c8187049cd6f15f67831e0",
     "paragraphs": [
       "Para tener más variedad al crear, necesitas recetas. Se obtienen de encargos o en la Tienda de grado."
     ]
   },
   "npc_mapShip_g2.004": {
     "source": "a28d5cbd0c7c3a70c2a88b76dd42f259a39adbfe0cfc5323b79e60cf6eac0e54",
-    "state": "draft",
+    "state": "approved",
+    "review": "91efc8b11dea094fceac8315ea3298580b10d4d80849d26bb03f308e50d9d209",
     "paragraphs": [
       "Vaya, se están sumando espadachines bastante fuertes. Así que yo tampoco puedo descuidar el entrenamiento."
     ]
   },
   "npc_mapShip_g2.005": {
     "source": "577c967018c978b8bab99ebf68134eaed61abf2b085eb5547a3c6233722cf571",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e56d2fe2ebf8ec54be9e8611b6915f782608f8c6188ad4d099fd27649d4dcb1",
     "paragraphs": [
-      "Si la profesora Raine está ocupada, en vez de clases nos deja montañas de tarea. Esta vez es muchísima."
+      "Si la profesora Raine está ocupada, en vez de clases nos deja tarea a montones. Es muchísima; tendremos para rato."
     ]
   },
   "npc_mapShip_g2.006": {
     "source": "4e37671ac4b639319357ef3b9c7cbf8f2cdcc62bf21d23b8f13ff2d531a76d2a",
-    "state": "draft",
+    "state": "approved",
+    "review": "68fbc0ba7f97f4587441c06f337bfa4a95fdc1e09f9ca8eec83083e3d258d8d3",
     "paragraphs": [
       "Mmm, el experimento fue bastante soso... Esperaba chispas impresionantes, pero no entendí bien qué pasaba."
     ]
   },
   "npc_mapShip_g2.007": {
     "source": "00eccf6b7eeab44784009f3d28b4bf72d0ac7c1b8218eac104b3be9b34198115",
-    "state": "draft",
+    "state": "approved",
+    "review": "9732a318e48c3e59df9c7beaeaae7ffa913784bb34e1f0846b9528f6d336d1a0",
     "paragraphs": [
       "Las raíces del Árbol del Mundo no se cortan. Si atas muchas bombas a una punta joven, quizá la hieras..."
     ]
   },
   "npc_mapShip_g2.008": {
     "source": "92a836fa66057ea07602498580a6a4af9c4690836fd744285879a1e0fea13234",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8007152b1773238f461fcebbf07a5a165123ed70f844fcfd28a2922ddc2071c",
     "paragraphs": [
       "Presea es de fiar, pero Zelos me preocupa. Es que no toma nada en serio..."
     ]
   },
   "npc_mapShip_g2.009": {
     "source": "0e46fd6536d486827e47871acccb0f403fad2ee0291de66b8456c0dc1efd0afc",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc5d8bdd298ab711eabf8eb9a0b7fd038de66817d4f09d49d265f63b50f69be0",
     "paragraphs": [
       "¡Si tienes tiempo para preocuparte, actúa! La profesora Raine pensará qué hacer. Nosotros, a entrenar."
     ]
   },
   "npc_mapShip_g2.010": {
     "source": "79746afa3bd5b1c693ddf2992634ff627b4f12029ac6cdfee5fe3656e9d11d5b",
-    "state": "draft",
+    "state": "approved",
+    "review": "64649f9fd4b47843bb38441c35245ab67b9575c7e6ef4c242f2d01c4c65242ab",
     "paragraphs": [
       "Dicen que Panille va a pescar salmón en Galette. Je, je, ¿qué plato preparará?"
     ]
   },
   "npc_mapShip_g2.011": {
     "source": "aa5a0c9a6c777208756b794d0c471d2dd700b58373ba5d2d546dc2e0ac03517d",
-    "state": "draft",
+    "state": "approved",
+    "review": "e97d26620a6053b59622110c245111304428ca4434cbbeaff877ea02b452b397",
     "paragraphs": [
       "¿La luz del Descender? Yo no puedo verla, pero Colette dice que sí. Así que yo creo que esa luz existe."
     ]
   },
   "npc_mapShip_g2.012": {
     "source": "0745474a59397670020daf13701172adbcd9e7fe4ff51dc2b7e974c1bde7d99e",
-    "state": "draft",
+    "state": "approved",
+    "review": "9a466843ba1aa184daade9152204d2c153ca913f573b6efdeba11aeca2e72760",
     "paragraphs": [
       "Colette se tropieza mucho. En Gokumondou, no la apures demasiado, ¿eh?"
     ]
   },
   "npc_mapShip_g2.013": {
     "source": "02a04a5e9ea681742998fc89445d2c3424d0f462c03683f59117b12754d2f56a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2ece25ddbaea1fe480968d89e12f62c42c595f7624a18ffb72ced0f67fffb4f5",
     "paragraphs": [
       "Creo que Victor será un gran artesano. Colette me mostró lo que reparó, y tenía calidad de profesional."
     ]
   },
   "npc_mapShip_g2.014": {
     "source": "d2f73cb3b6e9cc23ad88fab105ee0f370b0cbef57d2e1facc34ac87ae8f8cbc3",
-    "state": "draft",
+    "state": "approved",
+    "review": "7950bce4b35da1e428019427942e2a8b6448cebba826b31ffba3bc1dcc576707",
     "paragraphs": [
-      "A la profesora Raine le volvió la fiebre por las ruinas. Lleva un rato en el laboratorio mirando un fragmento raro."
+      "A la profesora Raine le volvió la fiebre por las ruinas. Se pasa el rato en la Sala de Ciencias mirando un fragmento raro."
     ]
   },
   "npc_mapShip_g2.015": {
     "source": "22e079576ed29df4cca5ca1e3406d137196d89463951830d35dadd648a220f3d",
-    "state": "draft",
+    "state": "approved",
+    "review": "5ddc67f3c8b75eea68ce440363afab16f6092e78ac3e0ccb3ad0dabe87c1cd17",
     "paragraphs": [
       "Le pedí a Philia una pista para la tarea de la profesora Raine y me dio diez libros de referencia... ¡No puedo leer tanto!"
     ]
   },
   "npc_mapShip_g2.016": {
     "source": "4ae60abc881d01f9b056c0cce84dc3821e9810024c46756dc2b837d7df84a831",
-    "state": "draft",
+    "state": "approved",
+    "review": "d6639ec3e4d6e61f8cc36c3f9c6bf65d34efce052cec94b1ebccbdc13b591c77",
     "paragraphs": [
       "En Nappage, la profesora Raine era la más lista. Pero hay estudiosos más raros e increíbles que ella..."
     ]
   },
   "npc_mapShip_g2.017": {
     "source": "fbc16fa3d134e08f9b5ddef69b018f407952154560c47259c176931d1fe7bb62",
-    "state": "draft",
+    "state": "approved",
+    "review": "b428f0e2a7d9bf881336395d96a5e629dd2863a3f6f8e17d4da494de2a42f840",
     "paragraphs": [
       "Este gremio va de lugares calientes a fríos. Ir a sitios poco familiares consume mucha energía."
     ]
   },
   "npc_mapShip_g2.018": {
     "source": "715ea07b43330d5a0210db0d8584739c324af446c0c1fb3d7bc74004db2317ff",
-    "state": "draft",
+    "state": "approved",
+    "review": "c66f9a24436cda68cd3d0664424744a3d26e8bca57e8edba940f0918602bd8b2",
     "paragraphs": [
       "¿Traje de buceo? Con eso no se ahogará, así que incluso la profesora Raine, que no sabe nadar, estará bien."
     ]
   },
   "npc_mapShip_g2.019": {
     "source": "9e993fc3e28b41d14f9a5c08b2dfd941abfccaca6d89ee182977923751559a8e",
-    "state": "draft",
+    "state": "approved",
+    "review": "9eb390b74d2d8273a84ecb8540eaeb5f708bee27908658989ee22f533f6d948d",
     "paragraphs": [
       "Kratos siempre le encuentra defectos a mi espada. También me da consejos, pero es un poco pesado."
     ]
   },
   "npc_mapShip_g2.020": {
     "source": "0975ae167b6ad033a5a8d62e6fc885b9ee3dcca8bc601179f6d0ff553bc5c46a",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f48e60151bf5551d81a699fbe038d767bd8f6078bd3feb20b7832cf714ef8d1",
     "paragraphs": [
       "Genis estudia incluso en momentos como este. Será que a mí la cabeza no me pasa a modo estudio si no es en clase..."
     ]
   },
   "npc_mapShip_g2.021": {
     "source": "6168696ab1c96b186793430124f734ec34beca7b5eca2271d1df5bfdae3dff3a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2df88acbd599607edc4550d8128087955c9ab6280b5dff36fde7724f456841dd",
     "paragraphs": [
-      "Al ver a los profesores tan ocupados, ojalá hubiera estudiado lo suficiente para ayudar un poco."
+      "Al ver a las profesoras tan ocupadas, ojalá hubiera estudiado lo suficiente para ayudar un poco."
     ]
   },
   "npc_mapShip_g2.022": {
     "source": "0951e76fc21b8c3c2a05fd6293250aa52e62c86433cd04abf61bed010e28af62",
-    "state": "draft",
+    "state": "approved",
+    "review": "ab08e0a49d349ad6d477a1d7335739f675062935825133a8949ebf1ece05ee24",
     "paragraphs": [
       "Por fin la flor del eco se calmó. Pobre Ruca, qué desgracia la suya..."
     ]
   },
   "npc_mapShip_g2.023": {
     "source": "ed96a3d44f346478934ec74fb633c7fba27b323c9f9e53507c065a891bfe81b5",
-    "state": "draft",
+    "state": "approved",
+    "review": "5b5e6f3e007aab8fea2e559b8c526100ccc6566089c453169497b842e8eed8cf",
     "paragraphs": [
       "Hice varios combates de práctica con Leon. Es delgado, pero bastante fuerte. No se puede juzgar por las apariencias."
     ]
   },
   "npc_mapShip_g2.024": {
     "source": "17351e5caa8e97aa0cf62fe391682cb21201f51b127020199cdb19f73f6a864d",
-    "state": "draft",
+    "state": "approved",
+    "review": "2add1eadad088f1d0323eaffb9226b0651b38c8d4e08c6056d0e936fc6d53593",
     "paragraphs": [
       "Ah, sí, eres el Descender. ○○, qué fastidio que la gente te guarde rencor aunque ni siquiera recuerdes tu pasado."
     ]
   },
   "npc_mapShip_g2.025": {
     "source": "a9e64a50a2a3ef8db64f14ba93700e1701ab166cc27992e57c04904e732f405f",
-    "state": "draft",
+    "state": "approved",
+    "review": "89d65b3a788f793e2928ba5f08ce9244a429258334f1c226c525aafe8d1431de",
     "paragraphs": [
       "Yo creo en la profesora Raine. ¡Seguro que todo sale bien y el Árbol del Mundo se recupera!"
     ]
   },
   "npc_mapShip_g2.026": {
     "source": "0262ba5c2f17f16bde0391a4c322526a21af6805de480a01cab582b813134b59",
-    "state": "draft",
+    "state": "approved",
+    "review": "303e3995bb60e1b51e1d2bcd6ca1b1595557129eff386c1b9287bfa180ad7c2e",
     "paragraphs": [
       "Últimamente tienes mala cara. Deja que Panille te dé de comer mucho."
     ]
   },
   "npc_mapShip_g2.027": {
     "source": "a236e4304dd6d199ccb6672c21faa23ac1b22353a74394d7331cb584f5d05710",
-    "state": "draft",
+    "state": "approved",
+    "review": "ad8ff18da6bdf16db6b35fd924fef3cf6a232415ba3e2ddbc9f6185cf404cd43",
     "paragraphs": [
       "¿Reparar Niata Monad? Se me da bien la artesanía, pero no la mecánica. ¿Será que de verdad debería estudiar...?"
     ]
   },
   "npc_mapShip_g2.028": {
     "source": "96a0234a0f3d5f15228f5ff0be97f7dce7b21b73f9ce388f04e6a251a1994e81",
-    "state": "draft",
+    "state": "approved",
+    "review": "b91460dd6d056f14eb0d4883727fb00a65ff23ae0356539079fec91e5f248094",
     "paragraphs": [
       "Me pregunto cómo estará Noishe. Es mi perro y siempre me sigue. Pero esta vez lo dejé en casa..."
     ]
   },
   "npc_mapShip_g2.029": {
     "source": "c65d36cfac751ee2ca2a6c59c7782ccb53757f0cd243c849be5f940723500adb",
-    "state": "draft",
+    "state": "approved",
+    "review": "46f9da37ac5170a9c8047559c69be27af7582d968befdc7f16018ff9d0508c30",
     "paragraphs": [
       "La profesora Raine me pidió ayuda, pero también me preocupan los amigos desaparecidos..."
     ]
   },
   "npc_mapShip_g2.030": {
     "source": "5046eabc22f5be7d1637278a4b0651f8ede28ae6ab2bddc56d5cd8769214b299",
-    "state": "draft",
+    "state": "approved",
+    "review": "bd2f808b877a840cec3948b4d7df38c20e9cbe036b65885177dca83409b9ea0f",
     "paragraphs": [
       "Para buscar a nuestros amigos necesitamos el poder de Kanonno... Pero nunca imaginé que la debilitaría tanto..."
     ]
   },
   "npc_mapShip_g2.031": {
     "source": "162c219d08d8389244a469ff0042ca6484b5c0d253b8b917e1439e9f4833e731",
-    "state": "draft",
+    "state": "approved",
+    "review": "4f6e7d1d1f22ff7bed81ffa8311da5149c6cfdc3d4d76527f16a34ded7594cbe",
     "paragraphs": [
       "Ojalá encontremos a Anise. Este es el hogar de todos, ¿no? Seguro que vuelve."
     ]
   },
   "npc_mapShip_g2.032": {
     "source": "88e4450c6dd22db6eb301f3a0052e6d3994467c3506d31675d55a9ccfa006942",
-    "state": "draft",
+    "state": "approved",
+    "review": "89fb15ea269a09bb9f35dbd205b9a40f5589d0b98fb9e17d7e0e534ab60c6f54",
     "paragraphs": [
-      "Solo falta una antena... Cuando termine, la profesora acabará aquí. ¿Y nosotros volveremos a casa...?"
+      "Solo falta una antena... Con eso, la profesora acabará su trabajo aquí. ¿Nosotros también volveremos a casa...?"
     ]
   },
   "npc_mapShip_g2.033": {
     "source": "55cf782b01ee21ee67ea194a720e1f435ec617fe28a38609cd63db1d6b1da89e",
-    "state": "draft",
+    "state": "approved",
+    "review": "3fcb412ba405f31389ce58b72a2998619a2bff1010e8817cb54dd8fec6917ee1",
     "paragraphs": [
       "Pronto todo quedará resuelto. Hay que reconstruir Nappage, pero también terminará nuestra vida aquí..."
     ]
   },
   "npc_mapShip_g2.034": {
     "source": "3f46db3b7866f976959b2a90aa270f2569527065f8a92e0296641cef38c0d05d",
-    "state": "draft",
+    "state": "approved",
+    "review": "414e46a9f661d1e93781bdb3685b726ea8b02ac130591c87510590e8efc2d131",
     "paragraphs": [
       "Quizá la negatividad que generé alguna vez también bloquee el camino al mundo de los espíritus... Maldición."
     ]
   },
   "npc_mapShip_g2.035": {
     "source": "1fb847d1cd8713091b5c3ca8da30310d098515991ef38899afc61d68fe4f21d4",
-    "state": "draft",
+    "state": "approved",
+    "review": "53fb8f76e9617049cd39cf3f282bfeedab9106c0b8f0328cfd4bc1720d063d3d",
     "paragraphs": [
       "Eliminaremos la negatividad y salvaremos este mundo. Aunque tú no lo hagas, ○○, yo lo haré. ¡Lo salvaré!"
     ]
   },
   "npc_mapShip_g2.036": {
     "source": "c52c814876c58965a38ff87134958720ad5f7c4c8dfacc2d65a8706546462c44",
-    "state": "draft",
+    "state": "approved",
+    "review": "5aa3f89f5621d97f05f8fe5ff6f01d447d1eaaf67159dbad35517446b73eb597",
     "paragraphs": [
       "La profesora Raine tiene tiempo y dará clases mientras trabaja aquí. Aunque las clases no hacen ninguna falta..."
     ]
   },
   "npc_mapShip_g2.037": {
     "source": "f51bed64c0fbf6f6b4aa8ea04a8c0dab91214fe55eee26dc305f7b52e91dceda",
-    "state": "draft",
+    "state": "approved",
+    "review": "7505391a4a1c07be2871ee3581f0e5f4a07f1a79102c4400463e42fef3425ddc",
     "paragraphs": [
       "¿Qué será...? Veo una luz extraña alrededor de ti, ○○. Es la misma luz que tienen mis alas."
     ]
   },
   "npc_mapShip_g2.038": {
     "source": "5000e33ccb45742ae935895dbdbed7bea832c29d17414cf741e50079b093b967",
-    "state": "draft",
+    "state": "approved",
+    "review": "bc4d29fc42b7b1324d9bd026c300e137e3119b98a1d4196faa3de81e436fa479",
     "paragraphs": [
       "Si te quedas sin salida, sigue trabajando con calma y estarás bien. Además, quizá convenga conocer a mucha gente, ¿no?"
     ]
   },
   "npc_mapShip_g2.039": {
     "source": "9ab3435dab0d90f8dd01c6b64fc94c4af480814ce603747107da0db02717b1ac",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bc31bdbf70733cbdbf442e185f3e2b1c671cf5c30df30d5f689374ef88a190c",
     "paragraphs": [
-      "Si mantienes presionado × al lanzar un hechizo, puedes seguir lanzándolo y soltarlo cuando quieras para activarlo."
+      "Si mantienes pulsado × al lanzar un hechizo, sigues con el conjuro y sueltas el botón cuando quieras para activarlo."
     ]
   },
   "npc_mapShip_g2.040": {
     "source": "73717b9cc198e959bb3db0f64e749c9d8d97868786f34f0fa909561a70998006",
-    "state": "draft",
+    "state": "approved",
+    "review": "a145795deb6727363db6496add860e2170d6fcfba809d79d373c1db6b516d8eb",
     "paragraphs": [
-      "Si tienes recetas de producción, no tengas miedo de fallar y ponte a producir una y otra vez."
+      "Si tienes recetas de creación, no tengas miedo de fallar y ponte a crear una y otra vez."
     ]
   },
   "npc_mapShip_g2.041": {
     "source": "4de07b3a157a5b5c329dbf6aaee3d70b843b7f2b996b73e16d49667f97d23c46",
-    "state": "draft",
+    "state": "approved",
+    "review": "42a608979380e4d9e20899cddeaee6f27da6f4d167b0a96e9f51deda10a56088",
     "paragraphs": [
-      "Lloyd dijo que las recetas que piden mucha habilidad de producción fallan, pero que tu destreza sube igual."
+      "Lloyd dijo que las recetas que piden mucha habilidad de creación fallan, pero que tu destreza sigue subiendo."
     ]
   },
   "npc_mapShip_g2.042": {
     "source": "5814ceb06bca919b089a2e43f690b458114a63519f2a4cfb284d82dc8d8858a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "5be1d7e89e26b56d2017194899fee38390ad530145ef88ff11be72dcd302f338",
     "paragraphs": [
-      "Rosette y Nappage están cerca, pero los separa el Nido de Mixomicetos. Me haré amigo de los de Rosette."
+      "Rosette y Nappage están cerca, pero el Nido de Mixomicetos las separa. ¡Aprovecharé y haré amigos en Rosette!"
     ]
   },
   "npc_mapShip_g2.043": {
     "source": "3027416bd2c6c62866cb60a4a2a164efa4809191453f836a79cfeb2ae84b81c0",
-    "state": "draft",
+    "state": "approved",
+    "review": "dfcf9e00083cbec95521f132304f61a40c9d56830289974b7e8c3209765edb25",
     "paragraphs": [
       "Estoy haciendo la tarea que nos dio la profesora Raine. Ahora le estoy explicando a Lloyd."
     ]
   },
   "npc_mapShip_g2.044": {
     "source": "5da7922860adfe880a7186092e133f4285030f8238a0c37be1bdda8397e5c090",
-    "state": "draft",
+    "state": "approved",
+    "review": "eaea217285ba0541302a72ced74bb31ac7d0f6b4c07ebbbaf3d8314c0bed7c77",
     "paragraphs": [
       "¿Estarán bien Lloyd y los demás? Ojalá el experimento salga bien y vuelvan pronto."
     ]
   },
   "npc_mapShip_g2.045": {
     "source": "f6cebe35612ac139c960a93de67c12ed19da1f19dbfd2124edb21f0b6cf0efb3",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b0c16af9726d0014b9b4b969f003a1c9182e93af5754e8d827e827daa1d5cdd",
     "paragraphs": [
       "¡Qué alivio que la profesora Raine, Lloyd y los demás estén a salvo!"
     ]
   },
   "npc_mapShip_g2.046": {
     "source": "2ec62b020c5d3a6d8dc4c92a170268dcdfb21f089ce5e8f2953970f8d1b96da0",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e7546eab165040e89c24cf3dad11ae60c3c754ed0dbb3a11a21034d92c8ce30",
     "paragraphs": [
-      "Tengo el pecho inquieto... Si el Árbol del Mundo es herido, siento que podría pasar algo terrible..."
+      "Tengo el pecho inquieto... Si le hacen daño al Árbol del Mundo, siento que podría pasar algo terrible..."
     ]
   },
   "npc_mapShip_g2.047": {
     "source": "223f349968709545c2df97bf0c7a8ee89c87d67b5b132a04db554efd815454a7",
-    "state": "draft",
+    "state": "approved",
+    "review": "dff7d06c170ac3cf63c08cef8c36d8797b2f763a14626ae237b48fd332b9a28b",
     "paragraphs": [
-      "Zelos es de fiar. Además, incluso cuando estoy triste, siempre dice algo divertido y me anima."
+      "Zelos es de fiar. Además, incluso cuando me siento sola, siempre dice algo divertido y me anima."
     ]
   },
   "npc_mapShip_g2.048": {
     "source": "e90bc0f693357d34d6aac9e5ddd558043fc88e93267d1f9d83571afcdb76b6d2",
-    "state": "draft",
+    "state": "approved",
+    "review": "e222f554cee1de4fb258cde348a97ecef63471169363cee00b9996c4ec5494ef",
     "paragraphs": [
       "Aun así, el Árbol del Mundo nos protege. Lo sé. Así que... ayudémoslo también a él."
     ]
   },
   "npc_mapShip_g2.049": {
     "source": "f7959825af27dee2e07b6210ba6692a5707b539887f5bc539b6a523e8fd42ae9",
-    "state": "draft",
+    "state": "approved",
+    "review": "b00e33203599089e98dcf9b26b0b56415bad6ec035908078def678ed39a03115",
     "paragraphs": [
       "En mi tierra, yo debía rezar al maná y a los espíritus. Nunca he conocido a uno. ¿Podré conocer alguno?"
     ]
   },
   "npc_mapShip_g2.050": {
     "source": "fa39a8c4b1dce5ea18a668f3e4daa5ec6f59510aaf3a82c8d5f637194b36d588",
-    "state": "draft",
+    "state": "approved",
+    "review": "e63766b89ef474cb99e8c681d0e3ffd0cfa0665df8e1d6ffb234f54bcef32e54",
     "paragraphs": [
       "Ah, así que esa luz es la prueba de que eres el Descender. Me preguntaba qué sería todo este tiempo."
     ]
   },
   "npc_mapShip_g2.051": {
     "source": "593e019c76e04bf050584be9b4d4adcb4b465e2e399f7dcd6366fc89b8b7b9bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "49eaf49f7e91969f0ef879d3f5d7ec8717bc72cbfdc5fab410ae0e423b3b1acc",
     "paragraphs": [
       "Seguro que la familia de Victor está preocupada. Tenemos que llevarlo a casa pronto."
     ]
   },
   "npc_mapShip_g2.052": {
     "source": "592f3e0dda8185a5ecf51f03125ec706656c349470d18766a86f5eabff9a84cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c336f3b2a37368964681c9f6875d83130337ce821ba73804947a303f40d2dc0",
     "paragraphs": [
       "Ojalá el sueño de Victor se cumpla. No, ¡seguro que se cumple!"
     ]
   },
   "npc_mapShip_g2.053": {
     "source": "ad21369cc4179343c4401db4ad395220799671a89f26c17d31f6d891b0741d65",
-    "state": "draft",
+    "state": "approved",
+    "review": "4016f04631b531ad712beaf1307e94da69e7ef3febe06dd6ee913d0b99aebef1",
     "paragraphs": [
       "Llevé la tarea a la profesora Raine, pero parecía ocupada investigando."
     ]
   },
   "npc_mapShip_g2.054": {
     "source": "3cca50ae13542969e7bdc9d6b38b8a8c108e6514fc2aace302555a2685330867",
-    "state": "draft",
+    "state": "approved",
+    "review": "f53ac789a25e249a8cdeeab09313e5a0b075a4ba7b99798da3540839c3c15263",
     "paragraphs": [
       "Kanonno se ve distraída y sin ánimo. ¿Qué le pasará...?"
     ]
   },
   "npc_mapShip_g2.055": {
     "source": "3b90681a76c13b22da60de77ce08cefbc980c9c43bf654d05e738992d7b394f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "c69251773f67e463d59aba86bf5afbb829b821cda17af310d45c99ed9c5ef5d2",
     "paragraphs": [
       "Lo veo... Kanonno tiene la misma luz que esa construcción que salió del mar."
     ]
   },
   "npc_mapShip_g2.056": {
     "source": "7a63f7b064c1d258eb46102d10c6608c0257c4f9443744dc961565a0c50ef0ff",
-    "state": "draft",
+    "state": "approved",
+    "review": "87dc08dbae21e228536dc29b4441576bbc12ef2a96955e3739905a271df742ac",
     "paragraphs": [
       "¡Vamos a animar a Kanonno!"
     ]
   },
   "npc_mapShip_g2.057": {
     "source": "83334ac9256c3cd2cc19c2840e0cace97a5a8c222c0cc51e66681008a6aa1b4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "1e2db9fe9def511a9c7d5106b77306a1ed9af4cacee25de4b4f54f1f87fe8ece",
     "paragraphs": [
       "¿Qué... podría decirle a Kanonno? No se me ocurre nada que decir..."
     ]
   },
   "npc_mapShip_g2.058": {
     "source": "3e92b3b9be89b051e49ac98c6e0faaf5491ec5a9416512991fb8c0fd80a14931",
-    "state": "draft",
+    "state": "approved",
+    "review": "fc2f997bed803535806098cca5b8a2636ee0b187decdb11de9222b06da5ea586",
     "paragraphs": [
       "Los insectos lunares tienen un nombre precioso, ¿verdad?"
     ]
   },
   "npc_mapShip_g2.059": {
     "source": "02813bff01dab5f176a7d729e9b2805affda089ae47cae84c88b708b89f86e22",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e87404cf635194df96afc3a9dff205e24c43dc3c6d41a8795191d1390603353",
     "paragraphs": [
       "El Despertar de muertos hizo un ruido tremendo, ¿verdad?"
     ]
   },
   "npc_mapShip_g2.060": {
     "source": "d72f0e996f7024c5b55a2bb45ad94f8d8cf3fdd4d00eadcb6c09a1d204be0ad9",
-    "state": "draft",
+    "state": "approved",
+    "review": "a2bf548dedc832533c6f0f560515e0c390c6e187936d18d77ac8eaa3df63fe48",
     "paragraphs": [
       "Kanonno volvió a ser tan alegre como antes. ¡Qué alegría!"
     ]
   },
   "npc_mapShip_g2.061": {
     "source": "f0712bd13d6b30603b6f3ca1e35bd31581f7078c32453457fef5b8052fe87846",
-    "state": "draft",
+    "state": "approved",
+    "review": "a634eda528df8ad466cb77946408e533938d72ba1c276d5afd6dcfeede0ae9ed",
     "paragraphs": [
       "Qué trabajadora es Panille. Yo quedé agotada solo de ayudarla."
     ]
   },
   "npc_mapShip_g2.062": {
     "source": "34f5b557347c5a2ed581dfb62ea68be5ad9d94e295ce45d52bd5169f8a35d04f",
-    "state": "draft",
+    "state": "approved",
+    "review": "36ba2499895db334b8e186adfdd663ef68fb5e8bc282af7ac76f1327bf968bf7",
     "paragraphs": [
       "Si hay cadenas de negatividad, también las hay de alegría. Creo que nosotros podemos crear una."
     ]
   },
   "npc_mapShip_g2.063": {
     "source": "18050bf5c01cd466b557c9c90ce4de01ae09b3d69ad51f57509a172080b14a84",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b8d1c61d904d371da513c61febfec869fb7bb2b26c1fc0735e8871a95c58f9b",
     "paragraphs": [
       "Con el trabajo del gremio se aprenden muchas cosas y es muy divertido."
     ]
   },
   "npc_mapShip_g2.064": {
     "source": "18cb89453fda85741a86e39d733ae680a0afdb56dc10efcb6e73e010ad1631f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1062607bfcbb4ed68b1d9b6ac8ad24c34f479f3ebb5f91bf754dde4621f14c4",
     "paragraphs": [
       "¿No estudias, ○○? Hay profesores de física, historia, química y biología; si quieres aprender, ¡ahora es el momento!"
     ]
   },
   "npc_mapShip_g2.065": {
     "source": "af5ca803ff39f64502e281246995e254b0a2d510425a1929138d624039d44e98",
-    "state": "draft",
+    "state": "approved",
+    "review": "6f40a40f07d9175be0b52458a38b154a0473d0f89d82cacfc513ed6175928230",
     "paragraphs": [
       "El maná puro está disminuyendo... El Árbol del Mundo se está debilitando."
     ]
   },
   "npc_mapShip_g2.066": {
     "source": "f8e88201e7e2d95d60796dd2e8841eccec2aecbc7b33306ceefe113666033fb8",
-    "state": "draft",
+    "state": "approved",
+    "review": "e600ca90f9ff22bca545504820e4b58dc8638a05a69af49b87fcf9785fa51626",
     "paragraphs": [
       "Tu luz de Descender se está haciendo más tenue. ¿Será que el Árbol del Mundo ha perdido esa cantidad de poder...?"
     ]
   },
   "npc_mapShip_g2.067": {
     "source": "56bb0c3a34c9c95e0eaa9da098b9f546c8add2f3e0053a88dcb1828f0cd0e1a7",
-    "state": "draft",
+    "state": "approved",
+    "review": "725a05f6a426b48010f7d6ff1f8cc6b2821bb31121c7dc21dba31010287fe43a",
     "paragraphs": [
       "Kanonno me mostró el cuento que escribió. ¡Estuvo muy interesante! Seguro que será una gran escritora."
     ]
   },
   "npc_mapShip_g2.068": {
     "source": "16d3b31fea2ade4de1021f02d0e869c4504aff8545897da4779ffd9e73612911",
-    "state": "draft",
+    "state": "approved",
+    "review": "a1f26ce4614ee574126958582fd7285d55551ba2ccff1c5bb43b40767089881a",
     "paragraphs": [
       "¿Eh...? ¿Panille se va a convertir en abuelita? Bueno, no, ya es... una abuelita."
     ]
   },
   "npc_mapShip_g2.069": {
     "source": "395ebdf98feca0988b682ceb3300bdf4bbf8d9149f53d400e2b674b317096e6c",
-    "state": "draft",
+    "state": "approved",
+    "review": "4e7ef4ca50d1d2670bd11f87e86ada1e35826946c8304b15016e86042c098bae",
     "paragraphs": [
       "Creemos en Kanonno. Seguro que todo estará bien."
     ]
   },
   "npc_mapShip_g2.070": {
     "source": "2a764041fdb3ec448a2b079aed67536f2fb64f78b3ad5e186da70fe8b653d89e",
-    "state": "draft",
+    "state": "approved",
+    "review": "cf089995883660b159f4b5d6afbec771016e686e87a57dfd561744093022444f",
     "paragraphs": [
       "El Árbol del Mundo y tú, ○○, están haciendo lo posible. Así que yo tampoco puedo quedarme lamentándome."
     ]
   },
   "npc_mapShip_g2.071": {
     "source": "028162ca9f52295cd5c4c4a364a988e71c1131cc6c40c95cd049d76c9a2ed5d8",
-    "state": "draft",
+    "state": "approved",
+    "review": "678f0760675df22324bc9a7994ac0e6f49034759af1ca444e4a8c26324ffc424",
     "paragraphs": [
       "Ojalá el mundo de los espíritus y el humano se encuentren de forma natural, sin antenas. Respetándose unos a otros..."
     ]
   },
   "npc_mapShip_g2.072": {
     "source": "7736bfec07a3c9c46f11e81da4f0c1b44ace94d604d9d9012ba14eab43dadd80",
-    "state": "draft",
+    "state": "approved",
+    "review": "02eb06ff9cacf4fbefe628ccd1898263f00525cedc38e5f22db639baf9ec3466",
     "paragraphs": [
-      "Cuando eliminemos la negatividad, volveré a Nappage. Seguro que allí también hay gente con problemas..."
+      "Cuando eliminemos la negatividad, tendré que volver a mi pueblo, Nappage. Allí también habrá gente con problemas..."
     ]
   },
   "npc_mapShip_g2.073": {
     "source": "f7bf57141d35105b98160584f9320782bf72ace5880a18a720c1076faea5609b",
-    "state": "draft",
+    "state": "approved",
+    "review": "536ab0400807d0701e93d126726d82919f96687edb4e570ff13213952f47e3a7",
     "paragraphs": [
       "Siempre miras hacia adelante, ○○. Kanonno me lo dijo. Dice que siempre le enseñas a mirar hacia adelante."
     ]
   },
   "npc_mapShip_g2.074": {
     "source": "4f35d54120537f1fdef8b8dcf0a6cf275268e4ccefe2ad817739416220ec5f5a",
-    "state": "draft",
+    "state": "approved",
+    "review": "b7890003a08195a2f7edcc1317405950b5a98eac6d737fcd5876e23684272d72",
     "paragraphs": [
       "El lugar al que fluyen la negatividad y Gede no es un mundo donde esté totalmente solo, ¿verdad?"
     ]
   },
   "npc_mapShip_g2.075": {
     "source": "356d1b883674487b103e272d9c9e21eca4d2ae7827141958a71d34c4afb52ff7",
-    "state": "draft",
+    "state": "approved",
+    "review": "11052c07e29fac4690664447d2426bccca7823b5962a99c4f938a0dc225f8f57",
     "paragraphs": [
       "Panille está más animada que antes, ¿no? Querer a alguien da una fuerza increíble."
     ]
   },
   "npc_mapShip_g2.076": {
     "source": "bcdd3911a958d7b4dab0c67ae4dbc4e1f56bc7053ccf2ab9826812460bbd643f",
-    "state": "draft",
+    "state": "approved",
+    "review": "68ae0e9a22511adbb966efb6bc0ea59f2a2869ee4043e4d1a67667465edf3af5",
     "paragraphs": [
       "Hechizos y artes tienen un \"elemento\". Si luchas pensando en él, llevas ventaja. Usa bien los objetos que lo revelan."
     ]
   },
   "npc_mapShip_g2.077": {
     "source": "f379c136f5e6cc9523d88fc8cc8683083bd033bbc5d261a6c9aec0de7c62ae58",
-    "state": "draft",
+    "state": "approved",
+    "review": "00b48c43e11ea5c7dc8b7d411046753d8f8f751be5cdac108e9d61ae9f3cf67e",
     "paragraphs": [
       "¿De qué tamaño será la demostración?"
     ]
   },
   "npc_mapShip_g2.078": {
     "source": "6df14d232d1c606b9978a3840e49de59d0a5b9bc4fd010bdb7b9603ce8a08671",
-    "state": "draft",
+    "state": "approved",
+    "review": "52ec227a95774c6c79af56ef92579249a4a65dda029c228d67f998d9e1f605de",
     "paragraphs": [
       "¿Que una montaña entera desaparezca así? ¿Y que el ralva tenga tanto poder destructivo...?"
     ]
   },
   "npc_mapShip_g2.079": {
     "source": "2a22bce01af27629dacd9cad6e598fc04e811f4a3a6649bd82204d6bd7a99ca8",
-    "state": "draft",
+    "state": "approved",
+    "review": "af352e46c14aa028d16492d81ba9687cdbd2cd6962c6f635f8205fec42477cb3",
     "paragraphs": [
       "Así que también están usando ralva en aldeas además de Nappage... Supongo que sin comprobar su peligrosidad."
     ]
   },
   "npc_mapShip_g2.080": {
     "source": "3c40de085d9b637a0eae495ff757b30ca870d73182dcb28e96b02262e61219d6",
-    "state": "draft",
+    "state": "approved",
+    "review": "48c596d61820ee9fa580da83b5017d8b48a4effa0927084be21af0b66b64cd4e",
     "paragraphs": [
       "Si al menos supiéramos qué es el ralva... Ahora mismo no tenemos nada con qué convencer a la gente."
     ]
   },
   "npc_mapShip_g2.081": {
     "source": "0d585fc54737e4ce54db8f5869e75cf261c1d1ede8285cd6c350cd60bcb9e3f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "c3fd401d032c8f466be9242dedd9fc64bb8108048f75e173e69cc602c4dbf19b",
     "paragraphs": [
       "Aquí hay pocos libros. Debí haber traído alguno."
     ]
   },
   "npc_mapShip_g2.082": {
     "source": "84fc41bd30d7dfeb2fa433cccc02b8e0ab636c99de8d9a2cebe4f28202960f86",
-    "state": "draft",
+    "state": "approved",
+    "review": "4055f154efa2dd155bc96db22cf47f15f7af66bf2daaf6f0df031f5562ba95ec",
     "paragraphs": [
       "¿Generar ralva...? ¿No será peligroso? Después de ver esa demostración, la verdad es que..."
     ]
   },
   "npc_mapShip_g2.083": {
     "source": "ea8568c454712dfe345c103b839831af34db2e6ae241157f9d9272c29e01c023",
-    "state": "draft",
+    "state": "approved",
+    "review": "a606f9fd1d674b2f7979d8f02902ec7f5c047c0c8be967b9abdfa0a7effe3608",
     "paragraphs": [
       "Ay... Así que mi hermana todavía quiere hacer el experimento."
     ]
   },
   "npc_mapShip_g2.084": {
     "source": "b041943d6e91b3312757997f8979c9b44299225913a8358de722d889f4b53ce4",
-    "state": "draft",
+    "state": "approved",
+    "review": "e209dafd032f9ba8d8d73541cc3a58d48e10dfb364b988995a95afc1610890dc",
     "paragraphs": [
       "Vaya, ¿todo eso pasó mientras no estábamos?"
     ]
   },
   "npc_mapShip_g2.085": {
     "source": "3d50557a365724a63877cd5e139edb09b8564b53c7b30d18ef53723a79f1b1cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "4afcb86da017218c83294920e1ceadf3b4e3645f3b382c14e3557f2b96aa26a5",
     "paragraphs": [
       "Esa tal Harold... si alguien así se volviera mala, sería lo más aterrador... Es imposible predecir lo que piensa."
     ]
   },
   "npc_mapShip_g2.086": {
     "source": "c683c982fe277085eb2656ca00a69e3af4d1bf5c4cf2903fdc4b442675c5aaf2",
-    "state": "draft",
+    "state": "approved",
+    "review": "8d937642931a932d7d6d84d9d4e146bed10db643e9dc4e772f038046a1e2e039",
     "paragraphs": [
       "¡Si te llevas a Presea, no dejes que se haga daño! Ay, cómo me preocupo..."
     ]
   },
   "npc_mapShip_g2.087": {
     "source": "2fe03bd97f2da043cc376e54d1f9aad681babff96ca421bfbd070fe90d00d3fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "f317989f4d14f9e7ecbae03240f8397b03e127c4014cee2a3d7ad726a11180f8",
     "paragraphs": [
       "Mi hermana estaba pálida..."
     ]
   },
   "npc_mapShip_g2.088": {
     "source": "06941e4ccefadd5f9bd1ebc8b95c5d805d6e27a48ebd19f517a859810ec76627",
-    "state": "draft",
+    "state": "approved",
+    "review": "73f28e9d944d3d4a85e972523768a5e5e452f19ea854ccbb1fbe03844f9f61ad",
     "paragraphs": [
       "En un momento tan grave, ¿cómo puede Harold estar tan tranquila...? No lo entiendo."
     ]
   },
   "npc_mapShip_g2.089": {
     "source": "28f6a2bc2814f0d8ad5accdd21531eb0f0f7aecd938ece147f59fa0588271e34",
-    "state": "draft",
+    "state": "approved",
+    "review": "b09b82ab708200bb5b6f99c2913c097bd16f634dc988a6f6c5488f32b20583f4",
     "paragraphs": [
       "¿Espíritus...? Solo se habla de ellos en costumbres rituales. Me cuesta creer que existan de verdad."
     ]
   },
   "npc_mapShip_g2.090": {
     "source": "f24a69b0a4aa7da38f904f04a857201de65d994e0185f3de1b4e562c0cd5adec",
-    "state": "draft",
+    "state": "approved",
+    "review": "0ec0c20b326505a8564ca9a592153a512efabb361f01cb204f4b97d766ee3d9f",
     "paragraphs": [
       "Tengo que hacer mi trabajo, pero también tengo que ayudar a mi hermana..."
     ]
   },
   "npc_mapShip_g2.091": {
     "source": "6497a65470ea0b8b6f86d731d4f9ecffa78a3310d956d968a53e490e935b1039",
-    "state": "draft",
+    "state": "approved",
+    "review": "f7353ef3c0dcf16492483ab4c80a9396a236125673ec06074ed43c7db2a63555",
     "paragraphs": [
       "¿Tú eres el Descender, ○○? Ay, eso no es justo..."
     ]
   },
   "npc_mapShip_g2.092": {
     "source": "4f6384d88d359eae9c52f7a1ec9e37252248e5c99382f801ede4b6172ec66189",
-    "state": "draft",
+    "state": "approved",
+    "review": "fff3576de1afbaed30d31da9db41a931471750e9c353be644f8780a180bcaf14",
     "paragraphs": [
       "¿Gokumondou? Siempre quise ir al menos una vez."
     ]
   },
   "npc_mapShip_g2.093": {
     "source": "f8941f349937dc493ca68a005a3d912f9e701f70acd81472323f380fd1fe7ecb",
-    "state": "draft",
+    "state": "approved",
+    "review": "94d76919eb23834e5917e60b19a44ad5c8fc820fa1cdf41ad273848b27804bdd",
     "paragraphs": [
       "Oye, ¿no tienes algún poder especial por ser el Descender? Ya... Así que no lo sabes..."
     ]
   },
   "npc_mapShip_g2.094": {
     "source": "9d53a65ac44a6005bcf5d7a79875fde6f00f2743916ad7cc3e04a6dbc02ace56",
-    "state": "draft",
+    "state": "approved",
+    "review": "b15e9e4401343662a86c400e98cf50e3d7a655ba5374576aeb11979b587c6461",
     "paragraphs": [
-      "¿Eso será... unas ruinas? Ya sabes, lo que salió del mar. Creo que podría ser otra cosa, no ruinas."
+      "¿Eso será... unas ruinas? Ya sabes, lo que salió del mar. Creo que no son ruinas, sino otra cosa."
     ]
   },
   "npc_mapShip_g2.095": {
     "source": "0f57014a00d246df3428981a8b146ae1455a39d83d4218d5c592f453bf9f9ca2",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa1fd9c64c44019e6bb5438630a27d3385e1dd9763a7de2d0bf7b19bff4308e7",
     "paragraphs": [
-      "Se nota que Niata Monad no es unas simples ruinas. Porque mi hermana está actuando de forma distinta a lo habitual."
+      "Se nota que Niata Monad no son unas simples ruinas. Es que mi hermana está actuando de forma distinta a lo habitual."
     ]
   },
   "npc_mapShip_g2.096": {
     "source": "53d769fb2f33400cdd82362734a89c933871c08d3de32acdd52de0a866d08ee2",
-    "state": "draft",
+    "state": "approved",
+    "review": "25f6f292dffe4ea7e4411ea44a5ce9a2dc3b3950925ccf87ef133887eafc4197",
     "paragraphs": [
       "En la cubierta... escuché sin querer. Eh... la conversación de Kanonno y Panille... No debí escuchar... Hice mal."
     ]
   },
   "npc_mapShip_g2.097": {
     "source": "7c47d961df3ab31454984bba5a034e779cbe2d657b7066c56f5363c3a10bcf05",
-    "state": "draft",
+    "state": "approved",
+    "review": "017ddda7ace800aa9fe9565366b3c2ba289df930a0227ee7b0bfc2d08b4277ff",
     "paragraphs": [
-      "Sin lazos de sangre y entre razas distintas, también hay vínculo de madre e hija. ...Hablo de Kanonno y Panille."
+      "Aunque no compartan sangre ni sean de la misma raza, hay un vínculo de madre e hija, ¿no? ...Hablo de Kanonno y Panille."
     ]
   },
   "npc_mapShip_g2.098": {
     "source": "b39257b0a832d9325df00391545c089fb81c60420ac1025aaca79246c5b8916c",
-    "state": "draft",
+    "state": "approved",
+    "review": "a61f678d3a10a035aee47a2e4b8a185fe1cfe5edc8adecadc6ab8478ec39a581",
     "paragraphs": [
       "¿Mi hermana también perdió la calma...? Seguir lo que dice Niata sin pruebas de que funcione..."
     ]
   },
   "npc_mapShip_g2.099": {
     "source": "a161b242a69d91c7ff3b14573f34380a3b5e463c2a84442e2e0869adb3820dbd",
-    "state": "draft",
+    "state": "approved",
+    "review": "ac8b87f283e8263ba138e20c37c5a9c8a13e6d082b3ed040b7c08c610330308d",
     "paragraphs": [
       "El musgo triluz no crece todos los años, ¿sabes? Ojalá tengamos suerte y lo encontremos..."
     ]
   },
   "npc_mapShip_g2.100": {
     "source": "cca51d041f1a1ad26bc44590697e9b6163d1af62bf0acb7ddfa8180632f17ea8",
-    "state": "draft",
+    "state": "approved",
+    "review": "e638a0c7331ed2f7f2991ad922d2c07c49a8c59822483d27dd5d6ea3c08f991d",
     "paragraphs": [
-      "Qué bien que encontramos musgo triluz. Llevaba tres años difícil de recolectar y su precio estaba por las nubes."
+      "Qué bien que encontramos musgo triluz. Durante tres años fue difícil recolectarlo y su precio estaba por las nubes."
     ]
   },
   "npc_mapShip_g2.101": {
     "source": "b7e20620a9372daa99feb6c7da38607c86584bbdc5da052be11f2ac47146db21",
-    "state": "draft",
+    "state": "approved",
+    "review": "55db841c08905573629b4ff08cb40e4016d1cdfe505af495341ee6e05dcc7b60",
     "paragraphs": [
       "Philia me trajo muchos libros de biología, así que no me aburriré por un buen tiempo."
     ]
   },
   "npc_mapShip_g2.102": {
     "source": "60d925a92623175ad1c17b92c2c659344f1c401ffb327867a33f8ee962697e88",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe02fdfccc5ec4fcedd7ae2fcd58369e14f29fad24e0a9d8fbcef2d329fd3f48",
     "paragraphs": [
       "En la cordillera de Mezcal caminas sobre las nubes. El aire es escaso y hace frío; si te descuidas, te agotas."
     ]
   },
   "npc_mapShip_g2.103": {
     "source": "14e19a74672a9d2178b3d0b1d29c75a2be331d282eef7216a5b2c3cbc7444c48",
-    "state": "draft",
+    "state": "approved",
+    "review": "20386ed0abe9f889fc663956de54029111e59ce7ce6ff7db2f91b883c7676710",
     "paragraphs": [
       "No pensé que fueras a desmayarte... Siendo el Descender, la verdad es que no es como en los cuentos."
     ]
   },
   "npc_mapShip_g2.104": {
     "source": "e70af3d32f02ef4d66cd2b9e02464fe472c3e84a9cbb10bd29cac8f901c05490",
-    "state": "draft",
+    "state": "approved",
+    "review": "958ef323877fdf17607a124ad93126e40c5ce2a88f2e87512c0572554208e305",
     "paragraphs": [
       "La verdad, no termino de entender qué tiene de increíble ese tal Janis..."
     ]
   },
   "npc_mapShip_g2.105": {
     "source": "ee73b71325f8806487c415f753073b72cc1038dc003d96ef59892ba5a010cbed",
-    "state": "draft",
+    "state": "approved",
+    "review": "51d08ec1c6534621ff54682d1c4da20f57653af47c3c8783b60a901d8041ba1d",
     "paragraphs": [
       "Supongo que los estudiosos deben ser flexibles... Pero Harold y Janis son demasiado flexibles."
     ]
   },
   "npc_mapShip_g2.106": {
     "source": "517eb0f55b33a8a1f6664a7d6199cd236f782519d3a809db7ffbcd00f401d20b",
-    "state": "draft",
+    "state": "approved",
+    "review": "78acf30391115260e3a6980c2776a4d5f3125aecbf402bfcd388382f937cf88a",
     "paragraphs": [
       "¿Qué pasará con el Árbol del Mundo? Bueno, supongo que el resultado saldrá pronto..."
     ]
   },
   "npc_mapShip_g2.107": {
     "source": "6e6c123c82503f1aaf177813cc35c0d6ff7bb3310732357bf2d9f15cdc435a1a",
-    "state": "draft",
+    "state": "approved",
+    "review": "7df33251bbee874f0d7973dece51345450d08a1ec93d050c582c09e7c15b6613",
     "paragraphs": [
-      "Mi hermana se veía aliviada por primera vez en mucho tiempo. Seguro estuvo tensa hasta que el Árbol se recuperó..."
+      "Mi hermana se veía aliviada después de mucho tiempo. Seguro estuvo tensa hasta que el Árbol del Mundo sanó..."
     ]
   },
   "npc_mapShip_g2.108": {
     "source": "22077b269d08d0620e44703da096e74544f0923d5c8fceebbeae1adc5c6d9b33",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ba1668eeb3c28ab2eb501e93c969f4a06f4693000fe21434bf95cd7d7ef722d",
     "paragraphs": [
       "Oye, si tuvieras recuerdos, ○○... ¿crees que sabrías de la antigua guerra por el maná?"
     ]
   },
   "npc_mapShip_g2.109": {
     "source": "4194cd2e46bae1255a7c9105a61bdd1b0aa0b09803e035f36827352b8db85046",
-    "state": "draft",
+    "state": "approved",
+    "review": "c3da3aa0b0cdcbed8b733758491ab0f8a7033a204252fcd107e49430a5300aa7",
     "paragraphs": [
-      "¿Se fueron...? ¿No será que las tres volvieron a casa, sino que de verdad desaparecieron?"
+      "¿Se fueron...? ¿Así que las tres no volvieron a su casa, sino que de verdad desaparecieron?"
     ]
   },
   "npc_mapShip_g2.110": {
     "source": "38bc58356e7e9bcbeeef846c316d2c7535974796d1de648685d37f1ee654826e",
-    "state": "draft",
+    "state": "approved",
+    "review": "43a20e654ed34218de3199afa4d5ce44728d4c94f481abbc2beb5be2e9d63d9c",
     "paragraphs": [
       "Yo también... habría querido una mamá como Panille. Es que acepta todo, en cualquier momento."
     ]
   },
   "npc_mapShip_g2.111": {
     "source": "0aefe18258c1f51d060795ef30ab82af711cc4f2e28e34aaa354d749e1745e24",
-    "state": "draft",
+    "state": "approved",
+    "review": "126068358f98b0d1854ff29b2ebd9710103f70021e9c904d73885ae1b4c58c2d",
     "paragraphs": [
       "¿El otro mundo que se ve desde Gokumondou? Da un poco de miedo. Es que el otro mundo es el más allá, ¿no...?"
     ]
   },
   "npc_mapShip_g2.112": {
     "source": "0bb9c0a908fae94e85b0e2b3ad5b178fa5381b6b83262e52bf0e9d2d492d7451",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9064e03108aacccd064889401abae45b94af488c97d5bc33f95ac0fb55a07b0",
     "paragraphs": [
       "Ayudé a hacer la antena, y es más un ser vivo artificial que una máquina. ¿Niata Monad estará construido igual...?"
     ]
   },
   "npc_mapShip_g2.113": {
     "source": "af2c10fef03ee5e1584cf7d2d947c9dba7fc899a33bea71df73f0488122e2e3c",
-    "state": "draft",
+    "state": "approved",
+    "review": "a67ff03adbeccdaa3e59aaaab333fb348decd9ade724514673c78459f6ca40ac",
     "paragraphs": [
       "¡Lo lograste, ○○! ¡Con esto desaparecerá la negatividad de todo el mundo!"
     ]
   },
   "npc_mapShip_g2.114": {
     "source": "1664fe3929cd8656ab819c72fb23fbbbf5906ab690f6d19c45b03416be6e912d",
-    "state": "draft",
+    "state": "approved",
+    "review": "a71f8bc8634a3ce76ef176821a4cc0660fe410e2fbae2759808cf9e7a91d0583",
     "paragraphs": [
       "¿De verdad... podremos resolverlo? Sigues igual que siempre. Quizá eso es lo que te hace ser el Descender."
     ]
   },
   "npc_mapShip_g2.115": {
     "source": "320205a8706440e6f50d57ff72ee9d9ecd26a90c80543bd5610b446514e49b03",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a937a8fc14519146e17ee1bf5bb60554377893c54f09ccd61f579e6ba9c0047",
     "paragraphs": [
       "Si lo resolvemos, el mundo y el Árbol del Mundo recuperarán su fuerza, ¿verdad? Pero... ¿tú nos olvidarás, ○○?"
     ]
   },
   "npc_mapShip_g2.116": {
     "source": "65656b7e53199f19fba644efdf3657f015c766ed9f5ce96040edabdf395e95a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "ec59e74556e6bac8194af75c33a8dc8dcde885b30ab127a8522ff93cd5384c6f",
     "paragraphs": [
       "¡Puedes contar conmigo cuando quieras! Mientras no estabas, ○○, ¡me esforcé mucho y mejoré mis habilidades!"
     ]
   },
   "npc_mapShip_g2.117": {
     "source": "1b60cf51432aeac8473057d15215436c4aa0fca9aeaa69bfaa219757ac928249",
-    "state": "draft",
+    "state": "approved",
+    "review": "17b4adfdefdefa80e91fa71feaa4c10aad66c6eb8b1080fd877441e2c71bb7c1",
     "paragraphs": [
       "...¿Qué sucede?"
     ]
   },
   "npc_mapShip_g2.118": {
     "source": "563c04ec82b71992d682b5c9744ecfbb6aa84a1a76b46473a0492ab4281f617d",
-    "state": "draft",
+    "state": "approved",
+    "review": "cbca3f42894bba5c4b1f65e0f9a044a336052b0809141fc490ace75628cba0fd",
     "paragraphs": [
       "Yo... siempre soy así. No se preocupe por mí..."
     ]
   },
   "npc_mapShip_g2.119": {
     "source": "99f8300cecfe985b0266b187d939b05fb3c79a7e3ed93a4f47546d3566275241",
-    "state": "draft",
+    "state": "approved",
+    "review": "2ddf593c381f97b5ed736edd8830c393897dae3ef4b4163eb2d59198719856cf",
     "paragraphs": [
       "La razón por la que estoy aquí... Raine me trajo con ustedes diciendo que me curaría de lo que el ralva me hizo..."
     ]
   },
   "npc_mapShip_g2.120": {
     "source": "24bea4218c0975fe2941ae8c7b74d5b855f153a43044bf191daf793cdffd1fee",
-    "state": "draft",
+    "state": "approved",
+    "review": "6bd4154521169eaf066a2d94ac458db9460a2ff7b1dc569dbcf1f5690be51deb",
     "paragraphs": [
       "¿Podré... volver a ser como antes...?"
     ]
   },
   "npc_mapShip_g2.121": {
     "source": "5a7d3d1d47883a81edd6c34bcb1c6630d27c5573e3660d00268cc03669f16291",
-    "state": "draft",
+    "state": "approved",
+    "review": "264b7d5a1e3124aa2a12e904f25155302fcf7dd1d1900fe7cb8d1cb07a98aef6",
     "paragraphs": [
       "No se vuelva como yo, por favor. ...Debe seguir el camino que tiene corazón."
     ]
   },
   "npc_mapShip_g2.122": {
     "source": "449f08d2ce13ce2ab9b7293368bfbda509fde70a8548ee4860e3074ee7c15856",
-    "state": "draft",
+    "state": "approved",
+    "review": "a1086881bbc930da3e9f6d1b00d99bb8ed9f5819ecba6a401628693e94e22d3f",
     "paragraphs": [
       "Estando aquí... siento calidez..."
     ]
   },
   "npc_mapShip_g2.123": {
     "source": "cbbc974072f82920455aae348f8975c284c762891bf3323ef8b2e7ca3f16d4b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "e8860e16b3c4a128cbcbc4fd6eb6fd560d500631e443f207ec4a8b1ea924475c",
     "paragraphs": [
       "...No permitiré... que hieran al Árbol del Mundo."
     ]
   },
   "npc_mapShip_g2.124": {
     "source": "90984a8cdbbbe3593b29494829c3cd8e5c2ad69802130bf8f4733f51c0d93b1c",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce05139623d791e6bbd10634c3b7a4356b0c2f82eff4cd7a95b24e5311e84640",
     "paragraphs": [
       "El estado de las raíces del Árbol del Mundo... Aún no está confirmado..."
     ]
   },
   "npc_mapShip_g2.125": {
     "source": "1c84bb5c63bbe10c71b3bd4d699f7fb222cf1270ca65fae4fa568cfcd70a2689",
-    "state": "draft",
+    "state": "approved",
+    "review": "45c57ad8d6e15693b757a0fa8ca3dd11f7753d53a78d9108ab009014c7d39b3a",
     "paragraphs": [
       "Lamento... no haber podido proteger el Árbol del Mundo..."
     ]
   },
   "npc_mapShip_g2.126": {
     "source": "b07052ac8909395db78a5acf67fcf87ef0236a60692faa2820c239b348de88ba",
-    "state": "draft",
+    "state": "approved",
+    "review": "d902cd6cfdc8d5e28d2ee6643fb187d12edcb9f4134275773f0f31e90a683c28",
     "paragraphs": [
       "La profesora Raine dice que mi estado va mejorando. Siento que eso empezó... desde que estoy con usted."
     ]
   },
   "npc_mapShip_g2.127": {
     "source": "d35773626e4587d99e3da09c9045717287202abf2c6a154a816210d78a9dd236",
-    "state": "draft",
+    "state": "approved",
+    "review": "7702f6ee87930c8eb8cebfd8bded12088c3c5cc60c18b2a8ac7cf47e1fd3e353",
     "paragraphs": [
       "Esa persona llamada Gede... Creo que debería contárselo pronto a Raine."
     ]
   },
   "npc_mapShip_g2.128": {
     "source": "303d3ef455579583e7add3829f3285e5447ab210137bd6a698b6a675bb451859",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b6b54111bb3e29aa9b3254185671ae9614b04f440264b9c72fc82192d574008",
     "paragraphs": [
       "Es un desafío que todos debemos superar... ¿Podré hacerlo yo también? No, tengo que hacerlo..."
     ]
   },
   "npc_mapShip_g2.129": {
     "source": "2406b705fab906a40e99eb2fb47fb1d4f579357e1b72bb7b8b294cccb98fcf64",
-    "state": "draft",
+    "state": "approved",
+    "review": "b7b5e39dc0b5926cf9e06347fe08d3e50482d588a0b78546c279850bd57c22f5",
     "paragraphs": [
       "Me cuesta recordar cómo era antes. Pero creo que puedo cambiar para ser quien quiero llegar a ser."
     ]
   },
   "npc_mapShip_g2.130": {
     "source": "6312ec461a4773f5f87c7e55082a9e98b9298855600d62699c46e76f4467c53f",
-    "state": "draft",
+    "state": "approved",
+    "review": "f80a3b23d91bd7d7ac9eb884074914db1ad40b93d8e0c6c26ee07f6863c8965c",
     "paragraphs": [
       "El señor Kratos dijo que, si quiero curarme, debo permanecer junto a usted y recibir su luz. ...Eso me dijo."
     ]
   },
   "npc_mapShip_g2.131": {
     "source": "4feedf6c25391b44b96a23a5177313508ac76019d8802c24ab2f122144567142",
-    "state": "draft",
+    "state": "approved",
+    "review": "d5db487f2a2418b54ebf8193d233485fb18454b84d0f65f9494ae55b2ef13fe8",
     "paragraphs": [
       "Al parecer, he mejorado bastante. Asch también. Seguro es gracias a usted..."
     ]
   },
   "npc_mapShip_g2.132": {
     "source": "e8d86bcdb0d52ac9f090ce64da1363a58d83ffab58cc1e5fd72ae6935f9f3293",
-    "state": "draft",
+    "state": "approved",
+    "review": "f2c2a84d53d0052802d1bf2f56cafc80c71383fb1a8b060b743dae0d26312606",
     "paragraphs": [
       "Antes no habría podido perdonar al señor Janis. Pero ahora... entiendo su buena intención."
     ]
   },
   "npc_mapShip_g2.133": {
     "source": "807d3a60bac8a98310857da4823d1c4ebb9706f137d5bfebe4b6be92e32e7220",
-    "state": "draft",
+    "state": "approved",
+    "review": "b37821d00c7014ead022e6fa495f53a88191c512cf060c805c93cf57b2d6e297",
     "paragraphs": [
       "Todos van cambiando. Yo también... pude cambiar..."
     ]
   },
   "npc_mapShip_g2.134": {
     "source": "d7291b7cba4bafb885d7b3f6e1be7eb167c8c3454a2cab0408fa507e8a9dc09d",
-    "state": "draft",
+    "state": "approved",
+    "review": "9b1c6612f792a96598781239fadb713724226672a8821d72f5166f1d5b598fda",
     "paragraphs": [
       "Me alegra que el Árbol del Mundo se haya recuperado... Me alegra que hayamos podido superarlo..."
     ]
   },
   "npc_mapShip_g2.135": {
     "source": "9deef989805443b3589bcc2e2009066a19c6363eb2d6c07bd43d426128b858ce",
-    "state": "draft",
+    "state": "approved",
+    "review": "cec5c10c53029b5d1762d49c494ecdc5642215f93b68d597129cf372b9075c8c",
     "paragraphs": [
       "No, no vi a las personas desaparecidas. ¿Nadie las vio marcharse?"
     ]
   },
   "npc_mapShip_g2.136": {
     "source": "f1ad03e1d96d473fcc2f3fc403bae82be2e7ef228858f55289b975992addfcd9",
-    "state": "draft",
+    "state": "approved",
+    "review": "501578b7054752a69b72f395e3fb461050cb8c4a38ed5634f6603cc64c9d7a32",
     "paragraphs": [
       "...Almohadillas. Las almohadillas de la señorita Panille..."
     ]
   },
   "npc_mapShip_g2.137": {
     "source": "15537004d54bfffdfdbe95f4dd877bc380f2dbfb4cb6955c56b4f9c902eeed54",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d3e99ac3743721372bb7a20afe8ab0490af996ff4d179ecb7e80e5a386ce767",
     "paragraphs": [
       "No poder expresar ni siquiera emociones negativas como la ira, la tristeza o la inquietud... es doloroso."
     ]
   },
   "npc_mapShip_g2.138": {
     "source": "703595fe84298b16416cc7ddc5d42c65785b94afac68424dc4b6c1adfb3e6ebe",
-    "state": "draft",
+    "state": "approved",
+    "review": "074c4bdd8e5e360961addda81f0ac6d174e1d5f4ae1757b55af5406ab4228f11",
     "paragraphs": [
       "Creo que, sea cual sea la emoción, es importante que el corazón se conmueva."
     ]
   },
   "npc_mapShip_g2.139": {
     "source": "cd684785fc442f40d8583e3e3c0afc1cc71fae9566fa21be343c22bcb83f2722",
-    "state": "draft",
+    "state": "approved",
+    "review": "8fdcbfc44bf1f4300c358efd5d0809da4705b905bb87c73470de3f8877179f81",
     "paragraphs": [
       "Quiero brillar como usted. No... viviré para lograrlo. Porque estoy segura de que puedo."
     ]
   },
   "npc_mapShip_g2.140": {
     "source": "1017f7447c3cdace92b832933b39b53eb6fe039f3de9751e4a53ed6d78795edb",
-    "state": "draft",
+    "state": "approved",
+    "review": "079466be0e4f5caab78220dfbc8d6994fa296ac24a237d7bfbfd5658bff29c07",
     "paragraphs": [
       "Vivir mirando solo el lado oscuro, como Gede, quizá sea fortaleza. Pero debe ser una vida muy dolorosa..."
     ]
   },
   "npc_mapShip_g2.141": {
     "source": "eb7095d42c7dfc81be31b2779a99a2660acf58cd20dc7d78582083c649e05cde",
-    "state": "draft",
+    "state": "approved",
+    "review": "e9bd3acca5808cbc2efbcc5249dd9280f34dfd1252e711374964e4b158fe5bf2",
     "paragraphs": [
       "Todos lo esperaban. Yo también me esforzaré para hacer brillar a alguien, como usted."
     ]
   },
   "npc_mapShip_g3.000": {
     "source": "50b86a90c680854281661d505bc8b2d2a483143a13083c5a9f57f5db4c5f138c",
-    "state": "draft",
+    "state": "approved",
+    "review": "becb5418d9e11272b400895b4ea90acaed51d8480c694ebf39d55898ad4e0eae",
     "paragraphs": [
       "Parece que no podré volver a mi país en un buen tiempo..."
     ]
   },
   "npc_mapShip_g3.001": {
     "source": "993f1bb83d1d03fc8b8ad163accac2e97e0e1a978d84ef6d47a072d7fa632998",
-    "state": "draft",
+    "state": "approved",
+    "review": "17ef17a71b26ce056aab42484007684c12b3976c383c2afab53e71650a727eee",
     "paragraphs": [
       "Esa Anise... hasta trajo un montón de papeleo. Pero el trabajo de embajador de buena voluntad también es importante."
     ]
   },
   "npc_mapShip_g3.002": {
     "source": "3146a2cd12c1f7660e67c481f068923f70316e8519de2f14fcd2959481aeb1e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "a4ea0ac96b784db6beac2de82da5c797dbe573f1e68e022468f473eb6751f034",
     "paragraphs": [
       "Tear y Guy están en reconocimiento... A mí me toca quedarme aquí. Tengo papeleo de embajador, después de todo."
     ]
   },
   "npc_mapShip_g3.003": {
     "source": "e526b260feba8954077be76b12e6eb0902a4c327dd38e79f5c065fb348de15fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "d79e69fb5e3b97f00308ad2261a10473e04575e1a4cc877bb6ec147e6bbfe753",
     "paragraphs": [
       "Jade nunca me da trabajo. Los que salen siempre son Guy y Tear. Bueno, tampoco es que yo sea subordinado de Jade..."
     ]
   },
   "npc_mapShip_g3.004": {
     "source": "d4ce5ee36b044abdb3f128a733b97091e386f24651a60dd6b25996dbe39c5d5c",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b812cf7bdafd49cb961be1c4af58c661f944094512695515fd3432beb5a826c",
     "paragraphs": [
       "En Grandmanier también anunciaron la demostración, pero nadie hizo caso. Nuestros estudiosos son muy cabezotas..."
     ]
   },
   "npc_mapShip_g3.005": {
     "source": "4393a357a246c737dc667144ba5c978d41821949be4746e7a44e6edb5a1a8442",
-    "state": "draft",
+    "state": "approved",
+    "review": "5523d28ec4a360a79778761983174462e82b69b7fb59fa7343684f24daf79464",
     "paragraphs": [
       "En todo el mundo hay tensiones por el maná. Si el ralva lo sustituyera, quizá eso también se resolvería."
     ]
   },
   "npc_mapShip_g3.006": {
     "source": "c71af8fa3e5e01a5f9a7dc1625bc6384ec69b3bec155b219a550ec83255be788",
-    "state": "draft",
+    "state": "approved",
+    "review": "41f4ab3afebf3cee5c76ea5d9e7a9088951f7014dd748c03b532558b6385feb5",
     "paragraphs": [
       "Sí... El poder del ralva es tentador, pero todavía no sabemos qué es en realidad..."
     ]

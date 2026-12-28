@@ -1,0 +1,562 @@
+{
+  "ev3116.002": {
+    "source": "75c35e634ad469df10145c46ab24e22ec33ec0837bc3f4d145ab29ae9531ced2",
+    "state": "approved",
+    "review": "3e352c69151d8ac4d43d0a38d2114abeb453dcf2096b9daf1298db5d43e9d103",
+    "paragraphs": [
+      "¡Mentira! ¡Es la primera vez que lo oigo!"
+    ]
+  },
+  "ev3116.003": {
+    "source": "c62da340efc6c89cdcf9c02a6d2b1fc36fef1e26183675e93f05129d37186550",
+    "state": "approved",
+    "review": "1ae85a98ee2a30537ea6c957169db5ffd55fb6fbf53b5fad49593e1cde3b2cfb",
+    "paragraphs": [
+      "¡Es verdad, te lo juro!"
+    ]
+  },
+  "ev3116.004": {
+    "source": "27e9198cf7f451d58d48e45d124c79461358e6f9da2d115ac20dd903e1ef0e1c",
+    "state": "approved",
+    "review": "a935425ca64b6aee6fea5378352a2be542e04f51d3760566e416323e0621f8c9",
+    "paragraphs": [
+      "........."
+    ]
+  },
+  "ev3116.005": {
+    "source": "31526eaf9579f4c927d39677930ed6a7ca05180d88d62ecf01f12903051e6090",
+    "state": "approved",
+    "review": "722367152fd97707701be4d8115247c6f8cd2d1f10b7955fa2fa99ad528f72a9",
+    "paragraphs": [
+      "Ah, esto... De verdad, todos estábamos esperando que volvieras."
+    ]
+  },
+  "ev3116.006": {
+    "source": "14215abd7da33bfd54634f22b2f95773ae46992c1eea28f482827db19d94c9b3",
+    "state": "approved",
+    "review": "ed91679ea52fccc9e12f175b9ff1d66876f063ccc462b0734fdde6fc21e4ece9",
+    "paragraphs": [
+      "Sí. Todos decíamos \"¿Volverá hoy? ¿O mañana?\" mientras esperábamos..."
+    ]
+  },
+  "ev3116.007": {
+    "source": "0f88e0f66971a2360255b15ef64e2a7adb977a18e581e8d4c012b16a5c2357c6",
+    "state": "approved",
+    "review": "f800370a911c1baf3b6dae53e136d8eb589db3392bc201d4387932cf49fc3945",
+    "paragraphs": [
+      "El trabajo sigue igual de pesado, pero te ayudaré cuando lo necesites. Cuenta conmigo, ¿sí?"
+    ]
+  },
+  "ev3116.008": {
+    "source": "e46d5bce00991f4c197ba4ad66bc6e50f7fd5bbee2460d6268623be7ced6ebac",
+    "state": "approved",
+    "review": "5bbce7716e30a0ce3ff7011db803999688d02e6ccf551f5761992378518c03cf",
+    "paragraphs": [
+      "¡Y yo contigo!"
+    ]
+  },
+  "ev3117.000": {
+    "source": "8f5dc10dfb64e658257922ea1c603ba6d9e87dea4a431d0ec4a25f744a40fe2a",
+    "state": "approved",
+    "review": "df0cf2128ec8751c7441585da8928276ec4fd42bf8360f0696e11429b5fcd059",
+    "paragraphs": [
+      "Cuánto tiempo sin verte, ○○."
+    ]
+  },
+  "ev3117.001": {
+    "source": "bfc5fac6e961e604d8c4259ee6df1de887c8acdce267db58e30b5e233566eb54",
+    "state": "approved",
+    "review": "0370532e410d15c27858cc6889ee1cbf54406597b5b3d5644ee08c414f85d666",
+    "paragraphs": [
+      "Me ayudaste en muchas cosas. Me alegra que hayas vuelto. Esta vez, yo también quiero ayudarte."
+    ]
+  },
+  "ev3117.002": {
+    "source": "14e2d4452f49581f724ef9320a235cdf5fae0185beb4e9df74be3fc304552b25",
+    "state": "approved",
+    "review": "23c85b35a8406c45d321982f3cb9bba1c501b37480004ed40348ec61e214bff8",
+    "paragraphs": [
+      "Sí, yo también. Seguiré contando contigo."
+    ]
+  },
+  "ev3118.000": {
+    "source": "c6ef96fca74b80149e2457d3ca641907cd6a7739d502107039470bbf90cfcd2a",
+    "state": "approved",
+    "review": "b1f14e5a686fe6f90f32c4a58875a2a3149a2b4df83ac80f4a66084633eb18c8",
+    "paragraphs": [
+      "Qué bueno que haya vuelto."
+    ]
+  },
+  "ev3118.001": {
+    "source": "b0e04fd15ac0d9278a013ac208b8919a346fb87ed27861cd5a512eaab1252264",
+    "state": "approved",
+    "review": "8ca2987bea3c07405431778cd6c3665c3dc3d54a2189dd3c636d8bd4716bbed0",
+    "paragraphs": [
+      "Así que volverá a trabajar con nosotros aquí, ¿verdad?"
+    ]
+  },
+  "ev3118.002": {
+    "source": "14a9b373cc25a14707d11bbb548d05e03eff87814d19654b55b9c8b0c42b8663",
+    "state": "approved",
+    "review": "20d2d804fa91afe7ca9a3d1c851a9c24e6b3b50aca8bdc069f0c791ad0b30122",
+    "paragraphs": [
+      "Hay muchas cosas que quisiera aprender de usted."
+    ]
+  },
+  "ev3118.003": {
+    "source": "96a3054b947b389fb4c0739298eb1247ac2fcedd06ea5f3753843ec5fa65dd58",
+    "state": "approved",
+    "review": "2494f02d8c90f43b486ff58ed4f23692879873d25078fd02816f0ed09b89ad87",
+    "paragraphs": [
+      "Por favor, permítame observarle y aprender todo lo que pueda."
+    ]
+  },
+  "ev3119.000": {
+    "source": "2cc5a96694d9bd748cf648bfa1d37c9562e9f5c08157a815af327df1f547b893",
+    "state": "approved",
+    "review": "9f4d34e26c6a39129917942f528dbd809538d2c3f415288f9cc3e9617b7ae9ad",
+    "paragraphs": [
+      "Vaya, así que has vuelto..."
+    ]
+  },
+  "ev3119.001": {
+    "source": "d10d37fe1c2716ac9bcec2b9d9b86f05de128384f0784398c01abb8a6680b740",
+    "state": "approved",
+    "review": "02a6060b7693443dee8d66d95dabb3ebecc303010554f2aff48aa39573c6c322",
+    "paragraphs": [
+      "Solo ha pasado un mes, pero se siente como si hubiera sido una eternidad."
+    ]
+  },
+  "ev3119.002": {
+    "source": "b1c61f2a69fb8550faeb2dbc6f19df3e85651073867ec5f6a62a781fa10e05cc",
+    "state": "approved",
+    "review": "4fdf04e9ef13e615e08404c0d9963ab43b671266c72dae999869d2482ead1633",
+    "paragraphs": [
+      "Aunque seas el Descender o no, eres uno de los nuestros."
+    ]
+  },
+  "ev3119.003": {
+    "source": "26263085aec0e4a4e8cf2bbd2189a647a40e251a8490e39b63a99ca02c36a577",
+    "state": "approved",
+    "review": "d3374ceabc9132e8dd52abd14ad68501d133ac7b3d68d7b9d5cc3e270d369e8f",
+    "paragraphs": [
+      "Bueno, espero que sigamos trabajando juntos."
+    ]
+  },
+  "ev3120.000": {
+    "source": "90c1be42009a85fd3989a6088c998ad520a2234ec0b5263da9eb39d06227f24a",
+    "state": "approved",
+    "review": "452e81e991c5a86a305245ad3b171a336c63f150883b4a4e349be816780c7f83",
+    "paragraphs": [
+      "Volver a un lugar tan ruidoso como este... Qué gustos tan raros tienes."
+    ]
+  },
+  "ev3120.001": {
+    "source": "5629ba2235543a273ba72d4cae6906650adc95c0dfc0ead782b5aeedfe166c61",
+    "state": "approved",
+    "review": "339206cb4bbcca2daf7df0b47a2488a00d2e1f7c0703db4ecb193a5c2f9c93f1",
+    "paragraphs": [
+      ".........¿Qué? ¿Hay algo más?"
+    ]
+  },
+  "ev3120.002": {
+    "source": "27f3fd796d7d680d14fe0efb129a687067dd0e48652156aa307f63a413ee2d19",
+    "state": "approved",
+    "review": "092fadceada2cea7e5cae220916d4ee7759a8b1a1ab84204338f435c4629850b",
+    "paragraphs": [
+      "Si no necesitas nada, no me molestes. Odio que me hagan perder el tiempo."
+    ]
+  },
+  "ev3120.003": {
+    "source": "d7211040f358a48c8bf402fef5cba494b504997744ea17df1a51b60307e768ce",
+    "state": "approved",
+    "review": "c11796deb2cc13fcd45ea56b7924038cd09050979f25e97c1e92f8ceb54dde95",
+    "paragraphs": [
+      "Si es por trabajo, no me importa formar equipo contigo. Siempre que sea por trabajo."
+    ]
+  },
+  "ev3121.000": {
+    "source": "5386353cd4ceb44e875aa6c5c7791c8c8b9adbe7b706b6e2b7fbba43d58f0221",
+    "state": "approved",
+    "review": "c9c93113337c6fbca292873303776c5ce574b80a6cc2e9d1ca5ea8b0eb0f0fce",
+    "paragraphs": [
+      "¡Qué bueno que volviste, ○○!"
+    ]
+  },
+  "ev3121.001": {
+    "source": "039a77beb4e0dc3dcae903a34a38d103f30ba3afc1b299eda888a7ad20155566",
+    "state": "approved",
+    "review": "62c9df375c361f838f2ac0016c18705bd25ed5ac429b02cb1beeb0cefab6a8d6",
+    "paragraphs": [
+      "¡Qué bueno que estés de vuelta!"
+    ]
+  },
+  "ev3121.002": {
+    "source": "59f54423fca51f045bcb5cc4910db19515e7117d717341b7069b32d57b3059ed",
+    "state": "approved",
+    "review": "516913aa22c634ab18f9fde6d2659b0749dbc66ab89beb5966b39ef2b6f30e1e",
+    "paragraphs": [
+      "¡Qué alegría que hayas venido a visitarnos otra vez!"
+    ]
+  },
+  "ev3121.003": {
+    "source": "df743ebc408df6e19110b1f32692ad9c56d204bb777b66dca2b7828b50285b7d",
+    "state": "approved",
+    "review": "837b64bd71943deef64ce03c45e54d5159b7e1a3b78c10d9325f0012d9e9fb71",
+    "paragraphs": [
+      "Al final, aquí es donde se está mejor, ¿verdad? Todos dicen lo mismo."
+    ]
+  },
+  "ev3121.004": {
+    "source": "6813015ef73e9d94ebe5e13c4969c754dd687b722b88a8fc8aace19a923469e3",
+    "state": "approved",
+    "review": "38fa3a66b01ade2324e5bf901cddb3de075bd1477a499fd10c37ca0d79e31bb3",
+    "paragraphs": [
+      "¡Sí, con bullicio se está mucho mejor!"
+    ]
+  },
+  "ev3121.005": {
+    "source": "30403e9b0487e9dfd2a40179c797316453a78f8bc2608aa2347c71e0d1cbb4b5",
+    "state": "approved",
+    "review": "a7310e9c2f921109b0879efec78b35cf0188dd2f30f35e9b69195d074ca6a3c2",
+    "paragraphs": [
+      "Divirtámonos y llevémonos bien, ¿sí? ¡Y de ahora en adelante también!"
+    ]
+  },
+  "ev3122.000": {
+    "source": "52babb618da395af0cbc24e3693456843fbe33292ab198160f09cb78cdc133e2",
+    "state": "approved",
+    "review": "30920576a79bc439f028b85ae2f5bd387dc33425003563c30d8acec0b037edd0",
+    "paragraphs": [
+      "Qué bueno que haya vuelto, ○○."
+    ]
+  },
+  "ev3122.001": {
+    "source": "9bb53217320d1d325d1cceddcfed8c878f9480521d27c3bc8e7abbd995da4978",
+    "state": "approved",
+    "review": "8d8a32aba84f53d92749f012cf83c679a6a8f4e75da31aeceaebf5d33ec40a0f",
+    "paragraphs": [
+      "Nosotros también reconstruimos la aldea de Rosette y regresamos aquí."
+    ]
+  },
+  "ev3122.002": {
+    "source": "aad6d5da367e0e9f04555a298dc42723016d227e642412d39e603b2443a3455d",
+    "state": "approved",
+    "review": "9af6165ca62ca20dd35b424db8a16bb93705f9eb37e5720419e5b79c5a7e9d34",
+    "paragraphs": [
+      "Con este Van Eltia, si lo deseamos, podemos volver a casa en cualquier momento."
+    ]
+  },
+  "ev3122.003": {
+    "source": "0cebac44524b44e9747adfdecac5465b0935999c8c0ea30ba53ee0222c0a0feb",
+    "state": "approved",
+    "review": "27cff005efc17379d83512b804c05d418f83ab20b338f1ab0dfdc13c0bc3c65e",
+    "paragraphs": [
+      "Además, podemos aceptar encargos de Rosette, nuestra aldea natal."
+    ]
+  },
+  "ev3122.004": {
+    "source": "643b4c1e5c80b0b3b56c8e6667fafefb928a67ae0d3e60d97eaa88aa7fd8e736",
+    "state": "approved",
+    "review": "a0a138baaa57a5ca075b0fe45f0aae77544a8336f51d08a729ba6ef3bc19e547",
+    "paragraphs": [
+      "La verdad, es más eficiente quedarse aquí."
+    ]
+  },
+  "ev3122.005": {
+    "source": "e7cce89f0a2f30650723502d37501c9ee6658cea06fd1121d7e0a6b6ddd54061",
+    "state": "approved",
+    "review": "1421f24b213a34bf46edae295200901bbe0ddeb421903d644ff91a557ec5f836",
+    "paragraphs": [
+      "Es un honor poder volver a trabajar con usted."
+    ]
+  },
+  "ev3122.006": {
+    "source": "d66506f9f2bd76884cdd8cc2377c35c31f50fc093762e8fe9a62213ec7ee1d14",
+    "state": "approved",
+    "review": "af4e657c74d72700accc280257586d392fe12bb0ee1c85e28561255d8de9e40d",
+    "paragraphs": [
+      "De ahora en adelante, cuento contigo, ○○."
+    ]
+  },
+  "ev3123.000": {
+    "source": "e744f8bda9a07eb3744c92290bd58ce4143f189ac625b2ece1007db307bc16f2",
+    "state": "approved",
+    "review": "df4b41b49aa8de4c6e5a8fc8ac8ef608279e7f0c5b6a8490651013bbf1f7f7a0",
+    "paragraphs": [
+      "¡○○, qué bueno que volviste!☆"
+    ]
+  },
+  "ev3123.001": {
+    "source": "b84d200bae348095ddd88ed90b642836b4535bce082a596b47fae5ef52b7d7dc",
+    "state": "approved",
+    "review": "090e9489e1dc243e2f271ee36350e2fa706cd3e2fa9549ca037d4830849e56f7",
+    "paragraphs": [
+      "¡Ey, qué bueno que volviste! Nosotros también regresamos aquí desde Rosette."
+    ]
+  },
+  "ev3123.002": {
+    "source": "5270de71d5e9539e4184236af892477ab5f4fba3efefcbefcb609e1dce3602ef",
+    "state": "approved",
+    "review": "18f1921e163220c64734e0cc6dca526235806b12b2b9177e152736766dc8d02b",
+    "paragraphs": [
+      "Las personas de la aldea que Grandmanier había acogido también volvieron a Rosette para instalarse."
+    ]
+  },
+  "ev3123.003": {
+    "source": "71a47ea51a099c7bad1890c5d061deb9648d7986b8218d80c8c61627b3c6bcf2",
+    "state": "approved",
+    "review": "59b6510728e1895083147db7d0dadece6761f8dfc0b7be16308ac01930ef6ad6",
+    "paragraphs": [
+      "La aldea ya está en paz y pudimos reconstruirla."
+    ]
+  },
+  "ev3123.004": {
+    "source": "9e705ba1b53cd171bdc58c0bd2d5332e50df46755b7bb39b27b59da05ca976e8",
+    "state": "approved",
+    "review": "49533e6563b830c545556041fb844830790c9bbbf8c3ee49694df76b3d89b076",
+    "paragraphs": [
+      "Luego lo consultamos con Cress y los demás, y decidimos proteger Rosette y el mundo desde aquí."
+    ]
+  },
+  "ev3123.005": {
+    "source": "56f118fb51dadc52a6da936e28a628facc485258f6b8bcb6fb920a8fa99e8932",
+    "state": "approved",
+    "review": "9973193f75fb7782979f12f7d5a2e2fc8d40db4bda2cffa14111aba712e16141",
+    "paragraphs": [
+      "Y bien, ○○, ¿viniste a ver a esta gente? Bueno, eso también está bien."
+    ]
+  },
+  "ev3123.006": {
+    "source": "ab5c3ce9583301928c2b7dd0d5a414bdd69256ab3c239903852bc0e5e435e117",
+    "state": "approved",
+    "review": "5057262c26dc226b2ae7b3baeeb4298fa52c91b925f6df9f35d442a250f226da",
+    "paragraphs": [
+      "Es que no quería creer que aquello fuera una despedida."
+    ]
+  },
+  "ev3123.007": {
+    "source": "ed4566eb6096ba6aca28877c75c35a890141ea21ef3c448849e3f22a2e7e824d",
+    "state": "approved",
+    "review": "3404d91c960532a4800eac17f145ca9da840c076d2c1225b1267482ebe1e89af",
+    "paragraphs": [
+      "Te vas a quedar un tiempo, ¿verdad?"
+    ]
+  },
+  "ev3123.008": {
+    "source": "1692a4550d0fcc1145df5119a4787648042882b03e2892b754867fbdf03cbee7",
+    "state": "approved",
+    "review": "dbd5082222dfea8c33cf8a20e2993b1898882586a78e663c440ea4487ee9a00c",
+    "paragraphs": [
+      "Bueno, si quieres quedarte, quédate el tiempo que quieras. ...¿Sí?"
+    ]
+  },
+  "ev3124.000": {
+    "source": "1008a39605b20453f006d98285ac59e94eb5ef25b1f40702a26fc7d22e7cd111",
+    "state": "approved",
+    "review": "517680531e9ac2e37eee567d76282be9661acef4d07fd3585bc35920ca3fa09f",
+    "paragraphs": [
+      "¡Has vuelto, ○○!"
+    ]
+  },
+  "ev3124.001": {
+    "source": "0f163c923487f6c9c545d0e52f15fb02a6bc303bbdd2aad2d37aa44e657f26dd",
+    "state": "approved",
+    "review": "776e59dc4b485fcb9b356feffba37c2c928285064bfb956b5150c481e0eaeb39",
+    "paragraphs": [
+      "La negatividad nace en todas partes."
+    ]
+  },
+  "ev3124.002": {
+    "source": "3d394e5d73e24d608b2f4ea968ed71d2b06b2478812bde8d1a848704a720348a",
+    "state": "approved",
+    "review": "85e86cff1369e8918674783438226838becb2ba540dde7118e6e5b860bc0dede",
+    "paragraphs": [
+      "Volvimos aquí para que todos en el mundo, no solo nuestra aldea, puedan superar la negatividad."
+    ]
+  },
+  "ev3124.003": {
+    "source": "cf8316fe6bfa1de5be61749643e6f2049a5bbbf5a2d894a972101b9e633a382c",
+    "state": "approved",
+    "review": "feb75b29933d94ecc4df9901392649c39fd99405c55e2eda635da99bb7b01b3a",
+    "paragraphs": [
+      "Aquí podemos hacerlo realidad."
+    ]
+  },
+  "ev3124.004": {
+    "source": "e0b773fefc3911a994a3c8b9ade1a3d5103eb25a1a3e4ed0182e8c5b595f91e6",
+    "state": "approved",
+    "review": "4086ea4214b630975181fa4832e07bbce7ddf56dd4aaeab130e61a195c946efe",
+    "paragraphs": [
+      "Así es. Entre todos decidimos quedarnos en Ad Libitum para grabar alegría en el mundo."
+    ]
+  },
+  "ev3124.005": {
+    "source": "871f27ca344fa81535aae37467bcff4460e2a5cd3bd27e46eea7537437882934",
+    "state": "approved",
+    "review": "6e851f7fa4d22faa6c98e0cf3c0669aa8b8acc822aa30085ea9d00e10eb3b84b",
+    "paragraphs": [
+      "Superemos juntos la negatividad que vaya naciendo. Sigo contando contigo."
+    ]
+  },
+  "ev3125.000": {
+    "source": "08a486d061201a3d667d794f889d63c9399360bfdcecc513f8d34ae06797d4de",
+    "state": "approved",
+    "review": "c7e53e32b729832ea909d55319e21ed2906b46c2b6afde4b5c5a27ba5781e5fe",
+    "paragraphs": [
+      "¡Ey, tanto tiempo! ¿Dónde demonios te habías metido?"
+    ]
+  },
+  "ev3125.001": {
+    "source": "9932db371f694988e704e143ab1607064e7bc6d474cf99474c4753d584a91a6a",
+    "state": "approved",
+    "review": "dbaeefd12b23253dfdd29052cba2e9b7ce442d1d4d0453480a900a321ffc6470",
+    "paragraphs": [
+      "¡Olvídalo y mira esto! ¡Contempla los músculos del gran Kongman!"
+    ]
+  },
+  "ev3125.002": {
+    "source": "26dd9a515ff39849e71b494b4a21b299ac977df9d5de18a2028ec77c870c3ecf",
+    "state": "approved",
+    "review": "3644d015421881d3296eaf97c45e9db884ce59c16cb9cbc91e508c4aea601c7c",
+    "paragraphs": [
+      "¡Qué tal! Los entrené aún más mientras no estabas."
+    ]
+  },
+  "ev3125.003": {
+    "source": "d69b4bdc9112224b9b5653ff36ac6ec540ae98018867470591c856414aaf9c10",
+    "state": "approved",
+    "review": "2c021ac17aa4d93cdad81237155df74ffb3a2e7d89cb6f41f9178b91c4c85785",
+    "paragraphs": [
+      "Tú también te has hecho más fuerte, ¿verdad? ¡Hagamos otra pelea! ¡Ja, ja, ja, ja!"
+    ]
+  },
+  "ev3126.000": {
+    "source": "c0f8821d58e364faf769742e68c77caf59b577e30f655089810e5c720e45080f",
+    "state": "approved",
+    "review": "ba7d0f49f328f932ef9945abd99243bac78f11e92a358a4376c4a265d18fe6e6",
+    "paragraphs": [
+      "Su poder, cual estrella fugaz. La luz que aquel ser da une mil plegarias. Y la gente nota su propia luz."
+    ]
+  },
+  "ev3126.001": {
+    "source": "8bf49e82b252392a698a207587c57a71c5725a3bed2b0cbaa4e581b82d0cf4ba",
+    "state": "approved",
+    "review": "89a73ec8d92b6ae010faa553aede7bf96e7cbe8e083c757155a307298bb4c200",
+    "paragraphs": [
+      "...Qué bueno que hayas vuelto, Descender."
+    ]
+  },
+  "ev3126.002": {
+    "source": "f37db8bc1b6d037670eb7b3d472772010ab0a825d0e5e4d051324e8171ce0c21",
+    "state": "approved",
+    "review": "6ac96eb3758e5cbf092bb5ee9fd9982fb7f98039ce1decd0f48430b89f604439",
+    "paragraphs": [
+      "Cuánto tiempo sin verte. ¿Qué, si no trabajas te oxidas?"
+    ]
+  },
+  "ev3126.003": {
+    "source": "f4d18ff7489de68bf7c3d62797e7eab17a3240bd341c60b8d16095dc392331d6",
+    "state": "approved",
+    "review": "59fac9e141d2d83f6d4e3e4d080f706aaae6c867abd321020db120c407e13a9e",
+    "paragraphs": [
+      "Bueno, nos vemos. Sigue a tu ritmo, héroe."
+    ]
+  },
+  "ev3127.000": {
+    "source": "d2c72b3f2638d8ddec0a3dd778501c4a0cb9a92974d51f01abdefaa457ebb5fd",
+    "state": "approved",
+    "review": "27e19aab79d6df2fc5c04482b11b09f2f7751aae22752c3a19209f9a63f9da48",
+    "paragraphs": [
+      "Este es el dominio de lo no humano... ¿Quién eres...?"
+    ]
+  },
+  "ev3127.001": {
+    "source": "ab621dad23283de07ec0f8aa5242d4c851b6b6a966d7875c94c3ec3c3855e7db",
+    "state": "approved",
+    "review": "580be07a1730176c917ffc1fd36d0458d698d6d3ec882d83f95360a3b255344d",
+    "paragraphs": [
+      "Soy Dhaos, guardián de la Gran Semilla..."
+    ]
+  },
+  "ev3127.002": {
+    "source": "5635d17cabbede65e6fdffb7303c894ee0729e0a5b795d1cb9fb8001099aae9e",
+    "state": "approved",
+    "review": "0012fbf1f4ce3fcfe2b3b37e87610903901e720f8e816ac43be36d57c354a27f",
+    "paragraphs": [
+      "Las chispas que caigan sobre mí... no me quedará más remedio que apartarlas."
+    ]
+  },
+  "ev3128.000": {
+    "source": "fb65a2a551b1debd6e5c6227f4ca8952beacb29acc0e990058e1e5d23aa945d1",
+    "state": "approved",
+    "review": "c9067ab5d9356db320fbb6441b22997a632b33ac741fd3bf040e279cbfb84296",
+    "paragraphs": [
+      "Ja, ja, ja..."
+    ]
+  },
+  "ev3128.001": {
+    "source": "528da11f8579975e7b2036835f88f99f91b774065520b68a59077fbcba03fd6b",
+    "state": "approved",
+    "review": "a542bca69b3aeed903c693047c031456f5065b09cc369ca880c222971f4b6d03",
+    "paragraphs": [
+      "Vaya, así que eres nada menos que la semilla del Árbol del Mundo."
+    ]
+  },
+  "ev3128.002": {
+    "source": "12a927c31f4c2fe7246249747bee4e5950997dd5e9a21d15baf5a921cb633318",
+    "state": "approved",
+    "review": "5c9af29b7491c5edecf4d4a4648b3ac17975295217ce3f7c66b34fbc5d02dee9",
+    "paragraphs": [
+      "Qué interesante. Ese poder... lo contemplaré hasta el último día del mundo..."
+    ]
+  },
+  "ev3128.003": {
+    "source": "9a947b056a268eede4ba49a332a6fd1f39746db1db57ee7982a3ac9226c0166d",
+    "state": "approved",
+    "review": "c29349af5950363480fa1390867b21c4927f772c53c6fe304d8050da66ac5b93",
+    "paragraphs": [
+      "Nos veremos otra vez, Descender del nuevo mundo."
+    ]
+  },
+  "ev3129.000": {
+    "source": "1c6eb1ee1018632960fad205152885d443834708a7a68ad114c7559dfa93e45c",
+    "state": "approved",
+    "review": "8c0d0d4baa1912382e64a4a5051a8789b8fc01a46fa2d407cfa1bc376047c452",
+    "paragraphs": [
+      "Has despertado, Descender. ¿Qué ha ocurrido?"
+    ]
+  },
+  "ev3129.001": {
+    "source": "4e6e4f9abd727c028ec3067618035944600b0800c3fc1e35c06b933c209bbf3c",
+    "state": "approved",
+    "review": "17e301b1be494ff0ac58220e20a276e34a76e06add07fe9dfc60f9f75b2b5ef8",
+    "paragraphs": [
+      "........."
+    ]
+  },
+  "ev3129.002": {
+    "source": "846599b6beae70e66313538936405562a6cfa149753fd27066276da43fff5990",
+    "state": "approved",
+    "review": "e29800306b1745c69efd6e7f0589cbb3a663da272d89441ada50ea5fd48b7c13",
+    "paragraphs": [
+      "Vaya. Así que el guardián de la Gran Semilla..."
+    ]
+  },
+  "ev3129.003": {
+    "source": "5379261543e179933fcdf750b25218f1b1218a947fd7fda749755012b0bf0fd5",
+    "state": "approved",
+    "review": "a6d1f51b4ba555f98c1cfdc8753176d078f0a85def3bee4d6e5acb4f73edb0c8",
+    "paragraphs": [
+      "Quizá ese hombre, Dhaos, sea la memoria de algún otro mundo heredada por este."
+    ]
+  },
+  "ev3129.004": {
+    "source": "554c2c8bb1f168483a15fb9046f78eb2e6c37c1b8dde7588ae8d2f0a120b2dff",
+    "state": "approved",
+    "review": "dd1bfc91b24df8f96315fe07755f80cba50b4f23fd553f9fea5f71cf636f60dc",
+    "paragraphs": [
+      "Hace mucho tiempo, en algún mundo, debió de ser quien protegía el Árbol del Mundo y el maná."
+    ]
+  }
+}

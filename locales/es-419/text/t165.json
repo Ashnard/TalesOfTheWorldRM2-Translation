@@ -1,0 +1,1202 @@
+{
+  "ev0502.005": {
+    "source": "70018b3e4a8c4793486a5f566237493115c5981954c9ea2c56564e8e05733933",
+    "state": "approved",
+    "review": "b5379c76b187f2ab99bfd6e3ddab78b237546a1985b27374b6143438a4160d87",
+    "paragraphs": [
+      "Ay, por Dios. Dejando eso aparte, voy a preparar una bolsa de hielo."
+    ]
+  },
+  "ev0503.000": {
+    "source": "0ab8d23715c20a1a2182cd28742c5e7808c05b7056097e87f3bb7763dfae456a",
+    "state": "approved",
+    "review": "5bbc639ae068376e4a9658eb6adb702e94364535333810e6ce3066319c2ca1c7",
+    "paragraphs": [
+      "¿Cómo está el herido?"
+    ]
+  },
+  "ev0503.001": {
+    "source": "edfe6d2ef69b155e8db64117234431d935333e32df0e39be0b0803f9ff4a8b53",
+    "state": "approved",
+    "review": "b49dc77c0828681704b9ed81de6c0c510eaac9451041c4213a4b750f8ce29bb1",
+    "paragraphs": [
+      "Duerme profundamente. Más bien, parece que no da señales de despertar."
+    ]
+  },
+  "ev0503.002": {
+    "source": "738f521495fb9d3bbef90e6aac3e7b7370689e9e7f72fd76394be46ee3cfaea0",
+    "state": "approved",
+    "review": "4ad8ca1b4145c6e616dcd62de51894900dab9a50cd9138018c6651257570dd7e",
+    "paragraphs": [
+      "Raine lo está atendiendo, así que creo que estará bien."
+    ]
+  },
+  "ev0503.003": {
+    "source": "4d380459d2322fd551d8911754734f6b657fe469f3b1994ef2019dd975d50ef6",
+    "state": "approved",
+    "review": "acb7f04f6346798ced59e8e352db7a28431953514b3500e3408f74f6da708013",
+    "paragraphs": [
+      "Ya veo."
+    ]
+  },
+  "ev0503.004": {
+    "source": "6aaa9d076f974e1d5488bb95be7437ae66bb573afe371561424414f6b29979d9",
+    "state": "approved",
+    "review": "75b14e433c5e6f186ab369e758e52f5bd91726be73296172552030a9398fe87b",
+    "paragraphs": [
+      "Bueno, tengo que preparar una bolsa de hielo nueva... Con permiso."
+    ]
+  },
+  "ev0503_1.000": {
+    "source": "ce86869c60a769b07b6dc44adc22862a5a28acc7e1aeebcd8c41c0a6ef6c50da",
+    "state": "approved",
+    "review": "33981ef5ec9ced6f5969b53d5a405e12694c321a728306301f4a72a5bd7c78a8",
+    "paragraphs": [
+      "Ahora que Rosette apoya al ralva, el siguiente problema es el terrorismo de Nadi."
+    ]
+  },
+  "ev0503_1.001": {
+    "source": "cf210df62d008f7fa93768166907895b34bc0ef014ad67cc54bd941e7d327418",
+    "state": "approved",
+    "review": "2ff205a9ae4db395763f415c08aceb6890b49fc7bdde0889ea697cc6898668ef",
+    "paragraphs": [
+      "Esa gente tiene la doctrina de no reconocer más poder que el maná. Seguro atacarán nuestra aldea."
+    ]
+  },
+  "ev0503_1.002": {
+    "source": "8a20b9f1d106260a3745246d24b82a50030c773822c8e02438009f4e49742499",
+    "state": "approved",
+    "review": "386b022fd27036a412a6cf1df0b3790c83898f013a75d08b94f6f5d56f7d3c9b",
+    "paragraphs": [
+      "Quienes se inclinaron por el ralva y se quedaron en Rosette también podrían dejar de estar a salvo..."
+    ]
+  },
+  "ev0504.000": {
+    "source": "af7cb481414dcad26f5a35cba01f6f9b39f0f38a3ae378fb34a240f095253480",
+    "state": "approved",
+    "review": "8767c3c92e61de3fb2f7fc4c1785131a23ac6e65c9919d6ad1c2deda8ca3b36b",
+    "paragraphs": [
+      "Ya estoy de vuelta."
+    ]
+  },
+  "ev0504.001": {
+    "source": "23a83b80884eddb1f991d4876a93506876c7e696c22d60e1afcc27d0e658e325",
+    "state": "approved",
+    "review": "cd5643123a575d9af510ee7adc22d79299cf1c4e2c9b740f77a215e37c979f4e",
+    "paragraphs": [
+      "Bienvenida. ¿Descubriste algo?"
+    ]
+  },
+  "ev0504.002": {
+    "source": "a2edc34dc93eb1172236de64412eb90c7340e9f480f91c3165d3bc3d9700d16c",
+    "state": "approved",
+    "review": "7bfc93785aa2c19e5e19af2ed5eeff9c93431500358e819dce63056fde316d8a",
+    "paragraphs": [
+      "Me acerqué a Nadi y localicé el lugar donde se produce el ralva."
+    ]
+  },
+  "ev0504.003": {
+    "source": "99f84216c6570d0623ad1418ecf6134038f6951b025ddce36a600310851c3593",
+    "state": "approved",
+    "review": "5aa32e3efb0f82ac8e748f1a050873208410efc688217a7476f14be490ea189a",
+    "paragraphs": [
+      "¿Te refieres a dónde está Janis Kahn, el inventor del ralva?"
+    ]
+  },
+  "ev0504.004": {
+    "source": "21d7d87c7cd56ddb5689db90490b52c99baeaaeeb7dedd914cddfafff2a001ab",
+    "state": "approved",
+    "review": "c7dbd880e18f3f5ec64d4e7059de13863bf98b9b9663bcbaabe775d38278c8e2",
+    "paragraphs": [
+      "Sí. Al parecer, ahora Nadi se mueve para destruir su laboratorio."
+    ]
+  },
+  "ev0504.005": {
+    "source": "65c2ca8c9ca0b93c3ac6ab7337ef693344aec3bef8a894b0a9fb80988555c3fa",
+    "state": "approved",
+    "review": "5e17f9b5e6bbe7fe84824e719fac590747268bf59c7a098b66e158e154f035fb",
+    "paragraphs": [
+      "Hay que impedirlo. No podemos dejar que Janis muera antes de que confiese qué es el ralva."
+    ]
+  },
+  "ev0504.006": {
+    "source": "49dd533ee14d83eeb03f190160552cfef8b46a136a2dced916e98dec033c12df",
+    "state": "approved",
+    "review": "30c8de42e6240dc535d1ce032bbc6a4fff5ab7df78f2542a6d011296ecef46aa",
+    "paragraphs": [
+      "Aunque, si conseguimos los documentos sobre el ralva, eso ya no haría falta."
+    ]
+  },
+  "ev0504.007": {
+    "source": "8a488076aaa6a05ff4361118db118568a9a6918449cfd3ae7cd087092ce20d24",
+    "state": "approved",
+    "review": "4f09e5a4e56da3e51699af621e542b1fa515ef70ce967cd6e53b008c264a1092",
+    "paragraphs": [
+      "Y bien... ¿A quién le pido que actúe...?"
+    ]
+  },
+  "ev0505.000": {
+    "source": "37da9dfc24fff0bce1bc3596e7fc0451abc0750ae1f0edefe9074136012f5e26",
+    "state": "approved",
+    "review": "037f59ddd873315537b311b4732b070213c8180a7e54ecf3a7397303614c1d11",
+    "paragraphs": [
+      "Soy Cress Albane."
+    ]
+  },
+  "ev0505.001": {
+    "source": "6645b0eca7385999efe36f98f2bc7df53228740dd6f3d708de019b0f201c953f",
+    "state": "approved",
+    "review": "fa0ee0e7e59dfd6d095614cc12a45ce5715d15987f16bb0aa3cf6b6bfef218df",
+    "paragraphs": [
+      "Cuando estaba en la aldea de Rosette, enseñaba esgrima mientras pertenecía al gremio."
+    ]
+  },
+  "ev0505.002": {
+    "source": "baa4c30d2ceb7c9380f6d4ba3e74ba053cee5a2d058c1e63f3c8d8141e96b4dd",
+    "state": "approved",
+    "review": "7c879be4495012cfa0873e4eb526dfc503ed6443e3ea827fa290e3583da08ac2",
+    "paragraphs": [
+      "Me esforzaré para devolverle a Ad Libitum el favor de haber ayudado a los aldeanos. Encantado."
+    ]
+  },
+  "ev0506.000": {
+    "source": "0892a9d4c67e06497cfe9a81232505dfa95dff11bd4a021c78c2cdaaad08b4fa",
+    "state": "approved",
+    "review": "dcbac48cec40aabda45647235e1f24a81369a8acec45bf19b146b1692755c22a",
+    "paragraphs": [
+      "Hola. Creo que aún no me había presentado, ¿verdad?"
+    ]
+  },
+  "ev0506.001": {
+    "source": "91826fcffef801e53f98aab488c4cd3c950be5f97bf1b3c81655b13ede473101",
+    "state": "approved",
+    "review": "44611f53448cd500d366486c39e788f0a742bd57e8c581ad218b553c634d374b",
+    "paragraphs": [
+      "Soy Mint Adenade. En la aldea de Rosette trabajaba en el gremio para ayudar a la gente."
+    ]
+  },
+  "ev0506.002": {
+    "source": "96b23a51db7ff3833413567ca4c252f62112ecf2773015cfd1e4091bfa1a5dbe",
+    "state": "approved",
+    "review": "4896c9cde902f3a0889e0f0e8fea69efb1e2060cd1d0bfdd8b73911e7246a9a5",
+    "paragraphs": [
+      "Todavía tengo mucho que aprender, pero espero contar con ustedes."
+    ]
+  },
+  "ev0506_1.000": {
+    "source": "c6f46928947fe08578c62fdab17dd8de8272321da721541f6ccaa45fbc580d6a",
+    "state": "approved",
+    "review": "f9250f66425b9b49d58975e4b12cc27d0c702df33122d5e9de47ff2eeb30dcc8",
+    "paragraphs": [
+      "Quisiera ausentarme del barco un tiempo; ¿me daría su permiso?"
+    ]
+  },
+  "ev0506_1.001": {
+    "source": "80789a5ba9c1e5554ba17d274280f394c13394decab901503fd4c6c9e409558c",
+    "state": "approved",
+    "review": "08d9668804953ce7e5e955f1751ca4e2c695bbac1e82eb2a5277dbfa0e7e7efe",
+    "paragraphs": [
+      "¿A dónde irá?"
+    ]
+  },
+  "ev0506_1.002": {
+    "source": "db0d88d55a36dc626bed909b5aaef78cdd983ac554b498c32dd279208fc93f34",
+    "state": "approved",
+    "review": "ef6d126c4b04355009243bc36ffdccf9fe43bdb3e61ee5766eef6685638c43fd",
+    "paragraphs": [
+      "A espiar a Nadi. Después del asunto de la aldea de Rosette, puede que estén tramando algo."
+    ]
+  },
+  "ev0506_1.003": {
+    "source": "301b341bb794ba6d654138012a491ecd51abb07aac9873da91b20b8c327a5131",
+    "state": "approved",
+    "review": "fbf08e7230742e0c7968583c2e1995dc6258a96671725b873a7ac7f24e85a236",
+    "paragraphs": [
+      "Es posible. Ahora, para Nadi, la gente de Rosette es un peligro que busca eliminar el maná."
+    ]
+  },
+  "ev0506_1.004": {
+    "source": "e888ca895714b3bf870aa11154f0e85f6c0210a9e2e6da11cc90c3175f230f62",
+    "state": "approved",
+    "review": "861b5bbbf72c92fb07891795fe1b282de868f7359f9bd4d8d81b4513e2e2841c",
+    "paragraphs": [
+      "Si es así, le doy permiso de salir. Vaya con cuidado."
+    ]
+  },
+  "ev0507.000": {
+    "source": "87f65094a82dd069f7ca4b3551cbff1e842581693ebb6a8984bcfc5a7c6b37ab",
+    "state": "approved",
+    "review": "b427070eaa42afac8b81b4d7b504339c52d5f6f1cd6c9036bf4267388265371a",
+    "paragraphs": [
+      "Conque un gremio con base en un barco, qué raro. Bueno, es un cambio agradable."
+    ]
+  },
+  "ev0507.001": {
+    "source": "54485ab7f0695981800f074ceb5d4400a75c64b36dabf1e88afa7ff0e672c138",
+    "state": "approved",
+    "review": "5a8b3a83575ef44ed446b8258c34c1f752458598dca1a7571ffdf73814999105",
+    "paragraphs": [
+      "Sí, es mi primer viaje en barco."
+    ]
+  },
+  "ev0507.002": {
+    "source": "4a0c48e35a686946071c30c991b432de4c0eb64e9cd578a0d6080efc4862035b",
+    "state": "approved",
+    "review": "2a3569221b0d43bb54c4df48b38c59a7c93a6de815b41539e13847f549bbef89",
+    "paragraphs": [
+      "En la aldea de Rosette pertenecíamos al gremio junto con Cress y los demás."
+    ]
+  },
+  "ev0507.003": {
+    "source": "5fb5c70d7195d18a79522f2eeb168068f00a6ebde6d97f827005697efe5e5012",
+    "state": "approved",
+    "review": "dc0ba9195b1031c3c21fee3a4da8f9241393e5307bc3f727e1aa8bb622aa4d7b",
+    "paragraphs": [
+      "Se me da bien el arco, así que hacía muchos encargos de caza."
+    ]
+  },
+  "ev0507.004": {
+    "source": "53ff2fdfce8036298bf92801a9d8b21c9dcef6443f85798169aee2049103743b",
+    "state": "approved",
+    "review": "bf1560ee3f88cc5f3a268081269f9001498cc31b995c6a2020482fdb167c42df",
+    "paragraphs": [
+      "¡Holaa!☆ Yo también trabajaba en el gremio. Se me da bien la magia de ataque, así que seré útil."
+    ]
+  },
+  "ev0507.005": {
+    "source": "7e4386832cfc7406767a307a1cdd7e8c556383438196ff1aea78ed2760ce719b",
+    "state": "approved",
+    "review": "4c81570554bb03b094fb5444a9231be5d321177bfa7b91b33ff61ce8ed3b44ce",
+    "paragraphs": [
+      "Bueno, ya verán mi encanto cuando formemos grupo..."
+    ]
+  },
+  "ev0507.006": {
+    "source": "722fb4ea3aa8effd072845686d24cacff770b1f745bc8f9f4cdedff97b3c7d83",
+    "state": "approved",
+    "review": "14c37127b143f21e858bab48ee2f5f331a8564b7ed94c102384ed477c8ed8c92",
+    "paragraphs": [
+      "Mmm... ahora que te veo bien, ○○, ¡no estás nada mal!"
+    ]
+  },
+  "ev0507.007": {
+    "source": "f40388bae17c9598d4c5d32f2e014676bf1162f9a0399e6767fce53b0cf85b9c",
+    "state": "approved",
+    "review": "f3662c85dc8b1b4d712005439a3eb0e09bd40cc35496f5db30713faddd375a5b",
+    "paragraphs": [
+      "¿De qué hablas...?"
+    ]
+  },
+  "ev0507.008": {
+    "source": "a44743c11c2756dbf48ef17c5d330a4b6246517b1dbd3751e5d9dbe2157b8592",
+    "state": "approved",
+    "review": "f4d39fc91edb20f636756073c9dae45cb6f4c37f08d846e45f538b2f39867eb7",
+    "paragraphs": [
+      "Ay, ¿qué tiene de malo? ¿O es que tienes celos? ¡Entonces también te diré algo bonito!"
+    ]
+  },
+  "ev0507.009": {
+    "source": "19d365fbef6a38beb0c0b888ff8a0a4b0f113091da81ddd478b5099d9a2b8e2b",
+    "state": "approved",
+    "review": "5b392bdab4959852be1f2c1db3bba704f3c1ce1f44db27a537a9a8207f1098d2",
+    "paragraphs": [
+      "Mmm... Oye, Chester. ¿No crees que ○○ es adorable?"
+    ]
+  },
+  "ev0507.010": {
+    "source": "09941ecb63275112f6bfb21de817421bf588e8bc00e5d9e9987f0d7020e130bf",
+    "state": "approved",
+    "review": "c934932617b8daa83a4c74871dfd8b60b467d229c41a249cd02fa76a80c1a30d",
+    "paragraphs": [
+      "¿De qué hablas...?"
+    ]
+  },
+  "ev0507.011": {
+    "source": "e0401ad94c9db35e66ebe9fdab8042b35333a0b67895b7968ce203b47ed2e340",
+    "state": "approved",
+    "review": "91a5b28d6be8a05dbf5471a45e429b72f295bbebcf83fdd6d42ea90f32c529e7",
+    "paragraphs": [
+      "Oye, oye, oye, ¿qué tal? ¡Dime qué piensas!"
+    ]
+  },
+  "ev0507.012": {
+    "source": "423843685f603df817069bdc8031fc2eff522c3d8fd630808c9e2eaa1924fedf",
+    "state": "approved",
+    "review": "e653cc6b454be3eb35de9ceca3d2f01f0e3395e21e4315b4ed1a9ff7b4aa1987",
+    "paragraphs": [
+      "No cambias de ánimo vayas a donde vayas..."
+    ]
+  },
+  "ev0508.000": {
+    "source": "f73bd294d356d64a7ef1b9f6fb381a8f457c21454a03c8c7e5f7cf522f1bd7e9",
+    "state": "approved",
+    "review": "a87693eb1cb4dbf7a699a0715c1687f1412b632e9eb08cf27ab0bf35ce85481e",
+    "paragraphs": [
+      "Soy Suzu Fujibayashi. Pertenecía al gremio de la aldea de Rosette."
+    ]
+  },
+  "ev0508.001": {
+    "source": "c9203b513e1f600f5f807700f3401673185c62e8bc69d0abde712c44be302f43",
+    "state": "approved",
+    "review": "85d96e354d4dabff722ecb6e8c36cb7ef6cedc5ebe0d8dc7eee7eabc690c2e50",
+    "paragraphs": [
+      "Espero que me tengan presente de aquí en adelante."
+    ]
+  },
+  "ev0508_1.000": {
+    "source": "2a93f6d3de1a33e28b360444eb3b780f5283518b688cc29d660cf9933da2c429",
+    "state": "approved",
+    "review": "d4ef97df35b7eaef5f76fdf3fbfc4f8b7e1a3eea402f13e792325f01b3619970",
+    "paragraphs": [
+      "Ya estoy de vuelta."
+    ]
+  },
+  "ev0508_1.001": {
+    "source": "e1dfed3e437c321c21b1758cc2afb29b8268b69b5a445a02c068230d7f87ca2d",
+    "state": "approved",
+    "review": "078dbc20aa698275edd77cf4a38326a8d0ddf1c8e086797d8f7e896105d53911",
+    "paragraphs": [
+      "Bienvenida. ¿Descubriste algo?"
+    ]
+  },
+  "ev0508_1.002": {
+    "source": "9181b98b9b7d6e6954962d71a8dd4538f7b0af22bf5ef97ef73595d2aff9b023",
+    "state": "approved",
+    "review": "da44ad9b515840aaaa7d30cf7869ba68e64e7d0ca10f9bdd046db3440646b177",
+    "paragraphs": [
+      "Me acerqué a Nadi y localicé el lugar donde se produce el ralva."
+    ]
+  },
+  "ev0508_1.003": {
+    "source": "5e6ac59f9853880f4ba723128b1cbfd4c6ebd5a13b3f2b842178d935bb782173",
+    "state": "approved",
+    "review": "38e7a1d792c61b7cb33e00f7036ca37228e74fa521de5eb2b58b8620e622376e",
+    "paragraphs": [
+      "¿Te refieres a dónde está Janis Kahn, el inventor del ralva?"
+    ]
+  },
+  "ev0508_1.004": {
+    "source": "71a918eb35b268c9430e1aa5b74695d5d78a634985ec28b3a4a202156cb745d2",
+    "state": "approved",
+    "review": "0858cb52240ce8c26f186b897be90246dc8b23907528a1e8ff6088fb76037b35",
+    "paragraphs": [
+      "Sí. Al parecer, ahora se mueven para destruir su laboratorio."
+    ]
+  },
+  "ev0508_1.005": {
+    "source": "d28ab6b5cbdccb9a8a45024d889711cb3a7acef9d58620242472adcc06dcebb1",
+    "state": "approved",
+    "review": "c61f9e0589e94a77e4909964d8f1742fb4dd9b94a42c57254978e7fde4193e21",
+    "paragraphs": [
+      "Hay que impedirlo. No podemos dejar que Janis muera antes de que confiese qué es el ralva."
+    ]
+  },
+  "ev0508_1.006": {
+    "source": "e2280d0d0013ed4406c686d55f181f0079aeb16840cdaa491398d8046646b571",
+    "state": "approved",
+    "review": "4a4ab1331d55d69341e43bc79d1e0933429d50ea20676df05b7379152234282d",
+    "paragraphs": [
+      "Aunque, si conseguimos los documentos sobre el ralva, eso ya no haría falta."
+    ]
+  },
+  "ev0508_1.007": {
+    "source": "919291c5c8ce125caa976cc8da505431ff95ba2c5a5afc9789e33ae8073123c4",
+    "state": "approved",
+    "review": "5082f95a15655a7990620e7b86bfe0b510fe377c8d5c5841ec39469c1eb32d69",
+    "paragraphs": [
+      "Y bien... ¿A quién le pido que actúe...?"
+    ]
+  },
+  "ev0509.000": {
+    "source": "790c96b4295986b79a68d79b00c01dd2becea2c20c26cd7773e4704bafd4a1b2",
+    "state": "approved",
+    "review": "be4ce011f179bc157db25c654ca49dd9a417b7fcba184e20ec992567415d5ff1",
+    "paragraphs": [
+      "Hay un letrero que dice \"Sin visitas\". Parece que no se puede entrar."
+    ]
+  },
+  "ev0510.000": {
+    "source": "fe7ee8bbac6a34c673fc726e1ef349e551073cf73b22c6f1c14afe75dd9f5b49",
+    "state": "approved",
+    "review": "3b0bcb9f78adcb3c383eb2461df09be7df1bfd1f1376e2d540a7efbf6191ce20",
+    "paragraphs": [
+      "Gracias por todo lo que ha hecho por nosotros. Aún no me presentaba bien, ¿verdad?"
+    ]
+  },
+  "ev0510.001": {
+    "source": "4f989472b5efb501851ca958a138fedcb1b6f6c0153d9ff2f951e173a865df07",
+    "state": "approved",
+    "review": "ec9dfa9c54d022060763367d89d5867193cb3ef7f52358371ea05b5fb2a05b83",
+    "paragraphs": [
+      "Soy Mint Adenade. En la aldea de Rosette trabajaba en el gremio para ayudar a la gente."
+    ]
+  },
+  "ev0510.002": {
+    "source": "63215b05faf17a141b6cca44023338530ed06b115a4f48fa0eea178d98b26aae",
+    "state": "approved",
+    "review": "a124290c0a052f217a75d5ae73f273d88be7625fded7d1be73192a1df3400476",
+    "paragraphs": [
+      "Todavía tengo mucho que aprender, pero espero contar con usted."
+    ]
+  },
+  "ev0511.000": {
+    "source": "35cf414d81ae7e929b3800ef0447f1171fc95db37235a1ab24c6d0a046d7e876",
+    "state": "approved",
+    "review": "2c8ca0c678d115f70a2416e16da0c2aaeff89e27291145568ac6865f2c63ce19",
+    "paragraphs": [
+      "Conque un gremio con base en un barco, qué raro. Bueno, es un cambio agradable."
+    ]
+  },
+  "ev0511.001": {
+    "source": "ecc6038bbbb07217b679cf3de168f5c798496a8591761e1d421880274c68efbc",
+    "state": "approved",
+    "review": "839976b9d7cbe7fddb4bdcb406bc21b9ffbf0988f337b6a6d0100dd3bee3180d",
+    "paragraphs": [
+      "Sí, es mi primer viaje en barco."
+    ]
+  },
+  "ev0511.002": {
+    "source": "caa4a2c4a8f3ab188e2abbabda44875b7f07b855f5469b06348cd498c645292d",
+    "state": "approved",
+    "review": "b594b65e07fc142a5ff06e2f71789331b5ac7a04785fd40b32fbce1dc47d4175",
+    "paragraphs": [
+      "En la aldea de Rosette pertenecíamos al gremio junto con Cress y los demás."
+    ]
+  },
+  "ev0511.003": {
+    "source": "0f8785303d998c377fbb5ee70f507e6f2888bfff7f3b8af2481573b48cdf93f2",
+    "state": "approved",
+    "review": "253ad2dbc1068d8104b5cfe5fe473cd22b782b0d49538ffdeb6e218fa278fccf",
+    "paragraphs": [
+      "Se me da bien el arco, así que hacía muchos encargos de caza."
+    ]
+  },
+  "ev0511.004": {
+    "source": "f47b2b46aabed794ddf5ebe04b0ef934f98ea4a5de2b79d570e5859b218f71bf",
+    "state": "approved",
+    "review": "4640a4c42cddeeb9cbb0d7fa471fc8936497cb59bdbe0bb04fda9f32119348e1",
+    "paragraphs": [
+      "¡Holaa!☆ Yo también trabajaba en el gremio. Se me da bien la magia de ataque, así que seré útil."
+    ]
+  },
+  "ev0511.005": {
+    "source": "a456b6337983f620802e7043a01e41f39953a08ea0317597d1a8777b3cd86fca",
+    "state": "approved",
+    "review": "669316e8bd538a15964b7d6e9a1443dda45492087db8860b861b6bdd82ddcf82",
+    "paragraphs": [
+      "Bueno, ya verán mi encanto cuando formemos grupo..."
+    ]
+  },
+  "ev0511.006": {
+    "source": "90df09f47343cb9de2fb065de82f0b620266da9aa556a63dc0f5390188d3fdf4",
+    "state": "approved",
+    "review": "6218777bf364044972ee33cf87d4bd962bcf419d0e0c42ebd2abf285b31106b6",
+    "paragraphs": [
+      "Mmm... ahora que te veo bien, ○○, ¡no estás nada mal!"
+    ]
+  },
+  "ev0511.007": {
+    "source": "7ce62c39b4c1729a4c88a7f489dfe175143497c5f73a3fd942c3a2c50aed7183",
+    "state": "approved",
+    "review": "4663ad45eac71751b3757c174f9eb6d55baddd9d3d212dc3c866b91e15c14890",
+    "paragraphs": [
+      "¿De qué hablas...?"
+    ]
+  },
+  "ev0511.008": {
+    "source": "cbe91b2ea3be185865f8ea5cfc93787243492bdcc1e066262e3113cdaec4ac2f",
+    "state": "approved",
+    "review": "8e7a1ab00903556126008b93a01335cdf2495162cd612c691b769119cfc3d72e",
+    "paragraphs": [
+      "Ay, ¿qué tiene de malo? ¿O es que tienes celos? ¡Entonces también te diré algo bonito!"
+    ]
+  },
+  "ev0511.009": {
+    "source": "272aa816f3c7b70bc9a911f17cce0a22436c8ad35ab317a0ec7dd5a2f80f1c5d",
+    "state": "approved",
+    "review": "f3d507c3a00a435bba475a73b120a5e07a0ca6bdd15b1de51b7fbd7428b0d3f0",
+    "paragraphs": [
+      "Mmm... Oye, Chester. ¿No crees que ○○ es adorable?"
+    ]
+  },
+  "ev0511.010": {
+    "source": "77f0040b071b4261b6620a096d000278a73a531fbf7ac233bd2adfb015d71f5f",
+    "state": "approved",
+    "review": "66e6b9fe142f965148edd53c1359deb9f84b7e4a0a3eb386a34e123b90c84b99",
+    "paragraphs": [
+      "¿De qué hablas...?"
+    ]
+  },
+  "ev0511.011": {
+    "source": "6b0413eb481379be1cc592f48d003a863323631fc3192e4aaf2774c880a6a3b3",
+    "state": "approved",
+    "review": "a3330e8026e20c1dd9f1bf9185e1e0fadc9cbb8bfc1227cfc5eb05270c8a40d0",
+    "paragraphs": [
+      "Oye, oye, oye, ¿qué tal? ¡Dime qué piensas!"
+    ]
+  },
+  "ev0511.012": {
+    "source": "51b511054b8ad66b6ce7743ebdf5ae0bee0d897beae984da4c1c84679835af98",
+    "state": "approved",
+    "review": "2d74f53506e1fcd7060f19ea98930f5e7dcdc1cfa5b3f4f89d2b4c5993e4a3f7",
+    "paragraphs": [
+      "No cambias de ánimo vayas a donde vayas..."
+    ]
+  },
+  "ev0601.000": {
+    "source": "59fb24be2731a37c32150822535b3a51f3d2ea04c00fed3eff4f6d3ec5949442",
+    "state": "approved",
+    "review": "0d834b68a4264060639a7f0205c688319ee39021fad73523a03922d2e9b873ac",
+    "paragraphs": [
+      "Les contaré en qué consiste el encargo."
+    ]
+  },
+  "ev0601.001": {
+    "source": "03a7a6a4b905b5336d696047061710ecd1f2da340c73f162bdc639f99e0a807f",
+    "state": "approved",
+    "review": "9d525d8d84f5fda6aed86845827fd86cf3ec0f7ac4125d1f20655dcdeb0433bb",
+    "paragraphs": [
+      "Se descubrió que el laboratorio de Janis Kahn, el inventor del ralva, está en la cueva de Amer."
+    ]
+  },
+  "ev0601.002": {
+    "source": "b40fbe21b6b5f88ad9d950cffc794d6bd6d2b329bc1dc303094a24b026c17f34",
+    "state": "approved",
+    "review": "26fdd32511a36b2813814a340bd7a230ab6c29d38ab53cbb8557e6b3ece08ffa",
+    "paragraphs": [
+      "Hagan contacto con Janis u obtengan sus documentos y traigan datos detallados del ralva."
+    ]
+  },
+  "ev0601.003": {
+    "source": "dc82f258c69c10f87855c7967d71ae798c15e14980240a0aa03cdffc1a17e495",
+    "state": "approved",
+    "review": "460aacd6e0584303a1399ab3ee2a5e8a68639e22bbc0c9120cfec5de2a382618",
+    "paragraphs": [
+      "Como te costará hacerlo por tu cuenta, pediré a Cress y a Chester que te acompañen."
+    ]
+  },
+  "ev0601.004": {
+    "source": "bcf747e9cb5c78b3830ebc45acd4a80452014b25e8ff4a674cd9124f2c6cfa47",
+    "state": "approved",
+    "review": "def6aebd8e3a0a68ec9f5252c921d805daa4e6ba516784f04d4cd143025ed453",
+    "paragraphs": [
+      "Nadi también está buscando a Janis. Para ellos, es culpable de un delito grave."
+    ]
+  },
+  "ev0601.005": {
+    "source": "14a4e1707ca9c45f2e8c2de43b58c0e7595e8a190ef86b7d2ac690f12dc82f33",
+    "state": "approved",
+    "review": "4353d3c8d528997e8e641cdbac97c17b8b1eada6f4cce6245a9b75e869ee11ed",
+    "paragraphs": [
+      "Apúrate, no sea que lo eliminen antes de que consigas la información."
+    ]
+  },
+  "ev0601.006": {
+    "source": "fa6c3dd59a4e48742828d19d879486d387bc2951d81b66cb6f314d39d5f5c495",
+    "state": "approved",
+    "review": "7963981ecb8dabfd3a5302e733f9f6d1a37f74a225e74a870fd449c0500e12fc",
+    "paragraphs": [
+      "Yo me quedo fuera. Aquí también pensaré sobre el ralva."
+    ]
+  },
+  "ev0601.007": {
+    "source": "4e48af5b100a5178386c080446fe05e5153761993723d018d1af994415e191cd",
+    "state": "approved",
+    "review": "0b8d68a46e3579af07d7530b198447a6ac32b43925f33a6bd61fb0b77406087f",
+    "paragraphs": [
+      "El resto te lo dejo a ti. Mientras consigues la información, hay algo que debo investigar."
+    ]
+  },
+  "ev0602.000": {
+    "source": "df5d6b284eb5aeebcfed56d176fec31d1b14a9507994335f8f9f2f72f972f4eb",
+    "state": "approved",
+    "review": "3cc4df3ee903cd4a0ae4571660b7cbb0ebcbf34af5a56cf79322f7c420920a86",
+    "paragraphs": [
+      "Parece que en varias regiones hay conflictos entre los partidarios del ralva y los del maná."
+    ]
+  },
+  "ev0602.001": {
+    "source": "36cc7c9377690958eced868d19aa1621de404f72c3acaa982a0405ed339ee96d",
+    "state": "approved",
+    "review": "f5651b11feac020e35007a6a039c32b5dcc81f7f32ad3830c69ff0e886756b1d",
+    "paragraphs": [
+      "Que lo mismo que pasó en la aldea de Rosette esté ocurriendo por todas partes..."
+    ]
+  },
+  "ev0602.002": {
+    "source": "7949386fc0cd1b3712d37228a203e5d08ab9a0caf39dcb52a097b837efc817ae",
+    "state": "approved",
+    "review": "f9ea5aebb70e75a089b16680e31cca4924038c3ab835432daef363009d449a83",
+    "paragraphs": [
+      "La aldea de Rosette ya es un nido de partidarios del ralva. Puede que Nadi cometa un atentado."
+    ]
+  },
+  "ev0602.003": {
+    "source": "8cd405398c9540e9a2173e0ad04b2abca9163a9f53bba26de8e452ef6e399ac4",
+    "state": "approved",
+    "review": "93cf55f4f7083b0045a68f3cdc6b46b1e9036f82e702f8c9e37d2099a443c410",
+    "paragraphs": [
+      "Maldita sea... Nuestra aldea... Era tan tranquila y pacífica..."
+    ]
+  },
+  "ev0602_1.000": {
+    "source": "d482d8dacb5aa7868f051692c8daffd5241d936d236894f5aaca44f591ed3a90",
+    "state": "approved",
+    "review": "ffe273f4ce09ed6a4ff622b591173aec2e2a441a3ad725df16815c2336b2ef23",
+    "paragraphs": [
+      "Oye, ¿cómo será Janis, el que creó el ralva?"
+    ]
+  },
+  "ev0602_1.003": {
+    "source": "40c7ba1936b03472fa4e649d64d90ae1a2b8401a767b1b8e547138ed24164820",
+    "state": "approved",
+    "review": "b4c93e9978637b5594bd2f82265fa2296c81f095f633e267ccf988b062e0e3be",
+    "paragraphs": [
+      "¡Ja! Si fuera así, no se encerraría en un lugar tan perdido. ¡Seguro es un malvado!"
+    ]
+  },
+  "ev0602_1.004": {
+    "source": "978a98edc5d5fd186499f50df186a930672f875e7e092252e42464f99d63e1f5",
+    "state": "approved",
+    "review": "f102d0b5047b9683aefb0bae0b22e1fef7338eba6fd76bd1360d9a1067134903",
+    "paragraphs": [
+      "Cierto, es un lugar raro... Bueno, lo sabremos cuando lo conozcamos."
+    ]
+  },
+  "ev0602_1.005": {
+    "source": "fda03062de3eebcced30b95900e5107217c5667543355f52aaf3cddd92463ff1",
+    "state": "approved",
+    "review": "e46c41182227929fd872dc3ce0f97b01a24bcfba4d99fe3a92d0d5784aeaf6fc",
+    "paragraphs": [
+      "¿Verdad? Seguro es un villano tremendo."
+    ]
+  },
+  "ev0602_1.006": {
+    "source": "3f752177bcd4d42bb54f153fb754780db2d0956c097800b469c642bd1038fddd",
+    "state": "approved",
+    "review": "bf787057ca43504a5e11bf84b80b189c9af34516987a06aae4c8006ffbe8aeb5",
+    "paragraphs": [
+      "Piénsalo. ¿Acaso alguien normal pondría su laboratorio en un sitio así?"
+    ]
+  },
+  "ev0602_1.007": {
+    "source": "85574fcec92ee8f51b5fefd5a5b40b1526e92c5dcff29bee816a7c64a8329c33",
+    "state": "approved",
+    "review": "0536de473b63a30a58ed6b81b5c82ec575b1c269ce0890ae0b060f7fd0294630",
+    "paragraphs": [
+      "Seguro sabe que hace algo malo, por eso se esconde aquí y actúa a escondidas."
+    ]
+  },
+  "ev0602_1.008": {
+    "source": "4907092058b1229e597b4acbe2758ff8e2294503f953f63a939c3619659070fa",
+    "state": "approved",
+    "review": "08562696f253fe6750e822f25fdf1c96251d46900036228e05021e205ea798b7",
+    "paragraphs": [
+      "Eso... puede que sea cierto."
+    ]
+  },
+  "ev0602_1.009": {
+    "source": "cf56e6d9e788b11a0f7f71647158ccc4cb4a018d9604e4dfed2447b178a2f152",
+    "state": "approved",
+    "review": "29e6c1db07221032f3beee9b9a6ba56ba17f0d12c1be4856e0478e6482f2597c",
+    "paragraphs": [
+      "Vamos, sigamos. Este lugar no tiene muy buen ambiente."
+    ]
+  },
+  "ev0602_1.010": {
+    "source": "efe989c2c93ee9bb72c3791c1afe2649bdf654d721baa3bb8fbaa8761478c307",
+    "state": "approved",
+    "review": "49ea83cd9723354ad9f38eccad32f24cc9367693d7c0f99987cba370e7f05e46",
+    "paragraphs": [
+      "Sí."
+    ]
+  },
+  "ev0602_1.011": {
+    "source": "ae6aa27c75b60148aa981f681cc6c183b26ceaabd899f08be044a8a32e959baa",
+    "state": "approved",
+    "review": "7b9b29154b132c8b2fdfc53a7d50c46b9c89b4438aab6a4b73db1de9e4e0fef0",
+    "paragraphs": [
+      "Aquí hay poco maná. En Rosette incluso lo llamaban un lugar impuro."
+    ]
+  },
+  "ev0602_1.012": {
+    "source": "5f5f3131fe2c3214f33d32cca96530e8a53ad5e8a65c93c21eba403bcf0a1810",
+    "state": "approved",
+    "review": "e5bae53ef79fa0dd178462dae613dca57ad6f1d217f2be6dd38ef1deb31b4093",
+    "paragraphs": [
+      "¡Vamos a atrapar rápido al tal Janis y a obligarlo a soltar todo sobre el ralva!"
+    ]
+  },
+  "ev0603.000": {
+    "source": "11f2a886770f834d1ac9b7f6a2c613a5e2651ecc31c54fab45a32bb3fbc38e87",
+    "state": "approved",
+    "review": "cb31fa4375923e12715aa0beb06e528a8bfae22b583fd75241d62dec2e5a037b",
+    "paragraphs": [
+      "Conque esta es la guarida de Janis... ¡¿No está?!"
+    ]
+  },
+  "ev0603.001": {
+    "source": "c1c63cf9b320c271d394c190ef116d4e3221cea06a1e6bf740d0dd25b9123c74",
+    "state": "approved",
+    "review": "550f7f1a6e86727606f6a2969d3623579be79b62f627779bf142d9b445f9c987",
+    "paragraphs": [
+      "Esto es malo. ¿No son esos los de Nadi?"
+    ]
+  },
+  "ev0603.002": {
+    "source": "7c0b9ac13bb24d497762132b65d1392acf7abff82dbbcd5072ebba7691fcf3c9",
+    "state": "approved",
+    "review": "72183964fcada590cf75eedb81e47f7eb9d507f544b4d8e9acace23779e9bb75",
+    "paragraphs": [
+      "No hay más remedio. Recojan los documentos sobre el ralva. Vamos a quemar esto."
+    ]
+  },
+  "ev0603.003": {
+    "source": "363d219aeb9805dbc58272ccced25aa622e6d13ab85bd006dc49994b5659cac1",
+    "state": "approved",
+    "review": "120cf7b2b4746177f8f46514ae91310a3dd6ffc73183c5b900154d21f06cf60f",
+    "paragraphs": [
+      "¡Esto pinta mal! Si nos quitan los documentos, todo se acaba."
+    ]
+  },
+  "ev0603.004": {
+    "source": "8805b4bf67ae86b995a97a05ae194ded194a5a0febba082558931efd1c5f6918",
+    "state": "approved",
+    "review": "9584d01032dfcbdd3917483b4f777aad9d0ce85fbb0d5bd8845872dad4dec4ab",
+    "paragraphs": [
+      "No hay más remedio. ¿Entramos?"
+    ]
+  },
+  "ev0603_1.000": {
+    "source": "6edc402ada9cb80d3aac9e505d9ac5170d4c668f2fcded9165949289c2132550",
+    "state": "approved",
+    "review": "1fa5ab48b6523f867b2038ddb406268cc1e03733a2b3628e43154def59da36bb",
+    "paragraphs": [
+      "Ustedes son de Nadi, ¿verdad?"
+    ]
+  },
+  "ev0603_1.001": {
+    "source": "601835a9721a00dc328b39338cade120e3d3a00c1a7e2f5c0535a61ede63669f",
+    "state": "approved",
+    "review": "76ea70b8f4fc4529090f57da1090b643d682f4570853313a447026064f2f143d",
+    "paragraphs": [
+      "¡Vaya, nos conocen! ¡¿Son secuaces de Janis?!"
+    ]
+  },
+  "ev0603_1.002": {
+    "source": "5243001b279bda0966ef7a8efefbe5afe7f87fa0bf58618f6ddcc1c91e49b60f",
+    "state": "approved",
+    "review": "1d6d468d1ee33e6dd62e097a1c4152ecb8ea86b0a8393b6e7550ade4b56e7deb",
+    "paragraphs": [
+      "No. Somos de un gremio."
+    ]
+  },
+  "ev0603_1.003": {
+    "source": "c7b8170d1b19e93aefb7ca5202126a2d0ffae12b99f740dbe169e302bf28a466",
+    "state": "approved",
+    "review": "f00f8471fe9d45bea56feaee9a3e375cd58cce6341fd3123b807a5f63039fded",
+    "paragraphs": [
+      "Hum, no tenemos nada que hacer con la gente de los gremios."
+    ]
+  },
+  "ev0603_1.004": {
+    "source": "3cac78ede357610cda308ecc2ddc4c1b88c273ac2e1744d5ab5897ee6857cabb",
+    "state": "approved",
+    "review": "c7cd329f570061b55ff8791176fab7d13494912d14015dd5d40ca293b7284056",
+    "paragraphs": [
+      "Vamos a quemar este lugar. ¡Lárguense ya!"
+    ]
+  },
+  "ev0603_1.005": {
+    "source": "deaee9250c17f060b7701aa8de8babde7737286ac7ce35965e928d0bafe67251",
+    "state": "approved",
+    "review": "72e68649b16ac90e71cf78bc06f6d19a0b1cbf93e34fdc06f602e4e5077388ec",
+    "paragraphs": [
+      "Ni lo sueñen. Necesitamos los documentos que están reuniendo."
+    ]
+  },
+  "ev0603_1.006": {
+    "source": "65ebedafd165a313e63a2f5bdad35190450b3141939a50183cf33f7a36a431a3",
+    "state": "approved",
+    "review": "e0dd7296b598108d43a302086b0e7f09bbaf688c9678bd944d1cf2b132210d98",
+    "paragraphs": [
+      "No me digan que vinieron a buscar el ralva."
+    ]
+  },
+  "ev0603_1.007": {
+    "source": "9bfa9c870e55b88374027cdece5f1f8dc024944142294fcd5fec3e866270a9c4",
+    "state": "approved",
+    "review": "3e03747b3f17c672a47cdae40a2e0d71a8e17b23924c8cc9860fdc360a1ea583",
+    "paragraphs": [
+      "No permitiremos que fabriquen más ralva. Eso no debería existir."
+    ]
+  },
+  "ev0603_1.008": {
+    "source": "dfa3480b396b1935f251acc7dc91f096762afda858d10e2b40400326462de28d",
+    "state": "approved",
+    "review": "8d3b3508040ce197e067764c64fa417be10fdffd2eaed7f6b4ca20b4cb593a4f",
+    "paragraphs": [
+      "Ya hay países dispuestos a usarlo con fines militares."
+    ]
+  },
+  "ev0603_1.009": {
+    "source": "966f3e540d95a77215411e4bb89a32895eff02e70c385ff2580bec9c52a185ce",
+    "state": "approved",
+    "review": "0728f9b3dae9d1772613bb3e386e1f0af54a9273825a120cd30de5282585c070",
+    "paragraphs": [
+      "Incluso hay quienes, tras exponerse mucho al ralva, sufrieron cambios en su salud."
+    ]
+  },
+  "ev0603_1.010": {
+    "source": "66488a5a5424751d7ec86392d68fa5ec0e92fab135a41c2b7ae73b471b331e25",
+    "state": "approved",
+    "review": "dd7bbeec0c4b86795fc17fc90bd842b9ac82e110645f579667750c12e1af748f",
+    "paragraphs": [
+      "El ralva me da igual, pero tampoco me gusta cómo actúan ustedes."
+    ]
+  },
+  "ev0603_1.011": {
+    "source": "d8e95bf697b3995aaa3ca5c6f80665782ee8d52d607048913bacc0d0f34227e7",
+    "state": "approved",
+    "review": "dc05e85ea7b9a544740a78a5ea6f0b308846f0d08172b2910661839ea8ba4582",
+    "paragraphs": [
+      "En fin, conseguir esos documentos es nuestro trabajo."
+    ]
+  },
+  "ev0603_1.012": {
+    "source": "05172642ce9f00a417c93f19abae1e1860f8d77a4e7f29b3d3384abb318a8045",
+    "state": "approved",
+    "review": "3bb39bec5e58231a5affc242ebbcfed5ea910378f051b52269cc174b141182da",
+    "paragraphs": [
+      "Ya veo. Entonces no nos queda más que eliminarlos."
+    ]
+  },
+  "ev0604.000": {
+    "source": "295876f82fefa5167698a49c9e00e431a58332485976ea6733da300fea3a03e3",
+    "state": "approved",
+    "review": "4dbd0a4d6b183a429b2dba663f5d78c0ecb3898beb5414b9b4b26c5482a995dc",
+    "paragraphs": [
+      "¡Otra vez ustedes! ¡No tenemos nada que entregarles!"
+    ]
+  },
+  "ev0605.000": {
+    "source": "81f85d1331c7fe26a83839807e640c509d9597cd1e3635dabde72e1951fb69b8",
+    "state": "approved",
+    "review": "0da8da3120f30181b034b97bb33de2d220b299bbde19cc9fb1b02c5ad6014907",
+    "paragraphs": [
+      "Maldición... Por ahora nos retiraremos."
+    ]
+  },
+  "ev0605.001": {
+    "source": "734c60fe045527590aba42a773bba298a18707bbd3ebfe923f15900cf6409189",
+    "state": "approved",
+    "review": "52f8f757390b2fc5f3353eadfde39afe2be301a93c876d1d0cf202f2f4a85702",
+    "paragraphs": [
+      "Je, qué lamentables..."
+    ]
+  },
+  "ev0605.002": {
+    "source": "eb7ffd666fe9345f6c84b4c15dceb34787eca5b22611d94d6622546221e10b4a",
+    "state": "approved",
+    "review": "370ec8dcf4ffaf85724468481024881f9cbfae35633803fd6c920d8e330e8ad5",
+    "paragraphs": [
+      "Rápido, copiemos los documentos."
+    ]
+  },
+  "ev0605.003": {
+    "source": "debf761b506b6e45cbdda1b5f15685789333b3bf489ef4a70142cc640d2cf71b",
+    "state": "approved",
+    "review": "2dd955078813b6c2ce255cf7fa32695db3c433503e89ef13e017c4a77eaeee3f",
+    "paragraphs": [
+      "¿Por qué no nos los llevamos así como están?"
+    ]
+  },
+  "ev0605.004": {
+    "source": "496303e4abeefdace1122d6fa0a58fb74aca2dab12c02fe07c200efc8a77d444",
+    "state": "approved",
+    "review": "86482b728aa236b39644c9a544ad5af1e3eb8d80bd94c76dbbe56b9ec95047b8",
+    "paragraphs": [
+      "Eso sería robar."
+    ]
+  },
+  "ev0605.005": {
+    "source": "cea0ff85cd8ffa4a7aff9129a628f1ca646b390430084e98dea91586ea16ceb4",
+    "state": "approved",
+    "review": "07aae30f47b7d8a06a3be700f41eb43f759e6919e087e51f15e1ee291a27c452",
+    "paragraphs": [
+      "Está bien. Pero esta jerga, o escritura, o lo que sea... no entiendo nada."
+    ]
+  },
+  "ev0605.006": {
+    "source": "8b1e674d8084d9ff1daaa1dfc940de56f524e3a64670805fa4d305732543f2dc",
+    "state": "approved",
+    "review": "89dabd92437597ace4b361a552561cbe829a448ae20b1739fb2acf5978abce88",
+    "paragraphs": [
+      "Raine y los demás lo descifrarán sin problema."
+    ]
+  },
+  "ev0605.007": {
+    "source": "833c5aab99e7b886c7117e60a9a6dab5155d150cc260bbb830e07ad041772972",
+    "state": "approved",
+    "review": "ec623033c8da5b330fa9f4ed651473327c3ad3f111ad510c461a7648fe39d148",
+    "paragraphs": [
+      "Eso también es cierto."
+    ]
+  },
+  "ev0606.000": {
+    "source": "6fd06dffdfaad9bc7bd6223ad4bcab72101febb7f63d9e54c4f27d35b6e69956",
+    "state": "approved",
+    "review": "a912ca8e17f570d4f66bf24bd8cc6a0506641c0ca96f5f3aafec5e4ded7a88e3",
+    "paragraphs": [
+      "Conseguimos los documentos. Ojalá podamos entender algo."
+    ]
+  },
+  "ev0606.001": {
+    "source": "a2bd7cc60880522073bf20a968ee5352fc0599905fa41c95cef68d3a1d173fdb",
+    "state": "approved",
+    "review": "68e6eef275c57d522e0a15a3eb9de0f4752c5f1386a79b9c152d6e65630743f8",
+    "paragraphs": [
+      "Parece que esto es todo. Jade y yo investigaremos varias cosas con esto."
+    ]
+  },
+  "ev0606.002": {
+    "source": "fed506ddccc86ad36dfb8d1d3ffc210aed47d60a86ff11bbc7030103ae6127c7",
+    "state": "approved",
+    "review": "a90940fa603d3fae8d9abe9fb0133244c9775f9f7ad586a3a86d2478f818175f",
+    "paragraphs": [
+      "Disculpe, ¿puede leer eso?"
+    ]
+  },
+  "ev0606.003": {
+    "source": "611590251e13a99190ec12c0021764064ea54db7fc456b4df520711f091e6a84",
+    "state": "approved",
+    "review": "f950146abef47fb12437670c2f13b830651b4b1fb52011f123d660fd11f398cc",
+    "paragraphs": [
+      "Sí, por supuesto."
+    ]
+  },
+  "ev0606.004": {
+    "source": "446811c2c8fe80ddae23a2b78d4e2b5e33a2ebd7bceb994ad1d9bbf7e438c50c",
+    "state": "approved",
+    "review": "497c8cfde9821271f5808e3d3ff19e904ab6732c2a33537563b455e4d77be8b0",
+    "paragraphs": [
+      "Qué alivio. Como era puro texto extraño, me preocupaba."
+    ]
+  },
+  "ev0606.005": {
+    "source": "cdaf2a221333c50268c3a5c883192936135670bb79f9fae4c283ac3fea2326b7",
+    "state": "approved",
+    "review": "ff3c166727dc43d30400d5707adf45af4a6fa8f31cc272fd0e1d20562c2cb15c",
+    "paragraphs": [
+      "¿Texto? Ah, son fórmulas. A ver: esto corresponde a la fórmula del metamorfismo en geología..."
+    ]
+  },
+  "ev0606.006": {
+    "source": "edda3f341cdfa4dcb830be63d2c8c0bbaf5568c00c7d5c0f99f7f4b7716d5534",
+    "state": "approved",
+    "review": "b63525cfccdd6e13508b2798ee4c7eb2ac510b7697ebc254dd417aee3f5dd8ec",
+    "paragraphs": [
+      "Ah, ya... Ya veo. Me alegra que haya alguien que lo entienda."
+    ]
+  },
+  "ev0606_1.000": {
+    "source": "0b12caf3f1f689d7f0404da32abd839cda01cbc4b0b6a82c4f2072e735d13b17",
+    "state": "approved",
+    "review": "49d85cf02ec97aa294ba7f061fcca61e146f2c5eb79304d61af599f09c498287",
+    "paragraphs": [
+      "Por cierto, nos topamos con unos de Nadi. Andan buscando a Janis."
+    ]
+  },
+  "ev0606_1.001": {
+    "source": "d42e15e78c11cb0ce261d067f6599f93cd2009fde7104dc32e007a7575ed58aa",
+    "state": "approved",
+    "review": "68129e0d2b5ded3ab4c5e7d841fa9296c016d4959fa8fba038d622a48cccdc5d",
+    "paragraphs": [
+      "El ralva es enemigo de la ideología de Nadi. Seguro ven a Janis como una especie de gran villano."
+    ]
+  },
+  "ev0606_1.002": {
+    "source": "f1de70774b5d88c2c05ba30147d3d56d2027902192846461a74a99c677f677f7",
+    "state": "approved",
+    "review": "83dcb3ab0c45650c61e3651d8c7cdc29d0b190e7f7a8690c1c267fab2bdcb80e",
+    "paragraphs": [
+      "También es posible que Janis ya haya abandonado su laboratorio y huido a otro lugar."
+    ]
+  },
+  "ev0606_1.003": {
+    "source": "244ddb0a3a2363e1a0868fcf5b35bf6c944987aac0a1e33ec009ff283aa4cecd",
+    "state": "approved",
+    "review": "a65096101d7b0d7f5dd2bf661e2f71e6c957afb2864424df472486eadecba99e",
+    "paragraphs": [
+      "Pero qué maneras tan extremas. Son peores que los partidarios del ralva de Rosette."
+    ]
+  },
+  "ev0606_1.004": {
+    "source": "de295265b279fe28fbe98ea08bcc31956b54b8c101cd7727ff542543cac6ff7e",
+    "state": "approved",
+    "review": "44d734d19e26bcdc394d3285731d7bd38384de821605078b99f1e5af7d5f142d",
+    "paragraphs": [
+      "Sí, los partidarios nunca le prendieron fuego a la aldea."
+    ]
+  },
+  "ev0606_1.005": {
+    "source": "490260bae5cc1182ec493aa8f194921f2dbaaae879817082e550e05559b0b60d",
+    "state": "approved",
+    "review": "da40a960ae2426afaaccee544e74f5ffe202ccf7d736b2fa2c8883d136224e1f",
+    "paragraphs": [
+      "Además, la aldea se inclinó por el ralva por decisión de la mayoría."
+    ]
+  },
+  "ev0606_1.006": {
+    "source": "e1b47afd7a9fe347dd6e057678827e0a087b53bbb9dfe7ffbea9a6a876f1c1fa",
+    "state": "approved",
+    "review": "443e0f47152067022448558ee1e27061ac084ce3f5138b59f3d83a37c0727183",
+    "paragraphs": [
+      "Pero Nadi es distinto... Eso es claramente terrorismo. No podemos dejarlo pasar."
+    ]
+  },
+  "ev0606_1.007": {
+    "source": "c986c22b4a73ad7c624f7523d4f0c147545dd22ebd5bd764b083a02f3e1d65bc",
+    "state": "approved",
+    "review": "309a73e85cf754c0f1bb510fe38520c4d8b58d13a666ccf20f3a3d1fb798658a",
+    "paragraphs": [
+      "¡Ay, ay, no, así no! ¡Todavía se tambalea!"
+    ]
+  },
+  "ev0606_1.008": {
+    "source": "0c84db561d843c5fc7861801934f0d0faa3c615eba2d693e80d430e01f65a620",
+    "state": "approved",
+    "review": "578993956aea2d05ce5f4d9b74192f166ed4b254a2f46ab813a76c9292383353",
+    "paragraphs": [
+      "Dijiste Janis, ¿verdad...? ¡¿Dónde... está?!"
+    ]
+  },
+  "ev0606_1.009": {
+    "source": "932382431dfadca93993ba3d588c91acc3f2d47da1974aa3bff335e40250041e",
+    "state": "approved",
+    "review": "88a467b836b5342314bc3365cbb7a46e40cf5e092e61cc636e0b85893cdf881d",
+    "paragraphs": [
+      "Yo... a ese... Agh..."
+    ]
+  },
+  "ev0606_1.010": {
+    "source": "c57b9332d038c541f0cf0e351ea8dd49a5e3ba31cb2aeb192918f3ce77984a6a",
+    "state": "approved",
+    "review": "a23fa29b7aaea1a47a3ec5d2ed7ae1b57dbf3da538346f43c854bfe518c41c2e",
+    "paragraphs": [
+      "¿Lo ve? No puede ni ponerse de pie."
+    ]
+  },
+  "ev0606_1.011": {
+    "source": "41bf5af4889098cfcde3158e723262561760c3195d5405bcda97b9c45da60dc6",
+    "state": "approved",
+    "review": "171ebf41b7c956ddf20aca5589c8b43d267ac12040ca1f3cd635a11db825bf22",
+    "paragraphs": [
+      "Yo lo cargaré. Hablaré con él con calma en su habitación."
+    ]
+  },
+  "ev0607.000": {
+    "source": "a44b587614aa76ae376a143bae8bd2f7bc4f4c1c1231e3896a36b01faf03f79b",
+    "state": "approved",
+    "review": "df1edd32ff833d606e18c39dbef298dff6325ba166afc107d30cd202c8f03e6c",
+    "paragraphs": [
+      "Una hora después..."
+    ]
+  },
+  "ev0607.001": {
+    "source": "d877db401b9044914d2a37416273e0bbf274571a5e8f9b9506bdd1d1b1825613",
+    "state": "approved",
+    "review": "1fe43c1107d1b5b21237baa6830c9042d335c0e98b38543d62ea2497314e0173",
+    "paragraphs": [
+      "Ese hombre que estaba tirado... Dijo llamarse Asch. Pude escuchar lo que tenía que contar."
+    ]
+  },
+  "ev0607.002": {
+    "source": "216e7409e9626816e03158ab85b6ae153f19a163eda0dc0917897cc006c0d46c",
+    "state": "approved",
+    "review": "83d1e9196ca392a9ee3c07352ed725d1a06c0e8ca81e5d8ad09bcb0ac6b581bb",
+    "paragraphs": [
+      "Según cuenta, al parecer trabajaba para detener los daños causados por el ralva..."
+    ]
+  },
+  "ev0607.003": {
+    "source": "5ccb135b211a0ef7f0ae86cc93b0e4858fc19b0cf7a9794e2eead888369db5b9",
+    "state": "approved",
+    "review": "e51402d878e0584682c47b79743dcebad0892ca8bf64738d0cd3ed8ee11c6e3b",
+    "paragraphs": [
+      "Al parecer, durante un experimento de Janis, quedó expuesto al ralva que se generó."
+    ]
+  },
+  "ev0607.004": {
+    "source": "90c6151abff9f7bbead06ef7344395748bb354ad90b39d485337f4022395dc56",
+    "state": "approved",
+    "review": "a94f49e1cdc7cd01ee49de2bcbf3736915f658d740d21a011c977d23a761abce",
+    "paragraphs": [
+      "Desde entonces sufre una extraña dolencia; ahora está tan agotado que apenas puede caminar."
+    ]
+  },
+  "ev0607.005": {
+    "source": "44f64a1d9e2badbfb67dffa0d80b0651d18bb0ed714c1d579dd33a20d65ad082",
+    "state": "approved",
+    "review": "c6890e2149d18571154e24b5bcd3f36353a03a9284123d606b2bd58602146be1",
+    "paragraphs": [
+      "Aun así, dicen que piensa vengarse de Janis... Vaya, es un joven muy obstinado."
+    ]
+  },
+  "ev0607.006": {
+    "source": "cc209e0a4eda9439989742c72639541454a5f55534153308d8a4f6e4a153880b",
+    "state": "approved",
+    "review": "b732c4d35976f096cc3478fdab39141743a61f860aaf8e1df467119811c47092",
+    "paragraphs": [
+      "!!"
+    ]
+  },
+  "ev0607.007": {
+    "source": "7077ab61b76170ee4b8c0d4b72257edb6b6afbfb941f85adc2a7a40dd1226906",
+    "state": "approved",
+    "review": "c15a08b2516bb1e5453c1ae93b61558203d6e78d6f308db48b91ad960df4562d",
+    "paragraphs": [
+      "Así es. Si esto es cierto, queda demostrado que el ralva daña el cuerpo humano."
+    ]
+  },
+  "ev0607.010": {
+    "source": "552ead039598cc66b0bbf19b755aa1eec5ab9754d3c58ad31deaeb704b583972",
+    "state": "approved",
+    "review": "d35a93fdec2ce7594fe6cf98d3faaed3b89ad4b116eb2ffcc6673e8756d4c93d",
+    "paragraphs": [
+      "Vaya, vaya, qué contento se le ve. Entonces, ese joven Asch no echó a perder su salud en vano."
+    ]
+  },
+  "ev0607.011": {
+    "source": "08945c16f4dbe722d8b6b9770695e836941f30427859f5b202d6248971052ea6",
+    "state": "approved",
+    "review": "ceb5e2bbc2af8d1d088a3c3ef012190762c378178725b13d93458466c7aa4716",
+    "paragraphs": [
+      "¿De verdad estuvo expuesto? ¿Causó el ralva su malestar? ¿Y el efecto del tiempo en su salud...?"
+    ]
+  },
+  "ev0607.012": {
+    "source": "18bb8046c66428262049fc1c07da74d71e2df35f5baf26ede602a9695673ae0c",
+    "state": "approved",
+    "review": "dc779a5c966af83bd5f9b360aaa318f6d94c08cd54a29e591745cd44af540375",
+    "paragraphs": [
+      "Hay muchísimas cosas que deben demostrarse."
+    ]
+  },
+  "ev0607.013": {
+    "source": "5b4d1ad2837b06a76e299f66ea30093b4c5247e3bf868a73c43038cecae1ec1b",
+    "state": "approved",
+    "review": "3d6c3223690c621ac4a07bd643980bc794453a72872f1ac5d047e4c4a0900847",
+    "paragraphs": [
+      "Bueno, dejémoslo descansar. Sería un problema que muriera antes de darnos información."
+    ]
+  },
+  "ev0607.014": {
+    "source": "3abf453047d77fe9ecdca389a36f9bd76b79b0bd10af083fa41d442ea7154664",
+    "state": "approved",
+    "review": "3fb58cd34a5802794328d14d8c8a290db59be154ed46ce1dc75215ae9b79a61b",
+    "paragraphs": [
+      "Sin embargo, hay algo que me preocupa aún más."
+    ]
+  }
+}

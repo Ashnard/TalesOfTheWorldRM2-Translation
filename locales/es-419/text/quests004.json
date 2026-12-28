@@ -1,840 +1,960 @@
 {
   "quest.20fc": {
     "source": "c074ded138b8a3ce70320ea7dedbb9ff66a9a84d404c5d64d9b664fe4fce4582",
-    "state": "draft",
+    "state": "approved",
+    "review": "30462d4a2c122b00023fedafee32a3d6a834a4d2c6fbaaac09b30ec291cabbfb",
     "paragraphs": [
       "Investiga a Heterodoxa"
     ]
   },
   "quest.2110": {
     "source": "ae2d49dfb463178e5b868cddfa4716c59e4e26777b71a44d762250f082a6466f",
-    "state": "draft",
+    "state": "approved",
+    "review": "37fb3ea1ab6b032829f3fd56017fd86f5978035ffa1335aef25f9137643c524e",
     "paragraphs": [
-      "¿Peligro?"
+      "¿Enemigos?"
     ]
   },
   "quest.2120": {
     "source": "320980c02bf25f19e6a6399393ef05d9b5b94dba77d244fc1c79f03b9ba75e3c",
-    "state": "draft",
+    "state": "approved",
+    "review": "81a56d5e3de6a09c4592410d17ed428242a25dc9e072b4505ad7220d563422c3",
     "paragraphs": [
       "George, el cliente"
     ]
   },
   "quest.2138": {
     "source": "4e8a03cc75c5296b2dbc311cbf02a08f5d5f2d6421598f46c1668cbc1860c557",
-    "state": "draft",
+    "state": "approved",
+    "review": "8f3bf2ad677ef244be3a05c5367a3527528eeb6a832b7940515b2ccd911c6e39",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2140": {
     "source": "a3cccf0bcdfdab4aa90ac42401a2e213e193511ead5cdbca4d11471eaa5a58ce",
-    "state": "draft",
+    "state": "approved",
+    "review": "6534853aab753ae2d51cbcd5bca6e6640e5508acb96f5a8bb60059cacb7761de",
     "paragraphs": [
-      "Investiga a Death Bee Knight"
+      "Investiga a la abeja caballero"
     ]
   },
   "quest.2158": {
     "source": "885e0ef082e6424d243c8907bc0352dfcb8f93e14a3b293be96eeacd619fe127",
-    "state": "draft",
+    "state": "approved",
+    "review": "68e83cabaae9505ae3e3b9e1c40a7d6b65833f071ba583f6696f4ff1bd83bd12",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.2168": {
     "source": "a030870ae5b9de7aec1b5a1ee35fbfcafcd171a1b3aae4a4d5d005280004c9bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "0afab4b3394ed6a9c5e3877c7598e28fdddbf3dbef59a25ba0370667915754e8",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.2180": {
     "source": "2800bdaf81702a3e33e3e4c2d0ffa3e408dadba491462177179e1142e78b3448",
-    "state": "draft",
+    "state": "approved",
+    "review": "0148487569a406298880885e6c8617444a585595ffaea630441c87b4efa64be5",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2188": {
     "source": "50c74c2a08a47c368c7f199e44e2a51173ecb01588d11b3f197c0eca0076d942",
-    "state": "draft",
+    "state": "approved",
+    "review": "2148e19c6aa6ca81c90d083dc805a3b83b4df554b209fb7360df661ff848a4da",
     "paragraphs": [
-      "Investiga a Drake"
+      "Investiga a Draco"
     ]
   },
   "quest.2198": {
     "source": "1dd4436048e0498238d489bff4d92341b2e34ff8c1370128dccfb4899a252c16",
-    "state": "draft",
+    "state": "approved",
+    "review": "4686a72f37a5c711ba5d98ef61a4b4cdf5d2601f9e2285ee2aedfd1787ccfcbb",
     "paragraphs": [
       "¡No pican!"
     ]
   },
   "quest.21a8": {
     "source": "e44049c172ef0178d633d975f461f2f32a675bb2b37dbc3b410b8bbb8dc6805b",
-    "state": "draft",
+    "state": "approved",
+    "review": "ec1f354e1536012e4e05bf771281293e1b796e8c415cb044730f6628c4f85163",
     "paragraphs": [
       "Gregorio"
     ]
   },
   "quest.21c0": {
     "source": "3af669dd3fa48e010a6ebe198964941a680c1584a8656958b2fa687cea681b7d",
-    "state": "draft",
+    "state": "approved",
+    "review": "ae5d414e7ac65617ad3f06db16f384a15b5be8ec24fcda0020f31179b5ac5174",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.21c8": {
     "source": "a1bef047eab21acc3dd1797995734b9fcaece3fb5b007fdd06ad6fe75ba32de3",
-    "state": "draft",
+    "state": "approved",
+    "review": "91558fdd386dfc8ad54fa1d5fb0fc2c2d62194980e5ea10baed4da3c01597add",
     "paragraphs": [
       "Investiga a Corynthis"
     ]
   },
   "quest.21e0": {
     "source": "552f9ac0d9d6e32102004e88792860015d9441a68f9140418a8805725d0c7d42",
-    "state": "draft",
+    "state": "approved",
+    "review": "803df8948f689ab23f428224bed9432a9e943011497065d1c5b39bdd64a1b4d0",
     "paragraphs": [
-      "Testigos"
+      "Avistamiento"
     ]
   },
   "quest.21f0": {
     "source": "ebc53990fca0872f2fd89905fbd0e53c4094df5b0c5fabf97e984684cb738ced",
-    "state": "draft",
+    "state": "approved",
+    "review": "93ea8510c69e309aa0f0909f5b447ce1d172d76e94e6d23d533ea0c12057cfab",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.2204": {
     "source": "0d88ab06adfeeddef11fe89d181ccd9fdcde30b5c90a1f1ab304b3c249e2c988",
-    "state": "draft",
+    "state": "approved",
+    "review": "ecee868684f34c36678f6e17a3b53b82a2caeeebeb5c947bf942ab209c593de2",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.220c": {
     "source": "44501ce79b50bd5cc4de76da94a3a5af33185fffd665d7361bd2f775d9ced5ac",
-    "state": "draft",
+    "state": "approved",
+    "review": "aaafd0fde24c636ae55b3c1a5be1160e5eca27bd1c324a06cc5e09d7d5717be4",
     "paragraphs": [
-      "Investiga a Fire Spirits"
+      "Investiga al espíritu de fuego"
     ]
   },
   "quest.2228": {
     "source": "3e06e9a34769b3cb96ff1803bd6fb243459b053b9c8a639d42358e153cd71455",
-    "state": "draft",
+    "state": "approved",
+    "review": "e3d68ddb90ef82e9f360f9e0fb85651cc24027e15ee0712d0bad11e91c6c1261",
     "paragraphs": [
       "¡No pican!"
     ]
   },
   "quest.2238": {
     "source": "8cb963fe11ba3d49fc3649e6194b1cc037eb611ef2b54997ace15b71ed5034c5",
-    "state": "draft",
+    "state": "approved",
+    "review": "23a98ef21f1c0a6b9c5d81d3f3b48942af4057736baf684b313b5acf68667ec1",
     "paragraphs": [
       "Gregorio"
     ]
   },
   "quest.2250": {
     "source": "68d1c0e022528af18a746674119bfd44bff5125a406b1ce6c2c675a44110e250",
-    "state": "draft",
+    "state": "approved",
+    "review": "66fc24c97a91f07c4c6cf66dcf11fea7ad7754482241e6a2ed034ecf9ac20092",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2258": {
     "source": "bc3a995288277850a81eecd06d73fb166584b69accbc99b2af7499dfbc038d89",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a4dc42b995f82c41c173497e4ce0c5d40da22e73921ed7a089872c62aeff8c0",
     "paragraphs": [
-      "Investiga a Lava Golem"
+      "Investiga al gólem de lava"
     ]
   },
   "quest.2270": {
     "source": "a6104a849af8ef5405f9b9bc329f9473afa1d31b299854297c3ba7ee0848492b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a5411bade5f8f3a2e57d7b020bf75abd82458ec8662a7052afe6af32cd88533",
     "paragraphs": [
-      "Testigos"
+      "Avistamiento"
     ]
   },
   "quest.2280": {
     "source": "b118df8b491b429b6f21244ec5b9b51f31d7a653aa55f4e295f15a2ff0a088b3",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1fee6d872c4bf3c76e8c3ebb56c47542717b9c241253e716ed6b8b9ddc5dbfe",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.2294": {
     "source": "8ef334438618e680b1b41e7e2dff0dad6964a307803321c48a5bd30062f4b47a",
-    "state": "draft",
+    "state": "approved",
+    "review": "4923af95222f826ec1646ccc364c4f72e8dba6ac8a62ffed1acea35d4d730658",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.229c": {
     "source": "fd64bc22e4e63e718927d877880e8af13f9ce773dcc85b57020a138f4dbde566",
-    "state": "draft",
+    "state": "approved",
+    "review": "c00a2bc31acd7b37233a67b6e5f324ecd36a3b42428997948f451e3b2efaefc4",
     "paragraphs": [
       "Investiga a Grassruda"
     ]
   },
   "quest.22b0": {
     "source": "c7d850de8083e79d6e7497236eb265bc407787ab1369de1ea3797ef4747881bd",
-    "state": "draft",
+    "state": "approved",
+    "review": "249a0baa34d22a932698955698627bbd3216a528fad91b6573afbff14e3d1d47",
     "paragraphs": [
       "Plaga rural"
     ]
   },
   "quest.22c0": {
     "source": "dfc14f7a58740acd1b0fd0703b60cda1e4bcee4dccc6bd75840a1f72d4671708",
-    "state": "draft",
+    "state": "approved",
+    "review": "5f2ac6e37eed8ac0dfc8541ceed968e218372f19c0f86f0c6432d1df4a63a2d2",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.22d8": {
     "source": "ee7e9405b5c8892a2860e494a835b45d901cea00b5aac34dc52d9dc22ecd53f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5e3a759a7b8c0a835d3ef9fde12c4061ae4f39d37348c27ebfca54e2fea71b8",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.22e0": {
     "source": "2064472ba71d9ee4e197625566d6de67adf83bc58a8b50f36048570cae1c593a",
-    "state": "draft",
+    "state": "approved",
+    "review": "68830e9ab8c84e4416558c1a1b56cf9a2ba4f5f4c27aeb38b38556535f799df9",
     "paragraphs": [
       "Investiga a Yeti"
     ]
   },
   "quest.22f0": {
     "source": "3eb22bf31bf458a5ec853ecb7015bb4e223b4f6438c71de0663646d121d41a6d",
-    "state": "draft",
+    "state": "approved",
+    "review": "86be9ad9b7a641a4b9165ad3e1e8d9ea036119bba1a931764b885cb8071afd6a",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.2300": {
     "source": "02b0c3e2c6d10d3cdfe6704ff235fd26516090824e698efbf3c6e8d2c33ef39a",
-    "state": "draft",
+    "state": "approved",
+    "review": "d83cf4d330e2f83c7c0f0a0627fc46f67901ea4fd5dcba63a8dd22fa01a9f4fd",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.2318": {
     "source": "612383331a0e58449e98dc44dadcc475ab4f5d5bde37e4771b2f3dabf3bcd5c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "18e1418a730280085dec4a9b6d41499f7b6b36f3461bb841b1ea3f19e6519c69",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2320": {
     "source": "26a90c9f99549f54f072b3841454d2c1901e737bf1ccc1c3d7f4ffb2d39b4582",
-    "state": "draft",
+    "state": "approved",
+    "review": "b48e59850ee3c41197a26fb7a9c08244e62a706aa3d24c0ecf0d1cc73f543629",
     "paragraphs": [
-      "Investiga a Blossom"
+      "Investiga a la flor"
     ]
   },
   "quest.2334": {
     "source": "7f71db43cd0719b67db54a312d9d5f19bde82e22c33095aca99c27fde44d2689",
-    "state": "draft",
+    "state": "approved",
+    "review": "49049a288f53047997aea50804261d10c6b7e2cbbfb8903cffff21b07092fa5a",
     "paragraphs": [
       "Plaga rural"
     ]
   },
   "quest.2344": {
     "source": "10033ae06cbda35e171104f7a3f3da279de9017caa2bbdfcca8f3160742eb730",
-    "state": "draft",
+    "state": "approved",
+    "review": "51a30a37b86269dfa632b8cf4ea879899613c1b9673df186be5a9382141de13a",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.235c": {
     "source": "15b68fd27fe9bde4c90821cf1f50092a5c7cb8f204e45acab48bd74f90c56bbd",
-    "state": "draft",
+    "state": "approved",
+    "review": "f9ed1b9bbc26f30862b36563d39de7143b00b457a27d8c896955a8bd5810bf82",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2364": {
     "source": "a16b41247fafa065df5d4401e298d2753ea821d484c1be6e64040e09852490fb",
-    "state": "draft",
+    "state": "approved",
+    "review": "c578d65b93b3f88397660f6efc53a19dfb8082cdcba7a9e25e8cb84215c4a489",
     "paragraphs": [
       "Investiga a Jabberwock"
     ]
   },
   "quest.237c": {
     "source": "801a20b40005553966a765d56268859487099b8a4714044c0f1fe96693e66b04",
-    "state": "draft",
+    "state": "approved",
+    "review": "d404a18610194a69abf38fe734712ba70624ec7ab9a16b1074b7078497d719be",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.238c": {
     "source": "6ce22cd94e15c987aa80365b3f89430b1c32094f8f731f1eb4c93683f3fb3fdc",
-    "state": "draft",
+    "state": "approved",
+    "review": "9f4190c9eb516a31c87576242d28676d57f6ea851d18029830e22c3b1e0fd8ed",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.23a4": {
     "source": "98909c4b73e47929f392424350aad11b16a369378ee21ff75d674407e2169ed5",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c926aa6a22d8e1586610e502c7838436fc4106dc669de330fac6d443543300a",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.23ac": {
     "source": "3b9bbc083111297a10648670e39162e749423cd27708a378d7246b62749392c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "1bf2904ae270a214c2d4fbe2e7d9fc79ec9f4fe5c2a3297aaee8dbf02e12a6ec",
     "paragraphs": [
       "Investiga a Grellhorn"
     ]
   },
   "quest.23c0": {
     "source": "2bd67f2ff4e3c3373eaae622803f1a9202f1da544778ea24543860c8d3fff64d",
-    "state": "draft",
+    "state": "approved",
+    "review": "635beeca3b51688a4617a1ba95e2be9fceda674d28de5bd909a1a441c65adc6e",
     "paragraphs": [
-      "Niata hostil"
+      "Bestias Niata"
     ]
   },
   "quest.23d0": {
     "source": "8d81a32867c143c0cc771e040b394aea8b1f06bf222a62e2891cdd4e19507906",
-    "state": "draft",
+    "state": "approved",
+    "review": "e0253f03db880d3c11296d6b89bff4f5cdb48bd1d585d4cabc566dca8fbb8ffb",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.23e4": {
     "source": "cd9d8cd2dde751ab03b0fba1bd85536fab02d9d7650f18e3057e54e195ec2130",
-    "state": "draft",
+    "state": "approved",
+    "review": "9de768490ab8b6ac18475c64ff591e09302b0fd2965e146b19fd8200eec4ab36",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.23ec": {
     "source": "2eb15156742aeac10941270994b690513e69f3ddf8d88977ade8c0fb41038b55",
-    "state": "draft",
+    "state": "approved",
+    "review": "38650c6376905f6ecd6d39e2a7762052c2917173023970cdfb5e25483f0a4420",
     "paragraphs": [
-      "Investiga a Temple Battler"
+      "Investiga al soldado templario"
     ]
   },
   "quest.2404": {
     "source": "8c0fc8679043d400649cc376049611b90e3b96c9f4a54bd8a85fd5e50aefec1d",
-    "state": "draft",
+    "state": "approved",
+    "review": "f2ac15aad960645fd294ddfdade3b014b9395b1ce6beb7d529fa983a2c567d8a",
     "paragraphs": [
-      "Niata hostil"
+      "Bestias Niata"
     ]
   },
   "quest.2414": {
     "source": "7e2ce308bc82932081d9472bbc14359c657ba5ea7c2c9a6a8afebc7fb67d2eee",
-    "state": "draft",
+    "state": "approved",
+    "review": "27328268d998bb8a667c592f8c85f83a473de940fdae51f2ba9c10336a7daf1f",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.2428": {
     "source": "0215ba0051988696b63dda6af8a34a2036d3ad103b7335d5c5f4bfa530d78586",
-    "state": "draft",
+    "state": "approved",
+    "review": "6561c3d089221b3f2c80d807b798e7f45224dc793cca98d0ddd62a4e022eba4e",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2430": {
     "source": "16f916113f11605a6f257c42f792749efd643f440b102c2f40dd3b36ace81c7a",
-    "state": "draft",
+    "state": "approved",
+    "review": "edb6b9b0c22ed68bdeaa27c48512c24c3c94c934415862f9f2cefda43900f4b1",
     "paragraphs": [
-      "Investiga a Negative Scissor"
+      "Investiga a la tijera negativa"
     ]
   },
   "quest.2448": {
     "source": "6d1f3cf94bdcd9c8275beba509d7ef7f598657ff69b4517c6d9b4f9010d7789f",
-    "state": "draft",
+    "state": "approved",
+    "review": "65df43b4620ce6bc9bee21d1e2c9d53dbdeefdbcafa2dff0975271715dbc66b9",
     "paragraphs": [
       "¡No pican!"
     ]
   },
   "quest.2458": {
     "source": "9347c94f429ef17e0dcab018b06f457b8b63c60a30960411d623fa22fa417c11",
-    "state": "draft",
+    "state": "approved",
+    "review": "ef6e78544eb8e7ee51f916f9f319c47611331452aa2a43a7052878b5031c9b8a",
     "paragraphs": [
       "Gregorio"
     ]
   },
   "quest.2470": {
     "source": "45da1e1770c8a692d3d38f542b354660288abadebbaa1b82b3807012b00d5724",
-    "state": "draft",
+    "state": "approved",
+    "review": "f71130174e9d8efd97a7bf9cc8e3e06bd787bccd7ad3bcaf9d580a1287308cc6",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2478": {
     "source": "e2eb7f0a7e6c981a1e9f4e39d94904fb62760eb4dc4f0f4bd757b6fddca37990",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b542ca4009896a590cc1dbc6bd5235df5935aba5c4c5e2922e4c6f960511528",
     "paragraphs": [
-      "Investiga a Leviathan"
+      "Investiga a Leviatán"
     ]
   },
   "quest.2490": {
     "source": "d4acb218255fe84366c7e654115a621451c8d8cf784e0e7d69556908b703e729",
-    "state": "draft",
+    "state": "approved",
+    "review": "afbf07cbbd7a820998e5d6ba28a751616cae7792a92bc3b99f9196dcd6144a94",
     "paragraphs": [
-      "Testigos"
+      "Avistamiento"
     ]
   },
   "quest.24a0": {
     "source": "1bd4c1cca4b84f64e3a0cee5f20f27696c23a6a34f372c1c0444f8d9650c3823",
-    "state": "draft",
+    "state": "approved",
+    "review": "7d7a09faeef1ac4082f33068c3266a42099c5eeb2e56ac5486f9920c04e1dd2f",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.24b4": {
     "source": "89e78495bf7f12b6bf941052c5f2434754d4347fcbfec3148781d6d429687a96",
-    "state": "draft",
+    "state": "approved",
+    "review": "b3bbda0e9699b27bd762871cc1a44fc01e94444936ea08dd83fd1a83e81b2e05",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.24bc": {
     "source": "35bdc14fd01190d44177c24beaba6fda0dbe08176efa7b400edc66b406df2a0b",
-    "state": "draft",
+    "state": "approved",
+    "review": "82293e200793ef41aac7dc297487d4b1229f19744f8d400f46cbae6c63422a72",
     "paragraphs": [
-      "Investiga a Sandworm"
+      "Investiga al gusano de arena"
     ]
   },
   "quest.24d0": {
     "source": "06852435a52268d81295a30de23a33ef2c61322074807927a1169a78c83df48d",
-    "state": "draft",
+    "state": "approved",
+    "review": "84a56db69b3b3a1aa947a35fb1781cf361d6beaa5ea84b17d9b68555b24bbfe0",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.24e0": {
     "source": "d51605aa09cf3dd5e8b16560499c365003e79468c891545e878c87a5b8366e9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "21037d49fce7f65000608551a14e35165bb4a534e02e25013de3d2d408f83caf",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.24f8": {
     "source": "eb4990cc5d93fe0a3706005aeb62894b7e08465d9f85f384001da464c301b770",
-    "state": "draft",
+    "state": "approved",
+    "review": "2e85d2d948d081c7641f0fd5bb53299f73f2d72348b965f0bc2b7f8e7ab3df45",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2500": {
     "source": "45b6e83b7d3ce00a4feeed3fa13b9d8948bd5639f29889ff5b0032664afa62fa",
-    "state": "draft",
+    "state": "approved",
+    "review": "d43f9881e05af8b4f568c0cc9d06e1806c0015fb3a2a811368306f62c20b1a56",
     "paragraphs": [
-      "Investiga a Garm Wolf"
+      "Investiga al lobo Garm"
     ]
   },
   "quest.2514": {
     "source": "4c57c6291dc4215bb9cbbc0cd5b1336b32ddef4c30e7450b9efd68d3e368b8eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "74188a61a9cc72d41dc456e05d73de772cc6b4b108628b9e760e9d98cbd81600",
     "paragraphs": [
-      "Testigos"
+      "Avistamiento"
     ]
   },
   "quest.2524": {
     "source": "332c05274bee2334406311fb8183bf7a55b2d31717729d80ec169aa70bb76d93",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd3f92dc45933b767fd7243813b7b81b4e3c4818e8dd8280b7e56f760d96c16e",
     "paragraphs": [
-      "Sid el científico"
+      "Sid, investigador"
     ]
   },
   "quest.2538": {
     "source": "5a01dfc6188e7ff55b3e03bf0bc70211a7f6ebb15d2c2364880f6235510aa72b",
-    "state": "draft",
+    "state": "approved",
+    "review": "84d9aad750f89ec86b92dff760454d3950dde5dff9223a3382071fab55ea0faf",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2540": {
     "source": "5c8d23f6b7c3436577b4fe2906e66419cb62bfe0d1a21c72548d7f5a767951e2",
-    "state": "draft",
+    "state": "approved",
+    "review": "2fb9c8736e2add384ad10fc9e2d5eadfb4e3bfe8745bcf62598c49c10fc47779",
     "paragraphs": [
-      "Investiga a Wood Golem"
+      "Investiga al gólem de madera"
     ]
   },
   "quest.2554": {
     "source": "7fed615d89acf7665adfafa2d23d584025792cd104555656019c08d58d95aa58",
-    "state": "draft",
+    "state": "approved",
+    "review": "b0a86ebc4f36bf8eb6907abd2f9ad6156de9fdbf57367e5ae05c88c9141e3742",
     "paragraphs": [
       "Tarea difícil"
     ]
   },
   "quest.2560": {
     "source": "275e08400e687bd6d6e6d7226a0c1e4b560fe435a940c90881f23b05fc5cd8ed",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b01184b258cfdf416b8aa2c29dbe367a9699f96b1b112f57a0ad984bb4e12bf",
     "paragraphs": [
       "Emma la niña"
     ]
   },
   "quest.2574": {
     "source": "fdb937af4aafc201063baa5d4f15c6a76533a1aea5388427c5cc6b7df93608b0",
-    "state": "draft",
+    "state": "approved",
+    "review": "5d32f68fb4bd9d9351930d323a148cb135909429b12543bee61aa5184bf3bb32",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.257c": {
     "source": "c8bb3c946336d48e071d2d78ba0c26321ecf22909f0bcd70d723881e2788488a",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ed3771ef6ecd3a2d0254a01f15a92e91b59614e75994b3a6ea831f08c11f713",
     "paragraphs": [
       "Investiga a Woodruda"
     ]
   },
   "quest.2590": {
     "source": "294371eb909a3fb3726940d7349a69e4a87a38d7024d1cec58c950a88c95229c",
-    "state": "draft",
+    "state": "approved",
+    "review": "aab0c69dbe12d72edf50d31178a1e0f51cbbab1a4aeb953c0a371bc0e75c6cfa",
     "paragraphs": [
       "Tarea dura"
     ]
   },
   "quest.259c": {
     "source": "f6d0340c9356435c921a4c05745bdd3c854689ed7c56e3155d59a3f498c597a8",
-    "state": "draft",
+    "state": "approved",
+    "review": "e3401f5484e8dc65436f08997caa0fe0bfbe55b480114607bbf4f53d7d09be92",
     "paragraphs": [
       "Harry el niño"
     ]
   },
   "quest.25b4": {
     "source": "bdc5c68d4ff9c4ea1ef55b5e3ea5617e51a10104c998aec58208c495834f4518",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c379a8a9fd15283a7a2047862b9052a230e9902c9f4981d1c24e567ad4f8a1f",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.25bc": {
     "source": "a0437793590ad79f09e657e9950cb01b4ee2c0d8e39841130885039e4b95bb20",
-    "state": "draft",
+    "state": "approved",
+    "review": "309e0ecf0085274f914c1bca37ac6b7a8853b9fc7634388241bbc08084c576e0",
     "paragraphs": [
       "Investiga a Cyanolanthis"
     ]
   },
   "quest.25d4": {
     "source": "cb35b40c89958ad79ef17304784bb5a1f5136cea7d05122a85d1aae61e9fe3f3",
-    "state": "draft",
+    "state": "approved",
+    "review": "00f1e204902765ab7e3657d1826356b1ff267d664193cc4131fdb4e7293ff45b",
     "paragraphs": [
       "Plaga rural"
     ]
   },
   "quest.25e4": {
     "source": "11569d3413b4a33705c28eb367489a591a20d1bb97a962dbd926abc5d720a53a",
-    "state": "draft",
+    "state": "approved",
+    "review": "580a7e22015842172c402114f1bfacf07200cfc6c4a59f06fe2992fd54a24662",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.25fc": {
     "source": "3ab827218e7341e264b1d78291315b3cd52a6ace913039215512df902a382995",
-    "state": "draft",
+    "state": "approved",
+    "review": "b3ad8ba19447c5b59ab3e930177b217ed1d845c60bdec4d25ea94f53b80dd582",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2604": {
     "source": "fd48bb6d76e299381805a455c944ce7471c6bc24d6797741c298cbe82eaafc15",
-    "state": "draft",
+    "state": "approved",
+    "review": "35f2c8a81579d5e61e124d4f045014ce98be0fb850ad7c9303e9ffb77854e953",
     "paragraphs": [
-      "Investiga a Armored Boar"
+      "Investiga al jabalí blindado"
     ]
   },
   "quest.2618": {
     "source": "a30532c96990e9d660cd5818215f19766531b3044853f4fc238f6169fc29b48f",
-    "state": "draft",
+    "state": "approved",
+    "review": "20b011d787e704855732292580bb9de7fa18879f313fb62d2b56e4eedafe3c44",
     "paragraphs": [
       "Preparativos"
     ]
   },
   "quest.2628": {
     "source": "586313a513733baa9ea78b0176dbc6604ba8311b988e2162695f0834adb7e830",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ec749f7584aaba2add2f37c1b769aac89536156553568573f3de13fc641aaea",
     "paragraphs": [
       "Oficial Heinz"
     ]
   },
   "quest.2640": {
     "source": "669568bf41068c40b5a99b7609d66824356aaad1eca2db74b2ce8b10b4c638a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "f9ec36e0cb863376070fbc7af3bff05e3147639c6c886ab22f0bf0b8f6eddc67",
     "paragraphs": [
       "Toda la zona"
     ]
   },
   "quest.2648": {
     "source": "9224e54d57efe649167cddba655e97306acafe36f942d200bd8cbfa348ae2e40",
-    "state": "draft",
+    "state": "approved",
+    "review": "f314b0490eeff8e4cabc9cf8d3b23ad0c17e4962f28cc233c99fb15adc4b370d",
     "paragraphs": [
-      "Caza de Ice Wolf"
+      "Caza de lobo de hielo"
     ]
   },
   "quest.265c": {
     "source": "81af232c438eca196c822b6bd2291213d11d48f69272d7cb16df348c572eb91c",
-    "state": "draft",
+    "state": "approved",
+    "review": "0379541ee81c92ead6dcf35e1773fda4ac87033153d6bffbfd6543819ca5a065",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.266c": {
     "source": "0273e481753d81f890fdd0c77c9e1bdcf51f99e6d9a9dc379cc7803269717bd3",
-    "state": "draft",
+    "state": "approved",
+    "review": "ed553c1d82a125b36d0d8d2fc75d0cde2e2d759d762be22bb63aeddf3553998a",
     "paragraphs": [
       "Stahn"
     ]
   },
   "quest.2674": {
     "source": "2213516e1b387ab9ea6f4bc84774b5337e16139129494c4200777d545969846b",
-    "state": "draft",
+    "state": "approved",
+    "review": "e2afa783f9fa2140b55bca98b4f33e076c36d7dceca972c317110b516e83a81b",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.267c": {
     "source": "00a44eab66abe37a002ad42bab959d900fadc7a801b343a81c26f8638698d282",
-    "state": "draft",
+    "state": "approved",
+    "review": "2db3eff4e64450ec3c9fa1bfe695fe3d78680d6b99173597c58c4127b98cfb2c",
     "paragraphs": [
-      "Caza de Dread Crab"
+      "Caza de cangrejo feroz"
     ]
   },
   "quest.2690": {
     "source": "e9eaa9bdb68b71b9d6d5a012711d358d58eded21bb152c16b13b31c696236a97",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c037503e26ca92a23008a89a9d1a758df25351919f5ecbc675c41c8ed20f164",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.26a0": {
     "source": "55fadccf1d5591969e709d826706d7492898a52a06e6181afbcc06a4515d8f42",
-    "state": "draft",
+    "state": "approved",
+    "review": "1243115a3151e7159b79274b2b33adc876d641c233bbc1d5d87d05c4319e1ff6",
     "paragraphs": [
       "Illia"
     ]
   },
   "quest.26a8": {
     "source": "a387206ba4d8928b4d91af3c9c57d81a79c104d4d27a779dbacf8b2cbb862488",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce30e624307c5298fa4e4a2c92ff1b4218b6d6bff128e9b16ce4ca8c92ad40a3",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.26b0": {
     "source": "372e1e6ffc77196a3e997b87b64cd568123e82692e963f4aded8a9d1f980cb0b",
-    "state": "draft",
+    "state": "approved",
+    "review": "122be28bf0a54d7f3712bd5362a6382ff34cbea16aa3eea2874ae0981aaafc8b",
     "paragraphs": [
-      "Caza de Ice Lizard"
+      "Caza de lagarto de hielo"
     ]
   },
   "quest.26c4": {
     "source": "839bb00ae8d47799b7085e155c226268b83353edcbd28ea39118e90c981d2c44",
-    "state": "draft",
+    "state": "approved",
+    "review": "4cb2de3126c0e2ed81a221975ba460e7d0bbb047ae4c6590f1646aeb55db391a",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.26d4": {
     "source": "a898b3d6fff9308a0820702a38278324aae325e194d90296a7ad9d9482bf48bc",
-    "state": "draft",
+    "state": "approved",
+    "review": "f6d86a681859c6be5fa696d8145107bc782102bfde4d887cf9e753a5512f0f7b",
     "paragraphs": [
       "Jade"
     ]
   },
   "quest.26e0": {
     "source": "003884b20c11cca5e86039450c7ec9108b7aae721676b9e90681c818873a7716",
-    "state": "draft",
+    "state": "approved",
+    "review": "c62d70cbe8b5a00068b73dc44c8b4c4c753ac14dc8fb1ea6f8fdf2ff5f0f6450",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.26e8": {
     "source": "01354addcb9df95c1d3a7f3e20b4a382434abe78f730ef8e4d41b1c31a21dd96",
-    "state": "draft",
+    "state": "approved",
+    "review": "481d42f1d2dcbfcbeaefbb6f4d9a8416b207eabb0e68be70d7a96af6848a02e4",
     "paragraphs": [
       "Caza de Chupan"
     ]
   },
   "quest.26f8": {
     "source": "3bc08fdbac1b687d72f37cb49806de497ff96cef63dd1181f6ecda4e3ce54857",
-    "state": "draft",
+    "state": "approved",
+    "review": "9d0c6982921931577460506349601a04bed5f38d7111f05dda7fab3a75fa1571",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.2708": {
     "source": "a32a4f95af023e2c59802c1665b5d8f4f279cec3c558a251868e17b594957330",
-    "state": "draft",
+    "state": "approved",
+    "review": "267158371bee71f03674879f5dc57c53afe5526f47017f94cc287767d6a8d632",
     "paragraphs": [
       "Cress"
     ]
   },
   "quest.2710": {
     "source": "1b01c85bc8b3593238f31d3cf06a33cbd46e4bc0394ccd25ae9f86266e11a1db",
-    "state": "draft",
+    "state": "approved",
+    "review": "ef06e5f167a7d20c9b460c83a7e12a4917210695788dd58d2910de9dd836c1bc",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.2718": {
     "source": "dd2fb81c77afed4646fbceac0c34f47cf2ab5eeb4d38067439aeaa6e1598201e",
-    "state": "draft",
+    "state": "approved",
+    "review": "21f4b8a5377d3060e79e860a8a0c54500e3033e464225e88934edc6c905c9866",
     "paragraphs": [
-      "Caza de Night Raid"
+      "Caza de asalto nocturno"
     ]
   },
   "quest.272c": {
     "source": "d82ab15a2a921b8ad8c4bc5d41168a2701fc2875ec6c2e18ee30120857a7ebec",
-    "state": "draft",
+    "state": "approved",
+    "review": "8f8cefb563b2314b53f74979bcfc04b2f162bc471783e1a80d9c24b3cad950d5",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.273c": {
     "source": "661fdc0967c2e3d543bff5587dcc43ae6f0ee45db0d0bb093bdf850353788471",
-    "state": "draft",
+    "state": "approved",
+    "review": "a375eca70067ab5d02e968e59d052a209c77c27ce005fb96c281eb80b53187ac",
     "paragraphs": [
       "Veigue"
     ]
   },
   "quest.2748": {
     "source": "4e4487661f4669677528a46e4190b5b04aaef634f26c499e839fff26122697df",
-    "state": "draft",
+    "state": "approved",
+    "review": "11e6fb7fda0dc139f61c6d5e49b7c76b7529745309529a63c53dedef85820856",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.2750": {
     "source": "99bf074c2db25dc81d8f5f4bcfa943ffe5dfccec87d4ba1aa95013f4ecf84dba",
-    "state": "draft",
+    "state": "approved",
+    "review": "2762c4439a81c8066b5b59f7f6f1df3d53d1369b0ebb20ce5d92e64dd53a1728",
     "paragraphs": [
       "Caza de Poltergeist"
     ]
   },
   "quest.2768": {
     "source": "5a6014245276a2790573114da5e1b83efbfcc4461bcaf2be23ca5fbce95735da",
-    "state": "draft",
+    "state": "approved",
+    "review": "3d16a87faa4945e33216b0d052191fa6e8bc637a4ab730602bfa943c325b8a43",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.2778": {
     "source": "4821bde07ef8327f01bbc034c5d848fc4be161c8584df008a3faf0a4bb98217a",
-    "state": "draft",
+    "state": "approved",
+    "review": "94c38b1d69cc5312a50d7423d1e85af371f3a0f5c0e0ed454fd4dd622447913c",
     "paragraphs": [
       "Woodrow"
     ]
   },
   "quest.2784": {
     "source": "cb8886e304fd8a3df20cd0f1fb70b2e47d72f1782ee03811b897ce8bac90c2a7",
-    "state": "draft",
+    "state": "approved",
+    "review": "03e38d777466934c7d37c29a352024611e477fb5480c6d9603bff79bca7a0f01",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.2794": {
     "source": "97108d79b3e765e3b21b9086cf666c45215dbababb852769b75e01e78b1d2677",
-    "state": "draft",
+    "state": "approved",
+    "review": "7bdc1c32de0690c621299ade60b679805b7bd10a726063784537a8c886f90c7f",
     "paragraphs": [
-      "Caza de Balmung Crab"
+      "Caza de cangrejo Balmung"
     ]
   },
   "quest.27a8": {
     "source": "a5bc9b32756c1e39a78a0d8b8aab188832dfbb9db8391de62545c5af00236930",
-    "state": "draft",
+    "state": "approved",
+    "review": "fb0abb4045ed4acbaba27a86c682dc47fae07a756ad357cf5576160028196e43",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.27b8": {
     "source": "0e939b61ee861b8519998d39b8efdb9e3e6e1ebccf832e5ad2c467503bead0f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "e969435eb1feffa08468fd8fd5c3466b3790ef2c106e3f7ea2737daff3cbe1fb",
     "paragraphs": [
       "Cress"
     ]
   },
   "quest.27c0": {
     "source": "9fea591d270f2e1d436ffed75e40970387fb3e9867cda015d3dc433cc0356001",
-    "state": "draft",
+    "state": "approved",
+    "review": "9331214055bcec1d2c330801e726c5308571ebc1e2cfc9d5a63843e06c3b55a3",
     "paragraphs": [
       "Niveles 1 a 3"
     ]
   },
   "quest.27d4": {
     "source": "fe798a32b005579aa9b3ce618ea1afa2ff480ab985c0b72cb9774b86d4647010",
-    "state": "draft",
+    "state": "approved",
+    "review": "c212579019fb87746e65b6c7dcf01ef73375dc58e170dbe9b1dff5aaa1d1d2fe",
     "paragraphs": [
-      "Caza de Bat"
+      "Caza de murciélago"
     ]
   },
   "quest.27e0": {
     "source": "a3ecff2bef6021af317b511383ac334b6868951784f22264075b35a0c362e149",
-    "state": "draft",
+    "state": "approved",
+    "review": "fb2d849560099b87352cfe6adad1da787eabef85b62fccd0f05d410a002e4b75",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.27f0": {
     "source": "082bb4bb39058016933d3d93245713c7b2f9d356c4a5b1b85b5c1062096fe4d0",
-    "state": "draft",
+    "state": "approved",
+    "review": "cfc9ebbc260c9f008afaaffd22b1ff1a8c7d2726d2cba30aeef4cfb88d4a1eb2",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.27fc": {
     "source": "29513566a1cce07f7cd50131fae80b585ae1853173822acd6fba75ad5b1e2424",
-    "state": "draft",
+    "state": "approved",
+    "review": "4483bd494ca5512968fc7d0784629e4a973ef286aec0413b8a23871eba996b44",
     "paragraphs": [
       "Niveles 1 y 2"
     ]
   },
   "quest.280c": {
     "source": "492d4aec8f2c03c3cb900f349a0fc7bcc3dfb24befe25bdd9e4a03bafa5075e8",
-    "state": "draft",
+    "state": "approved",
+    "review": "6d32f677e907f1ea682e4e50c615ac84f987fd24c2b712a26c03eed8a3fbaca1",
     "paragraphs": [
       "Caza de Wonto"
     ]
   },
   "quest.281c": {
     "source": "5eecbcad3ea8f424db707b5c5b54c5fe6131582be7569cd7b4d1f6f3fee6bd46",
-    "state": "draft",
+    "state": "approved",
+    "review": "b36a531dafbf01a890ba26daacff348563628b25efdc19f25514841d8dcc4460",
     "paragraphs": [
-      "¡Los cuatro!"
+      "¡Entrenen 4!"
     ]
   },
   "quest.282c": {
     "source": "f7df5700ee2d42812868de63749163da49da999172801d126352c408606642c7",
-    "state": "draft",
+    "state": "approved",
+    "review": "49a8c3616d14f14b1f0eef4084f8de46003b568b9600de097e31c5d48188a0b9",
     "paragraphs": [
       "Chester"
     ]
   },
   "quest.2838": {
     "source": "edcd3b0b511c928b66be8e8f4ee1d8027c28014d2e6a934eb47562ddef44cb1a",
-    "state": "draft",
+    "state": "approved",
+    "review": "5dda26042639f1d195dba3884cf74c1f33ba92ea329eb2c08edefee6cc66b1bd",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.2840": {
     "source": "e0a1c3cdd3477fb7c956ce74c22a9a7f6091c72012d9f9c8bf673826df1ee7eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "70c0b1421ffbd6604ef74b46095267a882da14a60aea90d88430aacd22770909",
     "paragraphs": [
       "Caza de Kopan"
     ]
   },
   "quest.284c": {
     "source": "0281e30ae88405a29640c2f8054e7b140e0435befebfc2f7354306940f536e69",
-    "state": "draft",
+    "state": "approved",
+    "review": "ed4020baf9c97f31ed3993fce77bce4c6015b0acdbccd15c8f7844e22f1f3866",
     "paragraphs": [
-      "¡La capitana!"
+      "¡Jefa entrena!"
     ]
   },
   "quest.285c": {
     "source": "8d62e3700f461947e68f2e16d26f3925b9043a886b8f405f733ffc53f3759ed4",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f88c19ea14c81c1bca471062bf8ed80bb07c5b1b320bfe1e3a4954030049936",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.2868": {
     "source": "c749c45b40be0fc61d1294c4d29ea4c38b33152d7ad674ede8878a84de73a76a",
-    "state": "draft",
+    "state": "approved",
+    "review": "541965b645289d83b65ff38019bd95db22732a65ddd3d02f516e7a219853de09",
     "paragraphs": [
       "Nivel 3"
     ]
