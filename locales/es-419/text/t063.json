@@ -1,0 +1,210 @@
+{
+  "guide.161b": {
+    "source": "7eb2f9b60463b3a39ea920070c0331310182bd35ba1bf40b6d94764755de43c4",
+    "state": "approved",
+    "review": "8e68b0ae5d262ed0ce49d7b7eff9992d4468b0e9ef3202b94e8c580d6c1452b6",
+    "paragraphs": [
+      "Las batallas de la Arena se llaman misiones y te permiten luchar contra toda clase de rivales.",
+      "Las misiones se van añadiendo a medida que cumples ciertas condiciones.",
+      "Además, si sigues encadenando victorias en la Arena, puede que aparezca un rival inesperado y formidable."
+    ]
+  },
+  "guide.162b": {
+    "source": "bc05bc67bb4662c7ec5a4d34ee353579135bc845ac3658983fbbef65da2075e1",
+    "state": "approved",
+    "review": "2ef2a43706160997ef64c56dd30a0272b8ea9a175f4029958d288bbf342687c9",
+    "paragraphs": [
+      "En la Arena no obtienes EXP.",
+      "Sin embargo, sí puedes conseguir Gald y botín de enemigos, que son la recompensa de la misión.",
+      "En la Arena pueden aplicarse varias restricciones.",
+      "Luchar bajo restricciones tiene ventajas, como una mayor probabilidad de que los enemigos suelten objetos."
+    ]
+  },
+  "guide.165b": {
+    "source": "5083da17a1e8e4b8f0d23ee3a812b86c06371adfb997fe43453408db51cde988",
+    "state": "approved",
+    "review": "398b2ffd505f4b5c43449f495751c20f99a12cac8795d50380d5404051616318",
+    "paragraphs": [
+      "Una clase rústica pero con alto poder de ataque.",
+      "Sus ataques normales son lentos, pero posee muchas artes de gran potencia que abarcan una amplia zona, y también destaca en defensa."
+    ]
+  },
+  "guide.166b": {
+    "source": "a017077bfb409d7c73181c82743d4d36bc3d66216fffecdb7d4e90673d285a21",
+    "state": "approved",
+    "review": "3f0b52f6112c663ce654e113b12fdedf17a56420f23f740931617bd0cfa90352",
+    "paragraphs": [
+      "Una clase especializada en veloces técnicas de espada.",
+      "Su punto fuerte es el buen equilibrio entre técnicas refinadas y velocidad."
+    ]
+  },
+  "guide.167b": {
+    "source": "27219b07f6b4c97213f24d2a072fad181615114b803dee62b6b4cb569e962d04",
+    "state": "approved",
+    "review": "a7acd7ab37177ca50f7a4907877f91db47338af05521d30453bc1ef666e8928c",
+    "paragraphs": [
+      "Una clase que lucha usando sus propios puños.",
+      "Destaca por sus ráfagas de golpes a corta distancia, pero tiene el inconveniente de poder llevar pocas armaduras y de su corto alcance, que la expone a recibir daño.",
+      "Sin embargo, tiene capacidad más que suficiente para compensarlo."
+    ]
+  },
+  "guide.168b": {
+    "source": "d28fbeef8813473e0751e1ac8a11565cc710e25fc5755559e8066931e10cf9d4",
+    "state": "approved",
+    "review": "3a60f8cbdd2d2a0c6dfad8b3a6de1596daa11ff904fe46fe2938af970981c896",
+    "paragraphs": [
+      "Una clase especializada en ataques rápidos con dagas.",
+      "También posee habilidades de robo que otras clases no tienen, como \"Buscador de objetos\", y puede prestar un apoyo más que suficiente al grupo."
+    ]
+  },
+  "guide.169b": {
+    "source": "eb0d43e5b5673db9e664909f3200160e447afbccf62d57980022adda859d25ee",
+    "state": "approved",
+    "review": "81470d512bb7e25799e885c41dc266e4ac97a4ae5fd9219f8e5e9cae0206eedf",
+    "paragraphs": [
+      "Una clase especializada en atacar a distancia con arco.",
+      "Es buena en ataques a distancia pero mala en combate cuerpo a cuerpo, así que no se desenvuelve bien por su cuenta.",
+      "Sin embargo, cuando forma parte de un grupo, su fuego de apoyo desde la retaguardia resulta muy fiable."
+    ]
+  },
+  "guide.170b": {
+    "source": "4ac46285f814a784dca6c2317ee5fd3115f5c2d0c4bcec42f453c443c7cf97c5",
+    "state": "approved",
+    "review": "483363dd7c27e6c7caddcc7af5d6a76f3c06134e7dd56797f0afa9ff92d4c93b",
+    "paragraphs": [
+      "Una clase especializada en curar y apoyar al grupo.",
+      "Aunque tiene pocas artes, también sabe defenderse en el combate cuerpo a cuerpo.",
+      "Es un apoyo indispensable que cura HP y contrarresta los estados alterados y cambios de estado que pueden poner al grupo en apuros."
+    ]
+  },
+  "guide.171b": {
+    "source": "d7ef698ce71f53c935c711e722a57cd5e91988d90aee0ee09e634a322b266ea0",
+    "state": "approved",
+    "review": "c7202a56eb998953444838a730f5bd91d2724ec1ad2ef122ac0addc10efd11bc",
+    "paragraphs": [
+      "Una clase especializada en potentes ataques con magia.",
+      "Como sus hechizos requieren tiempo de lanzamiento y no tiene artes para el combate cuerpo a cuerpo, lucha mal por su cuenta.",
+      "Solo en un grupo puede desplegar todo su poder de fuego.",
+      "Bien podría llamarse la artillería pesada."
+    ]
+  },
+  "guide.173b": {
+    "source": "64774dc852e424b4390a02277face096782d52076eb2e4d88195554c4a275580",
+    "state": "approved",
+    "review": "bb4d0489815047d96d223c574d2a8f310de72564eb9bd1437829114931be8012",
+    "paragraphs": [
+      "Una clase derivada del Espadachín.",
+      "Equipa una espada de una mano en cada mano y aprovecha su gran número de ataques.",
+      "Pero como no puede equipar escudo, su defensa es débil.",
+      "Debe compensar esa defensa con la cantidad de golpes."
+    ]
+  },
+  "guide.174b": {
+    "source": "c073d268850e071b30b84e098d28be1cf7af69148c31ce0501e12e9a262a4783",
+    "state": "approved",
+    "review": "c489224d443feded77c935607afd438c11484705b4d2c6ccc343172504843aa7",
+    "paragraphs": [
+      "Una clase derivada del Guerrero.",
+      "Su estilo de ataque con una gran espada casi tan alta como su portador es verdaderamente arrollador.",
+      "Sus ataques normales son lentos, como los del Guerrero del que proviene, y dejan grandes huecos.",
+      "Pero una vez que conoces su poder abrumador, no querrás prescindir de esta fuerza."
+    ]
+  },
+  "guide.175b": {
+    "source": "e8de48e33e1755ae3d2f419aa3f88b873143696dc692c4fbe4de69feafac4bea",
+    "state": "approved",
+    "review": "4c6feb3ab6a80da2361f1bb8464d4444ddc68801405bbe282c731a71d0309769",
+    "paragraphs": [
+      "Una clase derivada de Ladrón + Cazador.",
+      "Es una clase híbrida que combina los rápidos ataques de daga del Ladrón con los ataques a distancia del Cazador.",
+      "Pero sus artes tienen un carácter muy peculiar, así que no conviene descuidarse."
+    ]
+  },
+  "guide.176b": {
+    "source": "e4b08b0d9f142eb89dd9c80bcfb029d67ecd00110a50a836e91a6a7aa6f979db",
+    "state": "approved",
+    "review": "a098947572b1ce078eef0742258ff8dec798c228600ea4da084ee62dc3308562",
+    "paragraphs": [
+      "Una clase derivada de Luchador + Clérigo.",
+      "Una clase híbrida bien equilibrada que combina las artes de combate cuerpo a cuerpo con la curación mediante el poder del ki."
+    ]
+  },
+  "guide.177b": {
+    "source": "297894135538d25c6bd22eb46049c50823b0b9ab39d6964bf8e9e10ebdc4c2b8",
+    "state": "approved",
+    "review": "68499dc79ea271d89bdfab7805ce4ad95caafdcc6b5f3cf0f5f4dba22b1b7714",
+    "paragraphs": [
+      "Una clase derivada de Guerrero + Espadón + Clérigo.",
+      "Reúne la fuerza de ataque del Espadón y las artes de curación del Clérigo.",
+      "Con la fuerza de carga de su gran espada y su curación en momentos de apuro, bien podría llamarse el guardián del grupo."
+    ]
+  },
+  "guide.178b": {
+    "source": "c69efcfd4a7188bc3853fba65f8fb14d1900fa98f117bfde76411c00deac1a72",
+    "state": "approved",
+    "review": "f6b729104337977216b62a5f4aae11622e36e71bffca402b7583ad1219443931",
+    "paragraphs": [
+      "Una clase derivada de Guerrero + Espadachín + Mago.",
+      "Combina las técnicas de espada del Espadachín con los ataques mágicos del Mago.",
+      "Gracias a sus ataques elementales, tanto físicos como mágicos, puede desenvolverse en cualquier situación de combate."
+    ]
+  },
+  "guide.179b": {
+    "source": "8e277705c72afb4ff95a66820f60c669c228002bc79e16ad8fb44940a9121057",
+    "state": "approved",
+    "review": "91108e6f427044acb8eedfad4b1dde0952c14625f0a960a9d2258df7f622a3b6",
+    "paragraphs": [
+      "Una clase derivada de Clérigo + Mago.",
+      "Como miembro de retaguardia, posee tanto la potencia de la magia como la capacidad de apoyo de la curación; es una clase verdaderamente versátil."
+    ]
+  },
+  "guide.180b": {
+    "source": "187ba82764cff46506874c0b43c02aaca16d7bac1c18c7813b6ee10931e42ae9",
+    "state": "approved",
+    "review": "1b811a77023f3e54d9976bbbedcff3b4697fbf5e67e4d9860477d613883a180a",
+    "paragraphs": [
+      "Una clase derivada de Luchador + Espadachín + Cazador.",
+      "Lucha sirviéndose de unas técnicas corporales especiales llamadas ninjutsu.",
+      "Tiene movimientos veloces y muchas artes engañosas, y su capacidad de combate es toda una incógnita."
+    ]
+  },
+  "guide.182b": {
+    "source": "c01672b351cb8a838420298bce6df302dbc5c468fb0407d8b8d4317b5772ce1a",
+    "state": "approved",
+    "review": "8c072ea40d39481ecc2588f1571038af0e07431ae82736563457038320d1966d",
+    "paragraphs": [
+      "En la Van Eltia, los \"Mercenarios NPC\" son esos apoyos que trabajan desde la sombra.",
+      "Aunque no se pueden entrenar ni cambiar su equipo libremente, su nivel cambia según el tuyo.",
+      "De vez en cuando, llevar un mercenario NPC en el grupo a la aventura puede ser un cambio refrescante."
+    ]
+  },
+  "guide.183b": {
+    "source": "d67995d47318cfb8804f63369971001fa25a52715ee6127b4ed1419fefdd72fd",
+    "state": "approved",
+    "review": "1c70a6fd81687528cca7c1f396766aa9748de9bfb050787ed91cffe39dfe4eb9",
+    "paragraphs": [
+      "No puedes cambiar el equipo de los mercenarios NPC, pero algunos empiezan con equipo que ya trae habilidades.",
+      "Si te falta fuerza o quieres contar con una habilidad concreta, no dudes en invitarlos."
+    ]
+  },
+  "guide.184b": {
+    "source": "3b542bee81d19048cb760e0f8f7bed8e4b52549630b04258374c6b98e6a2d7c8",
+    "state": "approved",
+    "review": "43fc42740dcb50865ccb7f5bbcb6f19f05d8141957d64c70d8ebcd8b938dd884",
+    "paragraphs": [
+      "Los \"mercenarios descargados\" son personajes ajenos descargados del sitio web; esperan en el Mirador de la Van Eltia y conservan su nivel y forma de pensar. Puedes sumarlos al grupo salvo que te superen en 11 niveles o más. No todas sus habilidades surten efecto.",
+      "Sube y descarga personajes reforzados con equipo y habilidades."
+    ]
+  },
+  "guide.185b": {
+    "source": "84179756d6324f067870ea56aa8a6359ee0cb76e9b89f430aa5134faaccaae8e",
+    "state": "approved",
+    "review": "86864b798e4b9ed87f94820d6d9c4b2f7942520cc667fe2435d430cd7c31d0b1",
+    "paragraphs": [
+      "Existe una mazmorra oculta llamada \"Mazmorra EX\".",
+      "Solo los mercenarios descargados conocen la entrada y pueden guiarte una vez.",
+      "Habla con uno en el Mirador para ir a la Mazmorra EX con él en tu grupo.",
+      "Allí esperan objetos más raros, pero también enemigos más fuertes. Prepárate bien antes de ir."
+    ]
+  }
+}

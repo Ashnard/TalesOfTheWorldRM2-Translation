@@ -1,0 +1,1602 @@
+{
+  "boot.3f6ee8": {
+    "source": "cf8bd7e32a29fdd4f576145a648ca0c82ebf73d6d6953c911a835a1fd590850e",
+    "state": "approved",
+    "review": "19ebbc341f93a9350e22e2444b25d110e9c74486f1b9fad90c296a6e4cd5b6d8",
+    "paragraphs": [
+      "Escudo de madera."
+    ]
+  },
+  "boot.3f6f08": {
+    "source": "cefd529f9e51266617f92b4c1f498ff336b3a2c59eb8e0f3999e203a2b6e2c30",
+    "state": "approved",
+    "review": "4d4a6c4151281d78a6a04ba6ef2964ae9c3f568cd256a2ef5408e3f32baf0eed",
+    "paragraphs": [
+      "Escudo redondo."
+    ]
+  },
+  "boot.3f6f24": {
+    "source": "62fe0ae5bf1e955105e82119daf51ea4b210b7e69b8664b17c1d201fe66eae21",
+    "state": "approved",
+    "review": "26ca4951877f1a9cb74a7d257cf51a2f3111c520d3cff1d183a14a0cd659db06",
+    "paragraphs": [
+      "Escudo de cometa de triángulo invertido."
+    ]
+  },
+  "boot.3f6f50": {
+    "source": "26b069ff5a7b3b38888d665ea2ef924fc2b07acfeb20acff420aafed0ab455c9",
+    "state": "approved",
+    "review": "602d5cd42cb6d9719b844e2d4a9258d618cb7026f076e8929b5ece8b2ba3f6a7",
+    "paragraphs": [
+      "Aliado del hogar. Útil en peleas de pareja."
+    ]
+  },
+  "boot.3f6f84": {
+    "source": "bf678d54871eccbe26f845c69c87e4985eb6755492ab67ee3974e87ad6876e1d",
+    "state": "approved",
+    "review": "aa4687e24df13b72210436f762e9a22f15392a9ac4a0a50b8502af1212b710b8",
+    "paragraphs": [
+      "Escudo con agujas en el frente."
+    ]
+  },
+  "boot.3f6fb8": {
+    "source": "b7882ac8dbf2943cfd7a4197a17065caeb9b70db53a7a1a147355be5c9c447c9",
+    "state": "approved",
+    "review": "cc91829b1eef1c3c3d2b1a77a63054783c319e464338e90c26d1b7c381f15aae",
+    "paragraphs": [
+      "Escudo de hierro."
+    ]
+  },
+  "boot.3f6fd4": {
+    "source": "962dfa5f55c3169e3981ec7c516b53945b8ec443d4984f9b6765969f45b19bd4",
+    "state": "approved",
+    "review": "07951aee5474e3f17d21b6c9bbab1c3ca92ebefe0bc142a28c3ebdcec9f3c80d",
+    "paragraphs": [
+      "Escudo pequeño con gran movilidad y defensa."
+    ]
+  },
+  "boot.3f7010": {
+    "source": "44cb04abed90c532c24a56ba6895872ddac8a36752028ad1e62eb3d239d1b0f7",
+    "state": "approved",
+    "review": "f72755a6dedd7d900ceb2fd13e7a6f3a85262919480bb0e241a9bf7dcfc4dedc",
+    "paragraphs": [
+      "Réplica de un escudo de cuento de hadas."
+    ]
+  },
+  "boot.3f7050": {
+    "source": "b18ca054c0af45aa5b9f90f7aac6ef54d6ff93470670f4bd76731ae3d081cab0",
+    "state": "approved",
+    "review": "8e66ea3ddd1fbf48eff8ce30e16eea311e7eb6bcabd7dbcd02a58647924b285d",
+    "paragraphs": [
+      "Escudo hecho con caparazón de gran tortuga."
+    ]
+  },
+  "boot.3f7080": {
+    "source": "f1737e62fb249c581ec599b17a8792a429a60eed0b0d5e30e4ff300bede8de66",
+    "state": "approved",
+    "review": "867d3ebe9f8aa830b46ca7ee383672870270f9497434fc864b7f6dbda6a7ef1b",
+    "paragraphs": [
+      "Escudo con forma de máscara de oración."
+    ]
+  },
+  "boot.3f70b8": {
+    "source": "183496748f3dcd9d9903ea0263ff978b768ad1dfd3f8b005c26c230b1d1549ec",
+    "state": "approved",
+    "review": "169ca670c2a0629533d99c62d89bfdf623db5a3ddb93ffb8456f746f252a19f5",
+    "paragraphs": [
+      "Escudo que prefieren los soldados."
+    ]
+  },
+  "boot.3f70dc": {
+    "source": "38ec7be8e805c5135bc41dba48a92682a98286ddbbd391f68481faa9e2e14c15",
+    "state": "approved",
+    "review": "4bc7023471cca3f9ca6c6ee05c68d7124799bd5d8440338f10f1c8661304a5f2",
+    "paragraphs": [
+      "Escudo desarrollado para el combate."
+    ]
+  },
+  "boot.3f7104": {
+    "source": "268db311bfddfdd31ae349f4a92ecc686b6a6cb0bab0f139b7a95dd71ce66956",
+    "state": "approved",
+    "review": "cefe6b7b0e284d32f4fdf6c1f3f485a13ae0d0c288246213d4f479638ef1797d",
+    "paragraphs": [
+      "Escudo adornado con una faz demoníaca."
+    ]
+  },
+  "boot.3f7130": {
+    "source": "e47240dd35e52545fca5fe4a015b51bbb1d067cbc3334ba7a20ae8730bd08f34",
+    "state": "approved",
+    "review": "90d81804968c22879addd0c8b893de756dfa523c0f071a6d61414d07d41a80b4",
+    "paragraphs": [
+      "Escudo versátil forjado en acero."
+    ]
+  },
+  "boot.3f7164": {
+    "source": "27748e87e394af8e203a640e4a00d88e7cf1ae80c167744462858fda29354be5",
+    "state": "approved",
+    "review": "f6b8885d50b5529e85eb98dc494bcf8fd3f54407760614d7cc8afabb78a8a99b",
+    "paragraphs": [
+      "Escudo de madera con placas de metal."
+    ]
+  },
+  "boot.3f719c": {
+    "source": "afc50dbec3c1dda4edaa1d0e3ae1b3ffe94a0e8c82ecbccd85f6e29f54cd1056",
+    "state": "approved",
+    "review": "946f23057151713bd718b0e6a7dc1b3578bbc8d12c8d6aa9e134db2d01e70f2e",
+    "paragraphs": [
+      "Escudo adornado con el rostro de una bestia."
+    ]
+  },
+  "boot.3f71cc": {
+    "source": "d003cb5db324be84872aa73dad402515c817ac9f35f20d415b3b721738b335c0",
+    "state": "approved",
+    "review": "300699e2ec422199859c18cb654fdc9a646e7c3c80461023329efbfb058ce5f9",
+    "paragraphs": [
+      "Escudo creado pensando en reyes y nobles."
+    ]
+  },
+  "boot.3f71fc": {
+    "source": "d323940a5c2e11fc08c38b3feb70084172554c39ede7fff54641f2e4f1a02899",
+    "state": "approved",
+    "review": "0c68c94cf9f36062a40b4da0d77eb7c105f1138ef57e123b5476aab7bfbc978f",
+    "paragraphs": [
+      "Escudo que combina con la Coraza de hueso."
+    ]
+  },
+  "boot.3f7248": {
+    "source": "b13f5c68f2f963e70253c73efa183f68002e3ec0d51f71b9b69748073dc31e8a",
+    "state": "approved",
+    "review": "79ded3eeabea9d65789f602ea14248ddc119182627fc8c2c73829c0429f2d4f4",
+    "paragraphs": [
+      "Escudo con piedras que, dicen, traen suerte."
+    ]
+  },
+  "boot.3f7280": {
+    "source": "e91b15c23fbe70fdb58aabdb050e9eda7e0c6dc3ecfb4c6359be83cd237acf3a",
+    "state": "approved",
+    "review": "e63a95e71fa751c08434d8a8290e0ce294d654bacf8d48df2d6d98f553fc76c6",
+    "paragraphs": [
+      "Escudo enorme. Normalmente se usa en el suelo."
+    ]
+  },
+  "boot.3f72bc": {
+    "source": "1b9346ce4ec05d92b13f129d941f60a43ccd04b2113ef0c17c5a50fe44828755",
+    "state": "approved",
+    "review": "2dcace8da7ecce56fd7088737ce7aa5564946bdb9a32d8bd8cd6affdc7f30df3",
+    "paragraphs": [
+      "Escudo que combina defensa y belleza."
+    ]
+  },
+  "boot.3f7300": {
+    "source": "b734bcb425798c23225ac994163f29d4f41898e64e8222eb7ccfadb1fc527e9f",
+    "state": "approved",
+    "review": "754c6f0766e8030350af10d7806b54c235bbedb6476695526046cef6ec990bfc",
+    "paragraphs": [
+      "Escudo grande hecho con huesos de monstruo."
+    ]
+  },
+  "boot.3f7344": {
+    "source": "96e2d9e447be74d7d9adf037db50b819690fbe50710605159f43b5d00cdc514e",
+    "state": "approved",
+    "review": "94276f01656a664a40139778e210acf1390ad471ed121fdb88737ba05ab45550",
+    "paragraphs": [
+      "Parche de bandido para cubrir un ojo."
+    ]
+  },
+  "boot.3f7380": {
+    "source": "eddd1b9685d8492538ec8bd4ce19c066253802b904dae2af7f343b436c103503",
+    "state": "approved",
+    "review": "24cba4fbf8f967e3d53aa2a4b04d4be646c819c5ebe314414bd06f66c4df28f5",
+    "paragraphs": [
+      "Máscara de ninja de bajo rango de Oriente."
+    ]
+  },
+  "boot.3f73cc": {
+    "source": "13ad1b7dc0c03019c7a27906a206283ce35b627ff4819a0ae0b0eb1669e53b0d",
+    "state": "approved",
+    "review": "da63138c7462bf0c95e94ab1ab3f90d028b915d3d4fc6780eafce73e23bd7fe8",
+    "paragraphs": [
+      "Máscara usada en rituales oscuros."
+    ]
+  },
+  "boot.3f7418": {
+    "source": "43db57e79075e1222ebb7e4b8441a3d856ff559090755c903c93413ee2b2b8fc",
+    "state": "approved",
+    "review": "383251d9abe4eef8f5bbd8378fcf07c304e75c61a0bbc4acd36386638c0cb9a8",
+    "paragraphs": [
+      "Antifaz con forma de aleta de dragón."
+    ]
+  },
+  "boot.3f7458": {
+    "source": "f68c8eebf83741be5c9abdbb130506baa267f4e6ae078e08d4f1025d7ed7aa77",
+    "state": "approved",
+    "review": "948b348b1c9ba3940bb8728607976a1d6789ad332bc975414d2fa82494c35c6d",
+    "paragraphs": [
+      "Máscara de quien reza por una buena cosecha."
+    ]
+  },
+  "boot.3f7494": {
+    "source": "59ec4e718838d37c11037883d613f21c883f63790f04e671e6aa4ce7f1738ceb",
+    "state": "approved",
+    "review": "df7b883b3b04bb514048c8a64ca1e6e84de5449312b21a3ae2b92833e5001432",
+    "paragraphs": [
+      "Antifaz con forma de mariposa."
+    ]
+  },
+  "boot.3f74c0": {
+    "source": "c481cab87b1e1090ee06a7ad90fea74015e37c82f5f03b657bff6520c508ee50",
+    "state": "approved",
+    "review": "a62ce0eafa4a1a834e2e78d379c139458be7a98fc8b1a87bc4350f01ff13d0aa",
+    "paragraphs": [
+      "Gafas de sol de quienes tratan con la oscuridad."
+    ]
+  },
+  "boot.3f74f4": {
+    "source": "2c311cf6605bb4b7354e027fa6f3a1708be07cf38f2c9c98c02bcb2bbcea13f5",
+    "state": "approved",
+    "review": "b03cbf21867598372036b3d02a7fe4fd0de5f2791c9c4cd62e8c269acda38815",
+    "paragraphs": [
+      "Gafas de sol deportivas con un fuego ardiente."
+    ]
+  },
+  "boot.3f7524": {
+    "source": "001dd22c9ef6d4d7487cbfc91acde522f88bbb9c7e59c42e0c52d2911e02b8eb",
+    "state": "approved",
+    "review": "18aeea8d5134a4fd1619ab5a7284be8b272ac19b248cc1912ef5c308168a9141",
+    "paragraphs": [
+      "Es lo que se llama una venda para los ojos."
+    ]
+  },
+  "boot.3f755c": {
+    "source": "d63f7b5d5bc793293cc633e3a79902038d651463cc60de8cf7b00d37b310b05d",
+    "state": "approved",
+    "review": "cb39cc9f134c0404919dad236b9e3098f71e8058d084cd8a3f0fa3260f20cb9a",
+    "paragraphs": [
+      "Es un monóculo que da aire intelectual."
+    ]
+  },
+  "boot.3f75a0": {
+    "source": "4de6ac0d1371ba87eba099ba81fd2d92533044e67d1d0e0334dd1d78b9c6671b",
+    "state": "approved",
+    "review": "0b6d587a58af7ba4058802e41acd62848296020699f1b405c9b96c254d6e5d43",
+    "paragraphs": [
+      "Máscara de cadetes para ocultar el rostro."
+    ]
+  },
+  "boot.3f75e4": {
+    "source": "374ad93340323fb2b02582dcf6c184d3796f1cc84fc2cc1bf339156617ac8f73",
+    "state": "approved",
+    "review": "6fb6ff044449a893b8d46f4f9ae9ca67207603c612ab38ae84ff98ebaa1b2571",
+    "paragraphs": [
+      "Armadura de cuero tachonada. Más defensa."
+    ]
+  },
+  "boot.3f7624": {
+    "source": "11c5e34bb52b80558bf8159756f731c9c2433727a3d86bd0df9eb0db95c093c1",
+    "state": "approved",
+    "review": "16c776258773ac45742731c59787e1be3503d3d4ed090b873e27d321e99d1fb9",
+    "paragraphs": [
+      "Armadura de escamas de plata cosidas."
+    ]
+  },
+  "boot.3f7654": {
+    "source": "dcdc320fdf13bb12d9d1ea140f6b34f7d193bbcda6ceb22f6f15b5cf316d988c",
+    "state": "approved",
+    "review": "d2a46e224a11b7016c122d97b57cd2bdbc835d62450759776dee998f3ab0c738",
+    "paragraphs": [
+      "Cuero tachonado con placas pequeñas cosidas."
+    ]
+  },
+  "boot.3f7694": {
+    "source": "109491d0519798ad5828cd29fd0286285e75f66ee739c47a38790ba4af09ef06",
+    "state": "approved",
+    "review": "69d237424c3aec9e68157d991996a86de20b2c9e3334e5a575b678aa9baf61fc",
+    "paragraphs": [
+      "Armadura ligera mejorada para el combate."
+    ]
+  },
+  "boot.3f76cc": {
+    "source": "c458e3e4fd6a3b1017afba4e76f7c48934595584dacf73dbe38434544dc05343",
+    "state": "approved",
+    "review": "9eb6216cd44618b20b189b88818b938c735fb8a0afcc1b82a492965a593068fe",
+    "paragraphs": [
+      "Armadura hecha con escamas de dragón."
+    ]
+  },
+  "boot.3f76f8": {
+    "source": "0882c64f57274d1964dd6d2b7c348bb0b99fd3f03e12df844963b8340254d023",
+    "state": "approved",
+    "review": "e6f8bd22ec7ed5d437014e2e0b711ec1c0a119c0d2fb4fb273fbb868b72265b3",
+    "paragraphs": [
+      "Traje de combate con alambre cosido."
+    ]
+  },
+  "boot.3f7724": {
+    "source": "ae9a23604b114f42ad0d5319514c04d8af525e0a968c812a4031d612f0a7ce62",
+    "state": "approved",
+    "review": "8d11c67e5f7c9f5addeb523cbcb840137e8944420a8f5be8fc57322f12c1ad13",
+    "paragraphs": [
+      "Armadura de plata."
+    ]
+  },
+  "boot.3f7740": {
+    "source": "092d1a76aff16ae5bfe9ed3c7ce22a0f8d61df95cecb99b2af0c3e612dcca478",
+    "state": "approved",
+    "review": "d566d31fae47717951b210b213b243fc28c9a73720e3fbd176b31bfb6aeeae4b",
+    "paragraphs": [
+      "Armadura con fuerte placa de acero al pecho."
+    ]
+  },
+  "boot.3f7770": {
+    "source": "1fc32c74989c71e3489af04755a9b5960b32bace3b9b917f3981fe937d47d93f",
+    "state": "approved",
+    "review": "2813c7a94126a819211d5a14e62f3c9a12f6f3ec567464002c02835db791c1f5",
+    "paragraphs": [
+      "Armadura de jinete que cubre juntas, sin huecos."
+    ]
+  },
+  "boot.3f77b0": {
+    "source": "1e2e375a9af58491cd0e46a7b186fc7b546183d5a781c1042dd7cd6591fbb025",
+    "state": "approved",
+    "review": "1ee09bad582e2407fccc1a018e3e1276303e1a5cb5e7085ab5c623075563f782",
+    "paragraphs": [
+      "Malla reforzada con placas de plata."
+    ]
+  },
+  "boot.3f77f0": {
+    "source": "ba668a1bfcb5a186a5f94b5edeaa58085d6fc5a4515b5a0a03856bdae2bd27d2",
+    "state": "approved",
+    "review": "e42c8641a18452916783aed143340d6fffd0cd5de380d9a624a8ba82d4d2ba2e",
+    "paragraphs": [
+      "Armadura de quien recibió el título de barón."
+    ]
+  },
+  "boot.3f7830": {
+    "source": "d1a9e8023eba9250b101706dc73c040b251e2ab31ab64b55b66cf69fae6a895f",
+    "state": "approved",
+    "review": "d7e5c8f3fece556556bb091b83989974047bf871b3d4b04728c6a564e3de0032",
+    "paragraphs": [
+      "Malla de placas con una decoración lujosa."
+    ]
+  },
+  "boot.3f7864": {
+    "source": "6ae813715e37706087ada0e8b7edfbcf81e278f83a775e6fdf496fdd7893a324",
+    "state": "approved",
+    "review": "b8bdb7e6436bb6ba9a83d6317bda2dba1d7bca5cc816fc6dd9c5d0812cf7a884",
+    "paragraphs": [
+      "Armadura con placas que imitan piel de tiburón."
+    ]
+  },
+  "boot.3f78a0": {
+    "source": "91a6339329a1e01a039bfe14884f19ddb3bce71199f69114a2d883b4c3bb06d8",
+    "state": "approved",
+    "review": "4eed750c1b1a43ed1772a2eca1d164cf61bbd6d3e4c227759f7697fd03e32da8",
+    "paragraphs": [
+      "Armadura ligera adornada con placas de bronce."
+    ]
+  },
+  "boot.3f78e4": {
+    "source": "16c2fdcafb8af6c80f5ec8116ab90a16e416aecfda128a82aae1856e042c696a",
+    "state": "approved",
+    "review": "0dc1f5910fe155dc9657e7d1037b9e02a3dfdeb30e1bafee33365485289734a8",
+    "paragraphs": [
+      "Armadura de tela hecha para monjes guerreros."
+    ]
+  },
+  "boot.3f7910": {
+    "source": "644a6ed3b1577ef9d35b0f672abfc3b055c4769c3b0a64b645fc118242fca46e",
+    "state": "approved",
+    "review": "6d7c45ed63f5b62d223a8f5858b27953391457562e1c682808ad411869d48ad4",
+    "paragraphs": [
+      "Gran armadura de un gigante de Oriente, dicen."
+    ]
+  },
+  "boot.3f794c": {
+    "source": "e5f0b373c65b57b141c3d0480b955c34c95a68883c79b580e2bff9b7c1d3791a",
+    "state": "approved",
+    "review": "d48f87f38a8c30803fabe704ffffffcd3fcb895b82d60421bade3f89d7538edd",
+    "paragraphs": [
+      "Armadura ligera con decoración de plata."
+    ]
+  },
+  "boot.3f7994": {
+    "source": "f26f38edd7376c96ed10f4d21054cdc7b699b38604fd232bd552a8387dc15c29",
+    "state": "approved",
+    "review": "d28fdd86d2622bb7419702d278e9cc24af5e970e674f98fe3fa8ca411d4e8337",
+    "paragraphs": [
+      "Armadura que usa la tropa marina."
+    ]
+  },
+  "boot.3f79ec": {
+    "source": "ab0ca37e0da91c28a717eba660b1c411aebcd2031ca502c14008af78b454eb07",
+    "state": "approved",
+    "review": "148cf3bc132721d251f6d7657cbcc708398852017b6e094a164c2f5fbd9c02c9",
+    "paragraphs": [
+      "Armadura del jefe de caballeros de cierto país."
+    ]
+  },
+  "boot.3f7a1c": {
+    "source": "3625b55b37c4910258ef6d72a862c0026a43ebc9e25d354ef2f117f1257de890",
+    "state": "approved",
+    "review": "5e48a5fc0c0cfe0906a11c76642cc9f5e4a45edfb382ce688b0bbc0e4f681f7c",
+    "paragraphs": [
+      "Coraza para guerreros con título nobiliario."
+    ]
+  },
+  "boot.3f7a4c": {
+    "source": "eb2762652855fefce293f2872a8b1bf636045d32da258158c3e66e73291d7186",
+    "state": "approved",
+    "review": "3aa6e4c5a6e7a05f6cac97668e20a97e099e3b8feb4fb8c4015964f22a214942",
+    "paragraphs": [
+      "Armadura decorada con motivos de monstruos."
+    ]
+  },
+  "boot.3f7a84": {
+    "source": "c95863baf9c9738bea7863290da55dca2cc746d32879aac782c88eff2e2b5ed0",
+    "state": "approved",
+    "review": "448ca63c19c16fa768722db29bdcc3cf1c59dd885cdc5fb19aba1c9086feaa25",
+    "paragraphs": [
+      "Coraza de plata con placas más pesadas."
+    ]
+  },
+  "boot.3f7ac0": {
+    "source": "f17c6b67771279fd17a1efeb75d8721438d1f95a0d18c6d7b2b83311cc466f4f",
+    "state": "approved",
+    "review": "0ada167896ead8db14bbe6eb26c42b7af4dd60ff550aa77caa3b53d4bb7795c6",
+    "paragraphs": [
+      "Armadura que recuerda a un general Sengoku."
+    ]
+  },
+  "boot.3f7af0": {
+    "source": "9c52ead7a2e9bec0ea2a9db193bb3b03ed28ea54c22b3d300e1acf7fb37174c1",
+    "state": "approved",
+    "review": "f5aa1270420295785cff41271aec80cac938032e33b7efe8b26dcf699dcbb622",
+    "paragraphs": [
+      "Atacar sin defender es la mejor defensa."
+    ]
+  },
+  "boot.3f7b3c": {
+    "source": "3b2319cb9133158493e29fb70fd9c8e5d4abae43c6238ccefde726b123a02820",
+    "state": "approved",
+    "review": "90befc07a3d790541b68e02d3320ab91f03ba25624e66d7441768cf4c89dcb54",
+    "paragraphs": [
+      "Armadura que recuerda al Rey Demonio."
+    ]
+  },
+  "boot.3f7b6c": {
+    "source": "4c0800e7584552d519c30510cf89f8f0ee7d8e7c40647db30c8c3e6c274ae65d",
+    "state": "approved",
+    "review": "3431253e26d1190eb3b9ed985dd7f0ebf728a130bfa707c75ea4c4d9b332539d",
+    "paragraphs": [
+      "Chaqueta acolchada con mejor ventilación."
+    ]
+  },
+  "boot.3f7bc8": {
+    "source": "0d9759f5f557493618163ba276ec59641119c64a72c5f3187e0f914169aab277",
+    "state": "approved",
+    "review": "8c2b030588ae9d49c064822b69f462230a9e9eafbb03a3ecfdd1721f899db41b",
+    "paragraphs": [
+      "Chaqueta entregada a soldados a sueldo."
+    ]
+  },
+  "boot.3f7bfc": {
+    "source": "479d9ddf2d716176915ec1c7a1f5d95644533b8bd34708d0210af781baf85182",
+    "state": "approved",
+    "review": "2123a29114f2bd1ab302b65fed9154e5f74c1e1d6942219926a126452c233acf",
+    "paragraphs": [
+      "Traje de combate ligero usado en Oriente."
+    ]
+  },
+  "boot.3f7c30": {
+    "source": "1db4c6eca4d16c7d9b1f8248cfcc9b5a51eb65fd6982d813d3b08c517700f88c",
+    "state": "approved",
+    "review": "6d73fa9ef32a100a8307e7035fd8b73478bfd9b36e94e2df294677bc6172aec7",
+    "paragraphs": [
+      "Protector de combate. En parte de hierro."
+    ]
+  },
+  "boot.3f7c78": {
+    "source": "1ac96974ec754a5db22068d09fa5b456d02ac5b57ae6dd7b204baa66eb7a2f7a",
+    "state": "approved",
+    "review": "d4b2341f9341c5d0b7b12e9c0cf49179cbc7de46b858b3745dfbbbf5bda506d1",
+    "paragraphs": [
+      "Chaqueta con defensa aumentada por magia."
+    ]
+  },
+  "boot.3f7cb4": {
+    "source": "bb2fcdf1f30fef7399fd5412f5f1ce81075de4c8465eb57a2d864e4302e3789d",
+    "state": "approved",
+    "review": "e91937e293af8be31986b8857a2a9ea0240669155595862f96255cbc2bb8bd2d",
+    "paragraphs": [
+      "Traje de combate pesado usado en Oriente."
+    ]
+  },
+  "boot.3f7cf0": {
+    "source": "dc3ddea59230245ac1d5caedc0bd72ffebc663f9119963b2f02245001090e941",
+    "state": "approved",
+    "review": "989887663a47fb74ce8f4851e31d43e3c24a0d91394f2170d64d8dfa6cd2716d",
+    "paragraphs": [
+      "Atuendo de kung fu con el nombre del dragón."
+    ]
+  },
+  "boot.3f7d2c": {
+    "source": "6fe01c5c84a6f09fa14b6bef252f2b0b123b449ec110c04b54e912afa796b7ac",
+    "state": "approved",
+    "review": "262649f3a20e111570f5a20f76916cb9754934cf843fa3ee4dd4c8df84ede18f",
+    "paragraphs": [
+      "Chaqueta adecuada para acciones de campaña."
+    ]
+  },
+  "boot.3f7d6c": {
+    "source": "ad165fc8cdbbb02ac81beaaf9b2305165acb6e12e1dd8c701ea3c800c3178660",
+    "state": "approved",
+    "review": "0549ee58c29d495fa8c9418d8fb1b11d3e27619ff4a8f2e52602fd0404e2049d",
+    "paragraphs": [
+      "Chaqueta adornada con lentejuelas de cristal."
+    ]
+  },
+  "boot.3f7db4": {
+    "source": "f7d4a213884f6b84a1173cc2bfa904d86a78227a07c630fc3f6cfa0f042e691b",
+    "state": "approved",
+    "review": "e7d9dee3132743040305f1a6231fd009ab08bf3562576cec8de1130bbe7ac875",
+    "paragraphs": [
+      "Ropa que lleva el nombre de una bestia sagrada."
+    ]
+  },
+  "boot.3f7de8": {
+    "source": "d504caeea6befbee62ae92bbf0628687a83366f492b4a1f9007caf81319b1f37",
+    "state": "approved",
+    "review": "6a3ec0b53e1497cf6f691acaa5c012d35982899c8462c726208e1d0876529ad2",
+    "paragraphs": [
+      "Hábito que prefieren los monjes guerreros."
+    ]
+  },
+  "boot.3f7e14": {
+    "source": "6686dba8a5a2018cd85d3a6f2e95aca41edca32e4b5ad4b6dd6ccae43d9061ad",
+    "state": "approved",
+    "review": "d35889d272e958ec848b0be1b5b58931a6ae4f5f95a624b88e90a1651903b658",
+    "paragraphs": [
+      "Túnica que prefieren los comandantes."
+    ]
+  },
+  "boot.3f7e40": {
+    "source": "d285ee414f6e9e8370d42a51cea428c38468a83c84de843e36f34e5be41d0c02",
+    "state": "approved",
+    "review": "c2bf54876a74c1178177033aa25f22de20cee1d1d089922d33f4e674018fb65f",
+    "paragraphs": [
+      "Chaqueta que prefieren los asesinos."
+    ]
+  },
+  "boot.3f7e84": {
+    "source": "8c180ef12b209553773443d506949a44c549109d33421850f2b6507971900840",
+    "state": "approved",
+    "review": "976c98ae16d21a4506a52179c91f066f5d3af59f2e420b6f265ea2c6aa06a47a",
+    "paragraphs": [
+      "Túnica dada a los líderes."
+    ]
+  },
+  "boot.3f7ebc": {
+    "source": "eb48ac3bee4c9299ccbd843dc8c7c01f5b883494e1754250e500e9d1a6e155dc",
+    "state": "approved",
+    "review": "e4c5e8face12cf6ac3fb9f4203ca88577f9ff5c1b8c36e1322a773a90cf02aca",
+    "paragraphs": [
+      "Uniforme dado a los oficiales."
+    ]
+  },
+  "boot.3f7f10": {
+    "source": "b65a24d89449d7b7296b5964e9c691be8b985a2fbe33fe5f37230692fd5202df",
+    "state": "approved",
+    "review": "837174f7943170cbfad5764fac29dba7cfbc229021ef10e297ed9cb2a3886f28",
+    "paragraphs": [
+      "Chaqueta de los pistoleros de rápido disparo."
+    ]
+  },
+  "boot.3f7f50": {
+    "source": "edb4c3453caf0432bb5f49106b04866307a1cf919adb6f8920807244442febb0",
+    "state": "approved",
+    "review": "c083711ae0cf3e86ba97ee82b56b936baf6d241954ea5d3a7ce2c8776d674fc9",
+    "paragraphs": [
+      "Chaqueta que prefieren los piratas."
+    ]
+  },
+  "boot.3f7f80": {
+    "source": "193aa3d20b6d07e4bc625f3ab5a0a46ef3cc45761369fa71fa919a918e55bc82",
+    "state": "approved",
+    "review": "7276eee4f6a4cac1240160cabea59ac33b69398c4ef7b1a32352bd6229475fa0",
+    "paragraphs": [
+      "Chaqueta dada a los alguaciles mayores."
+    ]
+  },
+  "boot.3f7fb8": {
+    "source": "9b76a96b3db4336602f68d488da952e5bd906cfc92698797315edbcec94799e7",
+    "state": "approved",
+    "review": "a20911b7561677271fafc7d75a8704e881803e14cf55b7f8bc39bd50105f36a5",
+    "paragraphs": [
+      "Chaqueta de ninja para sigilo, según dicen."
+    ]
+  },
+  "boot.3f7ff8": {
+    "source": "e4e0e56052850ffc2081c0329bac906de7390118c0dbee1dc9f18b5e6848da67",
+    "state": "approved",
+    "review": "41c668b0b5416e29cf24493a2293225ba582478c8c5955585ac80f50ab05ffec",
+    "paragraphs": [
+      "Ropa de mago para entrenar. Transpirable."
+    ]
+  },
+  "boot.3f802c": {
+    "source": "4a5dd64348809565a1ba70b021ab56de2ae12207d5666db5e636b2db5e1130d6",
+    "state": "approved",
+    "review": "b8f3bfc5274b058077ca19111636ce302f2d7b0acbed595de45b1f79dc3d91ed",
+    "paragraphs": [
+      "Ropa de sacerdote para entrenar. Transpirable."
+    ]
+  },
+  "boot.3f8058": {
+    "source": "cff3600df9fa8ebb2580a2e001b7f9b027b5dbbfc6bb4b0d1ddb3a63c4bf12f3",
+    "state": "approved",
+    "review": "c3254203accd350aada777ba330919318e621d4f38154cc535bd25498de9a7cc",
+    "paragraphs": [
+      "Ropa ligera. Transpirable."
+    ]
+  },
+  "boot.3f8080": {
+    "source": "bfe90e442ba75a229d4e6af23b90d041b2d661bb6b0f073cfc80bd3f7bf88706",
+    "state": "approved",
+    "review": "c22cca9f68191b701edde150601fbbee925166f04d593f1bd7e60c019c2ba74f",
+    "paragraphs": [
+      "Túnica blanca con decoración de plata."
+    ]
+  },
+  "boot.3f80bc": {
+    "source": "ff8c5fbb378d07187a118a7d669613196560f79a71523594307e58c2236e99c3",
+    "state": "approved",
+    "review": "c16a0f41a068e8d5c871a6b8300b35c30b3f32f8ad58826d1e5109677225999a",
+    "paragraphs": [
+      "Capa blanca con decoración de plata."
+    ]
+  },
+  "boot.3f80f8": {
+    "source": "5ca91d1e43fd2b3388e182c448bef4c7d270e24ea24b4d14f9419999378447b3",
+    "state": "approved",
+    "review": "1ab58ee2ab820b6537fc3c589d33d5b9db5650d816ac5e1590ab610b59fd2105",
+    "paragraphs": [
+      "Atuendo blanco con decoración de plata."
+    ]
+  },
+  "boot.3f8130": {
+    "source": "002a5669920187501974a4092b461660b8f63674028a3c77318d4d05f9933620",
+    "state": "approved",
+    "review": "070ce2156ae38e703f463fb74f0c6c59785a9840841a19389b87104aaffd0aad",
+    "paragraphs": [
+      "Túnica tejida con plumas de gavilán."
+    ]
+  },
+  "boot.3f815c": {
+    "source": "2358647a51a3ebdde797e5b5daeba496decc8a0ccdda7a503d7d85975391b361",
+    "state": "approved",
+    "review": "b49ec0a1892d45f46b381468115662d8c3106428daaa2cc9349e5df01955cad8",
+    "paragraphs": [
+      "Capa tejida con plumas de gavilán."
+    ]
+  },
+  "boot.3f8188": {
+    "source": "a708cefb8d2edfccfc8c0fbe5af399a555fe902853ac5c508938fcccf0ad2235",
+    "state": "approved",
+    "review": "faa3876f1d026cc487910cd0c6132ea05dbe3367b4a27afbc291a32e063b0372",
+    "paragraphs": [
+      "Atuendo tejido con plumas de gavilán."
+    ]
+  },
+  "boot.3f81b4": {
+    "source": "4f7ddf5647792a500bec4c157baf983b33da8ae3e033c9e4094ffe555666712c",
+    "state": "approved",
+    "review": "3fb15dc82700367048ca7a5318070ba9555d2c69964fd02bb45a8f1573beaf8e",
+    "paragraphs": [
+      "Túnica tejida con lino."
+    ]
+  },
+  "boot.3f81dc": {
+    "source": "be1a45237d3b14540b26b9c2cf320656f60d7963ae70293509dcfcb728fa45e3",
+    "state": "approved",
+    "review": "b519776056709ce00bc907af6d809f138c2e26dc3c5c1d32adbcc2d9e97ee2e9",
+    "paragraphs": [
+      "Capa tejida con lino."
+    ]
+  },
+  "boot.3f8204": {
+    "source": "8480e5efa9c6d34ae764eb7a6821c53b285ec830c7967fa96a2fbcf9931754ce",
+    "state": "approved",
+    "review": "655e9cc89e04788e8c5581a103bacc477cf1e76c5bc277332531d8a963179c6b",
+    "paragraphs": [
+      "Atuendo tejido con lino."
+    ]
+  },
+  "boot.3f8230": {
+    "source": "f3846b7d371ac6136fdeb2538af4ae8ac1c9f3e6fd1a394a2cd08c9cd584cbd3",
+    "state": "approved",
+    "review": "5b2d82d817b48d7a781fa9ad24f2c01a05f88c3e5dcc7fb68566196a9fa65563",
+    "paragraphs": [
+      "Réplica de la camisa que usaban los colonos."
+    ]
+  },
+  "boot.3f826c": {
+    "source": "8610cfacc539c67fa20653535d5c84db9f61d9f1a2a7fe8a3d97b669255c39d1",
+    "state": "approved",
+    "review": "aa990f2589014ba5a7d04d412b158b842b3e8ea35459c4b37b461335f6c9bb59",
+    "paragraphs": [
+      "Túnica que usaban los clérigos."
+    ]
+  },
+  "boot.3f829c": {
+    "source": "c3388a5b432b9c84a33b12a035e6e6238bbe8f7b3c1c32698d2251bc0e235989",
+    "state": "approved",
+    "review": "a333262755b7a228db558620806e32329130dc307df1f7f0a911003e56448494",
+    "paragraphs": [
+      "Capa que usaban los clérigos."
+    ]
+  },
+  "boot.3f82cc": {
+    "source": "8c85a84d77d3c28d91d926ccf358e5facfd816e51c3f502c864034dd03937699",
+    "state": "approved",
+    "review": "6d38d18b83597d517ba3954861f0dc74aaec90a7bf94da40a0365c42c81a1600",
+    "paragraphs": [
+      "Atuendo que los clérigos usaban al entrenar."
+    ]
+  },
+  "boot.3f8304": {
+    "source": "ad530d1ed6e10e88b36cb7433b0dd5f21ec23ba6c2dedab7ad85fc5f192dc6fd",
+    "state": "approved",
+    "review": "284facb8f143f02b465e88dc880746086b54724a69a7b5fd3c387b6a63c4be84",
+    "paragraphs": [
+      "Túnica con decoración de hierro meteórico."
+    ]
+  },
+  "boot.3f8330": {
+    "source": "54199874d829eb893c7f90767387f0ad1ae2087cc1f5ec417d0c040e7864e349",
+    "state": "approved",
+    "review": "62c38b5304c961e74fc214967ee9adac32a5303cfb666cb85e0b168c3779325f",
+    "paragraphs": [
+      "Capa con decoración de hierro meteórico."
+    ]
+  },
+  "boot.3f8360": {
+    "source": "fd91ed84c52c07b301b94d65afde61d1357c63a805cdde3f3a63019da9e6ef6d",
+    "state": "approved",
+    "review": "737fadbcf09cb8a73407e69eb5a31a3ca452be33d9f13246f0e2a0cb1bce3a07",
+    "paragraphs": [
+      "Atuendo con decoración de hierro meteórico."
+    ]
+  },
+  "boot.3f8394": {
+    "source": "a6b290d1bc8f3a2b639ea59d0cfa3d50f28f389968106c40874529970ac88303",
+    "state": "approved",
+    "review": "9594ffea71c4bcce7bd9482ab3cfa12870533de2ddd06699ebeed73676e1d0c8",
+    "paragraphs": [
+      "Túnica con pequeñas gemas como decoración."
+    ]
+  },
+  "boot.3f83d0": {
+    "source": "834eb6e8f7be7ff1150f04d7e13d8fb9a6a6f6f85bf022b35d82604d7a01f70d",
+    "state": "approved",
+    "review": "e022c004858fecce15ad00433dcfedfb286023baca6b94a20af09fce211da86a",
+    "paragraphs": [
+      "Atuendo con pequeñas gemas como decoración."
+    ]
+  },
+  "boot.3f8420": {
+    "source": "7532d615704eec2b10a09ce0f8d644f8cb07e06d00223d989dc5d2144cddd03d",
+    "state": "approved",
+    "review": "8809c020849cf493bb176cf6b4a135c4c64a9deba32fe1b5982f3e60a35d1b07",
+    "paragraphs": [
+      "Uniforme para estudiantes de craymel."
+    ]
+  },
+  "boot.3f8470": {
+    "source": "6e1c30c663cba55573951a9d141db844f6235d889ac8457031cd898ba3511dce",
+    "state": "approved",
+    "review": "739758e2177207a6f057482db74a25103d23d884b3f4f980d0e352c728fb3e33",
+    "paragraphs": [
+      "Túnica que, según se dice, vestía un vampiro."
+    ]
+  },
+  "boot.3f84b4": {
+    "source": "0011fcb823fc7dd68f40867613b977445e9e366b71edc1dfde4e4103e8dcc3bd",
+    "state": "approved",
+    "review": "356fb6201d8cd9e945eceb4c2ab9105afe99ab1a6e4d2b7b45b06b999efa9e5e",
+    "paragraphs": [
+      "Réplica de la ropa de un famoso estratega."
+    ]
+  },
+  "boot.3f8504": {
+    "source": "a28d19704145d1b30a25a54894989d2a391f869640bd8532cda720b8c9239968",
+    "state": "approved",
+    "review": "680d27606bddec49ed83598689a1741338e692b9c11d9b98801e2fc3a151bdd2",
+    "paragraphs": [
+      "Túnica de gala para un sacerdote."
+    ]
+  },
+  "boot.3f8530": {
+    "source": "6abc5f35d86747a581c78869a216e5a2a24afdfe14802b54d30c2550c3532600",
+    "state": "approved",
+    "review": "0ccadf9b2f93db384c47c1f97136ffe9013e16f3f07ab98a04b20817e3b91cc9",
+    "paragraphs": [
+      "Túnica que los chamanes usan en sus rituales."
+    ]
+  },
+  "boot.3f855c": {
+    "source": "819dd459e76053cf2f5865a46caeb8bac5637e11d55c965541fa70ab4a620149",
+    "state": "approved",
+    "review": "8d6aaf0c1d4949a1025519ccd00b015c4e6c3368c3543171c0779d49da63b941",
+    "paragraphs": [
+      "Yelmo que protege la cabeza con eficacia."
+    ]
+  },
+  "boot.3f858c": {
+    "source": "f2be194c1df0a316bfb92d54d78522105d6dbac2ede44f80e990df365249bd3d",
+    "state": "approved",
+    "review": "022d843cd57724a4bfe7aef9fe3b17957c9fb111b8e82e0d1d64bb38c0f817ee",
+    "paragraphs": [
+      "Celada de plata."
+    ]
+  },
+  "boot.3f85ac": {
+    "source": "cbc59e585a996f0bcaefcffbaeb1b0b253c7e196221d7e4460ff1ed7da7277b7",
+    "state": "approved",
+    "review": "c2b79c86e6ded6937e04a98fa62de0e44383eb805324688b620debd8a04a1239",
+    "paragraphs": [
+      "Casco de plata."
+    ]
+  },
+  "boot.3f85d0": {
+    "source": "e76a230db26d67f4879d8003fdf521865a3aab7fbbc8ab6d0af2d8dcac02dc94",
+    "state": "approved",
+    "review": "e9fba1b76f7b42831720ce30143638fe3ca8650ad878918604244108edc332c2",
+    "paragraphs": [
+      "Bacinete de plata."
+    ]
+  },
+  "boot.3f85f8": {
+    "source": "6c752870d5c5b00e2a332b61d32248aaf0b41620e41f1bdddbb5aff0125843d7",
+    "state": "approved",
+    "review": "01749f6ee56bf1e5a9f56622fdb8953a1b8e57d041714d6a1b41a1f98a5c3898",
+    "paragraphs": [
+      "Yelmo mejorado para el combate."
+    ]
+  },
+  "boot.3f8628": {
+    "source": "b82bf1bddc7bddaf72f6a990ca0978cea490ac1285f50ded57fe959a6828f7c2",
+    "state": "approved",
+    "review": "f99ef0681e0199b13f2388acd75de4a77456c1ab630886aa3557eb3d422afe50",
+    "paragraphs": [
+      "Almete de plata."
+    ]
+  },
+  "boot.3f864c": {
+    "source": "e453ac4fec7bb0f48528152363a55e254b81f9ce1860fe4b02c0d5ec724a9c5b",
+    "state": "approved",
+    "review": "5f319372baad384ce100128e73d56d35c36fc94d4613859b4866d76d0e780474",
+    "paragraphs": [
+      "Yelmo cerrado de plata."
+    ]
+  },
+  "boot.3f8674": {
+    "source": "781601e77f985d01ec609d4836a9774af08220491f36582b3f9c0c8ff9043471",
+    "state": "approved",
+    "review": "6d2d4aafb8961613b05d26ce6ff48b9f6a6fab3b22dcd8b98db0eb79077a6439",
+    "paragraphs": [
+      "Yelmo de gran defensa de los soldados piratas."
+    ]
+  },
+  "boot.3f86a8": {
+    "source": "c4a80cd504e9f294b808641b676069578161e66fff0535e60e3124c0c95fa347",
+    "state": "approved",
+    "review": "3d009b6c32dc4ce9cb2fc7ca16e6b347f2306491c8d5d1713c6f40a12a8401de",
+    "paragraphs": [
+      "Yelmo con una decoración lujosa."
+    ]
+  },
+  "boot.3f86e8": {
+    "source": "5e0120d9edfab30bbc1cf8a51b314f3bf648e04357f40ca3ed638e9966072df2",
+    "state": "approved",
+    "review": "eeb96e5e69a75c7996f5ed7c00ec0a6019447becc4aa05317339c29a8adc75bb",
+    "paragraphs": [
+      "Yelmo de los poderosos caballeros guardianes."
+    ]
+  },
+  "boot.3f8734": {
+    "source": "fada07647dff933cbd9e2b7656c29ae3bdc2dacf2f3a8f112947913da82a950d",
+    "state": "approved",
+    "review": "40d848543748830d76ecb7802887155cd395b172f52bccee56b5d994ed721c06",
+    "paragraphs": [
+      "Yelmo con alas de un demonio pavoroso."
+    ]
+  },
+  "boot.3f8770": {
+    "source": "93f2f26bd6d3c7d6bc8a645e43ac1c0bf12ef21f1cd5e8e16508166e814d899f",
+    "state": "approved",
+    "review": "719e87d1609b40878a71402b4f0d8bddab026efb013886fe754fa9c0425c29dd",
+    "paragraphs": [
+      "Yelmo inspirado en un fantasma."
+    ]
+  },
+  "boot.3f87a8": {
+    "source": "0d2e1cd97945953c455ea4b8521847a9c2006f8cf857b159fff2163f859c5fad",
+    "state": "approved",
+    "review": "826c93d653595e9a26940a6a50628d7d66f437bbcc3f3c8396b3b95dc3645b65",
+    "paragraphs": [
+      "Yelmo que usó un caballero famoso."
+    ]
+  },
+  "boot.3f87dc": {
+    "source": "8845768e89a3676acc9abbd593bab4698d3b72fb25562ed7ab6ebf6d93321b8f",
+    "state": "approved",
+    "review": "1452952df44a46605c85b721a81fbcd2640f4d9addd6bae97c3eeafbb633110c",
+    "paragraphs": [
+      "Adorno de pelo con forma de guiverno."
+    ]
+  },
+  "boot.3f880c": {
+    "source": "35cbb5a290640c5f8fbf01cfa2b12a7b395e912d7f183a20d65dce494c3a74d0",
+    "state": "approved",
+    "review": "a57f801555827615becefaa783f0414588902c2f2cc63b8de5562eba96ebd5ab",
+    "paragraphs": [
+      "Diadema reforzada con un efecto mágico."
+    ]
+  },
+  "boot.3f8858": {
+    "source": "4e9dc183296f87585e2245b01f688bdf75fd6bc3e88ea82c9d90a5b85abc0f6c",
+    "state": "approved",
+    "review": "459360ab70d06074c36d433c85430b6b88215132c84d32237dcd3b2171ad1aae",
+    "paragraphs": [
+      "Cuernos que recuerdan al Rey Demonio."
+    ]
+  },
+  "boot.3f888c": {
+    "source": "d65504cec7562e58b2e9cb386bd9a8113dc8bc344147b873c089ae1d9b255d27",
+    "state": "approved",
+    "review": "55f4737b846e0a2b8e884404cb7ba7826e83bf7932cc59289528d3f94c9c3ad3",
+    "paragraphs": [
+      "Sombrero solo para fuerzas especiales."
+    ]
+  },
+  "boot.3f88bc": {
+    "source": "6b47d3b098b67767038c8c3ef3eac43e7ad6c396b7e7f68122576dfd218b7bd9",
+    "state": "approved",
+    "review": "a29dfc1287a194700508016c193c3ea55bc8a1a61aa6bb44225c434a8bfc53bc",
+    "paragraphs": [
+      "Yelmo de un guerrero caído en un cementerio."
+    ]
+  },
+  "boot.3f88ec": {
+    "source": "0e66c27d6c9d0161d247a3680dce11dace621ef4b671f16f352332d06d499253",
+    "state": "approved",
+    "review": "70571be1ec26f3270197e363516b379f01408fd3f8db34b4d00541ac977e0d32",
+    "paragraphs": [
+      "Yelmo que recuerda a un general Sengoku."
+    ]
+  },
+  "boot.3f891c": {
+    "source": "e573e382a5de0e6c900dbe381c8d543dc5657936720b45ce8f2180c357bf0915",
+    "state": "approved",
+    "review": "67e393f23f4776b615a9a7ff992b6871b9ffbef6eacca7c8997f941211046db1",
+    "paragraphs": [
+      "Norma del equipo: mostrar todo menos el rostro."
+    ]
+  },
+  "boot.3f894c": {
+    "source": "8bd2d562c62b5affe80a3c04ea747e97cc7acfedbb5397926a4a02b74bc5170b",
+    "state": "approved",
+    "review": "0d6e1a64cfa0d56b5a1aa7a19cea597c90891d49acfe084ece15b0d634547a90",
+    "paragraphs": [
+      "Lazo tejido con hilo de plata."
+    ]
+  },
+  "boot.3f897c": {
+    "source": "fe08498114dc2b628903db796938aba0ffd7b885647bbf0117229e66289c1f8a",
+    "state": "approved",
+    "review": "5ed36d97b24519154ed36bb87b671334be98c6474c9b8cca3c9cb3c08eba9c5b",
+    "paragraphs": [
+      "Diadema de hierro meteórico."
+    ]
+  },
+  "boot.3f89a4": {
+    "source": "16b5cd49c794a73e74e515016a68fdc307b03c40390393dfa7a5b8972f898b35",
+    "state": "approved",
+    "review": "04175e4f6964a0934258d10fbac650d68b3571c1a4e973fd077df7b84d8f3fc7",
+    "paragraphs": [
+      "Sombrero de lino. Ligero y resistente."
+    ]
+  },
+  "boot.3f89d4": {
+    "source": "b7950e517074f861ad5ce7941b6a3a99a7fda2ecfefb992a4feacbabf78c5113",
+    "state": "approved",
+    "review": "04117c847442fe628b44e5a371a82d310f1698b149c03ea2df996beb563a9f6b",
+    "paragraphs": [
+      "Corona usada como símbolo de riqueza. Lujosa."
+    ]
+  },
+  "boot.3f8a0c": {
+    "source": "214f5aa45ec3bfb71b5ee6847172e2f4536c08a42dfbce6d8cf5610fab14fa6e",
+    "state": "approved",
+    "review": "e1917469a1be0810799631e5471883389fc7185936d421c19ed914f54ed4ec9d",
+    "paragraphs": [
+      "Gorra con cinturón de plata."
+    ]
+  },
+  "boot.3f8a2c": {
+    "source": "d081294629a55107780e946d839f84b547a5cfa7d48fb45a751ac39a51ab858c",
+    "state": "approved",
+    "review": "ad8c10b3c78f06ad079f0edfdf9f7366675e749448d8e535ef5c8365231861d3",
+    "paragraphs": [
+      "Capa que cubre la cabeza. Muy abrigada."
+    ]
+  },
+  "boot.3f8a68": {
+    "source": "150fd1f0296051598fb97d5ee655b873b271721e4cda1f0284ed9a3818dcd78a",
+    "state": "approved",
+    "review": "1648b562f321a249e0b522a5fe4bf84b0e0ca419e79d749d21764a305b22d421",
+    "paragraphs": [
+      "Cinta de cáñamo."
+    ]
+  },
+  "boot.3f8a94": {
+    "source": "604449fdd2176a6e4ba0399b54528972c07d0df854924531857a43e2469d9ffa",
+    "state": "approved",
+    "review": "75b3b591b7f2c6704fde968213745186af5390bbbe694660f04304a7e683759c",
+    "paragraphs": [
+      "Gorro más formal que la Gorra de estudiante."
+    ]
+  },
+  "boot.3f8ab8": {
+    "source": "8a3b30c082c0c43667a9b8a807a47d870a6558a08d6023c07613975176170a1a",
+    "state": "approved",
+    "review": "7f88e7754979d090c5061b5cab520307a9172b9862ce45c030a790b22e7d6bf8",
+    "paragraphs": [
+      "Gorro más lujoso que la Gorra de fieltro."
+    ]
+  },
+  "boot.3f8ae4": {
+    "source": "74a998bfd7f9d34823e878dac128b7832c57277a4044a667c502f5457940e649",
+    "state": "approved",
+    "review": "0e10ef9554ab136c2f231b3040a6cba8a3af5f28f7af9242cfd144f080485672",
+    "paragraphs": [
+      "Boina roja."
+    ]
+  },
+  "boot.3f8b04": {
+    "source": "54b19f993b56d3a49620e6d9913a935b0f74d371c13139f818434bb3f1ef956f",
+    "state": "approved",
+    "review": "b3bb4b75aeda49c39582161fa6224f69717f286058689faee316431675851319",
+    "paragraphs": [
+      "Corona con ave rapaz. Bastante majestuosa."
+    ]
+  },
+  "boot.3f8b3c": {
+    "source": "4d97f62d8a2ccfadd264340f4386c3ac55eb8641783367b321a7543a33acd5ae",
+    "state": "approved",
+    "review": "00c97b2c5c85d76a7b67a003a819cc8c46756af3a92eca108b4f2a76c68fc31f",
+    "paragraphs": [
+      "Tiara con base de hierro meteórico."
+    ]
+  },
+  "boot.3f8b70": {
+    "source": "39f3f6d73d956a5c83e08855fc624e04ccf6701ef82004b14ffaa1d75a9e5de2",
+    "state": "approved",
+    "review": "f7a7974aee0dcad8758a928b78b4ed8864dbba3931ed0927b0dfd3c75e84c101",
+    "paragraphs": [
+      "Cubrecabeza con placas de hierro. Más defensa."
+    ]
+  },
+  "boot.3f8ba8": {
+    "source": "d8d5fab63e007b0d91c674831a5e105d1fb49b0f9e576edc4a7781c6a156e4b8",
+    "state": "approved",
+    "review": "7c07679dca7fd272b3202f5e6b022c89fc8c371880a5ad9ccde3d0647a72ac1f",
+    "paragraphs": [
+      "Bicornio. Piratas de antaño lo preferían, dicen."
+    ]
+  },
+  "boot.3f8be8": {
+    "source": "0b2c1c77a1a1eaeb4ba59bff16df969763d99cad48c53539a4ea748b94a7b0b1",
+    "state": "approved",
+    "review": "59c28ec98bd8b6299870bc005f7d340f9b43e16dc03bfd7b3aedae209d7ce317",
+    "paragraphs": [
+      "Tocado ritual de los altos clérigos."
+    ]
+  },
+  "boot.3f8c28": {
+    "source": "d74c20a97ab686687d5748348c245204b6f203974ab8ae91dbf9b44a2a77b6d7",
+    "state": "approved",
+    "review": "fc209cba03993473a924ea9db1712092ba66369839db036f137b33097548c57e",
+    "paragraphs": [
+      "Sombrero que usaba una persona noble al salir."
+    ]
+  },
+  "boot.3f8c80": {
+    "source": "61b5eb1bbd9d984313122740b9d35188b4bbf61ac18b00d59d78a94f0db6e65d",
+    "state": "approved",
+    "review": "2faa6b3f8e63416c3325b0b65377fb29bc67411e72b8f5550cf0de9681386233",
+    "paragraphs": [
+      "Réplica del tocado de un famoso estratega."
+    ]
+  },
+  "boot.3f8cd8": {
+    "source": "cffa0888bc8fda97312e6ea6e0e3ffc259939413173adb4982489a5a6e8ba677",
+    "state": "approved",
+    "review": "71166dbe83867477a72aa96050cdad66a8fca1eb6df1c79a6d63383f88fec84a",
+    "paragraphs": [
+      "Tocado de gala para un sacerdote."
+    ]
+  },
+  "boot.3f8d00": {
+    "source": "e4751012167d672af2935ab4c489e6ab27c4eda3e25ba9d28ba2a5fe39efe277",
+    "state": "approved",
+    "review": "a9856b540ee34c2382d3b711ab67c3a071a8a01f6ca9b57d3838c8dbb2e8d2a8",
+    "paragraphs": [
+      "Máscara de ninja para sigilo, según dicen."
+    ]
+  },
+  "boot.3f8d48": {
+    "source": "f91d9193183d96feef3980dd7afdaef05e45a542ce01bc031a3bf5bbbb8abc58",
+    "state": "approved",
+    "review": "681c243ae138e065758f5c08987e82f430bff052168c0e82a1632fc258ab0127",
+    "paragraphs": [
+      "Guantes hechos con las partes duras del cuero."
+    ]
+  },
+  "boot.3f8da0": {
+    "source": "08321ab27accd08e1f8ad321f7d00e1c5119ee804595e1a4f0e0b29977b7311b",
+    "state": "approved",
+    "review": "6212340d21ad22d879bd7815b18b7fbb750c2a054af36f1544dbb45dadb9fcfa",
+    "paragraphs": [
+      "Manoplas de cuero duro para mejorar la defensa."
+    ]
+  },
+  "boot.3f8df8": {
+    "source": "1c09f99940728f86bfe4962e9ceebfa866ae48b941e0aba39f5766b6ec439397",
+    "state": "approved",
+    "review": "b615735c7780b0445d93adb1ece63cc0012c49fd231f14d144f84e74eae3c587",
+    "paragraphs": [
+      "Guantes entregados a soldados a sueldo."
+    ]
+  },
+  "boot.3f8e48": {
+    "source": "4edf2a799f64522dd2798da606e8e97d75e37f326b3e268fbb87cca628a46c8f",
+    "state": "approved",
+    "review": "f569a3edf0b8ca3ec737e1f7f6dbda0f66f9295a591e3c11c45bdf3a9ccb52d5",
+    "paragraphs": [
+      "Protección de cuero firme para todo el brazo."
+    ]
+  },
+  "boot.3f8e78": {
+    "source": "7fa046f63d73109f46ec996a265d379aafca5b0b3e8a7e6af5d7b09b9757f9d2",
+    "state": "approved",
+    "review": "d4f1a2f507377e8da21a094a2a025c1f0bdf518d55551503706dd70fd2fc70d7",
+    "paragraphs": [
+      "Pulsera de cuero para proteger la muñeca."
+    ]
+  },
+  "boot.3f8eac": {
+    "source": "38f747794c9ddfbb0cfa90c0fa7ce87514c5cfee420db064a4d3f1fe9785fc85",
+    "state": "approved",
+    "review": "56439e07d4da5b53c2f3544f81cf6ce1ce716f2db8adfeec59fd8cd6ecc62187",
+    "paragraphs": [
+      "Banda de cuero para proteger la muñeca."
+    ]
+  },
+  "boot.3f8ee0": {
+    "source": "0114ab778f9a82807cc4a906597265f8caa8cda0f5073a4e831b4c7d32a4568c",
+    "state": "approved",
+    "review": "c7db02bb091ff4e9db2a2c3e1ff867fc0a6e5b1b886910eda5feb357939dde80",
+    "paragraphs": [
+      "Mitones más fuertes que Manoplas de piel dura."
+    ]
+  },
+  "boot.3f8f28": {
+    "source": "49ecc190eab19213c335ea6ce20863cd9058dd6a8a8e74c6d714f54e26eca5f1",
+    "state": "approved",
+    "review": "319e4cbbe7fd6414e84df29e8fb1e253729879c2edf32a3c4efed6b4d0960bfc",
+    "paragraphs": [
+      "Manoplas mejoradas para el combate."
+    ]
+  },
+  "boot.3f8f68": {
+    "source": "55d1f42edad54711d0adb6284e1720c91ef31f1f13be8dc3c33867b898d8f9e2",
+    "state": "approved",
+    "review": "26cf22237f3ccb3970ba77295dc3a1b1ae1b96914bdb22f36045ce448fcd8ec5",
+    "paragraphs": [
+      "Manoplas hechas con escamas de dragón."
+    ]
+  },
+  "boot.3f8f94": {
+    "source": "cbaf952eb3cdd471aa4a5942c2131405b01cfbce37fc69af81dd987a8a8ba07c",
+    "state": "approved",
+    "review": "e8e3e5cb13a98b409a3f9652479b7a0092c43ce8be9b20acf790ac14843a9108",
+    "paragraphs": [
+      "Guantes de acero sin dedos."
+    ]
+  },
+  "boot.3f8fd0": {
+    "source": "6d43e4275f78e5ac8f04490597e95f1206856541d79df925ea68fa715c7aad17",
+    "state": "approved",
+    "review": "54e528cbc602d0b99bdc1bc2b29adb3a323b885855efc92caaeceaf3de0cde32",
+    "paragraphs": [
+      "Guantes grandes con placas. Más defensa."
+    ]
+  },
+  "boot.3f900c": {
+    "source": "9b02211fc88b9e689ee57fd5ad778656ae4af90d77eefcbc7d3b596b316883c2",
+    "state": "approved",
+    "review": "7a2e9976990b88708b61665092299d2cb197e185102dd2f438b2beee6480295a",
+    "paragraphs": [
+      "Pulsera de brazo con placas de acero. Estorba."
+    ]
+  },
+  "boot.3f9064": {
+    "source": "6026747d5b19165b1e0cf77eabd51c8c1fd9f62bd99c414b15b3280f5f759ecb",
+    "state": "approved",
+    "review": "da1cd852795741fe8a6d0daa57b41913a2aaffe61c5d1826a882d97808da6f00",
+    "paragraphs": [
+      "Brazalete de kung fu con el nombre del dragón."
+    ]
+  },
+  "boot.3f90a8": {
+    "source": "14a1aad5b8cc04e5116ae4d3ff4587d4826146a0b6b4f96f63401a9f858145ee",
+    "state": "approved",
+    "review": "fa494ed2dd0c021f9a8c72ec57141f3e7a7b26014c5ef6afd019d8169465c9a8",
+    "paragraphs": [
+      "Manoplas de un mítico gigante oriental, dicen."
+    ]
+  },
+  "boot.3f90e8": {
+    "source": "159f8ce2cffcad559f2e72075659c5e45ba852da54b7fce3a5fd8724f75a1c92",
+    "state": "approved",
+    "review": "79e5c0111b889150ace07bdcd765e52b92c9cbf07f14d30c1230b0acc0f876f5",
+    "paragraphs": [
+      "Guantes adecuados para acciones de campaña."
+    ]
+  },
+  "boot.3f912c": {
+    "source": "bf365a79233b20b4dfc3f59022f6662b197de4c9a1139ab0ef845ab98fbd9c46",
+    "state": "approved",
+    "review": "14c7fedeb0baaabffb6d6d2eb83fb7a0bec0d0c0e6957bc01ad0dd3bddffbf19",
+    "paragraphs": [
+      "Manoplas con nombre de bestia sagrada."
+    ]
+  },
+  "boot.3f9164": {
+    "source": "db0747ce9c21b4d02fb4cd1437cf744989c8221da2e970e62702532f47f18ec8",
+    "state": "approved",
+    "review": "b14dbc649697df4a2764c89f425c86dbd2f95f4378d69f75dee66d173ce6494a",
+    "paragraphs": [
+      "Guantes que prefieren los monjes guerreros."
+    ]
+  },
+  "boot.3f91b0": {
+    "source": "e82539e9a463e8c0583b7be0578fdb47a4a6eca131c91f15e5607e4e908b9b48",
+    "state": "approved",
+    "review": "c5edf516f97b80cb9a305f5652c23de3b41068b747d296867cadbb53a2463104",
+    "paragraphs": [
+      "Manoplas que combinan con la Piel de tiburón."
+    ]
+  },
+  "boot.3f91e4": {
+    "source": "8d9126ac1a24c70e870891c3ff6d839e94fd705ee320c05eb421a7a07cdf5108",
+    "state": "approved",
+    "review": "dcfd505b3089c69fd1724b203f0ef2ce37f0be8f31c64a05909aa0b4524616fa",
+    "paragraphs": [
+      "Pulsera de mitrilo."
+    ]
+  },
+  "boot.3f9210": {
+    "source": "05a3f494434f6c96cc0c4b4d0296c771b0e16da4a4b3a35aff714852fdd48f80",
+    "state": "approved",
+    "review": "a696fac8f5c517d51342aeb304091bae084d22f98a4a4f7fcee7e87c384b6d5a",
+    "paragraphs": [
+      "Banda de mitrilo."
+    ]
+  },
+  "boot.3f9244": {
+    "source": "25d6362343b9c44327caedb5cfc99faeb408a03fa4447c707f43c360cb7ad355",
+    "state": "approved",
+    "review": "d43013080704fe5ec93794e2e5db5ee2e89242b0ee41df80830f6ef455ed7f7b",
+    "paragraphs": [
+      "Manoplas adornadas con placas de bronce."
+    ]
+  },
+  "boot.3f9280": {
+    "source": "2449b046f15b7bf441636d3a758bf3a5ea10320fa0d417bc6d2387a5def00fd6",
+    "state": "approved",
+    "review": "67549e5acbcd372b1d3ad027736d876feb823cafd2c647b469f9841496453c89",
+    "paragraphs": [
+      "Guantes dados a los comandantes."
+    ]
+  },
+  "boot.3f92ac": {
+    "source": "703f1890283b2e87b217e8a2833bc8fd6adfc143152dffbab974a0d2483e473f",
+    "state": "approved",
+    "review": "fa96ada72bfb00e9c3f70d422925fc686473f0965a28bfa34dae29f31729e177",
+    "paragraphs": [
+      "Brazales que prefieren los asesinos."
+    ]
+  },
+  "boot.3f92e8": {
+    "source": "9fe3871df416ba779517ad61d66a78dd68218b284be7ca33e003a4f9e93f49b2",
+    "state": "approved",
+    "review": "1fb0f8371a737f5c12b99b679f8c467d8f62099f5bda8b9551bac104619f595c",
+    "paragraphs": [
+      "Manoplas de mitrilo."
+    ]
+  },
+  "boot.3f9324": {
+    "source": "be465ed151e1c80a73fa452aa963f51d8c302a120e9a96b3f69b59f748236cfa",
+    "state": "approved",
+    "review": "25582ad1ad4ad2e6a186a1a612658eaca28500c3c3d810a1e11d0ecc0814e06a",
+    "paragraphs": [
+      "Guantes dados a los líderes."
+    ]
+  },
+  "boot.3f9374": {
+    "source": "b5c84f0453b74b85058746357b83e7ba0ba3d7e84e3188d2cc629bf3db08a6b5",
+    "state": "approved",
+    "review": "f22fa7ac31fd6bfbc1751e0247a200afb3bad6988e660c22d0f35a3723f35f49",
+    "paragraphs": [
+      "Guantes que usa la tropa marina."
+    ]
+  },
+  "boot.3f93cc": {
+    "source": "ad64f95e14c1750d45aae5ef2996828e176c1c075b15505747699543a9c79346",
+    "state": "approved",
+    "review": "c1b93b6c5a6049166870d5a821356508bad6e4c760bac20bbdc837393bed0446",
+    "paragraphs": [
+      "Guantes de pistoleros de rápido disparo."
+    ]
+  },
+  "boot.3f9414": {
+    "source": "9c180b5b5427a48e50daca6795b1b50d790f8f2e3d5b0f84179e71a5860cbd55",
+    "state": "approved",
+    "review": "ae6d4e3083507a52be07077d37a003e1c177d239e70715d3f1bc86611405dc52",
+    "paragraphs": [
+      "Guantes dados a los oficiales."
+    ]
+  },
+  "boot.3f9468": {
+    "source": "4b42d25e8f215534b550e51477d3adcc850da5f64e41fd8fe334fdfb50775df5",
+    "state": "approved",
+    "review": "b82ffe789e792de7dc41d6ddedcf30ac441be4b6eda05ce159fd32d069a076ea",
+    "paragraphs": [
+      "Manoplas del jefe de caballeros de cierto país."
+    ]
+  },
+  "boot.3f949c": {
+    "source": "cb0ed9e83d338ab0bf8b02b37be5f7c58752faeeb2fcaea4bbf0c39a2d744c31",
+    "state": "approved",
+    "review": "c94a0ce6905a6ed71bfb50d7b31eb36f94f72eb36704c0c7ecf8ac0ba272c053",
+    "paragraphs": [
+      "Guantes para guerreros con título nobiliario."
+    ]
+  },
+  "boot.3f94d4": {
+    "source": "31d1349eb93d0666225b27d95da17d26bd5f59cce31e769912ddb086a6943e3d",
+    "state": "approved",
+    "review": "303f0613d72cb33ed6232490f0a763f8ea685ea9019375bfb80cb33e9fd478f1",
+    "paragraphs": [
+      "Pulsera que prefieren los piratas."
+    ]
+  },
+  "boot.3f9508": {
+    "source": "c3247788f4776b9b6b367d536e780185bbcf27e2f5922cdd0b21cec6f26ebed2",
+    "state": "approved",
+    "review": "c0e3f12934f7027596b498cf231e287896400e27c665247addacbdfc9f902f6d",
+    "paragraphs": [
+      "Guantes dados a los alguaciles mayores."
+    ]
+  },
+  "boot.3f953c": {
+    "source": "fcb2359d05b5fe0ba3889f9f2af72a3c6bc01cda4257885a4900f9de573f910e",
+    "state": "approved",
+    "review": "4f7515feb4bb6bf5e51d78aa0b0446634905e982ff2063c19f980b0579eb9aad",
+    "paragraphs": [
+      "Guantes que, según se dice, usaba un vampiro."
+    ]
+  },
+  "boot.3f9574": {
+    "source": "7f3db27d16f90d6e3123970d201b6cdbf012ae619916c5dde10e076a0dc39ca5",
+    "state": "approved",
+    "review": "95c7f1a4ef6458ea7fb39627e73a94f72247183a262b7117114b6d3ea42da13a",
+    "paragraphs": [
+      "Manoplas que combinan con la Coraza sombría."
+    ]
+  },
+  "boot.3f95a8": {
+    "source": "b523ffb3f8980e0202c5dffab66c76eaa0cb989f9a31bb5d7c03dc989e7b1dbe",
+    "state": "approved",
+    "review": "302720730ab19ec3cdc6ebf71f984c67a070166b8c2185e8f5708474020407fb",
+    "paragraphs": [
+      "Guantes de ninja para sigilo, según dicen."
+    ]
+  },
+  "boot.3f95f4": {
+    "source": "68e84f329621a6a4389d25f82fa8de45cf26ff496d48f85745c7e3362c86825b",
+    "state": "approved",
+    "review": "9b1a0b10bc65a6d03684980cee9985fc3e61086f099cfda911ffd4b4cf58f9bb",
+    "paragraphs": [
+      "Guantes de gala para un sacerdote."
+    ]
+  },
+  "boot.3f9620": {
+    "source": "1b59233071b224a687c1755b0b0c88430c6e5fe94b7d511963b493601472c9e8",
+    "state": "approved",
+    "review": "ff070d1255bfbf13ff5899c2de37c94e8d042c36c3f6f379a6587c3daf449fca",
+    "paragraphs": [
+      "Manoplas que recuerdan a un general Sengoku."
+    ]
+  },
+  "boot.3f9650": {
+    "source": "df9248b7fd983ae9af2dfa11cf6343e21053494e03e074d8b695f46bf5bbb1c7",
+    "state": "approved",
+    "review": "6286f644533e7f861c2b409b82699b1e2b09c6ac7a9cb0cec412bcfec6a511d0",
+    "paragraphs": [
+      "Guantes que realzan la piel descubierta."
+    ]
+  },
+  "boot.3f9698": {
+    "source": "6d155bb2fb22dd8edc7288da36321b1be9861d1d844773a348f5a2a7677497b1",
+    "state": "approved",
+    "review": "225ec55a71653b46bbafd2951f69886e5191d16a3dbd031279449fa160372230",
+    "paragraphs": [
+      "Manoplas al estilo del Rey Demonio."
+    ]
+  },
+  "boot.3f96d0": {
+    "source": "f108f6ab08fdaa15eb7a70ee6e0d454c471beaf344a7ed356fd09d860caa80ab",
+    "state": "approved",
+    "review": "7e9ef8519c53d8e10c45e95a0030e2c7a8d1a5f023f2522085e378775e964497",
+    "paragraphs": [
+      "Sandalias de cuero resistente."
+    ]
+  },
+  "boot.3f9700": {
+    "source": "9e0474d0070075764b527744e17d28f0973ffb2be1140b492d9e657ea3b7a480",
+    "state": "approved",
+    "review": "c6aa15816d20dd346b32b2a4327aeea77a583a18c57982a23837b5f3910ca15d",
+    "paragraphs": [
+      "Botas de cuero resistente."
+    ]
+  },
+  "boot.3f972c": {
+    "source": "8afcada7c96c4bd76ce82aeb692ba594ca0522d93df48e1d6ef0ede819714117",
+    "state": "approved",
+    "review": "927466fa572b7600ca79eee12c6a086c7052913c5bf5421d505052ebc8ff4c80",
+    "paragraphs": [
+      "Polainas de cuero resistente."
+    ]
+  },
+  "boot.3f976c": {
+    "source": "632f87878260560537b2a37b0d30dea3c0ab5757c89c8161ae339319eb76e415",
+    "state": "approved",
+    "review": "6f36872c05cff80c35e26b0396936209aaa27c3e251db248596ffd958e180214",
+    "paragraphs": [
+      "Botas entregadas a soldados a sueldo."
+    ]
+  },
+  "boot.3f97c0": {
+    "source": "cdd9b5daecbc16b923dfe2bb2099c8101cff8844e635ecff3d5a6604553508c4",
+    "state": "approved",
+    "review": "a377dd1ce1dcee4b9df2bc76512b5d1c8d7ba73d0090639ea830251691971b49",
+    "paragraphs": [
+      "Calzado de plata que va con la Coraza de plata."
+    ]
+  },
+  "boot.3f97fc": {
+    "source": "0f87b3d7c9cfc4947d06dd59dd71fa8737d30d496de0d8d218b46fa470d397d7",
+    "state": "approved",
+    "review": "ca51fdecb77e8a7e019f37adcdcca015043ceb437d89b25f488e1034be1043e4",
+    "paragraphs": [
+      "Sandalias con suela de acero. Una patada duele."
+    ]
+  },
+  "boot.3f9850": {
+    "source": "afcced1c086c8f85376f6ce767a1475a7a3887abea1448fd70b3f42484be73f8",
+    "state": "approved",
+    "review": "7e3a370d6c6eb86ab4ebeb9ce0c4ae36f0a1a9e7568b455c1662e4ce2bece037",
+    "paragraphs": [
+      "Grebas de un mítico gigante oriental, dicen."
+    ]
+  },
+  "boot.3f9894": {
+    "source": "337a081c514138256b5f4ea67854906934dc2a5800b74da48b0694803214fc83",
+    "state": "approved",
+    "review": "ecf5154c8353cd99398ccfd742ba8361dcb52bf21d4eb2d82edc32ca6054d436",
+    "paragraphs": [
+      "Polainas de acero."
+    ]
+  },
+  "boot.3f98cc": {
+    "source": "7fb8d011abaf25acb842dbac1593e1ef3d6d9b9e34080fc3a8a8f148bc6c5acc",
+    "state": "approved",
+    "review": "ed3802fc5ecc77dccc8d46fbc5795157c1e963394f7bc6ecb6db55a3e33b8f9b",
+    "paragraphs": [
+      "Grebas hechas con escamas de dragón."
+    ]
+  },
+  "boot.3f98fc": {
+    "source": "09dd48ade4192547df5029c0ffc58e44191e488a3cbb0ff8c9c5fc2706eb4c81",
+    "state": "approved",
+    "review": "43d0b82437a6f636a9c6c035f46264d6dac5c85b37e83d70c223249cf07a3ff0",
+    "paragraphs": [
+      "Polainas mejoradas para el combate."
+    ]
+  },
+  "boot.3f992c": {
+    "source": "f8c67c4c1346b23486ccc25591f9068a44155931d0cee905a5dde7e0378c8e2d",
+    "state": "approved",
+    "review": "d1adb58592192227295bbbeacb7593ccf0749c5c6424e1063ba6f35dcabe2529",
+    "paragraphs": [
+      "Calzado de acero."
+    ]
+  },
+  "boot.3f994c": {
+    "source": "76496ee32fa8513cc6e7313fa81e732180afe4f383b474c7942df10b52f549fb",
+    "state": "approved",
+    "review": "f4bcf984b89a4ad70a4cd21188a4dd635154cae308adb8d5ff294efbc76f04a0",
+    "paragraphs": [
+      "Botas de mago, pero cualquiera puede usarlas."
+    ]
+  },
+  "boot.3f9988": {
+    "source": "891bd7fb5f1e66f0a5b6569551b7f2ddda30bb103a9499bf973b207decb2b239",
+    "state": "approved",
+    "review": "98973b2027040048b1b1a9ca5bdafb0ddb1054d88895cd8eb42925197797e4b3",
+    "paragraphs": [
+      "Zapatos de clérigo. Cómodos para caminar."
+    ]
+  },
+  "boot.3f99bc": {
+    "source": "3d10f39b60110cbb8cb5839a944fb4e25d83bd1b4f36501db8f3167d1135d82f",
+    "state": "approved",
+    "review": "67927ef63d0fa1c1612de553aee3d02f6046ab2674f01feaa9fb18215a2008c2",
+    "paragraphs": [
+      "Botas hechas para los clérigos."
+    ]
+  },
+  "boot.3f99f8": {
+    "source": "b871e59e96fb445d6b0e1d0040d9cb40a0b92195577486dcceb9572d70c65430",
+    "state": "approved",
+    "review": "3df0757369a0a0b421cfd5f0549b8819893deed62624dcd4f008191caf5e121d",
+    "paragraphs": [
+      "Zapatos de kung fu con el nombre del dragón."
+    ]
+  },
+  "boot.3f9a34": {
+    "source": "44f7dc6adc92e969722f2727964476fd5022523be8310e0632ad15ab250bd3f0",
+    "state": "approved",
+    "review": "4629aeb2733331bb564cec1af3fb3609ed96e9b53b530de6af03f3d9dba31ac9",
+    "paragraphs": [
+      "Zapatos adecuados para acciones de campaña."
+    ]
+  },
+  "boot.3f9a80": {
+    "source": "0cbb3b2f06f28d249e8723d37c4d9860cbceeae9b0be002f47a24406f67561af",
+    "state": "approved",
+    "review": "53ab0217dc26836132527cd12121a9efb47dc978f8a265197cca326b7f3cd8cd",
+    "paragraphs": [
+      "Grebas hechas para monjes guerreros."
+    ]
+  },
+  "boot.3f9ad0": {
+    "source": "da0e90131a593c8676ccad71fbeeefdd638632529eb017674b97e0b59c31a64c",
+    "state": "approved",
+    "review": "040e392d84d868e5d106d684de22a47bcb9773d3e671735b3aaeccc099f2d3a1",
+    "paragraphs": [
+      "Zapatos de pistoleros de rápido disparo."
+    ]
+  },
+  "boot.3f9b34": {
+    "source": "946b7809c55d1b70bc056f22c9121b1c923fddd5b29dfdfabe48eb78fb8451c3",
+    "state": "approved",
+    "review": "36372171649acf509c8512ca5644bde9ab0da674c7b100f2a1f7a6a92be91bc2",
+    "paragraphs": [
+      "Tabi que prefieren los monjes guerreros."
+    ]
+  }
+}

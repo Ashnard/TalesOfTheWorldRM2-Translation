@@ -1,0 +1,244 @@
+{
+  "guide.131b": {
+    "source": "edbfc14480c7f94cf618b9a3a8860a51a3fa1efe67d3be3879d0b0cdbbf52b32",
+    "state": "approved",
+    "review": "fb75e4910dfe0a7b536380544e515c20791439547030a482562605c15c069ac6",
+    "paragraphs": [
+      "Según la clase o el personaje, con la \"guardia crítica\" (botón Cuadrado + dirección hacia el enemigo) puedes usar \"Atravesar\".",
+      "Atravesar no es una guardia: atraviesas al enemigo y te desplazas detrás de él.",
+      "Parece útil, pero como no es una guardia, si recibes un ataque el daño no se reduce."
+    ]
+  },
+  "guide.132b": {
+    "source": "18b9c5fc12713bd25428bd9886daf6b33332a098b6e6babf7a080d5152bff0fd",
+    "state": "approved",
+    "review": "4f9551aacdc05b39d9578d0d7be8ea96654841c45ac9ba993593f940756293a1",
+    "paragraphs": [
+      "El paso atrás se activa pulsando el botón Cuadrado y la dirección que se aleja del enemigo.",
+      "El paso atrás es eficaz para esquivar ataques de corto alcance o magia de área reducida.",
+      "Sin embargo, no sirve contra ataques que alcanzan en línea recta ni contra magia de gran área, así que juzga bien cuándo usarlo."
+    ]
+  },
+  "guide.133b": {
+    "source": "11b7f2b3343ae9c45fa567d36cf9f076266883ed5ba15548f545d24dfa2faae0",
+    "state": "approved",
+    "review": "fcb86143cc3e86aa584ed404a970a4967936572f009d127a5e98c3ece7d28411",
+    "paragraphs": [
+      "Cuando un ataque enemigo te lanza por los aires, puedes hacer una \"recuperación aérea\" con el botón Cuadrado.",
+      "Si no haces la recuperación aérea, quedas derribado y expuesto al ataque, lo cual es peligroso.",
+      "Aprende el momento adecuado y haz la recuperación aérea siempre que puedas."
+    ]
+  },
+  "guide.135b": {
+    "source": "48f6017797ba650a66f4c12e19200437140f457e3368a51c6e5abfd3748c2820",
+    "state": "approved",
+    "review": "9c77af48e7c9048f04a72dd075d25ee73485b8410992e70c31e5a8ecffe115f3",
+    "paragraphs": [
+      "Al atacar a un enemigo o recibir sus ataques, le infliges daño o lo recibes.",
+      "A esto se le llama \"daño normal\"."
+    ]
+  },
+  "guide.136b": {
+    "source": "d004ce7ba34c70ad3a6a307916cd2e76cf2859d1d27698c0cc877c239d80d98e",
+    "state": "approved",
+    "review": "f4f8a9fe92ae2fc4f6abb120cfb94867005a8a326dbd25b7baaa65ddc5ac1d25",
+    "paragraphs": [
+      "Cuando al atacar a un enemigo o al recibir su ataque aparece \"CRITICAL!\", ese daño se llama \"daño crítico\".",
+      "El daño crítico hace que inflijas y recibas más daño que con el daño normal."
+    ]
+  },
+  "guide.137b": {
+    "source": "24bed257ef82fc449eb921761bec538dc0d8eed32529c92998f71edf82051734",
+    "state": "approved",
+    "review": "242eee6f406ae391838a544067c69903aa5480c66ee14222d90a0c9c719cec6f",
+    "paragraphs": [
+      "Los \"combos\" se producen al golpear al enemigo de forma consecutiva.",
+      "El enemigo en un combo queda en estado de tambaleo y no puede contraatacar.",
+      "Puedes encadenar tus propios ataques o enlazarlos sin pausa con los de tus aliados.",
+      "Encadenar combos da EXP extra al final del combate. Combina ataques normales, artes y magia."
+    ]
+  },
+  "guide.138b": {
+    "source": "fc73787b0e8d3a754b1332a416c277da281a7091579ece5aef0cf7b8fc7860a3",
+    "state": "approved",
+    "review": "dbf54a17d6bea81a46ae5069eda62d756aef04cc99599e0783383c7b65330108",
+    "paragraphs": [
+      "Los ataques, artes y magia tienen elementos.",
+      "Existen seis elementos: tierra, agua, fuego, viento, luz y oscuridad.",
+      "Los enemigos tienen debilidades y resistencias elementales. Si atacas su debilidad infliges mucho daño, pero si atacas con un elemento que resisten apenas les haces daño."
+    ]
+  },
+  "guide.140b": {
+    "source": "188837277c4acf3ea9cfdbb069993f34c22c8dc5339cac9470952d94c4c473f1",
+    "state": "approved",
+    "review": "2c3e084663d6bf985dfdcc5de547d50a1326e91c0fd6d1ed35b9604974c2bdec",
+    "paragraphs": [
+      "En estado de veneno, el HP disminuye con el paso del tiempo.",
+      "Además de recibir daño enemigo, el HP sigue bajando, así que es un estado peligroso.",
+      "Cúralo cuanto antes con objetos de recuperación o magia.",
+      "Por cierto, el veneno se mantiene después del combate."
+    ]
+  },
+  "guide.141b": {
+    "source": "b3df41d0d995a366eef746a45651f354a4d4f2f753cfff983adc16c6a5075a82",
+    "state": "approved",
+    "review": "760b746179519a0516334fa38d4687557b1071c1476dc8ad17687044d849265e",
+    "paragraphs": [
+      "Tu HP máximo queda reducido a la mitad.",
+      "Como siempre tendrás que luchar con el HP a la mitad, es muy peligroso.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.142b": {
+    "source": "c41ea5ff8ba9dd9099d2c8f1e445e3eb31efd5e178a59dfff7609afa796df10e",
+    "state": "approved",
+    "review": "98aa9eb2c1cf9c2993fd9ec7890c169633b05eeaca49b65e883da7842d13cc4c",
+    "paragraphs": [
+      "No podrás usar magia ni artes.",
+      "Tanto atacar como curar se vuelven desventajosos, así que cúralo cuanto antes con un objeto de recuperación."
+    ]
+  },
+  "guide.143b": {
+    "source": "76f585181c62164aa465a9e63873e4238c015403bfc98f67df6618e4c8638e2c",
+    "state": "approved",
+    "review": "0fb27067b63862e3f44e4a9631da7fa67494780b2434b3c7a8ad6d56177504f4",
+    "paragraphs": [
+      "En estado de parálisis, a veces no puedes actuar cuando intentas atacar.",
+      "Es una situación desventajosa en combate, así que cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.144b": {
+    "source": "9c0055bb3c0839803ecf3000f76fdb087c2d1a57367f16bddaccb2190939007f",
+    "state": "approved",
+    "review": "744853cefa69c3221fd5b4f887ca2ad85ac74aba13ee79b4406c8594d546ec1a",
+    "paragraphs": [
+      "En estado de petrificación, ese personaje no puede realizar ninguna acción.",
+      "A diferencia de quedar fuera de combate, si se cura vuelve al frente con su HP y TP intactos, pero si todo el grupo se petrifica, pierdes.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.145b": {
+    "source": "a573c726fdaee869bf6e2b8cf1f6ab97723709a978818d3666f3f9f50b3d17cd",
+    "state": "approved",
+    "review": "32ffbbf21ef52c6fd2ee767aac84197d6489fb17504f9a601cab5afeae9ebc84",
+    "paragraphs": [
+      "Si recibes ataques enemigos continuamente, puedes quedar en estado de aturdimiento.",
+      "Se cura al pasar cierto tiempo o al recibir un ataque enemigo, pero mientras tanto quedas expuesto, lo que es peligroso.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.146b": {
+    "source": "0ac3cd4fc7b001ea9ea4d3603340833a75e3586f163c2a44cbc6d764a3ec3f76",
+    "state": "approved",
+    "review": "2e62d9adba8c8f5a202f6dbb8e9efe8a1e5aaee28775ee2d3d74d6edf4b64735",
+    "paragraphs": [
+      "Cuando el HP llega a \"0\", el personaje queda fuera de combate.",
+      "Un personaje fuera de combate no puede participar en la lucha, y si todos quedan fuera de combate, pierdes.",
+      "Además de reducir la fuerza del grupo, es peligroso, así que revívelo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.148b": {
+    "source": "5480f7816936a1dfc7d4d1e5bc8bd8309e28a0c0a26265ae892273e88f9caf68",
+    "state": "approved",
+    "review": "51d9732539307a32839fec1d4beb8438f0b498c44bb7a745364552ada3767516",
+    "paragraphs": [
+      "Tu ataque físico disminuye.",
+      "El daño que infliges a los enemigos se reduce, por lo que es una situación poco eficiente.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.149b": {
+    "source": "b551cb0358c92bc4fa0432ad209dcae8779951b03483049825773a90e388f9a6",
+    "state": "approved",
+    "review": "54dd1d383094f53e1ebc0193e31350563ae3416374d426c9fa10fc1a3719813e",
+    "paragraphs": [
+      "Tu defensa física disminuye.",
+      "El daño que recibes de los enemigos aumenta, por lo que es una situación peligrosa.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.150b": {
+    "source": "b9b89fc90746374dbff36f110bfcf3cb425596efb17780d1b359960eacc97fe5",
+    "state": "approved",
+    "review": "c880a68b8e3ba1ba14fe6a0490ae34b198e4932e9d0c0249fe3131e4e68991ff",
+    "paragraphs": [
+      "Tu ataque mágico disminuye.",
+      "El daño que infliges a los enemigos con magia se reduce, por lo que es una situación poco eficiente.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.151b": {
+    "source": "7c515938d70b2e23b58c03b84a0e8d9d360dd7ba3bcb86639d78145e664e4d7a",
+    "state": "approved",
+    "review": "0a92aa55187f23b84ea6a2dc0db9c853718ceb6b552252e08cafc8f50a1aced8",
+    "paragraphs": [
+      "Tu defensa mágica disminuye.",
+      "El daño que recibes de los hechizos enemigos aumenta, por lo que es una situación peligrosa.",
+      "Cúralo cuanto antes con objetos de recuperación o magia."
+    ]
+  },
+  "guide.153b": {
+    "source": "6eb281c79dcf6d37b28f411ef3dbe4c5a3dfacae5166277f5abfadb1d0a42db1",
+    "state": "approved",
+    "review": "f5bc19e111646377a1c995033ba5ea52cf8825c6993a628680ffe0634b3cd90d",
+    "paragraphs": [
+      "Quien recibe un ataque o magia con efecto de empuje y sale despedido queda en estado de derribo.",
+      "Derribar a un enemigo te da ventaja, pero si te derriban a ti, puedes seguir recibiendo ataques, por lo que es peligroso.",
+      "Para no quedar derribado, haz una recuperación aérea siempre que tengas ocasión."
+    ]
+  },
+  "guide.154b": {
+    "source": "d9134067f0f99a891cf18d335bab29fce10f169628ee948527a650844f101fb9",
+    "state": "approved",
+    "review": "a300046357e3822f6f6f56e8e5e2bc9cc426c742b9439276cb320f0ec780f336",
+    "paragraphs": [
+      "Cuando recibes un ataque, quedas en estado de tambaleo.",
+      "Durante el tambaleo no puedes contraatacar.",
+      "Algunos enemigos tienen resistencia al tambaleo y no se tambalean hasta recibir varios golpes.",
+      "Contra esos enemigos, rompe su resistencia con magia o artes de varios golpes y añade otro ataque."
+    ]
+  },
+  "guide.155b": {
+    "source": "9e8277e992fd750ef6afc2b5f470b06f02bfcec5735cfb6ac0a5beabb0bb7995",
+    "state": "approved",
+    "review": "c18d593de476b6b730589bc6083033ad2afe60316394da3560bfffb380771718",
+    "paragraphs": [
+      "La guardia no es infalible: si sigues recibiendo ataques, caes en ruptura de guardia.",
+      "En ruptura de guardia sufres tambaleo y ya no puedes bloquear ataques.",
+      "No te limites a hacer guardia: combínala con esquivas y lleva el combate a tu favor."
+    ]
+  },
+  "guide.157b": {
+    "source": "cc76b20df3b39f3cd49840042cf50f483a9f962dbc16f282c652bd3929e7a4d7",
+    "state": "approved",
+    "review": "6660cc4d170507a7b209a1d10b85c4078f1636a6ebbf02884e42a519410d0277",
+    "paragraphs": [
+      "Atacar a los enemigos llena el medidor de Sobrelímite.",
+      "Con el medidor lleno y \"OVER LIMIT\" a la vista, mantén pulsado el botón L y pulsa el botón R para activar Sobrelímite.",
+      "Durante Sobrelímite sube el ataque, no sufres tambaleo, se acorta el lanzamiento y se curan los estados alterados.",
+      "Úsalo activamente cuando se llene."
+    ]
+  },
+  "guide.158b": {
+    "source": "ad363717075e7b06bd167e22d0e4b195bd87da37ff6e647660e88cf46c3e1862",
+    "state": "approved",
+    "review": "6b72898f208874817c7e1aea1016746c512d1639ed88cff05354e4bdd17df298",
+    "paragraphs": [
+      "Durante Sobrelímite, pulsa \"botón L + botón R\" para activar Infinity Jam.",
+      "Durante Infinity Jam los enemigos quedan indefensos y puedes seguir atacando.",
+      "También puedes cambiar de personaje con el botón R y encadenar combos.",
+      "Cada combo prolonga la duración de Infinity Jam.",
+      "Encadénalos bien y lleva el combate a tu favor."
+    ]
+  },
+  "guide.159b": {
+    "source": "b6871774463f950c4bcf6c1f1896f72ae27f53282ceaa63d2075cdef4066cc58",
+    "state": "approved",
+    "review": "cd816dd1d1fcbef164382669ba23e19fd652ef358aa07d67785d791231681a09",
+    "paragraphs": [
+      "Si tú o un aliado ya conocen un arte místico y entran en Sobrelímite cuando pueden usarlo, mantén pulsado el botón Círculo al usar un arte arcano o lanzar magia para desatar el \"arte místico\".",
+      "El arte místico es potente, pero consume todo el medidor y anula Sobrelímite.",
+      "Aprovecha el medidor hasta el final y usa el arte místico para dañar más."
+    ]
+  }
+}

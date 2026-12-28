@@ -1,0 +1,233 @@
+{
+  "guide.007b": {
+    "source": "92f5ce5606dc5d876a02c5a14abef4a97d910490419e37aa35e520211cc3db16",
+    "state": "approved",
+    "review": "a3abd943150a1d07fc8bf5d6defbccab5a9871283336dc8c0114455f46374ed8",
+    "paragraphs": [
+      "Las armas se clasifican en varios tipos.",
+      "Existen espadas de una mano, espadas a dos manos, dagas, hachas, puños, bastones y arcos, entre otras.",
+      "Algunas solo pueden equiparlas personajes de un juego específico de la serie Tales of."
+    ]
+  },
+  "guide.008b": {
+    "source": "fc644974622f00460c325a011923b73feb19edaf831d13b5185dd7ae2dcfafe2",
+    "state": "approved",
+    "review": "fa74480cd1e3598866d7948f56c0e0171c56aa581e63cd09f7d7816b77425fd8",
+    "paragraphs": [
+      "Las armaduras se equipan en distintas partes: cuerpo, cabeza, rostro, manos y pies. Además, clases como Espadachín o Guerrero pueden llevar escudo.",
+      "Hay armaduras, ropas, sombreros, yelmos y muchas otras piezas. Equilibra defensa y estilo para crear al protagonista que más te guste."
+    ]
+  },
+  "guide.009b": {
+    "source": "7939487263ddf6f99abe7dd047238a7f42ea856792be888c66fd61e340c6f73f",
+    "state": "approved",
+    "review": "beeeeb7a0ea82e4f13f36a75c7972403e6fa7af82c2f265b8d4257fe8b20ad2a",
+    "paragraphs": [
+      "Los accesorios tienen diversos efectos.",
+      "Combinándolos con el equipo según la situación, es posible fortalecerte.",
+      "Se pueden conseguir a cambio de Grado, entre otras formas."
+    ]
+  },
+  "guide.012b": {
+    "source": "81172bb50d3c7d7060a3db266ff85e434eb0153420fcc2b6b6c2e2d118ae3fc3",
+    "state": "approved",
+    "review": "b68b0e6609c4a50f610040ea4dc3e69eb14397f0a62d199c2250b7073914f173",
+    "paragraphs": [
+      "Geles representativos:",
+      "\"Gel de manzana\": recupera HP. \"Gel de naranja\": recupera TP.",
+      "Recuperan HP o TP y pueden usarse en combate sin tiempo de lanzamiento, por lo que son muy útiles.",
+      "Pero como puedes llevar pocos, vigila cuántos te quedan."
+    ]
+  },
+  "guide.013b": {
+    "source": "bd230c27fc3fc1938dfa8560bdc458e33531a7741005b88c56ac1b7e1aeabb88",
+    "state": "approved",
+    "review": "af032bd091e845e7e0d058da471eb42db9ac660170f97465599247412bd10fe0",
+    "paragraphs": [
+      "\"Botella curativa\": cura estados alterados. \"Botella de anulación\": quita cambios de estado. Son objetos que curan alteraciones o fortalecen al grupo.",
+      "Los estados alterados y los cambios de estado afectan mucho al combate, así que las botellas son muy útiles como medio de curación o recuperación."
+    ]
+  },
+  "guide.014b": {
+    "source": "e9881c4ac2aa310322aea3351fabb7d4c396f74960ffaa4d1ca437c67d992b45",
+    "state": "approved",
+    "review": "f05c7d9338001f239530f033f5f706e4a25de260d9464bc78e65da18bfc5094f",
+    "paragraphs": [
+      "Los materiales son objetos necesarios para crear.",
+      "Se obtienen de muchas formas: recolección, minería, de enemigos y más.",
+      "Conviene llevar siempre un pico y una hoz para poder recolectar o minar en cualquier momento."
+    ]
+  },
+  "guide.015b": {
+    "source": "c00a6df7c2ed0b4f0fdd4d671208164d0f98c4894ee3c09567aa282c5f9573e6",
+    "state": "approved",
+    "review": "93c890f7bfa6b34a95718f26836f4b83117df864d9cfd55bcd76e392dc46b840",
+    "paragraphs": [
+      "Algunos objetos obtenidos aparecen como \"Valiosos\" en la lista de objetos.",
+      "Los \"Valiosos\", a diferencia de los objetos normales, no se pueden vender ni descartar."
+    ]
+  },
+  "guide.018b": {
+    "source": "715653b930a67a425bb4d1fc0df69d0b683ffb076e8ef8a964b2466b526bc00d",
+    "state": "approved",
+    "review": "c99c0d9b142e690ffc8c7f3483595c6d9b6c539e1e28136209c221b71e101af5",
+    "paragraphs": [
+      "Combaten con un estilo adecuado a su clase o personaje en aspectos como el consumo de TP y la distancia de combate.",
+      "Sin embargo, como solo actúan según su clase o personaje, cambia a otra acción básica según la situación del combate."
+    ]
+  },
+  "guide.019b": {
+    "source": "d7303f7ba9a49425c5f29cee7ac0b300a3e6677fb4e2dff0acf5251f04f5ab6f",
+    "state": "approved",
+    "review": "f5710bd102de33ca3211757c839bef9ba07df9096dbd0395069b74cbc14d5aa5",
+    "paragraphs": [
+      "Luchan a toda potencia, con un estilo centrado en el ataque.",
+      "No tienen en cuenta el gasto de TP y no dejan de atacar, así que hay que apoyarlos con recuperación de HP y TP cuando sea necesario."
+    ]
+  },
+  "guide.020b": {
+    "source": "f5c12f28f8717214161264417659bf1c1f58e2a6134a1d37c64dd02f4fcc005b",
+    "state": "approved",
+    "review": "5705bb89fbef55d6f26509792bc88bba1dc4c81dfb1303e95b07650891320bc5",
+    "paragraphs": [
+      "Siempre luchan de cerca.",
+      "Para clases o personajes hábiles en combate cercano. Quienes tienen hechizos y artes priorizarán las artes.",
+      "Ojo: quienes son buenos en retaguardia o media distancia lucharán de cerca a media distancia."
+    ]
+  },
+  "guide.021b": {
+    "source": "b44282d6f5e5a17891778fcee4956860dbdc7cb5d8531d0ac9732bd6a28a80d5",
+    "state": "approved",
+    "review": "ef717b8e07f9a83f4a4f4632b0ce6f5853e56f3b82ef94b0d45364addf1a7617",
+    "paragraphs": [
+      "Acción para clases o personajes que atacan a larga distancia.",
+      "Si se asigna a clases o personajes de corta distancia, tras atacar se alejarán a larga distancia.",
+      "Las clases o personajes con ataques mágicos atacarán desde lejos."
+    ]
+  },
+  "guide.022b": {
+    "source": "7f02f42d2ad6c0fe90ef8f4b29221060be47a42ed0598a2a29c6b9f8c7b9a476",
+    "state": "approved",
+    "review": "1c56a57b4b152d2c67a5e67b9d81ca02ff5ca9bc9c86698406815b7503abef40",
+    "paragraphs": [
+      "Se quedan en retaguardia y actúan como apoyo.",
+      "Los personajes con hechizos de recuperación o ataque apoyarán principalmente con ellos."
+    ]
+  },
+  "guide.023b": {
+    "source": "3bfbe34e939f05c54adb119b9f56eb73690a42b8c097d769e514ff93c2313705",
+    "state": "approved",
+    "review": "ad3fe2b34b375500b389a98501777da080c76cfe7588441c3f272b955b48bb6b",
+    "paragraphs": [
+      "Luchan dando prioridad a la defensa. No permanecen en corta distancia: tras atacar, retroceden y actúan con cautela.",
+      "Sin embargo, la frecuencia de ataque disminuye."
+    ]
+  },
+  "guide.024b": {
+    "source": "53e55fd27db1d8a28a4816c09a31d0bf39f8c48e2829e1cac16bbfe5bd5484b3",
+    "state": "approved",
+    "review": "0b5cc613d3c41f24b272c00b2dc8e2d36b7bdf385f7e484f8308ebd885871fa8",
+    "paragraphs": [
+      "Luchan sin usar hechizos ni artes que consuman TP.",
+      "Es útil cuando quieres reservar a esa clase o personaje, o cuando prefieres avanzar en el combate atacando solo con el personaje que controlas."
+    ]
+  },
+  "guide.026b": {
+    "source": "ecc9c5aca3166ebba8ca7797fa5a9266bb28d8a734f567021383c43d12f45f71",
+    "state": "approved",
+    "review": "6264c11a0236db146896f67f79b9e746d8c4339fd9d87495df195c2460959c0f",
+    "paragraphs": [
+      "Puedes asignar hasta cinco acciones prioritarias que, al darse cierta situación en combate, se ejecutan antes que la acción básica.",
+      "Van de la I a la V y se ejecutan en ese orden.",
+      "Acciones especiales como \"Usa gel de manzana\" permiten que los compañeros usen objetos."
+    ]
+  },
+  "guide.027b": {
+    "source": "2dd035862e0f7d0ed6d6f29916b8c2f3bad0d4989916086aec77d38f2e62928e",
+    "state": "approved",
+    "review": "d3622404b5e4512be0c6db390fbd05d361cfca249045ad86b03dfd6e1dd2a840",
+    "paragraphs": [
+      "No basta con asignar acciones prioritarias.",
+      "Por ejemplo, \"Espera\" se ejecuta siempre. Si la pones en la I, actúa primero y reduce la probabilidad de las acciones siguientes.",
+      "Para evitarlo, pon primero acciones como \"Usa gel de manzana\", que solo se ejecutan en su situación, y aprovecharás más acciones prioritarias."
+    ]
+  },
+  "guide.028b": {
+    "source": "9af154f4a25e68dd6d5cbd9c7b3a762870c4f6246e24555f9d8da5c7d3fa51f0",
+    "state": "approved",
+    "review": "843487270b4184fae19ce78c155ee6528d2f3b79d0f4027759c68ab5e1feb84f",
+    "paragraphs": [
+      "Permite comprobar la formación del grupo al empezar el combate.",
+      "La formación y la distancia a los enemigos cambian según la acción básica.",
+      "Configura las acciones básicas pensando también en la posición al iniciar el combate."
+    ]
+  },
+  "guide.031b": {
+    "source": "bbea9ad353e7673ac5418f8ccdb037d7dd1a2b556a9fce4b1e70d447af919484",
+    "state": "approved",
+    "review": "043e7cf7b804ed045cd8b74e0b36340b907d315f240d5dbb46165401516539f9",
+    "paragraphs": [
+      "Es el poder de ataque de los ataques normales y las artes del personaje. Sube y se refuerza al subir de nivel o equipar armas.",
+      "Si este valor es bajo, harás menos daño a los enemigos. Procura equipar siempre armas con mayor ataque para reforzarlo."
+    ]
+  },
+  "guide.032b": {
+    "source": "9c909d25aa123d994869856a6bfe489adc12ca643ae1fa5b10bdd536e43e1fd7",
+    "state": "approved",
+    "review": "f9c96212036ff873aff8b30a72f9a6042be2ad3f7142ef2e33728e9b1b6e0ae8",
+    "paragraphs": [
+      "Es la defensa al recibir ataques físicos, como ataques normales y artes.",
+      "Cuanto más alto sea, más reducirás el daño físico que recibes de los enemigos.",
+      "Procura equipar siempre equipo con alta defensa física para reforzarte."
+    ]
+  },
+  "guide.033b": {
+    "source": "727891f087ca437bd17428e59bc9d572a607250e580f3c68d2e45892c36ebf8f",
+    "state": "approved",
+    "review": "5baf301a36632829d9faf5d9e7bc987071a049b8fedf096d6e036ab9804b0fa3",
+    "paragraphs": [
+      "Es el poder de ataque de los hechizos.",
+      "Cuanto más alto sea, más daño harás con los hechizos.",
+      "Procura equipar armas que aumenten el ataque mágico para reforzarlo."
+    ]
+  },
+  "guide.034b": {
+    "source": "9430d9b671f4dbd9f785d4e3508b675b5627ad0fe2aec8292445f1fb9762bc26",
+    "state": "approved",
+    "review": "2d20bfb14f8d0b66c716194d5def4b0b44facd29bb4f355c3afada430543ffd9",
+    "paragraphs": [
+      "Es la defensa al recibir ataques de hechizos.",
+      "Cuanto más alta sea, más reducirás el daño que recibes de los hechizos enemigos.",
+      "Al elegir equipo, procura fijarte no solo en la defensa física, sino también en la defensa mágica."
+    ]
+  },
+  "guide.035b": {
+    "source": "47cd3ea0a4cd404a0a921bf08a78a618f8b86a1783c4331df7a991ce77bb6ac6",
+    "state": "approved",
+    "review": "07ceaa18536074b92a28e831e0233e41de3a5bb14724304eb3d6fc5aa5be6901",
+    "paragraphs": [
+      "Es un parámetro que cambia al subir de nivel o cambiar de clase.",
+      "Afecta a la tasa de éxito de \"Buscador de objetos\" y \"Buscar Gald\" en combate, y a los objetos que sueltan los enemigos al ganar."
+    ]
+  },
+  "guide.036b": {
+    "source": "3629a6af7f9706ba206ac3216043c76195534e580968d4858ec9cbae8f46c559",
+    "state": "approved",
+    "review": "f43e5b440e76b09cbaf53f000ffffd2850c264c06107507bf2bb218b533a8021",
+    "paragraphs": [
+      "Existen cuatro habilidades de creación: Cocina, Herrería, Costura y Oficio.",
+      "Suben al crear objetos. Cuanto mayor sea la pericia, más fácil será tener éxito al crear, y sube el rango que indica tu nivel de destreza."
+    ]
+  },
+  "guide.037b": {
+    "source": "07a8ddaadb231515ff0550d488c9ec74d5040a224d5024ab7752d79430d7270d",
+    "state": "approved",
+    "review": "7f4d74d7aaccb6babe7a7f35b3763ca4a79fdb7a15a937747913a111147b96f9",
+    "paragraphs": [
+      "Durante la aventura puedes obtener \"títulos\".",
+      "Al cambiar el título equipado, puede activarse un efecto especial.",
+      "Cuando obtengas un título, cámbialo y prueba su efecto, ya sea honroso o deshonroso.",
+      "En la pantalla de Estado, pulsa el botón △ para ver y cambiar los títulos obtenidos."
+    ]
+  }
+}

@@ -1,0 +1,1262 @@
+{
+  "npc_mapShip_f1b.001": {
+    "source": "d28ee0160896c757f205dfef440fe75bc149007a21bd1df3a0b76e59e7221916",
+    "state": "draft",
+    "paragraphs": [
+      "Esa gente del barco atacado... Grandmanier es un país grande con mucha influencia internacional."
+    ]
+  },
+  "npc_mapShip_f1b.002": {
+    "source": "dc46d5755d09f94e04ccdabc2e8c1c552942f293788593499adc398d3f9139b3",
+    "state": "draft",
+    "paragraphs": [
+      "Espero que la gente de Grandmanier esté bien..."
+    ]
+  },
+  "npc_mapShip_f1b.003": {
+    "source": "096e46f407d8117e09e20163ff2d0a59532dd30e9c6d4c274ea26f748ae7f100",
+    "state": "draft",
+    "paragraphs": [
+      "Salvamos a la gente de Grandmanier, pero hay que protegerla de sus atacantes hasta que regresen a casa."
+    ]
+  },
+  "npc_mapShip_f1b.004": {
+    "source": "5a7bb538f1236a236207425345f3595c71048d99619908036dde60ef3da4ac9c",
+    "state": "draft",
+    "paragraphs": [
+      "Quién iba a decir que acabaríamos siendo un gremio de Grandmanier. Vamos a estar ocupados, ¡así que hay que esforzarse!"
+    ]
+  },
+  "npc_mapShip_f1b.005": {
+    "source": "9736e7f431e0f6ed3d76af090a9e66d47e51072e368ba0e541ba282792ecb1fe",
+    "state": "draft",
+    "paragraphs": [
+      "Me gustaría salir a mares más lejanos... Ojalá algún día sea posible. Algún día..."
+    ]
+  },
+  "npc_mapShip_f1b.006": {
+    "source": "528c72ec160001a1019799603a39d007ee762ecb2e96b860785ca5fc60f99a77",
+    "state": "draft",
+    "paragraphs": [
+      "Están llegando más encargos. Así que esto es ser un gremio oficial."
+    ]
+  },
+  "npc_mapShip_f1b.007": {
+    "source": "ef7833538317d734729731d980cd8fd53f4bb124477b22dc7a67e9552c5611ba",
+    "state": "draft",
+    "paragraphs": [
+      "Dicen que tenemos visitas de la aldea de Nappage. ¿Ya los conociste?"
+    ]
+  },
+  "npc_mapShip_f1b.008": {
+    "source": "02b2798bebb120f0fcde74826ee8cd4835a198c280d1bc97da68009dea720381",
+    "state": "draft",
+    "paragraphs": [
+      "Volvió a llegar gente nueva. Pero mejor, así hay más alegría."
+    ]
+  },
+  "npc_mapShip_f1b.009": {
+    "source": "5a86418203bfa507704a4c39b474596549c7069a7a565902a40e430b70bdc950",
+    "state": "draft",
+    "paragraphs": [
+      "No sé si la voz del mar es de hombre o de mujer. Es una voz extraña, como si la oyera dentro de mi cabeza."
+    ]
+  },
+  "npc_mapShip_f1b.010": {
+    "source": "5161da1643745147b8dd333f4cc924b127f3b1d1d31600088c0595297a2aac72",
+    "state": "draft",
+    "paragraphs": [
+      "Ojalá la voz fuera la de mi papá y mi mamá..."
+    ]
+  },
+  "npc_mapShip_f1b.011": {
+    "source": "814033131c3cd93a5bf0f01f7aa2363ecaf731dfa04ae521f3048cdafc2ef900",
+    "state": "draft",
+    "paragraphs": [
+      "Así que esas letras raras que hay escritas por el barco son escritura antigua."
+    ]
+  },
+  "npc_mapShip_f1b.012": {
+    "source": "59d68fd756421aab0fe457c3516d79f2343b139b5422ed97c015066027993e96",
+    "state": "draft",
+    "paragraphs": [
+      "Pero hay partes que más o menos entiendo... ...Será que me lo imagino, ¿no?"
+    ]
+  },
+  "npc_mapShip_f1b.013": {
+    "source": "5494e2aa7144556037432e13135cd3cb90985c188e540d26ebf0774856a1f36a",
+    "state": "draft",
+    "paragraphs": [
+      "¿Nunca has oído la historia del Descender? Es un cuento de hadas bastante conocido."
+    ]
+  },
+  "npc_mapShip_f1b.014": {
+    "source": "7a0b05238ae8efea593a478e36949c446c58a37ba49931fefa52c18d888597cb",
+    "state": "draft",
+    "paragraphs": [
+      "¿Tal vez tu hogar sea un lugar donde no se conoce esta historia?"
+    ]
+  },
+  "npc_mapShip_f1b.015": {
+    "source": "8510a9fc22d26c9b59d7b16d053f6a5498f0ae00ddd52fb42585bb5bcd22e0e8",
+    "state": "draft",
+    "paragraphs": [
+      "Ah, llevaba mucho tiempo esperando este día. ¡Podemos recorrer todos los mares y tierras del mundo!"
+    ]
+  },
+  "npc_mapShip_f1b.016": {
+    "source": "86c7b7527cf7c9bb767e560bda460b80f1379fb8713d686cb40946c9f5503dcc",
+    "state": "draft",
+    "paragraphs": [
+      "¿Cómo será el experimento en la mina? ¿Vendrá mucha gente a verlo?"
+    ]
+  },
+  "npc_mapShip_f1b.017": {
+    "source": "eeb23271d54eb521daaa85fbf067cc363723c7c577855ab8dd5daeb03d8bdad1",
+    "state": "draft",
+    "paragraphs": [
+      "Jade te espera dentro para que le des el informe."
+    ]
+  },
+  "npc_mapShip_f1b.018": {
+    "source": "f552b89353a3edf9e7da60526dca5b4b8a2fb9ae0d52873d8bb3b84b7d36b96d",
+    "state": "draft",
+    "paragraphs": [
+      "Con más gente hay más ropa que lavar y más comida que preparar. Pero también hay más alegría. ¡Como una fiesta diaria!"
+    ]
+  },
+  "npc_mapShip_f1b.019": {
+    "source": "aa038f83327239180cf673ae0b2ec7d0ba4ff5dd201fee9c25bcf084222bdef0",
+    "state": "draft",
+    "paragraphs": [
+      "Por cierto, dicen que las raíces del Árbol del Mundo llegan hasta la mina de Perry."
+    ]
+  },
+  "npc_mapShip_f1b.020": {
+    "source": "af1cc6831794e64accd17df00620df98d7c18811db98993283ff34c7780f455a",
+    "state": "draft",
+    "paragraphs": [
+      "Para proteger las raíces, casi no se extrae nada de allí."
+    ]
+  },
+  "npc_mapShip_f1b.021": {
+    "source": "2d69af895ed836d80f7484558ebaa43b33ee44589512c53294fe4879ff9520fe",
+    "state": "draft",
+    "paragraphs": [
+      "¿La persona que trajeron...? El pelo rojo llamaba la atención. Llevaba una gran espada, ¿será espadachín...?"
+    ]
+  },
+  "npc_mapShip_f1b.022": {
+    "source": "e15fa018671820a7a7183ce123476b10d77b72f0886098622470824c517bbcd9",
+    "state": "draft",
+    "paragraphs": [
+      "Las aldeas de Rosette y Nappage están separadas por una montaña, pero son vecinas. Ambas tienen fe en el maná."
+    ]
+  },
+  "npc_mapShip_f1b.023": {
+    "source": "3177844122b11f420825ab5cbb5b2a645122d568ac78d7573f9bc70c3ba6bfd9",
+    "state": "draft",
+    "paragraphs": [
+      "Tener trabajo es una bendición, ¿no? Estoy ocupada, pero me siento realizada."
+    ]
+  },
+  "npc_mapShip_f1b.024": {
+    "source": "8f8e1263ce261dbff430f1bde480a9f666a0b3bbee38bd78d29e2798bc25ff80",
+    "state": "draft",
+    "paragraphs": [
+      "Esa persona, Janis, ¿es hombre? Qué raro. Janis es nombre de mujer."
+    ]
+  },
+  "npc_mapShip_f1b.025": {
+    "source": "ee9dc18b957d96d21ac008190ddd60dc4e477194b0c712f7aa798349bb3a647d",
+    "state": "draft",
+    "paragraphs": [
+      "Papá, mamá... ¿dónde estarán...?"
+    ]
+  },
+  "npc_mapShip_f1b.026": {
+    "source": "3f65936044499bd7c0035bca820f613f8a6271f3a44453735e6e1f3e8e61ce85",
+    "state": "draft",
+    "paragraphs": [
+      "Por fin vamos a crear ralva... Da un poco de miedo tener en las manos una sustancia tan peligrosa."
+    ]
+  },
+  "npc_mapShip_f1b.027": {
+    "source": "871913c528d62d0baed1c59bc94863caaa319b5926118be99cdfd67fee2ca82c",
+    "state": "draft",
+    "paragraphs": [
+      "¿De qué hablabas con Panille hace un momento? ¿Qué pasa? ¿Por qué esa sonrisa pícara...?"
+    ]
+  },
+  "npc_mapShip_f1b.028": {
+    "source": "8c5741b68f99333cf26a43c25911b1b89ab18a57eca1355989240d262fe1e18c",
+    "state": "draft",
+    "paragraphs": [
+      "Raine también va a tener mucho trabajo de ahora en adelante..."
+    ]
+  },
+  "npc_mapShip_f1b.029": {
+    "source": "f32dde97c09422a782507106726a9d8ed1af3d9fe3efb9e81133b002117998fa",
+    "state": "draft",
+    "paragraphs": [
+      "Show Colon es enorme, ¿verdad? Cuando intentaba subir al barco, se cayó varias veces."
+    ]
+  },
+  "npc_mapShip_f1b.030": {
+    "source": "6b8615c7db56ed6e4ed56bc1cd45f94f900e7233096385db53bb08821d2e1ee9",
+    "state": "draft",
+    "paragraphs": [
+      "El volcán Raisin, en las islas Currants, está cada vez más activo, ¿no?"
+    ]
+  },
+  "npc_mapShip_f1b.031": {
+    "source": "ea82590937cca54ab8bf0c9f84e63ada8139e550407196cbf0746a116c5e6f46",
+    "state": "draft",
+    "paragraphs": [
+      "Oí que todos los habitantes de las islas Currants emigraron al continente..."
+    ]
+  },
+  "npc_mapShip_f1b.032": {
+    "source": "308af92248c42bc93f7e77a66ee51674aec253cf7f9fb9793bc81b1cd2587f71",
+    "state": "draft",
+    "paragraphs": [
+      "Oigo la voz... Pero de donde viene no está aquí. Sé que no está aquí, pero..."
+    ]
+  },
+  "npc_mapShip_f1b.033": {
+    "source": "cce22a22aee6cafbce5ad05f9afbd0cb59093ced16817d0852679e93f0a6dcc3",
+    "state": "draft",
+    "paragraphs": [
+      "Lo que te conté es verdad. La voz me enseñó magia y también esgrima."
+    ]
+  },
+  "npc_mapShip_f1b.034": {
+    "source": "d939da097af9840b40fc6a4ebba860480e652205b179bc38a523092f8ea654d2",
+    "state": "draft",
+    "paragraphs": [
+      "El Nido de Mixomicetos da miedo, pero es valioso: los mixomicetos limpian el suelo para el Árbol del Mundo."
+    ]
+  },
+  "npc_mapShip_f1b.035": {
+    "source": "2906d703577aa3549a5b0d1866df638ffbe54765b00b5a197920775f81576fa9",
+    "state": "draft",
+    "paragraphs": [
+      "El Árbol del Mundo quedó herido... No sé qué pasará, pero pensemos en cómo encontrar una solución."
+    ]
+  },
+  "npc_mapShip_f1b.036": {
+    "source": "2831e85344283fcdc1973d69e09c732d4ca8e795e18200072a19394ee6ce9e22",
+    "state": "draft",
+    "paragraphs": [
+      "Si alguien hubiera escuchado de verdad a Janis, quizá esto no habría pasado..."
+    ]
+  },
+  "npc_mapShip_f1b.037": {
+    "source": "7dca6ac1763e6620e161ca9084e95fb36c0c6e9ad6239893eaac2e4d922c4c3b",
+    "state": "draft",
+    "paragraphs": [
+      "Ahora empieza lo importante. Tenemos que actuar todos juntos por el Árbol del Mundo..."
+    ]
+  },
+  "npc_mapShip_f1b.038": {
+    "source": "20b785e412bda2f5207154b90f8458b53dae86b5e35f75864a0a0ed31f444c98",
+    "state": "draft",
+    "paragraphs": [
+      "¿Ya te enteraste? Lo de las visitas de la aldea de Galette. ¡Dicen que buscan al Descender!"
+    ]
+  },
+  "npc_mapShip_f1b.039": {
+    "source": "196a4332bbf6e3f11c29d78956478a91878a257988870d01f57dc7719c42f732",
+    "state": "draft",
+    "paragraphs": [
+      "Leí en un libro que en la región de Galette se puede ver la aurora."
+    ]
+  },
+  "npc_mapShip_f1b.040": {
+    "source": "a9bba3d8e27c9f95f368ae143f6a9f6e7d93bbdb804e37be907e01d51c22b57d",
+    "state": "draft",
+    "paragraphs": [
+      "Tanto la gente de Galette como la de Nappage y Rosette... Debe ser muy duro perder el hogar..."
+    ]
+  },
+  "npc_mapShip_f1b.041": {
+    "source": "bfce41c7207e5e114ac0036153d25322a4efec0f764d6c5d4b81d021231849b6",
+    "state": "draft",
+    "paragraphs": [
+      "Pero me alegra que seas el Descender. Je, je, ¿cómo decirlo? Es como me imaginaba, me alegra que seas tú..."
+    ]
+  },
+  "npc_mapShip_f1b.042": {
+    "source": "c232ad89854a8eb542a13ccc79b979f80af99a46582df3e091ce9db1980b35fe",
+    "state": "draft",
+    "paragraphs": [
+      "Padres, ¿eh? Supongo que se preocupan por sus hijos. Los de Victor, el cliente, también."
+    ]
+  },
+  "npc_mapShip_f1b.043": {
+    "source": "9311da92ec10c8f5d52cf68b64f99a19882b2d336a851b0fbc614472af3b60ff",
+    "state": "draft",
+    "paragraphs": [
+      "¿Qué sería esa neblina negra que cubría a Victor? Pero tú pudiste quitarla..."
+    ]
+  },
+  "npc_mapShip_f1b.044": {
+    "source": "62ca84feec70bddc56e24ba2f42e52722c9e06847dca38e4b6b52165c152a65b",
+    "state": "draft",
+    "paragraphs": [
+      "¿Será ese el poder del Descender?"
+    ]
+  },
+  "npc_mapShip_f1b.045": {
+    "source": "1d912bdb6c3130b72d8038cb6f7c523ac55e752b4d87c34361869e38f4b8b443",
+    "state": "draft",
+    "paragraphs": [
+      "Cuando una persona cambia, brilla, ¿verdad? Victor brillaba de verdad. Yo también quiero brillar."
+    ]
+  },
+  "npc_mapShip_f1b.046": {
+    "source": "b689cc3cc37bd8e55821047e6140cd4d3cff29c82b134108def1b2c6b1810d14",
+    "state": "draft",
+    "paragraphs": [
+      "¿Cómo... pude entender... esas letras del fragmento...?"
+    ]
+  },
+  "npc_mapShip_f1b.047": {
+    "source": "1f05aa1e9fa9a1b73c639c3765134edd4e8cadf328c9812071334a249cf65ebe",
+    "state": "draft",
+    "paragraphs": [
+      "Saber quién es la voz podría cambiarme. No sé cómo cambiaría. Dije que quería cambiar, pero tengo miedo..."
+    ]
+  },
+  "npc_mapShip_f1b.048": {
+    "source": "9b9dce6986a1bfa791539dbf6c0571ce437b0c5f7cf72c74b33aa9821255a5a0",
+    "state": "draft",
+    "paragraphs": [
+      "Tengo miedo, pero debo avanzar... Voy a estar bien, ¿verdad...?"
+    ]
+  },
+  "npc_mapShip_f1b.049": {
+    "source": "20ca89670248f93044943797459dadd5d86327a40150b6de3ae99b9ab70ee1be",
+    "state": "draft",
+    "paragraphs": [
+      "Niata Monad... Quiero ir. ¡A esas ruinas!"
+    ]
+  },
+  "npc_mapShip_f1b.050": {
+    "source": "f10820c5ba28511125ff862792d1b8b97cfe812766d27ca7caf54d2998d9038d",
+    "state": "draft",
+    "paragraphs": [
+      "...Vamos. A Niata Monad."
+    ]
+  },
+  "npc_mapShip_f1b.051": {
+    "source": "abbccf9051bd29ea615d803cbd606169371e9e073e5ec7c58072e671d0483ba6",
+    "state": "draft",
+    "paragraphs": [
+      "Perdón, estoy un poco confundida..."
+    ]
+  },
+  "npc_mapShip_f1b.052": {
+    "source": "0e8a4e4664f3e83f9edf79406056baca6b4cf51b8a4f88c6080ea4e8e8e67b00",
+    "state": "draft",
+    "paragraphs": [
+      "............ ...Mm, perdón... es que estoy... muy cansada. Ahora no puedo pensar en nada..."
+    ]
+  },
+  "npc_mapShip_f1b.053": {
+    "source": "8d62c558a40e084c0b72fcb4a68441d56e58d2f191eca282f96ff5fdb3ae50c2",
+    "state": "draft",
+    "paragraphs": [
+      "............... Papá... Mami..."
+    ]
+  },
+  "npc_mapShip_f1b.054": {
+    "source": "5c19e4db9d09c39222a5fc28219144d58c62adb8c73914448c7b714a683da742",
+    "state": "draft",
+    "paragraphs": [
+      "Eh... perdón... por haberme mostrado tan mal. A Panille también le pedí perdón..."
+    ]
+  },
+  "npc_mapShip_f1b.055": {
+    "source": "ca0357582ad4088564b83ad266c62df1e8fe349bc4a75c45b5f43de9ad5a662d",
+    "state": "draft",
+    "paragraphs": [
+      "Estoy bien. Panille y yo estamos bien..."
+    ]
+  },
+  "npc_mapShip_f1b.056": {
+    "source": "4734d36f20996ca3f4268d746dd2b7feba3772db6e19d49f93c94a786a4e112b",
+    "state": "draft",
+    "paragraphs": [
+      "El fondo del mar, ¿eh? Hasta llegar a las ruinas submarinas de Churros, es un mundo oscuro y aterrador."
+    ]
+  },
+  "npc_mapShip_f1b.057": {
+    "source": "b689febe2b7f7270c1f338c7cd9d4ba54ccd8ddb7acf65765589fe5dde0b2fa8",
+    "state": "draft",
+    "paragraphs": [
+      "Así que eso era el Despertar de muertos del que oí hablar. Vaya ruido... Si alguien no despertó con eso, es mentira."
+    ]
+  },
+  "npc_mapShip_f1b.058": {
+    "source": "2b85e838dca9695a19c98d094c2afca5ed85a5b69dd7420d33750101a575c4fd",
+    "state": "draft",
+    "paragraphs": [
+      "Desde pequeña siempre estuve con Panille. Creía que siempre seguiríamos juntas. Pero la vida... ¿tiene un final...?"
+    ]
+  },
+  "npc_mapShip_f1b.059": {
+    "source": "000d6ab47c6c0917542adc15fe77b1494ea3cc56aecb704170c61b81d959b8dc",
+    "state": "draft",
+    "paragraphs": [
+      "Quiero cambiar. Tengo que cambiar... Tengo que ser alguien de quien Panille no deba preocuparse."
+    ]
+  },
+  "npc_mapShip_f1b.060": {
+    "source": "df78c6a17499c8b5da326eb0fd1b56225eeaa7bfd35c3176252ec3fb237ac6f3",
+    "state": "draft",
+    "paragraphs": [
+      "\"La gran aventura de Rin, el osito\" cuenta cómo un osito llorón se cura de tanto llorar mientras ayuda a otros llorones."
+    ]
+  },
+  "npc_mapShip_f1b.061": {
+    "source": "336141d9d2cc63f7e6cad72b2f8cc193ca1ef15f7e8d51a77b317056f3bb3a24",
+    "state": "draft",
+    "paragraphs": [
+      "Quería escribir sobre un llorón que se vuelve fuerte al vivir para los demás... Aunque no me salió muy bien."
+    ]
+  },
+  "npc_mapShip_f1b.062": {
+    "source": "0fb958fbd4f6075e3ac16b0e482659745e0e79f4218a35a6a723a93d4b9989b5",
+    "state": "draft",
+    "paragraphs": [
+      "Estaba pensando una historia aquí. Pero tengo que ponerme a escribir de una vez... ¿Qué historia escribo?"
+    ]
+  },
+  "npc_mapShip_f1b.063": {
+    "source": "864bec3bda6ac36ed82371c3e29370b1b8c5d1f46a69c27b1e8240064c900469",
+    "state": "draft",
+    "paragraphs": [
+      "Panille parece haberse debilitado de repente últimamente. Ojalá sea solo cansancio..."
+    ]
+  },
+  "npc_mapShip_f1b.064": {
+    "source": "244f32ba52dcb4cc3a7d4749185685943e64d68410d18622a03a66c969e06c0b",
+    "state": "draft",
+    "paragraphs": [
+      "La ropa huele muy bien. Huele al sol."
+    ]
+  },
+  "npc_mapShip_f1b.065": {
+    "source": "f8b3598265b7fb2996792ff3f3b86550ef7893cb327b57ee45c80e307e213714",
+    "state": "draft",
+    "paragraphs": [
+      "Panille siempre dice que le encanta ese olor al sol."
+    ]
+  },
+  "npc_mapShip_f1b.066": {
+    "source": "49e8c285ee688bdfceebec875ee6c8e8f0243cdfb90f8eb285bd85a3e8c1b756",
+    "state": "draft",
+    "paragraphs": [
+      "La esperanza de vida... ¿eh...? En teoría lo entiendo, pero cuando llega el momento no puedo aceptarlo..."
+    ]
+  },
+  "npc_mapShip_f1b.067": {
+    "source": "768bc1fbdbd0e78eda68f5cb4a9097e12150d54e17438624e17ea6f25284eaea",
+    "state": "draft",
+    "paragraphs": [
+      "Mi espada está hecha de plumas de los Natsunut que dejaron los antepasados de Panille. Es un tesoro que ella me dio."
+    ]
+  },
+  "npc_mapShip_f1b.068": {
+    "source": "0c9ac6402f4a20556855a4249a674d1c9f5938eee87de89626d045e8a78cc80f",
+    "state": "draft",
+    "paragraphs": [
+      "Tiene un poder extraño que cambia su peso y su tamaño. Normalmente la guardo en la bolsa del brazo."
+    ]
+  },
+  "npc_mapShip_f1b.069": {
+    "source": "81ef672463ec7367b17abf4152397db2d06cf49f437ce0744a74328d68e96e88",
+    "state": "draft",
+    "paragraphs": [
+      "¿Ya estás bien...? No debes forzarte, ¿eh?"
+    ]
+  },
+  "npc_mapShip_f1b.070": {
+    "source": "12b9f4274f79daa449dfe68b46f8b889ef7c0cc8038796c0d226443815280b46",
+    "state": "draft",
+    "paragraphs": [
+      "Seguro que Janis nos ayuda a Ad Libitum."
+    ]
+  },
+  "npc_mapShip_f1b.071": {
+    "source": "a29a747a667c27fb794f225b38470576e3bcf21141a2c6442850c5af20aac4fe",
+    "state": "draft",
+    "paragraphs": [
+      "¿Y si los inventos de Janis son en realidad todos increíbles...? Me pregunto qué más habrá inventado."
+    ]
+  },
+  "npc_mapShip_f1b.072": {
+    "source": "5038cb327717e03ecd37aa4bef4f1b68b2c0b21e041e7bc184bdd3f7a03fb7c8",
+    "state": "draft",
+    "paragraphs": [
+      "Esa voz... la de Niata. ¿De verdad ya no podré volver a oírla...?"
+    ]
+  },
+  "npc_mapShip_f1b.073": {
+    "source": "9215a7e569f8c7965e0d2927aea6d7923ac27165be0014848857b5948dcf6486",
+    "state": "draft",
+    "paragraphs": [
+      "Si pudiera hablar otra vez con Niata, hay algo que quiero decirle. Quiero hablar de muchas cosas..."
+    ]
+  },
+  "npc_mapShip_f1b.074": {
+    "source": "36486096540536060d52598d5baf4b5d7343e43f140a6f589b89b35d197e9e76",
+    "state": "draft",
+    "paragraphs": [
+      "¡Vamos a presentar a Niata a todos cuanto antes!"
+    ]
+  },
+  "npc_mapShip_f1b.075": {
+    "source": "637cf2beea87ac014c2ad16d03efc7e9fbf1a6440c5ab6db5c44c0f1e7a1c802",
+    "state": "draft",
+    "paragraphs": [
+      "Ahora mismo le estoy contando a Niata cosas de Granide."
+    ]
+  },
+  "npc_mapShip_f1b.076": {
+    "source": "9edde03737cf022dbe45235f78927f71dadd1dad7a08c11e095814d4b8a55fbf",
+    "state": "draft",
+    "paragraphs": [
+      "Chloe, Farah y Anise... ¿Dónde habrán ido...?"
+    ]
+  },
+  "npc_mapShip_f1b.077": {
+    "source": "7df5ba017690bfe3299dce32d6896efdf3f80c4afb1b062264218bc3cac05af4",
+    "state": "draft",
+    "paragraphs": [
+      "Chloe volverá, ¿verdad...?"
+    ]
+  },
+  "npc_mapShip_f1b.078": {
+    "source": "2372eb28fe01ff7cff2e6b2053cf7195c4ac28fb9de87aa7752b4364f79601f5",
+    "state": "draft",
+    "paragraphs": [
+      "Qué bien que Chloe haya vuelto."
+    ]
+  },
+  "npc_mapShip_f1b.079": {
+    "source": "9a355535d08d8d6732c47baa5ca1d81d4ecb419d6e1b77d79e24b7f2039fb80b",
+    "state": "draft",
+    "paragraphs": [
+      "Perdonar y aceptar puede obrar milagros increíbles. Es casi como magia..."
+    ]
+  },
+  "npc_mapShip_f1b.080": {
+    "source": "503729337cda06abdd423f10b9db708ff14d9344114e8d58ef554d8a7ccb42a0",
+    "state": "draft",
+    "paragraphs": [
+      "Hace mucho tiempo... los espíritus y las personas vivían en la misma tierra. Así lo dice mi libro de cuentos."
+    ]
+  },
+  "npc_mapShip_f1b.081": {
+    "source": "56c7bb1b4f7de36f9727952ffe5f4df0690830de40482a4e1c7e32f03190bf2e",
+    "state": "draft",
+    "paragraphs": [
+      "Como con Celsius en la aldea de Galette, antes debió de haber más contacto entre humanos y espíritus."
+    ]
+  },
+  "npc_mapShip_f1b.082": {
+    "source": "e5e927e20bafed18b05515c8572740bbd9d48bed2204d3c5897bbe14431fbaa7",
+    "state": "draft",
+    "paragraphs": [
+      "Yo también voy a Galette. Estoy bien. Te lo prometí, así que confía en mí..."
+    ]
+  },
+  "npc_mapShip_f1b.083": {
+    "source": "5c59a5baf7eb726f049e9cb8db742bfe004324934d8db9dd76a8c965e25d07cd",
+    "state": "draft",
+    "paragraphs": [
+      "Estoy bien, de verdad... Gede... está sufriendo mucho más que yo..."
+    ]
+  },
+  "npc_mapShip_f1b.084": {
+    "source": "383304f5a7952e1308173ebd2da49ccc0a2001871fb0e54fa5154534befa2821",
+    "state": "draft",
+    "paragraphs": [
+      "Vamos, date prisa. ¡Todos te están esperando!"
+    ]
+  },
+  "npc_mapShip_f1b.085": {
+    "source": "9b19c6d531f0d88e9f3e5579e04fda371fbbe5cbc80b9016172944087f906441",
+    "state": "draft",
+    "paragraphs": [
+      "Todo saldrá bien. Podemos superarlo. Tú nos enseñaste que se puede..."
+    ]
+  },
+  "npc_mapShip_f1b.086": {
+    "source": "119c099d40ab876ab60c9ab1925f9e89477671ab4249e138a8a8d3b1ee70280e",
+    "state": "draft",
+    "paragraphs": [
+      "No solo quiero enviar a Gede al Árbol del Mundo. Quiero enseñarle... el calor. A cambiar y a perdonarse a sí mismo..."
+    ]
+  },
+  "npc_mapShip_f1b.087": {
+    "source": "74f9641eb03da8009dd9821d463b4369aa78284ece4034eefce1358e091c8dff",
+    "state": "draft",
+    "paragraphs": [
+      "Pero siento que tú podrías lograrlo. Si eres tú..."
+    ]
+  },
+  "npc_mapShip_f1b.088": {
+    "source": "303838488b8fe15836316d0496934eda04a76b758e7316fa70d1b16ec93a816c",
+    "state": "draft",
+    "paragraphs": [
+      "Me alegra mucho que hayas vuelto. ¡Te estuve esperando todo este tiempo!"
+    ]
+  },
+  "npc_mapShip_f1b.089": {
+    "source": "f751909b245097c5d9d42e8b1fa0d619d85072fe7fcf7ab469470b2b8f74e043",
+    "state": "draft",
+    "paragraphs": [
+      "¿Eh? ¿Que viniste a que el mundo jugara contigo? Je, je, es cierto. ¡Juguemos mucho con el mundo!"
+    ]
+  },
+  "npc_mapShip_f1b.090": {
+    "source": "6c024b06e8bec51f1ce426000b0a66f1925c09ec5bcb8f0ca3a29bac129151d4",
+    "state": "draft",
+    "paragraphs": [
+      "Qué nostalgia... Cuando teníamos cuerpo, solíamos contemplar el mundo así junto a nuestro Descender."
+    ]
+  },
+  "npc_mapShip_f1b.091": {
+    "source": "e68857336e47449f48e59aa127bcf058ca4e6ebf4bd053e5140b98d43543c598",
+    "state": "draft",
+    "paragraphs": [
+      "La antena no se ensambla con piezas, sino que se cultiva. Parece que esta técnica aún no existe en este mundo."
+    ]
+  },
+  "npc_mapShip_f1b.092": {
+    "source": "68022fb4a9a17bb20eeb58fa3e2c232429996c5981759f47fa1795cf656e409d",
+    "state": "draft",
+    "paragraphs": [
+      "Ya nos contaron casi todos los problemas del mundo. Hm, Gede. Pero él también es parte de este mundo, ¿no?"
+    ]
+  },
+  "npc_mapShip_f1b.093": {
+    "source": "4c275905d1c77bf9f7b030c258c50a459b43a9b7fa7d8226832205ebe44b71cd",
+    "state": "draft",
+    "paragraphs": [
+      "Cuando la negatividad toma forma así, seguramente desea un sentido para existir, sea cual sea la forma..."
+    ]
+  },
+  "npc_mapShip_f1b.094": {
+    "source": "6607a87ea8d8c0f78dbf831188aa0df33ad8e62df846532b4d2cd2fdf1aba3f9",
+    "state": "draft",
+    "paragraphs": [
+      "Para contemplar el mundo solo podemos prestar poder a Kanonno. Es más, nadie más puede sintonizar con nosotros."
+    ]
+  },
+  "npc_mapShip_f1b.095": {
+    "source": "918b38b1494e32550a62c47603d056c34b3ed5b7ab480eee4dc6b76be5fde157",
+    "state": "draft",
+    "paragraphs": [
+      "Nos apena que Kanonno haya llegado a ese estado... No, seguro que estará bien... Creemos en esa chica."
+    ]
+  },
+  "npc_mapShip_f1b.096": {
+    "source": "58eb8219730426ed1b43cc87a885fcb742af8ed9458d4bdc7732b25872550e3c",
+    "state": "draft",
+    "paragraphs": [
+      "El mundo no existe solo por su Árbol del Mundo. Existe unido sobre los recuerdos de ustedes."
+    ]
+  },
+  "npc_mapShip_f1b.097": {
+    "source": "d4c54a9caec7c0fbdd6b880f0cb30ce3cfae084c525d0c221c7d84a3aeadd7e1",
+    "state": "draft",
+    "paragraphs": [
+      "Si Kanonno desea algo, que lo lleve a cabo. ¿Quién podría arrebatarle esa libertad...?"
+    ]
+  },
+  "npc_mapShip_f1b.098": {
+    "source": "8b5fe61e2549ce61a014e7072adf2568cdd767c057e93751f612b211f38ccc8d",
+    "state": "draft",
+    "paragraphs": [
+      "Así que tú también crees en Kanonno. Un Descender que avanza hacia sus deseos seguro entiende la voluntad de Kanonno."
+    ]
+  },
+  "npc_mapShip_f1b.099": {
+    "source": "d68e02e9252119d6d6aff8d1dbc3c3204daf612189844cf3feb8fb84959be8c9",
+    "state": "draft",
+    "paragraphs": [
+      "Gracias por creer en Kanonno... Gracias a ti, esa chica encontró su propia luz."
+    ]
+  },
+  "npc_mapShip_f1b.100": {
+    "source": "a35b3daa5c17302e96306bab1144ae95dfed26f165233b98bd203047f476eade",
+    "state": "draft",
+    "paragraphs": [
+      "Bueno, espera en la sala de máquinas. Tenemos una pequeña idea."
+    ]
+  },
+  "npc_mapShip_f1b.101": {
+    "source": "3b1c2171515903e15d5bb858a4e3718e9651d35d8618779167d0bf366c7379a7",
+    "state": "draft",
+    "paragraphs": [
+      "Este barco funciona como las naves interestelares de otro mundo. De hecho, ¿no será de otro mundo?"
+    ]
+  },
+  "npc_mapShip_f1b.102": {
+    "source": "c91c438a2bd6e03083e951ca688e3a0d6a57e5647e09df288430443bd19785d2",
+    "state": "draft",
+    "paragraphs": [
+      "Temer resultar herido es más doloroso que la herida misma. No temas nada... sé libre."
+    ]
+  },
+  "npc_mapShip_f1b.103": {
+    "source": "ec47954b280e202935dfbbde3617ebdeb14c825f5ce0bfdae0d708a3c1493bd4",
+    "state": "draft",
+    "paragraphs": [
+      "Basta con que brilles. Eso es ser el Descender."
+    ]
+  },
+  "npc_mapShip_f1b.104": {
+    "source": "f52f56688031c876f2eda86d69a27c5e3e0cf51eb8acdd5d313b7c1f9bbf3499",
+    "state": "draft",
+    "paragraphs": [
+      "Volveremos a nuestro cuerpo principal y viajaremos, con la esperanza de hallar a otros como ustedes en otros mundos."
+    ]
+  },
+  "npc_mapShip_f1b.105": {
+    "source": "779407b02a9c50cd88795f689e4204e0952d93c966d9eaed2fa1f988270328ff",
+    "state": "draft",
+    "paragraphs": [
+      "Mientras nuestro recipiente resista, seguiremos viviendo para prestar nuestra fuerza a esos mundos."
+    ]
+  },
+  "npc_mapShip_f1b.106": {
+    "source": "5775b5f0a871e87c8de0491c93ffd98df7a9e39b089f2fc48dbba2f05185f6a3",
+    "state": "draft",
+    "paragraphs": [
+      "No te metas. Me imagino cómo funciona un gremio..."
+    ]
+  },
+  "npc_mapShip_f1b.107": {
+    "source": "2a5cf88b1fb7df340257bc60fd345d764be243cfa1de9a8925f884c5b0adfe08",
+    "state": "draft",
+    "paragraphs": [
+      "¿Qué quieres? No necesito que te preocupes por mí."
+    ]
+  },
+  "npc_mapShip_f1b.108": {
+    "source": "ed8e23babe5e135907fbbce739e63de50b9dd7e2358100468f3adb6c832153f7",
+    "state": "draft",
+    "paragraphs": [
+      "¿Tienes el poder de eliminar el ralva...? No, la negatividad..."
+    ]
+  },
+  "npc_mapShip_f1b.109": {
+    "source": "16f6097695b9905c3ede067fdbefec535c344c3f0c9ed902fedbd268e9c2f9d9",
+    "state": "draft",
+    "paragraphs": [
+      "¡Cómo iba a saber yo cómo funciona un barco! Tsk. ¿Por qué me metieron a mí en los trabajos de remodelación?"
+    ]
+  },
+  "npc_mapShip_f1b.110": {
+    "source": "1573afff1a01e73be6e886ee160c8c4c250b96c10a3b48bd71dba898f3e6e4a2",
+    "state": "draft",
+    "paragraphs": [
+      "Tsk. ¿Qué quieres...?"
+    ]
+  },
+  "npc_mapShip_f1b.111": {
+    "source": "f164280f59f2ee3a6ff3518355664df286071300fbc7cd216977afaaac5894d6",
+    "state": "draft",
+    "paragraphs": [
+      "¡¿No hay aquí ningún lugar donde estar en paz?! De verdad, una cosa tras otra..."
+    ]
+  },
+  "npc_mapShip_f1b.112": {
+    "source": "a0096d051d259b85fdd725f0f1a1ddd282370bfd7ec6769aeb376b9dc89a2014",
+    "state": "draft",
+    "paragraphs": [
+      "¿Recuperar el Árbol del Mundo? ¿Eso es posible...?"
+    ]
+  },
+  "npc_mapShip_f1b.113": {
+    "source": "e4e6b733cc51059d3e794333ce7ef2c1d81e0b6fe7fb6b5cb2c57b7cd342b908",
+    "state": "draft",
+    "paragraphs": [
+      "Todos están como distraídos. ¿Esta gente tendrá conciencia de que dirige un gremio...?"
+    ]
+  },
+  "npc_mapShip_f1b.114": {
+    "source": "ef68b8fbb49afee695b75fb2134a6a89e160cd675ac86b86c10e225f9b5b64ec",
+    "state": "draft",
+    "paragraphs": [
+      "¿Qué? Estoy entrenando. Si no necesitas nada, aléjate."
+    ]
+  },
+  "npc_mapShip_f1b.115": {
+    "source": "350098cf6942d9d24673fb960897ac7d3a5fecd15e61ff6069dbdfcc379d992f",
+    "state": "draft",
+    "paragraphs": [
+      "Así que te encargaste del asunto de Janis. Hum... Si no sirve para nada, yo..."
+    ]
+  },
+  "npc_mapShip_f1b.116": {
+    "source": "15544832781c8febff9a305a366604ebd407a16a00283e2377adbe5371e429b5",
+    "state": "draft",
+    "paragraphs": [
+      "No he perdonado a Janis. Solo digo que, si resulta útil, puedo dejarlo suelto un tiempo más..."
+    ]
+  },
+  "npc_mapShip_f1b.117": {
+    "source": "b94dd312c97e4a69b33975a381582844d7597e09d51fb3dbd6e620518db8d61c",
+    "state": "draft",
+    "paragraphs": [
+      "Tienes algo que proteger. Se nota con solo ver esa cara de tonto. Es la cara de quien no conoce el miedo."
+    ]
+  },
+  "npc_mapShip_f1b.118": {
+    "source": "552c6a3c4f144f4d9de7232915814188ab6a23b5afe4b160f70f505044bf531c",
+    "state": "draft",
+    "paragraphs": [
+      "No me interesa nadie más. No me importa quién se haya largado."
+    ]
+  },
+  "npc_mapShip_f1b.119": {
+    "source": "53c80f7293542e931dc4cf8a56d81e2d83df411bf8e796ee9d9df2a72a8dc055",
+    "state": "draft",
+    "paragraphs": [
+      "Negatividad, ¿eh? Así que incluso sin ralva, la gente puede lastimarse a sí misma con ella..."
+    ]
+  },
+  "npc_mapShip_f1b.120": {
+    "source": "1c49cb5544a696092440aeb363db2eca4c09876aefc0fadd9b22fd725eee7483",
+    "state": "draft",
+    "paragraphs": [
+      "Al fin y al cabo solo soy ceniza, pero puedo vivir formando parte del mundo. Uno tiene que encontrar su propio lugar."
+    ]
+  },
+  "npc_mapShip_f1b.121": {
+    "source": "b1d4dbd4a9f5787737f9081a38475a189dd73e84e9bd2547ffedbba521047686",
+    "state": "draft",
+    "paragraphs": [
+      "No me interesan los Descender. Pero tu forma de luchar sí me interesa. Qué hay que buscar para obtener esa fuerza..."
+    ]
+  },
+  "npc_mapShip_f1b.122": {
+    "source": "9d3e7e6997e14f453fd0e837b94a0216da137a2b15a6d6e63d15a4668d3f0564",
+    "state": "draft",
+    "paragraphs": [
+      "Gede debe de tener miedo de enfrentarte cara a cara. Hum. Es igual que un mocoso."
+    ]
+  },
+  "npc_mapShip_f1b.123": {
+    "source": "d92cdc95069cc0d1baa0a49363cf544fea0dc5bca33e11eadbf87d1a635c00c7",
+    "state": "draft",
+    "paragraphs": [
+      "No te confíes. Ya verás cómo alcanzo tu fuerza en poco tiempo."
+    ]
+  },
+  "npc_mapShip_f1b.124": {
+    "source": "4d3f73be1cfd1b3e39e460e4bb768b2655b661eaa2372913f2cf1330dd47999c",
+    "state": "draft",
+    "paragraphs": [
+      "Casi me convierto en un ser maligno. La mano del Descender radiante que elimina la negatividad fue la que me salvó..."
+    ]
+  },
+  "npc_mapShip_f1b.125": {
+    "source": "b233d41d109140ae0da6cab3600f77f8eca2d0ea9532176f351838a7e8d90f80",
+    "state": "draft",
+    "paragraphs": [
+      "El mundo humano y el de los espíritus son vitales para Granide. Yo también me quedaré a ayudar a salvar el mundo."
+    ]
+  },
+  "npc_mapShip_f1b.126": {
+    "source": "340abc7470ccd476c481217e9b0e43d362bf78c26e6e01a21bc280d72954f8ed",
+    "state": "draft",
+    "paragraphs": [
+      "Incluso antes, la negatividad a veces se filtraba del Árbol del Mundo o quedaba estancada sin poder fluir."
+    ]
+  },
+  "npc_mapShip_f1b.127": {
+    "source": "ea21d32382165acc70c29c1ff2313934fa6cf0786d63a1d8e7d0c136d9acb215",
+    "state": "draft",
+    "paragraphs": [
+      "Se manifestaban en el mundo en forma de desastres naturales o epidemias."
+    ]
+  },
+  "npc_mapShip_f1b.128": {
+    "source": "480d887f6063c90c5a89412b8ec042cf85134598a3a81a212644d5d82a52a5fb",
+    "state": "draft",
+    "paragraphs": [
+      "Ugh, no importa cuántas veces lo intente. No puedo ir al mundo de los espíritus... ¿Acaso ya no podré volver...?"
+    ]
+  },
+  "npc_mapShip_f1b.129": {
+    "source": "5ee4f18cc7bbf70f573618ef52bff88e0d8493c89fdffbebf7564738d63c532c",
+    "state": "draft",
+    "paragraphs": [
+      "El mundo está cubierto y hundido en la negatividad... ¿Cuánta negatividad han generado los humanos...?"
+    ]
+  },
+  "npc_mapShip_f1b.130": {
+    "source": "bf7e0ef3cf8232f222dd88868aaba3b83e97849980b20d19d4d39f2d1f9cffc9",
+    "state": "draft",
+    "paragraphs": [
+      "Quienes viven siglos como asistentes del Descender quizá existan en todos los mundos, no solo en Granide..."
+    ]
+  },
+  "npc_mapShip_f1b.131": {
+    "source": "861d987df9443639831d02837fdd4575cc681bf00063b5e89b4047fa9a51f08d",
+    "state": "draft",
+    "paragraphs": [
+      "El Bosque de Coral es rico en maná en sus profundidades. Antes de Gede, allí no debían de aparecer monstruos..."
+    ]
+  },
+  "npc_mapShip_f1b.132": {
+    "source": "b4d8c6122d58f2a87508fcb0404c8f0b01e6dd5bbccd8eb1ab549527a52fbf3b",
+    "state": "draft",
+    "paragraphs": [
+      "Los Elegidos como Colette descienden de quienes el pueblo de Maandazi dotó de poderes para servir al Descender."
+    ]
+  },
+  "npc_mapShip_f1b.133": {
+    "source": "77ddd7f2930214a8390f8b0d88fff49af2c07dc5245cd2db5efa94a2528b6f43",
+    "state": "draft",
+    "paragraphs": [
+      "Aunque, a estas alturas, dudo que quede alguien vivo que conozca esa verdad..."
+    ]
+  },
+  "npc_mapShip_f1b.134": {
+    "source": "68c05adef6bdf906da928b947924f00ef01283ec8b39ad85f2c145149587f6bb",
+    "state": "draft",
+    "paragraphs": [
+      "Desde aquí se oye. Gede se oculta en la negatividad y esparce impureza y a sus criaturas por el mundo..."
+    ]
+  },
+  "npc_mapShip_f1b.135": {
+    "source": "1e74f510a0425c15dcae16622f8c5e1d55ae3eb14ab91d115baf2aa6aa9aabfd",
+    "state": "draft",
+    "paragraphs": [
+      "Las enseñanzas de Niata tienen sentido. Ustedes envían su poder faltante a los vórtices de energía del mundo."
+    ]
+  },
+  "npc_mapShip_f1b.136": {
+    "source": "0c1dfbb2931d76ddaa092ef8a92fb99f6f383e95a361a9870f40a275027840a0",
+    "state": "draft",
+    "paragraphs": [
+      "Al Árbol del Mundo le queda poco maná. Debe de ser duro para ti, que eres de maná puro..."
+    ]
+  },
+  "npc_mapShip_f1b.137": {
+    "source": "e96e64aab89d149b40d3e9f7c372dc8b010cdb55e5659b3320cd8e867ac5a3fd",
+    "state": "draft",
+    "paragraphs": [
+      "Gede debe de ser más fuerte que antes. Es lamentable, pero quizá el poder de los espíritus solo no baste para contenerlo..."
+    ]
+  },
+  "npc_mapShip_f1b.138": {
+    "source": "9e1b239a4c893ebad2424b2012291175a37c3ed41c66db909c791ac4148e1364",
+    "state": "draft",
+    "paragraphs": [
+      "Al adentrarse en el Árbol del Mundo, las leyes de la materia se vuelven vagas. Ese es el mundo de los espíritus."
+    ]
+  },
+  "npc_mapShip_f1b.139": {
+    "source": "66ad236313baebff63b191192f99d6d7d981533803005904c0fe031b313d9b70",
+    "state": "draft",
+    "paragraphs": [
+      "La vida tiene una capacidad realmente insondable. Puede generar tanto negatividad como luz..."
+    ]
+  },
+  "npc_mapShip_f1b.140": {
+    "source": "eab44ea0393f2b6e09e1818782ac42ccb28c15b4e3c09b97d91318dcd24a48e5",
+    "state": "draft",
+    "paragraphs": [
+      "Sobre las tres personas que salieron de aquí. Tengo un mal presentimiento..."
+    ]
+  },
+  "npc_mapShip_f1b.141": {
+    "source": "22aa5de22463ee311d73122878c39947d5a65e4c2f747abf1cfad99963c6f6bf",
+    "state": "draft",
+    "paragraphs": [
+      "Así que al fin la negatividad dentro de las personas también se ha materializado..."
+    ]
+  },
+  "npc_mapShip_f1b.142": {
+    "source": "fbec0c9cc4c652f2000c74b94229f2d49871aef2080ee060470ba5a0ce1ffe93",
+    "state": "draft",
+    "paragraphs": [
+      "Esa \"ciencia\" de otro mundo es impresionante. No imaginé que su poder conectara con los espíritus..."
+    ]
+  },
+  "npc_mapShip_f1b.143": {
+    "source": "665fd72acfb81aad32f1eaad5f617cf1d2182ca9e95f9b3d11833a07e380c4c4",
+    "state": "draft",
+    "paragraphs": [
+      "Da luz a los otros dos. Hazles ver su propio brillo. Ese es el poder del Descender."
+    ]
+  },
+  "npc_mapShip_f1b.144": {
+    "source": "dc939cad7e7ecfbf98d7ac86d5728e29c30bec4a72a12633e518e43c529c5f02",
+    "state": "draft",
+    "paragraphs": [
+      "El maná de Kanonno se está agotando. Está en un estado muy peligroso..."
+    ]
+  },
+  "npc_mapShip_f1b.145": {
+    "source": "529b3404c78c6131ed9a9c2b21783d4a5e20d2cb3590111e6cd6d142d6d3af3e",
+    "state": "draft",
+    "paragraphs": [
+      "Es tal como dijo Panille. Quizá la negatividad también quiere escapar del sufrimiento."
+    ]
+  },
+  "npc_mapShip_f1b.146": {
+    "source": "980082a15050ec14957f8dadb4dc2c2a628710428f4eb3a449757c2a8f0f6897",
+    "state": "draft",
+    "paragraphs": [
+      "He recibido la determinación de Kanonno. Yo también prefiero hacer todo lo posible y caer antes que arrepentirme."
+    ]
+  },
+  "npc_mapShip_f1b.147": {
+    "source": "9e340e392f199b820c422a0a5d12d5a3cd7b3a5c8685bcc7b74184bb3f7fd1d6",
+    "state": "draft",
+    "paragraphs": [
+      "Entra. Hay personas que te esperan."
+    ]
+  },
+  "npc_mapShip_f1b.148": {
+    "source": "82dbda98839ce334e862d2b6c7af710cb36041eff149ac873f0dae1780acc679",
+    "state": "draft",
+    "paragraphs": [
+      "Maldito... Gede. Cómo se resiste..."
+    ]
+  },
+  "npc_mapShip_f1b.149": {
+    "source": "127ba0a74e4b8a5048829f7b20d8d25f957459912b6907139c6a35dff2840a9b",
+    "state": "draft",
+    "paragraphs": [
+      "Descender, que no conoces lo imposible. Ilumina con tu luz la oscuridad de ese nido de negatividad."
+    ]
+  },
+  "npc_mapShip_f1b.150": {
+    "source": "3346b34f7ca559367f869b33f3055dda7b239b764ef310255c23b2691e2f752d",
+    "state": "draft",
+    "paragraphs": [
+      "El mundo de los humanos no está nada mal. Pese a todo, le he tomado cariño a este lugar..."
+    ]
+  },
+  "npc_mapShip_f2.001": {
+    "source": "e0aea55c028a78a1e01e7a880ac508183529b854c99aa056af9898f545110f3f",
+    "state": "draft",
+    "paragraphs": [
+      "Bueno, aunque digas que trabajamos aquí, no hay mucho que hacer."
+    ]
+  },
+  "npc_mapShip_f2.002": {
+    "source": "7f6ed873ca7f6c1457e07f6a8469529196b3eac2f05e6ae3e87c0fb3f27619dc",
+    "state": "draft",
+    "paragraphs": [
+      "Aunque salgas a trabajar, no te exijas demasiado, ¿eh?"
+    ]
+  },
+  "npc_mapShip_f2.003": {
+    "source": "9ce0d99a66a2215f243d5b4f4aa83716d9d26c40685523a3f16d0fc0536bb079",
+    "state": "draft",
+    "paragraphs": [
+      "Al volver al barco se recuperan el HP, el TP y los estados alterados. Si te exiges mucho, vuelve y descansa."
+    ]
+  },
+  "npc_mapShip_f2.004": {
+    "source": "9288375c41f8827542063f3d96a8fe57e7abf45ff0517fe2077d5309d0f09435",
+    "state": "draft",
+    "paragraphs": [
+      "Los ataques normales son la base para encadenar artes, así que no los subestimes, ¿eh?"
+    ]
+  },
+  "npc_mapShip_f2.005": {
+    "source": "4874f060a17fae8f695be1d7974f170d67c0df1404a9bb16acccd9744f1dc9c5",
+    "state": "draft",
+    "paragraphs": [
+      "Bueno, ya no es tan aburrido como antes. Aun así, preferiría trabajar a mi ritmo, como en casa."
+    ]
+  },
+  "npc_mapShip_f2.006": {
+    "source": "4b452290bb77304dbca0fc9a7a168011b2b0becce83d532300bdfc6be5aa8255",
+    "state": "draft",
+    "paragraphs": [
+      "Hay una guardia especial que rechaza el ataque enemigo y reduce el daño: la \"guardia crítica\"."
+    ]
+  },
+  "npc_mapShip_f2.007": {
+    "source": "e4763687df18020728ad233e0ca6c9499e1b788b4a7f5ffc55196ff35b8554ad",
+    "state": "draft",
+    "paragraphs": [
+      "Se usa durante la guardia pulsando la dirección hacia el objetivo. Pero no bloquea magia..."
+    ]
+  },
+  "npc_mapShip_f2.008": {
+    "source": "7e66b6011402c4a33767b5a1293f18013cf5c3a4217ba9e2a818125fd8a1108b",
+    "state": "draft",
+    "paragraphs": [
+      "Ya te acostumbras al combate. Ojalá recuperes la memoria. Además, parece que ya supieras pelear..."
+    ]
+  },
+  "npc_mapShip_f2.009": {
+    "source": "ee067c3329dae9f098b5e4ba9fef0abd2b103b666cde8730f8105d22b63f9b58",
+    "state": "draft",
+    "paragraphs": [
+      "¿Que por qué ese tal Janis tiene un laboratorio en una cueva? Quién sabe, quizá le gustan esos lugares."
+    ]
+  },
+  "npc_mapShip_f2.010": {
+    "source": "accd805f67acf00683a5101622fd052cfca309724915620abc23eeefe5fdcf36",
+    "state": "draft",
+    "paragraphs": [
+      "Vaya, sí que ha llegado gente. ¿Piensan meter aún más aquí? Espero que no me reduzcan la comida..."
+    ]
+  },
+  "npc_mapShip_f2.011": {
+    "source": "d8fef88adcdc68edd817bd2ee3aea7a0f469ad68638e29598918afe3ad1ef1e3",
+    "state": "draft",
+    "paragraphs": [
+      "Trabajas mucho, ¿eh? ¿De verdad te gusta tanto?"
+    ]
+  },
+  "npc_mapShip_f2.012": {
+    "source": "c319988ef63c3156676ecbf8f953810bd477ca61f9fdcafac9fca21466819127",
+    "state": "draft",
+    "paragraphs": [
+      "¿Ya es hora de la merienda? Ah, tengo que pedirle a Panille una cena extra grande."
+    ]
+  },
+  "npc_mapShip_f2.013": {
+    "source": "d64c2779d8d326701a7dc678a43500e89a97aca7ac2d92a1300b56f55ab9122c",
+    "state": "draft",
+    "paragraphs": [
+      "Farah salió a trabajar. Normalmente se lleva a mí y a Keele... Bah, seguro que es un trabajo fácil."
+    ]
+  },
+  "npc_mapShip_f2.014": {
+    "source": "cc434d792f062804cad183e1394c40c5da06600e684130dabe6793dfd835b412",
+    "state": "draft",
+    "paragraphs": [
+      "Cuando Farah dice que puede, casi siempre termina pasando algo malo..."
+    ]
+  },
+  "npc_mapShip_f2.015": {
+    "source": "a91ff255280c5fc9499ef2c972aff4083ea3b7819283bbcd7a250c4ba925fbb0",
+    "state": "draft",
+    "paragraphs": [
+      "Quizá me eche una siesta. Dormir cuando tengo sueño es mi lema."
+    ]
+  },
+  "npc_mapShip_f2.016": {
+    "source": "c6d3b6f3f7acd9cde1cfd7bf485f13b8763d5712c2e7a3aee50b42d6841211aa",
+    "state": "draft",
+    "paragraphs": [
+      "Desde que llegó Raine, hasta nosotros tenemos que estudiar. Keele está exento, ¿no es injusto?"
+    ]
+  },
+  "npc_mapShip_f2.017": {
+    "source": "a59225d167307b364791bcc42941c2294b3dcb2d1ce25e84c9555c0193cc4584",
+    "state": "draft",
+    "paragraphs": [
+      "Nunca me preocupé por el Árbol del Mundo, como no me preocupo por el cielo. Ahora creo que todos lo hacen."
+    ]
+  },
+  "npc_mapShip_f2.018": {
+    "source": "0f30b77ab1ed9cee3c7eb2560438817d828c2715144a0cd5b3ef5359634ffdd5",
+    "state": "draft",
+    "paragraphs": [
+      "¿Dices que vas al fondo del mar? El fondo del mar... ¿Habrá peces enormes?"
+    ]
+  },
+  "npc_mapShip_f2.019": {
+    "source": "9888028a9dbd2e57f62bb7234a95a3f0111dd84d72897219bc9699025098b4c8",
+    "state": "draft",
+    "paragraphs": [
+      "No puedo terminar la tarea de Raine. Y Keele no me ayuda nada. ¿Entiendes esta pregunta?"
+    ]
+  },
+  "npc_mapShip_f2.020": {
+    "source": "9cf3ecb77b91af24b29eddae1b1c1088435750270fd036c3bbcf7d3dea5eae3e",
+    "state": "draft",
+    "paragraphs": [
+      "Creo que entrenaré un poco. Si pierdo práctica, no podré perseguir presas en la caza."
+    ]
+  },
+  "npc_mapShip_f2.021": {
+    "source": "863c44d7cd8577bcaebbed9d6a6a964f3b078f93cb4ccf57f4673ef5bae6d9d6",
+    "state": "draft",
+    "paragraphs": [
+      "¿Eh...? ¡¿Que viste un fantasma?! N-no, ¡no hace falta que me cuentes eso!"
+    ]
+  },
+  "npc_mapShip_f2.022": {
+    "source": "cd3aad657684129a708308ca30328651695166a4518c252f12d3754893fb0d90",
+    "state": "draft",
+    "paragraphs": [
+      "Bueno, lo bueno de que haya más gente es que me toca menos veces el turno de limpieza."
+    ]
+  },
+  "npc_mapShip_f2.023": {
+    "source": "1190e54d179e5eb36c95b15098868abc1d62f11a1e170c4689342699f2021f46",
+    "state": "draft",
+    "paragraphs": [
+      "Si tuviera que mirar el cielo, preferiría el de mi tierra, pero desde el barco tampoco está mal..."
+    ]
+  },
+  "npc_mapShip_f2.024": {
+    "source": "60ff3b7e26735ad8e31d213571a5728ae29f313ad067b69c8b5521c2c5fc7a31",
+    "state": "draft",
+    "paragraphs": [
+      "Por cierto, no me gusta la Sala de Ciencias. Huele a consultorio médico. Siento que me van a poner una inyección."
+    ]
+  },
+  "npc_mapShip_f2.025": {
+    "source": "191179b0a5a05715cad17b8517c14fa65634d8d470cc2ba3c18c8748153d1849",
+    "state": "draft",
+    "paragraphs": [
+      "Hoy Farah no ha dicho nada, pero quién sabe qué lío tendré que limpiar después..."
+    ]
+  },
+  "npc_mapShip_f2.026": {
+    "source": "4693d59d23b1f9bdfd32c4aa0d6b826cea0a07f4ca44c5be09e058c1454e0be1",
+    "state": "draft",
+    "paragraphs": [
+      "¿Cuándo escribe Keele su tesis? Solo lo veo murmurar con un libro, nunca lo vi escribir."
+    ]
+  },
+  "npc_mapShip_f2.027": {
+    "source": "efcea60a24a0f31c52a663b31d868767e689f39d6ab1e90e6f01665ce2ecaeba",
+    "state": "draft",
+    "paragraphs": [
+      "¿Dónde habrá ido Farah? Bah, seguro fue a buscar algún trabajo."
+    ]
+  },
+  "npc_mapShip_f2.028": {
+    "source": "8203c344d67fc302a32c532f8e304d304a3c2246d232408947f6cef98303be18",
+    "state": "draft",
+    "paragraphs": [
+      "Caramba, se fue sin decir nada. No, quizá siga en el barco. Buscaré un poco más..."
+    ]
+  },
+  "npc_mapShip_f2.029": {
+    "source": "266e9f3e43910a9bd3d35f42d1cb13917086ae4fbb6acd8b588b4be5e924c2f3",
+    "state": "draft",
+    "paragraphs": [
+      "No sirve, no tengo ni idea. ¿A dónde diablos habrá ido Farah...?"
+    ]
+  },
+  "npc_mapShip_f2.030": {
+    "source": "2accc448af1faaef46c9880c6b630e4a7e11996d98f65128c1f875c9575693e2",
+    "state": "draft",
+    "paragraphs": [
+      "¿Por Farah...? Bueno, si vienes conmigo a buscarla, te lo cuento entonces."
+    ]
+  }
+}

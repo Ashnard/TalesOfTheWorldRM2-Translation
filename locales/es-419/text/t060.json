@@ -1,0 +1,221 @@
+{
+  "guide.067b": {
+    "source": "bb5cc4a9a6c0465347f7033658fec699e9994778e84cb4918f9c605882cfd345",
+    "state": "approved",
+    "review": "3ea3f34345a2fd2bf381f835e2598858eb4377a65e7c624a68ddd713fe71ab9a",
+    "paragraphs": [
+      "Este menú está lleno de conocimientos útiles para esta aventura.",
+      "No te dé pereza revisarlo todo; tal vez encuentres algo que te sirva."
+    ]
+  },
+  "guide.070b": {
+    "source": "73a39ef7db14ec9058558edb63459fcb94a3673e10ed499744c346848592a2f5",
+    "state": "approved",
+    "review": "a05a193918f82df3a676b5448c6c2fd187bd7b93a91dab9920fab2061bebca75",
+    "paragraphs": [
+      "Las misiones se aceptan principalmente hablando con Chat. Resuelve los encargos con iniciativa.",
+      "Sin embargo, si hay un encargo que no puedes resolver de ninguna manera, también puedes abandonarlo.",
+      "Aunque si rechazas demasiados encargos, podrías perder la confianza de tus compañeros..."
+    ]
+  },
+  "guide.071b": {
+    "source": "675bb2de01d53fcef9d12b613de47b614963edcbd954c710f6abd6d6378a3348",
+    "state": "approved",
+    "review": "47e0a0aa90d8b51e6d60785b6942dc60ba43ff29bbbdd98b21afb19be33476e5",
+    "paragraphs": [
+      "Para formar o disolver un grupo, habla con Chat.",
+      "En las mazmorras hay enemigos peligrosos.",
+      "Elige a tus miembros favoritos o forma un grupo adecuado para la misión antes de partir."
+    ]
+  },
+  "guide.072b": {
+    "source": "d698c93ff92378cfa07af8ff1c7ffd5c1c1fe8b7fe0395c7015b2ea4f935a7fd",
+    "state": "approved",
+    "review": "2c16daa202b9eeb22b95623d8f1deb31444ebe83e1cfca36d6da5295a9499133",
+    "paragraphs": [
+      "Si quieres consultar la afinidad que te tienen tus compañeros de la Van Eltia, habla con Chat.",
+      "Cuando tu afinidad con un personaje es alta, puede que te ofrezca una misión directamente."
+    ]
+  },
+  "guide.073b": {
+    "source": "1561129e8aafc77762e1c8ec751d8868357797e212d3cfa82a3ad8835be90d79",
+    "state": "approved",
+    "review": "37ec72d970f67f189e1eb0c5258e14bbed5b720daa7d50cc44ecb5295e56bcbf",
+    "paragraphs": [
+      "Con el Cambio de clase puedes elegir la clase que quieras.",
+      "Pero el nivel es independiente en cada clase y no se conserva al cambiar. Una clase nueva empieza en el nivel 1; si vuelves a una clase que ya subiste, conservas su nivel.",
+      "Probar varias clases, y no solo una, tal vez abra el camino a nuevas clases."
+    ]
+  },
+  "guide.075b": {
+    "source": "77070a2df6a00d51f892b5580f28d5b5c8ea7e35e32ff99311959fd8ec9db0c4",
+    "state": "approved",
+    "review": "c28f31da7e62a67a8fdcbc090244012d1a64bfcf9f9948f5c1ab83a2d076a42a",
+    "paragraphs": [
+      "El equipo que no puedas cargar puedes dejárselo guardado a Panille.",
+      "Cuando lo necesites, Panille te lo devolverá, así que no dudes en pedirle que te lo guarde."
+    ]
+  },
+  "guide.076b": {
+    "source": "40f784c4d6b9015255fb84ebe1c0dacf07887cdb2bdb1d35c885f657020777a5",
+    "state": "approved",
+    "review": "5c5e8680bf297d2f54d324e5c1ce33620b63778e2b761a8e04d7720d12109e22",
+    "paragraphs": [
+      "Aquí puedes recibir los objetos que hayas descargado desde el sitio web vinculado al juego."
+    ]
+  },
+  "guide.077b": {
+    "source": "907a177511467c74e0db266308cd604cd9eb8bb869e07643e8f60b9a6c2c95fd",
+    "state": "approved",
+    "review": "1dfe4364ddaa1dc08e8255bf00a077863db227447ff510b4c2a060c63f1e96c8",
+    "paragraphs": [
+      "Algunos de los objetos valiosos que obtienes en el juego también se pueden recibir aquí.",
+      "Acuérdate de recibirlos."
+    ]
+  },
+  "guide.079b": {
+    "source": "c7b381ea63c816b80973452f1d1090fe1337923c042b084342b3cb9208c7b2f3",
+    "state": "approved",
+    "review": "171aee34843a4c56a17b150bdf4daead2c0156553862e5fa460a95a662278b0d",
+    "paragraphs": [
+      "Puedes comprar y vender armas y armaduras básicas."
+    ]
+  },
+  "guide.080b": {
+    "source": "12f18cc7ce7cb86ee100f9c0949f1ae8ead8cfc3470059990a3bb90ae201f0e9",
+    "state": "approved",
+    "review": "81ec9f12fd46982dd43cebb8cbeaba6d13062cb203b7c55a5a831bfbbd20a197",
+    "paragraphs": [
+      "Puedes comprar y vender geles y frascos básicos, herramientas para la recolección y la minería, y otros artículos útiles."
+    ]
+  },
+  "guide.081b": {
+    "source": "1b0b3458eee0932462861dcfb54079d5c85a39ae8aa3fa1d48eb5a141765fe6f",
+    "state": "approved",
+    "review": "2bc65cad647cca5af5e85829f055602c1291778162df83d691e6d9dfd736b9a9",
+    "paragraphs": [
+      "Esta tienda ofrece accesorios, acciones prioritarias, recetas y otros objetos que no se pueden comprar con Gald."
+    ]
+  },
+  "guide.082b": {
+    "source": "a7ccbdbff028c26ce62b2f61652d84faa88df098dc8d8c14e9903c5d291d341b",
+    "state": "approved",
+    "review": "a68f7128d90a14d6a28c79307c18ba3b5ea0994bfa084cd7537329a1c0212a21",
+    "paragraphs": [
+      "A bordo, pulsa el botón START o examina el timón del puente para pasar a otra cubierta o ir al mapa del mundo."
+    ]
+  },
+  "guide.083b": {
+    "source": "b0323a9f072c970efa5d15a878c320e173322d728dc5b50935671dfdd8cdca35",
+    "state": "approved",
+    "review": "aaf4009b99e6218555f18430f139aa6c93b5751bae4d9eee8af329c621aee031",
+    "paragraphs": [
+      "Con los botones de dirección puedes manejar la Van Eltia y viajar hasta la mazmorra que sea el destino de tu misión.",
+      "¡Zarpa desde aquí rumbo a toda clase de tierras de aventura!"
+    ]
+  },
+  "guide.085b": {
+    "source": "dcb2443c957e1a1ea8a725377e7a4522837d38e828301b7c85815600474b6394",
+    "state": "approved",
+    "review": "86eef0e5df71ca85f57405b0f00e70293d3661f6e7415ae40d3f38f9f055fa60",
+    "paragraphs": [
+      "Al derrotar enemigos, a veces sueltan objetos o materiales.",
+      "Los objetos que obtengas se pueden usar en el juego para completar misiones, como materiales de creación o como objetos de recuperación."
+    ]
+  },
+  "guide.087b": {
+    "source": "1b999b1e67c06a851dd4fb1d484aeb44660627c7fb76048fefcdad6be21b8dc9",
+    "state": "approved",
+    "review": "b5c41a7cf0de05c19f2e18a5d91177c27fe3da8d785e27c9698681cbab29180b",
+    "paragraphs": [
+      "Al derrotar enemigos, a veces dejan equipo. El equipo cuyo nombre aparece en blanco se conoce como \"equipo común\".",
+      "El equipo común no tiene ninguna habilidad. Mejóralo para añadirle habilidades."
+    ]
+  },
+  "guide.088b": {
+    "source": "ab779b3d925c570c2a2ae8fdf25127220cd1753d5c673d8c8acecaf15f1747f9",
+    "state": "approved",
+    "review": "1116a4b1bbdee1f40134453c56289cf92bc74bf8384b603530c4dff7cfdd0dc2",
+    "paragraphs": [
+      "El equipo que aparece en azul se llama \"equipo raro\" y tiene habilidades.",
+      "Sus habilidades varían según la pieza. Busca en las mazmorras equipo con mejores habilidades.",
+      "El equipo que mejoras mediante la creación, por ejemplo al mejorar armas, también aparece en azul. Prueba varios materiales para ver qué habilidades obtienes."
+    ]
+  },
+  "guide.089b": {
+    "source": "95d683b951752d440ea6fe436f687b57bae7e2c2f0ebb2bc70fb1ff0096cf420",
+    "state": "approved",
+    "review": "5f5db4aab4d3d4b92cb5f905dde128e2938ebc2277e1c0b88b38928e4ac1526c",
+    "paragraphs": [
+      "El equipo que aparece en verde se llama \"equipo único\". El equipo único tiene muchas habilidades, pero solo puedes poseer una pieza de cada tipo en el juego.",
+      "La potencia de sus efectos varía cada vez que lo consigues. Si no te convence, descártalo y trata de obtenerlo de nuevo."
+    ]
+  },
+  "guide.090b": {
+    "source": "8dc3849853d182bfb5c4431b84de580e92785b43b0ab58d6bc84bcfd3113005f",
+    "state": "approved",
+    "review": "2eadd5940fad96839c7fe9c80403dcf7e671f63c077e206d5244625ed3cb0c9f",
+    "paragraphs": [
+      "Es un equipo conocido como arma de luz legendaria, y se dice que los Descender de todas las generaciones lo han portado.",
+      "El equipo Radiant aparece en amarillo y solo lo puede equipar una clase específica.",
+      "¿Qué clase de poderes esconderá en su interior?"
+    ]
+  },
+  "guide.092b": {
+    "source": "becbcf84a1abaf281aa98e558748e24b648da1de8b17ad087e2da0f1ba067563",
+    "state": "approved",
+    "review": "817c1b03b9cd0421d8200a1c2dda529e17724ba5765c5d5777e6ef32a464ec7f",
+    "paragraphs": [
+      "En las mazmorras se muestra un minimapa. Puedes cambiar su tamaño con el botón Cuadrado.",
+      "En el minimapa, los puntos de recolección, los puntos de minería y los cofres aparecen con la marca ▲, así que aprovecha esa marca para explorar."
+    ]
+  },
+  "guide.093b": {
+    "source": "de62ce6644d67990a7144ea6ac6ffc85d0cddacd8c7fd4243e069d47c4ec0955",
+    "state": "approved",
+    "review": "42b1bef2d9231044894007c694804e7be7c893d5f410bd697befa287122aed1c",
+    "paragraphs": [
+      "En los puntos de minería puedes minar usando un \"pico\".",
+      "El \"Pico de cobre\" se puede comprar en la tienda de objetos.",
+      "Además del \"Pico de cobre\", existen el \"Pico de plata\" y el \"Pico de oro\". Si minas con ellos, aumenta la probabilidad de obtener objetos que normalmente son difíciles de conseguir."
+    ]
+  },
+  "guide.094b": {
+    "source": "86b23f02652ce1e05aa94d3c2a71e0c96f543afec28e6d7cb31bba9203c0847f",
+    "state": "approved",
+    "review": "53c01c029462d243804e11538b7c1f01ef88b7f822e9d1f2f44db934bac2329f",
+    "paragraphs": [
+      "En los puntos de recolección puedes recolectar usando una \"hoz\".",
+      "La \"Hoz de cobre\" se puede comprar en la tienda de objetos.",
+      "Además de la \"Hoz de cobre\", existen la \"Hoz de plata\" y la \"Hoz de oro\". Si recolectas con ellas, aumenta la probabilidad de obtener objetos que normalmente son difíciles de conseguir."
+    ]
+  },
+  "guide.096b": {
+    "source": "1eb41345fd45e3b9b785b71fae4f816f112654744c8978824fefea129f9c358e",
+    "state": "approved",
+    "review": "645db5d46e582dc815a65e4f0c6f4a673ce5762a3061a04c3dc1156e000486e1",
+    "paragraphs": [
+      "En las mazmorras puede haber cofres. Los rojos se abren al examinarlos.",
+      "Los azules están cerrados con llave y se abren usando una \"llave\". La \"Llave de cobre\" se vende en la tienda de objetos.",
+      "También están la \"Llave de plata\" y la \"Llave de oro\"; con ellas aumenta la probabilidad de obtener mejores objetos."
+    ]
+  },
+  "guide.097b": {
+    "source": "88f1c56339642cff4365b0034aa3922f7a39e644b401dba62288de41a116f30a",
+    "state": "approved",
+    "review": "d25eb41953a1e51e75e0d9c11e2ede54d7558b8ac5818f8077ffe266e1b5ea5d",
+    "paragraphs": [
+      "En las mazmorras también hay cofres verdes. Para abrirlos, debes reunir \"fragmentos de espíritu\" y resolver un rompecabezas.",
+      "Los \"fragmentos de espíritu\" se pueden encontrar en muchos lugares, así que reúnelos y prueba a abrir el cofre.",
+      "Es posible que los cofres verdes guarden algo especial..."
+    ]
+  },
+  "guide.098b": {
+    "source": "c8395426fbc1a76e4388b726ce1ed26c5ea9f0881e1439df60ff1e77b370cd6f",
+    "state": "approved",
+    "review": "128d4d8e5da98d38816157402afe0d5e7a6e897c4bf5423779a3b80ee980a614",
+    "paragraphs": [
+      "En las mazmorras puedes tocar una línea de cambio o un portal y pulsar el botón Círculo para moverte hacia el interior o hacia el exterior."
+    ]
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "boot.41da60": {
+    "source": "ef8836239510e8dca6d4d5acfa4fce7e400fc84fe409674e66e52b4cb65c1109",
+    "state": "approved",
+    "review": "a389f2100152bbc326de1cb08b3658077092f0ac4e7818bbd0e1618c81005c2f",
+    "paragraphs": [
+      "No recuerdo nada..."
+    ]
+  },
+  "boot.41da80": {
+    "source": "9eb989a8cf7a8b4bd0190658d587c96054dc6d47df6ea591133df25e69a0574b",
+    "state": "approved",
+    "review": "d01f02010906a16887db2b47c5898cf41215bae18063f742edb5491f26c6ff3e",
+    "paragraphs": [
+      "Un pirata que aún está aprendiendo."
+    ]
+  },
+  "boot.41daa0": {
+    "source": "e03e3d2a73bbc0299c1069aa273668cd0669ee326333bec2969c07e517a5a047",
+    "state": "approved",
+    "review": "5cc14e38237c41f699b053e4f65802a48297a765e9dee642b77f34a732a6aecf",
+    "paragraphs": [
+      "Miembro de Ad Libitum."
+    ]
+  },
+  "boot.41dac4": {
+    "source": "abd8ce3fd65e740537d9c70fe9722d47e28c37b15073a0205e0d69179cc6426b",
+    "state": "approved",
+    "review": "b027d36492c59d563cbeabc0cbc501e41c348f4a59796a7c338f6d34ef2787d6",
+    "paragraphs": [
+      "Descender del Árbol del Mundo para protegerlo."
+    ]
+  },
+  "boot.41dafc": {
+    "source": "192609fdea97bd12cce97f64e63f22d06917e8ed5c4e6bf2040ea02c87d1bb10",
+    "state": "approved",
+    "review": "31185acebc404660f79eb76b7f3dd0e115900fb9545e50ea17e6b5722d71be98",
+    "paragraphs": [
+      "Título para expertos en reparaciones."
+    ]
+  },
+  "boot.41db34": {
+    "source": "288e6ecc73b0e2136156b5674a8a73345e2232656e162d848cf97ab758b0bd41",
+    "state": "approved",
+    "review": "52e03279bdabbc8cac226abcbd726f97d477bc8e451b658520bee1a9dd4e3952",
+    "paragraphs": [
+      "El salvador que salvó el mundo de Granide."
+    ]
+  },
+  "boot.41db68": {
+    "source": "cae238289c71226efa2c5ba65564f4a513b6392066bba6a55bdccf941bbebfb9",
+    "state": "approved",
+    "review": "03d6abd328705d48e986dc56c69e564cef328bddde2f90578a0a013cbc36aa02",
+    "paragraphs": [
+      "El salvador que salvó el mundo de Terresia."
+    ]
+  },
+  "boot.41db88": {
+    "source": "7bd71d786fe1de253108ea41f929b2d17064e66199a56dd035cc1df5ecd94b47",
+    "state": "approved",
+    "review": "e4ac6b2f2a25eef7db9ed65eacc0b7033ba0dec2a624ef3a9d8d4eca4fd990cc",
+    "paragraphs": [
+      "Aumenta la recuperación de TP tras el combate."
+    ]
+  },
+  "boot.41dbb0": {
+    "source": "e5ac8246b8d448626c1530d51aff40857a8d0cff5fae404f1690488f27998aae",
+    "state": "approved",
+    "review": "3a0340d5affc41e176d841f43ba4ed28602f4078e23e15d9a1cfd973c333150f",
+    "paragraphs": [
+      "Prueba de obtener el derecho a ser Radiant."
+    ]
+  },
+  "boot.41dbd4": {
+    "source": "ac86620f3e1944043d1dc64d55d2423d91d1072b656771915d6f362e6e21a83e",
+    "state": "approved",
+    "review": "13f2b8dd678c29b7cef6c829313df53bfd89e18c12707229023a5878f8938dfb",
+    "paragraphs": [
+      "Prueba de haber vencido al campeón."
+    ]
+  },
+  "boot.41dbfc": {
+    "source": "f5badf0192679486d267588aedbf9015460536813e1fe819b374e6a84bc1334e",
+    "state": "approved",
+    "review": "7803210f7bc9f86591a31d85b3eda24a5be849a2762a93ec78b0ad2c25f3fd1d",
+    "paragraphs": [
+      "Título para quienes presencian duelos."
+    ]
+  },
+  "boot.41dc30": {
+    "source": "7a2260c8763888c999262455d008280ca7b0ab9ee76a19475fb39e93521a2087",
+    "state": "approved",
+    "review": "1f8cf1622433b579c94ab56b7b725661f28605ff58b2454c0ac21587609c0a6c",
+    "paragraphs": [
+      "Corazón que ayuda gratis a los necesitados."
+    ]
+  },
+  "boot.41dc68": {
+    "source": "c2077dba6980451f3a41faddc417eda8c6d62ad74efe664707ac1fc4d69dfc03",
+    "state": "approved",
+    "review": "3787e801c953dd52a0c6277bb709542869f5f5b9bd7161bcfd7a312ebf5fc756",
+    "paragraphs": [
+      "Ayudante."
+    ]
+  },
+  "boot.41dc80": {
+    "source": "10d6a4970f312df3fa2bed864ddba7e69011f1a3ed003b88f81a1e841d53998a",
+    "state": "approved",
+    "review": "c29af45d28cc9f1c69c40ca52c5abce1eba5d03a63be4151b0048814f2927a64",
+    "paragraphs": [
+      "Título digno de quien derrotó a Barbatos."
+    ]
+  },
+  "boot.41dcc0": {
+    "source": "b3514877cac844b0a75bc79815030e43ec40151833cf06c7d6fe734092ff73fb",
+    "state": "approved",
+    "review": "c79cc95dc12e562ba6b3c5fca157ef78f2af5c121ac2ef46322407268c66b4bf",
+    "paragraphs": [
+      "Recuerdo por pasar el extra de Viva Tales of."
+    ]
+  },
+  "boot.41dcf8": {
+    "source": "85cceb76f05bdf86fc507755c8fa9a7a5614680cc6e39d4165f6495f2324bfca",
+    "state": "approved",
+    "review": "befc7630a0b0ec161eabc3d21fe379f0a6a5862982226d5a81e4e2fa33121ceb",
+    "paragraphs": [
+      "Título para quien tiene gran fortuna."
+    ]
+  },
+  "boot.41dd24": {
+    "source": "99cad90ca76f89d95fe86682c1c0ea6a2042bc50cbe182eaae1653f26f880f03",
+    "state": "approved",
+    "review": "3a963396d130c9aacc7050277d319f9a2aada0f81fcf3e768e5f12d3dae30ede",
+    "paragraphs": [
+      "Prueba de haber completado todas las misiones."
+    ]
+  },
+  "boot.41dd44": {
+    "source": "e63df242b9831c9636439e342ab19b83bfef6eb86ceddfd32ca616155ef2a771",
+    "state": "approved",
+    "review": "f7586cb822df34fc9fe1ed842c64b5ee7819c617556207266096b55bcbe5da84",
+    "paragraphs": [
+      "Los ataques normales suben más el Sobrelímite."
+    ]
+  },
+  "boot.41dd84": {
+    "source": "53080df6cd57d8268cdc3d6d798a2e36edd641751eee3fe909e3432b0d498c57",
+    "state": "approved",
+    "review": "761f915a996a4d71d05b95ec533909674fdbb865ba12c615c9287bf8071634d7",
+    "paragraphs": [
+      "Prueba de haber completado todos los encargos."
+    ]
+  },
+  "boot.41dda4": {
+    "source": "e66cec6884155b5f149935e93b32916d8bf71703bcd54e4bc6d2825af10e9328",
+    "state": "approved",
+    "review": "13c51231190b52d7e9aa79d3ace644459f8d2dd712bf5780c7f5a8c6aa20ad0e",
+    "paragraphs": [
+      "Aumenta la EXP obtenida."
+    ]
+  },
+  "boot.41ddc8": {
+    "source": "9f96126f54b3da415cb92c24656f4d9cba856e8be63aec64a4b824bd06f93e8a",
+    "state": "approved",
+    "review": "c8e3bb82f9f8fe8b92fe12e46956c5df60822a03a26b1b67bbfca71580149c0e",
+    "paragraphs": [
+      "Quien no trabaja, no come."
+    ]
+  },
+  "boot.41dde4": {
+    "source": "1b893c7552226ca5952435b9fa8eccab8ff078f4c5aa378a2188ee7ded7958aa",
+    "state": "approved",
+    "review": "46009d9af8ff93b49718fd5b8a902d0bec65d773581542d9e23eab989ce1ae5a",
+    "paragraphs": [
+      "Aumenta la aparición de monstruos al moverte."
+    ]
+  },
+  "boot.41de18": {
+    "source": "99d574ae5b7063f0ca58f8eaf2fc4e4d8645fdb3bce4351f83b7ad05bc35b67e",
+    "state": "approved",
+    "review": "d1d654e66e38efc4da43e9a7b97786d0d7e7f96d1a0de474becf2687ff6d0474",
+    "paragraphs": [
+      "Título para quien conoce todos los monstruos."
+    ]
+  },
+  "boot.41de44": {
+    "source": "3c9712ad082a2fb6a59a32f82adf4accb9b081649770c59278859c4c7d1a8e24",
+    "state": "approved",
+    "review": "f1b6e0f76dd41f6b0027da239b5d33accf1e29531e55fb8223343c28d1813966",
+    "paragraphs": [
+      "Los monstruos te persiguen menos al moverte."
+    ]
+  },
+  "boot.41de7c": {
+    "source": "7a8042abf5d3ffc77a25f46cea8284a226a6b1040b32f678cbc852a1cbc5df9f",
+    "state": "approved",
+    "review": "cf9cc5492bc4ed26d0f86b641f6cdaf9c6c1377c4778ad7ef0ab562d275df4cd",
+    "paragraphs": [
+      "Título para expertos en hierbas medicinales."
+    ]
+  },
+  "boot.41deb0": {
+    "source": "e78df715d464b43473cbeba262646448d077eba0552872a48c924057a88c3a27",
+    "state": "approved",
+    "review": "d9f4463a4f7aab227b941daf8065e89a4396076ef224e3f62de62f6ce8d014bc",
+    "paragraphs": [
+      "Sube la probabilidad de objetos al recolectar."
+    ]
+  },
+  "boot.41dee4": {
+    "source": "8c17c6407b6673319ef4e8054061401273fde9c5a7791013eb069d9408828299",
+    "state": "approved",
+    "review": "e01edcba44829808708a2953dcf0b8c15e553960b5a2d14adaf7dad5e5e3256f",
+    "paragraphs": [
+      "Título para expertos en minerales."
+    ]
+  },
+  "boot.41df18": {
+    "source": "46a8b616028cf51525b78a4197c489b05bea3d61292763bf81f7e28a286f87ac",
+    "state": "approved",
+    "review": "10de3d43357db59ce40839186895e5fdd3c11c1761bc91ecbba1f80551673c37",
+    "paragraphs": [
+      "Aumenta la probabilidad de objetos al minar."
+    ]
+  },
+  "boot.41df50": {
+    "source": "8f00b62f898b604f641efe8be3f518e4924d00ea682042dd8b365466b85503d8",
+    "state": "approved",
+    "review": "d866116f57e8d7ee5a7336b7e018a33f1773006750ed588ab9d1ea7eb608d88e",
+    "paragraphs": [
+      "Maestro consumado en cocina."
+    ]
+  },
+  "boot.41df64": {
+    "source": "26f8c84ffc3d0e8e5aac6e51e044d91551e707dee8deb3d89bdc0e10a741798e",
+    "state": "approved",
+    "review": "2e920bd871d8f2574e7ddb1a57ec99daa18050b2c04c21233d603e939f581447",
+    "paragraphs": [
+      "Sube la probabilidad de éxito al cocinar."
+    ]
+  },
+  "boot.41df90": {
+    "source": "0b48ec5c7752697a149bb78e966c033e189083312c25d5bf4856cf1e710c62c0",
+    "state": "approved",
+    "review": "50c214f4960a773d8e9ae0d65b98bf2436e7e96c963478d8ec3c794e9bd15bc1",
+    "paragraphs": [
+      "Maestro consumado en herrería."
+    ]
+  },
+  "boot.41dfa4": {
+    "source": "2569e902524199f0977b006322397eb0223af21589849720f93abca668b9d2f8",
+    "state": "approved",
+    "review": "06b6945c5a24659de9430d36d777658ff56fe64c223be1c6d5eb3eb4cc1319a0",
+    "paragraphs": [
+      "Sube la probabilidad de éxito en herrería."
+    ]
+  },
+  "boot.41dfd0": {
+    "source": "4e305ed6af1cff5ee67cd6c3dc7ef5d9b5daca29b97f5f3db38ab4263340eefb",
+    "state": "approved",
+    "review": "abede83cfed358f621f41c9f852f47c9c9fdffc88a986d51db1864adec1358e3",
+    "paragraphs": [
+      "Maestro consumado en costura."
+    ]
+  },
+  "boot.41dfe4": {
+    "source": "ae7ec647f5c40175a5578690e966d09af969169e5b696fa4744dc8517f0d7b8f",
+    "state": "approved",
+    "review": "246afd1fc95abfa65343df67bca91771ed3a65397e6e3355de5677a5444b4f4a",
+    "paragraphs": [
+      "Sube la probabilidad de éxito en costura."
+    ]
+  },
+  "boot.41e014": {
+    "source": "4d8c383970b6c2f9cc882acba57134540a2588899f94b9d630cc27c2b5d7e670",
+    "state": "approved",
+    "review": "32d6e09fd4b3dec441ec45818b673ea10dc62360776d62e984993f8b71b3a283",
+    "paragraphs": [
+      "Maestro consumado en oficio."
+    ]
+  },
+  "boot.41e02c": {
+    "source": "6280f355e1e4b608ef58b8892cedc0f1739df2db9e1611a0ad0345734fe5757e",
+    "state": "approved",
+    "review": "ccd6840eeb718f1328de3f5316cf16882ba1c591abe4296dae45a3b4a875b420",
+    "paragraphs": [
+      "Sube la probabilidad de éxito en oficio."
+    ]
+  },
+  "boot.41e050": {
+    "source": "eef3fdd3bfd897d3063e23a78fa82c0f8fbe95de291692f8966f7ccf9d9693e9",
+    "state": "approved",
+    "review": "e1828fd2433e1a00717ee3cdbf762c0e133a811a7f785f8b59c93b1c63179443",
+    "paragraphs": [
+      "Título para quien dedica su vida a la lucha."
+    ]
+  },
+  "boot.41e078": {
+    "source": "730b7489d61275d8d446182c2b7661eb0608afe2a3235afd36f426c92ffcb6e2",
+    "state": "approved",
+    "review": "6e93c80dc11e132f94e0cacdf02fc68f95c1f6c02fa93c477a7a698224c83004",
+    "paragraphs": [
+      "Recibir daño llena más la barra de Sobrelímite."
+    ]
+  },
+  "boot.41e0b4": {
+    "source": "5da6c46b239676ec5109f6215526897030ea279e4338368f6bd4c734920cb526",
+    "state": "approved",
+    "review": "b06ecec7f57c1d4ad53179d88ba66dcb986245f3f7a67d58c854d628bb27e8b9",
+    "paragraphs": [
+      "Título para quienes dominan la espada."
+    ]
+  },
+  "boot.41e0e4": {
+    "source": "511357ff516240b48d2472f4cecc922b569bee1c6a4ace2fa722f83c3a86b8c0",
+    "state": "approved",
+    "review": "05d0edd27818604169ee03711c7c6f3c8eec0305dfea2263f476791e245e8d4e",
+    "paragraphs": [
+      "Reduce el daño físico recibido."
+    ]
+  },
+  "boot.41e10c": {
+    "source": "99086f41d94f9c7b7bd718ad788792fc45874907385928724f53192d6301bfb7",
+    "state": "approved",
+    "review": "7b168060795468e9f9bbbae376e8b5542c22795392452e51c8e206d4bbb9e78b",
+    "paragraphs": [
+      "Título para maestros de espada y magia."
+    ]
+  },
+  "boot.41e140": {
+    "source": "b51f9a9fc31cc40bace5dd67bc6aabd6ff1247605fa920985bd68d0c9dea37ba",
+    "state": "approved",
+    "review": "b8839f125bfbaf885c046703ec0283d3e3c6f1bcb5b522bf4439d43bf33e9d3d",
+    "paragraphs": [
+      "El TP se recupera mientras caminas."
+    ]
+  },
+  "boot.41e164": {
+    "source": "0c659a5d7b291486b12b7d1f199e37b94bce7eae97cfd73d97735f332e7ce749",
+    "state": "approved",
+    "review": "c5392308311ac22720106e60ba7991626a5bfb817f4824a81a1a41f95656e92a",
+    "paragraphs": [
+      "Prueba de dominar el camino del luchador."
+    ]
+  },
+  "boot.41e180": {
+    "source": "b7d54908efb9e25b559e89d5e043f8da0991c626d35a2ab65e438344522a6ead",
+    "state": "approved",
+    "review": "9bee0287442ac2eb9ae47baf7b19dc3682661007025461f5a1c3be79046f4cf1",
+    "paragraphs": [
+      "El HP se recupera mientras caminas."
+    ]
+  },
+  "boot.41e1a4": {
+    "source": "fffd21ee98f3c38ef50b137aa01dd8d547f4283432c14acf9569b1d58102c01a",
+    "state": "approved",
+    "review": "7acc64bbf715b6a3e2f14e19497a532b6d96a30d14fd04c55f697da02438f81e",
+    "paragraphs": [
+      "Un profesional de la caza de monstruos."
+    ]
+  },
+  "boot.41e1c8": {
+    "source": "4220ee37e6134a442697f6aeed68081f1d132614f6e1cfa1448e85adcc2e688c",
+    "state": "approved",
+    "review": "e4a45022f29b5e24211fffaa5a24461a0571ad3b6991bcb87cbaeeaee6c40c27",
+    "paragraphs": [
+      "Aumenta la probabilidad de golpe crítico."
+    ]
+  },
+  "boot.41e1ec": {
+    "source": "c3a2df0ed59a80dea602dff0694f9ef774a6e6716a99754d3493f372079f9ad6",
+    "state": "approved",
+    "review": "6c815816736c20da200c28de150f98e42b112b048b93aa93b246c1549a50a82f",
+    "paragraphs": [
+      "Un ladrón al que todos respetan."
+    ]
+  },
+  "boot.41e208": {
+    "source": "a6a9eb9e26bb298420de930e50a6c0841a3a1ef90bc6e0d22cb2bc1f1967b4fe",
+    "state": "approved",
+    "review": "7e3c05192900d15b7856140d5d87661450c152d45cd1488c7d8814e1676f53ef",
+    "paragraphs": [
+      "Aumenta la probabilidad de robar con éxito."
+    ]
+  },
+  "boot.41e228": {
+    "source": "cd37662f9404a5b1dd02ff477b1e5b43b473eb0391db912f949c1cf8b89cbdec",
+    "state": "approved",
+    "review": "af8af237c1736cf57a59459317e5ecd71abc5391c2fe5c760b04bb491998817b",
+    "paragraphs": [
+      "Prueba de haber dominado el camino del ninja."
+    ]
+  },
+  "boot.41e23c": {
+    "source": "044ad627dbaa9c6b82915183a1e786c712ed8a14b01a6b25e9edeb7b700645f2",
+    "state": "approved",
+    "review": "46a0400b8335fd648482ab44a8bb34499a0253a853083d3c470ce613f4fba105",
+    "paragraphs": [
+      "Moverte por mazmorras a veces cura estados."
+    ]
+  },
+  "boot.41e274": {
+    "source": "70c7c48c2a1a7ad7e10ed394def8e1bf00231aa3e0a956017ffa90d766ad2ddf",
+    "state": "approved",
+    "review": "2d5a31b421bfbeb1e46dc1da90d9784957bf32a10655d2cd39eb579c777cc641",
+    "paragraphs": [
+      "Prueba de reconocimiento como gran archimago."
+    ]
+  },
+  "boot.41e2a0": {
+    "source": "d0224ad9f289ec415be5152cc929c2064946018467aab9538895ccbcd8ec2d8b",
+    "state": "approved",
+    "review": "88104c32e26f525b4387779a635939a2db969db7cd0b3aa6215a2d03d983f45e",
+    "paragraphs": [
+      "Aumenta el daño mágico."
+    ]
+  },
+  "boot.41e2c0": {
+    "source": "b48d19391689fe6aaef41e5c75e4bf2b5db5a9d4a0a4e133a0c1890ab44a6d07",
+    "state": "approved",
+    "review": "3f9e58de22f77f9b394e2facece6df703cb4d484e1f16d80d1a482fcd60ff6e9",
+    "paragraphs": [
+      "Título de alto rango entre clérigos."
+    ]
+  },
+  "boot.41e2d8": {
+    "source": "2cf6d48978f5a0a33ea447041ef330f41dcf4de15ca2d04ea37ff77ce6fa7b71",
+    "state": "approved",
+    "review": "c2420ff01fba21fed710db28b93490e1f6f79d6624a1044fb3abc5d93d0c93cf",
+    "paragraphs": [
+      "Reduce el daño mágico recibido."
+    ]
+  },
+  "boot.41e2f8": {
+    "source": "8342be96833c28dd7256b02195c1b408edc649460beb1779a9b44eff81c15dc3",
+    "state": "approved",
+    "review": "0b51257881d4222106910a2676ad7f5257fd6ba1771922606906c83a91cbc435",
+    "paragraphs": [
+      "El título más alto entre los obispos."
+    ]
+  },
+  "boot.41e31c": {
+    "source": "9c96fa3bb6ef153a091feb791120388d84369d86d54e317a174430a9f25e10dc",
+    "state": "approved",
+    "review": "a29549d3e8931ac3c7ecc90fbfdb058d9dd91a33299f11b80d94852fa6d4cabe",
+    "paragraphs": [
+      "Acelera la velocidad de canto."
+    ]
+  },
+  "boot.41e33c": {
+    "source": "f8a6b50db9c64637e7bec8a986b379bb6673ee2e66da0e508107ed0252d05168",
+    "state": "approved",
+    "review": "47b9593b1fb54eb5f1793b2b15eebf94b2aa353e10409874667f758b88947d63",
+    "paragraphs": [
+      "Título para maestros de dos espadas."
+    ]
+  },
+  "boot.41e360": {
+    "source": "83619e47d07bb6ad3b868701c66c917c084c5ac60892d8dc5ff62f4282cccdf6",
+    "state": "approved",
+    "review": "fe5ff149acd47f35dc7a1062e036c718816a4e4c73b3c6d60759351c1231ab42",
+    "paragraphs": [
+      "Los ataques normales recuperan más TP."
+    ]
+  },
+  "boot.41e38c": {
+    "source": "cb711791bd31f269ff90a1d1fa41e1c0f0683dbaa077f6282675c8bb601331d1",
+    "state": "approved",
+    "review": "730c137a8d5d79d4fefc0625351c6277babd320fd6d87e94c393db7686acda36",
+    "paragraphs": [
+      "Lo que más temen los criminales."
+    ]
+  },
+  "boot.41e3ac": {
+    "source": "0819faec278f97320b23f322fbe1e289297338eface3c6b1da02dfe994ff0e64",
+    "state": "approved",
+    "review": "d7ef57e7c2e974532c74b05946f42776e86a828e8ef3c311ddb315e893eb66a3",
+    "paragraphs": [
+      "Aumenta el daño físico."
+    ]
+  },
+  "boot.41e3cc": {
+    "source": "c69c1ebc70199ede3c4ad2595ddf2dae943b4c0c4eee984cae74f1a1fad8cea3",
+    "state": "approved",
+    "review": "fa7470674aa68edb8ab9bb7c27ff9a7203e9f5225fd68e75ec3eb41d8833eb2f",
+    "paragraphs": [
+      "El título más alto entre los monjes."
+    ]
+  },
+  "boot.41e3e4": {
+    "source": "ff50d96fecf11d4a974f10d5b67c4e6ff51cf1cdcd964e51c7068551c4a83644",
+    "state": "approved",
+    "review": "51961234f54c0fce2ed0026016d47bcf8c9d7f547c6067ae895ba0cd3b36cd1c",
+    "paragraphs": [
+      "La barra de Sobrelímite sube al caminar."
+    ]
+  },
+  "boot.41e424": {
+    "source": "4d3e77e7f3acb855708a6f46c8cc7bea157e1a00c6ba56fb8e81d8776a21e90b",
+    "state": "approved",
+    "review": "e127ea70828f4db45a12efba42154b27b3d325de038d1be0a61b40bc83eb59c9",
+    "paragraphs": [
+      "Título temido como el pirata entre piratas."
+    ]
+  },
+  "boot.41e448": {
+    "source": "38a8bf567c3d28ccd83a1fccfb9f70b9171be6d5afdc2e1f05768773498fa558",
+    "state": "approved",
+    "review": "b9fdeb4711c51a530114524e3e3d762879001c93fc79b44cb7ee47f0e837cbb6",
+    "paragraphs": [
+      "Aumenta la probabilidad de objetos en cofres."
+    ]
+  },
+  "boot.41e478": {
+    "source": "c05b40b5cfea8106eeb289e2af2987f852d6a4f39503571a75b0a7d3d1ed0a3c",
+    "state": "approved",
+    "review": "2852adad3b399ff63089c4c4d142027d79908dc255fdeb114529b3af7765e104",
+    "paragraphs": [
+      "El título más alto entre paladines."
+    ]
+  },
+  "boot.41e490": {
+    "source": "8bce12ae8e39db2f578a66f8c0afbe6a66983dc08abd4de46b822e42a522d9ec",
+    "state": "approved",
+    "review": "1bc445e6712592ae931900aa6b33d6bf3544eedda3c94ab4f11200eef70fd599",
+    "paragraphs": [
+      "Reduce el TP consumido en combate."
+    ]
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "gv0507.014": {
+    "source": "2d7865f2af020635b6eb989dd9f6b84879e36e8e55488e6ba3621eacaa2dd5f9",
+    "state": "approved",
+    "review": "1b2c9ad22657f81c49a14f4db1a9d64b5b664896b1200d30013c9821a4d179b8",
+    "paragraphs": [
+      "Se añadió la voz 11. Elígela al crear tu personaje en nueva partida+."
+    ]
+  },
+  "sq000_06_002.000": {
+    "source": "dcd9303dc57181ea59e73aaf3e1c10b673447feb500a2580eda85588d3af1691",
+    "state": "approved",
+    "review": "eebd1ee1b4d9d10afc9b4beb3512694b68fbe43175475a761807af22806ed8c6",
+    "paragraphs": [
+      "Ya tienes las hierbas del encargo."
+    ]
+  },
+  "sq004_01_003.016": {
+    "source": "4c3641e6d4d28450d8747f7bcff35e705c4bbab70e48f51817a54e5f383e2f13",
+    "state": "approved",
+    "review": "15b3fd07b3bd5572d3ce70d6853b7e8831bd8453c9edf968b7cc7c41eedc12dd",
+    "paragraphs": [
+      "Veigue aprendió Espada demoníaca."
+    ]
+  },
+  "sq006_00_003.000": {
+    "source": "28cbcd886beccd6219aecf85c8eb3aba57cc21f998e7e730ebec17501cc3c5a8",
+    "state": "approved",
+    "review": "e55e7a515b006dfaeba0516dd16f8752a994ca6f0762132133b19ee6c12ceaa9",
+    "paragraphs": [
+      "Derrotaste a <Nombre del monstruo>"
+    ]
+  },
+  "sq009_02_011.003": {
+    "source": "83b1e2e2566f264740310490f0bf9293d85d59d6b5230ddb94d68b13b0f92e31",
+    "state": "approved",
+    "review": "2b0ed67fbaf4394f4c95ee799f6a5cbe41b18234e60bf576edde0032a034e1f7",
+    "paragraphs": [
+      "Obtuviste \"Fundición: básica\"."
+    ]
+  },
+  "sq009_02_011.004": {
+    "source": "0401a99279afbdbbb65d9fce9fad5f78b9a07e267dc51d54954caa6057ec2ff4",
+    "state": "approved",
+    "review": "b15c737790832546314e7cc59328bfc32777789b8892763e7a24f2f98a273b40",
+    "paragraphs": [
+      "Obtuviste \"Pulir gemas: básico\"."
+    ]
+  },
+  "sq009_02_011.005": {
+    "source": "c2bca14f4e114d1dfbcea038a7740900f003c7ee15f10e11d01c05bb724768ba",
+    "state": "approved",
+    "review": "6eb75b453bd27d846fef9629ddf99b04d571351f9f229f8d6082f9951abbfae5",
+    "paragraphs": [
+      "Obtuviste \"Herramientas: básicas\"."
+    ]
+  },
+  "sq009_06_001.006": {
+    "source": "737260e4de27da3fb8869f72ea38d3794b1be22b84d6f5d21f92b89bd4d4f9ae",
+    "state": "approved",
+    "review": "f6ef4835122393975d8a0ca6c7cd6d2ff1d7260be08495816c3f72e5074ef257",
+    "paragraphs": [
+      "Obtuviste 1500 Gald."
+    ]
+  },
+  "sq009_06_001.007": {
+    "source": "ac95e4da43ce4e988aa54198402c7c0c1b7e798d075331d82e560f4504b5bc7b",
+    "state": "approved",
+    "review": "33f7c1c144e8e4980e3482a15b79b31c0102b473f6b7107630ed7fac7fa11c81",
+    "paragraphs": [
+      "Obtuviste 3 geles de manzana."
+    ]
+  },
+  "sq009_06_001.008": {
+    "source": "cbc8e98058eed628497a2c2aef19a28f88c35318ddc70722e29d255eee3cf637",
+    "state": "approved",
+    "review": "9297e13d5ac56dc0e97b442e6637deb2adf7f66115697d7139c3b5bccb99591a",
+    "paragraphs": [
+      "Obtuviste 3 botellas de curación."
+    ]
+  },
+  "sq009_07_001.002": {
+    "source": "e59514fdca21a2c94be472fe7f3417258c8d2b837c02246c6848ea6ea6c62f81",
+    "state": "approved",
+    "review": "9c05bd87137eed9b8ef918816ef8340f4cf950ceb9e73f129024d16b6ff60508",
+    "paragraphs": [
+      "Obtuviste 3 hoces de cobre."
+    ]
+  },
+  "sq009_07_006.002": {
+    "source": "7659b55c29356fa53954d0c2d583d9bddbfbcb894368c4dd5c0377dcd62bafd0",
+    "state": "approved",
+    "review": "0a51e755d9a05c055cf30492c8be4d4c918b68a789b9b609859c81f5c6796d56",
+    "paragraphs": [
+      "Obtuviste 3 hoces de cobre."
+    ]
+  },
+  "sq009_08_001.004": {
+    "source": "cef61e2f6ac4da86f78491db945647dc77218f1b27801a88ed5d05fff8ade523",
+    "state": "approved",
+    "review": "c28aee82f392ee61af4fb66d2801300321c76f91ed5ce2edb78885f0b310efdf",
+    "paragraphs": [
+      "Obtuviste 3 hoces de cobre."
+    ]
+  },
+  "sq009_08_006.002": {
+    "source": "00d1648754460f3353380e793acffa33204842fd460d4819ed12af9830495564",
+    "state": "approved",
+    "review": "42c9d3ba1214ba21378c028c96da4633522f682f9a273becafcac0c7331b1de3",
+    "paragraphs": [
+      "Obtuviste 3 hoces de cobre."
+    ]
+  },
+  "ev0501.008": {
+    "source": "8d0bd65891a9bf66749beaaf3ff07cec3edf80630d478aaef64e2a219844190a",
+    "state": "approved",
+    "review": "0446b94d925cd0e45db8bf23f8e127c283689ed040ccfc922912e05ff3477d53",
+    "paragraphs": [
+      "Suzu dejó el gremio temporalmente."
+    ]
+  },
+  "ev0504.008": {
+    "source": "76a420f224a3fefe0871b080d456c2fe7085cfd32d3f311245bde8bb1f42b8aa",
+    "state": "approved",
+    "review": "511aaa1c6ae7b320603c512cbdefd4acbf9f72d39defadae56bf35dbe077a340",
+    "paragraphs": [
+      "Suzu volvió al gremio."
+    ]
+  },
+  "ev0611.016": {
+    "source": "6d8463b08e31009d98efa35358010eb182c690d3bf871274bc5aa17a090b09b5",
+    "state": "approved",
+    "review": "fbbdbee11a25cd7337097c67c8749d388c7ac1f462ce08c84dce125b3dd589a5",
+    "paragraphs": [
+      "Spada se unió al gremio."
+    ]
+  },
+  "ev0613.034": {
+    "source": "d842ef529b71802e45b524dc609843a4434a72d46d471af9a734cfb798da77a9",
+    "state": "approved",
+    "review": "78feb968974133ec2d723c9a311d1955c5d0f104e61c5a79dbf9b91ec0089161",
+    "paragraphs": [
+      "Yuri se unió al gremio."
+    ]
+  },
+  "ev0613.035": {
+    "source": "58552e8b080db2ccd0b9a8c1b155d832173133c3e5928529475d241a3bc71367",
+    "state": "approved",
+    "review": "0200d47574b2d0fa70742c2f415d53f5f8bb82287e4a86c1b1b67db98e7641c4",
+    "paragraphs": [
+      "Estelle se unió al gremio."
+    ]
+  },
+  "ev0708_1.010": {
+    "source": "1b38a8ccb3eccf894501ffaa65d5af5e7ee73ba6aa06f13a8481178bd78f1256",
+    "state": "approved",
+    "review": "8445289a3b80eb6054ef31c82b9e7d860ef79c76bf46ec91737198b6cec4c035",
+    "paragraphs": [
+      "Raine dejó el gremio temporalmente."
+    ]
+  },
+  "ev0708_1.011": {
+    "source": "2c11da807cd15e0505fccbd8e2a42ecb4ab0628353885351e6c1809117d40c83",
+    "state": "approved",
+    "review": "02afb4c4c0e181bbdcbf8ce4475abe94e392062157ea093af103e78720bdde2e",
+    "paragraphs": [
+      "Kratos dejó el gremio temporalmente."
+    ]
+  },
+  "ev0708_1.012": {
+    "source": "a4509885cb4c0dcacca46bde76902b67313383a3e1c99eb0f7b6853fb9fdbeb2",
+    "state": "approved",
+    "review": "b22e98a2272c53c98932e70d3102d477d4cb40d48a22344e3fb5be5871d87f4c",
+    "paragraphs": [
+      "Genis dejó el gremio temporalmente."
+    ]
+  },
+  "ev0708_1.013": {
+    "source": "ed7934ac5a322601a1b473e450b8031f19deef93f77bea70a2eb0766862e5358",
+    "state": "approved",
+    "review": "30e47808b187863e687a50e98a9d9a9a1e6cd35c328ed09f6ce9ad338c7abab3",
+    "paragraphs": [
+      "Lloyd dejó el gremio temporalmente."
+    ]
+  },
+  "ev0708_1.014": {
+    "source": "e43214b94a657d1221ea9072a3ee5245020b44516689af4893d9482f26f4a830",
+    "state": "approved",
+    "review": "5a1bf8558d761fe8e59238354201cb38c12cceea95c32d06229cc540e075c2c7",
+    "paragraphs": [
+      "Cress dejó el gremio temporalmente."
+    ]
+  },
+  "ev0711.011": {
+    "source": "10bb29e378ce4939c47f4942d57c31c047c7c7d32bdb371770370b4c2cf8b4eb",
+    "state": "approved",
+    "review": "d10b1879990560ff445cee6c0121034b68d2042a3e52b92d93db7b3eb6ce54e0",
+    "paragraphs": [
+      "Farah dejó el gremio temporalmente."
+    ]
+  },
+  "ev0805_1.009": {
+    "source": "c482ff71966248e0b2c3678e800c1365df5d5482c469dea7fa53543d7ad18d60",
+    "state": "approved",
+    "review": "e7b9e9d31fb3283b3d036b07ca1353ef7ad49b92ac676b1e9c23dbabd0ab5451",
+    "paragraphs": [
+      "Raine volvió al gremio."
+    ]
+  },
+  "ev0805_1.010": {
+    "source": "e01df12808bf3d1e64efc9fd908e1c53535e2f2561bfc5f1ea8a0ecf2a3dc99d",
+    "state": "approved",
+    "review": "59aa4da0984761f4c3ebac7619838617e0ce58e8c305a2c0750812d3905985da",
+    "paragraphs": [
+      "Lloyd volvió al gremio."
+    ]
+  },
+  "ev0805_1.011": {
+    "source": "519bb63683b704a757014ad45223dd880d4ce138b16f794fda4446a71e18d634",
+    "state": "approved",
+    "review": "c0d870a383fe24742e89a01955d4856211a35ddf59e4fde7160877d9ede7c348",
+    "paragraphs": [
+      "Genis volvió al gremio."
+    ]
+  },
+  "ev0805_1.012": {
+    "source": "0a03926b4a8d0a5127d8930dfa82a2508a460562f780f65166458fc7590d6a79",
+    "state": "approved",
+    "review": "72e38d5d584c62bd65d31a26fe6e990b9cd66238afee673d6a2d57a8874f9227",
+    "paragraphs": [
+      "Kratos volvió al gremio."
+    ]
+  },
+  "ev0805_2.007": {
+    "source": "9230e8238be65ae83d25c33cc486b7352bfacb262f761c69d0ed464bdd0356ad",
+    "state": "approved",
+    "review": "158168aa02c032382c153c8dacddb8b02b3a162eab6725531d5377e140eeaca9",
+    "paragraphs": [
+      "Kyle se unió al gremio."
+    ]
+  },
+  "ev0805_2.008": {
+    "source": "4e390bff7dbb6b349c9010f1704107c0517a51a3b1ba1852f5a576c60685267b",
+    "state": "approved",
+    "review": "c90d8ea28c7c67b068b3ee3cb95d7b609e650ca30a54f66ecde81103ae417c17",
+    "paragraphs": [
+      "Reala se unió al gremio."
+    ]
+  },
+  "ev0805_2.009": {
+    "source": "0e9a0f56c4f318f9582c856b405efab9ffe2161557bb74cf183a556195c8629c",
+    "state": "approved",
+    "review": "b3a9fbc389612f6a2741e7549bc4c36680f66ce39afbb2b7cf6e8c20ca0630e7",
+    "paragraphs": [
+      "Harold se unió al gremio."
+    ]
+  },
+  "ev0807.027": {
+    "source": "7c3cb5656f9215b1dbe1ef4d8cc4fca8896ca31bbe48cd4165ecde261c170380",
+    "state": "approved",
+    "review": "22753cf6a0f62be9a4c39425256b58242521b10a696ea8dcaa805c884c0d3824",
+    "paragraphs": [
+      "Farah volvió al gremio."
+    ]
+  },
+  "ev0810.007": {
+    "source": "24e1b99965f39a25f1108d04cc727f36dc0a97dc078aa63eabb40c72f6748450",
+    "state": "approved",
+    "review": "5ed5d335a3de52b857ea2f8f9c136ac6d72cf7027a06fa9deb511fdc4d90e27b",
+    "paragraphs": [
+      "Cress volvió al gremio."
+    ]
+  },
+  "ev0905.012": {
+    "source": "ece4de0aafaa1fec9d12822b199b588c13ab1a8e93a547ff0cdec1bc7022917e",
+    "state": "approved",
+    "review": "8001d2a50eb23034c2f8e14a2f22b34a234f2603d302cbed29775da84622a283",
+    "paragraphs": [
+      "Harold dejó el gremio temporalmente."
+    ]
+  },
+  "ev0906.012": {
+    "source": "b92a0b278214e571c61f76df4286a96091484175ceea1c5bc39c58811dddff40",
+    "state": "approved",
+    "review": "2b55b481a487760e8be07740fc6af3521aa619a8172944f24741af78edce795b",
+    "paragraphs": [
+      "Harold volvió al gremio."
+    ]
+  },
+  "ev0908_1.012": {
+    "source": "fffaf4aec06854f55557009139ad88d46f39f6994a657c832cc8f0da5a1779a4",
+    "state": "approved",
+    "review": "1b79b014d1603c6765e41c623edcdd4f273878871fbd98931d5a823a198366b3",
+    "paragraphs": [
+      "Asch se unió al gremio."
+    ]
+  },
+  "ev0910.016": {
+    "source": "6836b7974f67d3ae6b2d70692472b8245176a789ae83f2aea202832a0f3b6da8",
+    "state": "approved",
+    "review": "12f8f7520278cb515f545260e5ceefc548595ecc89d0999f417b8997bce68f28",
+    "paragraphs": [
+      "Annie se unió como invitada."
+    ]
+  },
+  "ev0911_1.004": {
+    "source": "f9e3f9049406d7a4509d3dd8ab7dd815477c54835ff469bbbab09e8b2dbacffd",
+    "state": "approved",
+    "review": "b14e97116b5927669a945c443fe2f74f51f1b8376eea87c6dbd168e6cfccc5c7",
+    "paragraphs": [
+      "Nanaly se unió al gremio."
+    ]
+  },
+  "ev0911_1.005": {
+    "source": "e9dc29828c276b2e7b831b4bd16e619e4bd7ce0bcd190f58d0276d87572df96a",
+    "state": "approved",
+    "review": "33d474ef88ca89d8f77fc659280194e3f5bcd95e8c075c5def30774a1b24798c",
+    "paragraphs": [
+      "Stahn se unió al gremio."
+    ]
+  },
+  "ev0911_1.006": {
+    "source": "561ab5f9a04c44f539602e553363bf89cc0cb3adf39d36bff52a7de928c893a0",
+    "state": "approved",
+    "review": "561866cfef493ea26932fea1987aca9085e7e40764fc9dcb3a68f19aab9ac5e7",
+    "paragraphs": [
+      "Rutee se unió al gremio."
+    ]
+  },
+  "ev0911_1.007": {
+    "source": "333ddb465b2a7a2719ad72f330271daaa0eb2a21eec3756b42772b242dcc7358",
+    "state": "approved",
+    "review": "cf9f2446bbc68473c27b09f9131bed81b6f6c2f63dcf57ce7eae0b7dc09a89b7",
+    "paragraphs": [
+      "Leon se unió al gremio."
+    ]
+  },
+  "ev0911_1.008": {
+    "source": "39faf5860c0d663e227a9396a0ec38cff4e3a15e99dde87e34ca65fee8cfc6f4",
+    "state": "approved",
+    "review": "9da2947750b604fd521c5973f832987390077a26539d9d79326ab1fcb915a99b",
+    "paragraphs": [
+      "Philia se unió al gremio."
+    ]
+  },
+  "ev0911_1.009": {
+    "source": "22f10f28792402bc7f2d5733e7019eb7deb271cafddb03381bf64c19fcb6d516",
+    "state": "approved",
+    "review": "a78f46cb9a56d2b2e7d4b273016a9376607e8bbfb01f2a0d220230eaf789f6dc",
+    "paragraphs": [
+      "Woodrow se unió al gremio."
+    ]
+  },
+  "ev1006.007": {
+    "source": "35e8340a5f8db67fe35116b5634daa711fd26bb65abb8c054c270159cc8b78d9",
+    "state": "approved",
+    "review": "a28a85eb8ca96ccafae287390755c77eecf18197c41f9d68672e9018a2378d9b",
+    "paragraphs": [
+      "Veigue se unió al gremio."
+    ]
+  },
+  "ev1006.008": {
+    "source": "d0d28c329bee2e8e94c1ea3a72e49665c2211dbf66e8b10e86de833653dfeca2",
+    "state": "approved",
+    "review": "dbac1a000fd9a2abc4544a974a4d07cf46e87f020997c831b306479bd43eb668",
+    "paragraphs": [
+      "Eugene se unió al gremio."
+    ]
+  },
+  "ev1006.009": {
+    "source": "e8120a5210bed895250475ef8a5552d2d2c0e49eb773d97575b56d7dca1cf9ac",
+    "state": "approved",
+    "review": "1f44cbb09e08cbb36eed3fd46515c7944b3f9eb27362df5dd58f60a8169c5f2c",
+    "paragraphs": [
+      "Mao se unió al gremio."
+    ]
+  },
+  "ev1006.010": {
+    "source": "a9b987d8ced6a0e5128d8c5852f8f7dbd3a4b0ebd28ac19d14ca50e95645b84f",
+    "state": "approved",
+    "review": "a4d1e660f7582f168b1fe234c7ff6ee753c13c79a23d0deb6d4de5a9f8a5ca1a",
+    "paragraphs": [
+      "Annie se unió al gremio."
+    ]
+  },
+  "ev1006.011": {
+    "source": "2a1fb552709cccdd3bdb9f3d31ec922099f7c1c5539d798060e7904721b1e0c5",
+    "state": "approved",
+    "review": "71fd7fcf372dfd1bd89fdabb0182d6f637c7fc9b25e711a398fe94d7d2ed1cf6",
+    "paragraphs": [
+      "Celsius se unió al gremio."
+    ]
+  },
+  "ev1010.026": {
+    "source": "efe0b25efd2e5d36c83fea2034d69e7417bfa0e9e64f924acf3f25929bd5f8d5",
+    "state": "approved",
+    "review": "78ce361aeed91238568775179b261477379b8cf84cb21f0d4365f56c501dacbd",
+    "paragraphs": [
+      "Kongman se unió al gremio."
+    ]
+  }
+}

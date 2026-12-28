@@ -1,0 +1,222 @@
+{
+  "guide.039b": {
+    "source": "b32c12cff3dbb73982fb66c553823f10c814399c30b20771a1ac7c2f4f0497d1",
+    "state": "approved",
+    "review": "22bd5adf7bf5140a70c155899990e457657e655370868c2cc11e89898e7388de",
+    "paragraphs": [
+      "Como su nombre indica, permite cocinar platos.",
+      "Los platos recuperan HP y TP de todo el grupo.",
+      "No se pueden usar en combate, pero sí en las mazmorras. Combínalos con geles y medicinas para facilitar la aventura."
+    ]
+  },
+  "guide.040b": {
+    "source": "2ff707325b4dc23a5bc645540a4dc2f1a59b0e490061dc640527a2c6cccff8a2",
+    "state": "approved",
+    "review": "25b0ca1cd745272df1e7f4e132082063a05c61f419777d915bef30e76e665bba",
+    "paragraphs": [
+      "Refina el mineral necesario y mejora tus armas.",
+      "Las armas pueden ganar habilidades al mejorarlas, así que mejóralas con frecuencia."
+    ]
+  },
+  "guide.041b": {
+    "source": "3241269ebba70bad38b56cf9cfde0084a7701d82c0e609863a5eec2cad3da3a6",
+    "state": "approved",
+    "review": "941cb0ba612be079e1df7894bfd850dcbbaf1ec3a869a847d1c5f60bfce3ba96",
+    "paragraphs": [
+      "Pule las gemas necesarias y mejora tus armaduras.",
+      "Las armaduras pueden ganar habilidades al mejorarlas, así que mejóralas con frecuencia."
+    ]
+  },
+  "guide.042b": {
+    "source": "205f8a4afacc213b51b21147ee52aa033386414f044cca36bce1b3f1373f1785",
+    "state": "approved",
+    "review": "10be7d8bc375d3c67474216a99881a0748cb2ecf642572a24cd83cecd673f413",
+    "paragraphs": [
+      "Permite fabricar medicinas como geles y botellas, hoces y picos para recolectar o minar, llaves para cofres y mucho más.",
+      "Algunos no se venden en tiendas, así que conviene poder crearlos."
+    ]
+  },
+  "guide.043b": {
+    "source": "1e8625873774c0a45281c7beeda260326dad1f5c3b45a7093a60fef38d5c6063",
+    "state": "approved",
+    "review": "293a69aea00642825de650337000271fa737c98a001e2625803be7841b66c14f",
+    "paragraphs": [
+      "Las recetas se obtienen como recompensa de misiones o en la Tienda de grado.",
+      "Cada receta es necesaria para crear un objeto. Cuantas más tengas, más objetos podrás crear.",
+      "Dominar la creación facilita la aventura. No solo entregues materiales: crea objetos tú también."
+    ]
+  },
+  "guide.044b": {
+    "source": "d8b99b2aae5f54c0985f50d20c18a21735846ddf3e57869c8be22e94f0317bda",
+    "state": "approved",
+    "review": "7a1917a708ad2e8e4e1235a8d413ecf01c37ed16dd026b0e36757f671a4e4d41",
+    "paragraphs": [
+      "Cada receta tiene una habilidad recomendada. Puedes crear sin alcanzarla, pero es más fácil fallar.",
+      "Para no desperdiciar materiales, crea cuando tengas la habilidad adecuada."
+    ]
+  },
+  "guide.045b": {
+    "source": "5931ef3dff62d3675f3b871bdea130f5589fa1204db52aa27ed72d9c97783e17",
+    "state": "approved",
+    "review": "7e65ccd1dc53a90a675992d2e9c3613b89cb7c835f707bd70f71b0e14d62d063",
+    "paragraphs": [
+      "Las recetas de habilidad recomendada alta fallan más, pero hacen subir la habilidad más rápido.",
+      "Crear sin miedo a fallar es también el camino más corto para mejorar."
+    ]
+  },
+  "guide.047b": {
+    "source": "0a703cf537e922ef9ee952155ff8814dfda662a3ca2a027ee41ea5ee8a50f661",
+    "state": "approved",
+    "review": "4bee384389d6eb9cd0ed80b432eed034ab0d2b4a30636236cf6957399b031a0f",
+    "paragraphs": [
+      "Se llama misión a resolver el encargo de un cliente.",
+      "Completar misiones aumenta tu fama y atrae encargos.",
+      "Como en la historia del Descender, la trama avanza con estos \"pequeños favores\".",
+      "Algunos clientes hasta piden lo imposible..."
+    ]
+  },
+  "guide.049b": {
+    "source": "f0d0bf4f68c171bfe0f7f06333e8351c11a807b2dd1a178822be552ebf7ff277",
+    "state": "approved",
+    "review": "e5772390b01e79ba57e9f8430df6267cf9755e95047ae9134f4673fec76337c7",
+    "paragraphs": [
+      "Misión para derrotar a los enemigos del lugar indicado.",
+      "La fuerza de los enemigos varía. Si no puedes ganar, revisa tu equipo y nivel y vuelve a intentarlo."
+    ]
+  },
+  "guide.050b": {
+    "source": "2589c7319e5fdd117c1a29c49082f4bc5916bf6a3bfb93cf0ee6c7f67d065e74",
+    "state": "approved",
+    "review": "cd266cede6ea785fec5485853580c56b50072cbe9ff988878921ec42f6b6751c",
+    "paragraphs": [
+      "Misión para conseguir un objeto concreto de los enemigos indicados.",
+      "A veces el objeto tarda en salir; ten paciencia e inténtalo."
+    ]
+  },
+  "guide.051b": {
+    "source": "d08710a88e8da64fa285234e5ba314d61f6572ebd20a96e6b24c39574f4088dc",
+    "state": "approved",
+    "review": "31af4fa085381eb281308a849f4631e239ed2645261cc2fbfb7a91f7549b2b21",
+    "paragraphs": [
+      "Misión para conseguir los materiales indicados en puntos de recolección o minería del destino.",
+      "Si sueles recoger materiales, puede que no te cueste mucho.",
+      "Antes de aceptar, ten en cuenta cuánto necesitas para tus propias creaciones."
+    ]
+  },
+  "guide.052b": {
+    "source": "ba24a27aac453c8978379a0c608b93d07a4741054c5d4b2a51758a1e369fd46a",
+    "state": "approved",
+    "review": "8789f356373a40ccc402934cc7e7c217d9586cafc226c73671b825b4016f2f9b",
+    "paragraphs": [
+      "Misión para crear y entregar los objetos indicados.",
+      "Para completarla necesitarás las recetas y práctica diaria con la creación."
+    ]
+  },
+  "guide.053b": {
+    "source": "0dcb9ae00e1b5c604cf24c927a17505620f9b38cd2034b3deae9e9ac08336e7e",
+    "state": "approved",
+    "review": "d822db7ac735f6214e0f6eabee05d4396827807557e9dd5899bd8749f4dcae7b",
+    "paragraphs": [
+      "Misión para ir al destino con el cliente y entrenar derrotando enemigos.",
+      "Si el cliente tiene un nivel muy distinto, prepáralo antes: súbele el nivel o dale equipo."
+    ]
+  },
+  "guide.054b": {
+    "source": "b2c3e1c2d08dacb2fa8d0bd60fb0aab7e08e420d640a738c41f2bc57162c5038",
+    "state": "approved",
+    "review": "840f363c35af1e0ee158f4626fb50941030ccda1fa84236b210f35ac8d0715b7",
+    "paragraphs": [
+      "Misión para medir fuerzas con un cliente. Un aliado de siempre puede ser aquí un duro rival.",
+      "De vez en cuando no está mal medir tu propia fuerza con un duelo."
+    ]
+  },
+  "guide.055b": {
+    "source": "67bf5e35edc71ebfe77a147d2f828096c8e1180c81c14ec4cbe89237ce7d0829",
+    "state": "approved",
+    "review": "d1d24061ffb9af985864391fd6f1ba851a6bf019b79a7142d4a08936781108fa",
+    "paragraphs": [
+      "A veces surgen mientras haces misiones. Al completar una \"¡Misión importante!\", avanza la historia.",
+      "En ellas a veces los miembros son fijos. Si alguno tiene poco nivel, dale equipo o súbele el nivel antes de intentarlo."
+    ]
+  },
+  "guide.056b": {
+    "source": "3d3e0b4743ad86be8431c4afdd4b91bdc185c2a19857f4270d8b9da7a14e9ba8",
+    "state": "approved",
+    "review": "471c92846d9e213868874ded1d24f50c5d9af1c90f601849cd7a4c1c3d790b90",
+    "paragraphs": [
+      "Puedes volver a aceptar una misión ya completada.",
+      "Útil para subir niveles o juntar materiales. Aunque no tengas un objetivo, acéptala: también da recompensa."
+    ]
+  },
+  "guide.058b": {
+    "source": "9dd7f5f8081c0de218814e620c7017c10d70e434f3afea34820b50a45917dda3",
+    "state": "approved",
+    "review": "bd04aa1c67672537e5e1b2a755c752c2937637ae549045fb2feab335e21767b6",
+    "paragraphs": [
+      "Es una valiosa fuente de fondos.",
+      "Conseguir equipo y objetos requiere Gald, así que acepta misiones con frecuencia."
+    ]
+  },
+  "guide.059b": {
+    "source": "93dfa2af7b7028b39b3ea8807782cb01c8b678b9b0a7568dd90b2fab06207a57",
+    "state": "approved",
+    "review": "7d5bff1ad10eea36c6a9af39b07c3d75ae8297235542db4764761e3eec6d682a",
+    "paragraphs": [
+      "También se obtiene Grado al completar misiones, no solo en combate.",
+      "Hay objetos que solo se consiguen con Grado; completa muchas misiones y acumúlalo."
+    ]
+  },
+  "guide.060b": {
+    "source": "bff60208b018fafd7ccfc49bc79de1a07ffba1355c2008228c8d882c0d94ffc4",
+    "state": "approved",
+    "review": "0672a08a0f3bb5557335df87212a6fc2d2696d075a59ace14f9d2ca791070b4a",
+    "paragraphs": [
+      "Puntos que se acumulan al completar misiones. Más fama atrae encargos más importantes.",
+      "También es necesario para ganarte la confianza de tus compañeros."
+    ]
+  },
+  "guide.061b": {
+    "source": "3e450da8c080c832be0998ce0a227644a99f1e70012acd2282a149649be391ca",
+    "state": "approved",
+    "review": "af7b972d53ce973af1801f05699c81d7dd9173009268be1e1d35036165af81a4",
+    "paragraphs": [
+      "Es una muestra del agradecimiento del cliente. Acéptala de buen grado."
+    ]
+  },
+  "guide.063b": {
+    "source": "c686abf357a3303f4a564888fdb88c5e272dcd900966574adecf5be8950b3c4a",
+    "state": "approved",
+    "review": "c66ad5a1bfa6cd45ba300025927730f5edee4727ffd25416fea6307d29e63aa2",
+    "paragraphs": [
+      "Aquí puedes revisar las misiones que tienes aceptadas. Si olvidaste su objetivo o contenido, mira aquí."
+    ]
+  },
+  "guide.064b": {
+    "source": "427848d8c1d65cec5a1de405e918171e59ddbcbf9098d21ac6a1131412f8134d",
+    "state": "approved",
+    "review": "6237d60ee1da56ac1d5d3d017275596520592c14338365e6ceaff659d3a10dfa",
+    "paragraphs": [
+      "Permite revisar el avance de la historia. Si olvidaste cómo iba la trama, mira aquí."
+    ]
+  },
+  "guide.065b": {
+    "source": "06a021c3c4c7e25ca5db11888b7db643824d98c821c0e9c73b96478c4de95524",
+    "state": "approved",
+    "review": "a39b5778eddc81cdc16ec5f8e6df1310db56b91f8bd03caf42800c758abf03e1",
+    "paragraphs": [
+      "Los enemigos contra los que combates se registran.",
+      "Los datos detallados se añaden solo al investigarlos con \"Ojo inspector\" o \"Lentes\".",
+      "Los objetos que lleva o que se pueden robar solo constan si los obtienes.",
+      "※Algunos enemigos no aparecen en el Bestiario."
+    ]
+  },
+  "guide.066b": {
+    "source": "aadc78af86d206900d5beb717e84777c003edf108bf7f4278d4ed1ad1ed538a6",
+    "state": "approved",
+    "review": "c134a2c2a182215824b146401f5fc9a711c9b6adc613768a2f675f610da1f994",
+    "paragraphs": [
+      "Puedes ver los diseños de los \"Fragmentos de espíritu\" obtenidos. Comprueba qué fragmentos tienes en cada mazmorra y, cuando los reúnas, abre el cofre verde.",
+      "Pero al abrir el cofre verde, los fragmentos se pierden."
+    ]
+  }
+}

@@ -1,842 +1,962 @@
 {
   "quest.0064": {
     "source": "e1665f728efbf2a05090a1400ab70ebc93f21993b8f19d5ca63bd519f82adbe6",
-    "state": "draft",
+    "state": "approved",
+    "review": "4cf8ac6dac2ef50bcb652fbf61cf339ed7a3e93d9f0d3e9fbac83b2c86667bcd",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.00ac": {
     "source": "ffeb1016ba50f9cc8785160c1e90eb5633cbd1f408ac4389be33882bd038ee9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "878a40ab54c092f8d6ed6289c3fe40cf49815df4275f8bcdae302aa9f6f222ea",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.00e8": {
     "source": "73ce6e24379aecdaef5bd6b75d6ac770e2d916a514f4d7db9cf72347afba8f14",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b8b6e5f3a034c461df2e2d499dca0854cdf82775364d3a5189953db191f86e6",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.00f4": {
     "source": "b9b1e3070b6d87119a1d5dd06466ba92a1329bb0927cb366f12b68ba15211368",
-    "state": "draft",
+    "state": "approved",
+    "review": "6e06b710ac2da066fe149aa0929df2c5080b09e934a790effd0f1627111708e0",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.0100": {
     "source": "832223d20684f7b6d8eff763501014a2cdfd58d6a04989b3739acbbbcc07d449",
-    "state": "draft",
+    "state": "approved",
+    "review": "a62d5dadc36215c2839893f3fb797f813dcf249c524297dba746c15d9d930d0c",
     "paragraphs": [
       "Cantera del nivel 2"
     ]
   },
   "quest.0114": {
     "source": "643cf6dc3078157a095f38442ebfa2d9bad5a290915823bc9254c436692bb66a",
-    "state": "draft",
+    "state": "approved",
+    "review": "35e895b2f5dc63c59915161300a6a81c1ce8d1b04120793fc7cecbeb5294585f",
     "paragraphs": [
       "Encuentra a Harold"
     ]
   },
   "quest.0128": {
     "source": "dedc4580b0d93e539e1bd813467ad1eb558bb53f19634a4ade0364f680eef68c",
-    "state": "draft",
+    "state": "approved",
+    "review": "5b1d5d93038a8a91fd3aaa9af5075fbe6f820e50af59505657de9972a12d482f",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0134": {
     "source": "3825a7737252d542c91cbcdcd57bd16b4d36f248f9f295b23bf78dcb179700bd",
-    "state": "draft",
+    "state": "approved",
+    "review": "1bbc7ad62d553545f91c3e590ab83f42dc368ba3e014cd7228ff6660d2a5fcef",
     "paragraphs": [
       "Show Colon"
     ]
   },
   "quest.0148": {
     "source": "585e73d459b8af753d2111baf8999443e6c2f77d9b095aafa625cf4e9e250185",
-    "state": "draft",
+    "state": "approved",
+    "review": "9d6d280b8e762ba5e572b465f6a24e78c5818b5a9d7e407b87cc2b753edcb85f",
     "paragraphs": [
       "En algún lugar del nivel 2"
     ]
   },
   "quest.0158": {
     "source": "25324948932dfe0d025f54f097f7fb79f9ccc48d5a7c7cf632ff04c83556db29",
-    "state": "draft",
+    "state": "approved",
+    "review": "b430645165e4f04761ae871af5db8455de32b534b3b187c7915109e13484a504",
     "paragraphs": [
-      "Protege el Árbol del Mundo"
+      "Protege las raíces del Árbol"
     ]
   },
   "quest.016c": {
     "source": "c07e6e0c0df530c6dea76d759c9261b2e8a119a1a2e77cdbc94f447de3d0cbb3",
-    "state": "draft",
+    "state": "approved",
+    "review": "1876d6f53a8fba2c0d70beddc858b4bb05daf99201658dd3835047dfd03a7a07",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0178": {
     "source": "6ee8c3f151a09703b1d8949019dca413f0abc527024aa6fc3b4409e89c99eaa6",
-    "state": "draft",
+    "state": "approved",
+    "review": "5ec71f60721694596eb85a2e5df3c8c2648302a5049a8a2d703ba623e227ef61",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.0184": {
     "source": "ab4c789d53e74ca0096b75bed6ba2d4ba18a0e7458da1efa00e8ac39c4cbc2b5",
-    "state": "draft",
+    "state": "approved",
+    "review": "3bed31f0f89de2d0ac5a8f812e30bd8fa12a8b77c99fcda9db4975f7dec481e4",
     "paragraphs": [
       "Raíces del Árbol, nivel 3"
     ]
   },
   "quest.0198": {
     "source": "0fb84941a3bed7e764726853eb2c4beb35c3d748e99fb576a4f8b15f58f26ba1",
-    "state": "draft",
+    "state": "approved",
+    "review": "7e6ab172bde5f4d900fcd12f658ceb13343e8964a0574dd18e035d940c90995b",
     "paragraphs": [
       "Busca al espíritu de Galette"
     ]
   },
   "quest.01b4": {
     "source": "b8d4fba5289779fecf30eed50fede48151b346da04558702741f88bddcacddfe",
-    "state": "draft",
+    "state": "approved",
+    "review": "99d2076e606aa62347dff095d6b5d7499f2cddd91fe26459b588867a7febbcfa",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.01c0": {
     "source": "7c5ecebc2821a80ed182a6756af8a9c56bcfc8edda3c20602447098c93b09d11",
-    "state": "draft",
+    "state": "approved",
+    "review": "b9f8653b34e45775660043f4646a3c5e63ec539feec811c115e563b9dee9b9b1",
     "paragraphs": [
       "Annie"
     ]
   },
   "quest.01c8": {
     "source": "bb929d78c2b628d73f3b86622b591356e8ef1b3b250e9fdfdbeebe15de568f65",
-    "state": "draft",
+    "state": "approved",
+    "review": "c90ccdab3bf4e1fd0f7468975fc079449bc7c3ffd281635ba439fd22a8fba259",
     "paragraphs": [
       "Cascada helada del nivel 1"
     ]
   },
   "quest.01d8": {
     "source": "9249dbd624f9d69aaf5ab790573fb05b7768cfbf36072cc82573ee138ee610fa",
-    "state": "draft",
+    "state": "approved",
+    "review": "fc482bad2dfbf82316ae9798372958c522142ab01d3537c2dadaf039af9fc511",
     "paragraphs": [
       "Busca al civil desaparecido"
     ]
   },
   "quest.01f4": {
     "source": "224a0b78c2e0386bc12b12107bdc09530343854e6d538dd0c0469dd692c9d715",
-    "state": "draft",
+    "state": "approved",
+    "review": "005178b67a8fa3cdb003dda84cc2a2149e1319c362673c54061490bcba116ee9",
     "paragraphs": [
       "Desaparición"
     ]
   },
   "quest.0200": {
     "source": "96678d048a3fa350830e9e627e9241f906322c1e4870697b9aa01b013104f315",
-    "state": "draft",
+    "state": "approved",
+    "review": "839ae5158ee2d1f294e0cca16baa891510fdf39417622d35e48b2aa4bf0e600d",
     "paragraphs": [
       "Padres de Victor"
     ]
   },
   "quest.0218": {
     "source": "d50ea52a3e2d363b245f0a30276d7a02e409aaf70340680d392238335882ede7",
-    "state": "draft",
+    "state": "approved",
+    "review": "fe0b6ca2e113f46a5a029d3bb6ba6110dd9f23290b694ba5a7f59de208c285c2",
     "paragraphs": [
       "En algún lugar del nivel 1"
     ]
   },
   "quest.0228": {
     "source": "6cbc5328e7c0d9efc7e1564710ff0b1f9a6fa212b4723450fe99b8a2dbe791db",
-    "state": "draft",
+    "state": "approved",
+    "review": "9902ddb6f4413c5469e087184d77d6e0d18d56baaef8668e3c4f105d0f201b03",
     "paragraphs": [
       "Infíltrate en Niata Monad"
     ]
   },
   "quest.0244": {
     "source": "447f46bfeca5c1d2164eb536443c4afcfbbaa8122a33a00c608fc1058b506ff4",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ca1ca67dbb908ade5acce8ff741b2ccb3007c5f46045d054b4f62a1184b3baa",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0250": {
     "source": "2976c974c1969558135a3508ead856a11a2911e3bb24631c562950c06d563710",
-    "state": "draft",
+    "state": "approved",
+    "review": "71d383c29a328a32f69518518d2aba50a9758c76bcca32c6431d3f860f9bc30e",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.025c": {
     "source": "41bc0103268daa8f7c24748cc1ab2b229a84cd55676dce0eed4d1ed121bc85c6",
-    "state": "draft",
+    "state": "approved",
+    "review": "acd6cafd5186ec876413324ca9bb7ac35906b8fdebafdd568930f11482464c67",
     "paragraphs": [
       "Lugar desconocido"
     ]
   },
   "quest.0264": {
     "source": "e61a6169ec2e00ea0cce386e376a157218a4626e6d5ba5146baf2d65feac47b0",
-    "state": "draft",
+    "state": "approved",
+    "review": "a0aba77058dbd971d4f41d24119016b97723bca03d01cd84c5a20523434f852c",
     "paragraphs": [
-      "Luz de luna bajo el mar"
+      "Luz lunar en ruinas submarinas"
     ]
   },
   "quest.0274": {
     "source": "fdd081557e6199a57474dda01519efded05957e669e03a2ac5b1ae78a267429e",
-    "state": "draft",
+    "state": "approved",
+    "review": "e0028cae82ccfd8a6a3bb4700bb40f67aa3080f7d6a3092ee7f2f0c162b17cbc",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0280": {
     "source": "8f8bb1a7565437c1ba3f5e3a735bedd1ca9635a01322f07b6f6ae4dcf6695a17",
-    "state": "draft",
+    "state": "approved",
+    "review": "be6a1f5cd5568caf786c78a1a65e54400e97dfd2e790b4d893776b53d72ea8de",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.028c": {
     "source": "c590f6ff18b2d6ef9b4ea142ae2577c8bb23f9f18996786b9c8c0d35c7ae154c",
-    "state": "draft",
+    "state": "approved",
+    "review": "13ad3a9e726e7a29b4201c59b47b20aaa38e0b7a5a56e3f100c729c471f92e41",
     "paragraphs": [
-      "Fin del sendero lunar"
+      "Fin de la ruta lunar"
     ]
   },
   "quest.02a0": {
     "source": "949e3c040ba5a921e7bbc9b6113be2215adc1028ef3530b1936ae4a1c4a30e73",
-    "state": "draft",
+    "state": "approved",
+    "review": "51f9e8d2850ee89888b18b82e04bffa978d93941bc01ff272721fcb72d2c7327",
     "paragraphs": [
       "Coloca el Rutile Bright"
     ]
   },
   "quest.02b8": {
     "source": "145adeb95090b7ba947a60f8beca429b59d66271d9072f73ccceca00f991ccc7",
-    "state": "draft",
+    "state": "approved",
+    "review": "d62d9ceed14e4a3ca6cfcc0c43eac6228a35a3fd6d175d7c49c0fbf2b7ffbcc7",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.02c4": {
     "source": "c47d0d794ee3cf63982ab9c44e05d02adb082e52812879f878127948a4b58275",
-    "state": "draft",
+    "state": "approved",
+    "review": "50b4936a0c19dafcd39205da1002a7a42b6109e01e00b4ef060efe5d16452dd1",
     "paragraphs": [
       "Kratos"
     ]
   },
   "quest.02d0": {
     "source": "e23b2fdbbb695b2add877f951f42fa498e6c164b6774be123f1f7ccf3ed5ee19",
-    "state": "draft",
+    "state": "approved",
+    "review": "ecf143c6666d4ae522ffb262ddab4ea5eea4cb4186ef93caaea994ea24e36fb2",
     "paragraphs": [
       "Sala del Árbol, nivel 2"
     ]
   },
   "quest.02e4": {
     "source": "c1f8b7c61c2046086e9c03e11a99f836aea99ffc4750b3b739c1c48c7309f623",
-    "state": "draft",
+    "state": "approved",
+    "review": "a3cd5bd1bac06049ab4d267faf2cfcf20d1d3b18d58b83541a3d4d2bacc53444",
     "paragraphs": [
       "Recoge musgo triluz"
     ]
   },
   "quest.0304": {
     "source": "a97b54c2b0a0a261a1241ec92e3a1b580e43aee053aa8ff4efab49558bcef944",
-    "state": "draft",
+    "state": "approved",
+    "review": "90dae28eed227658409b285f56f6a12473fcaf8fe54ed944a1648f6542269668",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0310": {
     "source": "c068c840f2b7398987d6e389606474e653f4435e2d805bbd805eaabfc5413b32",
-    "state": "draft",
+    "state": "approved",
+    "review": "4b41d04a424fcc78bb13881bdf08f6ffb00f8cb67fddbf2b111d1c549cd40cb6",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.031c": {
     "source": "3ab8ae3e1e31fd5488af231ddcb48d5ca8de5edc6adbce8d3499da47d86a58bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "b4dd3e8025d11b85463a226ecb20458170c7f03a469eac1062cc27815e7ac4cc",
     "paragraphs": [
       "Musgo triluz del nivel 3"
     ]
   },
   "quest.0340": {
     "source": "9c02b9824e3daf3cb9338fea9119a9a3ac25c1db54d708ee339c767b60230116",
-    "state": "draft",
+    "state": "approved",
+    "review": "052452974fc4abab12903b0c68d50ce8552afa7b67229096c5acaca55229b598",
     "paragraphs": [
       "Semillas de la flor del eco"
     ]
   },
   "quest.0360": {
     "source": "0e174d4d3be8fa3224f68e139c23325df5511eb065eb8020b92878f15eefd8bd",
-    "state": "draft",
+    "state": "approved",
+    "review": "3eda9e42b9d7a66d392bd348f4dd4a3579c457acc001ca196e42443165c3149b",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.036c": {
     "source": "cb78d38c8d6793193f19422a292fdb72a242691ba61ec4c4c85511051342f72e",
-    "state": "draft",
+    "state": "approved",
+    "review": "984f6c5925ced4488327a35f63fc7a150d855a8e0ca360337b3f0ec360bf3471",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.0378": {
     "source": "321737965400db265b5567dc4a23bb58af6836ecd7a24970e074d33d97d630ce",
-    "state": "draft",
+    "state": "approved",
+    "review": "33c7ae3aa693bbfb0e91308862b05b19945b45079b00a2bef8c73eca3b56197e",
     "paragraphs": [
       "Último pasaje del nivel 1"
     ]
   },
   "quest.038c": {
     "source": "c75aa25ef19329f78c15e3f45460f9f62f7785ad1c93541499661adec256d527",
-    "state": "draft",
+    "state": "approved",
+    "review": "1d95059fb94cb7d2a45fa813de24e0c09b460d4ce1a538696ae40313de9f7f96",
     "paragraphs": [
       "Instala el semillero"
     ]
   },
   "quest.03a4": {
     "source": "4f24755b880bad2dd72344948018e297ee449fcdcb571df424e2aa08c83a3538",
-    "state": "draft",
+    "state": "approved",
+    "review": "396e43e66fe6c09350f7767e84db09b604918934d694438177d6e5e448ee7a1b",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.03b0": {
     "source": "9e1b5dd7c194dedd3310bac290b56aff9ce46634ec0760b3581b18f7dd6cda49",
-    "state": "draft",
+    "state": "approved",
+    "review": "50eb2f60007dc3d1a19f9ad98acf3ecb1b8113ad3e7969e31aaa6b6612eb85c6",
     "paragraphs": [
       "Philia"
     ]
   },
   "quest.03bc": {
     "source": "89387de9387857bab95b16a4cd2f83a0bbeb78918544f743041d060d68829f8c",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b1a4d39117cc03c2d34874eb0a0a8abaf4b6fd383df3c17fd9ee99f09841619",
     "paragraphs": [
       "Roca silbante del nivel 3"
     ]
   },
   "quest.03cc": {
     "source": "2f2f2612625312557b7750dcaaeeaae546f81f69eb27b658dcfa78e1960f8cc2",
-    "state": "draft",
+    "state": "approved",
+    "review": "697523bcd2851ebced61a67196faa7dcacbaf91dfdf447e185ae750369ab7f81",
     "paragraphs": [
       "Pide ayuda a Janis"
     ]
   },
   "quest.03e8": {
     "source": "1babe0e7ba6d468d0fde94c422444c59a5e1b17325ce9e87c1added4c5036650",
-    "state": "draft",
+    "state": "approved",
+    "review": "4a0febd1a830594edd3e14685bbaac7f1d36da0469e848ad4bad7ad71f7423ec",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.03f4": {
     "source": "0774c468a0e151db78b0d48d7f752286a5771aafdbce5c849b6d59d2535c6fe5",
-    "state": "draft",
+    "state": "approved",
+    "review": "4556c662d4ecbcc3677965953f2201d9a6f37b10e09d76314bcf422c6dade581",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.0400": {
     "source": "9aef103d2b7686e9cbdea22437198bbdaa5e53868a7b5257dafa81ca0412c62d",
-    "state": "draft",
+    "state": "approved",
+    "review": "444f6cf4536b032fc256aad1908dab3f0b229279f33b43e1de36d057d8bad9e6",
     "paragraphs": [
       "Laboratorio de Janis, nivel 3"
     ]
   },
   "quest.0418": {
     "source": "d45495b1c422078cb8f28febc5be7ca4f0cc1d9dc8e663c1f34e28506aac0377",
-    "state": "draft",
+    "state": "approved",
+    "review": "5eaa90d79ab5e030beaf867331a1e1606636c85b6274220230000045c75f3a6d",
     "paragraphs": [
       "Extrae energía volcánica"
     ]
   },
   "quest.0430": {
     "source": "22729a3901d267caf9e2af7b4e6c68ee7558e77d8f1c44d37d63f806e94d1b18",
-    "state": "draft",
+    "state": "approved",
+    "review": "a7e22762583ab5f4577b1d5e26bd8b439b02cb95b0b06f70b9cc5feb8897ae17",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.043c": {
     "source": "f98bb1067ca0aca072d5ba38be87539ad4c1ddc36488bc91e43cd155d23b3aa5",
-    "state": "draft",
+    "state": "approved",
+    "review": "30276faf2d619f646a3af54d1e60f5a0bea0027b1886a46da0f5dc60ab33263d",
     "paragraphs": [
       "Raine"
     ]
   },
   "quest.0448": {
     "source": "4082daf1990a9d6b451b3033f544c09f53d1298e93e031fc8a06f1ca3f58b945",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8e20007ab92809d7170c75c1a4a4fe9cab4e9fa287cb2eaa80b9e531af5667b",
     "paragraphs": [
       "Cima del nivel 5"
     ]
   },
   "quest.0458": {
     "source": "fb3de925efde4f2551eea7d586b92cca7891d7bef6aff140d07f88240ecce725",
-    "state": "draft",
+    "state": "approved",
+    "review": "78a4dff18972257b78977aa56b3e337ba1dc622d1e89a1d847997e0c17ad207f",
     "paragraphs": [
       "Repara Niata Monad"
     ]
   },
   "quest.0470": {
     "source": "24b1ae8fd5cbdef8b3660bc0425361bee188a79b8cf0ff46cebbb8755b9fc4b2",
-    "state": "draft",
+    "state": "approved",
+    "review": "9797efcac458dae57d35c08b03fd1b08110ad6677f6620810c3b482596d8ce6d",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.047c": {
     "source": "91848ae9cf04953a3a6046d98d821fa6d70a2955dd4d15d497f2164efaafb71a",
-    "state": "draft",
+    "state": "approved",
+    "review": "31c51292fdc511d320f7b7957dcdbfa31d9ca8ca9b2ebff1849920f7fee326a3",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.0488": {
     "source": "b7a190bc0491449539ff4dba3d47f95740b2038641563ed3f55a8d77b71b9668",
-    "state": "draft",
+    "state": "approved",
+    "review": "11d02a492540ce84a69add8d3d30974f480a796abe14461279f3ebb6af68a6c6",
     "paragraphs": [
       "Zona de reparación"
     ]
   },
   "quest.0494": {
     "source": "9a6e9314b71cb86dec29f75d0e39f7b04e4b91d100156e712091b5ff1cd81ca2",
-    "state": "draft",
+    "state": "approved",
+    "review": "688a16cb2860d170d6be458afaee1e3b2e0812b5a189fb0f04d79d9c6c53ab1f",
     "paragraphs": [
       "Busca a Chloe"
     ]
   },
   "quest.04a4": {
     "source": "6f0376dd6237bd11bb7e07a1d59c22410563df2033e7922ffc9126dbeb7e5b12",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd95ea847153af74603c9e537180f8ede82f0576e0dd0f654288ea222b302aa7",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.04b0": {
     "source": "685552d777f90927bc8a06f075e3501d63217e9a80adc24ff5204916d6f868bd",
-    "state": "draft",
+    "state": "approved",
+    "review": "3681d730b6154a1d4a1083ebeb2dfe7320399199398d91243ee5818596b20080",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.04bc": {
     "source": "ead52d494d23ec4c4b4d2d964d4d232e96e7a7ef49b1d7db35db60523b64f66d",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5654699a1b6b2d52dedcdd7f83b71d1faaec26dc72e48033b6427b1b0dd0aa6",
     "paragraphs": [
       "Última sala del nivel 4"
     ]
   },
   "quest.04d0": {
     "source": "c8c2fdde68bbad0b98bf0a003fedc0b6ac84f9bd109cb4be065e126e081c4c53",
-    "state": "draft",
+    "state": "approved",
+    "review": "270ef9fe385730ac11e071f4dc272734df729a184fb48b027a59f534106b75af",
     "paragraphs": [
-      "Monta la antena A en Moscobe"
+      "Antena A en Moscobe"
     ]
   },
   "quest.04f4": {
     "source": "b45ee84e95fbf5f7bba448307b80352427f198c37db25ea52440852d05ec7505",
-    "state": "draft",
+    "state": "approved",
+    "review": "3ff20ca1a453ddbf940a7ae9146c7dbe07b8c4cfb51f5875a7101e09e030d0c9",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0500": {
     "source": "9f755be55f4b01e9fb0232ff450ee455ab3fdaed4ed636ba8867148928cb973a",
-    "state": "draft",
+    "state": "approved",
+    "review": "e1c378c3d1ea79838b27351a3bfab93c10d6c3fab76ce50ca73db868caf58973",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.050c": {
     "source": "a162f51a894c644a803153539fcc637fda8b8d57c3db75c3085bc0e45d4d6c2c",
-    "state": "draft",
+    "state": "approved",
+    "review": "68b7e05b23fe275b41f1266322001bac9d9f4e23ac9aed5730a44bf993186f94",
     "paragraphs": [
       "Puerta del Sol, nivel 2"
     ]
   },
   "quest.0520": {
     "source": "d4c6c1bd1a7317a354d261a27f8fafb6883044847532b7f67f6514b2a73299eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "ea852b83fe3410d83ef276728f7223e072948972f7c70feef2a70d7a70458712",
     "paragraphs": [
       "Busca a Farah"
     ]
   },
   "quest.0530": {
     "source": "4e68dcc311a54609e9d76226d96f8518b8c2d9e8c6405bfdd1216096e14470f7",
-    "state": "draft",
+    "state": "approved",
+    "review": "6fce7f4b3c3852048524e21983a6bc8220bb093f13bf56062a80cba477cdf9b2",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.053c": {
     "source": "2af003c05045b1fb80a7aeb48b24c5d49f0bac0729450896ace6379abd58b07e",
-    "state": "draft",
+    "state": "approved",
+    "review": "222de362d6f8f42c8ca2a84b6e1ab2c84ea58e6bf2cf3f9cdf2a4789bbcfaaf1",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.0548": {
     "source": "e42d478ded28c304560ab1c089956bf0e79fbffccc6dd6f8e71eb9a39170a5b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "63c0fcffde793eac1680da03bcfbf08c99d74ce1a054998f05e2ce2a10f3ce7b",
     "paragraphs": [
       "Cima del nivel 5"
     ]
   },
   "quest.0558": {
     "source": "a5935580e86792c0070f6969ee32247e86bd8015e6aea81cbf21c2f719cf4f6c",
-    "state": "draft",
+    "state": "approved",
+    "review": "04cb963485fbc49b4f41d990d6ef19478599c772898a644292f29fac7e77af5d",
     "paragraphs": [
       "Antena A en Gokumondou"
     ]
   },
   "quest.0578": {
     "source": "5a184a1d3d85439c42ce2f45387a798fb0b5e4dbad544edd351f18fe4dc8f43c",
-    "state": "draft",
+    "state": "approved",
+    "review": "3e7eb624db816299a565770dab4b7234f76272dcf7975bfc4c25086782b01013",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0584": {
     "source": "32802401081f78a2a6e51420ca939e092dc228fd5ea1e0f8153235b3f0c0aa39",
-    "state": "draft",
+    "state": "approved",
+    "review": "19747225d5e9577bae3d040f7728bdec5bea414f88879be4bf161a25833dbd9a",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.0590": {
     "source": "cd19d5078e018b1fd6c12dfa213e6397455de68e1a73a2cca2e12785568942a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "35d562775483dc6e7b55d7f4509eaa30e483853e35a17b8f0763b1a6a5d1de43",
     "paragraphs": [
-      "Puerta del inframundo (2)"
+      "Puerta del inframundo nivel 2"
     ]
   },
   "quest.05a4": {
     "source": "1acbd09692b74593d6b472fb36ccff12b3c21aaae9de112f8d0ed7f764311ca5",
-    "state": "draft",
+    "state": "approved",
+    "review": "7c5ce927c1c0094aa8556084b76b67b58487c6c74663b20bdb94d896d0c8cf14",
     "paragraphs": [
       "Busca a Anise"
     ]
   },
   "quest.05b4": {
     "source": "6448f32b720c785d7fd7c84ba3c27cd4c5ceb4a0d55fe160806d8aa0bdf661bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "174dd8974df33cc0d059085180ce5ae454155f7af6367946c62965667ab3def6",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.05c0": {
     "source": "56793d9d89a1c505f2f33d40ff0c2dd0fecbb53a16021f7341b73ec0dc116eb0",
-    "state": "draft",
+    "state": "approved",
+    "review": "11519f349e68e4b0173b3c357c6a9ce7d25252c63f463fec39de3ca116734ea7",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.05cc": {
     "source": "4e03ef07e8f7ba27672f6d34afcfeb5138553d7df3a7f795c7fdafc724d4830f",
-    "state": "draft",
+    "state": "approved",
+    "review": "661744716b6a089f4acf140b4b6a84f823217d55369184d5a304853992bf2bf8",
     "paragraphs": [
       "Cima del nivel 6"
     ]
   },
   "quest.05dc": {
     "source": "61597f8e1d43e01f81934363fa703925058cfb55794d0f53b6e23433d8068e64",
-    "state": "draft",
+    "state": "approved",
+    "review": "d57bc9b8a2ba9fe428d46ae94e948f6fb0c987daaa21cb7e65698746a2e69ebb",
     "paragraphs": [
-      "Monta la antena A en Galette"
+      "Antena A en Galette"
     ]
   },
   "quest.0600": {
     "source": "54539a513b668e7aaca4349570a0d9658dc8932d3a790c76095bc9dff391d6a1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e179c1f8813bbd2a2020831008f565a07ff8d39518370f5dce45bc86d52c773f",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.060c": {
     "source": "9836626724f8f86973fbc85a310235932cbb616b8bc8a527c86dff0539243940",
-    "state": "draft",
+    "state": "approved",
+    "review": "eea7d7f459b4c3d5c635c3843bec50ad4d571505f1f244aac0383abc25c7277d",
     "paragraphs": [
       "Harold"
     ]
   },
   "quest.0618": {
     "source": "c61f62841fb549df547a986d941cd1a8817c184fc36dbdd6d95b9d2f9bdf4200",
-    "state": "draft",
+    "state": "approved",
+    "review": "e61de48f1541223a91a5e8467efd3dac48fe1af4e97c61b7f37a5b53d7d3b4b6",
     "paragraphs": [
       "Zona de purificación, nivel 2"
     ]
   },
   "quest.0630": {
     "source": "93c1aa3ccc8a01c988d1c8ca821763e0cbcda69c02d489912d77dafea47b8326",
-    "state": "draft",
+    "state": "approved",
+    "review": "64bed41753ecf73b16bd79e7a7b9f9b5682085974677f55ad696a885bf29e624",
     "paragraphs": [
       "Derrota al Nido Negativo"
     ]
   },
   "quest.064c": {
     "source": "54e98da7c468d33edad4fa813785d1bf0c8f34a4c630c12e8faa6b40b2ce6f87",
-    "state": "draft",
+    "state": "approved",
+    "review": "2b70fc6672c578993af0fee8dc43c59bedcf9bda4e11a6cee6614c56aef282e1",
     "paragraphs": [
       "¡Prioridad!"
     ]
   },
   "quest.0658": {
     "source": "5d5722fde1a6f99a5ca47ccd856a1f95a7a228ef23b66b5ef9352369a6876cfa",
-    "state": "draft",
+    "state": "approved",
+    "review": "b45e16c54e9c0b0f34184c2ae7dd65a76d9e14fae4a465d0aff401e4056bf5ff",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.0664": {
     "source": "9388be3bbf6183535e8b19e0b7223c5ac37f55662ca7bf1227f0a3f90cf5a8eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "2913111e0cc21e7d0d2cb7b3d58c36b7bff561be4b48c9cf57a4dc34d53f4470",
     "paragraphs": [
       "Sala de la vanidad"
     ]
   },
   "quest.0670": {
     "source": "1a6d6e079ca95da49bf9b6419069e740d4b9c05ea12b2b9217ca512dfb5b68b6",
-    "state": "draft",
+    "state": "approved",
+    "review": "8dd1390ceb1268ea5dd7278a68923fe431cec6102128bb43cc6e72663c54bef6",
     "paragraphs": [
       "¿Falta un tripulante?"
     ]
   },
   "quest.0684": {
     "source": "3c4c741c4221d38e4a66108c259891f24c6196ddf9094a0ec2e7fda2f88f7b3a",
-    "state": "draft",
+    "state": "approved",
+    "review": "eeb04eda422012343aa11eb3306139165dedea2d68957c2f20bc70991964c941",
     "paragraphs": [
-      "G Victory"
+      "Victoria G"
     ]
   },
   "quest.0694": {
     "source": "ca109b8850ac3a46e0acfbaab9009c6cd7f32fab427d65d38c1b5f27d1b9e995",
-    "state": "draft",
+    "state": "approved",
+    "review": "c238f7e172996d646c5ff233c51081d227fb3e6e599f3da0f176c824931c2c41",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.06a0": {
     "source": "f05456b8dc9cb3e215e063e64e97ca62df1cc8cf105c99071d60d7ec3e89e4b5",
-    "state": "draft",
+    "state": "approved",
+    "review": "4ea426adfd77bf31fd91fe264aedd908e0d721fa93c3f0d557fe35519ab65730",
     "paragraphs": [
       "Extremo este del nivel 2"
     ]
   },
   "quest.06b0": {
     "source": "8fa68c4930c9b8b454653da1c5acb6ad6a9d33c22d6b491685a7307cdbcafe3e",
-    "state": "draft",
+    "state": "approved",
+    "review": "5ec3c2c3db0dfc4b85fe5eca44d002130cb24129801d050c28c52eac61fa27eb",
     "paragraphs": [
       "¿Quién se porta raro?"
     ]
   },
   "quest.06cc": {
     "source": "cc34e0c0216e1e3ff0a7b5cea2c65a35e111d5ca19c7d4d148fe35cf2c963f86",
-    "state": "draft",
+    "state": "approved",
+    "review": "1c8f71b0f82d33304a94d5c4773afc627518cacc588bce60a0171a8c93f2d6fb",
     "paragraphs": [
-      "G Victory"
+      "Victoria G"
     ]
   },
   "quest.06dc": {
     "source": "ea8d3f82668213b5bcc8e3056a5f165344ffcf580457fdfcfdab51264fb555c4",
-    "state": "draft",
+    "state": "approved",
+    "review": "1616085075760a5b7d622524532419976791006404d04862f956538b1ce16e47",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.06e8": {
     "source": "c8fdbe5568fcaa657663747b473ab90a2fc22d56038c282b3eb4afa654720ed7",
-    "state": "draft",
+    "state": "approved",
+    "review": "3d0b4f62d45a971486f404d286effc63618db7b22438fe178a3659026984ee0f",
     "paragraphs": [
       "Cima del nivel 5"
     ]
   },
   "quest.06f8": {
     "source": "d0046f7b2efe779c5ecb1e60f7899f4ade119d85b15c2dcf0239b4ed132bb861",
-    "state": "draft",
+    "state": "approved",
+    "review": "fc0a75d4faccdc174b9b17470d11a3cb9beb5d9e1e47bfbe6b6e248bac10f329",
     "paragraphs": [
       "El plan de las chicas"
     ]
   },
   "quest.0708": {
     "source": "bb683a188d4630ee161619c860f76dd18d5c3f30dbeeeb321dda5e183f6ad1ef",
-    "state": "draft",
+    "state": "approved",
+    "review": "067260db23e4de4254cf2c619c5f4add0957d5320194f5b0fd5ff0beb17372ac",
     "paragraphs": [
-      "G Victory"
+      "Victoria G"
     ]
   },
   "quest.0718": {
     "source": "301618b9b1f016e4ead5e1189b7b0ef71af5c533165f8aba9c6bad73e9c5d623",
-    "state": "draft",
+    "state": "approved",
+    "review": "323da1fa0c48a7c15eb260ff390b694aa124f58f630ced1ac377e254651e0684",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.0724": {
     "source": "80f14c2fe3e2fa2d7912d9417ba723d1d4fd2d75fa885be79b085965436d3445",
-    "state": "draft",
+    "state": "approved",
+    "review": "228085405ef39bb9ed0616f84721df0e184bd046f43f63d1165a4a5d24f0c143",
     "paragraphs": [
       "Puerta del Sol"
     ]
   },
   "quest.0730": {
     "source": "e7d70cc6a5095f9fa128c19c011cc6432335df59f69da3395c0f6f5ce2c82dbb",
-    "state": "draft",
+    "state": "approved",
+    "review": "c4e47350a3aeb1682f13f156e67373daf88d6d2abca79837c0de7e80a1c00b6d",
     "paragraphs": [
       "Si tienes un momento..."
     ]
   },
   "quest.0744": {
     "source": "ce92c8a57a512d9b48e8c4510348d80eec46eb3f633ca5e10547c0b77a05f30c",
-    "state": "draft",
+    "state": "approved",
+    "review": "908dd76f7b04712578e4bf61cf782655a4f5f996ffd3b482d74b77ccb4a1c36c",
     "paragraphs": [
-      "G Victory"
+      "Victoria G"
     ]
   },
   "quest.0754": {
     "source": "96231a762e0daede4dbee322b7d43cea30cb4fb4786b54bfa52cf9d176d999a0",
-    "state": "draft",
+    "state": "approved",
+    "review": "aed84bb7d99349e04b34d8566932f1781242cb0044224c5bf5b068fc8ef333a3",
     "paragraphs": [
       "Chat"
     ]
   },
   "quest.0760": {
     "source": "58848057422e4b2fabcda5fa9fe0e215817c4a8dff2d2007a62154255df9a14e",
-    "state": "draft",
+    "state": "approved",
+    "review": "7bebaada312cd5bbc35ffd640d5cfa23182c36b0fb169a794c88f872a52af28b",
     "paragraphs": [
       "Puerta del inframundo"
     ]
   },
   "quest.076c": {
     "source": "3dcab3ab9205b0faa1a4a3ce8516cb080c276669d9ec3823c2d22a4b3caa2d61",
-    "state": "draft",
+    "state": "approved",
+    "review": "b8afd42bcc6549fc6c73fc31f40a399fd0171c418acc787c8ebec9a93163a259",
     "paragraphs": [
       "Caza de Gekogeko"
     ]
   },
   "quest.077c": {
     "source": "f08cb82f86f4e65e8c6541dd19a69b9b3685870c323632aa3f7b49bb7669159a",
-    "state": "draft",
+    "state": "approved",
+    "review": "869be1921c46cf20b8c3fa24d931b5d24bfda51aa7ee93451441840dbc5eea84",
     "paragraphs": [
       "Puro alarde"
     ]
   },
   "quest.078c": {
     "source": "00bc0a093afe48b28ec6bd50fec44e9aba19702d8e8666ae491438c48ed391ff",
-    "state": "draft",
+    "state": "approved",
+    "review": "bba04bc7b9e3ec856555ddbe9c8afa495af0adb2d3a715fcdc2f88e8c30ae9c1",
     "paragraphs": [
       "Tom el tímido"
     ]
   },
   "quest.07a4": {
     "source": "8706c72bc174b6c9fc9d7286be527c82227bad0fb8dbd02eb6c0ff3977f6a3f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "0438256c2163538a7e05611d75166e10c918c33535e7c7120f8e7eef66d6de7b",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.07ac": {
     "source": "73d5ae33c39180116cc220a543d8ee7c826169d4e7641533a8f2e564202666e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "38ab6f1e6fdb2a59d8fad74184918377796277fd3ab08fedeeb081d6136d46a9",
     "paragraphs": [
-      "Caza de cangrejos"
+      "Caza de cangrejo"
     ]
   },
   "quest.07bc": {
     "source": "0ad470623ba349ce7253d43eb4547c83a7c680fb1a8922459ba2907ec9d97239",
-    "state": "draft",
+    "state": "approved",
+    "review": "1adf8a281e6bd1baa1e5d426c011be164bbf6e45b9f964cb95aac77b4976d79d",
     "paragraphs": [
       "Plaga rural"
     ]
   },
   "quest.07c8": {
     "source": "bce1c4dfc4b1c3d49ccd7f9e31f7c09ec23439f281a98915f815f72a8c156dde",
-    "state": "draft",
+    "state": "approved",
+    "review": "213ecc5b68d0780401ea68257765bc91881f251bf9ebb2f3b99b56ebdafc12d6",
     "paragraphs": [
       "Homer el granjero"
     ]
   },
   "quest.07e0": {
     "source": "d6b32beb24accb90a29d638dea3c8e802ab994ffa8d7e3d6610dee8db426ac85",
-    "state": "draft",
+    "state": "approved",
+    "review": "f6deb47bae61c60434e78a71c8298b754974c0c6f06a1f965a897f84e48d27db",
     "paragraphs": [
       "Nivel 1"
     ]
   },
   "quest.07e8": {
     "source": "4e43107a3da3181b9743d0090a9306d1137cec2166ca5dc321b120f49fd0d449",
-    "state": "draft",
+    "state": "approved",
+    "review": "239d00830ff61475049936cb1c94fe8b63d3406a9966f02e453589f5db871cfd",
     "paragraphs": [
-      "Caza de cangrejos feroces"
+      "Caza de cangrejo feroz"
     ]
   },
   "quest.07fc": {
     "source": "4d4e4d6addae0bd36f4907db67e3ddc9c0ff49816b24bcc8a22fe3d9ce5d11fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "1460af7957e87cb2191b181a4c5ebde2717619d049462d2373b8c05a13c2a587",
     "paragraphs": [
       "Caza secreta"
     ]
   },
   "quest.0808": {
     "source": "64b741fd73222241ebf488c3f2b7ffa69b80ac84162edae6d33f34e4f72f9836",
-    "state": "draft",
+    "state": "approved",
+    "review": "1a70c5b53e5cf5506a0fc7964d5b81a257d4fc1fb2031ca65462c61f181fe5d1",
     "paragraphs": [
       "George, el cliente"
     ]
   },
   "quest.0820": {
     "source": "8acbfcfb56957297481c2ac376cad82ad5597f41974b499e8e0022703ec77219",
-    "state": "draft",
+    "state": "approved",
+    "review": "d4c994dbf5ee8689c45ecaf1212890f70dc33ce14cbd6c587ce7a107bdcd513f",
     "paragraphs": [
       "Nivel 2"
     ]
   },
   "quest.0828": {
     "source": "ea53882424865dad624c63f6ee102917dc4543f85a9b419513b507e40af28b03",
-    "state": "draft",
+    "state": "approved",
+    "review": "52905dbccc656724da8769e8e8241937db325bab32d89efe3a9e286ca8427add",
     "paragraphs": [
       "Caza de Sharkin"
     ]
   },
   "quest.0838": {
     "source": "1d9dd51c98a2916df5f7ba45f2b0ef47a8b2d57ba50ff014615423137aee06a1",
-    "state": "draft",
+    "state": "approved",
+    "review": "7dccab79773c9ad9ade1c1cb7c725a0576a01e5af8d09f77bc96317aad56bdb0",
     "paragraphs": [
       "Augurios"
     ]
   },
   "quest.0848": {
     "source": "dc489b32e4a0c45c92a93ea628e8b368408791f788ca3e5d6c2d53fca5ca3b8c",
-    "state": "draft",
+    "state": "approved",
+    "review": "38722fb49525ea9baf1df39d85a042c3da98c7c0ce257e279a2dddcfb86be722",
     "paragraphs": [
       "Liz la alegre"
     ]
   },
   "quest.085c": {
     "source": "7989277f5bd795d4c83306b41b495c36e31b76872bd17cf84491952ba984468a",
-    "state": "draft",
+    "state": "approved",
+    "review": "986ac39c18f20351b60f8e5023f13d94a039dd2baeb7c58921b0d7f36cc8ec66",
     "paragraphs": [
       "Nivel 3"
     ]
   },
   "quest.0864": {
     "source": "450c46d3962681db12027161c6fa414953dbf1e3efb3533adf44b1015f62488c",
-    "state": "draft",
+    "state": "approved",
+    "review": "82caeab22f14728fb69a59c8ca22c8646b853c67ef7bf7f01c8408141c74dd01",
     "paragraphs": [
-      "Caza de guardias templarios"
+      "Caza de guardia templario"
     ]
   },
   "quest.0878": {
     "source": "1bf745d57968bec2b13cb603310fbcf1925ee40f4c7f46c6141109dc5aa67702",
-    "state": "draft",
+    "state": "approved",
+    "review": "d750731407af351c45ea8c3e5eff328492cf34d25e76b0368a37a0001bdcf444",
     "paragraphs": [
       "Imprudencia"
     ]
   },
   "quest.0888": {
     "source": "f68af9ae30a2b1854cef52d216ceaf97a921ad1e7cfe85210b853e0d28dc77c4",
-    "state": "draft",
+    "state": "approved",
+    "review": "6708bd59213d1a8b56b5c267d604c3cfab2904a1aad02b76ae1c4453e913b9b8",
     "paragraphs": [
-      "Miura"
+      "Miura, aventurero"
     ]
   }
 }

@@ -1,0 +1,386 @@
+{
+  "boot.434bb8": {
+    "source": "d5d0fa0c1a716f4cb14822ebc8c154a2719641e26b93a3d983bad798c495b7b9",
+    "state": "approved",
+    "review": "ea2de2050c3f33275f51be9846c507f45baf174b03d906172e45653b006ba659",
+    "paragraphs": [
+      "Tales of the Abyss#Batalla tardía"
+    ]
+  },
+  "boot.434bdc": {
+    "source": "26e77fa6b6497459d56c604149e36e0078c367fce04bd8bde495af3b7b1c5173",
+    "state": "approved",
+    "review": "293e8119a434c80f1954fd3e14faadd7ec30a5ed8d1d4cc94c317a33e641c187",
+    "paragraphs": [
+      "Tales of the Abyss#Batalla normal"
+    ]
+  },
+  "boot.434c00": {
+    "source": "fefa47ce6c2b796518d418adba3691a50de1f70ede8b6efc5c0debc16985a045",
+    "state": "approved",
+    "review": "0d9164d4b0ed56ced139badeea26bbafca97fe69bc437993c28f1374b83b85f8",
+    "paragraphs": [
+      "Tales of the Abyss#Batalla media"
+    ]
+  },
+  "boot.434c24": {
+    "source": "8a2c90281c5cafdc06a3ed18de2590804fcc0b3cb62733cea42aa7d6752f7e1f",
+    "state": "approved",
+    "review": "797810e3c0019cdd1720d87206b157244dfcdfec4fefc9f62b190234fb44a8d6",
+    "paragraphs": [
+      "Tales of Destiny#Batalla normal"
+    ]
+  },
+  "boot.434c4c": {
+    "source": "96573961c0f36f5fa4ecb448115971e43fc9b2221e258c1e3f5d8b2029e1a03b",
+    "state": "approved",
+    "review": "e5ba26842974cbea821bee6acaf5c95e329a5d5175636c3e878986321448dbcf",
+    "paragraphs": [
+      "Tales of Destiny#Batalla contra Leon"
+    ]
+  },
+  "boot.434c74": {
+    "source": "94ac78a2c1d0d5772dd32c364450d53856898861ff383a330cda7a6a9b47e377",
+    "state": "approved",
+    "review": "ab5659c25aa6bad640985bca15ddf310aa82d486bf84e9f7f9edc1a310f02c8d",
+    "paragraphs": [
+      "Tales of Destiny 2#Batalla de Barbatos"
+    ]
+  },
+  "boot.434ca0": {
+    "source": "643c7633a3f2408787471c89655c93f7e5be765b6ba0d5aaf04cb65cd74ab083",
+    "state": "approved",
+    "review": "c3a387fdd1f145e2f8c83e2208556e90ccc5c96a262f4e6364e14bdeb0b15a29",
+    "paragraphs": [
+      "Tales of Destiny 2#Batalla de subjefe"
+    ]
+  },
+  "boot.434cc8": {
+    "source": "ffe2d36fa96f1afc6c1977c0116812cb0836966f9567157999cdd7a4f346f835",
+    "state": "approved",
+    "review": "f0a677874176f7a6b7978cb379007740567449d2e1d74f8013e54c56bc5c4d5f",
+    "paragraphs": [
+      "Tales of Destiny 2#Batalla normal"
+    ]
+  },
+  "boot.434cf0": {
+    "source": "776ba4d7113014430bd37a80385817b3cb8651dc7aeddca46fc8e086b5a02b7e",
+    "state": "approved",
+    "review": "8890ff5509036791ef297578ef20ef3d04995b6177690d77d6917eb8a14e1eb2",
+    "paragraphs": [
+      "Tales of Destiny 2#Batalla del pasado"
+    ]
+  },
+  "boot.434d18": {
+    "source": "2a9cbb734d703009d1c0011275b2c213b7745458b182babf64b2af566b7f7eb0",
+    "state": "approved",
+    "review": "998fb1a90e56ad1ec0ed6e89f9a6793642fac80098bbd0804bd07a74468a81f1",
+    "paragraphs": [
+      "Tales of Destiny 2#Fortuna: fase inicial"
+    ]
+  },
+  "boot.434d4c": {
+    "source": "870236405d50977a061da9dc25f433a817d7efc5fff8a6efbc03da5b1133e957",
+    "state": "approved",
+    "review": "b4e017616c15fb58c152073cb068a61156549603847e905fae93bc0e2eedf4af",
+    "paragraphs": [
+      "Tales of Eternia#ToP: Batalla (arreglo)"
+    ]
+  },
+  "boot.434d7c": {
+    "source": "31f4083dcf6702be15d7f1db916dc96eea39e290e73dfad2359f85be90898705",
+    "state": "approved",
+    "review": "5072e70213b18e2d9a811dbd3039647b1572522338e79e20d6ac3369e6e2959a",
+    "paragraphs": [
+      "Tales of Eternia#Batalla en Celestia"
+    ]
+  },
+  "boot.434dac": {
+    "source": "0b6277b2a32c30c3bc929e44d8955bef14c290e0342f5be05d4b934824cadce1",
+    "state": "approved",
+    "review": "822b281633b26df227644a899b79a728bf1d630d99f7628650c42dac8b75f517",
+    "paragraphs": [
+      "Tales of Eternia#Los mundos se separan"
+    ]
+  },
+  "boot.434de8": {
+    "source": "a153889b2cf815c903573843a7c6a77a71126d903c1c5f8ce4088667d9ff40ad",
+    "state": "approved",
+    "review": "a4ad9b303a4634868809d510dd6016a6c26bebfa981a54192f8e88075ccb5623",
+    "paragraphs": [
+      "Tales of Eternia#Batalla en Inferia"
+    ]
+  },
+  "boot.434e18": {
+    "source": "9de6f602048d25038ea17f26eb3a19cb6d2d7bae157188aff15e202a49b16d9d",
+    "state": "approved",
+    "review": "9c9849a21afe18b068e81928a22d871f385a22c73e25cb4aa55ea723005297bb",
+    "paragraphs": [
+      "Tales of Eternia#ToP: Dhaos (arreglo)"
+    ]
+  },
+  "boot.434e48": {
+    "source": "ca82f25890a85bb229ae4e265285d80150b47269409e77395eac74c7cb8510fc",
+    "state": "approved",
+    "review": "ccf2ef8309307594a19dd19eee1aa836355c43d3adfb33d62e065acbca3ba34e",
+    "paragraphs": [
+      "Tales of Legendia: Batalla#Arreglos: Go Shiina"
+    ]
+  },
+  "boot.434e80": {
+    "source": "78fecdc283aefcab04034b209b0c984c50fa0451f6a0a8ff226a94569ca05254",
+    "state": "approved",
+    "review": "8a151df0751f7760d476cccd5affe79ac13763e0efe8ad07f6f69bfaed997d4f",
+    "paragraphs": [
+      "Tales of Legendia: Subjefe#Arreglos: Go Shiina"
+    ]
+  },
+  "boot.434eb8": {
+    "source": "cf46c34da1d4e12704c296d5bef94c88cb1375a0977de213b938f7bc8cd80443",
+    "state": "approved",
+    "review": "378f8c7385d7159cc70c5b43714a2c96bda35eb237351274c54fb9853cb56b89",
+    "paragraphs": [
+      "Tales of Phantasia#Batalla de espíritus"
+    ]
+  },
+  "boot.434edc": {
+    "source": "1e47f626a3f96cc7cc299ae6a90f95927ac4c345d1333059292b38ef27313d46",
+    "state": "approved",
+    "review": "9804e79b6ad9f56ad7a8f82fc93a3d891f702a9d53aeafe6ea70c4f76ff93a9e",
+    "paragraphs": [
+      "Tales of Phantasia#Batalla de subjefe"
+    ]
+  },
+  "boot.434f04": {
+    "source": "9b48850ba870e83476c7eb20719591d1367ce8d2b29230d1fe570fd46a4afd24",
+    "state": "approved",
+    "review": "376039a5109d4cc473bb8b25feba8ee5a90703eab72015ea14deeda9433572ba",
+    "paragraphs": [
+      "Tales of Phantasia#Batalla normal"
+    ]
+  },
+  "boot.434f2c": {
+    "source": "ca106fc7d0101b0173496d308ec944443422fad1e092c97c4bc81cf127ba1de2",
+    "state": "approved",
+    "review": "d435c4486a1460b3a1f08b47efafa2a49af4a8fc93bf63f4329d979d1a5d3873",
+    "paragraphs": [
+      "Tales of Rebirth#Batalla normal 1"
+    ]
+  },
+  "boot.434f54": {
+    "source": "d6e19b76548eed0eef83c97732503f8e100babe6644958a2177eab71e46478f6",
+    "state": "approved",
+    "review": "19d9cb612de0c9c8c823593f6f7edfff3a08a7cd537d2ffddc40a5ea2e44630b",
+    "paragraphs": [
+      "Tales of Rebirth#Batalla normal 2"
+    ]
+  },
+  "boot.434f7c": {
+    "source": "ce180fc4cf5727bf91f0c22400bba769747f1a747c3f6109426a63dba102840a",
+    "state": "approved",
+    "review": "d67100b5af25125d09144b475621a3c1b4d9cb9c62979aa78cd301c753535cff",
+    "paragraphs": [
+      "Tales of Rebirth#Batalla: dominio Yuris"
+    ]
+  },
+  "boot.434fac": {
+    "source": "f0be100573823ab79c83607de864c0ea3d241c1e61b4f9546cc5ed56ecdcf766",
+    "state": "approved",
+    "review": "c91fd5921b0fefa52bcd9df5538d07958602eef54033c89ee1c6c2a334e72849",
+    "paragraphs": [
+      "Tales of Symphonia#Batalla contra ángeles"
+    ]
+  },
+  "boot.434fd0": {
+    "source": "a99156759902dd4ca8fbfb3a2c5d70ad24ca546c97175abb29b0710134be5372",
+    "state": "approved",
+    "review": "761d86075feaae4a012b6b1aa90203fa746f69d871c0898fa924e375759e6d25",
+    "paragraphs": [
+      "Tales of Symphonia#Batalla de jefe humano"
+    ]
+  },
+  "boot.434ff8": {
+    "source": "2325cfbbf6e60a33c123d1f84a411fa59bae6b96a970918c1905baac022f8435",
+    "state": "approved",
+    "review": "cd71e80f3226bfb3656c7230d7e3e914e037c084f379031c3b39db7793d5212d",
+    "paragraphs": [
+      "Tales of Symphonia#Batalla normal"
+    ]
+  },
+  "boot.435020": {
+    "source": "cf57698f49fa6b1f629a5ca7476059a8d62bc19c7d6c4e1f2f716a681d6a4fb0",
+    "state": "approved",
+    "review": "0e68e2dc85d9a2d6d2af923bc1c04bbd67596d0db74b3466ca6025d589e7db4e",
+    "paragraphs": [
+      "Tales of Symphonia#Batalla en Tethe'alla"
+    ]
+  },
+  "boot.435050": {
+    "source": "3d474e175a4540e5b39465697b318eb33be7cb92ae74b8f58937b03a2544dae4",
+    "state": "approved",
+    "review": "a64552c00e5ae1e3156ca7fdec4b6f1601f27dfa0ef5400a269c715c4b520a99",
+    "paragraphs": [
+      "Tales of Symphonia#Batalla contra Kratos"
+    ]
+  },
+  "boot.435078": {
+    "source": "9f8674e3e617e3c67487ab815d1ac263b56323e0dd61f19468be0de47979d1d4",
+    "state": "approved",
+    "review": "77ae4c23fc5ad84f82ae492cf93dccadd7da30534ac641609d76947b873c5089",
+    "paragraphs": [
+      "Tales of the Tempest#Batalla normal"
+    ]
+  },
+  "boot.4350a0": {
+    "source": "83fcb5ff78bc61a9c485e75adfd0d22a783f504d8b867c3a20ee5a43d3d343f0",
+    "state": "approved",
+    "review": "318784026c7794a0a9e2675e889ac229a63f0bc7dd5b1809a89f4d3f7d4c0a2d",
+    "paragraphs": [
+      "Tales of Vesperia#Batalla normal"
+    ]
+  },
+  "boot.4350c8": {
+    "source": "9d671c44606c33b04c6cd37c2a25aa5e0b63d7db42d51a11882c79956cfb1c26",
+    "state": "approved",
+    "review": "775cda05c01c33d86e15a6702ca033207f40b2f8742d83daf5b0d213e1e17dec",
+    "paragraphs": [
+      "Tales of Eternia#Base de enlace"
+    ]
+  },
+  "boot.4350ec": {
+    "source": "26f59d90e8b195b746cb7618d225e0c83297f5a9c507cfffaea8e4c4810c61de",
+    "state": "approved",
+    "review": "b21308ccc7f6f19edfa45213efb78ec9f39849d7e30d09dbea4d97cfe51c611e",
+    "paragraphs": [
+      "Tales of Eternia#Cabaña de Chat"
+    ]
+  },
+  "boot.435118": {
+    "source": "643ddd12a1afd800e1c6aa923fecd2fc3bdb362ed6fdb9ea13eb37e9e328d706",
+    "state": "approved",
+    "review": "9345668cf6381a291e0f16087490af4c2c623df8c77ff1f92c39a22b8b844846",
+    "paragraphs": [
+      "Tales of Eternia#Van Eltia en travesía"
+    ]
+  },
+  "boot.43514c": {
+    "source": "abb738d8b913f39e679b3c2949a19c262b1cd3d3e4ae6f973d52cfff50b2b4a0",
+    "state": "approved",
+    "review": "5c79d02371c15cd6951cc0945e6b4f40cae8631382d3f8031d048c8369d9b28e",
+    "paragraphs": [
+      "Tales of Eternia#Interior del Van Eltia"
+    ]
+  },
+  "boot.43517c": {
+    "source": "06ce080e8438627109dfa57491e47a7ace0ec823bbb544ac42898087b025f15b",
+    "state": "approved",
+    "review": "f547ebba6829fdc0a62f53ad77a8798f5cd2d7da805c6e321e54003b15839aef",
+    "paragraphs": [
+      "Tales of Rebirth#Tema de evento"
+    ]
+  },
+  "boot.4351a0": {
+    "source": "c7db21a1aaaf657c417dbb594ae68f121a80c121e7b34048f070de8b2194503b",
+    "state": "approved",
+    "review": "b136895e610d8d6aa658dfddd29356c95f106e551687547713d1316a5f3bc88b",
+    "paragraphs": [
+      "Tales of Destiny 2#Tema de Barbatos"
+    ]
+  },
+  "boot.4351d4": {
+    "source": "c5821fa7978968b73a639b2ab68efa66f5f662d12b947360662613cd03134a87",
+    "state": "approved",
+    "review": "fd5d81edb2a3791d337a8a40813a0a16638d96458c950cc5533521a376ad3eaf",
+    "paragraphs": [
+      "Tales of Symphonia#Tema de Raine"
+    ]
+  },
+  "boot.435204": {
+    "source": "a33eb4116dedbb18c159d8d4cbd5d3bdeb4ca72c932eb3db64acae43dfd94b6b",
+    "state": "approved",
+    "review": "b74a926a39a28d8f33f079e54787c392bf91b7b117f138994c1969e1c7d8eba1",
+    "paragraphs": [
+      "Tales of Symphonia#Tema de Zelos"
+    ]
+  },
+  "boot.435230": {
+    "source": "8b403879fc3b5d0cc9384a529a8e66b81c6d744ed7ba28063f9fa79219fd585f",
+    "state": "approved",
+    "review": "ca10150051515d4e5b438adf62d356ab61b04304f8c003d3a172474bb88b7b36",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Gede 1"
+    ]
+  },
+  "boot.43525c": {
+    "source": "9502c25cce40fdfb91df6aaa67930e2ff4b916e16df4ae49ecdb2d784f61df76",
+    "state": "approved",
+    "review": "68bba95cbfd4cd196427bcc825149009e500fb745403c61eaa64d7cc08d158a9",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Gede 2"
+    ]
+  },
+  "boot.435288": {
+    "source": "0439f2a71f8e3108153a832902734e97c2e1c39b7968837e65e0237d910be3ce",
+    "state": "approved",
+    "review": "516f20da93c08e270bb8840be295d70d92ec066c91a8fa205090e420ad82e03c",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Panille"
+    ]
+  },
+  "boot.4352b4": {
+    "source": "442e916639f273456782d046a6c192ba66cfecf2e5df8068b631a8692ef59b74",
+    "state": "approved",
+    "review": "1db667d6af5846d550201459dc8c6504879a848f13b99a0a4183249f16d001a7",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de evento"
+    ]
+  },
+  "boot.4352dc": {
+    "source": "d789d80583379db4a95775e3eeb47a7c3c6e0d893a4b93436470370795396138",
+    "state": "approved",
+    "review": "c8c71b23741687961f761a1a57eb93d1a33bdcf04fdac7297d724f526d0946bd",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Kanonno 1"
+    ]
+  },
+  "boot.43530c": {
+    "source": "a80d91d5264df5cb45d6419796df78cf8e46a0c8f147b0e50c2e95de8d28a39f",
+    "state": "approved",
+    "review": "e3a8a43517d3c02aa8c912760dae2dca4b0fecb1c7c9cbfbbfa29e2bb40d977e",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Kanonno 2"
+    ]
+  },
+  "boot.43533c": {
+    "source": "ebee5973b54e9e0d9a1e159e752a83a5ab8c353a38a83d738792ac9384beb5e6",
+    "state": "approved",
+    "review": "5624904b90eb2d1d2ce90d6f83ae1f4d3d406226da6d777d4447ca8b3cf41b84",
+    "paragraphs": [
+      "Radiant Mythology 2#Tema de Kanonno 3"
+    ]
+  },
+  "boot.43536c": {
+    "source": "f44fa05b64e0b0d41a5c6f5a69e401052034969a73b2e797e0614dc5007bcebe",
+    "state": "approved",
+    "review": "26c066825ed55c72666b56aca71896288a9df859db971c8b9b623c3bb0f4fe06",
+    "paragraphs": [
+      "Radiant Mythology 2#Pantalla de título"
+    ]
+  },
+  "boot.435394": {
+    "source": "646601d1f13eee414698ef3987bf5e1aca05e23f3717b89163931173b6a8b751",
+    "state": "approved",
+    "review": "39224d3ecffaa03638a3b90b2c26b98ccf903f89b5668514509bf5eb0b8f3391",
+    "paragraphs": [
+      "Radiant Mythology 2#Creación de personaje"
+    ]
+  },
+  "boot.4353c0": {
+    "source": "74e8d0290110d30c09ce65947cfc4f11a1a2b3965dda7f7ac54ca8eaa68350c7",
+    "state": "approved",
+    "review": "ea7a63e4fa5af354e5d304cd1eb6ba0122e2809c709fd8b8979bc7d152270842",
+    "paragraphs": [
+      "Radiant Mythology 2#Modo extra"
+    ]
+  }
+}

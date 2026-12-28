@@ -1,0 +1,402 @@
+{
+  "recap.ep00.0": {
+    "source": "84d4224023928c4ac48d905f891a6445cb3d7795cd1150764794bdda7baf149a",
+    "state": "approved",
+    "review": "e0d0a8717398509e6be3ae0c3316f15e9e771e7f1cc534ea3af7fba9bab6792d",
+    "paragraphs": [
+      "Bienvenidos al Van Eltia"
+    ]
+  },
+  "recap.ep01.0": {
+    "source": "ad0607417b1cbdfeb089e92642bf0b2146d1c36452d4500751f990ac503e6bd9",
+    "state": "approved",
+    "review": "bc24acec64736a41487011dbc3004c075113badd8124501a7d4c0a886dca8c3a",
+    "paragraphs": [
+      "¿El Descender?"
+    ]
+  },
+  "recap.ep02.0": {
+    "source": "83743ce7728b9796f430d90b03cbb4dbc090f1f4ee257909319365ac6f2a63da",
+    "state": "approved",
+    "review": "65838e5cb50b6a5e022aa062fb446276cdc33eb725806c2e870bf7f218fc0ab2",
+    "paragraphs": [
+      "El sonido que rompe el aburrimiento"
+    ]
+  },
+  "recap.ep03.0": {
+    "source": "8172b3b75116bec4d7d0a1d34fbc07c3c5938492b8ea55d509db5c693d020b99",
+    "state": "approved",
+    "review": "7943d8fb07a74bcfbdd1f233502ed04d7ea82b508e75f080a26994bc58bd7022",
+    "paragraphs": [
+      "Los dignatarios de Grandmanier"
+    ]
+  },
+  "recap.ep04.0": {
+    "source": "f535e187ea2385ab29b5d403a40727594b955710f7ab26a2db727766ee1e8545",
+    "state": "approved",
+    "review": "cdb3e93cd75e5319d25e0f953d7a9c107b7e8c8e5e525ab92a1a1a45c4e8eaa1",
+    "paragraphs": [
+      "Nadi"
+    ]
+  },
+  "recap.ep05.0": {
+    "source": "dc5aba4c5d508d90f715e092046a917ec82652be2700dbef3b9a7355d828fddd",
+    "state": "approved",
+    "review": "12537c7d4a6abaeecd02f1fcbdcc94bb445f86b6ece21990126f651ae57e0b30",
+    "paragraphs": [
+      "Ralva"
+    ]
+  },
+  "recap.ep06.0": {
+    "source": "563ecb2411e2c9f63614b7fdc45c6e55c634fcd3eb51fa4fefe230a4cc6339c4",
+    "state": "approved",
+    "review": "d37b8378b2a83b4468e8f11928996afca8996cccbacfe46d5d8bfaadcf8ca1dd",
+    "paragraphs": [
+      "La erudita de Nappage"
+    ]
+  },
+  "recap.ep07.0": {
+    "source": "8c90fc8a51c8e0b66416551a3085fd0ffba4c178088fc13cf36ac9c03dc7c115",
+    "state": "approved",
+    "review": "c7edfcf2a029e9548cfd64d6ad792b601a34a89c1377a7bbfb338ae232b265cd",
+    "paragraphs": [
+      "La voz"
+    ]
+  },
+  "recap.ep08.0": {
+    "source": "f9342ab9f5ef1f315f3047b413128572746952200aa7e71ea4b97291c58b9267",
+    "state": "approved",
+    "review": "dc2bd068b003453040f144a1af1d6c4a895beef929f738c7d0e500bf21569390",
+    "paragraphs": [
+      "Janis Kahn"
+    ]
+  },
+  "recap.ep09.0": {
+    "source": "64bca609b4c788fde43353d42b9e4f5a9ed5ae968d6c68c4d27391d70112a46b",
+    "state": "approved",
+    "review": "72f932f76a6d02a9f3613cddb004693b8772f28de388d32dd53b8b53f86b1423",
+    "paragraphs": [
+      "Observación de la demostración"
+    ]
+  },
+  "recap.ep10.0": {
+    "source": "3c6e729f223839af6b35bc8cf85ec10f8bab2fbf69914967bcd0249684b90706",
+    "state": "approved",
+    "review": "f72989836050f5af9e6c9713e0b1c0910288b7d77644179afa73912c7b0f5bfd",
+    "paragraphs": [
+      "La situación del mundo"
+    ]
+  },
+  "recap.ep11.0": {
+    "source": "3efae3fd65f344b228243855ecf658f175323e678962446984e2a26c1a129bd5",
+    "state": "approved",
+    "review": "4eb3efbdd4fbd0d2b13f8f8844986729ad2f0c5c687600eb2d8d1e70718bf796",
+    "paragraphs": [
+      "Los partidarios del ralva"
+    ]
+  },
+  "recap.ep12.0": {
+    "source": "fca144a0ca40313a4a907e8210611611ad113cdd4d515866ad773faba6774a2d",
+    "state": "approved",
+    "review": "831240c36e7b3caf911b61957c6db6a6809393f9a5eaf4ef82700ecfc60a0ad2",
+    "paragraphs": [
+      "Suzu, la espía"
+    ]
+  },
+  "recap.ep13.0": {
+    "source": "062216eaae15df24d922758a0c36150793d90338cfe00c1c3b4c5e6417c68f1c",
+    "state": "approved",
+    "review": "fb9b5b39fea095a98f0619960758b6b15f164a0efec672b277ebb2eb6ee97d09",
+    "paragraphs": [
+      "Al laboratorio de Janis"
+    ]
+  },
+  "recap.ep14.0": {
+    "source": "f005cc3916fd5ee85b07e094e5d5ee1ebe8951d9747d7669b8785a56538402f6",
+    "state": "approved",
+    "review": "1ecc6acb7ba0ea30aed0fe7df50bff95ef1cd52ee0eb100344b6f181de4d2c6d",
+    "paragraphs": [
+      "Un hombre llamado Asch"
+    ]
+  },
+  "recap.ep15.0": {
+    "source": "24687d993c7926aa7f4506806ad6771da8948bf2a69f160041f9feacaa82f0d6",
+    "state": "approved",
+    "review": "0542274766d83201d328509a79110bf51244b942bb4ebc848742293cbfcb1de7",
+    "paragraphs": [
+      "Los padres de Kanonno"
+    ]
+  },
+  "recap.ep16.0": {
+    "source": "4869940a24a22afceff365fd1ddc2da076b5dd083b9fc620967ff6d04e019405",
+    "state": "approved",
+    "review": "daf42ce2fb5afe0d9b0b97e32deeb359ed7950cda66886b9f82177a15d1e43bf",
+    "paragraphs": [
+      "Un intento de crear ralva"
+    ]
+  },
+  "recap.ep17.0": {
+    "source": "16569d0512523bbb02feb0bf257de97a7eb3a84ff37a995832819db82cdd6971",
+    "state": "approved",
+    "review": "b434fbaa37f4f55c8e52aad1d1651fbf419f3da22aacfd6ba85c708e245bc909",
+    "paragraphs": [
+      "El encuentro con Janis"
+    ]
+  },
+  "recap.ep18.0": {
+    "source": "0e42b1c786ebca4f184b2b80c3ee25528edb9fed3ee43ddac2e40e022ac041fa",
+    "state": "approved",
+    "review": "cb5a1d057d58c6a19e0aade9e76182ffd73526c0f1fb519ecf0ce5ad14cd4fcf",
+    "paragraphs": [
+      "El secreto de Panille, parte 1"
+    ]
+  },
+  "recap.ep19.0": {
+    "source": "9a8cab11ea0017b8fd8b16e579f57605eeb0f3ad2280483d99f704241f59e77f",
+    "state": "approved",
+    "review": "54c2c7f0bcc08e58b715693ac91611d799ef0e7ad70be482b2c5580d1065f0db",
+    "paragraphs": [
+      "El secreto de Panille, parte 2"
+    ]
+  },
+  "recap.ep20.0": {
+    "source": "c0b16c9ed0978a3bb995ec66528a1c595e0d4ff36317b61976b885a53fde412c",
+    "state": "approved",
+    "review": "5858e8f21f7402f4c93b78e1db2c72c99bfdb64f74b949a724e873784c42f348",
+    "paragraphs": [
+      "Persona desaparecida"
+    ]
+  },
+  "recap.ep21.0": {
+    "source": "93c1dd6a3b9776b15dae6f3a3342b8bb3791ad125fe7946ff6140018554df8d4",
+    "state": "approved",
+    "review": "9e84a4617716d2c7a22fa06b71b9ec0c491c52bb5b5520543f284f2ab9d0b246",
+    "paragraphs": [
+      "El regreso de Raine"
+    ]
+  },
+  "recap.ep22.0": {
+    "source": "2842dd3070b03bce461129f0fc3ea3fe864977569d353264d43701b093bf8051",
+    "state": "approved",
+    "review": "d5b4e1ddb0dd038ac907a12cc47303e6253b492dd005ca887c498d370a3e4205",
+    "paragraphs": [
+      "Es verdad de verdad"
+    ]
+  },
+  "recap.ep23.0": {
+    "source": "717dfd91a4c2c6cec9fb7b758c2ef1155da609f3f87642939a37fde6a69ce0ae",
+    "state": "approved",
+    "review": "ba4de20a8d9e37db800ef24bef7fe0f0adf886032e775801f696f05b408289c6",
+    "paragraphs": [
+      "Pensamientos negativos"
+    ]
+  },
+  "recap.ep24.0": {
+    "source": "126775f730c777bab9087fec05b6a458a5be6df2ab64a62765de495f97ff701b",
+    "state": "approved",
+    "review": "4c9a97d5785a7eb873676d54a847bcd76a2d6660a6b7da447c00be9803dcb81e",
+    "paragraphs": [
+      "¡Protege las raíces del Árbol!"
+    ]
+  },
+  "recap.ep25.0": {
+    "source": "a2ddbb8c34cd30edc525d1df29e876f0058ccaaba64e17397a08adcbb11099b3",
+    "state": "approved",
+    "review": "cf66acdb6f210d5a2f072ce2d88964ad95e9e196937f89c194c37a7d43de83a7",
+    "paragraphs": [
+      "Un informe amargo"
+    ]
+  },
+  "recap.ep26.0": {
+    "source": "54fe88f4047978919228ce0e47506532c5aa838ca5a5d868acc1744b055fb77b",
+    "state": "approved",
+    "review": "a9a06082052cbfc02cfa4b9e1783c855339524f9e0dc907d1fca8edcf178a2cd",
+    "paragraphs": [
+      "Janis sube a bordo"
+    ]
+  },
+  "recap.ep27.0": {
+    "source": "4e81f94b3c56c1136550a95df2bce1eec547e22a896834478d78bb0941bde673",
+    "state": "approved",
+    "review": "e1bc2dfd92b303784512bebbbd6bb550cd07ab2274a0597474c7e748a4956fb4",
+    "paragraphs": [
+      "La aldea que vive con un espíritu"
+    ]
+  },
+  "recap.ep28.0": {
+    "source": "f0365bb8efbbeae6a6fba90db989d03aebda56c1090708da3b0a0219c2aa2ee2",
+    "state": "approved",
+    "review": "85d56a405639eab999a2ff25f53d032be4d1a1c7a9e8e50e308df016df315f7a",
+    "paragraphs": [
+      "Hacia el bosque de la noche blanca"
+    ]
+  },
+  "recap.ep29.0": {
+    "source": "b0b744549e2522163513eff4d68a6f305a1bf9bada21bf88491ebf3249b04a23",
+    "state": "approved",
+    "review": "0360fb4596a80e7b7a1142be0a8bd418cb84215241e549dabc8e6c660efe4b67",
+    "paragraphs": [
+      "El espíritu del hielo"
+    ]
+  },
+  "recap.ep30.0": {
+    "source": "be73a51ec79df363f37ecd71331e29751f5170819706fe4fa495b8c0a2155420",
+    "state": "approved",
+    "review": "904b6c32e579614e3d680ce6da70d73c1bd58d33855aab43b35d85565af30d85",
+    "paragraphs": [
+      "¿Eres el Descender?"
+    ]
+  },
+  "recap.ep31.0": {
+    "source": "c646bfd6593250bd7111e643273072381cb9add73b03ad80fe4a21b067c27c65",
+    "state": "approved",
+    "review": "9954ec5f71df7dd0e42f3ac31241d07db6bc71862bf2eb4b9c322b5c688a7af2",
+    "paragraphs": [
+      "El lento camino hacia la ruina"
+    ]
+  },
+  "recap.ep32.0": {
+    "source": "939481f64a5f2e1bd14a4179de3134703fc018dc68838397ad9c64099d47d913",
+    "state": "approved",
+    "review": "a5e7c2980ac9a327d9f97498642175847cf286bba98cd138d9934dfdb6301012",
+    "paragraphs": [
+      "El joven fugitivo"
+    ]
+  },
+  "recap.ep33.0": {
+    "source": "2f7ca4e01d9b9dd46bfaee9afcd567c7b3b058095ec55bfa766114fedc2b92ed",
+    "state": "approved",
+    "review": "a0d45a303081feb96068027d473ecc2f0ff475357293709820616e9f16ce3790",
+    "paragraphs": [
+      "La \"negatividad\" se extiende"
+    ]
+  },
+  "recap.ep34.0": {
+    "source": "93830cf3b0c8277baddaf5fb6253f93bf5658ee06f6a204ecdfe600092ca3c27",
+    "state": "approved",
+    "review": "cc6849744883f9e6c7880eaa10e6c3a779342d672b585d1ffb808a2cbc381fc2",
+    "paragraphs": [
+      "El fragmento misterioso"
+    ]
+  },
+  "recap.ep35.0": {
+    "source": "7825a1d310aa70e845e1ece4ba64b8e35eca65d1f8444599d9b28d5d1fdbfb9c",
+    "state": "approved",
+    "review": "9a7aef74588de133676791947ec6c947cf19bc0d398fc4580036d8016b7b7254",
+    "paragraphs": [
+      "El miedo de cada uno"
+    ]
+  },
+  "recap.ep36.0": {
+    "source": "f96080320f28018af890455525a2181fc5674f361cdc3fbd9c6a4952bd603131",
+    "state": "approved",
+    "review": "5a68e030e7d8aadbeb76bc013e95083d4424cbfdc06c607e7bce11adf2fa4178",
+    "paragraphs": [
+      "El aliento del Árbol del Mundo"
+    ]
+  },
+  "recap.ep37.0": {
+    "source": "6f9afa401e029863d8022c43db6ca15c3f1ba60a19a9f0609c7924e098878dfc",
+    "state": "approved",
+    "review": "ee634fb200b1d9a50075df0d3edaa22a925356a9b4aa28abb0c681a948b3e17d",
+    "paragraphs": [
+      "Niata Monad"
+    ]
+  },
+  "recap.ep38.0": {
+    "source": "725f44304fdb80267d408413c7888982867088dd8bfa0b51e831c178e5954b55",
+    "state": "approved",
+    "review": "54e06b42be1a21eef29218128595c272737bcd50c510f1ce15a808d10c69f5a2",
+    "paragraphs": [
+      "El trono del Descender"
+    ]
+  },
+  "recap.ep39.0": {
+    "source": "187dd6d76f3fdf867cda0a051f506bfec2e138d83fa155f0bea8ef4bbfb31ead",
+    "state": "approved",
+    "review": "9db30c2294cb4693215a6b982a2c67f708cd006774c5ce10c64b093976444097",
+    "paragraphs": [
+      "Kanonno, desconsolada"
+    ]
+  },
+  "recap.ep40.0": {
+    "source": "79728ee7930ca846e64a221c8fba7add51d97c2a93584d5203922396c672c318",
+    "state": "approved",
+    "review": "de7b90bd03f8af82916b0584d38b70a8c65643b6f9f61ea4472a6fe4a8c9b3b6",
+    "paragraphs": [
+      "Lazos"
+    ]
+  },
+  "recap.ep41.0": {
+    "source": "f629dc3aeb002ff9de605367078638708c554f340f52d02bfa26d8aa0f7f7ead",
+    "state": "approved",
+    "review": "77b0bd7104f7c570b8bd54b3dd4a0b68082dbbbdb0121b34c665359430746c3a",
+    "paragraphs": [
+      "Ruinas submarinas de Churros"
+    ]
+  },
+  "recap.ep42.0": {
+    "source": "2eb22e4b91abc541f458aadc6a4a08e17827ee8406f2b09d5e0dc455773f9769",
+    "state": "approved",
+    "review": "55a5e3b4cd67d00d77b09bd432f08f2d5f20778a75d530429570726056bb74b2",
+    "paragraphs": [
+      "La confesión de Panille"
+    ]
+  },
+  "recap.ep43.0": {
+    "source": "b070245d917fac679d90fc86057719a9aac60ff14da385ce9f64c846738d0258",
+    "state": "approved",
+    "review": "addbdd4888bd9e173b54b0e85dcca4fbfd37975e83e03edcb4b8a05766389bb9",
+    "paragraphs": [
+      "Ruinas subterráneas de Maandazi"
+    ]
+  },
+  "recap.ep44.0": {
+    "source": "0af0c8aa9c8b05fef8e6670bee595599cfb5ef0e712d149841007f1f02d9a85b",
+    "state": "approved",
+    "review": "4fae0e8131c68cec4e1f8de07daa28a6eef249f92de96d6ae3a9193e25720abb",
+    "paragraphs": [
+      "Las preocupaciones de cada uno"
+    ]
+  },
+  "recap.ep45.0": {
+    "source": "eddcd8a656e19cbd2ed37c3093c2224b543ebffe88e5e4d91bea78b76b1e3076",
+    "state": "approved",
+    "review": "d9bf79176471be551d8ab6dcadec51127f53d57bfa1b6f1ba14d181eceb340ad",
+    "paragraphs": [
+      "El musgo que brilla en tres colores"
+    ]
+  },
+  "recap.ep46.0": {
+    "source": "131158e653461d5369b2cf09cb4da744b3d1b0a24473f1ca6569464e8bb2c35e",
+    "state": "approved",
+    "review": "7238efc90e8e3afa26624d50260adb88e05711699bb097fed8a422db3074c8ce",
+    "paragraphs": [
+      "Pensamientos residuales"
+    ]
+  },
+  "recap.ep47.0": {
+    "source": "0e1949fdcdea693f9a4cf15d6ce0ea86dc394dfe1abe45e7b2021d50deb65287",
+    "state": "approved",
+    "review": "d6cc16fbf2cb372f5f883cb5b7f9cf8a28f0898c1fa81b8dcb34b2ddda08dd77",
+    "paragraphs": [
+      "Señales de envejecimiento"
+    ]
+  },
+  "recap.ep48.0": {
+    "source": "b16d1b3752365d960eb66ca6eb3610444699d143c79b012121028c2d4738cf94",
+    "state": "approved",
+    "review": "273b5693e38d9b47c8d1a57fedfcef2d9a8dd0d726d901722ef3bbcfd10996f4",
+    "paragraphs": [
+      "La flor de la deshonra"
+    ]
+  },
+  "recap.ep49.0": {
+    "source": "4cd696381272e79fe84b523b855985716a24c6fd96acc41fcaebea05b2b5311c",
+    "state": "approved",
+    "review": "c4c7fda590acedb48e75abca44d13612e910545ce76a7ab85783d84f636bf0cd",
+    "paragraphs": [
+      "El tiempo que les queda a ambas"
+    ]
+  }
+}

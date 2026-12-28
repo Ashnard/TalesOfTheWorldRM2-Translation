@@ -1,695 +1,794 @@
 {
   "boot.412794": {
     "source": "108bbe0036ca8341ecea6dd752b3432d05ea281b9a186551a09d25cc7cb93796",
-    "state": "draft",
+    "state": "approved",
+    "review": "307f23f117931c3ed3a1a4e48eb14d135d49803a83bd4c6b61ecb3e7c0fa90d2",
     "paragraphs": [
-      "Luz débil"
+      "Luz -"
     ]
   },
   "boot.4127a4": {
     "source": "362d87b2288bbc915ad3ff259bd8a9f0561fdbeb55010133d9f33e2457145a68",
-    "state": "draft",
+    "state": "approved",
+    "review": "8dc5b934eecd1aed30291ed10dcb4c42bcc4a3e77d5602ee92e60d4cf3e9ee13",
     "paragraphs": [
-      "Def. luz baja"
+      "Defensa de luz -"
     ]
   },
   "boot.4127b8": {
     "source": "30772a267413b452425d39dea00cb2119de8d4c791992e33dfd90cb3f63e6bdb",
-    "state": "draft",
+    "state": "approved",
+    "review": "90d283bda673b7d8bf1d1b76808bcf56e9eea22d7bf2489079c2085d1c49562f",
     "paragraphs": [
       "Vulnerable a la luz"
     ]
   },
   "boot.4127d4": {
     "source": "f915e366a0f9ee7985d1a632da92749915197441b77eaa46083aff9b227b6d51",
-    "state": "draft",
+    "state": "approved",
+    "review": "154ed3cc27888631b9b797bdcebaf7efce5e14e114649e6e8d1075f42503ca12",
     "paragraphs": [
-      "Osc. débil"
+      "Oscuro -"
     ]
   },
   "boot.4127e4": {
     "source": "76380e23512052bbd5a8a685c812caa1afbe89776b787b026fa05ed42de2fa37",
-    "state": "draft",
+    "state": "approved",
+    "review": "0fa48ae83506ba0d9c258fbd2f5b5296ca3bbffe1b55d3e88f1ee15668f629fe",
     "paragraphs": [
-      "Def. osc. baja"
+      "Defensa oscura -"
     ]
   },
   "boot.4127f8": {
     "source": "3cbd3329d1487bef4a30f4d3a88255f9f101fe58ddbf4086a650199f097bfba4",
-    "state": "draft",
+    "state": "approved",
+    "review": "7eec1c54f7b2e47663849fe65bc71f6645e597dac70f879e7f9a2132ed583fbe",
     "paragraphs": [
-      "Débil a la oscuridad"
+      "Débil ante la oscuridad"
     ]
   },
   "boot.412814": {
     "source": "067574060c2db3be906ebb21408d80858fbd72228272019ec9fcffdbc282e52f",
-    "state": "draft",
+    "state": "approved",
+    "review": "8ecd1ec787728ffc45a7c835c0109421394d2b0801e4bf1fd2755a2fb0898a8f",
     "paragraphs": [
       "Veneno"
     ]
   },
   "boot.412824": {
     "source": "8201467c0604f0baf0a2f9f425b70fe16d3174105423bc8e1cd81c13b259ff47",
-    "state": "draft",
+    "state": "approved",
+    "review": "06f2ca83ee03ada6a20398e07464240ec95a4812f91e1a62821d7bc8edb67794",
     "paragraphs": [
-      "Pr. %d％"
+      "Ven. %d％"
     ]
   },
   "boot.412830": {
     "source": "21f3774237ca7154af617ec4a9036c7be190fb263fdfaa42470aefd5324e1693",
-    "state": "draft",
+    "state": "approved",
+    "review": "e8d621f55b4433afe1d8cb09ccfe8343bbfca77b50cddd0d332ee4b211f42e60",
     "paragraphs": [
       "Tus ataques pueden envenenar"
     ]
   },
   "boot.412860": {
     "source": "0b235bc83bfb8da3db78d5e9198669d07e4b2d5c5b2589aa13a50d304aeee512",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a4d5cbc3c1afd679556553daf3097124f9a05c272d2f559177065aea7fac34c",
     "paragraphs": [
       "Parálisis"
     ]
   },
   "boot.412870": {
     "source": "b7abf90cc05735b9f37cea49f6bf9e710b48b768cb682a9ff662489254411b2c",
-    "state": "draft",
+    "state": "approved",
+    "review": "d8012b644663a72167f967d5644c54dea08aaf1c08025be118536a5e7f205e2d",
     "paragraphs": [
-      "Pr. %d％"
+      "Par. %d％"
     ]
   },
   "boot.412880": {
     "source": "3ba3d1c0fc8ffd8a2863502ff56f9f9c11c59c6c84d6bd73cdbc0e34f266188b",
-    "state": "draft",
+    "state": "approved",
+    "review": "9e6eba4b022c96462dc249cc52b4883d64e523f7c461a017d563bdca59dff80c",
     "paragraphs": [
       "Tus ataques pueden paralizar"
     ]
   },
   "boot.4128b0": {
     "source": "30e2ff190538e63bf53871908a5328d077a813f6ab267112a2b0177a2cf6c5f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "89f8ca9cbf6a4753313ecc11f288fcfb4050f14bdd37b8232bedd9a435d4db2f",
     "paragraphs": [
       "Crítico 1"
     ]
   },
   "boot.4128c4": {
     "source": "cea092b6d5d01003583f98487a6605cf0f8141be8d2299a78c40a7358f38e9b4",
-    "state": "draft",
+    "state": "approved",
+    "review": "dd70ed98f0aeabc1b061adcd3ff0594742de554583159e0306a76d64a51084db",
     "paragraphs": [
       "Crítico +%d％"
     ]
   },
   "boot.4128dc": {
     "source": "9c6d86411895ef23df9ff76279d4c8355ed978da6c69dd2bebc2464fc46c2094",
-    "state": "draft",
+    "state": "approved",
+    "review": "b693a99ae6e7618f40da9ca9971a47dbc9f30336c971bec0da3dd1e7999bc497",
     "paragraphs": [
       "Más golpes críticos"
     ]
   },
   "boot.4128f8": {
     "source": "6841ffba561bd06f85ea5aa596036d632c5295d25e6915211a47c51465d63c8b",
-    "state": "draft",
+    "state": "approved",
+    "review": "12a7485d5a69c987bb3cc2386550fe297de7c55c701433d6e82d7a9f7480e5aa",
     "paragraphs": [
       "Crítico 2"
     ]
   },
   "boot.41290c": {
     "source": "4dca72fb6696da22814b2cbf69fd3eea2460ea44de1af8013dbfd1193e23f47c",
-    "state": "draft",
+    "state": "approved",
+    "review": "ce3c982567fc2654cfbffde17a6bcd2e287cba7509a07a8d31ee5d4bf6fcb2ea",
     "paragraphs": [
       "Crítico 3"
     ]
   },
   "boot.412920": {
     "source": "38b6cfc1381a62fd419efd42da430c0ae8845c573a095f3429ab6045388bac68",
-    "state": "draft",
+    "state": "approved",
+    "review": "5bfdfca483ba846f8d54caa8ef687204925f2fb701e5e5461954005fc0290399",
     "paragraphs": [
-      "Canto +"
+      "Canto -"
     ]
   },
   "boot.41292c": {
     "source": "eccac3b630331398a384b459d29ec8bcfa3dc6383150291bce0c986a0246b548",
-    "state": "draft",
+    "state": "approved",
+    "review": "5fb183eb9843e24273f6231b11ea5958dae119eb9311afd403388d40433f3520",
     "paragraphs": [
       "Canto -%d％"
     ]
   },
   "boot.412940": {
     "source": "b5164a90bcb3a99fb3d0ce8bef728a6748369bdd5cb7299e89da4a6298f71973",
-    "state": "draft",
+    "state": "approved",
+    "review": "29919630c4d54855ef795baebe7f981a24a251afbfc098e4869f87d9d4ccb5a1",
     "paragraphs": [
       "Acelera el canto"
     ]
   },
   "boot.412958": {
     "source": "e09886b64d55f4efa989bc4e6215ab2f2342c77a5b221947fe930c7f75939541",
-    "state": "draft",
+    "state": "approved",
+    "review": "a39a9b5914fc48e853493bcff9ce106ca39801c63a90677d483273c57ad04023",
     "paragraphs": [
-      "Fuga veloz"
+      "Huida veloz"
     ]
   },
   "boot.412968": {
     "source": "e2b37fe47b7466a065f1fb7ab689178780b2f5593474450d428412726565201c",
-    "state": "draft",
+    "state": "approved",
+    "review": "9dfe068a11a447d44a9043b0636800dde1deb2c79e33458a54c4c31120a02c97",
     "paragraphs": [
       "Huida -%d％"
     ]
   },
   "boot.41297c": {
     "source": "e968fcb6f8be78bdda114c8ed29a32162127663acc38a162664da9a58f01be43",
-    "state": "draft",
+    "state": "approved",
+    "review": "8445bd101511b671be48ea5e319d16b31763a55c643073b4baea6a14db8aaefa",
     "paragraphs": [
       "Huyes más rápido"
     ]
   },
   "boot.412994": {
     "source": "6404645bf3cac2ecf31eddcd8ec3fce680d352010d9b472f93de6e26800d50bb",
-    "state": "draft",
+    "state": "approved",
+    "review": "06ac7985b49dab0146cbe7580cadb4bc4157b719fcba82466cb8e264aed265dc",
     "paragraphs": [
-      "Bloqueo"
+      "Guardia"
     ]
   },
   "boot.4129a0": {
     "source": "c1a13357a350442254ab2011a97de554b75f69b46f79e223d9193b157c9338f6",
-    "state": "draft",
+    "state": "approved",
+    "review": "3b639ec3bbd483cd86c345470d43d67a678520e06cec5607855caf7fefd55849",
     "paragraphs": [
       "Guardia +%d"
     ]
   },
   "boot.4129b0": {
     "source": "1ebfc67fbba7e4b0e5f565807feb0124b77267f4bad93970f0145a4187f23d0d",
-    "state": "draft",
+    "state": "approved",
+    "review": "dc45b74bd3d6330f5ba4849f9c1490032918efda22752f021b01687207cfb2a7",
     "paragraphs": [
       "Resistes más golpes en guardia"
     ]
   },
   "boot.4129e0": {
     "source": "ae995e4d5e3816820a337c79b40536dc1c08e95bc932c95f28657c535f3a2e9b",
-    "state": "draft",
+    "state": "approved",
+    "review": "f546f5edde56282b46eb9a239c3b89f3b0ce2cd93c689bc8b74c8fae64bae196",
     "paragraphs": [
       "Ruptura"
     ]
   },
   "boot.4129ec": {
     "source": "bf1f03a7a1751bc9727b26d5e2c568e2018dbb47dc4166bb5ee98b9f1fbe761b",
-    "state": "draft",
+    "state": "approved",
+    "review": "b155812e707941f03728b2e8554256bcc18a139ce849db9172572b94d488becc",
     "paragraphs": [
       "Ruptura +%d"
     ]
   },
   "boot.4129fc": {
     "source": "0fb173be409492569c60174c95b76c3a01fe473ac28362b48aae2f7fc7753d18",
-    "state": "draft",
+    "state": "approved",
+    "review": "731cd718cf59c6df41075554016ca7e692ee8924de92be467ebdc6dda2b2ec2f",
     "paragraphs": [
-      "Rompes la guardia más fácil"
+      "Rompe guardias con facilidad"
     ]
   },
   "boot.412a24": {
     "source": "215b0c3d80562ab1beef40719c0f86fc72bb1276f8b8e65be467d6ec0fff5292",
-    "state": "draft",
+    "state": "approved",
+    "review": "0e60ccc8d3ad73d52e0ee31237d72d6117772ac7631c399d7f4217f702c3c182",
     "paragraphs": [
       "Firmeza"
     ]
   },
   "boot.412a34": {
     "source": "b3fdcebe45493779e34de09eba9beddeb53c9e776e2264797dc966848769b9d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "6db856e9a72ccf42c13cd47cbf4513e10c0ea3ccec1556f476188d419346d91c",
     "paragraphs": [
       "Firmeza +%d"
     ]
   },
   "boot.412a48": {
     "source": "c8b90b7be92dfc4d42cfcab544305998ec62900d4af58ddda4e83c803adc27df",
-    "state": "draft",
+    "state": "approved",
+    "review": "7ec4f358923b7bdd8fbb8de8d679c5aafadd95255d5275757adfad3d685bd00a",
     "paragraphs": [
-      "Evita retrocesos"
+      "Evita varios retrocesos"
     ]
   },
   "boot.412a68": {
     "source": "d13f34b0fa015074816009b3e94ac7efb85ab7811e2c792f68e334403942707d",
-    "state": "draft",
+    "state": "approved",
+    "review": "c580d81abeaceb97f953288c441ec985f5e857b6ffd2d3a7ba134ac3cb97eac2",
     "paragraphs": [
-      "Empuje"
+      "Firmeza -"
     ]
   },
   "boot.412a78": {
     "source": "2f5d736c4b01533b8159831bee3a7941c7033169727e8d05efe6fad94cd524f0",
-    "state": "draft",
+    "state": "approved",
+    "review": "8a9404882994e0e3156e5a795232ab594134676eef95ef4cd3cb1fcb42aa8e64",
     "paragraphs": [
-      "Desequilibrio +%d"
+      "Firmeza -%d"
     ]
   },
   "boot.412a90": {
     "source": "0784eabeb07aa5953bb01330a72ddc83242f2220798e97d047f501cdfe5caaed",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c473a42b83d12406b4e60ad502fd658089624504695d4e01a70ce6148b8fdf2",
     "paragraphs": [
       "Causa más retrocesos"
     ]
   },
   "boot.412aac": {
     "source": "e4c084263c5c71a19c3854d6ac48fbb5f1d8c456578a7c91cfcc37a09b10a02a",
-    "state": "draft",
+    "state": "approved",
+    "review": "2749fc8274111adcee376100edb4cc84748e71a334baccba0cb969bbe74221a2",
     "paragraphs": [
       "Ahorro TP 1"
     ]
   },
   "boot.412abc": {
     "source": "0115175df6ca7b6a5b226ac88685695bae68a988c4b2330b4b590967783b4034",
-    "state": "draft",
+    "state": "approved",
+    "review": "86ad4d91d222f5c5e0d472b8ce7f0ef7867183df3d2b105f336cba1ae3ed2747",
     "paragraphs": [
-      "Gasto -%d％"
+      "Gasto TP -%d％"
     ]
   },
   "boot.412ad0": {
     "source": "ae9bb915c297f4e65dd914c3954abe1a704c4e497d3b314b3f93b7f299d654a7",
-    "state": "draft",
+    "state": "approved",
+    "review": "5a209b9d23e5a349e97b632d8b9c94f7c56645ac0509238ba21e2e6663740048",
     "paragraphs": [
       "Artes con menos TP"
     ]
   },
   "boot.412aec": {
     "source": "d94e67eabc77d8034eef56c6adc978ea955e99617df1dd31ea81ddb791945d7c",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b3f074ae5566d5e31cf4a33ba1ad71fcce69b72867d011136dec0e6cfb44c88",
     "paragraphs": [
       "Ahorro TP 2"
     ]
   },
   "boot.412afc": {
     "source": "8153d7735a7833dbbdcd82ba15d6848fc94e529e6d60f5c6e7c000ccdc1e0c63",
-    "state": "draft",
+    "state": "approved",
+    "review": "33724af660fe9bc3254fb772941e89ecb6ae655c4078124ef06dfd936d62e617",
     "paragraphs": [
       "Ahorro TP 3"
     ]
   },
   "boot.412b0c": {
     "source": "ce7cd3fb867796bd95d7f3c2210a11ebf8f335187e2c5cc9ac142b8cb9c737c6",
-    "state": "draft",
+    "state": "approved",
+    "review": "321949f93ff9bc75893413305eddf2606738306d9b68bece58843778882f2513",
     "paragraphs": [
-      "TP fin"
+      "Da TP"
     ]
   },
   "boot.412b14": {
     "source": "779c9367a32e12f9356e09a40c7a2c1aabe580c2e72705604ba7b95e06669e4b",
-    "state": "draft",
+    "state": "approved",
+    "review": "d0057758426630b97e96f90a806ca601afe85374ec2e36744f4885331aaa963a",
     "paragraphs": [
       "TP al ganar +%d％"
     ]
   },
   "boot.412b30": {
     "source": "21461b3606565409d05aa04b29d99b4217ff491bfc0563f1a803056abec2928b",
-    "state": "draft",
+    "state": "approved",
+    "review": "527835c51f78b1213c4a6bdab37393bab2813bc7f7d48a1f030da91fee6d0661",
     "paragraphs": [
       "Más TP tras combatir"
     ]
   },
   "boot.412b54": {
     "source": "835d96185328517f974a3862a6c52023c77e3caaf1260bc4b6d9b7eb9b33da76",
-    "state": "draft",
+    "state": "approved",
+    "review": "debc2fe78af8229801f0f10f9663dd906b830a4b100dcf2331f8c64dc101114c",
     "paragraphs": [
-      "TP/g."
+      "Drena"
     ]
   },
   "boot.412b5c": {
     "source": "6f990e21fa42576e299cbf5a8ec2954186762acfc78475d6145541957572b718",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b2fd0535857a3aad522d749a9aa9677677f7ed94e21e8ddb34755573588b09e",
     "paragraphs": [
       "TP por golpe +%d"
     ]
   },
   "boot.412b74": {
     "source": "a7805e545bdc41f41cac8e7a45afedad8c93b9d0b1fbb2daa149ff9b13b469f9",
-    "state": "draft",
+    "state": "approved",
+    "review": "89dd9dd905c64db740c7fcc52fe4b61b5f8d6ab09fa44fe03da473c31737c3b6",
     "paragraphs": [
       "Más TP al atacar"
     ]
   },
   "boot.412b94": {
     "source": "39cca61162ff49246e483a2dee4762b0890591cfc382178636b0f6fa96149e9f",
-    "state": "draft",
+    "state": "approved",
+    "review": "f47778ce2857e028a1c00eded6ad6dbeff2e6f9d2e6a669eda90659caa168548",
     "paragraphs": [
-      "Agil."
+      "Ágil"
     ]
   },
   "boot.412ba0": {
     "source": "76972b7c56b3e36f4f9ef6d4fc0083a9459dbf2bfb964bc12e105abb7ca3bae9",
-    "state": "draft",
+    "state": "approved",
+    "review": "3d70d04e1a3055ed635b2a08493db2517e3aefa0d310dcf2a0d6b6911c3b1d09",
     "paragraphs": [
-      "Ag+%d"
+      "Ágil+%d"
     ]
   },
   "boot.412bac": {
     "source": "350fd4ce50dddfdbd4b14c4ae51b71641e6955073a5d8c22d41530d2356ff777",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba43dc69783b91237393bfc274ff55b69b8cee4f5aba2920cd10da823b30e926",
     "paragraphs": [
       "Más agilidad"
     ]
   },
   "boot.412bc0": {
     "source": "83c70951b3d04c8f58483c973ae72ee42efaa82803051e4e50c7fbbf9a3cc53d",
-    "state": "draft",
+    "state": "approved",
+    "review": "71a1b3492074cb7799e5908d6fdde56a1350c141a7bd5ff3825a2060e4c5a5a6",
     "paragraphs": [
-      "Fort."
+      "Dicha"
     ]
   },
   "boot.412bc8": {
     "source": "bd8a1ac86c9515476250d0cfeb51b9042d6817221b3b93e80c173165ee0ee08b",
-    "state": "draft",
+    "state": "approved",
+    "review": "dff45590c7d1c06a0993702eda574758a0c4f68fa98bd841606353dd5e752c0a",
     "paragraphs": [
       "+%d"
     ]
   },
   "boot.412bd0": {
     "source": "5fa72def548e0b79edf528e083482dd14958c2831e0e9e44ecad3041437fe334",
-    "state": "draft",
+    "state": "approved",
+    "review": "c1d746ae8152c1655f23984f1388dbad4a976dc4950eed38e14158d00692299e",
     "paragraphs": [
       "Más suerte"
     ]
   },
   "boot.412be0": {
     "source": "fae99b4bb5a1a542f61e2bcf2950523062f6f7313a2928c23b06a0635591b8b6",
-    "state": "draft",
+    "state": "approved",
+    "review": "299d135d2dc2e799db8156bf24471147070e349eec4de033ef4d25798d93d848",
     "paragraphs": [
       "Ataque -"
     ]
   },
   "boot.412bec": {
     "source": "23f6ae6f748e8b786f676a4f8a235988a9f751e562a383b5c709a42e0edf35b2",
-    "state": "draft",
+    "state": "approved",
+    "review": "acef8bc2fe5d811ea5dc501a59158411491100d8b6cf7277275070bd9f770cb2",
     "paragraphs": [
       "Arma -%d％"
     ]
   },
   "boot.412c00": {
     "source": "9145949352e0deb1a1d080c8d7cf7d5737e3f082e4b72e196dab5c695d3e7788",
-    "state": "draft",
+    "state": "approved",
+    "review": "67722988c79d332ff06bee47a1bbe32676aeeb25600b9947c75eeb7847427ca1",
     "paragraphs": [
-      "Menos ATQ físico"
+      "Ataque físico -"
     ]
   },
   "boot.412c18": {
     "source": "1111a606729352fcabff5e3c4aa8b596d3ab4e32b1899da552b58dcd6229eba9",
-    "state": "draft",
+    "state": "approved",
+    "review": "5cc7c0c62b04d0e974f20d1e82791492d669ccd089954d57c4fd1839da0b6216",
     "paragraphs": [
       "Defensa -"
     ]
   },
   "boot.412c24": {
     "source": "48c45adf6b2c59c5559d0a816f36b117f6fc5e770b363d1baa1c549e1e02cbfb",
-    "state": "draft",
+    "state": "approved",
+    "review": "df4715060d0f16708fcde3fdbf979f7a463e5eb6321be5cdec7c145c27323290",
     "paragraphs": [
       "Armadura -%d％"
     ]
   },
   "boot.412c38": {
     "source": "a92ac4940ce8c3d7bcd66989421940ee58e9e65c8b8e51811a2370b505794c51",
-    "state": "draft",
+    "state": "approved",
+    "review": "2a78cbcda79bfe4920513e794380fe5fc494a79fd595f6e1d040e2c877f781eb",
     "paragraphs": [
-      "Menos DEF física"
+      "Defensa física -"
     ]
   },
   "boot.412c50": {
     "source": "e473af9b0b347eba53572b99b63a529af89e45b0af7c4f9e8d66aa64a9c4f7ba",
-    "state": "draft",
+    "state": "approved",
+    "review": "de3bfac2e1d3b644a6ba5fe75590ab6d1a520339358a124821dd7167c78ed80f",
     "paragraphs": [
       "Paso veloz"
     ]
   },
   "boot.412c60": {
     "source": "ada9edac8b5b6e7a223e3286a14c6ef07cf86bc4f757f13749b6f7b739118db1",
-    "state": "draft",
+    "state": "approved",
+    "review": "567d044351c282e5c9191402f543e4963cb14ce9478727bb3f42d6f5700802d4",
     "paragraphs": [
-      "Velocidad +%d％"
+      "Velocidad mapa +%d％"
     ]
   },
   "boot.412c7c": {
     "source": "e750253c346ec642539ab7de22b5a93d75c8cd5abfbce24d36bbe894f3de06f2",
-    "state": "draft",
+    "state": "approved",
+    "review": "bd79961b29bad4d3d2d63957b36c4ac00c2e1ee943ac835c060bab14f887e542",
     "paragraphs": [
       "Más rapidez en el mapa"
     ]
   },
   "boot.412c9c": {
     "source": "609cc1e5e890038f94a5da52fe5f885297d2a5bb9850985fea5d9db9f36394ad",
-    "state": "draft",
+    "state": "approved",
+    "review": "402eae58cfd810b5392ce0508f9b9e4d635a7ff65423b24ef74e4360ee0abb8d",
     "paragraphs": [
       "EXP +"
     ]
   },
   "boot.412ca8": {
     "source": "b27ce6676c52eab76e280725a64ed2c6f9766fc98e628bb628328c5849468141",
-    "state": "draft",
+    "state": "approved",
+    "review": "d1c289d2e542be37c25499afa1038109516601971927be45abfef0142d1d0b8a",
     "paragraphs": [
       "EXP +%d％"
     ]
   },
   "boot.412cbc": {
     "source": "ac842416bad54e7c57e53811e401d8557931696e680f7a55fdd464f22cd5acd0",
-    "state": "draft",
+    "state": "approved",
+    "review": "f134d1df66cd7b60c56c2726d24dcdbe334507abbc39cd2c44018454d8faaf98",
     "paragraphs": [
       "Ganas más EXP tras combatir"
     ]
   },
   "boot.412ce4": {
     "source": "52680991486ad7ebf80c05b6be79ba0328c9c79628fb5fb62bb1542ddfc93d43",
-    "state": "draft",
+    "state": "approved",
+    "review": "1ee5fcc1742ff0510e360a9b8d852a5245c2adb2e19c6080ed04fdf7c20f4fbe",
     "paragraphs": [
       "Grado +"
     ]
   },
   "boot.412cf4": {
     "source": "bcbfe7466e921820372406dadacab2ced8def8c8769d60aa302dde82933612f0",
-    "state": "draft",
+    "state": "approved",
+    "review": "b33d9cbfaae7c96fb3e4e52c4a02737700f90b44cc12a914c5ab217ec1d16cea",
     "paragraphs": [
-      "Grado +%d％"
+      "Puntos de grado +%d％"
     ]
   },
   "boot.412d14": {
     "source": "e556e411ce2855c0922cf80932ac41e9b07e94cb9c25dc1d9f062e6a9ac19431",
-    "state": "draft",
+    "state": "approved",
+    "review": "d2ec72153618e336badd03e0cf016d6b89c35a53649b5f7660a390d66ed4b442",
     "paragraphs": [
       "Ganas más puntos de grado"
     ]
   },
   "boot.412d40": {
     "source": "85787a8ce71bf295ff87333cb24a58f32a072c2efb7d9bf5aa33a88ea45e92e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "5c566fb2eda61d9ef8ceddbffc29e4af1955429e9db1479c7e0233dcb40236de",
     "paragraphs": [
       "Límite +"
     ]
   },
   "boot.412d50": {
     "source": "389dc806c0c04dfc011de4c5cb838eadb015d46d9ed074c758ea5560140d9957",
-    "state": "draft",
+    "state": "approved",
+    "review": "7334be4de4008879b0bc8d401e0ff8420b6a08ef1215b40002c78a5b8330063e",
     "paragraphs": [
       "Sobrelímite +%d％"
     ]
   },
   "boot.412d6c": {
     "source": "7817baa46d582f37275b97c1d108f7e010b9dc39930afb063fd01db7845ce580",
-    "state": "draft",
+    "state": "approved",
+    "review": "57e79d1b906057fb065cf65106373dcc334696caeb28a2864915fdb2a64c0328",
     "paragraphs": [
       "Más carga de límite"
     ]
   },
   "boot.412d94": {
     "source": "7d4f0c151499ecce526cf9751e4b6328b0cd565d78d02c8f4aa142946fef14ce",
-    "state": "draft",
+    "state": "approved",
+    "review": "87a8f7f2b589eece4547ac19e87913fe5d6064428a1bdde8fd496be8b3ac2092",
     "paragraphs": [
       "Gald extra"
     ]
   },
   "boot.412da4": {
     "source": "59be01e35f837a9f63f8b35cfbfdb9bbfc8d648b29e85c8025f982bda2626d2c",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bbc8a6b17e909cd36a90b79f17437c10e346254088e5510ffb50f625bd64542",
     "paragraphs": [
       "Gald +%d％"
     ]
   },
   "boot.412db8": {
     "source": "acf72dacd01682fd95ca6233ebc060179e447ea90896914d55e396e3e274f30d",
-    "state": "draft",
+    "state": "approved",
+    "review": "a04be26f7b7dfb3458510c2a547b7e2f5405d1a8db861f373e2e57025723a487",
     "paragraphs": [
-      "Más gald tras combatir"
+      "Más Gald tras combatir"
     ]
   },
   "boot.412ddc": {
     "source": "22dc1582cf1e0d880da0932194459666a019d2f33fcf88f16dd053e9e61dcf22",
-    "state": "draft",
+    "state": "approved",
+    "review": "4f77531670755c34a72f4916ba5723279d005651fe6720b121b9b3c07c1da8c2",
     "paragraphs": [
       "Rareza 1"
     ]
   },
   "boot.412dec": {
     "source": "dad38238ca59630d3714443f095a3ad23feeb9bc019ccc6204d0daf1f5261482",
-    "state": "draft",
+    "state": "approved",
+    "review": "364ff11413ae2653cd67116c279604b3c07513778cccbd1ca0f162d8c05e34cf",
     "paragraphs": [
       "Rareza +%d％"
     ]
   },
   "boot.412e00": {
     "source": "8f2c7b15a5750d91db1c3bfb600a9fe0bc6a45c3d85756bf4cd3d33bbd081786",
-    "state": "draft",
+    "state": "approved",
+    "review": "bdef35d8a767e2e1ecbd44ceb86feb37fd44761b8991fff63179fb3b8651dc20",
     "paragraphs": [
       "Más objetos raros y únicos"
     ]
   },
   "boot.412e28": {
     "source": "020079c047eb259ecf85577f9b209f2c8252d195d081eab816e5e7f218aae728",
-    "state": "draft",
+    "state": "approved",
+    "review": "feac74828aa5bfaf50e69b0e787a481b7316c2b0182e3a579e8e16f1deed519d",
     "paragraphs": [
       "Rareza 2"
     ]
   },
   "boot.412e38": {
     "source": "1d3699420d1dda170fa7045bb33c811ca9b4cee889d38850d88978e84dc49493",
-    "state": "draft",
+    "state": "approved",
+    "review": "9bf7371749d1109413d20905f7725508acb433e8b9f529e4ed8a1d960ede660b",
     "paragraphs": [
       "Rareza 3"
     ]
   },
   "boot.412e48": {
     "source": "a31d219bb968eccb5872a6285c173e9668d4c52614b27cc4081d38314e530d41",
-    "state": "draft",
+    "state": "approved",
+    "review": "32ea8864cddcf5e00651fb8d7b13c59a2066e2ad88c8410137f0ed8cb327f63d",
     "paragraphs": [
       "Rareza 4"
     ]
   },
   "boot.412e58": {
     "source": "72e232dca0a6611b2ac389ee6a712531f81dda45329401d9ff182db8a556bf08",
-    "state": "draft",
+    "state": "approved",
+    "review": "79bc7584622dec9e5515bc31588c58826f9c0b2436fc6d667c399fe51159afb6",
     "paragraphs": [
       "Rareza 5"
     ]
   },
   "boot.412e68": {
     "source": "c0efaef7815758e494a17afdce1416f86263c484adcf91d416ac334493faa150",
-    "state": "draft",
+    "state": "approved",
+    "review": "a545917ac57c4c1464739502e0c5a34f2c7daf4454bb6414ca671b658632b025",
     "paragraphs": [
       "Efectos +"
     ]
   },
   "boot.412e78": {
     "source": "e29c7760d71b11b542a63531b959493032ff4ce3f146eb76885b3dbe0ab7f0b6",
-    "state": "draft",
+    "state": "approved",
+    "review": "f0a009e8b8dc141f155675a20d177e37d8a8b5b5333981c1847a59928dc8cf44",
     "paragraphs": [
-      "Hab. raras +%d"
+      "Dotes raras +%d"
     ]
   },
   "boot.412e90": {
     "source": "d4db6e1224a42643e7a2340b83f85fef2da487712a3dce36ea7cfc61601fbfa2",
-    "state": "draft",
+    "state": "approved",
+    "review": "709f2e3f34becd8ab6c2ec94bbbce81da03c90a6c3f40918acb44d63a2bd195a",
     "paragraphs": [
       "Más equipo con varias habilidades"
     ]
   },
   "boot.412ebc": {
     "source": "4fb1f5b279873703a209a507d4dd5c467971149bc1eead706cafe30684e83934",
-    "state": "draft",
+    "state": "approved",
+    "review": "51b12c0cb14cd0e0225a3c847fef5340962b81531b5ac32659754c662c1a5618",
     "paragraphs": [
-      "Botín"
+      "Recolecta"
     ]
   },
   "boot.412ecc": {
     "source": "d1fa0ca0c580ea4e494d70034e5f6fd644dce6870dd1a813761435a9e7fb3316",
-    "state": "draft",
+    "state": "approved",
+    "review": "376c80c7d97784e6faaec349e12a616379098e798df93b7d64a406a956d57ebe",
     "paragraphs": [
       "Objetos +%d％"
     ]
   },
   "boot.412ee4": {
     "source": "7f25ef09b5f213971355e95662aa389d3a08aaff6b75a8f9c93bd9c1eab4ca41",
-    "state": "draft",
+    "state": "approved",
+    "review": "7b4bffe61367a3b36e3bb53c23a5539047316a8e2b5c301e4ad3bbacbee6ab16",
     "paragraphs": [
       "Los enemigos dejan más objetos"
     ]
   },
   "boot.412f10": {
     "source": "44ae57f1ecad35d069d51103ba28fbb7e6fc7c11fbe7871e765b97f89cf743d3",
-    "state": "draft",
+    "state": "approved",
+    "review": "b5a2e419f2d9cb6f008e0369cff7fb56d635cf0a26d93278553fd30ea5faeb1c",
     "paragraphs": [
       "Cocina +"
     ]
   },
   "boot.412f20": {
     "source": "46e5b47f40bd8e83949f75160a8a2b74e8afa02df9e8c12231043997637b830e",
-    "state": "draft",
+    "state": "approved",
+    "review": "52b4768af7f5caf57ab8819b2a43a0994b0bc692255d8006ff1f708f87c9eb11",
     "paragraphs": [
       "Cocina +%d"
     ]
   },
   "boot.412f30": {
     "source": "a428b4dfc524ae2887bed16da4e3317352faa3e5b7e5cf5a26ad519a5a67070b",
-    "state": "draft",
+    "state": "approved",
+    "review": "db4ada6da86157c475e7f355574a091305dc950f7dc4ec0623505a1b5fa23ce5",
     "paragraphs": [
       "Mejora la cocina"
     ]
   },
   "boot.412f4c": {
     "source": "40bedf088852f0320c221270a532422d6c31bf5c4f6d596e32eb4b98c9c10436",
-    "state": "draft",
+    "state": "approved",
+    "review": "b4173b212d450b94ab9fb15c061b98fd21350eae03039f85acfc8844fa8dccd3",
     "paragraphs": [
-      "Artesanía +"
+      "Oficio +"
     ]
   },
   "boot.412f5c": {
     "source": "2c07a5248de111efb970dee1c9177cc64b6b39cd59212a8a884d4a842c74bf62",
-    "state": "draft",
+    "state": "approved",
+    "review": "cc979043702329ad008c87c7022ff6f8e3a82a8d37d5efb5ac7aa0e985e9ea5e",
     "paragraphs": [
-      "Art. +%d"
+      "Oficio +%d"
     ]
   },
   "boot.412f6c": {
     "source": "88fb22ec13da5b5d44ec6ad22353fbaa0bf2e309a06c5ce4bbf96df18531368c",
-    "state": "draft",
+    "state": "approved",
+    "review": "739e9f334c65ecd07a6d93c7bd26cb59a1afe5784571002f577315c368f17582",
     "paragraphs": [
-      "Mejora la artesanía"
+      "Mejora el oficio"
     ]
   },
   "boot.412f88": {
     "source": "c49bc18fc4ab7f85906dd72b91bfe88efdb72fb268558aac5d9c75deaa03e592",
-    "state": "draft",
+    "state": "approved",
+    "review": "733adf3946b38a93cbccbc5019abd005922ccdccaba2a323d0916bb534477b0f",
     "paragraphs": [
       "Herrería +"
     ]
   },
   "boot.412f98": {
     "source": "bf478361c28a5e50c72229c5d9a055e01db01d2c5bd5c382c47e85126b14252c",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba1985ddb005d2e3b5df3bbf90193e702cb1c526e0c9319db657d39599f29b3e",
     "paragraphs": [
       "Herrería +%d"
     ]
   },
   "boot.412fa8": {
     "source": "f42173c7320ecb767a5f38b84b27a82db25ed23667d0374789bf8be783d61b6b",
-    "state": "draft",
+    "state": "approved",
+    "review": "8049e90b0f6ba37a9af6b06aa7dd6123194081dc9db35de22b7b70f19dd80833",
     "paragraphs": [
       "Mejora la herrería"
     ]
   },
   "boot.412fc4": {
     "source": "c11d853d149f9e8430b2359e084234c8b99e4b0185770424fb1e4ded3d39c5c0",
-    "state": "draft",
+    "state": "approved",
+    "review": "e35839031858ae6948c56a18874097e3a10f7f4dd8ce60bcc91d4772424921af",
     "paragraphs": [
       "Costura +"
     ]
   },
   "boot.412fd4": {
     "source": "e29d77dd281173444dc07d99b3e001fb503c9768e5f2c4b6f01c73a06267c17d",
-    "state": "draft",
+    "state": "approved",
+    "review": "3882cd778e8b7b00d7d535ee57844dd6fe1b86ac2e995404da433001f44d3d78",
     "paragraphs": [
       "Costura +%d"
     ]
   },
   "boot.412fe4": {
     "source": "be61f8dd25762c4d888c077ee895dbe78fe62c6c06e432a4efbbe0c83a77d7b9",
-    "state": "draft",
+    "state": "approved",
+    "review": "09559e667b6921269b5b4d1d011c39146cd8d32e730ef1e7d783ed567d2c644e",
     "paragraphs": [
       "Mejora la costura"
     ]
   },
   "boot.413000": {
     "source": "e14a0a23d67ae2fe01080e6ad514707ab7b1199b66d077b566a5fe64beb15ab1",
-    "state": "draft",
+    "state": "approved",
+    "review": "05881429aaa9d43de5546e791426864f9c7acce70992b8cdc6cb0a26ad6b1b4e",
     "paragraphs": [
-      "Nada"
+      "No"
     ]
   }
 }

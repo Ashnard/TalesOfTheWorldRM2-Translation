@@ -1,0 +1,2402 @@
+{
+  "boot.405dbc": {
+    "source": "2ef5cc3b350fd41c176f79df94a6277cdd1bf73a28d08dd096b2a5ab1645f68f",
+    "state": "approved",
+    "review": "8e9b8447c0a767580786e5d08f01f98908b6a6fde821160fbfc0a46878253bf5",
+    "paragraphs": [
+      "Arco corto"
+    ]
+  },
+  "boot.405de4": {
+    "source": "fd8290fe16ee2cb3bb1c9bc9e616cce0fc67a7b945c1a9b6c3f332657bbd1167",
+    "state": "approved",
+    "review": "720062fbb163f0e50a3c3cee31d457385931d9ba79eaa4425c444fe3318111bc",
+    "paragraphs": [
+      "Arco poderoso"
+    ]
+  },
+  "boot.405e0c": {
+    "source": "00bef9e0560a92ff47ed32ee43ba77f5a8f70c80883564b78406e66a1ed222e4",
+    "state": "approved",
+    "review": "4e7efbb7e7967b52667f4b22951143d5891bbfcba4bce3b8018daa4fc24698a3",
+    "paragraphs": [
+      "Arco de plata"
+    ]
+  },
+  "boot.405e40": {
+    "source": "6ef74cc09576b038bec86d8900e43f4714e1130b949dfa7e4159b386ff7521e5",
+    "state": "approved",
+    "review": "d373591cdbea2ccaf5146beb2f8471f631d5a4a41eeae35ccb703a8a450217b5",
+    "paragraphs": [
+      "Ametralladora"
+    ]
+  },
+  "boot.405e6c": {
+    "source": "5533007f3d2d52c5f9b829aa0d1bb201a81f5f8264bce434c7b7b53cac1ca518",
+    "state": "approved",
+    "review": "001e18dd016c206426ec2cc8d8127b09dc992aeb352c662cc38cb6616270e95a",
+    "paragraphs": [
+      "Arco de oro"
+    ]
+  },
+  "boot.405e9c": {
+    "source": "250853d2eec27c111505622b9c3aa4690163c5fdf2a28a0b77c1fcb0c6db5f68",
+    "state": "approved",
+    "review": "c52ea82b7333a4a46e99c803055c35ececfa422cd93bace2834f38874147ae25",
+    "paragraphs": [
+      "Arco compacto"
+    ]
+  },
+  "boot.405ed0": {
+    "source": "96b64ee92b00cf3b30d54b03d0e4a65016e9a734eb17c2849008fa08f7ea7fdb",
+    "state": "approved",
+    "review": "bedc44a2e2b0e466bc561ef27974950006e6b9d3ceab2152665c10cbb8608d92",
+    "paragraphs": [
+      "Arco de batalla"
+    ]
+  },
+  "boot.405ee8": {
+    "source": "587352edde0ef1747e58a5960c7b2e16aee8206f31d3d914e1ddd6de5fd5f312",
+    "state": "approved",
+    "review": "63c4c2bdd178b59de82af1ae4fc8d6fb8a1169049b04c3e7912b51489b4776b5",
+    "paragraphs": [
+      "Arco de metal noble"
+    ]
+  },
+  "boot.405f18": {
+    "source": "12d3dbbdc4e54d16e31b0dbff2332a4e55f43c942485e0db454d3685f676badb",
+    "state": "approved",
+    "review": "b59c9172785e07862072f3996649919d3d9bacbfde3f513e88ded84b5ae65ad5",
+    "paragraphs": [
+      "Arco de asedio largo"
+    ]
+  },
+  "boot.405f48": {
+    "source": "7ebd1d751c83cc668d42b1b403fc2c3e5425d9e2b5fab55bd81480dbd22cb141",
+    "state": "approved",
+    "review": "6477c04516c31bd1749cb8350189db955d80c2af3cf581b1f4dbb763e478f662",
+    "paragraphs": [
+      "Arco escudo"
+    ]
+  },
+  "boot.405f6c": {
+    "source": "b4377e3d48cc2574150c0e3fd7f859b8c85fdc146a5f6f95278e1c834ef2bbd2",
+    "state": "approved",
+    "review": "b0604cdacb57f16f661a4e750c39e171254e59dda59d0f1b9edc4a973b6bfaca",
+    "paragraphs": [
+      "Arco de trueno"
+    ]
+  },
+  "boot.405f98": {
+    "source": "7074e8479103a44ad209c1319b244850d6d09843b93f395bd06ea24aa7b75860",
+    "state": "approved",
+    "review": "9c6a6549e1c6b9fe19a4b88d9a7ed4b4527eab3dc84af2d9b86685477a0bacda",
+    "paragraphs": [
+      "Arco de ángel"
+    ]
+  },
+  "boot.405fc4": {
+    "source": "76fbe9a2cbb3c50def8d96c96cafe957cde3015602e9e93cb52d48e93f6327f3",
+    "state": "approved",
+    "review": "9e46059769f0513600bfee8086053ae4b1d41812f8c42e9dba641f9ab04deb3a",
+    "paragraphs": [
+      "Arco de cruzado"
+    ]
+  },
+  "boot.405fec": {
+    "source": "0351ea4dc2f5438d06bd7a6d06c913243c3da8b11ea4821b1ef244d7b9d48156",
+    "state": "approved",
+    "review": "dbac05d9207c54e7262226d2d8bd59284c9be1c645f290d018715390bab60a7d",
+    "paragraphs": [
+      "Arco de dragón"
+    ]
+  },
+  "boot.406014": {
+    "source": "01fd479da57da9b71b1042ddc45b644c4bd505f77a20edc7f0de5859d43e0581",
+    "state": "approved",
+    "review": "318cbab09b41bb349fd3951105b20cf3da5a3130ac2a39611d858038ff306956",
+    "paragraphs": [
+      "Arco concha bestial"
+    ]
+  },
+  "boot.40604c": {
+    "source": "df2dc06f1d46d6e4546f7789c9aefe1d86be921efbe6b37be06140e534a8fef0",
+    "state": "approved",
+    "review": "013a113b639e3d94af55bf328a8ca1eb1193eacf81dd7eb6a7b4e04e69679aab",
+    "paragraphs": [
+      "Arco de hoja"
+    ]
+  },
+  "boot.406074": {
+    "source": "5575ba45aa4a434615287a6a1517cc38ce72fea87fa20a8593c54bbdb9f8d33d",
+    "state": "approved",
+    "review": "332258c36479ce9f95fd151a8693fa1b108f80742386008a6a7378f0dca273df",
+    "paragraphs": [
+      "Dispersión de hueso"
+    ]
+  },
+  "boot.4060ac": {
+    "source": "747854ede902b49fde3d77d4f091d43885e7296bfeb7408bc3feb15b038c155b",
+    "state": "approved",
+    "review": "63e81935a09a9c432259a413387fda1a3e991680354a5031fa547e70dd76dd59",
+    "paragraphs": [
+      "Arco rúnico"
+    ]
+  },
+  "boot.4060cc": {
+    "source": "60c14022353444ae14d6ddccdc02671f1908db403ba6bccdfab2b778b3c932a6",
+    "state": "approved",
+    "review": "c0a424fb015752c6a2a932b733ab2c9712cf914e554414bf2888f7ccb19283cc",
+    "paragraphs": [
+      "Defensor"
+    ]
+  },
+  "boot.4060fc": {
+    "source": "7cd4c7e5ff9d5d35a11ecfb95cc1581a4498ebfb8691b28d1e9029751e597253",
+    "state": "approved",
+    "review": "2ffdb909caea583e8ad71dc78271e2f2a1470e58a54462cac5223bf00a07618b",
+    "paragraphs": [
+      "Hoja ancha +1"
+    ]
+  },
+  "boot.406134": {
+    "source": "06e126bd088189a8a12cc8652a1170ebf8e89c0834baa74df43683b4a403b96e",
+    "state": "approved",
+    "review": "4ea7abd469205eeb158ce2ee0b76a3ee01abae5f76c205a38be481efaa2ce012",
+    "paragraphs": [
+      "Hoja de gnomo"
+    ]
+  },
+  "boot.40616c": {
+    "source": "3b7ee7b474030a5338acc20827f97e7ce6179ac12316937440c217d45a4e6d6c",
+    "state": "approved",
+    "review": "f9167ce5b49d3998c002c27741bc5ef4cd4a99bae0249b62a7e7b678cff505d0",
+    "paragraphs": [
+      "Espada enorme"
+    ]
+  },
+  "boot.4061a0": {
+    "source": "323e56f13e1fe9726c9a63a7beee611b5eaf1b433e9acd1e94bcca8ee822d2b2",
+    "state": "approved",
+    "review": "a0d9ca77216ad1acb5f403b7c60887167f5196765037ae6c0895b4132600caf5",
+    "paragraphs": [
+      "Romfaia"
+    ]
+  },
+  "boot.4061cc": {
+    "source": "d90517ea08f2f467152405e21653a6db9d16e50eec917d7e8d2fe0214fe2ec6d",
+    "state": "approved",
+    "review": "872db1dae7700fcecf54894f502be46fa3f696247d0c48e1c9c43287908297e5",
+    "paragraphs": [
+      "Espada de Damasco"
+    ]
+  },
+  "boot.406208": {
+    "source": "cb489c864c748e01321a730fe8ae38e0a9086cf5adc3e50e9a565a338ce4a81a",
+    "state": "approved",
+    "review": "e8eb69d73f34e5a6601e95d77fcee93107bacb794f40e5e2d64181291865604c",
+    "paragraphs": [
+      "Hoja de duelo"
+    ]
+  },
+  "boot.40623c": {
+    "source": "5f17ad12aed8f38227b4146fa607440d900b5e87b153ecfa15cceb7385f71d08",
+    "state": "approved",
+    "review": "d78eba80307671c288fc2c6ef7f6e00e45f38ebd5d0c54089b507cf5aac5ab0a",
+    "paragraphs": [
+      "Espada de Alice"
+    ]
+  },
+  "boot.40624c": {
+    "source": "677bc06199f8e548fa0910aa102e9b981327500beb3902c4a48a6c7049901039",
+    "state": "approved",
+    "review": "945e975f467ccf24cc69377d259a2918e8eda620b7427e5dd79889680910219e",
+    "paragraphs": [
+      "Espada de ráfaga"
+    ]
+  },
+  "boot.406280": {
+    "source": "af9094351015c243664eedd1687298b2d5a33062e64072f8baa3bb9915188b0b",
+    "state": "approved",
+    "review": "d27563f07c4db98f9c5bd6cb9e68239c4817bb2153f297ec5d9312e6e1d0c9da",
+    "paragraphs": [
+      "Hoja de platino"
+    ]
+  },
+  "boot.4062b0": {
+    "source": "aa7db2c3a91e9514377f61659205f6c1d4b497f8f859e1cdb01f8e893324f606",
+    "state": "approved",
+    "review": "96a246b6110634c2df49b78fdb7c978d64defb2c561036a7496cb11576b53700",
+    "paragraphs": [
+      "Espada llameante"
+    ]
+  },
+  "boot.4062e4": {
+    "source": "ca5d4772a2c9cd49e96336d99e727d99c7034ddb52526ca999aeb495304157b7",
+    "state": "approved",
+    "review": "0cda369f298230355eed7e3cf144f628fc7c4ce86db79cf3cc666ee685d4c7f7",
+    "paragraphs": [
+      "Hoja de hechizo"
+    ]
+  },
+  "boot.406314": {
+    "source": "58840db8cd93ab9ee70b7686bfb49e051002a4866bd9ae8434e62f2574deae05",
+    "state": "approved",
+    "review": "644db2b95ee539b9d76b790dd3c600d3f67f0adbc5cebee87346fbbbcf6aab7a",
+    "paragraphs": [
+      "Espada de gravedad"
+    ]
+  },
+  "boot.406354": {
+    "source": "7e6b3679ff461607ff8f47f118c443babe52ca119d44e4e90eef8e345223f118",
+    "state": "approved",
+    "review": "4cda9de26d1fa1cc2c4dfdb0f00fd3c96cad913a845410f801b0d72f0faf2a44",
+    "paragraphs": [
+      "Anillo de batalla"
+    ]
+  },
+  "boot.406398": {
+    "source": "ace3ac5bc6fea048ca205d15ff18fb64076c92d4a3b12bcd7ff9d87116609dad",
+    "state": "approved",
+    "review": "b50eb5b32f7679d1f44bafb00a2fb4e8dc2a4507bbdf73774c2f19090049439d",
+    "paragraphs": [
+      "Anillo mágico"
+    ]
+  },
+  "boot.4063d8": {
+    "source": "fb56ee2d1bca2682b2fd3b11a71f06198f9eb16c2b4c9ea374b5699266b7055e",
+    "state": "approved",
+    "review": "f2ac696a42e83b94fc2f8b174d02dd19b27160599557bc4e31f66d6a32763e34",
+    "paragraphs": [
+      "Disco gótico"
+    ]
+  },
+  "boot.406418": {
+    "source": "b4a14372a5ad39859a48784e0ba62f6be5f4255f2b8f79f6d3b28f2b1460b25c",
+    "state": "approved",
+    "review": "7e92161a0a83dd3b6680544d3a941cc7fb43b7546e74e98f71e0bf3c8a1494d4",
+    "paragraphs": [
+      "Rueda de cromo"
+    ]
+  },
+  "boot.406458": {
+    "source": "8f6c60ea670c8dec8adb544114d222a622e178baed19c88717f0ca54130f41aa",
+    "state": "approved",
+    "review": "f182039bab6651049d8d42327877a3e759c006952df05c002d4c4215779ca17e",
+    "paragraphs": [
+      "Anillo de platino"
+    ]
+  },
+  "boot.406490": {
+    "source": "31a76741a18430237f2cf1be99e9208f03c7b24bc043d1e4ed130f584bed1adc",
+    "state": "approved",
+    "review": "762b8b4ebc683b735fd6ac266062980e74f5e7370d149321d0b901f1cfe82fde",
+    "paragraphs": [
+      "Galzacart"
+    ]
+  },
+  "boot.4064c8": {
+    "source": "eb3dac3e9ead1526efd542a3b7caaba0577bd074bf69ad2d3df37894cd449d91",
+    "state": "approved",
+    "review": "9ff3b4db3cc6f03f226752bb673f51a5c1d4236034d11fdea53d4799850932e3",
+    "paragraphs": [
+      "Anillo de Saturno"
+    ]
+  },
+  "boot.406504": {
+    "source": "4695728fb790ff3295fcec528630173122c86406ddafa3c784049982e2477bb4",
+    "state": "approved",
+    "review": "56d95b79a65237699d58eac5f8a0a84fce53d56371b7c865150ab7cde0065bd0",
+    "paragraphs": [
+      "Shuriken"
+    ]
+  },
+  "boot.40650c": {
+    "source": "c1e65dec8db71727b00a9ee2568e5a65d6f904ea47d362de96dc2f73c4328c99",
+    "state": "approved",
+    "review": "3719cfa80dfdab9eaa005bac820342988c61e527a120a63aa7a67aa915c589e9",
+    "paragraphs": [
+      "Shuriken"
+    ]
+  },
+  "boot.406540": {
+    "source": "620a2dd5d41aaac014c08d886ef4bc7b0fcb3b8bf99be8dbf1fbdeed063decda",
+    "state": "approved",
+    "review": "467a5059c2d19b823112a2ae3afeb788867e044bf98bed78541f45d41f1e3622",
+    "paragraphs": [
+      "Anillo de poder"
+    ]
+  },
+  "boot.406578": {
+    "source": "110d288e28823a7e126095eb9a8a446db5ba1b074c11497bc9916e10249dad23",
+    "state": "approved",
+    "review": "31d05aedf53b3cb2dd999cef1f9f3f1bad33ff686bd858c72c57a5917fb523a9",
+    "paragraphs": [
+      "Anillo del sol"
+    ]
+  },
+  "boot.4065a8": {
+    "source": "18e2fbeede90beec763021ecdf93a0089bfeedfaf50a134680b33dc6c4910057",
+    "state": "approved",
+    "review": "70cb2018db2ffba4c919d3cd42e9e621c6094ade3bdc6d9bc0aafbd97739b04c",
+    "paragraphs": [
+      "Aro"
+    ]
+  },
+  "boot.4065dc": {
+    "source": "71e60d8cbdc1d2bd4090cf8d2db1d207b07a065f7ccbdd88f122bc25a4d25254",
+    "state": "approved",
+    "review": "8d397eea3efe06ac67a4f737903cfe7ac582115d1691866e01719faea7c42a2c",
+    "paragraphs": [
+      "Plato de púas"
+    ]
+  },
+  "boot.40661c": {
+    "source": "843e392f97851ccceac39034dd878f8600a3783da2c58cf38a833f04cceb49cc",
+    "state": "approved",
+    "review": "2753e8f4196645a592605a3a1267b3271b305ea412dbdc86d60ca5949d0d4c97",
+    "paragraphs": [
+      "Ruiseñor"
+    ]
+  },
+  "boot.406654": {
+    "source": "ad42af59359641851f1005df1c74943b0aa73acc72759b3ae79c7ab5f1951232",
+    "state": "approved",
+    "review": "337009e42385e8a208710aa19800a883d9d4c833e601c1f28c6e1608304658b5",
+    "paragraphs": [
+      "La vuelta al mundo"
+    ]
+  },
+  "boot.40668c": {
+    "source": "1df3b3eaceb1e3759a694675ece152efe6a44d4abee01f5d9b06981dd548df17",
+    "state": "approved",
+    "review": "34f8279ecf90ef0915ff61071c8d70767696b2003be70ecee87d18e0d6405db3",
+    "paragraphs": [
+      "Juego antiguo"
+    ]
+  },
+  "boot.4066c0": {
+    "source": "f4eda5793ac45795acd6f4511ef4c42e6ec3727ee6b712e2e94d8b03e4c942e2",
+    "state": "approved",
+    "review": "e07214774ddbfba8019df253866ba1a83da738a7f8dfccba10de286fdb8c4b70",
+    "paragraphs": [
+      "Golondrina"
+    ]
+  },
+  "boot.4066f4": {
+    "source": "b8404733260b46dc9cefdd7956f746f7f4ed00e2415eba663c5efdbb649bb86c",
+    "state": "approved",
+    "review": "c2fa4a9c0b0711ddd3fd5e524cb4a0c8ef44c1ada3cf1245cca79140c33581b0",
+    "paragraphs": [
+      "Juego de batalla"
+    ]
+  },
+  "boot.406730": {
+    "source": "da506bffbcaf54a7395beec2a7bce546aadacaa80b4a8fbfc00fcd16c278e9ae",
+    "state": "approved",
+    "review": "fd5d9a1e2035e1a34704c3b8782e35d9c08b954e612026fa2bba5359730d03b3",
+    "paragraphs": [
+      "Santuario"
+    ]
+  },
+  "boot.406764": {
+    "source": "e12c1af57fceec521ca251efbf375939dc8d45bd17b7fab9d1ebcfddad50a1d3",
+    "state": "approved",
+    "review": "8e39460021f69c3750e668484647d1ed3a2259d4f1f1c145c2811fbf9f49e16d",
+    "paragraphs": [
+      "Faro"
+    ]
+  },
+  "boot.4067a4": {
+    "source": "eaceb79a5ed516ae66297dcdf188cfc2ffbfa7713d43945fcffaf7e07236d6f9",
+    "state": "approved",
+    "review": "69d088f84dd7e29341e817aa53c7bd0b8f34f0237521309a3dd5baf23a774758",
+    "paragraphs": [
+      "Grulla"
+    ]
+  },
+  "boot.4067e0": {
+    "source": "51dba0b951892922fc910df6bbf4f6a893964762721b0038eb4d61cc79a69fd3",
+    "state": "approved",
+    "review": "d77e45293ae10304831361d2276c295732e3c25778f8b01eb9509d8a0c4d8633",
+    "paragraphs": [
+      "Hayate"
+    ]
+  },
+  "boot.406810": {
+    "source": "8fab026affefe2cc2062f84c5e90c48709376d6473026d8e20ede786e17fde39",
+    "state": "approved",
+    "review": "924b0f832357204ed1e7704b9a736953a01f75fecc2f88e6802ca868dc16add0",
+    "paragraphs": [
+      "Giro de cola"
+    ]
+  },
+  "boot.406840": {
+    "source": "62fe3f5d60017121b9768da25a67ebdb6e2b2d585b9b7305401b121705043e0a",
+    "state": "approved",
+    "review": "d9a93f464aca35dfec4f29db7d0e65eb060d7ca71dee6b97ae03bb43378e1e90",
+    "paragraphs": [
+      "Avión"
+    ]
+  },
+  "boot.406878": {
+    "source": "13b367d388d4412bcda7f668e635d92b2eab5ef5f924e577c926a8e56e544aba",
+    "state": "approved",
+    "review": "50806b2541160b5b7e83820655a1e195f3eef3a3c2fac3805ce91e57419f81b4",
+    "paragraphs": [
+      "Juego celestial"
+    ]
+  },
+  "boot.4068a8": {
+    "source": "15ab4dd09d87f8b584be680940bf395ff39933d4d37b80c1d4e69e1b3420d036",
+    "state": "approved",
+    "review": "5055fe5f1c7957cb199b77d8a321f9f4c16a981cfb7b554c688dc9c344e8a6f7",
+    "paragraphs": [
+      "Pistola tradicional"
+    ]
+  },
+  "boot.4068f0": {
+    "source": "3cfb9599d58fec0e90bbf3f4f5ad9a1bc773934191a7baf144daf26d0dfd38ef",
+    "state": "approved",
+    "review": "56a67b3d1d625937c095bfd7aa48514e504ab02ba73e445d12bfcd7b0b4da918",
+    "paragraphs": [
+      "Pistola oficial federal"
+    ]
+  },
+  "boot.406900": {
+    "source": "6abaade4f7130456febd453632051c3560c480685c64c3773b4e3558290d5c3d",
+    "state": "approved",
+    "review": "64663242a90dd48dd1e23a0f7dcde3c97a88336ea46c93fb1811f855451bfea7",
+    "paragraphs": [
+      "Pistola oficial federal"
+    ]
+  },
+  "boot.40694c": {
+    "source": "037ee55875a94cf0abc0de179105392a4c0a0a97af80eaac628b7701eee4c0fd",
+    "state": "approved",
+    "review": "c2d9812e04ff5507d0d4f4138a3d30450080ccba11511dd78d8bdf84d8bf5245",
+    "paragraphs": [
+      "Tío Texas"
+    ]
+  },
+  "boot.40698c": {
+    "source": "77f6c1e353f5aff9d1f83279ca6bb5ae2157de6b81913b09fa103bfcc504ddad",
+    "state": "approved",
+    "review": "091c1691c19c697357affb9f8db04858053789a2743fe4ff25a39f29674f48e3",
+    "paragraphs": [
+      "Águila roja"
+    ]
+  },
+  "boot.4069c8": {
+    "source": "0d003ad03a7cc1ec117279efbabfd39b84bcd16830332ed8b4b5e19fe82e716b",
+    "state": "approved",
+    "review": "a1aadc92c07f8fc2e49955c2e184836c626fafa9d0c813007e4ea115bb26f2f8",
+    "paragraphs": [
+      "Retroceso corto"
+    ]
+  },
+  "boot.406a10": {
+    "source": "6776732fa0bb1ba562ebe23c6a1cd8ca50f1bc6a335398b0f62717cc662d429d",
+    "state": "approved",
+    "review": "a046e9fbfeadfe92dc312c008009481d3d9e7cf60ba49b7d6296e002b6f6293a",
+    "paragraphs": [
+      "Retroceso pesado"
+    ]
+  },
+  "boot.406a54": {
+    "source": "b03037fddac0caecbac4fbe5974c219ee778dc88cb6c749a75d2cd975b67a043",
+    "state": "approved",
+    "review": "91c7ca015890a87298f5822afcb44b2ba4af5fa2f0bd671d8c8934841c4a3fbb",
+    "paragraphs": [
+      "Trooper"
+    ]
+  },
+  "boot.406a7c": {
+    "source": "e26d819b03019319c65c25f66e109a4d08e5c05d7b32a3adf9fdbec17c5ef896",
+    "state": "approved",
+    "review": "be8c9271e03f3c06a6c95a65ec05065c2265b80d01594911b58d97ea438e0fb6",
+    "paragraphs": [
+      "Víbora"
+    ]
+  },
+  "boot.406aac": {
+    "source": "dbe8dea477fd033d05da09bdc76269ea3b630e88712c9b7085517ac007c49b10",
+    "state": "approved",
+    "review": "79c6f820d302b4f5fcc7873ae626c85aa75f5b7bb0bbc22ab5bb38f679410cf1",
+    "paragraphs": [
+      "Magnum Grizzly"
+    ]
+  },
+  "boot.406af0": {
+    "source": "f10622e3c368d6fe9b928839de0dde16ed611d6ec1cf167cf6a6a48a6e8939c6",
+    "state": "approved",
+    "review": "37a48c479357fbdf62531ffb005ebf1adabbde765b70e94eec15174185171c69",
+    "paragraphs": [
+      "Águila negra"
+    ]
+  },
+  "boot.406b34": {
+    "source": "e2140bad6792a5defdbabcd9ea81d4b1bf55c73f07ec79797a2e27071e03b83a",
+    "state": "approved",
+    "review": "cfd18128dda284da668fadd92cae0b983c5c9c96307178d023385e49c965f296",
+    "paragraphs": [
+      "Perro furioso"
+    ]
+  },
+  "boot.406b6c": {
+    "source": "72de09b28ffa0164cf3c22a8b16de2ca379e00f8c43c0d6e3d496636bdaac6c2",
+    "state": "approved",
+    "review": "54119bb19351c4acbcfadb253d0bca7585e67fa4d384b7f98c19e7882be42fde",
+    "paragraphs": [
+      "B.F.R.!"
+    ]
+  },
+  "boot.406b7c": {
+    "source": "6f1008e60dce5461f50b9a47e9971ee9d469049bc59920aa1229f39161fdbfc6",
+    "state": "approved",
+    "review": "88d1852a8eef7bf77ed1ae767972ce7141a8f6cab9fa41bc36e9eae7a1d51f01",
+    "paragraphs": [
+      "B.F.R.!"
+    ]
+  },
+  "boot.406bbc": {
+    "source": "f39aa152042be753a1c19d57bf29a5e62a229a22619490d8c3322c088acb313c",
+    "state": "approved",
+    "review": "d96402b43b4dae02f1bfa68603da50edc1c9d205fc9c79deadf3f3557f17690b",
+    "paragraphs": [
+      "Jabalina"
+    ]
+  },
+  "boot.406bf4": {
+    "source": "96ff93f6c77293a1187d3c6076da391a30a5f6b057af1256277395088cf9b120",
+    "state": "approved",
+    "review": "46a6570f7eb5ab2f9d87d9c5502de7231151d7d02e67047f617a8169a5c1a027",
+    "paragraphs": [
+      "Lanza de dragón"
+    ]
+  },
+  "boot.406c24": {
+    "source": "52fdeac113dab7b380596cf88062124474bd2a12155091a80ab750951d0dba28",
+    "state": "approved",
+    "review": "bc0bbd2867e87b69a2acce20bf18566ae6b9140a8ea9eed7bbed553b8e83d93e",
+    "paragraphs": [
+      "Horca de plata"
+    ]
+  },
+  "boot.406c60": {
+    "source": "04d977ff2bf84944f2474b616bf3c074020549750b430bde9ac4c9e74b3fc955",
+    "state": "approved",
+    "review": "3922260c6aa817f8e84add7db52f7a723252b7524b9599ae1f1aeb0892f7ed0c",
+    "paragraphs": [
+      "Naginata"
+    ]
+  },
+  "boot.406c98": {
+    "source": "da4b16dfceb4f8dae980da8d30ccc8612d6c27e334f28ba92534c9cb9a59bf8b",
+    "state": "approved",
+    "review": "dbdb7f24b4803b2f216243ca30ea60d6e0c83a6924316576ebc63e97c8b496f3",
+    "paragraphs": [
+      "Alabarda de plata"
+    ]
+  },
+  "boot.406cd0": {
+    "source": "e6e1411e4ff2a345780902256ec2be6c1b3d5e8022b3935a478d08411a8fe199",
+    "state": "approved",
+    "review": "5caf8e72415a76bf160fb54bdec26b8b81971dadfdac78d488187a9ace527027",
+    "paragraphs": [
+      "Pica de batalla"
+    ]
+  },
+  "boot.406d00": {
+    "source": "731cbbf4527cfb0cdf2a3cc1b5d215d640c2d324ed1f6c49c3699464125519ca",
+    "state": "approved",
+    "review": "99807b8970afdf0c8a434de20d0c6e5fb2ed9338f524a143410fe3c5884a1710",
+    "paragraphs": [
+      "Brandistock"
+    ]
+  },
+  "boot.406d34": {
+    "source": "ac341b0466db77375661f2e60c6534559aad972e2e8aae3cf934a167d31726a2",
+    "state": "approved",
+    "review": "25ecc6136b5a19eec1cd1b7adefd71d3a0f44ca9933032e296e4bf024c80f45d",
+    "paragraphs": [
+      "Russel de plata"
+    ]
+  },
+  "boot.406d6c": {
+    "source": "9456ab30d2904dacedc73eec2b6b407658f96fa12361e45739b9bb100479cd80",
+    "state": "approved",
+    "review": "f89d0aba1a88d9f209e872b5607ce0ef42c9353bc470ed33cde3d9da7e635c78",
+    "paragraphs": [
+      "Yari"
+    ]
+  },
+  "boot.406d70": {
+    "source": "7e9d85d6ab9d1337188a6a3a0d52e69e170361f5668c4b2710412953c25dd2d4",
+    "state": "approved",
+    "review": "ed7d7e246807b77fe7d2b09ad312a7e0308c39f4d24ab3f22665afae75ac4c3f",
+    "paragraphs": [
+      "Yari"
+    ]
+  },
+  "boot.406da4": {
+    "source": "ee463f5bd7bde4a28009e65abf77e1d76c09b65998fba1bcccf1a78a2a291c2d",
+    "state": "approved",
+    "review": "e4354079dd7b93c5df9cc93b203ee4d6cd0ce478400c19bf44eedd6fb936e546",
+    "paragraphs": [
+      "Gisarma de plata"
+    ]
+  },
+  "boot.406dd8": {
+    "source": "16d34dd75e14c22311611040d843f05a86c8c0850a284e9b8eaef0aef09a6c8a",
+    "state": "approved",
+    "review": "43b53c1b22e37ab244f6c1ac6657544c6876e20cb92cf702087f0d7f42a17a90",
+    "paragraphs": [
+      "Atrapahombres"
+    ]
+  },
+  "boot.406e1c": {
+    "source": "86c387bd55b0271fe474e6cc23e277730abd4e4bf76a9469aae691e33cf2f158",
+    "state": "approved",
+    "review": "a100dde92a626e7a77d316ce524e557f2374084746a0a00286528791f2fa667a",
+    "paragraphs": [
+      "Furia de relámpago"
+    ]
+  },
+  "boot.406e64": {
+    "source": "08e2036dac0303e8d082c5b0c2ef0a03d1483396f414ee624e8d7c38d288d9fd",
+    "state": "approved",
+    "review": "a9ee880e05ff75cc18b277d7af9cbe81f3e46e6f50a39e91287bb1893ea70144",
+    "paragraphs": [
+      "Batuta de caqui"
+    ]
+  },
+  "boot.406ea0": {
+    "source": "b246fd81ba1b4b64a1c9f86992ebae8a2634aa95e4e3ad78a7eb20ca6e71960e",
+    "state": "approved",
+    "review": "1d1733f95f6b57d65b896cb9df6d9644ddb47daa33a7cd390984411a54765eb4",
+    "paragraphs": [
+      "Batuta de hierro"
+    ]
+  },
+  "boot.406ed8": {
+    "source": "851faa6f23bceffb579870aed604a5d6b082f8270d7786fd3e797e6f841ad13d",
+    "state": "approved",
+    "review": "b084dee68366746a14005166db707391996d0db49dc096c57d91efff2fc695cc",
+    "paragraphs": [
+      "Batuta de hoja"
+    ]
+  },
+  "boot.406f0c": {
+    "source": "ff2a173286e468f2f15e5e185649549e5dfcc7f713656002a4a3a51705296c80",
+    "state": "approved",
+    "review": "2d05919c3acc10798013641d355deaa4ffbae5814990181c90e99af1df7217e4",
+    "paragraphs": [
+      "Batuta de acero"
+    ]
+  },
+  "boot.406f3c": {
+    "source": "35c25d4b272fb168cc781379e298dacd3aca571f0c959de6d2fe2593a571bee9",
+    "state": "approved",
+    "review": "bf2669a3f09b1812e82a7c2631791433eb04a57b9e63e0dbb58ea6ea2fb21356",
+    "paragraphs": [
+      "Batuta estelar"
+    ]
+  },
+  "boot.406f70": {
+    "source": "9d0aaa63d8c6c825d4e56ca941e1e4cb8a0831f1f88cf6aaaba06f950834213c",
+    "state": "approved",
+    "review": "dd457319d199c83bb424ee8bb827006f33c80d15ce10dadae0335c1cb4acc58e",
+    "paragraphs": [
+      "Batuta de plata"
+    ]
+  },
+  "boot.406fa0": {
+    "source": "19b706c1827bc46897432c5056c7d186ce1f52c074833f5ad2be11b1ad81b188",
+    "state": "approved",
+    "review": "e8805c07c8022ae5db459746d9333b340348f80ede6e3a7f6e62c274f32b156c",
+    "paragraphs": [
+      "Batuta de púas"
+    ]
+  },
+  "boot.406fe4": {
+    "source": "808560b8f551c7fab75833670db5b5fb2941e3ebdec398e120c86c93fa348f11",
+    "state": "approved",
+    "review": "f3694fe7eaa0671d5207d387dea44b41a6d5ba2213704424f58159a373c62663",
+    "paragraphs": [
+      "Batuta de mitrilo"
+    ]
+  },
+  "boot.40701c": {
+    "source": "96cbce77d994c61d494f88c2c1f2d48c2246751db9a975b32d149a71c66476d4",
+    "state": "approved",
+    "review": "cd7c1ad2e57ff531cc876720f11030a30c3d1395517a41735d53f026650ab886",
+    "paragraphs": [
+      "Batuta pesada"
+    ]
+  },
+  "boot.40705c": {
+    "source": "90df785af64fb79ebb87242afbf0c0919af91d5f40215154e72ffdea22a50051",
+    "state": "approved",
+    "review": "b66978071977c943c931f3ff2c52fb7a7e2d1b0d4f0a05edb34b839cc1cf6ee3",
+    "paragraphs": [
+      "Batuta de platino"
+    ]
+  },
+  "boot.40708c": {
+    "source": "4e5b0048092ab5bd00115dc58fe2d7051a153ef5ba2842773a0594245888414c",
+    "state": "approved",
+    "review": "e4c7502821f1c3d02194754a7d8300dd3bab19ceb5a84af842dfb01ea9fcd952",
+    "paragraphs": [
+      "Piedra de molino"
+    ]
+  },
+  "boot.407094": {
+    "source": "f774a575eea79f110ab03e35f90edf469d8f7a324865ad8b9f4b539507003c05",
+    "state": "approved",
+    "review": "f16f9a70775131d33ec52fee0c0f60908bd2aa6801d30c2397debd3257ff59f8",
+    "paragraphs": [
+      "Piedra de molino"
+    ]
+  },
+  "boot.4070d4": {
+    "source": "13bc4d7f39e8c468943d7b28b0daf74e16e168c0406a28e2a70a27f49633ac74",
+    "state": "approved",
+    "review": "ff8274c170017879a30d42650ad91ad232dfcab572430c9cb74c94a4726ee2a2",
+    "paragraphs": [
+      "Batuta de poder"
+    ]
+  },
+  "boot.407104": {
+    "source": "24c21ead48a3a7cd40301cc4a84682de3bb6fc20881aa56652f651b0edb5cca4",
+    "state": "approved",
+    "review": "727330ddd3b115570154504a776f28704570d3439cd40d3505c04d987fe912a5",
+    "paragraphs": [
+      "Bolsa de capitán"
+    ]
+  },
+  "boot.407148": {
+    "source": "9527698dfebe8b97c86a54734dc07c77988d61a184ad17947390015ace3af35f",
+    "state": "approved",
+    "review": "405cbdbaba311b1b392a8bc64b04d749cfce175b3b86d3df11a65ab93aaf7ad8",
+    "paragraphs": [
+      "Bolso de mano"
+    ]
+  },
+  "boot.407184": {
+    "source": "5ce9dadaed8dd24b3df2d2b379157c9561c80d2cd28395ec47649faf5bac58bd",
+    "state": "approved",
+    "review": "ef5e70b3ec0746f5b6b664c4bca0b670d306267f9b1d68c5649576918da85375",
+    "paragraphs": [
+      "Bolsa grande"
+    ]
+  },
+  "boot.4071bc": {
+    "source": "128b8fcea2abb03e3e4966ec274f2d482fdc65daba3f9c8f66cb8e6d4454f626",
+    "state": "approved",
+    "review": "21f0fad6e78e6c7bc060090957a0e7b69ffd524d544b7f4ff7739d7b81c43fe0",
+    "paragraphs": [
+      "Bolsa de golf"
+    ]
+  },
+  "boot.4071fc": {
+    "source": "e009c06ba7eb1edd8f3c68553e4b33a691e237ec2d54e9c9d9ad9be763cd2c4b",
+    "state": "approved",
+    "review": "9c24d9db676df59ddb40fa304037ffc1c1110af3284e3b3d17ce1d064efdec79",
+    "paragraphs": [
+      "Bolsa de ropa"
+    ]
+  },
+  "boot.407240": {
+    "source": "257af5229ade038b7bc67b40b100757453db7a208e430f7ac1894adb75317922",
+    "state": "approved",
+    "review": "386cfb24b35be5c8a584355f8c4a99d28dce87576eb11c8fbf59bb2541bc4200",
+    "paragraphs": [
+      "Trapeador"
+    ]
+  },
+  "boot.407278": {
+    "source": "4d27d5904a1a989e3452ba66e1bdf588d86c81ef54e46a22393ae9b0894e1736",
+    "state": "approved",
+    "review": "6339bf10fd9d94f22304a773d5d08fa569d116b2bbf139c5d21a6a5c266a94c7",
+    "paragraphs": [
+      "Trapeador de poder"
+    ]
+  },
+  "boot.4072b0": {
+    "source": "31f7b3cdecc5490ad305ac7862c48b96f276618a04a634da15d4265e658fa6f8",
+    "state": "approved",
+    "review": "415b07bebb4833bbdec7d9836a3932ca3b347eba66a31adf2c204396f644a8f4",
+    "paragraphs": [
+      "Trapeador de plata"
+    ]
+  },
+  "boot.4072e4": {
+    "source": "62adf7bb3e18b477ceb2c1b91666adc631f46c836caac7e39a885798665cb848",
+    "state": "approved",
+    "review": "5810a7731f462d477add03d885cdb941be55916921129fb3105cff57b3155654",
+    "paragraphs": [
+      "Trapeador de oro"
+    ]
+  },
+  "boot.407318": {
+    "source": "302fd24c1c7773a2f515ee33a30b02c80c7dd9e25e48cf10d60fb8c7865b2c08",
+    "state": "approved",
+    "review": "ff18a00a798a9b65e2179ad1859b3057b9d44738b8dd41015e753d84069ca547",
+    "paragraphs": [
+      "Trapeador hiper"
+    ]
+  },
+  "boot.407358": {
+    "source": "f06392fc12b88c36192b1f0550189bff6f3f7e2164d87b3536e9706168bbec2f",
+    "state": "approved",
+    "review": "501db1f7d1e616ebd9e98419c641b5f0c00de8f01346098110bb681507a2da02",
+    "paragraphs": [
+      "Trapeador estelar"
+    ]
+  },
+  "boot.407398": {
+    "source": "03f5e135013c840d95170b1b1a30462148bd83cd80f66c46c92b5eccd0efef53",
+    "state": "approved",
+    "review": "6c48e9a0c9dc70d1fa9496f52e721d1687f6c2732c27e519f44bd0477082c44f",
+    "paragraphs": [
+      "Cucharón verde"
+    ]
+  },
+  "boot.4073d4": {
+    "source": "035c6d8e56b6131474e498d9a1bc574aec2ad9ba825b09ef3cb4fe36b91a20c9",
+    "state": "approved",
+    "review": "24774b21782598784c701644025b811879d9a1dcfcd0ddc758c0924c873b48fb",
+    "paragraphs": [
+      "Cucharón rojo"
+    ]
+  },
+  "boot.40740c": {
+    "source": "4bceee2080a41af0c2a30d7a62729137f48f05b609bf74de7f5f967c8ba68268",
+    "state": "approved",
+    "review": "dae538c77deffa75f2d627ec1a18cf3a3820396afa14f0580ae28bcbdb1d9578",
+    "paragraphs": [
+      "Cucharón azul"
+    ]
+  },
+  "boot.407444": {
+    "source": "8a77c052bd687e02a9327ebe5a1dca0c3ff4d5068f30e902f21298e63c771c83",
+    "state": "approved",
+    "review": "ba142fbd866eb175cb45042d01dd3f139b0fd6b75d597dd1a688dbfba301bed5",
+    "paragraphs": [
+      "Cucharón mágico"
+    ]
+  },
+  "boot.407480": {
+    "source": "4d0956b275c0e49c8f881e26f221312f4e6506a29d8e2502f3a3b474588681d1",
+    "state": "approved",
+    "review": "73688caa0887d2853aeeeb2fd7db8c7780343d8bb86e0d05db752c8d8a2c52fe",
+    "paragraphs": [
+      "Cucharón maravilloso"
+    ]
+  },
+  "boot.4074c8": {
+    "source": "82d6a0dce23561c3f27263356afd91b22fb80fc5e91bb2d222c249ed3cc7f2b9",
+    "state": "approved",
+    "review": "d38dc1a89b9378540bdf75e1fe4e52c0ce214eecb8db44b837a9770bc6346a6a",
+    "paragraphs": [
+      "Los poderosos caen"
+    ]
+  },
+  "boot.4074d4": {
+    "source": "b2177c150f9970190a156ce74eff2f5f4586787eef61f8108ec5d4ba0a78ef06",
+    "state": "approved",
+    "review": "9aa0909cd33d20d7f7f2be0f268d895e357e9256b98c488ed7752a777f16980a",
+    "paragraphs": [
+      "Los poderosos caen"
+    ]
+  },
+  "boot.407510": {
+    "source": "1a1ef50af2426263064adbad4dc81dabab31ff5bd229fd06cedb90f3477eb232",
+    "state": "approved",
+    "review": "d81b8729a3dedb82ff23f3f4c94427362c1a06fc68afa427caadd03b5fea74ca",
+    "paragraphs": [
+      "Hoja láser"
+    ]
+  },
+  "boot.40753c": {
+    "source": "d5b865e2ac03150e90733422197724a16546c1fe89f81af38e16bf6fbee97e37",
+    "state": "approved",
+    "review": "003dfaeff16a6f0635276d1d4c552306b7bdd4c2bead2038af701d2e85b7b3ab",
+    "paragraphs": [
+      "Estoque sagrado"
+    ]
+  },
+  "boot.40756c": {
+    "source": "a967a8be1a6fe3e59b8b7561e2cced077db2622a07135f98060ebfd783ed9fce",
+    "state": "approved",
+    "review": "bc119c2b533b993f9856db682741c13ca70b0a61ae89a3a1201ecc9f954b3ff0",
+    "paragraphs": [
+      "Alfanje"
+    ]
+  },
+  "boot.407590": {
+    "source": "684f0f4aab9ea16407ef660f7d77121c7d0a1d42548d1a5b016763506e1b691d",
+    "state": "approved",
+    "review": "792f6cf79e9989f930967481c384c59049e37d1107f86b1f99406840f46ce385",
+    "paragraphs": [
+      "Espada de platino"
+    ]
+  },
+  "boot.4075b8": {
+    "source": "ab55f709bddf48cb381a82990053d9a6a3d7a6c30ba8134bfe081d5f046fb6b7",
+    "state": "approved",
+    "review": "3a603dcf391bf525480c7b792f44049717da1ab3cc55dbe7538fe6a70c087d7a",
+    "paragraphs": [
+      "Shotel rúnico"
+    ]
+  },
+  "boot.4075e8": {
+    "source": "411fd9f2341d7195e5d28ca2d0218ff37f59aa8ea81db50168ff6a77be732248",
+    "state": "approved",
+    "review": "6a504376d7b9568bac42475d5c83a272037c81ff6885710b05bb58f1bee10ed0",
+    "paragraphs": [
+      "Espada rúnica"
+    ]
+  },
+  "boot.407624": {
+    "source": "639432aaa5b3ea7a0bf978df228511199707683ec9e80ac17eca804d53719ea4",
+    "state": "approved",
+    "review": "5c11b9efaeaccb60548533af7ef74ef898371d4011e48d21107cb8637de7156e",
+    "paragraphs": [
+      "Gran espada"
+    ]
+  },
+  "boot.40765c": {
+    "source": "f085d02653dd6e37c41437d56af2a2d5a1156f5ed3b9ae0dea7ee8cc7739e792",
+    "state": "approved",
+    "review": "67cbb9b7378011ae481567797c2c8d903dd3c52889640f24945dae25096f137a",
+    "paragraphs": [
+      "Espada de batalla"
+    ]
+  },
+  "boot.407688": {
+    "source": "41064b448ba22d0ed4297af23b842d8899bb2bfa5ab14e15281ae21e894a96db",
+    "state": "approved",
+    "review": "348ebc1a722c568e9e0e22637ae66579b1d54b35fc03c555e8d75a61adf28dd6",
+    "paragraphs": [
+      "Sable de mitrilo"
+    ]
+  },
+  "boot.4076b4": {
+    "source": "ab9249d678e50c62e368845ed27b9c745b3027a896425b4832fd5fc61bcb4597",
+    "state": "approved",
+    "review": "4fc50302afd44396a2a5aae2205a2c272bfa4b452d34d5ba197893ae2097b2e7",
+    "paragraphs": [
+      "Hoz mortal pequeña"
+    ]
+  },
+  "boot.4076e8": {
+    "source": "502ddb3d5603db87cbf899a68dbaea3fb170169071d485d8c6cab8901d4a48b0",
+    "state": "approved",
+    "review": "357508d6ad3933fd66542d14d714ae0c8ad12cdff6d9ce5a596bd209e8112c4c",
+    "paragraphs": [
+      "Sable de caballero"
+    ]
+  },
+  "boot.40770c": {
+    "source": "634cf230dd764818dfc21c65dc93713c35a9dfad6affe482bfb471e6860d55e2",
+    "state": "approved",
+    "review": "67f55879221def069911165078a5c871f348cb1da87437987eb281abffa7f17d",
+    "paragraphs": [
+      "Cazamedusas"
+    ]
+  },
+  "boot.40774c": {
+    "source": "b4e43280355a27719cd862592dcc7a9d68f4f86cfa5bc307faa199e6064feb69",
+    "state": "approved",
+    "review": "85caa967bb54d1411960012381cff37844d8e0df6f8ebfe777b2e9d6bbf58e48",
+    "paragraphs": [
+      "Escramasax"
+    ]
+  },
+  "boot.407774": {
+    "source": "fbdd9f2f88a357e7136c9575465f1f7ffe7773a0afee957912f845078614722d",
+    "state": "approved",
+    "review": "87d7ba8c17fab50994cef6e66a61f1a8a8d879caec1bbcf70af5ee7752dc4f60",
+    "paragraphs": [
+      "Espada voltaica"
+    ]
+  },
+  "boot.4077b0": {
+    "source": "d8647e10056b9a395a9003b5d09fab0e98578b5b626feb6f962f2a46552af642",
+    "state": "approved",
+    "review": "d01b8a4d57feb5bf2280fead46724d46f7368d3086a9405be1628631ec6fe28b",
+    "paragraphs": [
+      "Tijera excelente"
+    ]
+  },
+  "boot.4077e4": {
+    "source": "8fda17773c06c0a2828800da85d83baf910f3b6e7473c7ee909f12a0c9c9d913",
+    "state": "approved",
+    "review": "833ead93097ef963672dd29eb307f9f0d34053ad006c6f47392c2647516dd1b5",
+    "paragraphs": [
+      "Cuerno de unicornio"
+    ]
+  },
+  "boot.407820": {
+    "source": "903a594fd3234db7d6f0b90376c07e75d1cca61da6f381eeda9156a24d922d51",
+    "state": "approved",
+    "review": "dc9ced7dda0ce52227c51a26c70b6e3cda8307dd5f18abf4b1118d6070c69ea8",
+    "paragraphs": [
+      "Kastane"
+    ]
+  },
+  "boot.407844": {
+    "source": "453d1e5f6b76e67e79dc049aa6cf4b24d878cd4f76d06be0da9fad2ff5e4a20a",
+    "state": "approved",
+    "review": "b49e6ffe2e467923e44fb82bc524903e728cf68a94d32f321493c823279eb1cd",
+    "paragraphs": [
+      "Endimión"
+    ]
+  },
+  "boot.407880": {
+    "source": "3b7f07a1eed5106d296a7668cc008895dd87160e60d9fb70c8100d863f6b7145",
+    "state": "approved",
+    "review": "925a3399f10e2d73d49e941e8379162907d01f8702dfd205679beb5dc5247efd",
+    "paragraphs": [
+      "Espada perforamalla"
+    ]
+  },
+  "boot.4078b0": {
+    "source": "7f7c41139d3840ad6a73684b7862761f1d7f2c187a3d1220eacbc48ec07cd04c",
+    "state": "approved",
+    "review": "6c1ae0c6e2378c22e716619277f03d7f1fa9735ab46570118ee6fc8ad8762146",
+    "paragraphs": [
+      "Espada hidra"
+    ]
+  },
+  "boot.4078dc": {
+    "source": "8039973b682a5fcc5b83075c6f88b842edee3c2a388d91517c50956f26364019",
+    "state": "approved",
+    "review": "f64816c23dbf78d2453023d01f77d75100b17060d99bf133e52960cc0a3b4ee0",
+    "paragraphs": [
+      "Perforamuerte"
+    ]
+  },
+  "boot.407910": {
+    "source": "d23d3eebfb65184f0ecb0d85d1a9184e54f32a763bf579549166994932af0467",
+    "state": "approved",
+    "review": "36b22481bc84a49bc5c5bea33dc82e78c0de04d30bb2bcb100fab271179384e8",
+    "paragraphs": [
+      "Juicio sagrado"
+    ]
+  },
+  "boot.407944": {
+    "source": "3c57ee966a337d5b88ee6e3cb5263ff289c64e5a37243426bdf93592ca20927c",
+    "state": "approved",
+    "review": "c8275fc5aaca99e7a11b68162a8abb79e31e7753fc7b7ae060c06d0a2a3fb6d6",
+    "paragraphs": [
+      "Daga sagrada"
+    ]
+  },
+  "boot.407968": {
+    "source": "04b9b7e9fa09264de8a3e6af435d1147129bcd2c344a5f7b0aa838d2192c3557",
+    "state": "approved",
+    "review": "e92ce02d8192078ff42be1057efdea197572fe46b5b00ec6fdac386f47493c1a",
+    "paragraphs": [
+      "Cuchillo de batalla"
+    ]
+  },
+  "boot.407994": {
+    "source": "26310d3a8fe1746bd0bc1105e53f4d8f8a3bfe19f2408209acd0ca75751bb3e5",
+    "state": "approved",
+    "review": "262380b5d267915c67bf4c200127bef2353eb353ca37e4b882bd55539a349840",
+    "paragraphs": [
+      "Wakizashi"
+    ]
+  },
+  "boot.40799c": {
+    "source": "3aa04e0cc89ba1432f44a9552ce5f93162177a1b5307fd36deec2382396fc2f1",
+    "state": "approved",
+    "review": "7df9dd449bfad1aadca670b15c99ff48094488cca4ef61fd573130261e6d3bd9",
+    "paragraphs": [
+      "Wakizashi"
+    ]
+  },
+  "boot.4079d4": {
+    "source": "80b5539f096e3dcc49ae0a89b42261013edd115b533c0bb0014f8b3408737b5b",
+    "state": "approved",
+    "review": "a976513d4b8961f52fb08d20f2abbaceab40387a346a57f15ef210fe0756a3fa",
+    "paragraphs": [
+      "Cuchillo de cazador"
+    ]
+  },
+  "boot.407a0c": {
+    "source": "dfa3cb77e1186d3e0b5816a7a7f8e79fb49ec893e7c4fae477fcccb8532ba5b9",
+    "state": "approved",
+    "review": "545f6bff31e25305f89680c1f81dcb0a99c5cc78383534e597c32b8bdb0c8445",
+    "paragraphs": [
+      "Puñal sagrado"
+    ]
+  },
+  "boot.407a30": {
+    "source": "356a3f359f7e198a4e3e8f00f39ad575cfb8e9b1877c12d8732b312eb0580fcc",
+    "state": "approved",
+    "review": "7c2281b01d2a4b14260f0eaa5da1d3652fdaff1823a3e5e7018067f78134df3a",
+    "paragraphs": [
+      "Cuchillo de platino"
+    ]
+  },
+  "boot.407a5c": {
+    "source": "b58ac4d1f56edc0d4c61eb7316501345287ad29cb41b7140bce483162b83cb2e",
+    "state": "approved",
+    "review": "d5adbab1a6a172c1bf8acb9ae3fe5574fe2c3f84fffc764ff542dd35628af78a",
+    "paragraphs": [
+      "Kris fantasma"
+    ]
+  },
+  "boot.407a8c": {
+    "source": "3bc56ef37785c2945987771f2792711b6d84090d6d595a93fcfedfab501b9685",
+    "state": "approved",
+    "review": "f89cfcd9bdb4b9f33ce6792114bd4c14e36b021da80c79f3d80b49814e64c65b",
+    "paragraphs": [
+      "Cuchillo mecánico"
+    ]
+  },
+  "boot.407ab8": {
+    "source": "7c31a098782691612f1463935aed0227a8464c4364c14b8438fe555fb492c3e9",
+    "state": "approved",
+    "review": "f89e5b0c685341360629417731db7118f7f943a306edfc3be950e90c4e025d8b",
+    "paragraphs": [
+      "Colmillo de dragón"
+    ]
+  },
+  "boot.407aec": {
+    "source": "8c0745fbc7e023890f5a6a0e582cab1297858a079d81fcd1cc7c284dafed7d46",
+    "state": "approved",
+    "review": "4716451b04ded28d2318cef23f43a45321c95ef0d88349cf80beecd07c374336",
+    "paragraphs": [
+      "Filo de Atlas"
+    ]
+  },
+  "boot.407b28": {
+    "source": "79294647f90aec4651a6a7b222902d80c8586e9dfa75f3c46f081412251af5d4",
+    "state": "approved",
+    "review": "8af6c2e33c9abe9c68d92cb1cdc48aeb22cf883d78b9efe8e72d9bd1eeead42c",
+    "paragraphs": [
+      "Púa de hueso"
+    ]
+  },
+  "boot.407b58": {
+    "source": "0b15069a8b54e4290a8804f724856ed677f5528f0e5f376dc923e9f5709c40c5",
+    "state": "approved",
+    "review": "da42bd801ca1eb0345ea5de59e9aa1976583d4158b199bd747be86a2fab83097",
+    "paragraphs": [
+      "Daga abrasadora"
+    ]
+  },
+  "boot.407b8c": {
+    "source": "afa0c1044b1ea0975fbfa540aacb251a56d134bcc4ae745022006e043a9c7a24",
+    "state": "approved",
+    "review": "254045b0bc544b33dedf4762e2d254031494d03461f9edf005123e171f305e9c",
+    "paragraphs": [
+      "Gladius +2"
+    ]
+  },
+  "boot.407bb8": {
+    "source": "1e578b52ea1e9bc62b7b9c7f269d6afa33e3c838d1b4cf61172255c4cb843dfb",
+    "state": "approved",
+    "review": "9d2b42ea0689ae31d36d23881e15ac9419eb8e48f24ed0c952abeaa714eb526e",
+    "paragraphs": [
+      "Filo glacial"
+    ]
+  },
+  "boot.407bec": {
+    "source": "d385542baf016ef68594f75feeea8672160066a4b411262e55401aa2cdd8c41b",
+    "state": "approved",
+    "review": "2377fff66976f94b3bf4ef955c07b609c0df63668e6910f674d86cea0b9a8414",
+    "paragraphs": [
+      "Agua corriente"
+    ]
+  },
+  "boot.407bf4": {
+    "source": "1b88e3bad807e8c5c9c5f31a901356235f15e1174ae6866bf92b7d93ea99f1ce",
+    "state": "approved",
+    "review": "534975933654711ffc96ccc73c52c4fefa76b70b578f97d7f8f2aef4201ffba7",
+    "paragraphs": [
+      "Agua corriente"
+    ]
+  },
+  "boot.407c00": {
+    "source": "39c8a5b5591f0b0b3c06f68a213dd6f2ca4354e8cae9c1db64b373b08d446430",
+    "state": "approved",
+    "review": "1d5247ea2dbb090ab3f5410a92aa01cb568a5af0ec747e22e03717cc5c6dc891",
+    "paragraphs": [
+      "Filo doble"
+    ]
+  },
+  "boot.407c30": {
+    "source": "e281a44f40822fb15c53485d9271458878a16d9c4b5786c460c53cae83085c4d",
+    "state": "approved",
+    "review": "863dd73910f50df91aa5341db31be1dcc4492f37fdd682e3dd2ff90acbd89120",
+    "paragraphs": [
+      "Hacha de batalla"
+    ]
+  },
+  "boot.407c50": {
+    "source": "f917700c41c844718a25150cd1434b2288a15cecd0f14862e81367ce8c98e465",
+    "state": "approved",
+    "review": "7f8da8ff47c8a70e6f7e3dcb0fc80f1a69f0dabb14c0afae25089dc5ec1f5228",
+    "paragraphs": [
+      "Mazo"
+    ]
+  },
+  "boot.407c64": {
+    "source": "cf0e65a7cda312540648a5f2662dd4b7c0f2b67929cf994b89c8a52256ccf9e5",
+    "state": "approved",
+    "review": "88d5021d692d5dd337332de6693acf9b0cf1a7f00fc4729ef0341bddc0baafa0",
+    "paragraphs": [
+      "Hachuela"
+    ]
+  },
+  "boot.407c90": {
+    "source": "9aed182d7a422c2182b3897536a741b6b731972882dc8f8a6ec62db32f8eb821",
+    "state": "approved",
+    "review": "a4e3e263932affb3528fa6ec3a28eab52a663d64f2bf2c9d2a6e924b8f455fb0",
+    "paragraphs": [
+      "Hacha pesada"
+    ]
+  },
+  "boot.407cd0": {
+    "source": "ada9ef67a9c2689125fa711aea1f8ba67e99b60d4750ab5f0963f84fb93eb53a",
+    "state": "approved",
+    "review": "8127794cde1f51b00519905c566151b0018d9a59ab88003cf1e055dbde86e675",
+    "paragraphs": [
+      "Tabar"
+    ]
+  },
+  "boot.407cf8": {
+    "source": "5aac7f4f109861158be4719c54ad6c5e638ca37c850c91999fde2d349ec3a469",
+    "state": "approved",
+    "review": "4cf7e8432fc3226942be5fb5c76523badb9833ada22b65224e6678bc2a29358f",
+    "paragraphs": [
+      "Hacha de ogro"
+    ]
+  },
+  "boot.407d28": {
+    "source": "b0672732dcfdf71bbddd866d2b6c2ff07e9ee269527af2fc95086ebecf3fd161",
+    "state": "approved",
+    "review": "2281991edea3935c8df9d890be395eff4f2864a6a660f39a9b7561aadd86035e",
+    "paragraphs": [
+      "Hacha de púas +1"
+    ]
+  },
+  "boot.407d5c": {
+    "source": "d99b1d815927a83913c0793bce7a73e4fd6898c49db38d58286a35fe54fec4a9",
+    "state": "approved",
+    "review": "6259a6c9f05b98728699b315d2d6ba9057c372bcd594a977b9953e9b54ee00a4",
+    "paragraphs": [
+      "Hacha de pico enorme"
+    ]
+  },
+  "boot.407d9c": {
+    "source": "524b7805c79f5dbc529d2e3fd12a19d07e74893cc9c28a89d7e3b90fea11cafd",
+    "state": "approved",
+    "review": "aa148197d7d8e461d775a5f6e609d4c1c403baaf9158ffa2429f9dd9161255e0",
+    "paragraphs": [
+      "Hacha antigua"
+    ]
+  },
+  "boot.407dc0": {
+    "source": "806cc1c5af85e724fa739455c1ffd95f4f5a0ab4fa7c69df714bbe094493b87e",
+    "state": "approved",
+    "review": "d46e82623130a0564b197f424cb47c9f19449deeb33a20df4c32e911e9066264",
+    "paragraphs": [
+      "Hacha triple"
+    ]
+  },
+  "boot.407df4": {
+    "source": "ac4af1b614da8a387dd7eed5bbc565f2a847104353f8d7b8810a2334358c9814",
+    "state": "approved",
+    "review": "187ce176f7762e878d5eb355abda20c9228d7aa362d3c65056fd3546140cfac5",
+    "paragraphs": [
+      "Pico de batalla"
+    ]
+  },
+  "boot.407e28": {
+    "source": "e2a50d1bfb24927b9b6c8adea80d36df5433b1c2dfbffb1c6a093dc8bdebf6b9",
+    "state": "approved",
+    "review": "12409f0d785602baddffaf0a1d92b997a597dcf4edfd384dcc155de6eb3573fe",
+    "paragraphs": [
+      "Martillo de púas +1"
+    ]
+  },
+  "boot.407e5c": {
+    "source": "1b617cb626d25a300dd9f6a08adadaa758971b942323b2ef943d7a27eb8f134d",
+    "state": "approved",
+    "review": "bc2aa5ea62d1090f0bad551daf0a08fe1682155c239c5358671c4c2569e3fd06",
+    "paragraphs": [
+      "Laberintos"
+    ]
+  },
+  "boot.407e88": {
+    "source": "929a275396c96cd491591c2cd9ced651410d43cad356de3ff578bf6ddce943eb",
+    "state": "approved",
+    "review": "7ff088cf8ff9cd5376de07a59a56f253106721ffb0bcf6c67d290f5106a1d45f",
+    "paragraphs": [
+      "Martillo de ogro"
+    ]
+  },
+  "boot.407ec8": {
+    "source": "79b532c6ba894630ae72020c4ced0885f5a9e77319e272543aa3f40c4d1a2059",
+    "state": "approved",
+    "review": "8fc39fa7cddec8527a9ad09893902324cc5f17153058a6690f0de2c56fe7a805",
+    "paragraphs": [
+      "Concha de cuero"
+    ]
+  },
+  "boot.407ef8": {
+    "source": "e88d301bd992173fb72b0ce21fc17d1c8cbc3b1d258f8af5e668b3cf4f08cc9d",
+    "state": "approved",
+    "review": "e447da5687f1d97f5753a3f11495b6316c50cd5b454813fd61512d19382cb340",
+    "paragraphs": [
+      "Puños de beneficio"
+    ]
+  },
+  "boot.407f38": {
+    "source": "9be77633f96e21d11f77180e1c0f38adc361d86732ebefe46da2f214581005b7",
+    "state": "approved",
+    "review": "043281236840709dabc6d8b9f88bc1e8553a4abb409ff416532231fa961340c4",
+    "paragraphs": [
+      "Concha tachonada"
+    ]
+  },
+  "boot.407f7c": {
+    "source": "024c3a1521d5505a12e90f7ea68759bcd77f134f5f26436578ed79fc6e342cf2",
+    "state": "approved",
+    "review": "06a8d74ad9282cb7be46c8041743ac77c0a72df609fbd306a2450ffb71d344fd",
+    "paragraphs": [
+      "Concha de poder"
+    ]
+  },
+  "boot.407fac": {
+    "source": "d5c2ba0c19e533fb2ac72a0da289a29ff2fb1ee0d8f07ada6eb226ce91b05e3a",
+    "state": "approved",
+    "review": "3263050079b3a493aae9580951b3c33f392555060dc5ff6874dbe1e651728d3a",
+    "paragraphs": [
+      "Concha de cadena"
+    ]
+  },
+  "boot.407fd4": {
+    "source": "d5cfd5c6042462a8282c7a30f8eb32d8842b502bbe5a018655358620f986950c",
+    "state": "approved",
+    "review": "2b43d314f03eed6de5126fbeb9fcd18911d29a8b403a21418363d84e11ec1ff6",
+    "paragraphs": [
+      "Concha de hierro"
+    ]
+  },
+  "boot.407ffc": {
+    "source": "238ab4901fb633d65ad994e572094403e95821398845f5d7fc20587156e4c663",
+    "state": "approved",
+    "review": "7fcd329b3c70aaceeea9b2a9f73a8bc36bef10d03bbff6055253c2240d768ca3",
+    "paragraphs": [
+      "Concha de agujas"
+    ]
+  },
+  "boot.408020": {
+    "source": "538f8354bff39df9f21babad29977949e1579e9ef97b7b93474aae9fdbd4b00a",
+    "state": "approved",
+    "review": "49b4a23d2c9ae703709ba24c22f212bc823c1a5a6269a7d00d2c2226817f3d5e",
+    "paragraphs": [
+      "Concha de oso"
+    ]
+  },
+  "boot.408048": {
+    "source": "e0c76912e81840fa14b0b1fac61d09270abdad2d31cf9901f637bc66217cf7e9",
+    "state": "approved",
+    "review": "d06a5ed84f05216c07847bc856588c15ac4dbdf34f79eeef06bd703d89e610a9",
+    "paragraphs": [
+      "Concha de plata"
+    ]
+  },
+  "boot.408068": {
+    "source": "8af4278f3822a83076f826421073326317a7eb8613ae1550ab32fa7e84a3faf1",
+    "state": "approved",
+    "review": "ffb9a05793d4aa80b64b76676206038307ef64febf3fdd12463212f8c0b64d4c",
+    "paragraphs": [
+      "Garra de grifo"
+    ]
+  },
+  "boot.4080a0": {
+    "source": "572cc92e1fc962d706778f1ab6fcd912b15e070f6d8b60a86f3837caea4a9cb7",
+    "state": "approved",
+    "review": "c123826c552c347fde848aa1179eb0c01961ba38f3cd572c7780e61cab0da969",
+    "paragraphs": [
+      "Concha de oro"
+    ]
+  },
+  "boot.4080c0": {
+    "source": "37276dd76613f67e38369cc65b8322d1713dd7ffcfe1a954bf1736063e634d26",
+    "state": "approved",
+    "review": "0de1170f09d47769157dda4368fbda4257e9709c52c6a50b66ff9d6e27e154d8",
+    "paragraphs": [
+      "Rey león"
+    ]
+  },
+  "boot.4080cc": {
+    "source": "274607528839aa36a551ff1d079555824d3be85cc825c422a81b82fd56896c32",
+    "state": "approved",
+    "review": "73bd9aa9377a86fe49274a92ecc0fee6e132aa3b3030a87a254e8256bd7b8731",
+    "paragraphs": [
+      "Rey león"
+    ]
+  },
+  "boot.4080f8": {
+    "source": "bfea192704c0ec1d60fa730e126deb486095cfd8a0e54d39c9dcce40726bddd9",
+    "state": "approved",
+    "review": "72548d92d2ad04eb8daf1cd7e462f2568141f5198a5051834d129d26d31c5f10",
+    "paragraphs": [
+      "Concha de mitrilo"
+    ]
+  },
+  "boot.408120": {
+    "source": "b9cf8de5dca32b8d206cef9df4de306d80276467756eac0680e6fabfa0251993",
+    "state": "approved",
+    "review": "204c607f9d04e78577d14b926a5ceb483152da428386f535c29ec21ffb01f667",
+    "paragraphs": [
+      "Puños de batalla"
+    ]
+  },
+  "boot.408154": {
+    "source": "f9f0db5279e55377dc29acada98d7946c4a2de1a6d3278e05ae8a3f56b7ed001",
+    "state": "approved",
+    "review": "4cead4d7a5621055e5d831a8d13f47c465765cb261614c4a72346dede7b07cb1",
+    "paragraphs": [
+      "Concha de cristal"
+    ]
+  },
+  "boot.408190": {
+    "source": "6628ccd0a6f97b462b8ea4cbb24b4a105aa156cde0c32dc16c0a03c257d7f7c4",
+    "state": "approved",
+    "review": "95104cbfe50166dbd61dee9974612f9b08dcc39acbfa97d0c44aadb7c7e877fb",
+    "paragraphs": [
+      "Bola demoledora"
+    ]
+  },
+  "boot.40819c": {
+    "source": "d629087f0b0df07ecdd21226eefa08a5a490305ea71c0629e1bb6fc36fef18d3",
+    "state": "approved",
+    "review": "94db7f55640675e7843bea20de4c8a92c4c6a95e5757574a4fa8d761cb6dbd17",
+    "paragraphs": [
+      "Bola demoledora"
+    ]
+  },
+  "boot.4081cc": {
+    "source": "113cdfcfc6d03fcee8a51027efe14e1324fc258fa46a96a5019ceaa94358058d",
+    "state": "approved",
+    "review": "0e78701c2b5736b214e519623034849deb3dd02d643a8dae8a3ad996a9476e81",
+    "paragraphs": [
+      "Garra de triple filo"
+    ]
+  },
+  "boot.408214": {
+    "source": "2892f6f93a25079f4797ff2dec4a797e1876aa0734dc86cf3384aaaa4cb05561",
+    "state": "approved",
+    "review": "980c4d877f686e2cb770400935cdff9a7ec3708b9a0066db2a2f22b385aaa54f",
+    "paragraphs": [
+      "Concha de diamante"
+    ]
+  },
+  "boot.408244": {
+    "source": "2407c795fb280006fc5ef5435fa48963db0fa55c944ee95aceff15753b40a47a",
+    "state": "approved",
+    "review": "1dfc4a0fd6edbe5c68741124e4586209c167c3f5bc6a36fc50231b998bbe0062",
+    "paragraphs": [
+      "Lastre de duelo"
+    ]
+  },
+  "boot.408274": {
+    "source": "2833fa9f37d6750b05ca56cf0f6b1043d32d6c7f9e4bf18552ff316543703e16",
+    "state": "approved",
+    "review": "b302cbc0fb7159f9207261359b2eddb2380e92f2fc5d709c13f929a8926af302",
+    "paragraphs": [
+      "Puños de chatarra"
+    ]
+  },
+  "boot.4082b0": {
+    "source": "4687501a4ebd620bc6b307cd7da3e31735d4946db57db4cf3926d1102ab29807",
+    "state": "approved",
+    "review": "8c099bf93d0598bf7dd7f4f26921c734bdbc2b694fff5a0f7a42a43566801712",
+    "paragraphs": [
+      "Bastón árbol sagrado"
+    ]
+  },
+  "boot.4082bc": {
+    "source": "0ac55d3d48d298e25b217f3b38868060bec23c6b40aae0209ff7c41f988b43d1",
+    "state": "approved",
+    "review": "3d02861eb823fbc6590853b37492a8e85cf03907dd66d30b09afb414949958eb",
+    "paragraphs": [
+      "Bastón árbol sagrado"
+    ]
+  },
+  "boot.4082ec": {
+    "source": "c98b42957133372816411aaaf9788a2e7cbdf706cd0082de5849057b7a6b7088",
+    "state": "approved",
+    "review": "47b3639dc72178aef4ef2c61faf9df3d3fec439bd564dab811024c7971e4e5ca",
+    "paragraphs": [
+      "Cetro de batalla"
+    ]
+  },
+  "boot.408320": {
+    "source": "a67eecd046343a1de2fc38dc2093a2494fa7e6fee87889e1a197bcc1566338dd",
+    "state": "approved",
+    "review": "34491a56ff0d4de35b29b2ae2f51c59fa64331c2ef6c23e9126983d017b52ca8",
+    "paragraphs": [
+      "Bastón de batalla"
+    ]
+  },
+  "boot.408354": {
+    "source": "7b2e279ff204b292a9a7457e60ef73b6e8b11bea12ac89353c1c53d7c28bd36d",
+    "state": "approved",
+    "review": "dec8762efc6258e15b96033f25029b89c12b975649cc0f3726d52dacc6bc5d2e",
+    "paragraphs": [
+      "Varita mística"
+    ]
+  },
+  "boot.408384": {
+    "source": "7a91e058d6b335887732eb9786de7ee0c09a4f5dcfb807fea6570da9ceaa40cf",
+    "state": "approved",
+    "review": "7f9f2a9b9d949711937befbaa977d84c003986723f4a9bd187d1b066b9449515",
+    "paragraphs": [
+      "Bastón de alto clérigo"
+    ]
+  },
+  "boot.408390": {
+    "source": "e66bd822a219d0cf74c256503f14cc2b48c96c0ce8908ec7a2606a3ff40ff5bf",
+    "state": "approved",
+    "review": "c4fdab5b4b4211c2f56a2cbc63ebfda3b0f8aaa7c7292eb7a5e60dfdea44d6ba",
+    "paragraphs": [
+      "Bastón de alto clérigo"
+    ]
+  },
+  "boot.4083c0": {
+    "source": "90c0bac5b2a736958cbe733a64e7ef9ad524000eed1cc8d4a8ec4cd20cd03335",
+    "state": "approved",
+    "review": "74633c7a3e8aef9cc9ff00fb74df414f8fd359dcbb15ea59ec1972f05ae67bbb",
+    "paragraphs": [
+      "Vara RC"
+    ]
+  },
+  "boot.4083cc": {
+    "source": "2ae55f2563c78572e07f36e9ee2679204d3355a375850d3d8c2bc43c500692bd",
+    "state": "approved",
+    "review": "45a4e0873569b2e912a8e88d06215bd47ae7e25b9030fbae7c2febe018fe7254",
+    "paragraphs": [
+      "Vara RC"
+    ]
+  },
+  "boot.408408": {
+    "source": "bd3f90e5989f3359987d19a84d3f204f7e5dbeda918c058f7b6f45061712ea02",
+    "state": "approved",
+    "review": "2bf13e3570fecfa3ac9cec2077235ac2399ee1a8211f6aadf90a6ce488a355f7",
+    "paragraphs": [
+      "Varita fantasma"
+    ]
+  },
+  "boot.40843c": {
+    "source": "205cf6144ff54f22876ed12bcdb31725b0c0c5f3397d6215f1e84720d269b4f6",
+    "state": "approved",
+    "review": "fa56598cd2f6f960595c5ecf341e8a2a3df8c2019421624947c98e2f48fe534f",
+    "paragraphs": [
+      "Vara de mitrilo"
+    ]
+  },
+  "boot.408460": {
+    "source": "223dddb384ccbe2e383e9aab906d29cb2c052cf7432fe4de89c83becfc640ffd",
+    "state": "approved",
+    "review": "35f61d6835ef834064bdd5714d467b461d7bfb8e24242b832f20672d927bf40f",
+    "paragraphs": [
+      "Vara de orbe mágico"
+    ]
+  },
+  "boot.408498": {
+    "source": "b3a7c7eefeef076710103e95bfa14219d746b9d444d46df2e290588c68b76429",
+    "state": "approved",
+    "review": "e69234102e9798a3117013cdf899714f7d9214c8aff29cd4ecc2b5aff8432986",
+    "paragraphs": [
+      "Cetro de mitrilo"
+    ]
+  },
+  "boot.4084c4": {
+    "source": "f308016008846f2f42bd9dc0f1b529dfcd7fdaf2f78047a52b8e0bb564752da6",
+    "state": "approved",
+    "review": "fcd6125d64256e3e5f94e6b57c79722a9b87bb3f3e36246d441d79a868e76f40",
+    "paragraphs": [
+      "Cetro de serafín"
+    ]
+  },
+  "boot.4084fc": {
+    "source": "f1539a99f97f1dfae4c7d47a93e2f65e03d9438f07e3f22ff1b25238b09ab242",
+    "state": "approved",
+    "review": "aacda6d8cee8a370b2420e83712d360871ef320e770fe21fcd7ee7b259a3ff55",
+    "paragraphs": [
+      "Bastón de mitrilo"
+    ]
+  },
+  "boot.408528": {
+    "source": "cb5d1d7f36e7fb3680659791ca6331cdc1218b5a6a902def9ef4476bf6d48ffd",
+    "state": "approved",
+    "review": "f9b4aa87896ac16289ec35db8015547c2f656df51aabfd10c67c196d5cf6bdfe",
+    "paragraphs": [
+      "Bastón de dragón"
+    ]
+  },
+  "boot.40856c": {
+    "source": "4f90447324b11bef1524ab0336fae9c8dd248a5e10a6310e7f2b460f649c4192",
+    "state": "approved",
+    "review": "9b59e1f0b1bc9e70b2470877547178e2eef0d3732e399a378df9ad8cba7c78d3",
+    "paragraphs": [
+      "Estrella fugaz"
+    ]
+  },
+  "boot.4085a8": {
+    "source": "8ef86fe03f7cc2241d6a007c171aa3caf9d4d04df42970ec60bf304a83b4ba57",
+    "state": "approved",
+    "review": "3e6f7856157cc506cac695731f90c268fcd6d66269628ae443d492ab5aee9739",
+    "paragraphs": [
+      "Varita sepulcral"
+    ]
+  },
+  "boot.4085d8": {
+    "source": "dc499207a245e453304225016355fbbaf215a0607ddbff565a71b662b2fed6c0",
+    "state": "approved",
+    "review": "21f3cd1704508725c54a4a71d617af6b10d5602550bac4a9b5f4852c56a1945e",
+    "paragraphs": [
+      "Vara de Géminis"
+    ]
+  },
+  "boot.408618": {
+    "source": "98f1145c832c9b478861c784cc7a7bce2ab89f0ae86b470e9fbb4b1882ee3184",
+    "state": "approved",
+    "review": "b3b2ecdb51301aa2344ae228d5a4ea0da067349d9dcf1d4612000bd64441c17e",
+    "paragraphs": [
+      "Gran maza"
+    ]
+  },
+  "boot.408648": {
+    "source": "9abbfb242fd8ee927242f28f0605555f72990b8837426955b54a145d23bbbe9c",
+    "state": "approved",
+    "review": "1f48f64eb1a3aa41924d02b54aa2c3f5f8df13498dd3c4e095c2ef642c90aab6",
+    "paragraphs": [
+      "Vara BC"
+    ]
+  },
+  "boot.408654": {
+    "source": "1d8a46457b9024bc5e511a6fcfc3449d954351fd5b1604fa0c5b192d6158edff",
+    "state": "approved",
+    "review": "d7d52a933975f3fd60773a425e482c9a12733fb9cd89301774b3f5b283a401fc",
+    "paragraphs": [
+      "Vara BC"
+    ]
+  },
+  "boot.40868c": {
+    "source": "eed15a729643227869128910339c449d2d61a444e347613efd5603e95c460ad6",
+    "state": "approved",
+    "review": "9c1c01427d8e102f56181a3179207a46297ff21a1dee3f532d96db4c1f6aa746",
+    "paragraphs": [
+      "Vara de rubí"
+    ]
+  },
+  "boot.4086bc": {
+    "source": "35b5ff9604b21fe527771e6382e16863124920b24faba3811162f5eb7c775ea2",
+    "state": "approved",
+    "review": "afeedf50a8ae1c3c21cf96c8272fa15e86c78ff4955e941eb4bd4525e57c3589",
+    "paragraphs": [
+      "Planetes"
+    ]
+  },
+  "boot.4086dc": {
+    "source": "3ca1d69a62ba11279bf2cd483c26624bd1a32d82e9b4ea805f6084887fdda322",
+    "state": "approved",
+    "review": "2dca93798bee835b694ca5f7dbec53d084940b906126d177e14deb3ec0c5765b",
+    "paragraphs": [
+      "Arco largo"
+    ]
+  },
+  "boot.4086f8": {
+    "source": "80d9418f3f527d8a926cde43ceaaaae66e93458b168a3ef2dec4200ddeb358b7",
+    "state": "approved",
+    "review": "cd07fe18251eab65ca2c9e9d86681bd1f110f8d91b57873a1cb7daf42c7caea9",
+    "paragraphs": [
+      "Arco de francotirador"
+    ]
+  },
+  "boot.408728": {
+    "source": "933078527c0c22e721c44d8b0e70caea23038868324f14320f29e0fac5e888b4",
+    "state": "approved",
+    "review": "dfc7d878ce5e9d4f91462830bf37a57ed327d9ce2cdf27e0db34d6aca1b37d8a",
+    "paragraphs": [
+      "Arco de mitrilo"
+    ]
+  },
+  "boot.408760": {
+    "source": "942d730c9b66e34509324a0fb2a60ca33635572f1d1cc8d88d6eca24dc507ecb",
+    "state": "approved",
+    "review": "e9444adc1fe2fb26d4c8b96d6d1de525fe4119ad4e0217fe9fbfe0858a7944f9",
+    "paragraphs": [
+      "Vulcano"
+    ]
+  },
+  "boot.408794": {
+    "source": "402ed8524e1b88ba3057c19615c195c09f4d14e11d76d78e4745e9356b52edb0",
+    "state": "approved",
+    "review": "91c0412d1127f131ee28b8d90deab50a2b44ac97f130df68877b9e1cc1c15012",
+    "paragraphs": [
+      "Arco de diamante"
+    ]
+  },
+  "boot.4087d0": {
+    "source": "82a8e46f4803084f7b1fd667842c5ee38197dad2ba44759c741d501bad414ab9",
+    "state": "approved",
+    "review": "f94c691ca1a333f01306fa0dd145e5309a1a7db8a38a35cf4e646b3da3284099",
+    "paragraphs": [
+      "Arco ligero"
+    ]
+  },
+  "boot.4087f8": {
+    "source": "5f9860857df7d13509b661bd7a8c9a1262cbcd03ac988c89e4f0bd98aa510edc",
+    "state": "approved",
+    "review": "101ee9cf54f47f709f999e8a452c0dab89f6be3b63abc490cdfd4c4e99f06b79",
+    "paragraphs": [
+      "Arco largo de batalla"
+    ]
+  },
+  "boot.408824": {
+    "source": "6ddf085e122f42660d8541489ac7847f9bf4ea4bd7a86010b425b3387815987b",
+    "state": "approved",
+    "review": "2aaef916de53cdc2fd8020fe322ea2f3999d191b4c54e59d1690d778bab2393a",
+    "paragraphs": [
+      "Arco de metal raro"
+    ]
+  },
+  "boot.408850": {
+    "source": "a6799481937eb4d9d23f9961f191edba2591c312954a2028698b52879f7b0a30",
+    "state": "approved",
+    "review": "67707e396ed5f9063d1aba5027c59e7190ccb826ed109b2c77ef9313d9b561a3",
+    "paragraphs": [
+      "Robo de almas"
+    ]
+  },
+  "boot.408898": {
+    "source": "975385fe12845702a11b388762c3cb697b2e411567133739f83cbf0d8630e5f5",
+    "state": "approved",
+    "review": "f84d37e01e84f7d37338605ccd6798491cbdde2e3a589693b9fe37b3be8442cc",
+    "paragraphs": [
+      "Arco protector"
+    ]
+  },
+  "boot.4088c0": {
+    "source": "2aa75f164a50cdd2c695d2759c93a260997637060382fc4bcb01a8f06f23cf08",
+    "state": "approved",
+    "review": "43c2aeb5be7c23a917c37ef274fc7b80269b7ec048f8eb18f5ee813ab0b49576",
+    "paragraphs": [
+      "Arco de doncella"
+    ]
+  },
+  "boot.4088e8": {
+    "source": "66fd04da2c30893161fe476cfe75838087f8f85775b31ba9e52dbb9ed5556137",
+    "state": "approved",
+    "review": "ee1a8c1cd0161073a3010d1a8d6c1df109ce0722227bda7d21ecd4374235bd8d",
+    "paragraphs": [
+      "Arco divino"
+    ]
+  },
+  "boot.408918": {
+    "source": "cef4a953e0b3ad01db635b482cf834c25052751b523d999a26ad494efc98b817",
+    "state": "approved",
+    "review": "b9bc2b5a42c6f4a07a8c2414e15f4b9fab3ba81f90e55b67670cadd76d01d006",
+    "paragraphs": [
+      "Flecha berserker"
+    ]
+  },
+  "boot.408954": {
+    "source": "4389c18782da42d6b94b075187330cd698a28e3f50f549ee70777abd50b704ee",
+    "state": "approved",
+    "review": "16fb500fd26e2d576f4b20560f326a9a128cbcf4e00415d7d459af9b01538fc0",
+    "paragraphs": [
+      "Arco hidra"
+    ]
+  },
+  "boot.408988": {
+    "source": "3aef1af2f30feddb50442fc6d42aeafcfe1c03b4de115f5739a110b05fdb43b0",
+    "state": "approved",
+    "review": "0e9086947ecd5ef6cdb1cce4771528c5c5fd9e6b61c8d2db2eff8d9b2856d3c6",
+    "paragraphs": [
+      "Arco concha dragón"
+    ]
+  },
+  "boot.4089b8": {
+    "source": "610751f6b06bfd55c534e9b1aed29dd4632916713cf74794ec4ef0fab878c1cb",
+    "state": "approved",
+    "review": "a760b0f9f0d0da20f8528af0e5c2bb2fac433ef8a9e3aa91935d189d4601d906",
+    "paragraphs": [
+      "Arco de filo"
+    ]
+  },
+  "boot.4089e8": {
+    "source": "f39e8ae0d7512bda5acac166f8ef3ac5ef8ce7302e7becfdbeecb6230db148d8",
+    "state": "approved",
+    "review": "03a1c723d64f815e1042d2926e2f311f50925657b2701b0a0cd299cc1dd5c32e",
+    "paragraphs": [
+      "Dispersión fantasma"
+    ]
+  },
+  "boot.408a20": {
+    "source": "f26b3dca8ca3e3fc365647d2fe6e7e23e63d44eedb29b842198e92e90cde66e0",
+    "state": "approved",
+    "review": "cd2298464c1ca0761d47d23dc6e80cf0cb0cc4e326ce749bfffcabd6e4b6af49",
+    "paragraphs": [
+      "Arco antiguo"
+    ]
+  },
+  "boot.408a44": {
+    "source": "d8f7dbf5878b110850e3b39fbbb45cb051983849e1c6cbf794ce96f3759ac75f",
+    "state": "approved",
+    "review": "17bafe3b1d5b0221266fea47fee656168adfabe73f5e099dd8953892a96cc4b5",
+    "paragraphs": [
+      "Guardián"
+    ]
+  },
+  "boot.408a70": {
+    "source": "c55d9f515587acd87e23b192ce6234ec406605cc2a708614bd64eee2fc5b0ae7",
+    "state": "approved",
+    "review": "603241927df546ba8b909607ff827ee7479eda9b9d100b4a9c364343d28ea096",
+    "paragraphs": [
+      "Hoja ancha +2"
+    ]
+  },
+  "boot.408aac": {
+    "source": "66834b0a40a81d16ce3ef21aba1063a59368fa0e1ff38facba13b8e080abe1f7",
+    "state": "approved",
+    "review": "0c18e23a59bcb1dd38d4920bbbe1ab8f439bcfd320b27b93c4b7ab9a8d288d3c",
+    "paragraphs": [
+      "Hoja de tierra"
+    ]
+  },
+  "boot.408adc": {
+    "source": "643ceb6998651e45544bab1ecbf13c2e65fca5524fdcada0a583bf23a2d37366",
+    "state": "approved",
+    "review": "accbc823f77d4821843d18ec463cea88f3f5453d3844f094ab227cd5503ba79a",
+    "paragraphs": [
+      "Espada gigante"
+    ]
+  },
+  "boot.408b18": {
+    "source": "bcd87691df6f620d7a8ca8856494a0d542fcbd5698861cad11d9518d9d9f89c8",
+    "state": "approved",
+    "review": "4680eaec063e3ca2196086a0ef06ccd35eca760643f967560e61ff45605ff06a",
+    "paragraphs": [
+      "Espadón"
+    ]
+  },
+  "boot.408b48": {
+    "source": "fa4decce038f478f2dbc6dcf0b74f2888e0fea6106c3353ba7fe7b2c69d01e87",
+    "state": "approved",
+    "review": "426cf43c00cb625168fea1296faf2f50178a16ffdd4a425568e8cebf98cb9e60",
+    "paragraphs": [
+      "Espada del año"
+    ]
+  },
+  "boot.408b80": {
+    "source": "1738bdbb3bc49ca2b718213e1bf3447ab113e6b9c30144de23339c5f3e8165f6",
+    "state": "approved",
+    "review": "a87eeb9e732f3043f10b686efe1ed4f975385b7ecc63a27a2f11108750512f84",
+    "paragraphs": [
+      "Hoja de batalla"
+    ]
+  },
+  "boot.408bb4": {
+    "source": "bcfed1fa96acefd7ec7b51736dfcc48f29c19129be361b705c59ec1dc5f8d3fe",
+    "state": "approved",
+    "review": "deda0b13dcc93d36cc42a272a0116d550f990309a7e75da368b6a7856100afda",
+    "paragraphs": [
+      "Espada de hada"
+    ]
+  },
+  "boot.408bf4": {
+    "source": "10b1fd33aec4f24260692f4e3e5a636d18d93f2f792c913473d634baac13a621",
+    "state": "approved",
+    "review": "e0e80cdaae1b6f58a15ea1a955430b2084aed36008636087af2409b3f02ccfdc",
+    "paragraphs": [
+      "Espada voltaica"
+    ]
+  },
+  "boot.408c34": {
+    "source": "d54e9dccefe55931390e5d2f1a432459e256e627975f298ff0541dc532a795f0",
+    "state": "approved",
+    "review": "776bf256494ccd85196649fea3871066fa8f46dcf47e060399fa89b8008ddd5d",
+    "paragraphs": [
+      "Hoja de diamante"
+    ]
+  },
+  "boot.408c68": {
+    "source": "5be9b3fbe2ccdc5e67b1a03066bb1acf319dfe15307f4b3fa55ed1f912918a91",
+    "state": "approved",
+    "review": "88da27332fd0f914078b3a1b14317bb13789774f3ab985298461075506faf768",
+    "paragraphs": [
+      "Espada abrasadora"
+    ]
+  },
+  "boot.408ca8": {
+    "source": "41c75b3b8abf0deae56a6478a7a6279ed6144d2e44d32626b0ad60e1864e0af8",
+    "state": "approved",
+    "review": "1a9bfea6f02f4a212749474c610059f25817130b86e557adde348aba6cf92c82",
+    "paragraphs": [
+      "Hoja antigua"
+    ]
+  },
+  "boot.408ce8": {
+    "source": "d4bd50903703d945f47f50b36c94a700880c8048706ec0a7cd397745a121de93",
+    "state": "approved",
+    "review": "b15c4b7f90f504ed80f97ad469359b0061fa42ca2e08710709efb8162456db58",
+    "paragraphs": [
+      "Espada planetaria"
+    ]
+  },
+  "boot.408d14": {
+    "source": "18fe77078ad9522ee57961ae1fa13194d0f76a4879f4cf5dfb741d63c9217be2",
+    "state": "approved",
+    "review": "295de53ab18d9b7afa19bcb530274dd0ebf6134c81ea9c36ff821bc397320af1",
+    "paragraphs": [
+      "Anillo de batalla"
+    ]
+  },
+  "boot.408d4c": {
+    "source": "071b8d3e0a6baf68ac81dd6b630927831910dbd864f45f4161ec8768313a9b52",
+    "state": "approved",
+    "review": "853b20fda7951401d9175614ffd4cbefaa328ccf54f69a7c8595f35cf34ad3ed",
+    "paragraphs": [
+      "Disco de perro"
+    ]
+  },
+  "boot.408d84": {
+    "source": "5ddc24489b365001f6f1bc695c57239c78eeed85d0740e368e084b43ddd97769",
+    "state": "approved",
+    "review": "4f3c1d58fee86228509d172a6dd75db16f1a29d2c478f6845a6b838943461977",
+    "paragraphs": [
+      "Disco rúnico"
+    ]
+  },
+  "boot.408dc4": {
+    "source": "6c3c44a54e88ca9943e763c2a786bb2c8d8d605a2e5f276c2161fe81107305d1",
+    "state": "approved",
+    "review": "06ab0c538198acee13c8f47e6b549b851c9fd07794b8006d82dd3da7f57f28da",
+    "paragraphs": [
+      "Volante"
+    ]
+  },
+  "boot.408dfc": {
+    "source": "592ffed5273b2e34b3fe52009024fc37d44d5eda3cfbae36cc2b3cdb31202a62",
+    "state": "approved",
+    "review": "e538c309302865781e02bfb525243a4b43c96997c45bbc3b5a41cf6233fda26f",
+    "paragraphs": [
+      "Anillo eterno"
+    ]
+  },
+  "boot.408e38": {
+    "source": "af9c0d91ec6a26c79ffd13c9acb99116762d82999ae380b0159b77224574dd82",
+    "state": "approved",
+    "review": "b4a05b520893bc4da4968d9b9aa4d498cef096847219c8ca59f2ac9e5fcc4326",
+    "paragraphs": [
+      "Zosie"
+    ]
+  },
+  "boot.408e64": {
+    "source": "f0c2776c850466eec1782c181ab7b34e96cce9abc2a5ee76ab60355bbfc3c964",
+    "state": "approved",
+    "review": "c2dcf74ca784ec2a8d991646df87087961d6dfe9f330612b724aa3915c49ba91",
+    "paragraphs": [
+      "Platillo dorado"
+    ]
+  },
+  "boot.408ea0": {
+    "source": "6ff532c145df58aaa0adff1d176fc0c80282cad40428dba32ba837c0bfaec86c",
+    "state": "approved",
+    "review": "477c8e459f7603971b7d9dce757f8643ca4164b63a40e7d2bcad2a46d3b31669",
+    "paragraphs": [
+      "Shuriken en cruz"
+    ]
+  },
+  "boot.408eac": {
+    "source": "ec3104d026acd8918a9513c76b000813f4fbee62a9c4fd45963878806f0ece39",
+    "state": "approved",
+    "review": "43d672abedbccd3f363e694dc9ec2c3971390ddea12eb084925c0bdf9eb2707b",
+    "paragraphs": [
+      "Shuriken en cruz"
+    ]
+  },
+  "boot.408ef0": {
+    "source": "24ca433cfb7fd3fdcc1aa0071b913c9ef43715a72d453e1c937ca4764a01b03c",
+    "state": "approved",
+    "review": "09f69d3fa271776e582cba9143ae0d7193870adecb841597ef9e970eacad3c87",
+    "paragraphs": [
+      "Anillo azul"
+    ]
+  },
+  "boot.408f30": {
+    "source": "3eb43b9792b5fb8f43e4eba1443194b1301f3d8893012526ac915281cdb7e039",
+    "state": "approved",
+    "review": "ce0efb999d0af5b5151a2748e3c5ba090017724492c6f573bc569a3633cc779d",
+    "paragraphs": [
+      "Círculo misterioso"
+    ]
+  },
+  "boot.408f78": {
+    "source": "fc429c17c3d7fcdba180bced7fc95e82e895530252ae064becf3701c963d1254",
+    "state": "approved",
+    "review": "8ec62eb9c5d8f1566ca283258439ad3237e80a9f897181c6195837f807bec5dc",
+    "paragraphs": [
+      "Rueda Rhon"
+    ]
+  },
+  "boot.408fa8": {
+    "source": "6ecbd59bf08f13c50f15f92aabded74c9d0603735f10d2ca00c6a4f2fe6cc121",
+    "state": "approved",
+    "review": "8f75a365fbc71b9d75df7882fbe16ca2b140f135ff4cf7477fd3dc5914a97464",
+    "paragraphs": [
+      "Molde de pastel"
+    ]
+  },
+  "boot.408fb0": {
+    "source": "52c36e299cb22278b75ff63d419ef5274368785b7300c2fea99dcb3a36117235",
+    "state": "approved",
+    "review": "58e10c0c75f30aeb95128e201027f83e0ea2c6323f3d7131992c08f8c874e4fe",
+    "paragraphs": [
+      "Molde de pastel"
+    ]
+  },
+  "boot.408fdc": {
+    "source": "445e1154dad67c4bf7c77ba204ece78d8897fcc3dd1ba230977e66f616d9de9f",
+    "state": "approved",
+    "review": "7c595a4a4e3f087991d70b7513c1e3e2d2195b3f1900f11bafa7627e42b2911b",
+    "paragraphs": [
+      "Colibrí"
+    ]
+  },
+  "boot.40900c": {
+    "source": "6f801af7180eb1175ab9ace6584fc21d2725887ce4e699ccecb6931a6fbc1002",
+    "state": "approved",
+    "review": "23611ffede50a372fc1afbcca87d6fb10ec3e13d05fd2bcc9680463936fbd198",
+    "paragraphs": [
+      "Juego galáctico"
+    ]
+  },
+  "boot.409040": {
+    "source": "16df952aefab026bd993de3f852562f1184e4e8687faaa587b031ae2b1caddf9",
+    "state": "approved",
+    "review": "544c884b14ebc0d26fea67aec6cf07d29b8a410f9e0debe63a1ead7e0d4e0ecc",
+    "paragraphs": [
+      "Dios del viento"
+    ]
+  },
+  "boot.409048": {
+    "source": "ca69a8e38a5cfa27cda63d8c3b80d17b7e8b25c7e74e75b19608e4db5ed24509",
+    "state": "approved",
+    "review": "301e0fcbf4de940f08a1b2f89ad4494b13c97bfc0f99151c975257118e032849",
+    "paragraphs": [
+      "Dios del viento"
+    ]
+  },
+  "boot.409084": {
+    "source": "818af27e1e96d76ee04ec275066fce969beabf7885b26f4f8606e6f6cf70d95b",
+    "state": "approved",
+    "review": "bfd347ebb4b1ceececea9716dd4b95063aba45e1e7718d217f9c46e3d92da502",
+    "paragraphs": [
+      "Gorrión"
+    ]
+  },
+  "boot.4090c4": {
+    "source": "accb7059f97c8d232c0a0798bead28be15b9229d1cbae8f3ae0258a87ca1076f",
+    "state": "approved",
+    "review": "e1220ab102300ffdd4173ecd7000070379fa09b90edc7991fd2bbebd376fd6d9",
+    "paragraphs": [
+      "Juego de batalla"
+    ]
+  },
+  "boot.4090f4": {
+    "source": "34a918ee7485305044ca49b8dc7837c96b3d2592698f726fc4354c9b7c1b55e8",
+    "state": "approved",
+    "review": "7275e683d19f6769bad6b3de210ee3e15f7cad2a51ae1c53705260d27d9ffc2a",
+    "paragraphs": [
+      "Juego difícil"
+    ]
+  },
+  "boot.409138": {
+    "source": "e377b53aa4c3444aadc3e790772af5594703a867e28cce90ee209d7ac1e29b2f",
+    "state": "approved",
+    "review": "e547210b1e487921caef25aa3328cd3ba1cb3b8f9807789fe81005a33b1438f4",
+    "paragraphs": [
+      "Halcón"
+    ]
+  },
+  "boot.409168": {
+    "source": "dee2c4b27756a595ee5b33c8449120e3ad4bfe6c0907a8525a93038de059e3eb",
+    "state": "approved",
+    "review": "730a0c0e494ca9523972d6c2e0e4feb8235000e7bbc59af3c8d4e76efa53d5af",
+    "paragraphs": [
+      "Juego tortuga"
+    ]
+  },
+  "boot.4091a4": {
+    "source": "9896e54e210c6aab1e441c21c07f16b209499b1e8ebb15582d465420ca32a06a",
+    "state": "approved",
+    "review": "5af113b774161cdbbece0d65eb77124477f233941dc8f8a922ad10bfd1dc4fb3",
+    "paragraphs": [
+      "Dios del trueno"
+    ]
+  },
+  "boot.4091ac": {
+    "source": "19a440537840a2abb38087d5ec1377a68ea2c751ebc0381e95cbba066a5a9c7f",
+    "state": "approved",
+    "review": "7eeb9ebef804d8ff8a763bfa882ba47f48ef50f5c59160000b18647232e7ba5b",
+    "paragraphs": [
+      "Dios del trueno"
+    ]
+  },
+  "boot.4091e8": {
+    "source": "23ca0923c628a8c1437dccadd776ef27a9310cc3519742c6f7643b0a600c2c28",
+    "state": "approved",
+    "review": "7ac3f844a7cf7556308462438377500c6cd504e384450b5b8f5d4f00a2581c1b",
+    "paragraphs": [
+      "Juego de trucos"
+    ]
+  },
+  "boot.409228": {
+    "source": "f4ffe5eaa9bec826e84021c90bfc4378652b7969319730f52ab64967a1856c4b",
+    "state": "approved",
+    "review": "9ed71e7c31f0296300928165219786bf8d5619815abbbf2c96b1572beb1912d0",
+    "paragraphs": [
+      "Dios dragón"
+    ]
+  },
+  "boot.409230": {
+    "source": "fb6b4f287ee3f0dcf933c8a4fbc06d04b03accd78367a4a1ee3b744c7c1df5db",
+    "state": "approved",
+    "review": "e030b64c3f65a58ef78f8bb57d0fa85eb40d6a46c8605d93af2f03146e225073",
+    "paragraphs": [
+      "Dios dragón"
+    ]
+  },
+  "boot.409268": {
+    "source": "5cbf1746668db082b1c6d33551e174820d0549dcb96258902040efa21d6956f2",
+    "state": "approved",
+    "review": "f838f6d88974dcf5d981c492cd06bc1a44f61a48fbe5b529000f85d9fc224b27",
+    "paragraphs": [
+      "Sol naciente"
+    ]
+  },
+  "boot.4092a8": {
+    "source": "96b09b9c6fd81653ac156041e96cbebc7d4e66ec488881e892d41a0ce74019d6",
+    "state": "approved",
+    "review": "909e38dbea32b876cad972160358fcdc03cab51cc5df6e6f0f18fb6104feb52b",
+    "paragraphs": [
+      "Casull"
+    ]
+  },
+  "boot.4092e0": {
+    "source": "3558751e9cda6fb5f45e4a7c54db2745b8fb9fd5a937ee381456848d5af7eac4",
+    "state": "approved",
+    "review": "461d522209ca2844d2501d7c13882ef9e534cd6ab17101da5b91956a05242b99",
+    "paragraphs": [
+      "Gatillo ligero"
+    ]
+  },
+  "boot.40931c": {
+    "source": "5cfaf97e9d27aa71e016610df763f975509964b076f3437d7145b5d695af7e1c",
+    "state": "approved",
+    "review": "fcd588a3d292d445452e0a6446a02ba82a32db1d8dc8758fa889dca6c432877a",
+    "paragraphs": [
+      "Demoledor insolente"
+    ]
+  },
+  "boot.409358": {
+    "source": "73f89cd8236914cb858a1a21160e4cee5dbaf18bc7b2779fcd864f531c50503d",
+    "state": "approved",
+    "review": "be10f5d5f19b59733c526498189bd4850dea4a86462fd5a8e8f5fda3ac78ff2d",
+    "paragraphs": [
+      "Cañón de mano"
+    ]
+  },
+  "boot.409394": {
+    "source": "eb465765c5d67db283e3d6034fd7171aea54d5a9c3e6bfd6da22897d2b78ab15",
+    "state": "approved",
+    "review": "a36aa8b3830f75e9f0816bfc6cbb28d919e3d9e434e32eb449ca045652b97d54",
+    "paragraphs": [
+      "Pistola automática"
+    ]
+  },
+  "boot.4093d8": {
+    "source": "37f67b21032f7e08c507f3706390775537954cb68888a500e634802c19774ce0",
+    "state": "approved",
+    "review": "4b3b7429ff2cacea8a4d4eb5070831b37f2f567ea87ad65f835bc86f0c05f684",
+    "paragraphs": [
+      "Halcón bebé"
+    ]
+  },
+  "boot.40940c": {
+    "source": "a94a632af5cd6828a51d032ea09aa1701f88e183e5602c6baf3fef16acf39f84",
+    "state": "approved",
+    "review": "7606a06e14feaf37a805698a188834d5bb3c939756abd39bed4939e783f080d5",
+    "paragraphs": [
+      "Trooper SP"
+    ]
+  },
+  "boot.40941c": {
+    "source": "cf78cf0e0c9e8881a09292cef2375067e5382281e056a928a4a15f457b55307a",
+    "state": "approved",
+    "review": "624c8a6c571445c9a4cd977fac2d10324b61292988917cba5902c135ecdce70e",
+    "paragraphs": [
+      "Trooper SP"
+    ]
+  },
+  "boot.409458": {
+    "source": "75a71d3395ff2320c3767725fa98e892568a2749cd1f182c8d9e3cec3b547e62",
+    "state": "approved",
+    "review": "15af9421cf3b995805585df96c489069ce273580fee7aa4156260d454fd12396",
+    "paragraphs": [
+      "Víbora de foso"
+    ]
+  },
+  "boot.409494": {
+    "source": "517cbaca2c8ac2a3f2cf310b10e55f11252761693aac82ee9470633259ca2f9b",
+    "state": "approved",
+    "review": "32b3aaeaee426b8c46ce370acb681474fc3f46a1d8121b01cff7e365c22facd0",
+    "paragraphs": [
+      "Grizzly personalizada"
+    ]
+  },
+  "boot.4094d4": {
+    "source": "f39e0b48f9f2e6e272ec88ddccf9d024341e9881fba6d0c297f9fec545a8dd1f",
+    "state": "approved",
+    "review": "5901ee433113ddb26b848f4a598dd21cbb1a8a4603242046083be90aa92e7301",
+    "paragraphs": [
+      "Halcón del desierto"
+    ]
+  },
+  "boot.409514": {
+    "source": "d4bc45031c68c4b35e7b4ef0800ba0da10f63f4524af18c2e6e2c04fd1df03de",
+    "state": "approved",
+    "review": "61919d3f5fb9c80d8c00f8c88368a89aaa4d335388fed126a598d7230181a616",
+    "paragraphs": [
+      "Antimaterial"
+    ]
+  },
+  "boot.409548": {
+    "source": "b505018e4b4f865d26aa2fc89c729206ec1e68ac354f5799bf5e46067fb6611e",
+    "state": "approved",
+    "review": "52c509f5cb9af9c317c2e38a51f7bb0db5d20916d2e3df677d0a9274743266cf",
+    "paragraphs": [
+      "Rayo"
+    ]
+  },
+  "boot.409588": {
+    "source": "75ef829cdb0c337c4bed0dd62f47900e431eb2febf34050c2a1a714e1ad2922a",
+    "state": "approved",
+    "review": "4c37cced7b22054b0e455276112b0ecb6a55d99646dd30677c73dcb03b22279e",
+    "paragraphs": [
+      "Arpón"
+    ]
+  },
+  "boot.4095bc": {
+    "source": "164c7b75de3dfd079f7188ac9f27f5b691f9e4a0bd454dea196379bd998a627e",
+    "state": "approved",
+    "review": "449ed71fdc23e47bf983ccac681b93751199ca147ab49a909a2fbbdcd2020101",
+    "paragraphs": [
+      "Pica de dragón"
+    ]
+  },
+  "boot.4095f0": {
+    "source": "b9b38815a07ea9aa2bca8209688aef73b940fbc13aed83d2d46e2c3c985eb717",
+    "state": "approved",
+    "review": "c23fa9a4c62f55868d0d4dfceb2e2db964893f07f105ebb8da37a6682d25a46a",
+    "paragraphs": [
+      "Horca de oro"
+    ]
+  },
+  "boot.40962c": {
+    "source": "16e494ee8d77bd78656345e5f162efaf329274d1ff264ebb6b5509b022b1dde1",
+    "state": "approved",
+    "review": "adea72ee1bb72f7edbb7961eef648970d9839a82d5e239c3e74556a219e1d45b",
+    "paragraphs": [
+      "Naginata de haz"
+    ]
+  },
+  "boot.409670": {
+    "source": "8a26cf3bef5a8007db68875f836e48e2d41978eeb14e3a4296ef7e1ce64f584a",
+    "state": "approved",
+    "review": "f3ac84494e22fc6228d37689186a1ad052da8dccb87ddc9857d3e67a777e5832",
+    "paragraphs": [
+      "Alabarda de oro"
+    ]
+  },
+  "boot.4096a8": {
+    "source": "3c9290a4645d7757fee6e0265c1c9b988694e4a9815c83d70876d254c70aea66",
+    "state": "approved",
+    "review": "cb53252e4f8a629748e57da6841f92c1d1a5890aaed7e1f64ebd7791df42206b",
+    "paragraphs": [
+      "Pica de batalla"
+    ]
+  },
+  "boot.4096dc": {
+    "source": "8bf1ee4037e927e1d81ccd933e0ab789c3667a1f2869cb8ce35151ed7b0de1c8",
+    "state": "approved",
+    "review": "93e0cdb1f0b2683a2cb1d30caeaa9f7256cb277414b50c07d14ac22bb0eeaf02",
+    "paragraphs": [
+      "Pilum"
+    ]
+  },
+  "boot.409714": {
+    "source": "4cec3ff16e8cb901c7722dd8c7ee24ecbabf462807f02c9565052971ae20ecb9",
+    "state": "approved",
+    "review": "f9bc83a5d02b4bcd03519432af11b44c2580847df64c2ae9305d526c35bc3575",
+    "paragraphs": [
+      "Lanza de tormenta"
+    ]
+  },
+  "boot.409744": {
+    "source": "267bde2dbdcf596d866501f6b9d10e1b751a1c5b3de2036ed9078a9a3dc8951d",
+    "state": "approved",
+    "review": "1074ce43c0c21a31a9e874aec8c9e2f052b7b8776704002bdf990f16f68b7d86",
+    "paragraphs": [
+      "Lanza bermellón"
+    ]
+  },
+  "boot.40974c": {
+    "source": "7f5f8c5e280fce19de3b86c693745e4fdc26a2d2dc5a533d706bc1d7ec97ebd8",
+    "state": "approved",
+    "review": "d502eecf570f518f4ce209b37bbbbdd2db7b8185efdcaaf440016c10cb426515",
+    "paragraphs": [
+      "Lanza bermellón"
+    ]
+  },
+  "boot.40978c": {
+    "source": "61e042e355fd58ea1df0f2b4212d502f9fac735fe54dcf22b266eb3c87d8b4bd",
+    "state": "approved",
+    "review": "e1c7061e2ae75462e2af31cc60c01ba6544770dbd2c20a42631eee64ec95d1e8",
+    "paragraphs": [
+      "Gisarma de oro"
+    ]
+  },
+  "boot.4097c0": {
+    "source": "0b5a700dd2fe843c62fe9af07ae816caa9e137d7cdafeb4b665531b3c7f19fb3",
+    "state": "approved",
+    "review": "ed778d2285b54f63fe95c73ef7cfca5e313a64133b7795cd9a467ef6c6bb16ed",
+    "paragraphs": [
+      "Voulge"
+    ]
+  },
+  "boot.4097fc": {
+    "source": "fdde3c4ab9536247f0b24a7765d2315d69cec9b792a0c462ac4fe76e5e2ae27f",
+    "state": "approved",
+    "review": "d1d210b8d6936355b02caf42df8716576d5b14e217521827d1d39eaee3ee55f8",
+    "paragraphs": [
+      "Pica empaladora"
+    ]
+  }
+}

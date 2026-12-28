@@ -37,3 +37,26 @@ Estas propuestas superan el espacio actual. Revisar el campo antes de abreviar.
 | boot.41d85c | Hijo de mercader |
 | boot.41d87c | Hija del alcalde |
 | boot.41d8ac | Chica de cuento |
+
+## Avance de la fase 4 (lote por lotes `t000`–`t189`)
+
+Estado verificado con `python -X utf8 tools/batches.py --lang es-419 check`:
+32 018 IDs, 15 457 `approved`, 7 `kept`, 4 109 `draft`, 12 445 `pending`.
+Los 7 `kept` son las 4 etiquetas de depuración `mapShip_f3.001`–`004`
+(decisión D16) y los 3 espacios de relleno de `blank01`. Las 4 entradas `○○`
+se conservan como `○○`: dos ya están aprobadas en `t019` y dos siguen en
+borrador dentro de `t002`/`t003`. Herramientas de control en `work/es-419/fase4/`
+(`make_batches.py`, `apply_map.py`, `merge_done.py`, `packet.py`,
+`check_verdict.py`, `approve.py`, `apply_ready.py`).
+
+- Traducción pendiente: 918 entradas de `window` (`t102`, `t103`, `t106`–`t109`),
+  11 470 de `dialogue` (`t110`–`t186`, `t189` del bloque `misc_ui`) y 57 de
+  etiquetas `field_*` dentro de `t189`.
+- Revisión pendiente (4 109 `draft`): `quests002`–`quests014` (1 528),
+  `t002`/`t003` (600), `t008` (11), `t016`/`t017` (170) y los lotes
+  `t094`–`t101`, `t104`/`t105` (1 800). El resto de los lotes `t000`–`t093`
+  ya está aprobado.
+- Nota de consistencia: `t030`/`t031`/`t032`/`t044`–`t048` unificaron
+  «mitrilo»; conviene repasar `t027` ya aprobado si se quiere la misma grafía.
+- Sin empaquetado ni publicación: la fase 4 sigue en curso y la publicación
+  requiere autorización aparte.

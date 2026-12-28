@@ -1,0 +1,2402 @@
+{
+  "boot.3f0ad8": {
+    "source": "8d441748d5df138a1c733c50832c027babd5c19cfe1cc6d3554608700d8e1a68",
+    "state": "approved",
+    "review": "9fd433596913d33159827a93a162786666135dcc3b8e658db58716034215d04c",
+    "paragraphs": [
+      "Ninguno"
+    ]
+  },
+  "boot.3f438c": {
+    "source": "0f8b9d93bb3b56c528fe0eef0e72429bbd892418aab60b8061026530b07761ec",
+    "state": "approved",
+    "review": "7550219ca39bebcce7926081dcaa49041e0349048980b2299a69bb01e6b248e2",
+    "paragraphs": [
+      "Mapa mágico: sagrario"
+    ]
+  },
+  "boot.3f43d4": {
+    "source": "fb2253322b6ffb584f2359e50b284826229bd00e40fea4f6b8836bb2f006aa7d",
+    "state": "approved",
+    "review": "4713b4a91cc6b448b64db292b4149c27c67dfc518933268611cc306d06f5bde1",
+    "paragraphs": [
+      "Mapa mágico del Árbol"
+    ]
+  },
+  "boot.3f43e8": {
+    "source": "937a71ceb83aec8a703bc59509935c01ed08f20e411e9709fe3745f670a72d7d",
+    "state": "approved",
+    "review": "e2dac32e3abf3e06f65de764004a16e2b51fcfa0f39c34725f55253ce3967e56",
+    "paragraphs": [
+      "Mapa mágico: corredor"
+    ]
+  },
+  "boot.3f43f8": {
+    "source": "b1f203cb2125e68354ec924fb724d08408cb4085649cefd107a23ba470edfd83",
+    "state": "approved",
+    "review": "4a2290abdcc7e318387afdeec6fa38959bb66925f9c1bd9a74186c3588f89cc6",
+    "paragraphs": [
+      "Mapa mágico: lava"
+    ]
+  },
+  "boot.3f4408": {
+    "source": "cc10aa144ee7c9aac5fbd5b00dec0177ae8ebd219f4b574140ed9ae18786de72",
+    "state": "approved",
+    "review": "83028833eecc140d60654e26be3e21efc2eacaf860fbba1b44cd88f752725e90",
+    "paragraphs": [
+      "Mapa mágico: mina"
+    ]
+  },
+  "boot.3f4418": {
+    "source": "02d0facc0e5f4cd4153089c750249cc36645e10e87595fbf95df8fcd0e12ca61",
+    "state": "approved",
+    "review": "533bb39cf7f67618cdcfeb40c6523f9cfefd88ef33b78681fc1f64d21ba6fb24",
+    "paragraphs": [
+      "Mapa mágico: hielo"
+    ]
+  },
+  "boot.3f442c": {
+    "source": "c5779d1c1b04a0ab9ed6634a395fee2035431d2fa228912af2eb0bd9677e7a73",
+    "state": "approved",
+    "review": "48ffbe5fda48d9143336de1fa695de4e01cd06dd8dc9825752dc2b621d2b2c69",
+    "paragraphs": [
+      "Mapa mágico: jungla"
+    ]
+  },
+  "boot.3f443c": {
+    "source": "0f6e4341d58b358ddbb9d45cd3f45efe984e3ca05b3c7773145490b9beb7b6af",
+    "state": "approved",
+    "review": "e71807ff98477ec407d184ac413dbe509ddf45d42f914af34b6947f06611f034",
+    "paragraphs": [
+      "Mapa mágico: bosque"
+    ]
+  },
+  "boot.3f4450": {
+    "source": "3fa657a076e5aeae41ee129a453c3e198ad8e8f042d51d3a834296478829cf45",
+    "state": "approved",
+    "review": "2c7a9bc759e3dec2afe0c2de5bfcc09e5384c0af17064bb1a1447784eea9f664",
+    "paragraphs": [
+      "Armadura de cuero"
+    ]
+  },
+  "boot.3f4484": {
+    "source": "57327d782dcf3e90889b295f807c56d761fa92c5fb884295c50e08795217861a",
+    "state": "approved",
+    "review": "db3f9986410f35525c009040f0a3ce7a4834584efdad8a4d627fdeebc22bc547",
+    "paragraphs": [
+      "Malla de escamas"
+    ]
+  },
+  "boot.3f44b8": {
+    "source": "603e38232cd1cfaf43e485ef7de16409b911ca84373c49bc57d2fb28c74d75df",
+    "state": "approved",
+    "review": "9ab81e84fdd653845eb86d56f714d85bf111df3c7b0dceb1542b6165a23c0f7a",
+    "paragraphs": [
+      "Cuero laminar"
+    ]
+  },
+  "boot.3f44ec": {
+    "source": "96337315798545c1376a56fdef31fe6288d7c4d534526e48bc8fab224b16b23a",
+    "state": "approved",
+    "review": "0edf24b522ef46d3f43bca121f916fddf4af7b430a749bcf8f428b978cf79b56",
+    "paragraphs": [
+      "Coraza de cazador"
+    ]
+  },
+  "boot.3f4524": {
+    "source": "27fc75b338b69b9c4b24f8487c9f0217368bd0ae3ac7af39c8cb5e1f1eaa35a6",
+    "state": "approved",
+    "review": "c072727d806bfa32265564c7da89c863a9fd061cd5130f3dec0c7a221fd6e32a",
+    "paragraphs": [
+      "Armadura de dragón"
+    ]
+  },
+  "boot.3f4530": {
+    "source": "1e3ec68544cb99d3c6616f63efeaa24d4b05f8f2d184b079f1bfd101c60aa34c",
+    "state": "approved",
+    "review": "167baf05b0d779ff5f29558254fbcabeb8933ae392e0567466d69036e2f2d0fd",
+    "paragraphs": [
+      "Armadura de dragón"
+    ]
+  },
+  "boot.3f456c": {
+    "source": "cf069f62c03d6caf837ee1b283d4ef4d176751b7f576947989bdc5864a385479",
+    "state": "approved",
+    "review": "904bf744fccf07888c91705a252f167f39c1f3722ecac3b4ce34f58417f43ece",
+    "paragraphs": [
+      "Malla de berserker"
+    ]
+  },
+  "boot.3f45b0": {
+    "source": "3e3e293ae83ca3ce551ce79a9c3468f3ae4c2792abd19134c2c9d10443245fe4",
+    "state": "approved",
+    "review": "47dc9ab7eb5425c18036b0d65ef0149fe1e913e84241cfd687b3b18381c8819b",
+    "paragraphs": [
+      "Malla de hierro"
+    ]
+  },
+  "boot.3f45ec": {
+    "source": "fff76462b9c0bbebce1146aaf9fb0a6aaca261411e8e07d1673efd932174b051",
+    "state": "approved",
+    "review": "943876883810d27e455e3a2c7ec39f3fd4f8a9857ecc0a13da140188718d65f8",
+    "paragraphs": [
+      "Coraza pectoral"
+    ]
+  },
+  "boot.3f4620": {
+    "source": "b68662a0ec26b0a523e7e6f7d4cb5594d7cee99f308a9fc4d9637b28839afe7c",
+    "state": "approved",
+    "review": "77241008bb3103c3c5c0fc9c1d23e90831fcf3d4e0cb78ae29859964daa4c6b1",
+    "paragraphs": [
+      "Coraza de campo"
+    ]
+  },
+  "boot.3f4654": {
+    "source": "a176d704f459398027e28f4a68f3e829e9e3624301211fc75fe850953990026f",
+    "state": "approved",
+    "review": "b4eb201c99b8344329606b2126447ae2a4c8aeabe532ec2ff332b40366d2bf33",
+    "paragraphs": [
+      "Malla de placas"
+    ]
+  },
+  "boot.3f4694": {
+    "source": "73b13f1dd37e1ea8b3d11201416c6f888a29fe7c5d5ce20496be920621d1447e",
+    "state": "approved",
+    "review": "a41e272d5fbb6546e9fd85b2f5e666e6bfe442efa79c106edd7ed2b66f093195",
+    "paragraphs": [
+      "Coraza de caballero"
+    ]
+  },
+  "boot.3f46d0": {
+    "source": "8095ca470f9760c159b307141b7e64f9d71a81e1f36dc4f850ef150ee50c3277",
+    "state": "approved",
+    "review": "6d1230df14d459fc5276e631359f0003618a9ff36eee7468d36fd65aa7934a67",
+    "paragraphs": [
+      "Coraza gótica"
+    ]
+  },
+  "boot.3f4710": {
+    "source": "cc4f89b735cb219c384b839eef6b0c550b2964d6bb5e7b6b4cc17dd05505615b",
+    "state": "approved",
+    "review": "e8aa64c4ae9873159861f447e292a52e53adf908c8397fdc9feef19206d3c5d4",
+    "paragraphs": [
+      "Coraza completa"
+    ]
+  },
+  "boot.3f4738": {
+    "source": "bd1cd8efd519ff22c343dfaf22c1fee1de7c0cd21b1dca20bef4815b51311a41",
+    "state": "approved",
+    "review": "96de21f629e27f3a2ec92442de7c8b0df389087f737fc0b28900c72870fed889",
+    "paragraphs": [
+      "Gambesón de monje"
+    ]
+  },
+  "boot.3f4748": {
+    "source": "450b35ca6fb05286980caa739427a85f88e266e07517e3d0974a4472f10fd337",
+    "state": "approved",
+    "review": "6c041b38d05ce6c5dc0ea9504e70ba4b826586a1dfa8dadecbe03c3bb87aa142",
+    "paragraphs": [
+      "Gambesón de monje"
+    ]
+  },
+  "boot.3f4784": {
+    "source": "75922bccb453f8d3cf99dd9f259aaed91528b034b194cd25b54956ac57cfcf5f",
+    "state": "approved",
+    "review": "631ab7eb76486eff7075f5fd227f3769cdfa0d86b7ed633f5f4fdb10c543c81e",
+    "paragraphs": [
+      "Malla de tronco"
+    ]
+  },
+  "boot.3f47b4": {
+    "source": "01d40ed0c86bf9baafb54d8914f3490e0c8df7d8e2a3fa187a145d9893da65d7",
+    "state": "approved",
+    "review": "150aaa7072d622623e4079063d0734b0a3db6ad6c8b737d4788f01d91a28741a",
+    "paragraphs": [
+      "Armadura oriental"
+    ]
+  },
+  "boot.3f47bc": {
+    "source": "41062deee19a84ad7c4e0b071163f0ad5343dcf076a1be4c0cfb42ac69c1d172",
+    "state": "approved",
+    "review": "db2b5e9e97fec7bd99fa04c4fcea27e9f45415ebd9f526304e5e72d76e7ee3b5",
+    "paragraphs": [
+      "Armadura oriental"
+    ]
+  },
+  "boot.3f47e8": {
+    "source": "96d8949c62d12339b331e4706202954f0add41616ac9228064eb11fce419ff38",
+    "state": "approved",
+    "review": "c82dd92b9dda73ffdded5f2939fa2f40fa1d2a6296835037d52da55857a5f80a",
+    "paragraphs": [
+      "Armadura de plata"
+    ]
+  },
+  "boot.3f4810": {
+    "source": "3ff5ac53e6e04a4eca37132bf443dcaed41db2ecca3fa8c301454fe1056ab6be",
+    "state": "approved",
+    "review": "43599fab1b5d5e2f2b785f3dc5c5b4347526d70f56703392037caf8a3ac5deb5",
+    "paragraphs": [
+      "Malla marina"
+    ]
+  },
+  "boot.3f4840": {
+    "source": "38ca4bcae07243cd6fa07bb91d17668ed5973247c9a1c78e25c536af2e2367d2",
+    "state": "approved",
+    "review": "ecf69e2d90b19a6a9d06f2514e50b664fb069199fe1a4e4c7377b7ca44e5e124",
+    "paragraphs": [
+      "Coraza de Ganesha"
+    ]
+  },
+  "boot.3f4868": {
+    "source": "1ee7c46e8792d34c38ca7590240e28bc4b0a6b62da4d50666f5e76a75c0d5c16",
+    "state": "approved",
+    "review": "1cf9de9989e1e118412cf19c6b947aec3fc459af29f07a3ac76167651ba68f03",
+    "paragraphs": [
+      "Coraza de caballeros"
+    ]
+  },
+  "boot.3f4874": {
+    "source": "634b7a0c6ad9fc659062f7366f077e14af9854d8e21fb901122183b08dc5df5f",
+    "state": "approved",
+    "review": "162302241aa256e1ca167b8ff0496c7b3c1bd92fbb15e580f6721ef03bdbbd0f",
+    "paragraphs": [
+      "Coraza de caballeros"
+    ]
+  },
+  "boot.3f48b0": {
+    "source": "f923c6aa1f197b8ab6a5ec09ea968d878e0898539d32e10549692f99ca069722",
+    "state": "approved",
+    "review": "15f0e87f670e489a2dc0d92ec6e149f67191e0b046ff081771c27ea26e09188e",
+    "paragraphs": [
+      "Coraza de gladiador"
+    ]
+  },
+  "boot.3f48e0": {
+    "source": "4b3af5e885e88497f59f5b18e15f7e2816449ebfadb14b8ebb7b941e8e243f30",
+    "state": "approved",
+    "review": "4c9147bf00b288d9be1b986bade99dad10110140aa09b1f9236d2827437a732b",
+    "paragraphs": [
+      "Armadura de samurái"
+    ]
+  },
+  "boot.3f4908": {
+    "source": "13e6ab862c94c9d59d847700235213861625bd383fa6b3c50e21cd2668e69b2b",
+    "state": "approved",
+    "review": "035172aa139b1ecdab7a4be4f4c66efd39dbf9157429e63f8601c5cdd60f1b46",
+    "paragraphs": [
+      "Coraza de hueso"
+    ]
+  },
+  "boot.3f4940": {
+    "source": "2f83484815f54c4b966bcedf1f98b5b458c222852f70f592220246ad1a374d3c",
+    "state": "approved",
+    "review": "a3fdb5b01fe94a57a27f64ed3da053702a22cdc32d5a4175d5c0e7554e89566e",
+    "paragraphs": [
+      "Gran coraza"
+    ]
+  },
+  "boot.3f497c": {
+    "source": "175d5dc1f43e97ea57e4d53aabac7d82dac8a74679421c8f10fbf709906d6812",
+    "state": "approved",
+    "review": "3e672fbeece17bf653ef75ab4ebe4369a48db8dad7ea305af4c8c9bb4287ea1f",
+    "paragraphs": [
+      "Armadura de bikini"
+    ]
+  },
+  "boot.3f49b8": {
+    "source": "c88705875df4b13bc7ad9ce9d214e865088d56d7420e246ba439e25cc6ee0c90",
+    "state": "approved",
+    "review": "a715beb45ef2320564f321f6dbc2033278c85b1be0acb8cc0930f61df1f7263a",
+    "paragraphs": [
+      "Armadura de demonio"
+    ]
+  },
+  "boot.3f49c4": {
+    "source": "42e573210498358cfa5f4afc4755675413c640232d9ecb714bb4879f2f68cd7d",
+    "state": "approved",
+    "review": "191285d23d2882871a908f34449cc79cd2f17f2791c9ee057dd0d4b82e15815f",
+    "paragraphs": [
+      "Armadura de demonio"
+    ]
+  },
+  "boot.3f49f4": {
+    "source": "10bac61db1315e236a1f7c566f047927c46dd194becc0e9c7cd367469471f141",
+    "state": "approved",
+    "review": "a23c9c3ad5cf65088d5bd34d8799fa8bcba3f2e91705b49c1a132775e1a123e8",
+    "paragraphs": [
+      "Chaqueta acolchada"
+    ]
+  },
+  "boot.3f4a2c": {
+    "source": "71e36b538b429f545a3cab4054336a35e18ef76caeffee3f0626884caae9847a",
+    "state": "approved",
+    "review": "4db5a8b29a5c626db362484afacff1b5ab812aa02c22e2f2e7cfa4de6d7b92b7",
+    "paragraphs": [
+      "Casaca de mercenario"
+    ]
+  },
+  "boot.3f4a40": {
+    "source": "b752d92fa7734ce658c21544240f21f305559761217551f1686fbb40ee37c7c4",
+    "state": "approved",
+    "review": "2819f8c60451333979ad0487b59b814b9fdf4bcd842822a3f71feed108109264",
+    "paragraphs": [
+      "Casaca de mercenario"
+    ]
+  },
+  "boot.3f4a80": {
+    "source": "22ad91185d5f82016765d39697a8de5579cca5549e2c53400d2f33549629a2d3",
+    "state": "approved",
+    "review": "2a25da3b0b7e37ea88146278d53adc5e5eef071725edacbc34fb7286577a1177",
+    "paragraphs": [
+      "Mutsuki"
+    ]
+  },
+  "boot.3f4a88": {
+    "source": "5945778e1e00eaf3d1cc779dd350b391045d5d56370afcba066b97a86d9db54b",
+    "state": "approved",
+    "review": "57af9ea148f71ecb9c603ccfff3a5bdd32ff6d025259363dc5a567b1705d1c1d",
+    "paragraphs": [
+      "Mutsuki"
+    ]
+  },
+  "boot.3f4ac0": {
+    "source": "8cb1b0c3b0610ec4692f2172861742de29a80973caf272db1bcd4827407521e5",
+    "state": "approved",
+    "review": "6135afcd3d489b6a8d837580b7d5d3d2a7c9796ac244e3bc9ab702f9830c886f",
+    "paragraphs": [
+      "Protector"
+    ]
+  },
+  "boot.3f4af8": {
+    "source": "e5fc15da7517c17247efb2fdf9105a9163c7d2ad010ba24ad39a532da351eb23",
+    "state": "approved",
+    "review": "fb720c7818b723db890ff5f7fc016ab482b5a6b46f621e16444932cf54248b4f",
+    "paragraphs": [
+      "Chaqueta de plata"
+    ]
+  },
+  "boot.3f4b28": {
+    "source": "4727c555f9e2f300b51f0b9617bc80a2727d3941d3638ebd74c22757564d19a1",
+    "state": "approved",
+    "review": "933a85d2cbe95b7365467375a8ebce2ad4289550134ebbf8bafcfd730935040a",
+    "paragraphs": [
+      "Yayoi"
+    ]
+  },
+  "boot.3f4b30": {
+    "source": "5de5b1bbbd573fdc7bde78f5d2a6ef8c2ad29a2a32f52fdfc9f5efeca48fb54d",
+    "state": "approved",
+    "review": "09896305c91456b0c2fd461c97df7ae26516cb4c8049d84b5a0babf11d76c44d",
+    "paragraphs": [
+      "Yayoi"
+    ]
+  },
+  "boot.3f4b58": {
+    "source": "fb5adc0b165428ab3b2f6977ab478ee97af7c1b2deb819748d2ddfd5e227af6c",
+    "state": "approved",
+    "review": "7daaf7d02662939d6131497fd0e1eb2db1a0eb42d7189bb4e9fc76e7e9b913a9",
+    "paragraphs": [
+      "Chaqueta de kung fu"
+    ]
+  },
+  "boot.3f4b68": {
+    "source": "079fd8620f33e7041383a934b61284425447eab3c8a6878b3f7add623e449238",
+    "state": "approved",
+    "review": "0e5f0ef6955d89d28a6eaae6163afffac9089ffbcc9fca00ebd125bbb642722d",
+    "paragraphs": [
+      "Chaqueta de kung fu"
+    ]
+  },
+  "boot.3f4ba8": {
+    "source": "0035160b100e8fc918a225ab3ff097bb1067ee05092949391aaac085a0f110ed",
+    "state": "approved",
+    "review": "40f0d63fd606e8c027da989e47e965e493bee612be8f33959e692491b39584f1",
+    "paragraphs": [
+      "Chaqueta brumosa"
+    ]
+  },
+  "boot.3f4be0": {
+    "source": "de6d7beeb5a2f65dc8ea9917decea9f0908455198534daa534f483534aceea27",
+    "state": "approved",
+    "review": "50627fd68be555119a501036d3ea8c9fa5baa88716d65b174b627fd446ad9b9b",
+    "paragraphs": [
+      "Chaqueta de travesía"
+    ]
+  },
+  "boot.3f4c1c": {
+    "source": "b30b0e7c83fcac20c28c2a10b6af5daeee414ae8e3a40aac733129f87a789c58",
+    "state": "approved",
+    "review": "947a2b8ad44ac5b9042bc7c669504a867e6a0677461e9bce0dff2257617d7b52",
+    "paragraphs": [
+      "Atuendo de Suzaku"
+    ]
+  },
+  "boot.3f4c28": {
+    "source": "18b3bb4d07619ef50f5ac57df447fe4e18b47be60fdf52484994d2b122f77c2a",
+    "state": "approved",
+    "review": "a69da31740a12da8f07e1dbc9535f83cd0b614ae5d27537b036eaa032d5a4f8e",
+    "paragraphs": [
+      "Atuendo de Suzaku"
+    ]
+  },
+  "boot.3f4c54": {
+    "source": "596b6e9053082184cf45d548ba712d4679f0cb696aa746e53dd95e730e367d7e",
+    "state": "approved",
+    "review": "039e3d2c612cf6ba13a7b1dedcfa938bcd587c6706eb15be85067d31be296115",
+    "paragraphs": [
+      "Hábito de monje"
+    ]
+  },
+  "boot.3f4c64": {
+    "source": "162d99a0c91d1c766ae9919d706236e50a89b30cf651ee161eaf5d20b765677e",
+    "state": "approved",
+    "review": "945b358f39ad6fbe9e130ddc8e87a408701190a140fba56e44cefb379a95d65d",
+    "paragraphs": [
+      "Hábito de monje"
+    ]
+  },
+  "boot.3f4c90": {
+    "source": "53b254531218014d03c397009b170d50a0d7c6c88e1afc6a74054bebb4967235",
+    "state": "approved",
+    "review": "b04b1bbcd0db49e9ea27b9a4478207d41aaf03eb4b6c42d0090e0a319d0e00cb",
+    "paragraphs": [
+      "Túnica de capitán"
+    ]
+  },
+  "boot.3f4cb8": {
+    "source": "d6cb4949890a3c76bfb39a6a0be6bc9d463e4e94bff74842a5926e8232e2f706",
+    "state": "approved",
+    "review": "8d28204c5d9d91b832d86b7fbac8b9b278cf296a9d39f7c90489f6537bc16ac2",
+    "paragraphs": [
+      "Chaqueta asesina"
+    ]
+  },
+  "boot.3f4cf8": {
+    "source": "fcd9841ee704aa36dcb16ffdbd124e958293109761de8b580d8912d37fc70bfe",
+    "state": "approved",
+    "review": "2abe309e23277f4f69bad40f3acc65a450d319fd496600ff4114ad099931216c",
+    "paragraphs": [
+      "Túnica de soldado"
+    ]
+  },
+  "boot.3f4d08": {
+    "source": "38aee92f3e026b8973ce935854dc420afdb3a0ef78e9e7b3ca3f3d8ffedc3fcc",
+    "state": "approved",
+    "review": "6ff97d0a04295b2b1acd9361ff5023257807c72b00c97bab98cdcc5aef17a009",
+    "paragraphs": [
+      "Túnica de soldado"
+    ]
+  },
+  "boot.3f4d38": {
+    "source": "f599c7a95453363e7539855c27870658fccdd370b24b7c6591c87709a51c7cab",
+    "state": "approved",
+    "review": "606168436a5c4dd3355e85da31e7866201e994a8fc645faeb6e3a62312a31e0a",
+    "paragraphs": [
+      "Chaqueta de pistolero"
+    ]
+  },
+  "boot.3f4d6c": {
+    "source": "50dfab1d09b36b6c3a7f52847cb79633748e7921666884e07421c704f79b865e",
+    "state": "approved",
+    "review": "b93c723c5ec041393c66cbbb843d8060b8ea631cd1e0fad820b2c851bfe99e54",
+    "paragraphs": [
+      "Uniforme de cadete"
+    ]
+  },
+  "boot.3f4d80": {
+    "source": "9a605b169b00a718a9fbf84191eaccbe5a88452a680cbb2f8131cd7bd3d26ba6",
+    "state": "approved",
+    "review": "41fc476f055c0605342b6b980c7cf0bff1c29f20be2a0393416b3af2c0b5d9cb",
+    "paragraphs": [
+      "Uniforme de cadete"
+    ]
+  },
+  "boot.3f4db8": {
+    "source": "fe75d3d290134ad324f5fba04076cb8068d1266f757f08611e73adcc94df62e8",
+    "state": "approved",
+    "review": "2e6adb0abf81940d11e3bbf0827f5803c084cb4da2bf6cba363a360c9c2df78a",
+    "paragraphs": [
+      "Chaqueta de teniente"
+    ]
+  },
+  "boot.3f4de8": {
+    "source": "764e0a7df629905c53626cda251ac8a8075701aaa1b4e714462454e572ad4b47",
+    "state": "approved",
+    "review": "48df560001a6dc59cb61bd9e021431aeb42006b6c0e7aa2e05b811b8f747ad97",
+    "paragraphs": [
+      "Chaqueta de espía"
+    ]
+  },
+  "boot.3f4e18": {
+    "source": "2f82e7163f55b35bd8f4aa541b183747e8917d89cc7ae4644ec6a4ddcb419e34",
+    "state": "approved",
+    "review": "25cb5dc9005a15b79dae249f9daaad718435a275e0a0c3b98d718933ba7e9ad3",
+    "paragraphs": [
+      "Chaqueta de bandido"
+    ]
+  },
+  "boot.3f4e2c": {
+    "source": "e2055ac3a5f2dd19d84a9232d156418f081a47d2d3ac6cb6d6cd215aef6cd935",
+    "state": "approved",
+    "review": "054ff685979fb31595dbb3cdacfda1169676a31b27b85f64b81c1f93dd87ff11",
+    "paragraphs": [
+      "Chaqueta de bandido"
+    ]
+  },
+  "boot.3f4e60": {
+    "source": "9db98245cb39721626fb0c0c7e0b342fdce086eca654e94f380da8664cb7162c",
+    "state": "approved",
+    "review": "fce86ca6e754551574aeccc60f2582740a8749ad26131f821aa5e8e285adbdfc",
+    "paragraphs": [
+      "Túnica"
+    ]
+  },
+  "boot.3f4e78": {
+    "source": "4020f245ac1a08cf3f41dd3784d334b4272d5f4e02ffb90ffc6239b52b9fc995",
+    "state": "approved",
+    "review": "6815f6241fd567a9502883b87be2f0fd2ccc31616ebe077b9474fedce6218b17",
+    "paragraphs": [
+      "Capa"
+    ]
+  },
+  "boot.3f4e94": {
+    "source": "5591b1489d408ca5e2b514c8ce20d62b165e2a32085d7e23d212c8af33ee7f89",
+    "state": "approved",
+    "review": "2afcecdebd76caadeaf27fbf8c1c952e322095cf43b65e49a61001c0b93f3581",
+    "paragraphs": [
+      "Atuendo"
+    ]
+  },
+  "boot.3f4ec8": {
+    "source": "684ca5ecdec7db0d78301adce2b4352cc1bebcc1e0df0589d16735d31835b0bd",
+    "state": "approved",
+    "review": "d417e1af5cc95bcc46aaf5e0c7db72de0cebf381c4aa5679165c797f2aa3a4a3",
+    "paragraphs": [
+      "Túnica blanca"
+    ]
+  },
+  "boot.3f4ef0": {
+    "source": "4d9fb688ff8cfc6456ae07a723dd91009ebbcda6c83b9b1c03cb86c3976c77b6",
+    "state": "approved",
+    "review": "34dff1d47260f3b02b2d1902671b4b28ab0ef8bcfb3651a4787810b4379e924b",
+    "paragraphs": [
+      "Capa blanca"
+    ]
+  },
+  "boot.3f4f1c": {
+    "source": "a380c44063caec9d3f2a72f94333e671354c22425589ba0d676bd71f9e38ec66",
+    "state": "approved",
+    "review": "a56d29618eaba83bdeb7fb98496354dccd38e5b350df4a5898c74bc83b3919dd",
+    "paragraphs": [
+      "Atuendo blanco"
+    ]
+  },
+  "boot.3f4f44": {
+    "source": "07a9db0c474d988d1aa7c95fe2dae635058cc07c42674363d4a38d4b09ee0980",
+    "state": "approved",
+    "review": "af4886f6c23de008b372b58cd7833ebe14b4bede65b1186c87fa9ab2877c1751",
+    "paragraphs": [
+      "Túnica de plumas"
+    ]
+  },
+  "boot.3f4f70": {
+    "source": "87a6c464a498ea387fb3d085162e79724faa2d50fd02af754fd5ed863a0bcda1",
+    "state": "approved",
+    "review": "913295208a67a2b74e1ff87fff3de019f4267d7d6a62f72e9a9e8adca16c6157",
+    "paragraphs": [
+      "Capa de plumas"
+    ]
+  },
+  "boot.3f4fa4": {
+    "source": "dc6c55107622b3107e5c52c64dfd7076636b996a1cce0bcac5d9298a9f89be21",
+    "state": "approved",
+    "review": "3502e309dee9ea59a5a4d736e07b189a2abda1e4cc314344d6d45eabb145bba9",
+    "paragraphs": [
+      "Atuendo de plumas"
+    ]
+  },
+  "boot.3f4fd0": {
+    "source": "0c2d3019747686c858c556f53abc36e3b99525340876f41eb98d5bf20dc0a3d1",
+    "state": "approved",
+    "review": "a3b1d2acd791704025c5be420ce5c6dd1ad6ee62ed08b0ac4a4db564c5a649ae",
+    "paragraphs": [
+      "Túnica de algodón"
+    ]
+  },
+  "boot.3f4ff8": {
+    "source": "530aee90fcb0062eef4f8ce9bd48a126ebf09d74af5757ccade2d68de8e0fcbe",
+    "state": "approved",
+    "review": "12ec99b075b67abdbfd8e01d5fc80e62ab1a459a74c7dbd1066f886054112fe8",
+    "paragraphs": [
+      "Capa de algodón"
+    ]
+  },
+  "boot.3f5024": {
+    "source": "afd2488123e50f828eaa06d62bc370537bdb0e3465b46fe5bb8358e43c39fb6c",
+    "state": "approved",
+    "review": "63016f0822d143b719d0e7fe26c8f3beedccee5d242f3a914037ba5f2a08b25c",
+    "paragraphs": [
+      "Atuendo de algodón"
+    ]
+  },
+  "boot.3f504c": {
+    "source": "d61fa78836d78721b9797afd411f25ee4437ae3ba8fd41e509dfbf135b324e33",
+    "state": "approved",
+    "review": "b40ce53b258bfd573ddf7a96fe23cb8f5a098a776dc9205d6665204ebcf9fae7",
+    "paragraphs": [
+      "Camisa de pistolero"
+    ]
+  },
+  "boot.3f5078": {
+    "source": "fb92231d72f756aa900468f46ff4998df6bf8e381a44aecfd553c528ce37465a",
+    "state": "approved",
+    "review": "e3b2337957f304a3daa48bbde20fa15969a9c286b77dc503bb5b1581c40b651e",
+    "paragraphs": [
+      "Túnica de brujo"
+    ]
+  },
+  "boot.3f50ac": {
+    "source": "9c68c5099c1a788ecc7e0479d88afd5867f36160c52d5a98e2582f1c6d0c2249",
+    "state": "approved",
+    "review": "022ef71baafdac45cdd80596e912822eebb908cc6bd693a44145348eaea5b010",
+    "paragraphs": [
+      "Capa de brujo"
+    ]
+  },
+  "boot.3f50e4": {
+    "source": "48780a58566fb5750ba31edc285226909b2530c4224149ee2fd7a7bf04ef0f40",
+    "state": "approved",
+    "review": "ea03cd1130672971c9eb9a1315c947bea201f9fa8f5afc437162392d48dae12c",
+    "paragraphs": [
+      "Atuendo de brujo"
+    ]
+  },
+  "boot.3f5118": {
+    "source": "248c3df42f94ba79e15739f217d70708e54224bceb7315ff6a1c0fa2d28f3b2b",
+    "state": "approved",
+    "review": "1ffc48209ea5cb410c71c7e78b6cba6adcb368f035c0db220b1fcd4358eb3cf7",
+    "paragraphs": [
+      "Túnica de runas"
+    ]
+  },
+  "boot.3f5140": {
+    "source": "0e5753ace7c70ac154ea6fcb0ebad1db6523e35cd37b2836ca3988166449d72e",
+    "state": "approved",
+    "review": "f0231eea72c490baf37bc503566619bb13c28b80f20355412b66b53485e6e384",
+    "paragraphs": [
+      "Capa de runas"
+    ]
+  },
+  "boot.3f516c": {
+    "source": "283b630e8389f03236baacc3c2f443f9509e5974cdd3de21420654f9a65a2bf9",
+    "state": "approved",
+    "review": "6e12d0d9fd2b0627af60c5b9eacd2f0121ecc1ff977673ec2d6ef9c773bd3a3b",
+    "paragraphs": [
+      "Atuendo de runas"
+    ]
+  },
+  "boot.3f5194": {
+    "source": "9cea7bb07461686f9f089fb1a85acece5f4d9d647e75f2f12a0f81e3e0d9b6e2",
+    "state": "approved",
+    "review": "88457aeff63ac959b0c09a73986b155fa34efc5a2ff43c88f4cf46cf733c0010",
+    "paragraphs": [
+      "Túnica antigua"
+    ]
+  },
+  "boot.3f51bc": {
+    "source": "f5011320bfc38219cbdba540a9c1cc22218a9723a862d467f7d5f333766c6b60",
+    "state": "approved",
+    "review": "6fd12e5ddd6e545d47c805bd9c4a9186fc73f6ac244a8c02dfc5a10b91ae2bdf",
+    "paragraphs": [
+      "Atuendo antiguo"
+    ]
+  },
+  "boot.3f51e4": {
+    "source": "411eb921536a155315ca59e27fcce1839ae01a752065766d1c2c85582484314a",
+    "state": "approved",
+    "review": "52ec2b170fc3d28f41ad53801009fc6881ac3abc14668d9641faf8e040b6afe0",
+    "paragraphs": [
+      "Uniforme de erudito"
+    ]
+  },
+  "boot.3f51f0": {
+    "source": "a193fda1111e0d4035a9e55ccf030e1fa1ad02552e4e2ededb18a26474af5292",
+    "state": "approved",
+    "review": "6183c0312d064e88640d9b7996dfe8716a8e66796195b60ced6b772693b5a800",
+    "paragraphs": [
+      "Uniforme de erudito"
+    ]
+  },
+  "boot.3f521c": {
+    "source": "70dfa6cd7a45f2445ee20e2a8ba51f2960982fa26531200d0c1daac0f289cba9",
+    "state": "approved",
+    "review": "77d544855149bd5cb0f5b4edc597446e4704c04771724e689e6f2858994b91f6",
+    "paragraphs": [
+      "Kimono de regente"
+    ]
+  },
+  "boot.3f5228": {
+    "source": "9b57a7b035d9c6e5a17515b0acde30ea9398d26436a45202c9c0487822862573",
+    "state": "approved",
+    "review": "b084e7fc8f711ad941f6671a7c39f26250ff916e74096bbf24873374a76cc800",
+    "paragraphs": [
+      "Kimono de regente"
+    ]
+  },
+  "boot.3f5260": {
+    "source": "d8cd5f172f661aa8f8c9aca6955736e6ee1fd47bab4b060138a8d7935b401fa0",
+    "state": "approved",
+    "review": "709faf1ba342f2f6a62fe5e6b66ced77d4859a84d68a9b6e39436c777330fcd1",
+    "paragraphs": [
+      "Kimono de táctico"
+    ]
+  },
+  "boot.3f526c": {
+    "source": "74f8c852223c06f2e991cc89138709c347d6477628409386858fa71079be05cf",
+    "state": "approved",
+    "review": "625256e9e0acaf9e66578c00d6dff249716005e37ca24c5c2c2a520b79e44076",
+    "paragraphs": [
+      "Kimono de táctico"
+    ]
+  },
+  "boot.3f52a0": {
+    "source": "f8b6d75f5aa89d5890cce0370023c50bbe79d6688e6ceb343dba1173cfba524f",
+    "state": "approved",
+    "review": "34d57bbb4113f02a0a01e889a2d44c3840b8a7e55400792e571806666d0c4164",
+    "paragraphs": [
+      "Túnica nocturna"
+    ]
+  },
+  "boot.3f52dc": {
+    "source": "8f39d6c6238ada01615e43f2d38687898cceeb960b2932a75453fee352acef28",
+    "state": "approved",
+    "review": "2035475731ac5d0a0d0cc6fa08171330b217d109b5bc1e7dd4413cfa88c6c445",
+    "paragraphs": [
+      "Túnica de invocador"
+    ]
+  },
+  "boot.3f52ec": {
+    "source": "8f4d6253cd0746925602c040efe94c82eaa8687281e455c12170254ea39335c1",
+    "state": "approved",
+    "review": "3a5b2efee28abc9f18fde4522a98c67558feb6096488d455e303a0bc63c63bbf",
+    "paragraphs": [
+      "Túnica de invocador"
+    ]
+  },
+  "boot.3f5318": {
+    "source": "fbfd136431986a87c2598f16d4b5f3d78edeac6eb238ca5eb7f750cf93d7260d",
+    "state": "approved",
+    "review": "494154042f0ad13cf6da50aa40006b4a7979d04545c6d1530a1c1b53bc3af9c5",
+    "paragraphs": [
+      "Atuendo de onmyoji"
+    ]
+  },
+  "boot.3f5328": {
+    "source": "b4cfd969486b5f2387693b90c45285049fdd05750caa59450c1f2e2cab394acc",
+    "state": "approved",
+    "review": "83fae4b82b2edb418e665d87d0b31cb7a9d63d46bb0837582c41ee4dc6a3dcae",
+    "paragraphs": [
+      "Atuendo de onmyoji"
+    ]
+  },
+  "boot.3f5358": {
+    "source": "5c3293318e6f6595b9547d4cc283bf644563b0cb03e887a7947ba87364fd143a",
+    "state": "approved",
+    "review": "a15f170732692abb00370f83e20b9f29240759b926eea54bfde2820e2210740d",
+    "paragraphs": [
+      "Yelmo"
+    ]
+  },
+  "boot.3f538c": {
+    "source": "ef847619551276a5768c398bc7d767c10c352de17201a1f4e8ef53b145067a2a",
+    "state": "approved",
+    "review": "c6ca35fd54fccf2c9664ba04ed676b02d8309269e8510063ea9680dcb89859bc",
+    "paragraphs": [
+      "Celada"
+    ]
+  },
+  "boot.3f53b0": {
+    "source": "84235bb83842d5473469405f32720b81577c39d9094841d1ed8204bfead8636d",
+    "state": "approved",
+    "review": "3fc052a3882a63070fcbc931b4bb5c6961b78bb7a9f3868aee980aa11291af60",
+    "paragraphs": [
+      "Casco"
+    ]
+  },
+  "boot.3f53c8": {
+    "source": "93b664b52fd9dbb59702d2efa37eec1abbd0c6d16d66ec9cfbca974f8754f33b",
+    "state": "approved",
+    "review": "30c997c73e616cc3ac62329b7d95b8fd2c62ccdd2531bab370bff06edf5f4d10",
+    "paragraphs": [
+      "Bacinete"
+    ]
+  },
+  "boot.3f53fc": {
+    "source": "e8b90a0c36f834abf7a6f857c9a2f911f948c6dfa3653b0b15b2030ba536baed",
+    "state": "approved",
+    "review": "a747d68f4e005fd9e5bfba27769fbc40057437d4a06e7b840020eb2b4a962af3",
+    "paragraphs": [
+      "Yelmo de cazador"
+    ]
+  },
+  "boot.3f5434": {
+    "source": "1ded9f5f26c9561f8951f702cd69575dbc8d63ab006b879a978fb7bc230efa0a",
+    "state": "approved",
+    "review": "8244abb86c7b321bd6ad30ce77f44b395aa5ff8752d53b6cae0528e18dd475c3",
+    "paragraphs": [
+      "Almete"
+    ]
+  },
+  "boot.3f5458": {
+    "source": "e1dad0bde34db28129d644710f71b5e20ec54c971af62a97f65e26e6f6d18535",
+    "state": "approved",
+    "review": "f35023683ba20c2171ca44277beb3df59ccfcfde0562955e0db2d84f64233b0f",
+    "paragraphs": [
+      "Yelmo cerrado"
+    ]
+  },
+  "boot.3f5488": {
+    "source": "d1e4127523aa979580297feaf6abed21928e697c68bd576278feaf75716cf98a",
+    "state": "approved",
+    "review": "355c180b61624e553d0aa2caaae23b6e5470861a352c41654253bcb8198f9616",
+    "paragraphs": [
+      "Yelmo pirata"
+    ]
+  },
+  "boot.3f54b8": {
+    "source": "a9b216aca1a1eba520ddd7f6698525fe294b14d7d840620fc09bcad71ca57a2f",
+    "state": "approved",
+    "review": "2d04a5f4c715f18ad3878b8ee3b66084a80b858d080625b95dd43afc87f423d3",
+    "paragraphs": [
+      "Yelmo gótico"
+    ]
+  },
+  "boot.3f54f8": {
+    "source": "ac53e726e66a4153a53055824b225f2ed1b8177fc61ada3be9b266ccb5d275eb",
+    "state": "approved",
+    "review": "61dcd4323866401569705d7ff571bf5bf40f7babc65fcb0f84eb59a669e080cb",
+    "paragraphs": [
+      "Yelmo pesado"
+    ]
+  },
+  "boot.3f5504": {
+    "source": "46132543b154ec0f05ceb33f18c28b75368b6355c4e03ddebbe363dfb0089810",
+    "state": "approved",
+    "review": "37a649190f3f3284cb431dc12174cc9ffe975994a5b033f70a48606634726b45",
+    "paragraphs": [
+      "Yelmo pesado"
+    ]
+  },
+  "boot.3f5540": {
+    "source": "eb8e4985d08ca22975fad13b387a677b2c95da7df17ab9b31b0b0fda4a892a49",
+    "state": "approved",
+    "review": "eae50ec577c1341abe9a213c6c87106c2e08fcc4fd8d8d5c6519c80f77727393",
+    "paragraphs": [
+      "Yelmo de demonio"
+    ]
+  },
+  "boot.3f5570": {
+    "source": "5a6902aa950a73487b4f4e0ec5284dbbc0c0517f5578a3269a61ecf9911e8c8e",
+    "state": "approved",
+    "review": "71c24aa87c56a15744a9556a2c147fbc78da8e5b14b8e0a4f54571c04bd9731e",
+    "paragraphs": [
+      "Yelmo sombrío"
+    ]
+  },
+  "boot.3f55a4": {
+    "source": "9f3929f767e57e509df11974dabcd926cdf109e76ce24d31831a3dbe3aec4c8f",
+    "state": "approved",
+    "review": "5a2b85217a428449bc4949fba416e6a144b51f9afe3e59ca45ad17c011154232",
+    "paragraphs": [
+      "Yelmo negro"
+    ]
+  },
+  "boot.3f55ec": {
+    "source": "5b1095bb8b4a1d96f735a3110216b51e601d714e17e8c9b1498a6507bd620752",
+    "state": "approved",
+    "review": "fa06f268c0030fdb9bb74342cecfd48796f62ed65408e217a7ee67e3bf08b2a6",
+    "paragraphs": [
+      "Tocado de guiverno"
+    ]
+  },
+  "boot.3f55fc": {
+    "source": "bf612a362de53eda8c3f303256628435e608a6d02abdeade8091dcd62c7f0f69",
+    "state": "approved",
+    "review": "c69eace002fa8740ac8441f12fce539c1420916fbb338f5e7126574a0ebf2bf2",
+    "paragraphs": [
+      "Tocado de guiverno"
+    ]
+  },
+  "boot.3f562c": {
+    "source": "7620f9cad239966254851b535ae96564f26008e269be6433d5cdc40999760add",
+    "state": "approved",
+    "review": "3a275382c6e492a01e57c0b1bea1729f64550fb1332b484371bc2441dd8401ae",
+    "paragraphs": [
+      "Diadema gris mate"
+    ]
+  },
+  "boot.3f5640": {
+    "source": "d63ab7e4cecfe9bf2aad185a3e0b087dc8924d35d61ad873c6ae628e2b93f9e6",
+    "state": "approved",
+    "review": "fa104f0b2b3253e61fc5519165086d4cd376914f58820deedda00bb41695ce04",
+    "paragraphs": [
+      "Diadema gris mate"
+    ]
+  },
+  "boot.3f5688": {
+    "source": "fedf3bfa05e58eb9c96e2c2c050d8368e262a00d01c6e447f92d96e4c96581c6",
+    "state": "approved",
+    "review": "75540836786b5e5bea429b65f0c6b2e9a8d77f5c0b8989aebc99ec9891fb3851",
+    "paragraphs": [
+      "Sombrero militar"
+    ]
+  },
+  "boot.3f56a4": {
+    "source": "01e2b251068e4f14e80f5ee80c4b991b9cc85027da1d326e55ecf5760a8bc879",
+    "state": "approved",
+    "review": "eba4c57243801315300a124ca38d0bbd3ba7d93ae08a00a8f61bb4046efb6724",
+    "paragraphs": [
+      "Yelmo de samurái"
+    ]
+  },
+  "boot.3f56d0": {
+    "source": "d35b8a6ea385483aee1450f2382e8b8ef550e2e4bfe646ea02d57ef8c60df017",
+    "state": "approved",
+    "review": "537cb7b5c6142dac53735c51610ab70a42dfd1e9f9e3ee01cf23cf6b13ba7f1a",
+    "paragraphs": [
+      "Máscara de calavera"
+    ]
+  },
+  "boot.3f56dc": {
+    "source": "11684b0745a6fe9dde17d53ae6e935cdaf107e0aee9554aa30be08cb7785686f",
+    "state": "approved",
+    "review": "3964836a2c5a8873e5dc9a1c381bd2f30f7e6660acc6a09b5dc7ebbb232d8a4b",
+    "paragraphs": [
+      "Máscara de calavera"
+    ]
+  },
+  "boot.3f5718": {
+    "source": "c4f588d938a6b71c92b383f18400311ad0c28ce9ebf200a3ff7e5f41c3ed460f",
+    "state": "approved",
+    "review": "0c034d074b989b4125dfb57cbceb3b592687cfb4d08d480b01ba92b7edf6126a",
+    "paragraphs": [
+      "Yelmo de bikini"
+    ]
+  },
+  "boot.3f5754": {
+    "source": "f8e63974b6c4c59d6c73d0f3ba384977117c30062a3302a3ac9b3eec5e63e295",
+    "state": "approved",
+    "review": "8c8e32e4bb1ead49e6f5cd47b7f828d81ec4018a46f07f1eaf51420cd2c01e04",
+    "paragraphs": [
+      "Adorno de demonio"
+    ]
+  },
+  "boot.3f5760": {
+    "source": "6cc973806dec2fcb13c63e12e0b3de36875b289e3384d23984254b1c97346be8",
+    "state": "approved",
+    "review": "8855340693cba00236ea73e1011e26bcb063cbea22b07b48362eb240a78f0f91",
+    "paragraphs": [
+      "Adorno de demonio"
+    ]
+  },
+  "boot.3f5794": {
+    "source": "2087045db88c969438f4687769d7c2da634dfd479cfe4f35615ce03c65c9fcef",
+    "state": "approved",
+    "review": "4253a895fd760b29396cb154b296b36b3b37885d7be37a773d39306ccabe441d",
+    "paragraphs": [
+      "Lazo"
+    ]
+  },
+  "boot.3f57b8": {
+    "source": "823c960d9eb677d275f99f7eacb523df2ebde8d082eb19f4e8899a9880e553c0",
+    "state": "approved",
+    "review": "23132ce40c6705570d7739d0325b81babc2fde31f70cb9987751a8dfc80ac62c",
+    "paragraphs": [
+      "Diadema"
+    ]
+  },
+  "boot.3f57f4": {
+    "source": "7b9e21dc3421a5309186359b3d76541e945bea88d0ab57d2245c329924412d4a",
+    "state": "approved",
+    "review": "f92adb08201ecbfbb7af135c0bd275365c6e894bc3cd02a31af5206b31cb77df",
+    "paragraphs": [
+      "Gorro de algodón"
+    ]
+  },
+  "boot.3f5818": {
+    "source": "3da159fcdaaa99ce5e76bef097e84d2a0bde63668f4a6f4201e3cee89f90e7bd",
+    "state": "approved",
+    "review": "7f3b6838dd89398215420770ec3990f9bbd495037f35987e19cfc31ccc303f37",
+    "paragraphs": [
+      "Corona"
+    ]
+  },
+  "boot.3f5840": {
+    "source": "7c747f5e54ad11f037f7fc07e71337eb79208fa646ae08535f8dc25dd9e8b314",
+    "state": "approved",
+    "review": "04f3d08f858d24d172001102927508c95befea8ab5d6d5003d19f60773dc3d17",
+    "paragraphs": [
+      "Gorra con cinturón"
+    ]
+  },
+  "boot.3f5874": {
+    "source": "368079096b97493e642529cb02946d37bfe0bde103b7b66198fa7fbcee4fe8ec",
+    "state": "approved",
+    "review": "36fc984b2616a3ec3e2f5fd1d9f3cbf9df7ca3bfbb5d827ca8631ccf03f80bf4",
+    "paragraphs": [
+      "Capucha"
+    ]
+  },
+  "boot.3f58a0": {
+    "source": "afccc3d749bfa3674cc9d71cd7ff58dcc64b6611cda4565dfa9746d56b848c90",
+    "state": "approved",
+    "review": "0aca83da90dc2a3fb6cb866798e4f1f745ac2a1f73ec73597d944ba8d309066b",
+    "paragraphs": [
+      "Cinta"
+    ]
+  },
+  "boot.3f58e0": {
+    "source": "3da560fc80134e6b64026723536cb526ec6f961825cb2ab16fd581e6497d0e10",
+    "state": "approved",
+    "review": "69b4f24f2a51771f79550102d50ca617b1ebc972c5d77be43513765fc13ca6b5",
+    "paragraphs": [
+      "Gorra de estudiante"
+    ]
+  },
+  "boot.3f58e8": {
+    "source": "775c890e2345a76dcb73d101d63ee69508da306e14dc360b126afbfe4d308c8f",
+    "state": "approved",
+    "review": "7fb0386dcb1500b452e8790ffeb7d7eb9f99fc4ef92020c8c4c067034304279d",
+    "paragraphs": [
+      "Gorra de estudiante"
+    ]
+  },
+  "boot.3f5920": {
+    "source": "35fa3c404ed8f46a284a6bf00740fd3655f9d8f04fba8da59cac89e9c93c03d0",
+    "state": "approved",
+    "review": "d10b21ad4dc1c7a9a65929466da9ccb509d51436ae9e2c50e27d8b5685fe6ded",
+    "paragraphs": [
+      "Gorra de fieltro"
+    ]
+  },
+  "boot.3f592c": {
+    "source": "28808a79074f74936896500874a8b05abb94c3bedd8942f72aa2dc094bcd2356",
+    "state": "approved",
+    "review": "d023918742fc120252d158e3ae64c510f57268d13c10f363c21d4bc9fcc4608a",
+    "paragraphs": [
+      "Gorra de fieltro"
+    ]
+  },
+  "boot.3f5958": {
+    "source": "b3612d54b87e96590204d530ef50d382d5e6389dbee0905fc118f3dd4af4e02e",
+    "state": "approved",
+    "review": "d26ce6721bba665a9c4c6cfd141364ea95ca4d705bfd11f09bbeb0388a082fae",
+    "paragraphs": [
+      "Boina"
+    ]
+  },
+  "boot.3f5964": {
+    "source": "09e62737d446be0f1f0b632f2264aecf4a3b69822073da944d4f6d73a0ee4d4b",
+    "state": "approved",
+    "review": "efb15fd61f0fd86ac78cefe18cbf95af5146fd93711f8b9bc0fba06b8c4ab9d9",
+    "paragraphs": [
+      "Boina"
+    ]
+  },
+  "boot.3f598c": {
+    "source": "27d644d5dac70ffd7a13153e5feeb8ceac0404f67e6177a03dc566b6ccf4093f",
+    "state": "approved",
+    "review": "2e10c20b616d157c04fa167c728f5c010db74fcc1bf86a124db888cc61ed47d6",
+    "paragraphs": [
+      "Cresta de halcón"
+    ]
+  },
+  "boot.3f59cc": {
+    "source": "a78a6bf38a8cec2610e3b2f06300adc75f092360ac87b6edc25d859a35e5a15f",
+    "state": "approved",
+    "review": "e228cee651324c4e4f33936e3c62258e74542cd1f5ab6107da417de998cb0ea8",
+    "paragraphs": [
+      "Tiara"
+    ]
+  },
+  "boot.3f59fc": {
+    "source": "dedb25b3a69cd157b71dc7f5836dcb4928abbbd3ef19ce3c60c0156a207b5ab2",
+    "state": "approved",
+    "review": "3090ec2beba956521a4a89d326e1975f17d66bf00e5213ac273392c64877c123",
+    "paragraphs": [
+      "Cubrecabeza"
+    ]
+  },
+  "boot.3f5a38": {
+    "source": "c45b6623fcba6790658e112e9ee60b23a172746a0f5a3f4c6fc65f2f09b136af",
+    "state": "approved",
+    "review": "2ba13dc753babe97bb121539758c69c7c963f29d327bba1a5ca287b22eaf2390",
+    "paragraphs": [
+      "Bicornio"
+    ]
+  },
+  "boot.3f5a4c": {
+    "source": "1bcd0558d44da4e381ac48f40776ed09bb66dcbf970f1675c3f7d08c77acac75",
+    "state": "approved",
+    "review": "055072cb80d7a533ad6885c321f8b20ae3969063ff26ea19fbe45bcff6703e11",
+    "paragraphs": [
+      "Mitra"
+    ]
+  },
+  "boot.3f5a80": {
+    "source": "2cb1151fea4efe685a8e71994125f67a48d02edf7f43f6ac0c9b382e971f2728",
+    "state": "approved",
+    "review": "49f5ab3c505f3e202a09f9521fc931353a3ffc4924de6d8179f0be1e9e525d16",
+    "paragraphs": [
+      "Tricornio de capitán"
+    ]
+  },
+  "boot.3f5a9c": {
+    "source": "817b956e936578f153efab14c146f0747b3ecf8dc1f24fcd6424c3f9a4905832",
+    "state": "approved",
+    "review": "d09bd5142f49639012fb3a02f3453600d541b1e20388d80279f3de569f88e63a",
+    "paragraphs": [
+      "Tocado de táctico"
+    ]
+  },
+  "boot.3f5aac": {
+    "source": "87a89be2c59b73d18d20c60b1224bcfbc8f3922281906304fee974c13cc2affb",
+    "state": "approved",
+    "review": "a9024f3a9103df10096995628bdf421a074896b40cdf08b85d7986c4002cadb4",
+    "paragraphs": [
+      "Tocado de táctico"
+    ]
+  },
+  "boot.3f5ae0": {
+    "source": "e12d3b9fc6221dbc8aea94ec968fc348c0c2f7f7c5a122faa0118d181564e295",
+    "state": "approved",
+    "review": "5e2821c6b0c2ba250d61e087c077662a9608cecc651ec97c3296e73938c6d30a",
+    "paragraphs": [
+      "Máscara de espía"
+    ]
+  },
+  "boot.3f5b08": {
+    "source": "f2595f13c19dab99be909649420feeca111f25cba86f8283d858b15b3681eed4",
+    "state": "approved",
+    "review": "b889ee76ef8af2ffc03d3008e60c45bf80e00be78d2a3fed314727ba0dc3107d",
+    "paragraphs": [
+      "Tocado de invocador"
+    ]
+  },
+  "boot.3f5b18": {
+    "source": "a1cc8c6c054f9dd4579b221c1676a0b91cbd6a7596761a1b77b81045369fb139",
+    "state": "approved",
+    "review": "bdb2922ade2d3bfe04d44a6c3da570c0c506dd9e5a652f9ea0c7aed963ffc5cc",
+    "paragraphs": [
+      "Tocado de invocador"
+    ]
+  },
+  "boot.3f5b48": {
+    "source": "64684c5d1f9336fd2984304d04176660ad19f6b6472f4c01ba54b41a8d52ea70",
+    "state": "approved",
+    "review": "d23619ea9a13fb8967099956183c75631fa6141cdcbfff33900442ab810eed22",
+    "paragraphs": [
+      "Guantes de cuero"
+    ]
+  },
+  "boot.3f5b7c": {
+    "source": "c6b42bf654e4bcf8142571e224dac20027a3150fd14a7f135932bd881ede7926",
+    "state": "approved",
+    "review": "1d60a1c9424b9e392f553842812f6de0d91c8113cfaaa8a731a6d21be56d612a",
+    "paragraphs": [
+      "Manoplas de cuero"
+    ]
+  },
+  "boot.3f5bb4": {
+    "source": "69b7d8997877f18f7bd29655bd3dfc4f92f808a064ab618dbea2390eabaf9a31",
+    "state": "approved",
+    "review": "35a03e5ebeaf1bd62422ae7dd2250d71da08292ec0d39584791b2e95e6c0f963",
+    "paragraphs": [
+      "Guantes de mercenario"
+    ]
+  },
+  "boot.3f5bc0": {
+    "source": "a2d74d204b6e050b28b79f1290102775794305df89617cfe18d02e3e2b1e01a6",
+    "state": "approved",
+    "review": "74f65b5d1deb198ce830f545622d0e24c3cea82c9a58453039233f3287ed2d74",
+    "paragraphs": [
+      "Guantes de mercenario"
+    ]
+  },
+  "boot.3f5bf4": {
+    "source": "df5f21d6cb2724506d2a7594d4a50ae1fe71cefdea63a2ba60a85f5b87c82406",
+    "state": "approved",
+    "review": "c923596c78d13c662cd60877027a191a7b90f62a43742044d02a021d67e650c9",
+    "paragraphs": [
+      "Brazales de cuero"
+    ]
+  },
+  "boot.3f5c20": {
+    "source": "ada2e41f63d2665d78dcc7ccb950ff01956d470d9d426eea76cc5cf14af65d10",
+    "state": "approved",
+    "review": "dbc6eb072430b3d2bdfc5859589ec0ede2106d9d37a171ec65dd606c38b72860",
+    "paragraphs": [
+      "Pulsera de cuero"
+    ]
+  },
+  "boot.3f5c60": {
+    "source": "c846db5b3f28de495eb68e3efd228e3012935fdc115990b45f8ccb57a39025eb",
+    "state": "approved",
+    "review": "c558afa2d0c80752d513c6312ea6f2547f9d8543c3cea93b1ae1b016fb77fd80",
+    "paragraphs": [
+      "Banda de cuero"
+    ]
+  },
+  "boot.3f5c98": {
+    "source": "09ace255dd50f72435e8afea9e0ce745c65b9f8c61a1495ba4fe01f1068c90ab",
+    "state": "approved",
+    "review": "71c6df7d03210e3db87bd8398b37cd2d53e54b22153498dbdbb7332159e80648",
+    "paragraphs": [
+      "Mitones de cuero"
+    ]
+  },
+  "boot.3f5cd8": {
+    "source": "f06328f4bcdbf372a272b61a287fa3350dd19180d66b71ca110b99f9e16bdb72",
+    "state": "approved",
+    "review": "d73785d8da27d5d1564ea3ddb612f59221212929f50213a3c6dc824165f0af86",
+    "paragraphs": [
+      "Manoplas de cazador"
+    ]
+  },
+  "boot.3f5d20": {
+    "source": "7efa31130d6053ea733a791b821ff364fde4b6a2f502300b0b2810b36c96c488",
+    "state": "approved",
+    "review": "700213c5312856cbeface36265e6694c77faab80684901b924b9bb4875f3692f",
+    "paragraphs": [
+      "Brazales de dragón"
+    ]
+  },
+  "boot.3f5d2c": {
+    "source": "2cd33f4aade8c2100c4ac742a55217ba0eae728772e6461d624e1cabf92a785f",
+    "state": "approved",
+    "review": "41e794a7e5ebefe52ae47faa62493b1b5cd3e93ea99bbcf811508cb93a13b968",
+    "paragraphs": [
+      "Brazales de dragón"
+    ]
+  },
+  "boot.3f5d64": {
+    "source": "ed473bc74a3bc495ee7fb43ce895e7edd9a2f5c27ac965293c43c07b1e6bab09",
+    "state": "approved",
+    "review": "e41e92e861efb97a54db6c86d706ebeea0c61b1ba28e24e533d72cb23f5f8a00",
+    "paragraphs": [
+      "Guantes de hierro"
+    ]
+  },
+  "boot.3f5dac": {
+    "source": "ba175eca85d9d14ddf2620546984bd02367d6360230e8ac25074580c7a4e8da8",
+    "state": "approved",
+    "review": "e1a69817579c387897c8909428d29f5bef5a38e9a94020b05391cb7441ca3d88",
+    "paragraphs": [
+      "Manoplas de hierro"
+    ]
+  },
+  "boot.3f5df4": {
+    "source": "5240cf79dc77d5dff2f3507d85e0f44e567b609a3a851e67544ffbab2bec9b50",
+    "state": "approved",
+    "review": "56e095575d309d5ab68b44c81c54473f2fbc3e00cb6a4dd01cc6ec5b5636757f",
+    "paragraphs": [
+      "Pulsera de hierro"
+    ]
+  },
+  "boot.3f5e34": {
+    "source": "69e326b95bb695baf4879257e41503255eb57c7d6583a846a0b453722fd4ca4b",
+    "state": "approved",
+    "review": "373b911d45809de38c78ad7ea408ad968a9f435121c4c231fcf51ad1b9301bee",
+    "paragraphs": [
+      "Muñequera de kung fu"
+    ]
+  },
+  "boot.3f5e40": {
+    "source": "98c130190d80d8ae5e3e4df16afe7e5b5952214ea725b8464a2f68fe4f70a8d9",
+    "state": "approved",
+    "review": "dc933af83dc9b56d36929add6e0863a1a10a6f091ed623d45549e3a32ab43f28",
+    "paragraphs": [
+      "Muñequera de kung fu"
+    ]
+  },
+  "boot.3f5e7c": {
+    "source": "7d2497489ae85b477cc7c029ad7a4f30d73202409a8b304fd8d474bad0182acf",
+    "state": "approved",
+    "review": "e8f3fc5405d6da72dd328b386d4f21b4e1d5f090c25b912321bfd60651a7b56c",
+    "paragraphs": [
+      "Brazales orientales"
+    ]
+  },
+  "boot.3f5e84": {
+    "source": "f789331f3869831bcf62a09b2b4966ea3a7ebae6068ba6570c32f672793d7b13",
+    "state": "approved",
+    "review": "e17860461618bea71696aee11615ea39c87814474ec08f1ba9a55c2b680d3664",
+    "paragraphs": [
+      "Brazales orientales"
+    ]
+  },
+  "boot.3f5eb4": {
+    "source": "701791904f2c61218d76dabd6b90c91f06de6afbe1402c8738cbc85934689389",
+    "state": "approved",
+    "review": "2f3e60c6bcfc885544b9fb99b900e5040d8d7a04dfc3556965586fa7a621d343",
+    "paragraphs": [
+      "Guantes de travesía"
+    ]
+  },
+  "boot.3f5ee8": {
+    "source": "ba6c92131ed9830f6276ae1af34ef4547b889529901bddd341e7c29a18a92a23",
+    "state": "approved",
+    "review": "1e6bb7bdbf101651ec34f7e82bf45ecbdcb0d08e0d1cf61b857bda5b9337f631",
+    "paragraphs": [
+      "Brazales de Suzaku"
+    ]
+  },
+  "boot.3f5ef4": {
+    "source": "5185adbcf55e7dcc66a48855007635e4f27b917e4405a181b73b1143b03f869e",
+    "state": "approved",
+    "review": "2b844c7f7624cf45987e465026296aba1921c5357cb4f7b4d6f2e04dcc929b44",
+    "paragraphs": [
+      "Brazales de Suzaku"
+    ]
+  },
+  "boot.3f5f20": {
+    "source": "a5857b40f5cfe4701608b153c040ae2947d73db8a68f41cb274670335c314b20",
+    "state": "approved",
+    "review": "006859623daa625cf522fbbb7123a90e7fccb3b077741f6595951542bc0ae914",
+    "paragraphs": [
+      "Guantes de monje"
+    ]
+  },
+  "boot.3f5f30": {
+    "source": "7293b0df6414b5726cc8f49eb2a27b4f9ed566c77a7eea45265ea6a4fe14f1b1",
+    "state": "approved",
+    "review": "22aa4107833f83649d045edd7d07f7f554f9a01317a58e611bcc253d603bfeaf",
+    "paragraphs": [
+      "Guantes de monje"
+    ]
+  },
+  "boot.3f5f64": {
+    "source": "c269e683307305beafb7e6c777b3bd02c89c6e2b14fa944dcf96ec97be5e844f",
+    "state": "approved",
+    "review": "5c50a4389dd936d2e6851563ab7135be29d07d3bd35ed8c3976ae7b90d35ded9",
+    "paragraphs": [
+      "Manoplas completas"
+    ]
+  },
+  "boot.3f5fa0": {
+    "source": "8b41c65de79d4ee5f34e56b6546529758cea2fd7f88034359e224cac455e26b6",
+    "state": "approved",
+    "review": "16c24b252402acda3f3a389eb2bd8ca4b474cef6bbf1489c0e1f8928482f510f",
+    "paragraphs": [
+      "Pulsera de plata"
+    ]
+  },
+  "boot.3f5fdc": {
+    "source": "436d6a84959a17177a32749c956b64f5ce2fec4df027a3fb458cf506983ea4ba",
+    "state": "approved",
+    "review": "048c1c16789ebacb0e96f2ccec3d541b9edcbd4c169091add6e235ab02714d4f",
+    "paragraphs": [
+      "Banda de plata"
+    ]
+  },
+  "boot.3f6018": {
+    "source": "d701a21461421abaf854f1cbf6aa95974f6dfe18569d4d96ca8fab853cbce6b9",
+    "state": "approved",
+    "review": "2bc1d365a632899762cde138de469441222e5d39956eadb721b37445ab250d9c",
+    "paragraphs": [
+      "Manoplas de tronco"
+    ]
+  },
+  "boot.3f605c": {
+    "source": "8293986b03dd14a5d7d7828a1e3e48ee0867db1659e9f524ca88e20242bfd27c",
+    "state": "approved",
+    "review": "87ea9658c62ce0dbf7a98ccdaf397c7b3717ad971eb8fb8b68f5d4bea83f18c4",
+    "paragraphs": [
+      "Guantes de capitán"
+    ]
+  },
+  "boot.3f6080": {
+    "source": "2284d9efd11146af63c975addc374f13dbb7c7c895b04993c17c7751257cdb5c",
+    "state": "approved",
+    "review": "cf761881003670d850901ec9aa58a85b96e1395aeea90a066e65e2572f4b5df2",
+    "paragraphs": [
+      "Guarda asesina"
+    ]
+  },
+  "boot.3f60bc": {
+    "source": "2ebb0de0f77598565b6f64f9320159b35e409ffa99b0bc8ed7189b190655da38",
+    "state": "approved",
+    "review": "e81e3d26f6b48fd51a26fbe5afefe9d710dc5ba6dda5fe0053546c9257c1bf1a",
+    "paragraphs": [
+      "Manoplas de plata"
+    ]
+  },
+  "boot.3f60ec": {
+    "source": "9ea183b412784a3e335e3c139075c5307c7b63d812d6bf5e0aa3bfceec15c17a",
+    "state": "approved",
+    "review": "4b3c2bd99b0798ee3d39678324383dc6afc653701db528d99ec7017a3ab4ad80",
+    "paragraphs": [
+      "Guantes de soldado"
+    ]
+  },
+  "boot.3f60fc": {
+    "source": "f15cdbb76b77a84c5bde3984cb7cfaa63b22422659f87a39f2c9ab023d99796c",
+    "state": "approved",
+    "review": "9a1e709f4f0bfcf84d5e2e64eb0f0ce30de394b3b7fbdc3bec0278343aa8f8d1",
+    "paragraphs": [
+      "Guantes de soldado"
+    ]
+  },
+  "boot.3f6130": {
+    "source": "89bb0f78c78c2b65737e8954c32e0bd0b7b661df6734b8c50c4f5105e037a193",
+    "state": "approved",
+    "review": "984e9083f23c5d9955046aeac9374dbb63b497a1bea10fbcf4269e7ddda54037",
+    "paragraphs": [
+      "Guantes marinos"
+    ]
+  },
+  "boot.3f6164": {
+    "source": "122998908112cd64dd2374fb1a1872f3ca34b7fc0c86f97b986717e06a8d6d76",
+    "state": "approved",
+    "review": "e8e37637966d01c6f4633171cbe253b090049aa263f5a786bc04891728bc1f36",
+    "paragraphs": [
+      "Guantes de pistolero"
+    ]
+  },
+  "boot.3f6194": {
+    "source": "4c80ab1c083fd070bde7b96146ed54f69adcb92d240d75df7c19613a3ce6ba19",
+    "state": "approved",
+    "review": "2984569bec2bf6b3761ab85a8a4bbb8991fdbb8bfcb2a8bbfc291812fd460463",
+    "paragraphs": [
+      "Guantes de cadete"
+    ]
+  },
+  "boot.3f61a8": {
+    "source": "37f3349cd3793459ad8b77db6eeb3d014ef6fff6ac90d84f4eeb80e7205441b2",
+    "state": "approved",
+    "review": "d23d950938da4e86a7a5b1a6e1b88a283d25c67fa040799127f191b3cea89bc7",
+    "paragraphs": [
+      "Guantes de cadete"
+    ]
+  },
+  "boot.3f61e0": {
+    "source": "60c4e8831b3354e068b8a4493e82080d486ce03953fe7ceac2ceae69faac2849",
+    "state": "approved",
+    "review": "a1b81784583e1c1fefb56534a155aa6e8d46263c8109c4d9e701a263ac2ff825",
+    "paragraphs": [
+      "Manoplas de Ganesha"
+    ]
+  },
+  "boot.3f6218": {
+    "source": "0da63022713acd8e83c680a0000009749901747f1a357dcebfbc6256811d7d97",
+    "state": "approved",
+    "review": "f624f474a0f3d104108df9e16b46762a16982d133515eaaf7696421426adb145",
+    "paragraphs": [
+      "Brazales de caballeros"
+    ]
+  },
+  "boot.3f6228": {
+    "source": "9b46a995f47c29112f4eb5a0efb5ead04c5d228677088b5bc891de52028dc350",
+    "state": "approved",
+    "review": "1066ec8c44e77baced54895d6c2ef9f58ada91c5d6626fca87e746a29f0c0c91",
+    "paragraphs": [
+      "Brazales de caballeros"
+    ]
+  },
+  "boot.3f6260": {
+    "source": "d8642bd7bc56fca590f51286da1fd6fa8f20e8ceed519df08f64561fa8595f89",
+    "state": "approved",
+    "review": "932c5be5417fe7f31671c3a4415f73898df662e8e6e739d2a559dafa8e4522bd",
+    "paragraphs": [
+      "Guantes de gladiador"
+    ]
+  },
+  "boot.3f6294": {
+    "source": "749ee3e2855766baa6fa3822f606670db418ecef23494359d03709098cb5420b",
+    "state": "approved",
+    "review": "0753a2cb57b4eb113b2946cc57bb3fddf5c16ef63c4099dcfa42b450b9289922",
+    "paragraphs": [
+      "Manoplas de samurái"
+    ]
+  },
+  "boot.3f62cc": {
+    "source": "5aa15426d06aecf014fbe2e0e70b6463fb4c60fcb74640444d3a04f8566cc068",
+    "state": "approved",
+    "review": "31a781b81346fd08b163ed186042e5329270b7d4fd93626ddfa16c0ccbd71f1a",
+    "paragraphs": [
+      "Guantes de teniente"
+    ]
+  },
+  "boot.3f62f8": {
+    "source": "278caef3a0a4a594cdef7453e9a8650da4c650df2acfba2fb5ad85a9d669417a",
+    "state": "approved",
+    "review": "949dc79abf1fa699b43ca5872f33511c4b8d05a87ec42acc2529c471a340ee1c",
+    "paragraphs": [
+      "Guantes nocturnos"
+    ]
+  },
+  "boot.3f6338": {
+    "source": "94047fc5d0daa93a5166f876781ae9b80a66ed292ea0f0a59e2341e7a781e495",
+    "state": "approved",
+    "review": "5747ec3f52c3294a99e11bfd13c75c77082a03eb04c7e1558b566b782b0c190b",
+    "paragraphs": [
+      "Manoplas de hueso"
+    ]
+  },
+  "boot.3f6370": {
+    "source": "e033f713ea206f5f57223f343418095d00cbbde391b7d2ccc9994c058dfe869e",
+    "state": "approved",
+    "review": "6601351aa3f0c6741a5fb7be33f857c24a4430269d73118f2d175b813bced1e9",
+    "paragraphs": [
+      "Guantes de espía"
+    ]
+  },
+  "boot.3f6398": {
+    "source": "61201e844caf2d4e6994123a383060b35bdd7ea9ca2f29ca7f25ef1e557fd023",
+    "state": "approved",
+    "review": "07ace2fc784217a9a86b6c59732f9ba57581302b466e3944c25bc7d77054169e",
+    "paragraphs": [
+      "Guantes de bikini"
+    ]
+  },
+  "boot.3f63d4": {
+    "source": "8eae9a50a4dbc8fb8747fd63f9b558f4378db3340780df6c913604cca453b261",
+    "state": "approved",
+    "review": "c0f017e14809fdaef29002c0172efdea4d441dbb639fe3cc9567d277fa9f79c5",
+    "paragraphs": [
+      "Guantes de invocador"
+    ]
+  },
+  "boot.3f63e4": {
+    "source": "cce9ed8f32fc16dc4a74ce90bdb55d8aebf80c38baf4f486b1c42d14a58196c7",
+    "state": "approved",
+    "review": "9abe3afbfb42b34bd1b099ce22ae83ebb23a7adf42a6d7da825b0258fdd79305",
+    "paragraphs": [
+      "Guantes de invocador"
+    ]
+  },
+  "boot.3f6410": {
+    "source": "15eacd43c8a2bec0745908d26e6eb5f068094a57415234de05b32b1fe74c1eb3",
+    "state": "approved",
+    "review": "757c035adb2ed461183c4107576484cef2b339e19966ec38b0728bff1df9955c",
+    "paragraphs": [
+      "Brazalete de bandido"
+    ]
+  },
+  "boot.3f641c": {
+    "source": "21c626c76359102535145b11f25dbee679a5d0be4d90e92f00459ecc85966c9a",
+    "state": "approved",
+    "review": "06a502aa5b60d322c3d4ee380de852635977665d88fc2bd8127908a5a77b9bff",
+    "paragraphs": [
+      "Brazalete de bandido"
+    ]
+  },
+  "boot.3f6448": {
+    "source": "14988f080174cd00644f9b23a76851c47603c871d362e4dac60b6480ced4ea09",
+    "state": "approved",
+    "review": "236a83816c08b18c7db4cb0eb952606d8d2ece5dcac4f42224d2301267fc1a60",
+    "paragraphs": [
+      "Brazales de demonio"
+    ]
+  },
+  "boot.3f6454": {
+    "source": "1dbde907d8e6e9b71f10eaa845cc595d93758cce913e818389a7f63ca5296b13",
+    "state": "approved",
+    "review": "d0032c7026acd65459739cf997431cee1c6c6ae49f35e50e1e02b803b733d4c6",
+    "paragraphs": [
+      "Brazales de demonio"
+    ]
+  },
+  "boot.3f6484": {
+    "source": "87dcb9cd7c0bed8c779959aea42df218f88825a1c96f863ab52341d5ea12b406",
+    "state": "approved",
+    "review": "5f666720177c4f2ef8c91bc4de8c0fb387b6d0eb4cde99de4de78ff00bdf668f",
+    "paragraphs": [
+      "Sandalias de cuero"
+    ]
+  },
+  "boot.3f64a4": {
+    "source": "afde461f4b8ad07a48cbe531353c72559ce631ef4759fafe49f200ae1e5a1707",
+    "state": "approved",
+    "review": "71995ca4fbfed9f41b2ac4500070ca8527d3150052ec7ab4bf3744bbf96a8a46",
+    "paragraphs": [
+      "Botas de cuero"
+    ]
+  },
+  "boot.3f64c4": {
+    "source": "8edc8fb3ca732773e3c4b9932ab8273676ca9b5909221f282cfcae4971707d41",
+    "state": "approved",
+    "review": "1652c86666edfa7387d49fcb8d242b7790933f6ca32c4eaa8d641866323ec48a",
+    "paragraphs": [
+      "Polainas de cuero"
+    ]
+  },
+  "boot.3f64e0": {
+    "source": "01a3dde669534950d3d153456bd832c182a88ab5de128a3526850056f92f346f",
+    "state": "approved",
+    "review": "445cdf2f88ba04d0424ebbc07b6dc1fe68b6bdb002bb86111f068fafb4b793c3",
+    "paragraphs": [
+      "Botas de mercenario"
+    ]
+  },
+  "boot.3f64f0": {
+    "source": "bd64e9f851bfd500a0949af5f2558b335952253990db4a18ce800d71fafff652",
+    "state": "approved",
+    "review": "2942954c6bff4e55add5b551f248b6cf40b89e399286137ff7dd840b06853d68",
+    "paragraphs": [
+      "Botas de mercenario"
+    ]
+  },
+  "boot.3f6528": {
+    "source": "60777333630a9514cd35017fe510b86fb36d3bfbb91ea335f1cc923477e267a6",
+    "state": "approved",
+    "review": "6030a418d916be428fa68e4537fd9e0e888f7dc52de5964734f10dccf2d97459",
+    "paragraphs": [
+      "Grebas de placas"
+    ]
+  },
+  "boot.3f6564": {
+    "source": "7bf830ee03d88ac2a41ef65e5288cc8c35ab9267bba138fe7c8ad9bd6fb0c2a6",
+    "state": "approved",
+    "review": "fb9271e2dca7b14ca9c12eb17d913265eef80877a310100fd0ce09df271d17ca",
+    "paragraphs": [
+      "Sandalias de hierro"
+    ]
+  },
+  "boot.3f6598": {
+    "source": "38e232a69f3b43cc89a88cc9206678d2ffe09f0e6bfff41bf3c3fb3acf297170",
+    "state": "approved",
+    "review": "9f900bce5717a57834c1bb81c1f9807440b5697eb814cc9d70922d59f2de16a7",
+    "paragraphs": [
+      "Grebas orientales"
+    ]
+  },
+  "boot.3f65a0": {
+    "source": "6048cc21d062c6d9f3bda511211d772a39cdc11f761acf0db540243e2e9b3176",
+    "state": "approved",
+    "review": "a655e0af61477a4bf495db2ae1b7e015fde16cd755e43279ee297982543f6329",
+    "paragraphs": [
+      "Grebas orientales"
+    ]
+  },
+  "boot.3f65d8": {
+    "source": "afe8fdc7d670a9a2dbeaaad36ed3ea39c92dac4d1f8c65da8225795c8b7ade94",
+    "state": "approved",
+    "review": "d419792f98715dd87624a24f046ad39db7fb3d4028215961923d8b1e940aceb7",
+    "paragraphs": [
+      "Polainas de hierro"
+    ]
+  },
+  "boot.3f6604": {
+    "source": "bef816b71eae4721bafa668d58f1dba00f2662daac90709db42226195710214a",
+    "state": "approved",
+    "review": "c12662a27db28f36ae28729f34790a077710eb2490621f2741d7cd930a392f8b",
+    "paragraphs": [
+      "Polainas de cazador"
+    ]
+  },
+  "boot.3f6644": {
+    "source": "f325b66049365c3a7808501be27679e8ad4c5c5f7f685368ade97877a43325dc",
+    "state": "approved",
+    "review": "56dfcda1d46e5d66894ca3459608b46a98fad5d8677d184ac4c8eca03e1a0b62",
+    "paragraphs": [
+      "Grebas de dragón"
+    ]
+  },
+  "boot.3f6654": {
+    "source": "0c7cb68f746eac36aa1cac6193d42b47f8c738080206ec3ad634ce6f9b9342c0",
+    "state": "approved",
+    "review": "f49f6cd261c2dac2cf33f794341f83fe2055591a5a29bcf2af99e6509c7608a6",
+    "paragraphs": [
+      "Grebas de dragón"
+    ]
+  },
+  "boot.3f6694": {
+    "source": "e9d85f7d5e7ea05bec0fa566cd0140362ff6e93e7b93238326a369db7c4673dc",
+    "state": "approved",
+    "review": "ee5328552e5aebc1d70707668b0cf7f594a8cb8a72f7ee37a9b370f1e7d31974",
+    "paragraphs": [
+      "Grebas de hierro"
+    ]
+  },
+  "boot.3f66b4": {
+    "source": "7944008d4ce3f5bcc4b6a54050a2d15eaa312ac1fd010485dc85d235bdef564d",
+    "state": "approved",
+    "review": "00868918fed55cdf706902141729363014938410ef06c5291f745987573f8f6e",
+    "paragraphs": [
+      "Botas de aprendiz"
+    ]
+  },
+  "boot.3f66e4": {
+    "source": "50f1a6257c6efc0dbbc234e4dc47ff8ad0fc1fb5657a54f9a9bf760860cd27d1",
+    "state": "approved",
+    "review": "27b00cbaa19ee76f8c6cb5e52b61728cd44892016691142bb1364c2c45e93f96",
+    "paragraphs": [
+      "Zapatos de brujo"
+    ]
+  },
+  "boot.3f671c": {
+    "source": "ebd12dddb3d035ee5bbb0cbee196c0bdc90643cd75d5a1fce2aee52213581265",
+    "state": "approved",
+    "review": "831eaeeb877dcad98011944a6396ce17a153d48dc7a6738d17451dc527a71acd",
+    "paragraphs": [
+      "Botas de brujo"
+    ]
+  },
+  "boot.3f6750": {
+    "source": "9b4e415df86179cb1a6ede905142f9699caa8175605cd383c63409484c50223c",
+    "state": "approved",
+    "review": "3f07d25aa6f537a2546546f83ddc7c173626a4e0b5e1f80e0405445357470375",
+    "paragraphs": [
+      "Zapatos de kung fu"
+    ]
+  },
+  "boot.3f6760": {
+    "source": "9a03a7e14c96758d7549dc0bbb1bf142a4cc147c29b3642ae11b8b2c2c642a79",
+    "state": "approved",
+    "review": "bd6e12bbf8c64fc267b7b44ff7abba87f7e818a23411b02df456c1f82cea40ee",
+    "paragraphs": [
+      "Zapatos de kung fu"
+    ]
+  },
+  "boot.3f67a0": {
+    "source": "e9690bea2a665b90706d99bd379f75d906c8e1f8dc3a43c5a6d1d1d6880da388",
+    "state": "approved",
+    "review": "fbdbca30304ad50af2b04af1a503283993b15a1ac84b173900e6723c395ed6dc",
+    "paragraphs": [
+      "Zapatos de travesía"
+    ]
+  },
+  "boot.3f67d4": {
+    "source": "d334dbaaf097ceff356cfb882410483580492982cc792c7d71e5a43e0117c407",
+    "state": "approved",
+    "review": "022dbd86f47a0ff5ec57a0b711676a5a38d2f712e317b90b3ba2194810aad036",
+    "paragraphs": [
+      "Grebas de Suzaku"
+    ]
+  },
+  "boot.3f67e4": {
+    "source": "e74c82bca7ca4b91bdc1040af226c0669a371e86bf97cfdc2adb52e9213d9650",
+    "state": "approved",
+    "review": "7df184e82619ccae42aadb8d454e538249d85b8c6694279b43ed0e65b819267e",
+    "paragraphs": [
+      "Grebas de Suzaku"
+    ]
+  },
+  "boot.3f6810": {
+    "source": "24e7f37b803c564cd78d7be47e2f1dafb00e1d35710ea4279522276173787355",
+    "state": "approved",
+    "review": "7e63ba1f1ed23f06eeaeead4a2e9455495291f2ab68a3f80060314060d680766",
+    "paragraphs": [
+      "Tabi de monje"
+    ]
+  },
+  "boot.3f6820": {
+    "source": "b090b166b3bf5bf8dfd481ab6c80e513580f176f90f5a3f18d01d6e2a6a9681f",
+    "state": "approved",
+    "review": "651a76e09d86507803d60732c9651749cfb6eff70c11304d7344f8ab816c2a01",
+    "paragraphs": [
+      "Tabi de monje"
+    ]
+  },
+  "boot.3f684c": {
+    "source": "8fcfb1c07038e1e550dcc0043cf475cff479cddff3e48e3f19eb79dc34f56e2e",
+    "state": "approved",
+    "review": "600923f126b26e7ebfb82844ad64150659291a6168504ab2424a9f8b9c5fb2de",
+    "paragraphs": [
+      "Botas de pistolero"
+    ]
+  },
+  "boot.3f6878": {
+    "source": "9c6da435a182cbf15aa64aafe4e8300be086a98638143e4452f8c0b2d57d47b0",
+    "state": "approved",
+    "review": "2426780c38c256b027bd357f59efdab20f4fe52fc1bdb234e78e80eff054339d",
+    "paragraphs": [
+      "Polainas completas"
+    ]
+  },
+  "boot.3f68b8": {
+    "source": "75ef4deba9a797a4d80b62aad3424c9f6acf7b6448f56be2c41b5b623fd6e006",
+    "state": "approved",
+    "review": "58d992975b1a9f667ec204de518529f27a686229c8aec6160d93935f1ab8d182",
+    "paragraphs": [
+      "Grebas de monje"
+    ]
+  },
+  "boot.3f68c8": {
+    "source": "df26ac13168932fea146761abb24f4454756027c202455a1396eded2418ad6c5",
+    "state": "approved",
+    "review": "547f6569c407d9526541ea650a98c992d49dc4fdbbd3d0c7231bf1d62d8a0261",
+    "paragraphs": [
+      "Grebas de monje"
+    ]
+  },
+  "boot.3f6904": {
+    "source": "e6e889aba7710995682c806b2bf41cafe11d8d41ebfb33b3d6116ce12cf3a5be",
+    "state": "approved",
+    "review": "ad830c4a8036cbcfb200eb0fa94d1cc79fd819063103e009c27e58659b9735e7",
+    "paragraphs": [
+      "Polainas de tronco"
+    ]
+  },
+  "boot.3f693c": {
+    "source": "036eba2be0a2646d8bb974242d24a58cb978e41351d7e70b252face5f1441535",
+    "state": "approved",
+    "review": "3faebd8d8e3e9478578ed0235cacc4c031e728e0c52b965be2376622828ed68b",
+    "paragraphs": [
+      "Botas de capitán"
+    ]
+  },
+  "boot.3f6964": {
+    "source": "e358bd7aa8ffeb02449a7098d2e2b25995655a8fea6784708f923b7582927f6b",
+    "state": "approved",
+    "review": "3dba7ce2a32da2f0d2aa0793a835d2292a6a5656a1a80038fc428c6014c61038",
+    "paragraphs": [
+      "Polainas asesinas"
+    ]
+  },
+  "boot.3f699c": {
+    "source": "6a8cc30810b2f20fa936ce60a2312534e8837b151878d934e72c4e806f8e545d",
+    "state": "approved",
+    "review": "571e909d48a0781a105a21d0c7b33e613281ff0149bbcdc17bf1f2859936cf4d",
+    "paragraphs": [
+      "Polainas de plata"
+    ]
+  },
+  "boot.3f69d4": {
+    "source": "85b77c7f9351263e74daffb72748486e4bc3daab6803492a3a77e4122c8ff966",
+    "state": "approved",
+    "review": "cb0d3ca6115a1b51617d260882044ea30aa90dda7ea56aca621f02c9d99a156b",
+    "paragraphs": [
+      "Botas de soldado"
+    ]
+  },
+  "boot.3f69e4": {
+    "source": "b278c0965bec55ff29cc2beaf26537ee12402388c987ac6076875c87129e5803",
+    "state": "approved",
+    "review": "ded2a2592a2c9de0a8b12f4d46695c4cbdf10f4aa576a46c43282ba38a684aff",
+    "paragraphs": [
+      "Botas de soldado"
+    ]
+  },
+  "boot.3f6a14": {
+    "source": "89cf5608585f9d424bd566b91f3bb1b36e5c26c589a74059e91a95d316984f22",
+    "state": "approved",
+    "review": "8df12b49dcb909f822065718fba470bf4643dbe008314e4a01975ec94afa8ce6",
+    "paragraphs": [
+      "Botas marinas"
+    ]
+  },
+  "boot.3f6a44": {
+    "source": "568396a085536b0d9032c43a0b30c1fcb97cefbd7fa7c969cacd8b8cb032f187",
+    "state": "approved",
+    "review": "f6acc0f74cc7b868552bdc5c5a37b8db0b707fc4944155f7fb2e1ead138abdef",
+    "paragraphs": [
+      "Zapatos de cadete"
+    ]
+  },
+  "boot.3f6a54": {
+    "source": "98014a5be80339c7f9ed27e343e9cc04783a5d336a8d479eab7f2134cbaac1c0",
+    "state": "approved",
+    "review": "ee80590c76e1fd9305bb531cf6a5c472d144cf7ab4d158cbdc9e1232460e29ab",
+    "paragraphs": [
+      "Zapatos de cadete"
+    ]
+  },
+  "boot.3f6a88": {
+    "source": "a754c6c65071041abdb1e00058d1f6909789ebf627849ea22308331dd878a4f6",
+    "state": "approved",
+    "review": "6391fe919f018aefac817105d5884962bc85f3762fe82549c345eaa6ae64ce63",
+    "paragraphs": [
+      "Zapatos de pistolero"
+    ]
+  },
+  "boot.3f6abc": {
+    "source": "da7ba0d128f06c92d6b8ee1220815ba7a0e9d843bc0e4aed373fb31d406625a2",
+    "state": "approved",
+    "review": "4a780a76990e772da9713ee94ffebc7491b797d03ab879fbe6568c614dd1dc54",
+    "paragraphs": [
+      "Polainas de Ganesha"
+    ]
+  },
+  "boot.3f6aec": {
+    "source": "3437ce92f33e0b58a5961fa1b188fe098363ff3232df17df71d44d7cf8195f93",
+    "state": "approved",
+    "review": "2adbfc174cdc02bd5c0fab40365b5e6a905e4ce5dacca04432170b0994ac23b4",
+    "paragraphs": [
+      "Grebas de caballeros"
+    ]
+  },
+  "boot.3f6afc": {
+    "source": "fe2350ada11cc1005da5669a9c3da37bdf9e3437f814c1115e719ac331c271b5",
+    "state": "approved",
+    "review": "5b283fbeb40476da0714a4f06d1d74f69bfe72365d56a0eeef5432d9965e88e2",
+    "paragraphs": [
+      "Grebas de caballeros"
+    ]
+  },
+  "boot.3f6b3c": {
+    "source": "ec8e7860cddd59a663a091c9af01c63b56b45ec565f9b20f0eb62dccd129e5f5",
+    "state": "approved",
+    "review": "59a535e3f8ac9fbddffb50fbd25419c1c4893cc736a42d01bb385efca64e5481",
+    "paragraphs": [
+      "Polainas de gladiador"
+    ]
+  },
+  "boot.3f6b70": {
+    "source": "12ea4b5c36c87ba9b98b87cfa58b0a796c9e471c1d0b494ddd3d3b91b0a3e2ef",
+    "state": "approved",
+    "review": "694e913698c2443ff2371a9572c926a06309db301e34e4ba65e9a4cbe0e51760",
+    "paragraphs": [
+      "Zapatos de erudito"
+    ]
+  },
+  "boot.3f6b7c": {
+    "source": "a659b717182223d52a5fd45251c9fd66dabc2c0e8a836e30c1d6512f5beaaeda",
+    "state": "approved",
+    "review": "6a689b6473006b5205a8790829c16e02259b921f1e8312c7056573732f198ff8",
+    "paragraphs": [
+      "Zapatos de erudito"
+    ]
+  },
+  "boot.3f6ba8": {
+    "source": "02333fc1188b35643b677d3bbe07912a74d72acdaec79ec41fc1a226c3541c6e",
+    "state": "approved",
+    "review": "55ff71c388a407cc7b7da77f76915fc7b0c3bf7c1cd146816ad2ec72c3df56a6",
+    "paragraphs": [
+      "Zapatos de regente"
+    ]
+  },
+  "boot.3f6bb4": {
+    "source": "27bff22784ce004eaf4eac0bdb2c46603c8437d6b52ef8522d5500c50ad5f032",
+    "state": "approved",
+    "review": "9a2a971ba3dbd17f7eeaad1a477ca500c25da864681cd654b4d3263e5a73774f",
+    "paragraphs": [
+      "Zapatos de regente"
+    ]
+  },
+  "boot.3f6bec": {
+    "source": "fb26a0ef640144e3789ce6eb1945cc82eb69439d34e09dba11d304ff216a1217",
+    "state": "approved",
+    "review": "22602af5e8f3abf45b82d98abb346faf3a14ca92e171e58cf997bdc5a54efa52",
+    "paragraphs": [
+      "Polainas de samur?i"
+    ]
+  },
+  "boot.3f6c1c": {
+    "source": "51c1c582819214d597b8ae34cc29daba6e5c18bd5d6412c8ed0b00edea9feb48",
+    "state": "approved",
+    "review": "bcd26b67ee96a363a0237c4d6c9f2b510bf46da388001004c9d8dd2a6f52eb08",
+    "paragraphs": [
+      "Zapatos de táctico"
+    ]
+  },
+  "boot.3f6c28": {
+    "source": "b063313dbe727b6a93676b61b5d0af79a214cf3bfc7c20cea47d54918bd24cca",
+    "state": "approved",
+    "review": "690e21dae6c9f74395822fba80843ce38a4cad82846db25289ff6cb2dce61916",
+    "paragraphs": [
+      "Zapatos de táctico"
+    ]
+  },
+  "boot.3f6c50": {
+    "source": "6b421d9c865159a4159e4c487283c3b67e458a071bb5bc544ee52d9238c114b0",
+    "state": "approved",
+    "review": "832d70976ecccaf5a6535f69c5d72f26af91dee649317a30ce19874de1322216",
+    "paragraphs": [
+      "Botas de teniente"
+    ]
+  },
+  "boot.3f6c80": {
+    "source": "072a0591dd6df43f274f831b6f15dd6ef18466e70a5a20a8e3b7cccb6cd728ca",
+    "state": "approved",
+    "review": "3e845163556cfda931b114ec782fd9610435d0e905063a77e9d0e7bef4f4d5b9",
+    "paragraphs": [
+      "Polainas de hueso"
+    ]
+  },
+  "boot.3f6cb4": {
+    "source": "aa54f17fae82ea1612af8f53c1c24e10d2e32581af5857f677975838c478ac52",
+    "state": "approved",
+    "review": "52b5d2338066af05194004c208481d37e4409054429cc29bfe2d9bf7d9f1974a",
+    "paragraphs": [
+      "Botas nocturnas"
+    ]
+  },
+  "boot.3f6cf0": {
+    "source": "c2b930256b320929bc86ae5d50481458bd65e67f256adc955fc7acca47930c2e",
+    "state": "approved",
+    "review": "b9446c47615befecd0efc6ecdf6202c726e74878ff8ccdc15d348ce56b02f114",
+    "paragraphs": [
+      "Polainas estelares"
+    ]
+  },
+  "boot.3f6d28": {
+    "source": "6e8ade9cb7539ded385e35259e0ab1249d439d9a918551b72da621e342060608",
+    "state": "approved",
+    "review": "b82d2ad8fe0784d179ba4d674a3d55a26cab32f9ca8cc717057e601797042205",
+    "paragraphs": [
+      "Botas de espía"
+    ]
+  },
+  "boot.3f6d50": {
+    "source": "1042e5030efb07e996a2271daebc7a622199fab13bb69bb09614d6a38445ce24",
+    "state": "approved",
+    "review": "0b8469298fef6e85f38e1e0efeffa8ff631f3ebb7a533b79042eea43d859d566",
+    "paragraphs": [
+      "Polainas de bikini"
+    ]
+  },
+  "boot.3f6d8c": {
+    "source": "75f9d2cf9f01b085be582eb567a0c63542d104d9fb72302d9cc3c88384011055",
+    "state": "approved",
+    "review": "a6f8001f4ef176564e1061550a5fe3c8da345f7a4e835a1ff615acd4cd193675",
+    "paragraphs": [
+      "Grebas de invocador"
+    ]
+  },
+  "boot.3f6d9c": {
+    "source": "983a7b4d1e32f79049d4837fb0bb02195e3872c25ddf7f2579dc41af475b75ba",
+    "state": "approved",
+    "review": "c6cdddf497315ff622193926865f31775f6e07d9e83f67a06118167566e5c6ec",
+    "paragraphs": [
+      "Grebas de invocador"
+    ]
+  },
+  "boot.3f6dc8": {
+    "source": "8eac14791a8bc47462feb1e210c592f12bc3e2aaa0d62d53d3d49aa833368c42",
+    "state": "approved",
+    "review": "93f749ade3ef3a8f81581f5b9fa4fc4e979b6df212a2d9900cd500ebc86ba07b",
+    "paragraphs": [
+      "Botas de bandido"
+    ]
+  },
+  "boot.3f6dd8": {
+    "source": "962af7c7efda821466a653e65289da514d2c0aaf74f02b61e48ddfcd4cbd6a0d",
+    "state": "approved",
+    "review": "2bc9ceec780ebdd8ed3212da5494ebb0e81c135617fae88981ae4de9a2eb0dcf",
+    "paragraphs": [
+      "Botas de bandido"
+    ]
+  },
+  "boot.3f6e00": {
+    "source": "f4e7169ba6a88753c44dc2b33d2585fe9848571f69a227d4055acc1d69f05f48",
+    "state": "approved",
+    "review": "f5cce769b2a613af1d51a89f4d973619784fa50a3541714fb42e8e70298bd74e",
+    "paragraphs": [
+      "Zapatos de onmyoji"
+    ]
+  },
+  "boot.3f6e0c": {
+    "source": "89780a0843ba70e874ccf0bfbf09ff16d71172bdbaa21ba2fe31fd7e5b6f9edd",
+    "state": "approved",
+    "review": "d9ca36c5661209d1d1e4609496e5265e988f9cc77185c627119fd263d1047a25",
+    "paragraphs": [
+      "Zapatos de onmyoji"
+    ]
+  },
+  "boot.3f6e3c": {
+    "source": "852d74df43e3d3797f6d9d1bd348bd27ccb2b734a0b047023b1613b84f1528cd",
+    "state": "approved",
+    "review": "4ed7f19cdd11c921bb7800f5f98a6b94e2fbaf22a0213e307f6037f386575cc9",
+    "paragraphs": [
+      "Pies de demonio"
+    ]
+  },
+  "boot.3f6e48": {
+    "source": "f17c7e959f618f2c3aa37d00f15b0c12437675220b883e68b9e5aae893184357",
+    "state": "approved",
+    "review": "ff6e18e543d5721d6af0b668a1271bfc9a891519f1704965d8ca471509ced419",
+    "paragraphs": [
+      "Pies de demonio"
+    ]
+  },
+  "boot.3f6e7c": {
+    "source": "9a290af9b1e11c91aa95668d430b1739d9983a76f10502a01e3912e34631a1d0",
+    "state": "approved",
+    "review": "cc5fe9abdb09931b65147150c2ff1d258eb7a480214b9c2f653fc813881db413",
+    "paragraphs": [
+      "Escudo pequeño"
+    ]
+  },
+  "boot.3f6e9c": {
+    "source": "600918bbf29efdcaaaf509eae32cc41b0904bbacbe5b941f2f1abd71af00ada1",
+    "state": "approved",
+    "review": "449ae6a7be1d05ad8f5c37d331769526574e39d9176c533dfa2a10a24697b383",
+    "paragraphs": [
+      "Escudo grande"
+    ]
+  },
+  "boot.3f6ed8": {
+    "source": "d58efc802a7ca3a8aa40767646f517b87770e9a0782ce360569be63e38e0c262",
+    "state": "approved",
+    "review": "b3b0110bd867ab2db14cb25dcfcdee7dc98f273776324d3d4d9782eae514e38e",
+    "paragraphs": [
+      "Escudo de madera"
+    ]
+  },
+  "boot.3f6ef4": {
+    "source": "c91c7db8402678b3db44edb7bcd8e4d0eae43bd6ba3fd1064adc9ae35f77afef",
+    "state": "approved",
+    "review": "b9958fa8fec02d2990fb1e5d7d50e521fd0906e516091f92c6b60d86488ef17a",
+    "paragraphs": [
+      "Escudo redondo"
+    ]
+  },
+  "boot.3f6f14": {
+    "source": "d7fca42c50222522384f821788709a1252721a03a801b033e3d19fe6a0ab2b41",
+    "state": "approved",
+    "review": "663ac24eff0bb89a3c6cf9c0b6e7cb6b48caafca1bf764128775361fc2330410",
+    "paragraphs": [
+      "Escudo de cometa"
+    ]
+  },
+  "boot.3f6f38": {
+    "source": "8a0d35e0b8e43e8c17f0735125bf866b2a1cfc6e266018c4f01227916526355f",
+    "state": "approved",
+    "review": "99bfa4f8b2319b436035d4cbb19b465da13826f5af60595600d1a7e93de99d46",
+    "paragraphs": [
+      "Tapa de olla"
+    ]
+  },
+  "boot.3f6f44": {
+    "source": "056bb1bde6fbb3e864155ccc4a290979625d1346950083fa5a79ef94dde1f0ef",
+    "state": "approved",
+    "review": "21ac489a2c1d726726968ac12e5bf36c93d1178995ba3e723ab351ee6cf58ec6",
+    "paragraphs": [
+      "Tapa de olla"
+    ]
+  },
+  "boot.3f6f70": {
+    "source": "247ea6fd88e16757cd22acb5c5fdf57309fb15bd09efb372d7859cfa9fdcba9f",
+    "state": "approved",
+    "review": "c6e89815e7a82460f8c37d8d905dd76d484a3e2c3a9eb4f57a463f3e5beadb76",
+    "paragraphs": [
+      "Escudo de agujas"
+    ]
+  },
+  "boot.3f6fa4": {
+    "source": "fb6f52e3b722b0070970b2b97235ceee97f4f1a5aa2ae8c6e8c861936f60a558",
+    "state": "approved",
+    "review": "0c258ccec64e867a5dd5c80fb7e1b359f295e58e6a2ec6afa3e073145e3365e3",
+    "paragraphs": [
+      "Escudo de hierro"
+    ]
+  },
+  "boot.3f6fc8": {
+    "source": "9aac86c43bc26b4fce15e20c5caac3cd5c24bfda2fa507ef74a953c33fa7a864",
+    "state": "approved",
+    "review": "286a445443740c6b7c7824c41effe07a36da1d296a8be290186faa21711a7e49",
+    "paragraphs": [
+      "Rodela"
+    ]
+  },
+  "boot.3f6ffc": {
+    "source": "cf2f419893cff5d6cbf69eb2eaca29399c79117183f4870ca2cfdbc6547bed17",
+    "state": "approved",
+    "review": "cd2a6452b72fc41e1a56416e26427c8bed35f89fecf33346d1c7dfd1f99c4551",
+    "paragraphs": [
+      "Escudo prodigioso"
+    ]
+  },
+  "boot.3f7034": {
+    "source": "84fdd4ecaae05f8cf25e1fa3c69e9468f81bb8593af5b67571bbac6d6ef1b959",
+    "state": "approved",
+    "review": "ac2090261b4497adf78b059fae8fc7a0cb64f03b956f2786cf7afd2663c3b4df",
+    "paragraphs": [
+      "Escudo de caparazón"
+    ]
+  },
+  "boot.3f7040": {
+    "source": "c102b9c9918895aa1e730275c82f591f4858d21e6697aa1c0a4bd2ac26c352cd",
+    "state": "approved",
+    "review": "e419320d4e95ba7a77dba6e801c256c4ec30ecd6315a5e393de54aa7f1a1ca17",
+    "paragraphs": [
+      "Escudo de caparazón"
+    ]
+  },
+  "boot.3f706c": {
+    "source": "c764a0843f9d8803ceb4549f3691f9b5405c2cfec01544cbffa4138c2d90827c",
+    "state": "approved",
+    "review": "4e250558a5307a0f0aa3cacf8904c47af0fe10d118a5380bb75e0d65a588c4a1",
+    "paragraphs": [
+      "Escudo de oraci?n"
+    ]
+  },
+  "boot.3f70a4": {
+    "source": "8ec27e74f82e7c669d1522ce7c8dd05977e95e7363860daa9e2f4f7b2c154158",
+    "state": "approved",
+    "review": "06afcef4c08feb7d7ca5dec48b5603f56c660f5827e1ad671b8d7a1656a50fce",
+    "paragraphs": [
+      "Escudo de soldado"
+    ]
+  },
+  "boot.3f70cc": {
+    "source": "25e382cbab4a9bc58fe1a86e4708a2acd25b85049b11262f835814715764a8df",
+    "state": "approved",
+    "review": "4ca115cdc5d917acfb82aa01a32480c104a9023ac84a048c1e78d56b8a465080",
+    "paragraphs": [
+      "Escudo de batalla"
+    ]
+  },
+  "boot.3f70f4": {
+    "source": "cfeb95edf2461f18774ab3c308b409b9502dc88fd726dc36a94bbd54780ad05a",
+    "state": "approved",
+    "review": "5ee6617b41676ddb4073af748b74e30727e7a33af2f2f410de73362514610b38",
+    "paragraphs": [
+      "Escudo del diablo"
+    ]
+  },
+  "boot.3f7120": {
+    "source": "9770f3b35452aaa2985ac69237735a49b274e0f47e927863bfba0eeaa6025ff2",
+    "state": "approved",
+    "review": "90d0f9c37de6d3fd57d0ef4ac30149cbd6a512a46033bb4254948e39cca5db9a",
+    "paragraphs": [
+      "Escudo de metal"
+    ]
+  },
+  "boot.3f714c": {
+    "source": "624fc75fbbac8ed39105e6f22a0366c8448b666cec99f0ac99d3d4ee6badc054",
+    "state": "approved",
+    "review": "163d2952d9742d72cb3b84cd02b61efbccf4c00f56aab4574ac9b96f34a81dbf",
+    "paragraphs": [
+      "Escudo acorazado"
+    ]
+  },
+  "boot.3f7188": {
+    "source": "611e95c2e420b0fa1b4b542b978bdb5844e2862bf91de795a14f2b6eba7c8327",
+    "state": "approved",
+    "review": "adf79ad05b5af88f5e4d38c3be2309e9acfb5e76e96a435ebae686ce612a76b0",
+    "paragraphs": [
+      "Escudo de bestia"
+    ]
+  },
+  "boot.3f71b8": {
+    "source": "8c822e658f49bfb07bb9f5dc5e46713a249c038d3e3fb1badf1783fa478c284d",
+    "state": "approved",
+    "review": "ba2d7797b183282344bff0329abc576642cdd532785cf02d64035475441e1c8b",
+    "paragraphs": [
+      "Escudo del príncipe"
+    ]
+  },
+  "boot.3f71ec": {
+    "source": "7b1504aadacfece12728565c89ab8166cb723bae1830ce633643de0d554d4dfd",
+    "state": "approved",
+    "review": "06710fcf72dddee905c43ff15119d226118bd874e337aec4e979ce4b3f0c5acd",
+    "paragraphs": [
+      "Escudo de hueso"
+    ]
+  },
+  "boot.3f721c": {
+    "source": "2f55ef7279c7206c1ca8ab49645e2b615b1f81102553dac0322f573a225fef60",
+    "state": "approved",
+    "review": "8ffe4990d860c781d183d12d989642a7a17be3a150c2a90e31f7cf0c6258976e",
+    "paragraphs": [
+      "Escudo de la princesa"
+    ]
+  },
+  "boot.3f7230": {
+    "source": "77fb5a9edc086bb5b1aefbc8f2c58f9b5e03a6f4416f7adb5e54d3abe2b6a98a",
+    "state": "approved",
+    "review": "0b94a8cbcd339147c70cef06d6c8d0e166be0105fdd2031467fe358759ad376d",
+    "paragraphs": [
+      "Escudo de piedra vital"
+    ]
+  },
+  "boot.3f7270": {
+    "source": "87f70a4531a18249dd2e62cc5972325f100d7858db3eee3eea0fde79beddeacb",
+    "state": "approved",
+    "review": "3c0c55712a89325bc83f7ca6390a0035cd3c6754d775d6739357975641763823",
+    "paragraphs": [
+      "Escudo de torre"
+    ]
+  },
+  "boot.3f72a8": {
+    "source": "d742f734f660e8d72b4d0a1020ff943767d05d8e5c0bdd2d7fb87f092ac27375",
+    "state": "approved",
+    "review": "9db3f00ed61a3982c77aca95577e31cb33463856f2fcfc11748ac0e797e6a8a8",
+    "paragraphs": [
+      "Escudo gótico"
+    ]
+  },
+  "boot.3f72e8": {
+    "source": "ae65ca11b4a0a3224cad2a6ec33938b91f6d05d08b0e59db329641c2fe3f4cfc",
+    "state": "approved",
+    "review": "76c49805a6674388cdb695e7a5a6432e38b5605a7bee34c5772d7cdb05270a18",
+    "paragraphs": [
+      "Escudo óseo grande"
+    ]
+  },
+  "boot.3f7324": {
+    "source": "1dce87aa070234c8fb52a46af6ebb49d8f7edec7de6c546df9becf76fe163d3a",
+    "state": "approved",
+    "review": "f843eb8ed945898059430b47fa15a26cc7671fe72aa4669fa435566b9b3ade25",
+    "paragraphs": [
+      "Parche de bandido"
+    ]
+  },
+  "boot.3f7330": {
+    "source": "5b3de08904edc96f5548de0bc3cf9c3d8e7a406d57433e5a517e3fa5f6bf7dc4",
+    "state": "approved",
+    "review": "a13f300eac47a0a381df0e8a8fa1a06440358c6c5847ca0ecdf81a01b2eadbdc",
+    "paragraphs": [
+      "Parche de bandido"
+    ]
+  },
+  "boot.3f735c": {
+    "source": "c9e43f128956b20310ba9eed22ffa99b64e0832eda22d7b2954897f967692b42",
+    "state": "approved",
+    "review": "293e0b4c8a328aab2ea204d15163c1734b0c17f9564baf0ade8d83599bf75adf",
+    "paragraphs": [
+      "Máscara de genin"
+    ]
+  },
+  "boot.3f736c": {
+    "source": "fe4ead73164f9abfcdd33bc236df5c32f573b2bf0027db66a6ccb3e2d1d4b5d9",
+    "state": "approved",
+    "review": "202e25cf83f3a7eb596aafb51c61afc8be382cce241faf4965d2599dfaee2651",
+    "paragraphs": [
+      "Máscara de genin"
+    ]
+  },
+  "boot.3f73a8": {
+    "source": "f9706c9e434d94b42a413d320bc05cd597978dd8bfd10112700cbb1e7d3ef681",
+    "state": "approved",
+    "review": "ebe91b12539c45c223d64682410d24ad9a7da1b8233bcdea3e4475bf227b0126",
+    "paragraphs": [
+      "Máscara de aquelarre"
+    ]
+  },
+  "boot.3f73b8": {
+    "source": "ab61f01e77b7a9dc26939075637c5c456fcd70bcdc693a71d438756bf144428b",
+    "state": "approved",
+    "review": "cd92db61a41b0ec3545c161970e2fe742bd818338e1e7fa22ae03425cc02470f",
+    "paragraphs": [
+      "Máscara de aquelarre"
+    ]
+  },
+  "boot.3f73ec": {
+    "source": "f6a1f3d9510986a2c467de1b2f5edc24177c5bc8e86265f93acb72e4f0bfa866",
+    "state": "approved",
+    "review": "1af86680cd6fbfcee1032456f85ecf88531ca17b9e8c12a0f7696acfa3442d1f",
+    "paragraphs": [
+      "Antifaz de un ala"
+    ]
+  },
+  "boot.3f7400": {
+    "source": "ec3d6dd0bf59dfea49937175d6ec2bc2951d240d2426502646ef952c7283adce",
+    "state": "approved",
+    "review": "a749f1e74b64b663019e2dcc15842b7e2d470e00833e899773fc2b9f8b667497",
+    "paragraphs": [
+      "Antifaz de un ala"
+    ]
+  },
+  "boot.3f7434": {
+    "source": "0f797442cd28825dfdbfdef3f88e255d674f8bbc480807e3b767273c7272cb48",
+    "state": "approved",
+    "review": "8139ede18b4c1ae3df6ffc31945520e2e5669a99dccdc7833c78f6e51259bc1e",
+    "paragraphs": [
+      "M?scara de rogativa"
+    ]
+  }
+}

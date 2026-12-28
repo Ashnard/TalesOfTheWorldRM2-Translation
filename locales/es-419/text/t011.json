@@ -1,0 +1,418 @@
+{
+  "boot.41ea90": {
+    "source": "c99464fd6fc6110153acf5d37f8711c498b68c0289e91dd79edb8d0086d45768",
+    "state": "approved",
+    "review": "45042b879025b644ca7144fc0b99ec9b90443ad4eae244578a8987ad18ee3ffe",
+    "paragraphs": [
+      "Combate según el estilo de cada clase."
+    ]
+  },
+  "boot.41eab0": {
+    "source": "db4ccdebf8bad76c0d7e3fa33d11f869ed98415f3797091cf8660d797eb69592",
+    "state": "approved",
+    "review": "c0c3c21ceecdfb7735ee75fba5e72f044f377768b84babcb05fe1c1be09a65a4",
+    "paragraphs": [
+      "Combate a toda potencia aunque quede TP."
+    ]
+  },
+  "boot.41ead4": {
+    "source": "fb7b706ceea7950144fdfef6a49bd721b5cc005f302d0dca8ef08feaa18b039d",
+    "state": "approved",
+    "review": "847232291497249739c778487699c5e281f588e4eb750d09234ebeca335c13fc",
+    "paragraphs": [
+      "Combate siempre cerca del enemigo."
+    ]
+  },
+  "boot.41eaf0": {
+    "source": "4f717efc5243e7038f8b0f809bb998d2b8e23735ecbf13b3acce5edec8859fbb",
+    "state": "approved",
+    "review": "6d5ad2f55807f097fe2d95bd4d0c822109d7cc00d8632087c56ffbf0d5537be7",
+    "paragraphs": [
+      "Combate siempre lejos del enemigo."
+    ]
+  },
+  "boot.41eb0c": {
+    "source": "3432ecf82cd0682a442fb7598227df3951255b37d6e921787f784bc4e57c4092",
+    "state": "approved",
+    "review": "ae720c3e52307cc25bf10d534758d9a10ce9c0f3a6dff1d3bed83447d9989c74",
+    "paragraphs": [
+      "Combate centrado en apoyar y cubrir aliados."
+    ]
+  },
+  "boot.41eb34": {
+    "source": "3441990dedacf642590b9350f890401cf3ecbf85f5566869e60896a5b6057a79",
+    "state": "approved",
+    "review": "d0fafb43c1e4a0115ff056a9361f9e9b17a9347c55530b0547ece6c41bc69b47",
+    "paragraphs": [
+      "Combate con énfasis en la defensa."
+    ]
+  },
+  "boot.41eb54": {
+    "source": "02876e9a4929e2dc4759c62500fbe87b1de8e62780f14e94d534ee5a4b96f49f",
+    "state": "approved",
+    "review": "e60876ec168e2b39741779ed7115eef65bbb3cade26ed73f65cc7d503ae13b60",
+    "paragraphs": [
+      "Combate sin usar TP."
+    ]
+  },
+  "boot.41eb78": {
+    "source": "32820dc727b1b7bef65bc2f47b01be484e61d74e8292d0d70dd06f0530d56773",
+    "state": "approved",
+    "review": "4ae0798b55b31c973dd2f76ec7a5291ed424e9260bb695013ff5858eb5c3292c",
+    "paragraphs": [
+      "Prioriza ataques normales y artes base."
+    ]
+  },
+  "boot.41ebac": {
+    "source": "1b4f422212bc5d34d699f05d297bec707e124e0ad0ae16ef61e6d309ca8f0bee",
+    "state": "approved",
+    "review": "949fe82332808b365e8b7606e966f8e901234f63189740fac6e847546c8a4237",
+    "paragraphs": [
+      "Prioriza los hechizos de gran potencia."
+    ]
+  },
+  "boot.41ebdc": {
+    "source": "466ab68e4bd5e03b8860e470265aa2bf22afdd6607773f24bcec654806dcd1eb",
+    "state": "approved",
+    "review": "1618e0ac007f04327b077ab840e35ad344898416ff4e93afedd415ca55d13798",
+    "paragraphs": [
+      "Prioriza hechizos de potencia media o menor."
+    ]
+  },
+  "boot.41ec14": {
+    "source": "4004cc57a66fe1bd406b037ad4a09987905dc051d351ec2358a0d071e8278215",
+    "state": "approved",
+    "review": "47af7bee8cee182c0f43155c317c079cdc91616a1c2ef1791d455b0b1f586b91",
+    "paragraphs": [
+      "Prioriza combatir con hechizos débiles."
+    ]
+  },
+  "boot.41ec40": {
+    "source": "83ed3551d924eeeacaadc8f621adc4b23e9e87619b00d676490a665ece6a557a",
+    "state": "approved",
+    "review": "008caa840b3d835a922e9bafa731e7e347d3214cf26b02fdc0e280976b1b08a1",
+    "paragraphs": [
+      "Ataca primero a los enemigos lejanos."
+    ]
+  },
+  "boot.41ec64": {
+    "source": "25d1e6a7c38264c41b4086b7ab01a95cb003b416d409a4a2a203cc151fdaa2c6",
+    "state": "approved",
+    "review": "1fb7a380d978bb1bda4882ca6d791e153f49aabab4951ca8a52b622157b8a77b",
+    "paragraphs": [
+      "Usa las artes místicas con frecuencia."
+    ]
+  },
+  "boot.41ec80": {
+    "source": "07ee055c32b89d32a23326aae011dff7f8d9cea030fe23ce910bc4c6e367b409",
+    "state": "approved",
+    "review": "0eea3fddc6c986a794965055681801bd812fc900bbf701c769bfe26a0c7ba7e4",
+    "paragraphs": [
+      "Guarda las artes místicas hasta que el grupo esté en peligro, salvo a toda potencia."
+    ]
+  },
+  "boot.41ecc4": {
+    "source": "8cdf719db4cbf3e770bf2b13509085213c6d824deb81fde4139e6f85368e71fe",
+    "state": "approved",
+    "review": "36d063f2b88e96092c5cd6567c2ef45a9959137931384982469ec37f9214ba93",
+    "paragraphs": [
+      "Ataca enemigos que cantan para interrumpirlos."
+    ]
+  },
+  "boot.41ecf4": {
+    "source": "8c8dd4e7e64546a5cec0173bed42a626c3a20101b0db80f020ac3414c9ef4a37",
+    "state": "approved",
+    "review": "1a1c23dc3bc86681194c314c20bb1e89142bfdd07ba9e7ce1992dc003a1468aa",
+    "paragraphs": [
+      "Ataca primero al mismo enemigo al que apuntas."
+    ]
+  },
+  "boot.41ed28": {
+    "source": "a9ec26568cfc55547c2f67f2b4cc66c6e3c0133439d5f7e6a40f2137bf97c9ed",
+    "state": "approved",
+    "review": "8eae8f20f71d36955f47feb740aa21167c152419101f50321450a02523c553a4",
+    "paragraphs": [
+      "Ataca a enemigos que no son tu objetivo."
+    ]
+  },
+  "boot.41ed54": {
+    "source": "21e96d75210328be7b29303f5c67f114661245c40faf2d36249904637e012605",
+    "state": "approved",
+    "review": "c78fa88ef44e91c4cd2271f003060f95fc974809a94005c3dbec561e78fbb498",
+    "paragraphs": [
+      "Prioriza las acciones defensivas."
+    ]
+  },
+  "boot.41ed70": {
+    "source": "508a9cec1f85a1070e5cc45eb3520a8c4ae2d6c6d26307ae0b93d15a5d6f97b9",
+    "state": "approved",
+    "review": "b1edf54567f06e7e2acebb4771028955b1e946b71e9c13029658f01351c30267",
+    "paragraphs": [
+      "Prioriza las acciones de evasión."
+    ]
+  },
+  "boot.41ed8c": {
+    "source": "b0f8a43f6c3630e0d991914a2f3e23ab6dd977be15f647d98a7a843c1bfd7e23",
+    "state": "approved",
+    "review": "ca033c76761216337d450c84243b014b32e889b74b27599bc2c77370f7fd119b",
+    "paragraphs": [
+      "Limita ataques y prioriza defender o esquivar."
+    ]
+  },
+  "boot.41edc0": {
+    "source": "eea7f07ac6ad28fd9704a5ebce039eaeb19f734b188e88a50ad8b8dfc6cd5eb4",
+    "state": "approved",
+    "review": "793e6313207cac0785cb86371e62cfdefd2935872665c669d88c65248c3b8390",
+    "paragraphs": [
+      "Cuando el HP es bajo, prioriza actuar sin atacar."
+    ]
+  },
+  "boot.41edf4": {
+    "source": "8b307c572b96f0d063a7fcd0050430b104fca42ec9fd86ddf52f956085927354",
+    "state": "approved",
+    "review": "a03697b9e1938e4f01bd8d086dda7482d2d9c9c425ee9a91ce9c9e5800c7c7a4",
+    "paragraphs": [
+      "Prioriza alejarte del enemigo al que apuntas."
+    ]
+  },
+  "boot.41ee28": {
+    "source": "b81cfd0d70712ad14a3ce23131d0e789cd883aac907dc3659462ffe935b371a2",
+    "state": "approved",
+    "review": "cebbff646942fbe783fad76f13d651916a8be786cfdbac2a0eda5183c853bd53",
+    "paragraphs": [
+      "Cura con hechizos y artes de recuperación leve."
+    ]
+  },
+  "boot.41ee50": {
+    "source": "b8f69c7fef08e25a6bc6b4a8b02ba2892708e56302700465dd957ae52090dae9",
+    "state": "approved",
+    "review": "f34b4b331343e2f86df79706368355ba494729b8dec6d720d9d3127ca3e1c281",
+    "paragraphs": [
+      "Revive con hechizos y artes a aliados caídos."
+    ]
+  },
+  "boot.41ee78": {
+    "source": "9d91a6ed5202599c9329f897ca7b48280911adf697cfd857428f3bf37fde599d",
+    "state": "approved",
+    "review": "4069d9fdcf07bf428574d7f1566500bc0f5770ff9511b1595a50b2352c68d12b",
+    "paragraphs": [
+      "Cura con hechizos y artes de curación media."
+    ]
+  },
+  "boot.41eea0": {
+    "source": "77c51c88008d6cf5c4fd88440ba0605739cbe3d943bead4ea78db065b17c47ad",
+    "state": "approved",
+    "review": "cbff9df819e3c93ec400795c712f75d72b743527213ad718b20ccdeb5bee0a5f",
+    "paragraphs": [
+      "Cura con hechizos y artes de gran recuperación."
+    ]
+  },
+  "boot.41eec8": {
+    "source": "683fe1280c0b0a289a56ae6893889ecebb1e63a34c4663a9878d4df2057c5093",
+    "state": "approved",
+    "review": "e53e217461aefd556d56e8efb59b6e033f7bb03c302c4d5bf77f91dc22e9bbfa",
+    "paragraphs": [
+      "Cura con magia los estados alterados del grupo."
+    ]
+  },
+  "boot.41eee8": {
+    "source": "50a4d5241f8786ff565d03f96f783fc1d9cb4ef0602fd291b61bac02fdadda36",
+    "state": "approved",
+    "review": "2f0d855a3e40b4e2a536fec2d1574509dc132d19fb9a824d0748b35598a67bb9",
+    "paragraphs": [
+      "Si tienes hechizos o artes de autocuración, úsalos para curarte."
+    ]
+  },
+  "boot.41ef28": {
+    "source": "5ffc3beab5cdca967d3e1a021b5ff4b9971b1a3dc0d3fba9c05ce17a52fd7b46",
+    "state": "approved",
+    "review": "1b0e573b3b66672741753fefe227e607b85728a22419c0211d06937446cb4654",
+    "paragraphs": [
+      "Usa gel de manzana para curar HP a los aliados."
+    ]
+  },
+  "boot.41ef54": {
+    "source": "3573d576c03c85bfb1551b3db1c09c323dde5ae2ee9b9688c7750712050fe382",
+    "state": "approved",
+    "review": "0d6c544b5232ab0fe5ec139477aed2fb5f056ff2e3865ce4474cafd3ef1ef59a",
+    "paragraphs": [
+      "Usa gel de naranja para dar TP a los aliados."
+    ]
+  },
+  "boot.41ef80": {
+    "source": "ce66c64299ae9ef252b8897abe001b288e46bb4b7e26950bd2ec38f1dfb0f3a0",
+    "state": "approved",
+    "review": "b2c51acc9474c23009b11d5cf2a2b9bbcd105539ce3bef6898a34d6420acd360",
+    "paragraphs": [
+      "Usa gel de limón para curar HP a los aliados."
+    ]
+  },
+  "boot.41efac": {
+    "source": "9848b35548781d74fb0809b8fbb5caffdd757dc543a1f998c478df07b9bf87de",
+    "state": "approved",
+    "review": "ce1136ad59b7f05ff34538b83b5071d2e5faa8a7fb296fff2d4cf449a42a583c",
+    "paragraphs": [
+      "Usa frasco vital para revivir aliados caídos."
+    ]
+  },
+  "boot.41efe0": {
+    "source": "f224083cde3b0faab820ce021d32d95e70e3398cd845d9b51ec7e0c1f7b59c4a",
+    "state": "approved",
+    "review": "7c0471c08500e1c2944bf6f287153612f76d84941f64160c708169e7dfce6daf",
+    "paragraphs": [
+      "Analiza enemigos desconocidos con Lentes, Ojo inspector o Inspeccionar magia."
+    ]
+  },
+  "boot.41f038": {
+    "source": "e4ae70c652ec299c218aa0b0970a7a62520c871bda47867231ca669886cb3309",
+    "state": "approved",
+    "review": "a29e2653b0f8f9cd8226b3fb472d39cde25a3c8f04aa3ed1b79de93460cc62bf",
+    "paragraphs": [
+      "Usa todos los objetos de recuperación para curar, tratar y revivir."
+    ]
+  },
+  "boot.41f07c": {
+    "source": "63baad6602a8b2844730c443751affc4a6eb2d285cf4c66ec3975257c5ef7814",
+    "state": "approved",
+    "review": "0fa13b1ceb6b50a654febff04726c86ac071a4ac4392c3dc95d46d3ef41073e9",
+    "paragraphs": [
+      "Usa gel de piña para dar TP a los aliados."
+    ]
+  },
+  "boot.41f0a8": {
+    "source": "99319cba53f6666644d1da202be457673c5357a374f647dfb4ab749bc7301ae7",
+    "state": "approved",
+    "review": "71a3f61a5bb5b63eb96b9605bb99355d072bb62ad1d608316ce5cde0e59437db",
+    "paragraphs": [
+      "Usa gel mixto para dar TP y HP a los aliados."
+    ]
+  },
+  "boot.41f0d8": {
+    "source": "38325e63cced89e0ff4086f12434ddcdb8bba54a12f5cebfe44d8ccd7a2b2367",
+    "state": "approved",
+    "review": "a480f29f088d6f9ad1200932bc8e66ed63d7002cb7d1074da77bc17ca321c2b9",
+    "paragraphs": [
+      "Usa gel milagroso para dar TP y HP al grupo."
+    ]
+  },
+  "boot.41f108": {
+    "source": "e5dfa200558577bae4a2944ffc4f638185ec9fb9c6dcd4aa8258a800c55087aa",
+    "state": "approved",
+    "review": "f75f03545758a5791179b4606098a29c3c67f03bff74b07a48a62fbd9754c710",
+    "paragraphs": [
+      "Usa objetos que curen la petrificación."
+    ]
+  },
+  "boot.41f130": {
+    "source": "8c2608397edc88e0723d6146086d64cb07dbb23e02e1de62f3255c8248d01e98",
+    "state": "approved",
+    "review": "c06eaf6069b6340f31020e997e04398547234eccd73682bf327c985b5e2c8ddb",
+    "paragraphs": [
+      "Usa objetos que curen el veneno."
+    ]
+  },
+  "boot.41f154": {
+    "source": "83092ca667626040312c85f176c74a286974b10c3bc08accd631809ee2595212",
+    "state": "approved",
+    "review": "b1b46e852629e5b2e4f3c6f614a91532402fc113ab0a00c465b0002488ba6bbf",
+    "paragraphs": [
+      "Usa objetos que curen la parálisis."
+    ]
+  },
+  "boot.41f17c": {
+    "source": "7902aaed4866f3a7b2a3ff73330197972b804509cf5807cb1be1791406ac0995",
+    "state": "approved",
+    "review": "daa4029b3798e7caf8907e55ebf0a236b249ff8f07412df9457b53adf0b2fab7",
+    "paragraphs": [
+      "Usa objetos que curen el sello."
+    ]
+  },
+  "boot.41f1a4": {
+    "source": "2cdad29126b6d33a3e55c45080e3c90482eb1de56223dbab422aed303925279d",
+    "state": "approved",
+    "review": "f2af6258e9fb594ed7f592ccc51a963767a2a201e6c4115f218af11fecf94224",
+    "paragraphs": [
+      "Usa objetos que curen la debilidad."
+    ]
+  },
+  "boot.41f1cc": {
+    "source": "729d6d03ff2f6eb7611dad4566f5f3f608c524adbb238eb3857a17dcbb9972d3",
+    "state": "approved",
+    "review": "1f8bbdcfdd8308b4cfa42f2be468dc08f44847385e8c7afe9f637d6df6e40af1",
+    "paragraphs": [
+      "Usa objetos que curen la defensa reducida."
+    ]
+  },
+  "boot.41f1fc": {
+    "source": "84a05b94cced8c77d18c333059b3d6f1dafd84a76781c572402a5f8e1d0a29f3",
+    "state": "approved",
+    "review": "d7d3a93793286e53cc4ea6bcd3f44ae14df129b40c522984382d068bbca389f6",
+    "paragraphs": [
+      "Usa objetos que curen la defensa mágica baja."
+    ]
+  },
+  "boot.41f22c": {
+    "source": "11c18c4fe1086fddfcfeeb1617e240f522596335df22b63f06018c7e458cb004",
+    "state": "approved",
+    "review": "7ab59faedc4207502a760d7ebc5b7fbdb14393014266a7c79c323a814538466b",
+    "paragraphs": [
+      "Usa objetos que curen el ataque reducido."
+    ]
+  },
+  "boot.41f25c": {
+    "source": "f5d363e78e9c466ec8048f2f4cab80b1a151876e3c2814030a8c31e7b59de74a",
+    "state": "approved",
+    "review": "50bbbea6cd964c95e01a68b9f7d1f97e0a733b691ebccad24d2a6877f2bab4aa",
+    "paragraphs": [
+      "Usa objetos que curen el ataque mágico bajo."
+    ]
+  },
+  "boot.41f28c": {
+    "source": "092fcedce42da5cc7ee3344db0e4ffc3066107934cdee1364b71db6ad885c6f9",
+    "state": "approved",
+    "review": "afc36745f48636160f4f358f339b2f8aad409c4bc53e24def42ac3126e8a87e8",
+    "paragraphs": [
+      "Cura estados alterados y cambios con objetos."
+    ]
+  },
+  "boot.41f2c4": {
+    "source": "1ef7045c3c8b3f49a278a98894f492848c7b4b0cc64d2906739ee299cb3e2d5d",
+    "state": "approved",
+    "review": "6fd16fe5495bdc1737c95b1ea2141b80b722ec3f4c4934a55d22526e3f847fe6",
+    "paragraphs": [
+      "Usa medicina que recupere todo el HP del grupo."
+    ]
+  },
+  "boot.41f2e8": {
+    "source": "e4dfeb6fd2ccfe32e0ee578472395b876f2cabce5304bcb42ab59936213b7779",
+    "state": "approved",
+    "review": "02329d9d89477ead9d807aa08675f186e4afc317f087718f4b58e641995753db",
+    "paragraphs": [
+      "Usa medicina que recupere todo el TP del grupo."
+    ]
+  },
+  "boot.41f30c": {
+    "source": "c514b53e3a00bb6d0d64a724558cbb8face68e9e73f0636538682edfcd62c36d",
+    "state": "approved",
+    "review": "34cf2f63994dd98a03e2d3cc5b032a1a78b61e419423440f2ae162f0848a454b",
+    "paragraphs": [
+      "Con un arte de robo, roba objetos a enemigos a los que aún no hayas robado en esta batalla."
+    ]
+  },
+  "boot.41f360": {
+    "source": "6ab367164185e0c4164d569ba4406b22253165f5a95bb66f8fd3c4f08341902e",
+    "state": "approved",
+    "review": "d8900d0081128b5a3c7030c60eb926514424685956929ec2d86499bb6d648da4",
+    "paragraphs": [
+      "Deja de atacar y espera: defiende o esquiva."
+    ]
+  },
+  "boot.41f390": {
+    "source": "6f428ba8bf73eb9e28ffe15922ebf25fc8a128b7611c5961781108e565af71ff",
+    "state": "approved",
+    "review": "b7a9ce19de263685820b3113bcb76799b04f7035a125b378ab99b348fbbe2cb6",
+    "paragraphs": [
+      "Usa Buscar Gald para robar o recoger dinero."
+    ]
+  }
+}

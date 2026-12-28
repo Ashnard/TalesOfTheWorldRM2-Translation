@@ -1,0 +1,2402 @@
+{
+  "boot.4003d4": {
+    "source": "0665c594f39b0d191df63b85ecf0174e0173bcd6d79e0d826cf4481f6cb0c162",
+    "state": "approved",
+    "review": "d2685cc54642f4aa926d73e9a2f8fa63a37ab05bdc83a9a513e6c7ddd08b9493",
+    "paragraphs": [
+      "Pollito B"
+    ]
+  },
+  "boot.400404": {
+    "source": "9c2d6d4562b2d966c46c6c68a1b9a2b081e470f959049c20785f2e9151563612",
+    "state": "approved",
+    "review": "92e5dd77e3d5782a9defa910a25e2f9d027279d7cad7deb18e2b951ea228b0b6",
+    "paragraphs": [
+      "Pollito C"
+    ]
+  },
+  "boot.400410": {
+    "source": "e8da2174d514795225f740baa63b5f16a0a502bb2cc947ab9cd3a670ff710306",
+    "state": "approved",
+    "review": "b4413ea869a4e1c65d5391d6497036dd6aa36bb2e7145a3b09a6bc8a665e96ea",
+    "paragraphs": [
+      "Pollito D"
+    ]
+  },
+  "boot.40041c": {
+    "source": "a9cfc77f9b0a0d33a86b8a2666193906ee20fe0302126b126005a30222b314aa",
+    "state": "approved",
+    "review": "8ba2cb7a180c7587a9c7568330719bcdf60ec1e054450d1c20faffb23e946455",
+    "paragraphs": [
+      "Pollito E"
+    ]
+  },
+  "boot.400454": {
+    "source": "c34c8b7c6ce4b6d3663c38a8f302ae30204cfd2734de60e6c011d675dca8d5ac",
+    "state": "approved",
+    "review": "5f0d4e1a819a0686d68ed5427aaf54963fc1975d38f18ca41d2066703ddac547",
+    "paragraphs": [
+      "Traje de baño A"
+    ]
+  },
+  "boot.40045c": {
+    "source": "b8d9300ac29d71774d0443f7ee11e9fd9af65460bbdbf8e630e69ac0aa4739bb",
+    "state": "approved",
+    "review": "ed62fc03c9f9c4ee5d81c8a9c385bef5fb06946ede67acb18777d5d1d1e59713",
+    "paragraphs": [
+      "Traje de baño A"
+    ]
+  },
+  "boot.400488": {
+    "source": "215225e57c75778c62c71ca935dc2163b20f6380061acabe041862ecb9a2ef7a",
+    "state": "approved",
+    "review": "17df12e4d9ec19d7a50e29e539e10ad6549148a2ce972cb1f26f3f315314f430",
+    "paragraphs": [
+      "Traje de baño B"
+    ]
+  },
+  "boot.400490": {
+    "source": "e191bb3bb12b29fdefbbc866157964f75b634f3b332a8049a7b77d63c8978642",
+    "state": "approved",
+    "review": "94d95b72c71c8d4ad12b452f0ff849e0b404f057242787210b7f4933a89bc4ad",
+    "paragraphs": [
+      "Traje de baño B"
+    ]
+  },
+  "boot.40049c": {
+    "source": "d3330c6dcfc3815578cc4c26b963f20ce44ee5399f7b5c2d273dc389e400ebf0",
+    "state": "approved",
+    "review": "0c39384ae780c06c9f23f2a16e32363d3e6f3d313f7cdc3a37f47436ad7a6d9e",
+    "paragraphs": [
+      "Traje de baño C"
+    ]
+  },
+  "boot.4004a4": {
+    "source": "e6dfa397e61831b21d3573626dc925c7657a51e83041e06663c666c567e4e3d8",
+    "state": "approved",
+    "review": "e9c738aaf528af166754a056baa28421f02dbfb642a20ee2889b7ea419e5ba24",
+    "paragraphs": [
+      "Traje de baño C"
+    ]
+  },
+  "boot.4004b0": {
+    "source": "c8cefb4e8da7447d648c5e4ecfb3a77c4dff558449d1857d9761ceaba67add79",
+    "state": "approved",
+    "review": "069c62aa7cfb3ed11f4b06f18b31ea1a9388b66ca07f325eec639e34e2a13967",
+    "paragraphs": [
+      "Traje de baño D"
+    ]
+  },
+  "boot.4004b8": {
+    "source": "02296dca9ce8d922efe4c37ebf5018e1fdbd06499a53ffe76a8689e2d8c40c92",
+    "state": "approved",
+    "review": "6a23d7cfe2cbd0c4f0b549a3e42c0182492105ec507ec187882f44df39ca9243",
+    "paragraphs": [
+      "Traje de baño D"
+    ]
+  },
+  "boot.4004c4": {
+    "source": "fdf4a11a1bfbdf4dcadeede606e1bb9d046a2b246ee57f29d6cff62a1b820101",
+    "state": "approved",
+    "review": "7e032fce93022ec5a980fc84f9c5d9b16fcd1060d992e688c8849d1ddf8b27d2",
+    "paragraphs": [
+      "Traje de baño E"
+    ]
+  },
+  "boot.4004cc": {
+    "source": "91818a356cab4b2e4bcd21e46e5dc2fd4f7fcde847264903625add89839c16b4",
+    "state": "approved",
+    "review": "6bc129495e076580fcf4667d81a7a7094568bc9d8e2e319dd07d89b756bbb3fe",
+    "paragraphs": [
+      "Traje de baño E"
+    ]
+  },
+  "boot.4004d8": {
+    "source": "5de48fbf8f1aad99b0124ee7198d58f8db606c12e9be146287ac32b9b866433f",
+    "state": "approved",
+    "review": "e93247f403405058a87bec8891c149c90f659623578e392b357bb1c54ffddad2",
+    "paragraphs": [
+      "Ropa de gimnasia A"
+    ]
+  },
+  "boot.4004e4": {
+    "source": "0bb17876b404acf011d0e4423d97c44c9d0d5c78fccb14b068b3a03c63175d31",
+    "state": "approved",
+    "review": "4434de0c56ba37a79102d909877722ef86733e3c11f0faf54b45153f02afcdcd",
+    "paragraphs": [
+      "Ropa de gimnasia A"
+    ]
+  },
+  "boot.400514": {
+    "source": "541752db0cde60ba18eff24d6753c2e53f1c7e2860e884a0e87ed8ee7b7fb866",
+    "state": "approved",
+    "review": "bd5cb5191e6b006f53783d6a31278cf8d1a218d77815938abdcf6fa34b6adbf1",
+    "paragraphs": [
+      "Ropa de gimnasia B"
+    ]
+  },
+  "boot.400520": {
+    "source": "d4c2ce58b93c214bc996726a3f46f087f0be8e29d53adc98bc44298c3ab9f72f",
+    "state": "approved",
+    "review": "da4767f1daaf6ce84b29049599532eea6c4f2850e88666b04e4a0de6b85331bd",
+    "paragraphs": [
+      "Ropa de gimnasia B"
+    ]
+  },
+  "boot.400530": {
+    "source": "ec35122c0e85b3c5020e90a4b1ff01de02a1f3d5a4d250f7ff995e00589696ff",
+    "state": "approved",
+    "review": "631f9f6b8864a1725c4bd69dcd15459e9bfd659daf5051c46998a95a6f09d9c1",
+    "paragraphs": [
+      "Ropa de gimnasia C"
+    ]
+  },
+  "boot.40053c": {
+    "source": "f6354db56aca6cbda824fa7e9eb98c149fdfcf96bfbad89d0d37985e9fac678f",
+    "state": "approved",
+    "review": "6a0e2f9cdfe34d95c66529ee5e03a9fd6c29068e10d84a87b1061b6168559a13",
+    "paragraphs": [
+      "Ropa de gimnasia C"
+    ]
+  },
+  "boot.40054c": {
+    "source": "8413144c87f36d8e031789f31a20af78b95b77c92d33d2561efae0adef387b33",
+    "state": "approved",
+    "review": "db4b8f40cd59ccbe9d4c303e7a8de51c5384d2f95a38d2b155b02c0738933c1f",
+    "paragraphs": [
+      "Ropa de gimnasia D"
+    ]
+  },
+  "boot.400558": {
+    "source": "15925b79a71c1e03109abd27e4b21100cd3e3063b99abff5262521e63544ca2c",
+    "state": "approved",
+    "review": "bdaed89644ae7509f28b96859f2125125e4a2e4556db456edb11e7a2942e4fe0",
+    "paragraphs": [
+      "Ropa de gimnasia D"
+    ]
+  },
+  "boot.400568": {
+    "source": "5324352f1927d1f35c05e88003f842af41424bd0dfe424e87a8773698f0a9b33",
+    "state": "approved",
+    "review": "3201c807f37ba443284a5bffe4a19e5caa60ca69f4c3c901d2cfae32e004289e",
+    "paragraphs": [
+      "Ropa de gimnasia E"
+    ]
+  },
+  "boot.400574": {
+    "source": "02f417584cceaec38381eb700ae9a7285685044a6ea187f2a8eced699f348060",
+    "state": "approved",
+    "review": "315e0f846d56ad972fc45f13d17da0149e17800f8511018009c24ec86a32da6f",
+    "paragraphs": [
+      "Ropa de gimnasia E"
+    ]
+  },
+  "boot.400584": {
+    "source": "f239a826179a4ae43668e7e79992c92434f200a02f80f4e393097885985f3331",
+    "state": "approved",
+    "review": "2e11ce33f7bbbc8ae70c92c950ab6595f2e28b41addf86c4f9c70954325307a3",
+    "paragraphs": [
+      "Chaqueta happi"
+    ]
+  },
+  "boot.40058c": {
+    "source": "f76e88cd98663efd66779e07ee2935033ec293f998751b872f2cbdfa607f7f4c",
+    "state": "approved",
+    "review": "61c94d05c6237975e364bbb28b7e78aaaac9f56e26e66228b0a0bb77b73b4cdd",
+    "paragraphs": [
+      "Chaqueta happi"
+    ]
+  },
+  "boot.4005b0": {
+    "source": "9a89f54aa133d4e8227cbf70b6dd3e4f8b0b98721781bc2f472f5c54ac3068cd",
+    "state": "approved",
+    "review": "27233ef51ada2e132fd741f55855de4d6feeb68d83067c74556e8588008d6e1a",
+    "paragraphs": [
+      "Traje de ángel"
+    ]
+  },
+  "boot.4005c4": {
+    "source": "d972a3461e0672d5786379f6ac179a272f6e339fb299042751494464726ee890",
+    "state": "approved",
+    "review": "f7e496333bcde22fcd970de9f83e55663e5a9312247eeff860894c4af2a16d9a",
+    "paragraphs": [
+      "Traje de ángel"
+    ]
+  },
+  "boot.4005f0": {
+    "source": "c8ad1bcd4c290cfff17b3c9b264ab994310c8536731bf605f4d43655ada9bc7e",
+    "state": "approved",
+    "review": "c5c8666dd813bfffb86e5b02c7218b8877b40bbca2ab90863aa993b81cfedc81",
+    "paragraphs": [
+      "Traje de reno"
+    ]
+  },
+  "boot.400604": {
+    "source": "e389b79249f27485e07c23a3699cfb526ac14ba658a531c724ced0fceec7dff0",
+    "state": "approved",
+    "review": "bf0d5a08c43e64a6bf801e925bad09ce907d26a2f6e0022ec188514251f8ca9c",
+    "paragraphs": [
+      "Traje de reno"
+    ]
+  },
+  "boot.400640": {
+    "source": "9a84a0df4a1d05d1f607f6a8725f4c9dfd06d36e5bafd5b70b66eeaa5687a6a9",
+    "state": "approved",
+    "review": "c1847b7a35c7914042da9ac478923a565e479d68b39bb1b6484e935809b58bbd",
+    "paragraphs": [
+      "Dios del trueno A"
+    ]
+  },
+  "boot.400650": {
+    "source": "72f9f1985cd500e4f88bde79cd408884e6b68a97249ecbc0be82d787ebc4aa2d",
+    "state": "approved",
+    "review": "64aa8aae1d7b3c8f25110085d67d8bb2a569d76904f86cb241659d50cd81452c",
+    "paragraphs": [
+      "Dios del trueno A"
+    ]
+  },
+  "boot.40067c": {
+    "source": "d8b1f4c7c30e81ae87f3c82d131246f6d235473aa43497a5e39e27c020199bb6",
+    "state": "approved",
+    "review": "8508e3e4072f16198d65c23dabad518425c2f7aa29e9856fe439dbaf273ede08",
+    "paragraphs": [
+      "Dios del trueno B"
+    ]
+  },
+  "boot.40068c": {
+    "source": "6e06259ad83a4aa768243270e7b41ce86cf8eae29cfc974321a2baf6b1cba8b8",
+    "state": "approved",
+    "review": "36124135c2dede0095e06ffd14c27b0ea70d97e404f4cd235e8e0b6558573558",
+    "paragraphs": [
+      "Dios del trueno B"
+    ]
+  },
+  "boot.4006b8": {
+    "source": "d41a6f4c10add3bd0a872165d950f752e8602d10c2195cc6c1b8dec6106cccd3",
+    "state": "approved",
+    "review": "a0d5069a2496a63ab76673b120505ebc6b80d889dc6a00836706cfe912b2cfc1",
+    "paragraphs": [
+      "Dios del trueno C"
+    ]
+  },
+  "boot.4006c8": {
+    "source": "4fe57aacb169f45a5cdb6bdbdde1789e89bdd7a40122a2a4c90a4c1d94b84990",
+    "state": "approved",
+    "review": "b1f55db923beee73fce5fdfa8ff5d9b49700cecb033fa11e3291b61d430f4f8d",
+    "paragraphs": [
+      "Dios del trueno C"
+    ]
+  },
+  "boot.4006f4": {
+    "source": "eea783cc7da702ccf9d3c39e8d8d2a6f0579fbdd9b69abb7e6c8f59c2ea49920",
+    "state": "approved",
+    "review": "142f34901a775dbe5899cfc516eaa4e2e77b89eefb5994cc995dadcbdcb1b6c7",
+    "paragraphs": [
+      "Época rosa"
+    ]
+  },
+  "boot.400700": {
+    "source": "4406a316426a1ac3225bb86865169f9d8de58778d488851c7929be77a982f530",
+    "state": "approved",
+    "review": "b1addfffecb6f341b056e98e33eea4fa626e28539f8998eb01eb882c0ff36981",
+    "paragraphs": [
+      "Época rosa"
+    ]
+  },
+  "boot.400738": {
+    "source": "03f14d122a594002e07e249f1d8f5d0e28ff2b5b61263c9f1a4cb6367b987077",
+    "state": "approved",
+    "review": "f9f0c5271e0e1f6f25c4164458c657465ee085d745d0b5ab6cf1c93ac129bd88",
+    "paragraphs": [
+      "Negro (noir)"
+    ]
+  },
+  "boot.400748": {
+    "source": "d0ea9b2fda4a01f0837823a79df08d1efcc2ac6fd93d70e30a9ce20cfef90538",
+    "state": "approved",
+    "review": "5ab41ceb2448586dfaccec9b115b3bc449cde76a1489d0cd0de2f889529fb95b",
+    "paragraphs": [
+      "Negro (noir)"
+    ]
+  },
+  "boot.400784": {
+    "source": "8d76419d44acbeccfed7fe18e782f3a44203098b172345b1859a53afdfd3326c",
+    "state": "approved",
+    "review": "aa57ec5311e0290ae84736da6c51775be3654388545f3d675bce5da2fbfba175",
+    "paragraphs": [
+      "Doncella francesa"
+    ]
+  },
+  "boot.4007c8": {
+    "source": "af32eea2f8c8ae16fdfa076f8a774d6990472be50de44c20ba9f3e134ffbf356",
+    "state": "approved",
+    "review": "a2875be9ccc9b1676a4e8fad592a8f3ce976d53794752ceeb8008e0ee8d1c35f",
+    "paragraphs": [
+      "Chaqueta gi A"
+    ]
+  },
+  "boot.4007d0": {
+    "source": "b1c7a060fd86461a3d185d3dbc3532a61ff14975b8cc6e8dfc678f29bebd767f",
+    "state": "approved",
+    "review": "3d6c2bfd1b72bf5a8b91170bd05504dfa74ca5562fc00718abc449c8656300a6",
+    "paragraphs": [
+      "Chaqueta gi A"
+    ]
+  },
+  "boot.4007fc": {
+    "source": "0a7bca675bf69daf9ddc13925d2ba8bf4b1b8f96727b8d1685ff79cadd80e070",
+    "state": "approved",
+    "review": "eb3f1bf39070c52b0d1dade638405f6773cb70537a610f57466572aa4bbb0b06",
+    "paragraphs": [
+      "Chaqueta gi B"
+    ]
+  },
+  "boot.400804": {
+    "source": "df9ff091142c5acb2dbe3679e306cf73564adba7f0df57faefbdaf8cc5e725fa",
+    "state": "approved",
+    "review": "b22494c7adbab789b16922c672f6316a62ecc585ac221a566438c5a7605d4c1c",
+    "paragraphs": [
+      "Chaqueta gi B"
+    ]
+  },
+  "boot.400810": {
+    "source": "dfb8e8d098c305c41203053aadc5fed07f7c021ca785e9437d9d52e6a615bc05",
+    "state": "approved",
+    "review": "802ffeb36342f4e08d03fd6b0208ce9a5a1bd49ec61d419310fe3870ebe522dc",
+    "paragraphs": [
+      "Chaqueta gi C"
+    ]
+  },
+  "boot.400818": {
+    "source": "0d7ac134712e6234488e00172a2ae1aeebf3eaf4f6b7ae2d53b984b0f4b71f21",
+    "state": "approved",
+    "review": "52f3faa198d010565946b0f54d37ffda254ba595bdf418e2fbe052d22ed27e65",
+    "paragraphs": [
+      "Chaqueta gi C"
+    ]
+  },
+  "boot.400824": {
+    "source": "b39359c6c1f8a4ee32fc58e64e5dc0a671e36efb300a4890c6e6320d047e2e75",
+    "state": "approved",
+    "review": "7e10baa5554b33eced5626e7948230f04da942469bd0e9dfe1ac42582b592001",
+    "paragraphs": [
+      "Chaqueta gi D"
+    ]
+  },
+  "boot.40082c": {
+    "source": "189b383de80b6ad97815450f6ff4fa3edac07428d8755df01446f3224a096651",
+    "state": "approved",
+    "review": "91e30ded970f9fca5ffe5754b5df4a29ae8b14b4cd4bee1e12e7088307fbbaa5",
+    "paragraphs": [
+      "Chaqueta gi D"
+    ]
+  },
+  "boot.400838": {
+    "source": "b6a05a69b90a7afa1f1fe39e722632d6dd5f2b40141240d84a4b6d61850e396f",
+    "state": "approved",
+    "review": "a1d4fb39119aa38b9712c9228915bbb04431f3199e483b1c1a31a42a49047503",
+    "paragraphs": [
+      "Chaqueta gi E"
+    ]
+  },
+  "boot.400840": {
+    "source": "7eb0fb2602193b098f1e7f841c12e33f70dae4a4d870a7e4fb4d64158546af9f",
+    "state": "approved",
+    "review": "3d67618f9b436c54991ae31401fc03cbd5c212f50229007c098cd7b2674b8461",
+    "paragraphs": [
+      "Chaqueta gi E"
+    ]
+  },
+  "boot.40084c": {
+    "source": "7cd3d3c23ab10c254f4da2fdb56e8a749f6d244d6e0ac13a2187652f8f574588",
+    "state": "approved",
+    "review": "fcd184d3e3a23bcd38766bfe1e159e737b7f7af4daed94a3c20194a8e69e294f",
+    "paragraphs": [
+      "Traje de Santa"
+    ]
+  },
+  "boot.40085c": {
+    "source": "fe4d740126ce040b323f5b18b6c8b07cfc6b7a048887f27b3903210fae6130d5",
+    "state": "approved",
+    "review": "7fe370605701103fdb135b8f246249ae28be3b5ff719d310f17d9859b7626124",
+    "paragraphs": [
+      "Traje de Santa"
+    ]
+  },
+  "boot.400888": {
+    "source": "a68661b66b27c542e4555dada4866b94ab8c44c1fdafdb0effe5d40991a06464",
+    "state": "approved",
+    "review": "4c4b47953526090a528e9cddacbabffa68b2a6682505f48e518c7d741513a87b",
+    "paragraphs": [
+      "Mojo"
+    ]
+  },
+  "boot.4008bc": {
+    "source": "70a8b763afee5e58444febe1b752bb6da0b04560a0dd86b1b14f7481872b7a90",
+    "state": "approved",
+    "review": "b692623a9ab04bf1f0c7cc709af51af92b41f440ecc4895a080bfdeefa742f96",
+    "paragraphs": [
+      "Traje del alma"
+    ]
+  },
+  "boot.400904": {
+    "source": "5b18e15c21fa4a7f1669056512c2da7dc15940c208680459bc16391843a73fbb",
+    "state": "approved",
+    "review": "994b370628f5260099dd88fe93f910572520ed791c3432e930ba3930afd591c3",
+    "paragraphs": [
+      "Clásicos de Namco A"
+    ]
+  },
+  "boot.40091c": {
+    "source": "66c0c32f5e8e5e688644e02fbde1410465291dc0eabb561a89aa7065032acc71",
+    "state": "approved",
+    "review": "3f53b06a683c02b337802af4787f6ee560548377d889b11790a25839b247a764",
+    "paragraphs": [
+      "Clásicos de Namco B"
+    ]
+  },
+  "boot.400934": {
+    "source": "857655b19f95b29dde18fc94c0ef14635dc787489ee02cb4ed0103a6a6533d08",
+    "state": "approved",
+    "review": "5be7d6cb29d38acc2259d56da5466dd5430402fac4e07ee4a3da01b514077d49",
+    "paragraphs": [
+      "Andor Genesis"
+    ]
+  },
+  "boot.40096c": {
+    "source": "a72f3330ba6a982a5bfebb61fff98d10d57d73bb321774739e82462832d0d9ed",
+    "state": "approved",
+    "review": "b24961e9a6652579a2350b639ae9972011beda19b8dd1b1576607abbe87e596f",
+    "paragraphs": [
+      "Camiseta Games Town"
+    ]
+  },
+  "boot.4009a8": {
+    "source": "02a8b5efa9e99ad291c391ba33f8733ed86d44d048e1ac897b506e2fd637ee5b",
+    "state": "approved",
+    "review": "09a5d5d9af379a7d8539cc0b2160c9c1a8f4d3c9008178a25505badde34d62fd",
+    "paragraphs": [
+      "Camiseta de Tales"
+    ]
+  },
+  "boot.4009f0": {
+    "source": "8c82249bb488e5869a78f30d07d869ec1586742e8bd8cedcb6be49e909dcbb6d",
+    "state": "approved",
+    "review": "85c6391528a2fdb4e41b1f7588ac45ff4907d28bd7bc61ec803401008443ac2e",
+    "paragraphs": [
+      "Camiseta de Famitsu"
+    ]
+  },
+  "boot.400a04": {
+    "source": "471b3a4dfe2c7d0b3b936d2e01018a63070c1954e5878581f44e082956954e13",
+    "state": "approved",
+    "review": "41ee03c0aa6b62dde3bc8bee86c3c3ef8c1965fa3e4ba7fff4fb1b5243a40dd9",
+    "paragraphs": [
+      "Camiseta de Famitsu"
+    ]
+  },
+  "boot.400a3c": {
+    "source": "f7292acd4aca7951a9371b68484389213602e6cf454503172eb4d241bef81832",
+    "state": "approved",
+    "review": "be27aee9e75abfc66dc1e0995834142949fe2197ff2a37c4369568da4dcd4273",
+    "paragraphs": [
+      "Camiseta de pingüino"
+    ]
+  },
+  "boot.400a50": {
+    "source": "c8648ccf78d488e9aa37720df125ff06c61219b7589d972d627423bf8dd4e598",
+    "state": "approved",
+    "review": "7c0969257a5a4172efa7469338612ff6b3e6519d1a27418774f9462c473351b0",
+    "paragraphs": [
+      "Camiseta de pingüino"
+    ]
+  },
+  "boot.400a9c": {
+    "source": "1f270bbbf6832de9c211ac37392e0b603b473041f419d6bc5b6924a4c11cf00c",
+    "state": "approved",
+    "review": "3d00b8a90840cb9936d31e9848c413541d969e63c17c53dd4fd0f0acf61e799d",
+    "paragraphs": [
+      "Camiseta de Politan"
+    ]
+  },
+  "boot.400ab0": {
+    "source": "773ee8baed008330a376d6f255170b3f83e6c08c36b431ea2c5acbcf3df5da5f",
+    "state": "approved",
+    "review": "dea8578f1351f928578ecbe14e546763ab10684652c304c5d11a4372207b3823",
+    "paragraphs": [
+      "Camiseta de Politan"
+    ]
+  },
+  "boot.400ae4": {
+    "source": "4cc24d2859eb25adfacfde2a44550a310d71adaee6fd3befaed65dfc45f02eaa",
+    "state": "approved",
+    "review": "9367aad421782a636c097aa934b0634532ecd6734a9848b47ccef7486d7de805",
+    "paragraphs": [
+      "Camiseta de Dengeki"
+    ]
+  },
+  "boot.400af8": {
+    "source": "9a8aee8ce631306c3dbcc349ea92b3e812f5aa9d839416218096fc1f4bd13249",
+    "state": "approved",
+    "review": "6a227daf19691668591948a7991c9a793b95369dea6608fcc35c67f96583aa02",
+    "paragraphs": [
+      "Camiseta de Dengeki"
+    ]
+  },
+  "boot.400b34": {
+    "source": "b14e3914b5d6387cc018b83c61f912ed82c888079f9734b6624c7c933f14584c",
+    "state": "approved",
+    "review": "f263fb2908817df7c7a57961a8ef68bd5d2c02e8c30e9db24f469f25b31d9580",
+    "paragraphs": [
+      "Camiseta de Quickie"
+    ]
+  },
+  "boot.400b48": {
+    "source": "a27bb1a1a6a054ebb7ca617eb5b08bd2ffc47251e98ec5caa3a0ea40c05325e0",
+    "state": "approved",
+    "review": "ce61f1fafe0cd7bb079c1c2b3d6b61a65ce11392f0d08ce7b7f82da09f199cf8",
+    "paragraphs": [
+      "Camiseta de Quickie"
+    ]
+  },
+  "boot.400b94": {
+    "source": "26aebad9e53bb0b96d896454e4b6734dc72effd01e2a161629334acc42820a6d",
+    "state": "approved",
+    "review": "48a5bb1ff0807f2702619a7052b23c1c0b313dc4d40b4ad2c138df2487cc8168",
+    "paragraphs": [
+      "Camiseta de Corrine"
+    ]
+  },
+  "boot.400ba4": {
+    "source": "75ed0de2e8026c600fa7d84a56d9b9a030d428a442d3f2bccde7caa7c4cc2b8b",
+    "state": "approved",
+    "review": "02b51982a778ff9f8885718fea60be26c2ddfb2e0cc503fff597aaddf66a4f68",
+    "paragraphs": [
+      "Camiseta de Corrine"
+    ]
+  },
+  "boot.400bb8": {
+    "source": "a0321ef642bee4cc188d8345b5567dfa474ca8eb4f6ce4ed3be432c06e1ac71d",
+    "state": "approved",
+    "review": "466b037bf143fa9510c8b7cd8d4b6a107d52ea634fbfb31ea62f0dca52a7bde0",
+    "paragraphs": [
+      "Camiseta de Zapie"
+    ]
+  },
+  "boot.400bc8": {
+    "source": "67ae1022522224d9625ca5b22015f99784e3d2dd32ac121bdb8e7bdf88b907b1",
+    "state": "approved",
+    "review": "268303117ceb1301a8846f65202fd78126d5894ddffc6c1ff5ac02d06088978c",
+    "paragraphs": [
+      "Camiseta de Zapie"
+    ]
+  },
+  "boot.400bdc": {
+    "source": "a7a8ae258c744e8c1c1e20ba12c867b833ce3f77922bf3745e9460a25f88332b",
+    "state": "approved",
+    "review": "b018ce1838dab1b1a8a4de550a04302017e8ffd0dda718108de29afa424a2a0c",
+    "paragraphs": [
+      "Camiseta Mofumofu"
+    ]
+  },
+  "boot.400bf0": {
+    "source": "11e784735ec38e37771e38d8fdf59d77b20937e35fbc364d821056b5545f1f0b",
+    "state": "approved",
+    "review": "c9b82e09b69c4bc0c430edc7ffbb9b5b91fb4a975e6a5794ad59e2ca2d00235d",
+    "paragraphs": [
+      "Camiseta Mofumofu"
+    ]
+  },
+  "boot.400c08": {
+    "source": "7111bbe82c5c8b43c1e5ac5a7486d24a4cd926dfd7868d8261a9ff302d9f547d",
+    "state": "approved",
+    "review": "342eeaec100503287765bf6b77f69e10d39f2a418fe8fb1fb1b5e24254eec8d9",
+    "paragraphs": [
+      "Camiseta de Mieu"
+    ]
+  },
+  "boot.400c18": {
+    "source": "5dc57b36fd5da1e331917c7858c9ba24b4af12c3cedd2f8f4351be73fdcb535c",
+    "state": "approved",
+    "review": "d0f402d834211024d4c086a13b2c02d8ea216c3677f3b4b0b18a1956fe98549d",
+    "paragraphs": [
+      "Camiseta de Mieu"
+    ]
+  },
+  "boot.400c2c": {
+    "source": "ea765f657d9652843025ae596286aac6b6b3aa56b87ef7ddb04666dc79b16099",
+    "state": "approved",
+    "review": "25609794563ade978d5337e64133e9a2d820ce45ddab9bcbaf4bcd1ac71f1fe2",
+    "paragraphs": [
+      "Camiseta de Coda"
+    ]
+  },
+  "boot.400c3c": {
+    "source": "8a249c990d320629a9219639bb3d7416a832e5b7e7764f664a165de58ce50862",
+    "state": "approved",
+    "review": "63bde14f28fc67ae756a4732d03b9458900660390af5e628b50a4c35e13f743e",
+    "paragraphs": [
+      "Camiseta de Coda"
+    ]
+  },
+  "boot.400c50": {
+    "source": "1962f15cc4bb34cd743efa7cb499bdac6db98f5ae2b1e5434abc251d1cae2500",
+    "state": "approved",
+    "review": "8a230a42e344308c8833a583210d7236ebb6c61796424711793c5bc8a25a827d",
+    "paragraphs": [
+      "Camiseta de Tenebrae"
+    ]
+  },
+  "boot.400c64": {
+    "source": "fc30634fc6006c222e7fec1a73ea8ce09a53741237e9486db375cb145146242c",
+    "state": "approved",
+    "review": "8bccd842f7dd00cdcc453bca384e5bc5c4d41135a15eb1a6b3fd1294a65775aa",
+    "paragraphs": [
+      "Camiseta de Tenebrae"
+    ]
+  },
+  "boot.400c7c": {
+    "source": "cfe8cbc3a82079e08b72812e20f844d993a3a1fdaf6efb952af399a5e4257141",
+    "state": "approved",
+    "review": "24992ea2b0b038a21b891a4094bfdf6c5bf8309599ef6bc0f79df8f477abe549",
+    "paragraphs": [
+      "Camiseta de Galaga"
+    ]
+  },
+  "boot.400c90": {
+    "source": "7b58815b05ad8099281defcbfbea759fe94bc141eb10b83194a059d351d884de",
+    "state": "approved",
+    "review": "661998552a646b2c065dcdaeab076274ecafe644d69eb569de44c2505778afa7",
+    "paragraphs": [
+      "Camiseta de Galaga"
+    ]
+  },
+  "boot.400cd8": {
+    "source": "d5603d6cebcb66ffc07de844fded35aa1bb59d626689a1d4d9884ce990f8a458",
+    "state": "approved",
+    "review": "e4c14ec691cd26c96bae7e38d5bdb1f6a23c912580904bb87c18d485930b825b",
+    "paragraphs": [
+      "Camiseta de Galaxian"
+    ]
+  },
+  "boot.400cf0": {
+    "source": "a5c6b9891723e06fff37b1c6153cc1c852124883249ab5df499b7f198de41e7b",
+    "state": "approved",
+    "review": "41c402b5886fb479d040f3c782cc9fa1aada0b653691ce64ca86506a8b472b0a",
+    "paragraphs": [
+      "Camiseta de Galaxian"
+    ]
+  },
+  "boot.400d0c": {
+    "source": "854521316ce082a64e9fac885953e439c24d955492be27c6ffbcfe4b7742c019",
+    "state": "approved",
+    "review": "39174ae6476adca1861635dbe0a0ea0699d47983f645eb9a2ff80bafda4844e2",
+    "paragraphs": [
+      "Camiseta de Xevious"
+    ]
+  },
+  "boot.400d20": {
+    "source": "202fec0ebe83f2fc540849e4860dd189516c3f2d42f92e3afca41949bd5b8dde",
+    "state": "approved",
+    "review": "e80cb9e0f4aa7c3bcb83e7128752cb346cbbad43169111a18c256c26b6f6bb59",
+    "paragraphs": [
+      "Camiseta de Xevious"
+    ]
+  },
+  "boot.400d38": {
+    "source": "299142ab516e5051306c472ff5e11f035b68d8aa309fc7a1fba904ad9a2f1019",
+    "state": "approved",
+    "review": "aab7e35499e0efafba9040b242f9a4260125f2c153d798d8436bb998fcaae1c7",
+    "paragraphs": [
+      "Camiseta de Dig Dug"
+    ]
+  },
+  "boot.400d4c": {
+    "source": "2ef5c0b0dab910f620e378c22e8320a32ae1fbebcc1417fb8269f4ea2ddf4d0a",
+    "state": "approved",
+    "review": "80b76738b231d1810ccdf123e43bd2c0f93123be0a6bcaac8b4e5ab43b1bfc55",
+    "paragraphs": [
+      "Camiseta de Dig Dug"
+    ]
+  },
+  "boot.400d64": {
+    "source": "606be860baa8e95ed0378df6791020cdc80f8cc4cb8fdad1d2578e8d98a4cf10",
+    "state": "approved",
+    "review": "687f979a90ba1f94485d232545808d416d8cf2df7dae951abe80a81822dc6a05",
+    "paragraphs": [
+      "Camiseta de Pac-Man"
+    ]
+  },
+  "boot.400d78": {
+    "source": "ca6db520c5a563baf00d44dd77d4995a8b4fc611d6f864d893e387d7b84edd8e",
+    "state": "approved",
+    "review": "600d62f5b84bf5022a317acf742dbc2a54d2595f41decf6692f2f5b7351c74f8",
+    "paragraphs": [
+      "Camiseta de Pac-Man"
+    ]
+  },
+  "boot.400d90": {
+    "source": "8a264f2fa8e64de062cb953311ca35c116ad86125ebe61e362f2933cb33c6a2a",
+    "state": "approved",
+    "review": "baff9417757ef5bac97d056de2ffddd269dad1b12ad3721c55c7f616ed782b85",
+    "paragraphs": [
+      "Camiseta de Mappy"
+    ]
+  },
+  "boot.400da4": {
+    "source": "720afca2ffd50a5cfd37137673b925bd61180c34034210b3c22c52034cf5625d",
+    "state": "approved",
+    "review": "f854ab3e9917066e5ceea6a50592317788af0f9883e26f5c5f04f9b9707393b0",
+    "paragraphs": [
+      "Camiseta de Mappy"
+    ]
+  },
+  "boot.400dbc": {
+    "source": "262089ec1a544de222d8700c30ec2eabadaa68212684469e2c78c04c9cbdb8d7",
+    "state": "approved",
+    "review": "a36384a9d9114aff3a39b7b3c03d3fbbd26cb3a4afae405fa7b8580ee35cb04c",
+    "paragraphs": [
+      "Camiseta de Rally-X"
+    ]
+  },
+  "boot.400dcc": {
+    "source": "f431b364d5f6551edda563615f899f7aa882f1fded6e997248717e02542c8279",
+    "state": "approved",
+    "review": "6873cee6b11e325ef3d3bb826b56e8ff54dc11d2944103bbdeec4c9d045d411e",
+    "paragraphs": [
+      "Camiseta de Rally-X"
+    ]
+  },
+  "boot.400de8": {
+    "source": "e03939111a41e7ceaa0f82bd3d364f4893121c03fa0acd0a9351041a3676e761",
+    "state": "approved",
+    "review": "d3d03c1140efc8dabd64f8edbbd0549702231b701d2ad8529c8ae6b10b7e4699",
+    "paragraphs": [
+      "Botas de Santa"
+    ]
+  },
+  "boot.400e14": {
+    "source": "e882619910b9c2d34dedb8ba1ecd6dfe147b3884866d6c2957c1828fd0f7c3c4",
+    "state": "approved",
+    "review": "79ee5a9254f410068a0dff1c0f50bdcf5923bc16dec1403f6c19ac43658a633a",
+    "paragraphs": [
+      "Botas con anillo A"
+    ]
+  },
+  "boot.400e50": {
+    "source": "c37452b8e24eab8754381a12af4bf59c6977bc9590b6e008689bbe163292d9c8",
+    "state": "approved",
+    "review": "cbf288427a2a394ba94178fd211adfad52400f75eb24c6dad30946a3068a9ee8",
+    "paragraphs": [
+      "Botas con anillo B"
+    ]
+  },
+  "boot.400e60": {
+    "source": "97fc093794df5d93a828afe8d92229141f9ba01203ff44b1552df6eb922ba82d",
+    "state": "approved",
+    "review": "354ebb95e6f7969430098994dfd3834f8dd9a20983a988a6e765b5ebb6c56293",
+    "paragraphs": [
+      "Botas con anillo C"
+    ]
+  },
+  "boot.400e70": {
+    "source": "42627cea780b9fd670a7571f6c99b46dc1bd00907635e95a767b660bead15d40",
+    "state": "approved",
+    "review": "aacd906270778af640d36cbb6b01890243e651e992d1c6e8548a86e904b5d501",
+    "paragraphs": [
+      "Botas con anillo D"
+    ]
+  },
+  "boot.400e80": {
+    "source": "abd7b3e10e8211cb354de463fd453d2ac17958816c9ee0908a06f698b4888097",
+    "state": "approved",
+    "review": "2f5d55846c2d74204d647d86a8fbdc0e8cd6be275084e6af6978bcd02f7ff894",
+    "paragraphs": [
+      "Botas con anillo E"
+    ]
+  },
+  "boot.400e90": {
+    "source": "06d2d361deabf900bf1d776846ea8042904548c5677f31183340c5b13d9316de",
+    "state": "approved",
+    "review": "7a53d974695f0714fb4517a1d96741bf54e16486518ed996888dffa17068a5a2",
+    "paragraphs": [
+      "Botas de Katz A"
+    ]
+  },
+  "boot.400ea4": {
+    "source": "fee3baba89bb8ccfaa4817f08693d40c172a5dff083a610a9df7303e227aaabe",
+    "state": "approved",
+    "review": "c3c4fc8f4add00c2aab3d1cc727f8d6db98cf2133ceb1574d43522fac2a5d2b4",
+    "paragraphs": [
+      "Botas de Katz A"
+    ]
+  },
+  "boot.400edc": {
+    "source": "21c63d4a8f26c70d673d4ca0b4012560583b429c1bac4f6053c30a8c212792ed",
+    "state": "approved",
+    "review": "a10a518f63deb444a5c6afbf37ea1d5994c51d89b0e9b244eb5c22cb4a895bbc",
+    "paragraphs": [
+      "Botas de Katz B"
+    ]
+  },
+  "boot.400ef0": {
+    "source": "327f582e5184a273abce5beeb740741b32c2264cc6c3aac788d11bcaf798e98c",
+    "state": "approved",
+    "review": "37b1a72e059ff321ac87c715c3cbef5da06aa00f9e19c551d264f0fbc211e2ff",
+    "paragraphs": [
+      "Botas de Katz B"
+    ]
+  },
+  "boot.400f04": {
+    "source": "741881ce6c47dfafc05895cc923c9ea0cd04257181313f94e4174e5b6684829a",
+    "state": "approved",
+    "review": "67de9054beeb3647c11dc427d2f24c0726c5cef5752940abcf3fcf49dc698664",
+    "paragraphs": [
+      "Botas de Katz C"
+    ]
+  },
+  "boot.400f18": {
+    "source": "69d6712b63104bd63bc21fbe828c59f55ded891c057b4da3cf3e46926f6b1450",
+    "state": "approved",
+    "review": "d9f1543c294e69b546c94b6667363dab4cb5bf9248e28befea58bc74c8d9acdd",
+    "paragraphs": [
+      "Botas de Katz C"
+    ]
+  },
+  "boot.400f2c": {
+    "source": "7e87e3046d41c7028acad1bbff2f6bd7080d8f98932410643c9fa0b99694581e",
+    "state": "approved",
+    "review": "ee1614c7289c626bdd833d35c621b1b0041c3e6a7b901f0af9cbeb47fb268499",
+    "paragraphs": [
+      "Botas de Katz D"
+    ]
+  },
+  "boot.400f40": {
+    "source": "ef7945184464e7a02672a203280ea70da69b5e5e6ddbddfc117a11b839db14a3",
+    "state": "approved",
+    "review": "ae18e178b57bfc89f340d635345a0c30eba2afb149d1dfcce1b92427b943773a",
+    "paragraphs": [
+      "Botas de Katz D"
+    ]
+  },
+  "boot.400f54": {
+    "source": "dbc522672b85811866f42d2a3eaad83e0934fa96b12d2f5e8b81ce47a2f96189",
+    "state": "approved",
+    "review": "7567296537eefd163a0afbe31c010d1196cda707029a91362a0f98b50d60afae",
+    "paragraphs": [
+      "Botas de Katz E"
+    ]
+  },
+  "boot.400f68": {
+    "source": "c9330f9ccb3708719cc3dd907af45d2c6a74ff0b7e4614542f041b855a9300f9",
+    "state": "approved",
+    "review": "fa0648a8c88ac488ea89c344891f7924b5f4ea887d28d5907c9a93a37dfae685",
+    "paragraphs": [
+      "Botas de Katz E"
+    ]
+  },
+  "boot.400f7c": {
+    "source": "7a03a7fae40f3b87b0ff8925e6868a9244dc35e8708257968683aa6babf8b1db",
+    "state": "approved",
+    "review": "240c682dd6489926c84123d350072d238ae79f7a69887e9384b746d7354626f8",
+    "paragraphs": [
+      "Zapatos deportivos A"
+    ]
+  },
+  "boot.400f88": {
+    "source": "9003d05b8de908a41e5c8e06a5942407bd043999979e0012aeb136b0c30c5d75",
+    "state": "approved",
+    "review": "0e5d020b3cc379493cd8605636471a8c3e9e2eff4ed7fdd9b09d7e5731daa0ba",
+    "paragraphs": [
+      "Zapatos deportivos A"
+    ]
+  },
+  "boot.400fb8": {
+    "source": "74638341f950f22e0ffa832c3c88ecf653ab5dad9249d82007dd0e78008bfe87",
+    "state": "approved",
+    "review": "084eb79224100cf845184ac9732a223c39eac268356e6b7b5b613223aa3f8ff5",
+    "paragraphs": [
+      "Zapatos deportivos B"
+    ]
+  },
+  "boot.400fc4": {
+    "source": "9fbbea324f652a05aaeb70c717afbca31cca5ae428b4b5628efce56defdeeaf6",
+    "state": "approved",
+    "review": "3676b7716a048202d47721e9cba099fea47a993dcb0941f97fe5a68bf60fca49",
+    "paragraphs": [
+      "Zapatos deportivos B"
+    ]
+  },
+  "boot.400fd4": {
+    "source": "a1305428d000a780845c50afc37ba6ffd4b3175e699a6ad67699c35cba6a107f",
+    "state": "approved",
+    "review": "93eff683e109157edfedfbf2d1d03800f8c31861747341229f25a846cc717026",
+    "paragraphs": [
+      "Zapatos deportivos C"
+    ]
+  },
+  "boot.400fe0": {
+    "source": "17942058c77d3e2fda476c5f475bd284e78f5df203e0e8ae45986772482952ed",
+    "state": "approved",
+    "review": "035b392d0bf6a447652641917e448be8769d8bbaa43ed1265c1738915e6cc20a",
+    "paragraphs": [
+      "Zapatos deportivos C"
+    ]
+  },
+  "boot.400ff0": {
+    "source": "402a4d0077f12ef3cd53924c5926f21215fc38628951bce5bd76b63d6f0b75bf",
+    "state": "approved",
+    "review": "fe60840dab02695637846ca2da452b13d3a6dcc6875982b02a1331b10f8ce4f8",
+    "paragraphs": [
+      "Zapatos deportivos D"
+    ]
+  },
+  "boot.400ffc": {
+    "source": "d7e5fd360cb3e6e4c9c9c145d5db66cda182fdd3f1bfdae6d6ac899294a9ce62",
+    "state": "approved",
+    "review": "1a20acb0de8942f4244f94037b7bf11e0f56b4ce45b957e4da084ea408429109",
+    "paragraphs": [
+      "Zapatos deportivos D"
+    ]
+  },
+  "boot.40100c": {
+    "source": "245d7d0964fd60e65adcb13bc8686e6a605700b038fa6c83c8eaa5f46d9d190b",
+    "state": "approved",
+    "review": "419428deefab080f66e4409b7ddcdab162f38a4dcc92e2401e1a50662526014b",
+    "paragraphs": [
+      "Zapatos deportivos E"
+    ]
+  },
+  "boot.401018": {
+    "source": "f88805e3c7056fc60ce718e5a3dd7f5819251b4dce9e61757d51c05749d80ea2",
+    "state": "approved",
+    "review": "5502ac4dddd62f7f3d7084b642c4e29bc57f2f804d1e4ab6ab4238ecb7d1f3d3",
+    "paragraphs": [
+      "Zapatos deportivos E"
+    ]
+  },
+  "boot.401028": {
+    "source": "2b52446a463ff0722e5f33bbade9f2f631038f807a7b979ab6b178c0d9a59a22",
+    "state": "approved",
+    "review": "3ba507db9527e8a179f1d04c2054f6e4b82707cc7818e71c20e284980c2da494",
+    "paragraphs": [
+      "Calcetines blancos"
+    ]
+  },
+  "boot.40105c": {
+    "source": "9df1c4172c130617fda6b8dedf6c67da1bfe00594bda6054ec3e771cf374f3f4",
+    "state": "approved",
+    "review": "c98ab47f101935786d3e36150c289d31afea8e68b7af2998f639effa12715940",
+    "paragraphs": [
+      "Calcetines rayados"
+    ]
+  },
+  "boot.401070": {
+    "source": "95ec820d3c82d5ae15fe5d32e3b4d565ede83fcb2eda24eb122e7c6c21699559",
+    "state": "approved",
+    "review": "d2244b57b4e87a14e18451cd34d91019079c65573eed7bb807f06e2d2a46afd7",
+    "paragraphs": [
+      "Calcetines naranjas"
+    ]
+  },
+  "boot.401084": {
+    "source": "310ee9ed68bd9ca6c3db3e2a14b4478136d14ab704634620625ad85018af031b",
+    "state": "approved",
+    "review": "46fa51e73d46cdd6235df246910118db451df1a71df2be269283ab5a3cf12166",
+    "paragraphs": [
+      "Calcetines verdes"
+    ]
+  },
+  "boot.401098": {
+    "source": "c09b3fb854fd7b5414f289c151253d82bb9c8750039b437f66b8bcd11d9c3149",
+    "state": "approved",
+    "review": "80954706c38ef96f2fafb10cb7d4145d1ef15286dd2454af2c915775081f6413",
+    "paragraphs": [
+      "Calcetines de lunares"
+    ]
+  },
+  "boot.4010a8": {
+    "source": "14c9aadb0c553dce7bd6f109e216d9f0a19037986e49ecbc93e77f8cfde07218",
+    "state": "approved",
+    "review": "4e9fee25bcac6073d42d889adebec571d9678f447e6a4f72b3e182e5252ceea3",
+    "paragraphs": [
+      "Calcetines de lunares"
+    ]
+  },
+  "boot.4010bc": {
+    "source": "a47562bf117cc5ab56e8d26f70df54cc1e79ec719e3359ebc622e864dce39db4",
+    "state": "approved",
+    "review": "5495753910ed26586687fb6d220530b86b3dca4b346629dc7df682e5ba51e6f9",
+    "paragraphs": [
+      "Pantuflas de gato"
+    ]
+  },
+  "boot.4010cc": {
+    "source": "188cedbf97603149868ad049a9c8e42e7b1f0870192d30b9d1a02d02ffa01b5b",
+    "state": "approved",
+    "review": "054a5acb9bdf4e92463a8941ea539b7e2b19eb22fc57153cb86b67ab1a6f686b",
+    "paragraphs": [
+      "Pantuflas de gato"
+    ]
+  },
+  "boot.4010fc": {
+    "source": "e56686864c8eae371e18bf22aa273b934cdb553ccc387de206e004b603d3cf0c",
+    "state": "approved",
+    "review": "8ef4629ee3f6234dcdf55b850b5a66970d8e7a1726350ad75a49052a2aef3b83",
+    "paragraphs": [
+      "Pantuflas de perro"
+    ]
+  },
+  "boot.40110c": {
+    "source": "dba957feb8def0149b771c48b0794bc6a2f7364902d7be3b5f4525419414395f",
+    "state": "approved",
+    "review": "651bd215cc88a1dd1c7eb3d1dba8bbc135c128b693e518da8051efdd2f4a1381",
+    "paragraphs": [
+      "Pantuflas de perro"
+    ]
+  },
+  "boot.40113c": {
+    "source": "4145f0ef521dbd4ec628b38fdefcb511c070fe7c1f0a76628ea3608e1ea7910e",
+    "state": "approved",
+    "review": "6a31a61bf7180c6ec5a1ad17adb1044711f4aee1edb132d319d07bb73a76f482",
+    "paragraphs": [
+      "Pantuflas de oso"
+    ]
+  },
+  "boot.40114c": {
+    "source": "f26ef357d8090a38545406d3b5433a12fc427811fa8b330f495e993338a82c59",
+    "state": "approved",
+    "review": "7f85b68dbf98c111d1f481faca7405ecab7dab459790b48dadb1d05e4021cc58",
+    "paragraphs": [
+      "Pantuflas de oso"
+    ]
+  },
+  "boot.401180": {
+    "source": "14aaddb72e794a8c4196dd91a0ce6f67d6acd17e1e58a527240ebe903aa7abe1",
+    "state": "approved",
+    "review": "af640d6c36d4626908a673d962b29cfa54dce8c651cb5b974c50c9bcdbc90163",
+    "paragraphs": [
+      "Pantuflas de panda"
+    ]
+  },
+  "boot.401190": {
+    "source": "a5b514f7a08052dbe21835039cdcda1c58f0e26e83c94219e9b26b902a88a1d5",
+    "state": "approved",
+    "review": "c80f978cd1217ec07f6ad8d50a6dc324a8e784603fd5316beeaa9f1122a6d5ba",
+    "paragraphs": [
+      "Pantuflas de panda"
+    ]
+  },
+  "boot.4011c8": {
+    "source": "87ba168670180c36539205bc25b07ca438c7aa2cf01d108e7844ba6f1dc0b634",
+    "state": "approved",
+    "review": "7655419659fc8e2ba83fbf84e43df7c4146c3557f21f1c08a5313e8df625d859",
+    "paragraphs": [
+      "Pantuflas de conejo"
+    ]
+  },
+  "boot.4011d8": {
+    "source": "34ea0d1a8c066d900484253b97c6719b2a91274c9c602744dff11a8a3f46eca8",
+    "state": "approved",
+    "review": "202b008c120ff93e40ed979a1b40a6b1d79a95f2ba393e184267b93420dece40",
+    "paragraphs": [
+      "Pantuflas de conejo"
+    ]
+  },
+  "boot.401210": {
+    "source": "03debfdff12326a7af2a737ca9f881323f98bcad18b06b4612cfe46866b4d49c",
+    "state": "approved",
+    "review": "2e3629568764872cbdcca6e9f310a24b4a4b7bd45a88192935f058499e894a1b",
+    "paragraphs": [
+      "Toroid"
+    ]
+  },
+  "boot.401250": {
+    "source": "5452c667b1ba6fd07cf20f298a4ee4e612a52dedf7bba030c91f63cfbf7a9f13",
+    "state": "approved",
+    "review": "6c19ea7f0b46c64b71976c2469be162fa90bef7a730b797d1dfc7779c1c40a63",
+    "paragraphs": [
+      "Zapatos de doncella"
+    ]
+  },
+  "boot.401260": {
+    "source": "9e66f515a60e0aa5ec2326219229ea20d815bbe6c715f0aaaae9c88f0e2b9f26",
+    "state": "approved",
+    "review": "4e6b734fb0cd16083886811e546da91f57dcc21cb1d3e2b377335a84bcbb03e1",
+    "paragraphs": [
+      "Guantes de Santa"
+    ]
+  },
+  "boot.40126c": {
+    "source": "5a3d435a0640df4336bd4e8bab000da7d69f019444e7a3cf9649bb7207a154ce",
+    "state": "approved",
+    "review": "c9820a54ed132475eb6a02a7df57948bee454d4553af09c09a3ecee4805a3614",
+    "paragraphs": [
+      "Guantes de Santa"
+    ]
+  },
+  "boot.401298": {
+    "source": "fbeb2dff3633f2f4fac2cf71d393521adb69d7b9f4a9f76e8ad9777d0555ad4e",
+    "state": "approved",
+    "review": "6f631dce9fcc97bf11c81714d2c30c1040f2cb153c93ef55d89d7186b3ecc9dd",
+    "paragraphs": [
+      "Terrazi"
+    ]
+  },
+  "boot.4012a0": {
+    "source": "d1a1e7a69cf7b60e9d93fa1eaef1e37a9205723bd802645fe774d97c0299a998",
+    "state": "approved",
+    "review": "bd93843d6a6d374692792d2dde0598e7f99ae4fb5ebf1dda7e0206bc42866205",
+    "paragraphs": [
+      "Afro A"
+    ]
+  },
+  "boot.4012d4": {
+    "source": "228cded06af23c8bb1b983a7c7550e31c91cf3428f2e8cee154038dc5a12a634",
+    "state": "approved",
+    "review": "073bf8db1fcee8459dc23f381707c2181bd722871c65463688ce80e2505281c0",
+    "paragraphs": [
+      "Afro B"
+    ]
+  },
+  "boot.4012e4": {
+    "source": "69ac5e02766120302d23c38c6827116da10a7c767d7ad6cbd08ecde116792f90",
+    "state": "approved",
+    "review": "d1f8e4daf325b8055fde27f5a93956905cd2a17ecee277e6877726af296bc9c8",
+    "paragraphs": [
+      "Afro C"
+    ]
+  },
+  "boot.4012f4": {
+    "source": "26d9a10366d5805d4549f9faafda56e4529acac7240c968742516c9e93bb5607",
+    "state": "approved",
+    "review": "a3a70d3145045ff0c1bb4cc22d9ca9d6b7bd4c3840328515b0bc1b926c8fff77",
+    "paragraphs": [
+      "Afro D"
+    ]
+  },
+  "boot.401304": {
+    "source": "cbb56553a6a310630db4b8d7e754c827ed9347b5cbf3a0e175612a362263d783",
+    "state": "approved",
+    "review": "3be59753440e01ff9657e4a9437ef4ed9e918caacd01c4799860ef9f1f7f079a",
+    "paragraphs": [
+      "Afro E"
+    ]
+  },
+  "boot.401314": {
+    "source": "d23cd52b0f7a9edaa0c71f15112d8218048578223021804fbf0e97d81c72075d",
+    "state": "approved",
+    "review": "b4af0d6dcc6c7a9f96f23032bb1a86772cad25a0a585ebe0731ed5cce205d0fc",
+    "paragraphs": [
+      "Oni rojo A"
+    ]
+  },
+  "boot.40131c": {
+    "source": "a3432be510996a06911b45a2320df8e987a04eafe27162a62f3db2c38226058e",
+    "state": "approved",
+    "review": "462f248feaed7bc685af3d0bb2f41ed365a5471e1eb81177f910c6e1703c4bd6",
+    "paragraphs": [
+      "Oni rojo A"
+    ]
+  },
+  "boot.401348": {
+    "source": "401da731101c754c33264c5063275bd9672866c419bd10e9009769409cb2a6b8",
+    "state": "approved",
+    "review": "6529638fcadcac760619f11e4725aa46bd9fe4d8a73c97bbfb29539af51cf394",
+    "paragraphs": [
+      "Oni rojo B"
+    ]
+  },
+  "boot.401350": {
+    "source": "009f78c9714a1d2c1b5ee15f3e6ccd608d2bc4655db05ece1f817d5b4e8386ed",
+    "state": "approved",
+    "review": "8c62f464dac4b77c58e1957d80b8fef986545d713f81140ab6d0f9fbf2b07ada",
+    "paragraphs": [
+      "Oni rojo B"
+    ]
+  },
+  "boot.40135c": {
+    "source": "182cc2498cf19424cfbc80216e68b5fa41b36de23ffd6cc210e41c5c5ab91e7b",
+    "state": "approved",
+    "review": "b92393f9dd9320a6b5a3fc3207aff87c0fa72c41205aa014077a5c4aa7cdf0d9",
+    "paragraphs": [
+      "Oni rojo C"
+    ]
+  },
+  "boot.401364": {
+    "source": "befa5f3fe98862093bfc7557cc88ffcb1ae9d892d5122ca9a11222a551035a0b",
+    "state": "approved",
+    "review": "5e9944c6a851328afaae4fcc9a08e51ec76cbd4a63daf50fcab0a3c1996e0ab5",
+    "paragraphs": [
+      "Oni rojo C"
+    ]
+  },
+  "boot.401370": {
+    "source": "f9fca72573c17f300141d18f4bdeb8e152dc120582bd7c8303859e543b2b6a1b",
+    "state": "approved",
+    "review": "7adbadcff84a9cca71941b768795df2a2f20d3fc07a4a1e287635c6472e4d5a0",
+    "paragraphs": [
+      "Oni rojo D"
+    ]
+  },
+  "boot.401378": {
+    "source": "9b686d31ef3539917430bff151ac8cc263b0defa799612c1912646315a9b9644",
+    "state": "approved",
+    "review": "a8450f4483b22d98b358da7134cb803d3a40afd9dec25d93392542cef931e210",
+    "paragraphs": [
+      "Oni rojo D"
+    ]
+  },
+  "boot.401384": {
+    "source": "423d994e803fd7429481fa54caca4a71ff8327496867441ed5e7565634b5adaa",
+    "state": "approved",
+    "review": "70ba41fe52d261183896b2c5d4c948c7074effe6f932c99e652544c9b3468aec",
+    "paragraphs": [
+      "Oni rojo E"
+    ]
+  },
+  "boot.40138c": {
+    "source": "39cb1bcfd3af612e23a61a27a3a53951193431185c35014e5368e7c375f6095e",
+    "state": "approved",
+    "review": "2070af24ac96bd225eed967ba48aac08d0b28b776ccc36308bda5545bca73743",
+    "paragraphs": [
+      "Oni rojo E"
+    ]
+  },
+  "boot.401398": {
+    "source": "9890a14afc56fa3a16ec1ff8a7e8a5a51d3df7cdaa20fb2aa0a97b250623fc0c",
+    "state": "approved",
+    "review": "3a647c11643403462946957c56bc2355f3c6ff001a3c47dabecdfac592660948",
+    "paragraphs": [
+      "Oni azul A"
+    ]
+  },
+  "boot.4013a0": {
+    "source": "ab4e1a52b7a9abbe2aebef2f1c9e6df12e314315dcd67a2625f8ab7876eb7328",
+    "state": "approved",
+    "review": "f72e20708924a4682cf407b01010f2db8a0f1301a836f2f3541a6f0ce57958ed",
+    "paragraphs": [
+      "Oni azul A"
+    ]
+  },
+  "boot.4013cc": {
+    "source": "3f61c2a07120b2bd5d2efddbcc4e8c95dda8c34315b7018c46aec6baf7e4c7ea",
+    "state": "approved",
+    "review": "748045b3ca23fd1f28558a00799854a043d64b580ffe0b6a99a10a7d5be882a5",
+    "paragraphs": [
+      "Oni azul B"
+    ]
+  },
+  "boot.4013d4": {
+    "source": "191f95de945a9e38a65e62d97f7a4ab61095046e91c896ea135d96a74feb603a",
+    "state": "approved",
+    "review": "c51d6fc47343519036827b03b5eae01fd78f9bdf0106a7bcbed554f0fe9ffaad",
+    "paragraphs": [
+      "Oni azul B"
+    ]
+  },
+  "boot.4013e0": {
+    "source": "6fdf20479da803faaa1935b8569dc7e5c03265fd993ce739fe3b4d8696ac20ce",
+    "state": "approved",
+    "review": "60950c4ba01dd78940cde5f5b9c78a6556f6352dd529edf6ddfcb88fb1e95b14",
+    "paragraphs": [
+      "Oni azul C"
+    ]
+  },
+  "boot.4013e8": {
+    "source": "d8ea0d0d98135f2af5b017d6b91f40d193db7a33f285764cf48fe0d474d016e4",
+    "state": "approved",
+    "review": "6d7b7490ba08d6896dc9135adb4dd0db777d888cd2354e8a5398a6da17e9ba5e",
+    "paragraphs": [
+      "Oni azul C"
+    ]
+  },
+  "boot.4013f4": {
+    "source": "93cf7ef3514da0b1761396037426a3f5e9788fc52e0817d5c0ca3d7ff7b8b5c7",
+    "state": "approved",
+    "review": "8d333b8e80cdf13dffa7a05f01aab5c593746a23cc37e588f733751ae2c9766d",
+    "paragraphs": [
+      "Oni azul D"
+    ]
+  },
+  "boot.4013fc": {
+    "source": "7902aa82fde01bb899a366fd5f183c909ec78994a2b00b8aba7c9ea63ca89d82",
+    "state": "approved",
+    "review": "692de0d5caed464a8b681ee1ef5f3ec6e12623ef5491f99a6b2b4be511d53ae5",
+    "paragraphs": [
+      "Oni azul D"
+    ]
+  },
+  "boot.401408": {
+    "source": "723eace0f593bf761cf292b2092135de642971783d987369f9301eaa92cf9f54",
+    "state": "approved",
+    "review": "ff4370ff3fb670b15c41d8dd85f6adfcb95874de315dd8af32b6f5abcf09ee2f",
+    "paragraphs": [
+      "Oni azul E"
+    ]
+  },
+  "boot.401410": {
+    "source": "8d5c33ab768403f83883d8bdde1a7b65d9cc03adadeb7ce36498b9fb5c3a4252",
+    "state": "approved",
+    "review": "4b659e6b5d1df60adebb3e7db3a50d5bbdc0a02347eb6a074d76fe242714080c",
+    "paragraphs": [
+      "Oni azul E"
+    ]
+  },
+  "boot.40141c": {
+    "source": "17a144880511763bae5d8d5304e2d03136233049c522c7f97cd43715d7992c35",
+    "state": "approved",
+    "review": "ec7a891fa99d33e85742dd095f2b0c2f57b2c22f5e500105355695be876551e2",
+    "paragraphs": [
+      "Orejas de gato A"
+    ]
+  },
+  "boot.401428": {
+    "source": "bbe4e53d43ee39bfd085d96f734e7121e3a1a8db9ff8e7b97d3bde18f1b544cc",
+    "state": "approved",
+    "review": "d6abf63cda5e74e6710f042fad7279fbecec59611530aacc80b50121e83d1a5a",
+    "paragraphs": [
+      "Orejas de gato A"
+    ]
+  },
+  "boot.401450": {
+    "source": "6f66cbbc29bce7f3ae7be8930120595f6f202fe599509d6184a49ca85fe1c5f6",
+    "state": "approved",
+    "review": "210b339c0ded9431b0e2aeb2a6b0614bbe15aa256e7c9b4b70bb8bf748fc54f1",
+    "paragraphs": [
+      "Orejas de gato B"
+    ]
+  },
+  "boot.40145c": {
+    "source": "f105447e20830083cdbd72ff6dc5e548be697acf545a678b5ac828178b035224",
+    "state": "approved",
+    "review": "6ef9a704779db60e29ef98ec1cc5a9a54c40eae4bfea1e47d062c37ab0f52c79",
+    "paragraphs": [
+      "Orejas de gato B"
+    ]
+  },
+  "boot.401468": {
+    "source": "41ecfffeaa63a83e0d28055ae5751593165a58a6bb4dcd33affe986805bcf847",
+    "state": "approved",
+    "review": "c96d493c650b4bd2ea300ed4e439178772d59cce45321947cc12ce5daf9b1f60",
+    "paragraphs": [
+      "Orejas de gato C"
+    ]
+  },
+  "boot.401474": {
+    "source": "2c092ad30fd095f38fb1c8e0ff67155c39b8f3d61aba29328c30dd52d73e5684",
+    "state": "approved",
+    "review": "b382c717a9984d6ed768bb569514aa3c0aed482d2d48a0b5d20b93f0c50d138e",
+    "paragraphs": [
+      "Orejas de gato C"
+    ]
+  },
+  "boot.401480": {
+    "source": "352dd8c040796adf7a51f4ddde30163d709c231566370b1a333ff1cc3261c6e1",
+    "state": "approved",
+    "review": "75827be5ac7eb15ba8f9b3d51fb99705ceac831770f8e41906c1afed96323049",
+    "paragraphs": [
+      "Orejas de gato D"
+    ]
+  },
+  "boot.40148c": {
+    "source": "4d2d8c322a0f9d673a2462f702fb056ad2e90b0167bcd06177b1abf4e77c832a",
+    "state": "approved",
+    "review": "8e9e177f13af9b5e499c2e720166d1fa978d9ef837a592953da47cf656620d28",
+    "paragraphs": [
+      "Orejas de gato D"
+    ]
+  },
+  "boot.401498": {
+    "source": "bc900d552492a38cb50db2b3c6b6c4131b6ab25b579ee9f8cd82a904e77d325c",
+    "state": "approved",
+    "review": "32a9fb7a029cb84605adc29694c27dc5a8d1a4a0f3e9429f9ff1df352db6e240",
+    "paragraphs": [
+      "Orejas de gato E"
+    ]
+  },
+  "boot.4014a4": {
+    "source": "649ac210e3a1e2027b67a354cbcf417280a174ed120f6b27da9fc694054f15b3",
+    "state": "approved",
+    "review": "dcbecb6956e231485834e27631c55ba9788de8757cdd14585f4625b070fafb6a",
+    "paragraphs": [
+      "Orejas de gato E"
+    ]
+  },
+  "boot.4014b0": {
+    "source": "3e05fa59d0f0753aa7a4c9b32610ef1dab51f931c50af816455f6e01094f85c7",
+    "state": "approved",
+    "review": "70ede6160ebab57fd7f0767a4376ae58c94210ac6711713a7f1b1036ffe2ee4e",
+    "paragraphs": [
+      "Cabeza de conejo A"
+    ]
+  },
+  "boot.4014e0": {
+    "source": "fae209727f888e2a51938183516dba0f1231b0d6be8bd44ac53b2b78dcc526ef",
+    "state": "approved",
+    "review": "ecc4c2234fbfe24d13ef0c5062e9c34b4c19c81f9795314fb923ef0ab00338bd",
+    "paragraphs": [
+      "Cabeza de conejo B"
+    ]
+  },
+  "boot.4014f0": {
+    "source": "a89c034cb2e7240bd46519d957b7e95f930890511936ed2f046e30ebbd0a9152",
+    "state": "approved",
+    "review": "127428d71359a0f8d5403ca120ee04ee5a564585b4ad08c1075422280acce6b8",
+    "paragraphs": [
+      "Cabeza de conejo C"
+    ]
+  },
+  "boot.401500": {
+    "source": "7eaebd204ea4db787c35928030e34fcb9b55cb6fc6d9d3c3e91633c1da46366e",
+    "state": "approved",
+    "review": "ee4d498a21bec0afc09ffe417a80cfcfed77b374662c89672442d6dfd45ed123",
+    "paragraphs": [
+      "Cabeza de conejo D"
+    ]
+  },
+  "boot.401510": {
+    "source": "40546aae86c1d7839adfa4ffc67972ddc483cc1c097dd1cf5765d0d9f9429c39",
+    "state": "approved",
+    "review": "77c7846b0182ba16504821d641b3355dadc335c49cbdaebcd70e2d42b98894a2",
+    "paragraphs": [
+      "Cabeza de conejo E"
+    ]
+  },
+  "boot.401520": {
+    "source": "b4daf0bc684b6c394dff1e1ea31e71575a0d826ca3219ced46347ee6e8e24201",
+    "state": "approved",
+    "review": "da2168a3515fba2fb6f30d1488d1ef8b9fe6fbc5878c8125e709887f9af74408",
+    "paragraphs": [
+      "Gorro de fiesta A"
+    ]
+  },
+  "boot.401560": {
+    "source": "3ce2712b15ec8822a037ad9f307225d1c1e1dec06a589b0dbcab623cf0728a4b",
+    "state": "approved",
+    "review": "271ca65b9932ed74d4e97d04f3fa1a11e6c4c26c5e743b58f3df28642870a891",
+    "paragraphs": [
+      "Gorro de fiesta B"
+    ]
+  },
+  "boot.401574": {
+    "source": "f1bac929bb85cfd71209de42d6be898fe481d995e442e84e440a2d63bfa0d68b",
+    "state": "approved",
+    "review": "c9e90ece2bfc52b92952ed8e015150f54a273152010f44ddd0a0af0e0a7216f2",
+    "paragraphs": [
+      "Gorro de fiesta C"
+    ]
+  },
+  "boot.401588": {
+    "source": "230cd78a74b92109e81311804f0fac34b8fdeb8c248f0096b6aa01db78497d06",
+    "state": "approved",
+    "review": "ce0700fa175625affb3a481c91d288aa51704f493889e6652b0f4fdb93a636c0",
+    "paragraphs": [
+      "Cara de calabaza"
+    ]
+  },
+  "boot.401594": {
+    "source": "bf7286659dffe41d0627b42d5d65273753c6e1dafe4e0b1cf576076870092914",
+    "state": "approved",
+    "review": "1a6ba589665f0f0a28646366daa6454c904da8fd0e30bd0bbae4b16fe9de9f95",
+    "paragraphs": [
+      "Cara de calabaza"
+    ]
+  },
+  "boot.4015cc": {
+    "source": "6745f4286dbf0ca10d3ea0f67d2346173aa35ba4a1717673710044352c92e169",
+    "state": "approved",
+    "review": "cecbcc2542976a8b04535615de00e9e7116e265df0e332d8541429f10ebbe429",
+    "paragraphs": [
+      "Gorro de Santa"
+    ]
+  },
+  "boot.4015d8": {
+    "source": "bc686b301036fd67866372f5f2f973e895ed564c35588ee43bd305dadf0237c9",
+    "state": "approved",
+    "review": "a8cfc636f16ea369f804d7411a95deccf09a02d9737ac4656333b86a76f11bdd",
+    "paragraphs": [
+      "Gorro de Santa"
+    ]
+  },
+  "boot.401600": {
+    "source": "a6bab264e54b8fa12496f97a16d4373c48fa5c9c48f35670e2f8ad2ac29514b2",
+    "state": "approved",
+    "review": "3d8b941a45973af113d944d0ec0b713ed85df02b59fa33e6f2e8f174e6a6650f",
+    "paragraphs": [
+      "Cabeza de reno"
+    ]
+  },
+  "boot.40162c": {
+    "source": "b7c55e97d0404cbfea34b26b8c18c6903b98e12b21e51015ac8128ebb9718921",
+    "state": "approved",
+    "review": "7b22aaa7179f80c9b1e6a726ef4c7f57c59bdaf0120be8a92dbadc383e2b9573",
+    "paragraphs": [
+      "Casco de origami"
+    ]
+  },
+  "boot.401638": {
+    "source": "f2a590e88d3081f9a800cc2766653619e0449e41fc75ad185f15096623fca64f",
+    "state": "approved",
+    "review": "a95f59cc2c6cd87b8f03cc4c7c1f029ee5546ccb6d5b2bea9076d947f4650668",
+    "paragraphs": [
+      "Casco de origami"
+    ]
+  },
+  "boot.40166c": {
+    "source": "35dde79f988343f30b9d54c708398b309be98cc669bed76c484136ce8afb2d62",
+    "state": "approved",
+    "review": "0ce6c92c95bacf92a65dd27835b30da9f33bad3911f3caab17355237730550db",
+    "paragraphs": [
+      "Kagami mochi"
+    ]
+  },
+  "boot.401674": {
+    "source": "7b6e13726c0fb2ee9e9cb29e96a180ba000a7f80bfc5d2fc9e6332354d4bac1f",
+    "state": "approved",
+    "review": "bb7c3ec3d488f3e609ed7a175fe1252b7bcd57701ddabd5563915af7bb585921",
+    "paragraphs": [
+      "Kagami mochi"
+    ]
+  },
+  "boot.4016a0": {
+    "source": "9b5352ab82322e6226d27464cdb6f2bbfcf9c501090e0e0db5d65d83f33f8a7b",
+    "state": "approved",
+    "review": "745c8903a725f49537541c589b56710aa952a550a817b4a5f4f0c06c3398f150",
+    "paragraphs": [
+      "Casco de obra"
+    ]
+  },
+  "boot.4016a8": {
+    "source": "f61cb383539b9a8fbf924b022f56836aebafb3c09b81491bc464d10c2da56440",
+    "state": "approved",
+    "review": "661679a028c450e837dc443dee277373e3d1a1edc055d5e1a7cc846f12c73822",
+    "paragraphs": [
+      "Casco de obra"
+    ]
+  },
+  "boot.4016c4": {
+    "source": "5c2a103ab8b34ddb3fbb77b39aea1c3040d166f7ca0792326c2c26d97390b161",
+    "state": "approved",
+    "review": "948d761fe46befb90d922beaeb609429a662a17f81b5eaa90268da82fa89daca",
+    "paragraphs": [
+      "Casco de camuflaje"
+    ]
+  },
+  "boot.4016d4": {
+    "source": "8a074416513d43bd31a8cf9226411d77d880978e7d43b5a0ddd5df9d52aa049f",
+    "state": "approved",
+    "review": "6497ed0b116a96874e2e1293c94eccf00ca38018727cd39a0975155ef32be1e0",
+    "paragraphs": [
+      "Casco de camuflaje"
+    ]
+  },
+  "boot.4016f8": {
+    "source": "ba76402a69da2df1a7f377951c9f8b44d10539f801a0d5998a4c3229c1db60ab",
+    "state": "approved",
+    "review": "728c30778b3cc7d61f3e16fb89705c1eef1aec505b2c9a57dd442120f130123c",
+    "paragraphs": [
+      "Gorra de disfraz"
+    ]
+  },
+  "boot.401708": {
+    "source": "5a1a6ec4913cb8c79d5624033718d1969479242b843af4b4ffef5819bfcd9027",
+    "state": "approved",
+    "review": "dbea4fd4c34baef0c02c3e5a605399fc47d87c467d1335d9286e060cd839e550",
+    "paragraphs": [
+      "Gorra de disfraz"
+    ]
+  },
+  "boot.401738": {
+    "source": "cc8bc74f0093b86964c0bd1bc04b141e4e655aeb63666fdb196107949d1b9b99",
+    "state": "approved",
+    "review": "39cedf1b344349470b1df4fa5b42171a41477f5003eb366d077b2c5828acfe16",
+    "paragraphs": [
+      "Máscara de Katz A"
+    ]
+  },
+  "boot.40174c": {
+    "source": "86756cd0fea5c00f1e98a7fee3a3a700f97e22df999041550144a9c80b1ff001",
+    "state": "approved",
+    "review": "d2d3d95fb8b437473a754bd0ee3d30eb71d1fe928a53aaab959031cb98a7eab3",
+    "paragraphs": [
+      "Máscara de Katz A"
+    ]
+  },
+  "boot.401790": {
+    "source": "0837f5622cadcb093559dcd017703f9317938352d5796354268e6c7fee4486b3",
+    "state": "approved",
+    "review": "3c5e2072dd7e9024a93f22c85e052d423d9758f4c848f90d842016eec7a81061",
+    "paragraphs": [
+      "Máscara de Katz B"
+    ]
+  },
+  "boot.4017a4": {
+    "source": "a34ee3b29f95c5cf2d651d75d6359e368865b64a0c693682992a81c2bb48e3e5",
+    "state": "approved",
+    "review": "452f510f8a4ec486a6879672a035af7998377637eb66cc343edbe4cef58c60ba",
+    "paragraphs": [
+      "Máscara de Katz B"
+    ]
+  },
+  "boot.4017b8": {
+    "source": "eb513c4dd5a70f544f82c4b47c52ee8a93ed3623738844b0a6c4db1e70e97cbf",
+    "state": "approved",
+    "review": "f2f10a05b833e8a707f3dfc6675b395e01f6e6ec0b24795cbea78706b9bc51a6",
+    "paragraphs": [
+      "Máscara de Katz C"
+    ]
+  },
+  "boot.4017cc": {
+    "source": "1c7ebec70764ac9150319c695e5d8de00f3ddc76d8b0649bff3223fd8c13cc84",
+    "state": "approved",
+    "review": "44603bc473435333bcd0e0cb113af924030faaf84089ee738fd52d5bd9b868b7",
+    "paragraphs": [
+      "Máscara de Katz C"
+    ]
+  },
+  "boot.4017e0": {
+    "source": "e56a3703c521ce96a0ad94d0359ada061714763672f633ab5f4c02cfcb8779e1",
+    "state": "approved",
+    "review": "279f6bd13e09e24972a8b73318cdf3f59ec33d44e34a83d6e6650bfac05f3c51",
+    "paragraphs": [
+      "Máscara de Katz D"
+    ]
+  },
+  "boot.4017f4": {
+    "source": "b3f8c512eb413a222fb1e9ba131ffe1ce1fd15d2fa0094a7863dc96937f5f2cf",
+    "state": "approved",
+    "review": "27cda99593c9ace353f21d70acd671c44cce0ef3e31db63e217aa501d85dce1b",
+    "paragraphs": [
+      "Máscara de Katz D"
+    ]
+  },
+  "boot.401808": {
+    "source": "aad87ed0f9a31a2e39ee8e04f6c54ab50c72187fc2a505ab15822a983d5e8c86",
+    "state": "approved",
+    "review": "9e2e9e7ca673f6665620dc22a205e1472dc6d4fd0544093de280e0bb8c550a0f",
+    "paragraphs": [
+      "Máscara de Katz E"
+    ]
+  },
+  "boot.40181c": {
+    "source": "dd538f6ee423c78bca46df4647d2f4b40771345d6a834c119a2b6fc23737f198",
+    "state": "approved",
+    "review": "94d9647b47c16831badbe934f20c63f0249fccfa7551aefe74d034dce30936fc",
+    "paragraphs": [
+      "Máscara de Katz E"
+    ]
+  },
+  "boot.401830": {
+    "source": "29c2bb5ae3c8a26cb8f7fbbb2b4df8feb2b20e988f754fc0b7c1f86b80f398b7",
+    "state": "approved",
+    "review": "bf3e4524037bf69fa84e5749a152d4d7198c24e8db33610418c3a5dc289c208f",
+    "paragraphs": [
+      "Gorro de cocinero"
+    ]
+  },
+  "boot.40183c": {
+    "source": "2726706f1cd0778aef0e162a4899e877106133ac1c7e442f62e40a85ebea5f0f",
+    "state": "approved",
+    "review": "60f167f1408950015b510b9234b558a2c26eed1b0334fd72e3d30b5a9e4b1d10",
+    "paragraphs": [
+      "Gorro de cocinero"
+    ]
+  },
+  "boot.401860": {
+    "source": "81230e93a2c0334dac0a6b9b9b26dd4603364d67dec2f1cae6116095ba32a8c2",
+    "state": "approved",
+    "review": "73ae5af22d351ec6e4b0a5f1f1bae790082dacd4b2d156d1fa0623c6b5b2b8da",
+    "paragraphs": [
+      "Gafas elegantes A"
+    ]
+  },
+  "boot.401888": {
+    "source": "8f4a09f9f508fd056271ee9cc6f0515fd938eb796ef15b851ba6806904bf9d92",
+    "state": "approved",
+    "review": "9f8e2ecaa87768e6a61c55434b0637e0f1d3b544d41594e3f4b40cf43f483207",
+    "paragraphs": [
+      "Gafas elegantes B"
+    ]
+  },
+  "boot.4018b0": {
+    "source": "ca1676e2d7ba1b6dd7ccc496945f0ed02d5bd72fdb06c46c7d888a35f4a24b15",
+    "state": "approved",
+    "review": "cdb13db0a2641e0baacfedc6b894bfdc073c527da65f0c06a261c7415f7d45ca",
+    "paragraphs": [
+      "Gafas elegantes C"
+    ]
+  },
+  "boot.4018d8": {
+    "source": "dcd63857e89feb278c1c44f607897a84e9719c76c177203a7a77e5d0f09baf03",
+    "state": "approved",
+    "review": "5eea571435917c7abe3dddb80b252f430559c28858cc69df7a4af6ffea5276a8",
+    "paragraphs": [
+      "Gafas elegantes D"
+    ]
+  },
+  "boot.401900": {
+    "source": "322f14d3d024b4b003d8b58ea9f8f4fcbd59b30fc24d84e3c5817c7c33116c7e",
+    "state": "approved",
+    "review": "b7d8f5b5e157fed83eea80bc5d82a8388d4a12818a03fead43ff2ec4d9b30cd9",
+    "paragraphs": [
+      "Gafas elegantes E"
+    ]
+  },
+  "boot.401928": {
+    "source": "ee59d73016e6588440a3a634d7ea9fc05d9c2a26801c370c4039e1637071429f",
+    "state": "approved",
+    "review": "2b1d2772a7bd16e62e4ae3c310b6d5c26f250d6ec5e013a604150ae2efc8b59a",
+    "paragraphs": [
+      "Gafas redondas A"
+    ]
+  },
+  "boot.401938": {
+    "source": "508c1748dd6e278d5f91b499fbeedebe61be5d2bcf76745205122cbe8d6da476",
+    "state": "approved",
+    "review": "b0d8aafe68c8846d6a046f7cb6233c58de9ad8a77bb346487a0d936fdce8854e",
+    "paragraphs": [
+      "Gafas redondas A"
+    ]
+  },
+  "boot.40196c": {
+    "source": "4758d2aedf27c84521a4517607d9f3ee3fabd16c9ed1660cf1530c6c57e89921",
+    "state": "approved",
+    "review": "32c10959fa82a37faa1b3f73e36a1aacb683f3ccf21f081f0c43963e3d894036",
+    "paragraphs": [
+      "Gafas redondas B"
+    ]
+  },
+  "boot.40197c": {
+    "source": "5f1dc04821cfaac42888b70e693d7b124a5b12f32af6595fa7d4c0989f2ba303",
+    "state": "approved",
+    "review": "b32463fd3d36bb063e5b601490bace22cdd77beea4e3de814fbe28bd71d46f04",
+    "paragraphs": [
+      "Gafas redondas B"
+    ]
+  },
+  "boot.4019b0": {
+    "source": "fc6523a2c65c9095aaa644c4100dd3ca95b7502df7c24ce006944e63b4cb5ab9",
+    "state": "approved",
+    "review": "5186caeda54154f3cd789104f5004802d9fd61cb61c1ed07f828264992849338",
+    "paragraphs": [
+      "Gafas redondas C"
+    ]
+  },
+  "boot.4019c0": {
+    "source": "b046a3a6ce9cb2b181a21de8198a5925162d3a1754867e942077b66407ab4602",
+    "state": "approved",
+    "review": "7f3ae536c8f80621ccbb69654eef2f7b3cd88af6a2a180ab4ec7892f2ebb8146",
+    "paragraphs": [
+      "Gafas redondas C"
+    ]
+  },
+  "boot.4019f4": {
+    "source": "7df9c64d38006099be95dc10733380be3cfb6dc2958ff02ef1d646890ff119e1",
+    "state": "approved",
+    "review": "e235e98188052c7efd0ca130b7d424b96c0132a86f4d25a0b797c1a4a2f7af82",
+    "paragraphs": [
+      "Gafas redondas D"
+    ]
+  },
+  "boot.401a04": {
+    "source": "c129de1d7ad06e027e232a0e9db1557d67540ca2321f5abd480705a21a2b9d8b",
+    "state": "approved",
+    "review": "08a279a477d35a347a290c9f9b1938aaf4d1c7936bd0c15b727f280d0ba8361f",
+    "paragraphs": [
+      "Gafas redondas D"
+    ]
+  },
+  "boot.401a38": {
+    "source": "e9b431f3724402a57a9e30b558cb80abe94bc096333634cb94ff34065ee3a7d6",
+    "state": "approved",
+    "review": "1c07eb4344a4bef4b3f59f4781e8de03d7ac25058ab9e88cd8765c7d672c454e",
+    "paragraphs": [
+      "Gafas redondas E"
+    ]
+  },
+  "boot.401a48": {
+    "source": "282ef93b175dd42a905e8b474f6a0e759ab87371fe65c9f9cbda6b7b70eae6f8",
+    "state": "approved",
+    "review": "60f65a87209069b909f3c2a96d6b24d6f8751143c5fa431568c08718c45b62fd",
+    "paragraphs": [
+      "Gafas redondas E"
+    ]
+  },
+  "boot.401a7c": {
+    "source": "a3d2a59c22211f7dbd5b1af706396aaa63222ae9dad78bb1f8ac354cc81f4d99",
+    "state": "approved",
+    "review": "1d274328e9ebe5f0b741cb4775d5de244ffbe069228bd0fdd7962c236485ad15",
+    "paragraphs": [
+      "Gafas de sol A"
+    ]
+  },
+  "boot.401abc": {
+    "source": "337651b97f3d4af6ace01ba3aa4c552b5ecd41ecf5092bcea5f600957343c1ad",
+    "state": "approved",
+    "review": "8840a1c024f5862e909cef42f3e6857197b2df2a00e6f0db7d7b5f2b4134bdcc",
+    "paragraphs": [
+      "Gafas de sol B"
+    ]
+  },
+  "boot.401af8": {
+    "source": "86886f96763c2482f14a2d89bff3c933339890183d74cba6351e5bb202f7969b",
+    "state": "approved",
+    "review": "71534c623975fbb67cdf276f39c53c05916f6fefeb95c2a10945c94bfdb7db77",
+    "paragraphs": [
+      "Gafas de sol C"
+    ]
+  },
+  "boot.401b2c": {
+    "source": "ea618c46c40e8b07f8e09f14dcc4b382ab6337f3bc19ea124d732d69a37b0938",
+    "state": "approved",
+    "review": "e0935191cd981c3d831b7de6ffe61142470e3a169806e8e7d8d69a5a6073e5bc",
+    "paragraphs": [
+      "Gafas de sol D"
+    ]
+  },
+  "boot.401b64": {
+    "source": "03ae621e2f0913041001ba35efa63bfbeb30f7244a5706ae9fa1bec1eb19dc59",
+    "state": "approved",
+    "review": "7341c5cdcc11667cf94b17164df782a1edd3de4637fcfc25c8f16974f57c4109",
+    "paragraphs": [
+      "Gafas de sol amarillas"
+    ]
+  },
+  "boot.401b78": {
+    "source": "5eb9d2eea7a3642ea01967d5f6a2c9ccedc1235a26fd9a55d94cffed9d1dea34",
+    "state": "approved",
+    "review": "776040cf40e82f4b0d06726b003c6563cebad4d10a98133738abe0142b1dbf5b",
+    "paragraphs": [
+      "Gafas de sol amarillas"
+    ]
+  },
+  "boot.401bb0": {
+    "source": "786b9bcfb149929e2e330959eec64e1804b0ff6d4879b5231c981859e13ea42e",
+    "state": "approved",
+    "review": "00f482a73345a98d2fdc984d8fb3aaa4b0a3bda489904ff2d834289349e707da",
+    "paragraphs": [
+      "Gafas sin lentes A"
+    ]
+  },
+  "boot.401bc0": {
+    "source": "2723452073f2d15e0dfa28fe7835e78f24e6b3dbbef65e9506b4630192471a8d",
+    "state": "approved",
+    "review": "d3cc7624da5685f9d661215bdaf8bffe923b0571942ba855dd3b0a0d947dae73",
+    "paragraphs": [
+      "Gafas sin lentes A"
+    ]
+  },
+  "boot.401bec": {
+    "source": "a7a340d9fd428ec2ca814bf79f04d947879b9a6911512540a8f3d7f87fe03b16",
+    "state": "approved",
+    "review": "c84158c751570b531408c64b95c23fdd996717557a5c65de89c9d415607f6185",
+    "paragraphs": [
+      "Gafas sin lentes B"
+    ]
+  },
+  "boot.401bfc": {
+    "source": "1020854c4abdb6167802b7db9a6a8854be979d592eb8fb0a1ec926dea533f40b",
+    "state": "approved",
+    "review": "177227e6d2ebde7f1f986ffb1472fc690e6cd17647e7eca874ad4db75e05a75e",
+    "paragraphs": [
+      "Gafas sin lentes B"
+    ]
+  },
+  "boot.401c24": {
+    "source": "6e8155bf0cd26c8affa698f6f39993ff66b93f88429a44e53f653d55cfd1bfee",
+    "state": "approved",
+    "review": "2fc28d3d20873b843bbf5e9421dff2beddbb3c6d332e4aab77670b2095c39782",
+    "paragraphs": [
+      "Gafas sin lentes C"
+    ]
+  },
+  "boot.401c34": {
+    "source": "e6015f349511e9840bb198dfa47aa1ce83f67bc5c3cfd75a6db2ba15face7f50",
+    "state": "approved",
+    "review": "47f8aa6e4884fc2979d4b7d13d43a82f8d7aa24fde68c32050c4dcda43bf9145",
+    "paragraphs": [
+      "Gafas sin lentes C"
+    ]
+  },
+  "boot.401c5c": {
+    "source": "c7c038ced7257fe6eb263c43081be5dee8449c1abf8da19fd93f5274a15d7c66",
+    "state": "approved",
+    "review": "500d01ff851fc701fc622dd9a8f5e877913bfa93601c4e03789c41c60c26921d",
+    "paragraphs": [
+      "Gafas sin lentes D"
+    ]
+  },
+  "boot.401c6c": {
+    "source": "8a652571c8dadb7dfa4b73cb5fc215cc957cb406d4621a5659b2265701acbb99",
+    "state": "approved",
+    "review": "557fac6bd3eb6564c2755b68ebad5392fb713fdfd1736059c88cca7c34ec8356",
+    "paragraphs": [
+      "Gafas sin lentes D"
+    ]
+  },
+  "boot.401ca0": {
+    "source": "de736f2b66afb1775015567f68c75b0b38c8ba1039546652e0937d8e74a7a6b0",
+    "state": "approved",
+    "review": "532dbed73ce627614492d95dfec2b74a0d3604f3d211da17912113683b45630f",
+    "paragraphs": [
+      "Gafas sin lentes E"
+    ]
+  },
+  "boot.401cb0": {
+    "source": "5bc5af430db74b8669e0c0ce4640a281fe53e7c194cd8a32e107315d51f4a839",
+    "state": "approved",
+    "review": "1cccfab32502707738e0037223c636711d6f0cb9531cd2df89a9f9cc4a72e108",
+    "paragraphs": [
+      "Gafas sin lentes E"
+    ]
+  },
+  "boot.401cf0": {
+    "source": "689a44b8ae6c77f152062a7b812d5e27ee10bd30a7c24d62665ed9969698d0cf",
+    "state": "approved",
+    "review": "8f7c1a460588dbb99d1ccd39a95274dc357896c424e7ad583cb1f9a0ec5dd272",
+    "paragraphs": [
+      "Gafas de nariz A"
+    ]
+  },
+  "boot.401cfc": {
+    "source": "0eff500ca5e2cbdf2fed730a12e160d38ec31c45ca05636ead8fa6d1969a2914",
+    "state": "approved",
+    "review": "be91de0e1c3ed565902d3782250191bbf613ace0b278c781165d8342b6c9bf0c",
+    "paragraphs": [
+      "Gafas de nariz A"
+    ]
+  },
+  "boot.401d30": {
+    "source": "63e1d24ee6b89bcd6143b9d57dca275486b3ccc9ae4d705a142a871dc3e812e6",
+    "state": "approved",
+    "review": "740b2aff5f188a65da4b82d353e3e282f02cd554b251a9a1b6750e1fd3f12eaa",
+    "paragraphs": [
+      "Gafas de nariz B"
+    ]
+  },
+  "boot.401d3c": {
+    "source": "2368d5edcbbf1484d4718b89138338da3185badea508ef75d233f6201a0aa6e1",
+    "state": "approved",
+    "review": "ac670bfd64e2b86f51f09605d20a56aaa1f3a95e80e4cfe620431d7c637ae54e",
+    "paragraphs": [
+      "Gafas de nariz B"
+    ]
+  },
+  "boot.401d4c": {
+    "source": "3529e34e1b34ded207401cff2029b057d6262433ab700eaec2eaf4fffeacde9c",
+    "state": "approved",
+    "review": "89af510eac3c2d066cca905fc0a1d5427886743c7cea39cccd4c7b93014317a8",
+    "paragraphs": [
+      "Gafas de nariz C"
+    ]
+  },
+  "boot.401d58": {
+    "source": "3f419a71c78705b4aae7e49661d5ae765f77dff444249ed96f70050657feb1a1",
+    "state": "approved",
+    "review": "da586c1722726c17596b624a4851fc538e30ae20893eba0bf5ae917caf195965",
+    "paragraphs": [
+      "Gafas de nariz C"
+    ]
+  },
+  "boot.401d68": {
+    "source": "f1a78743c15c8a4714c21df4613e9602e9f8660df04e9195718071a27175a4b2",
+    "state": "approved",
+    "review": "b26c2e836b1e0df3940f2ad153c2b7dd3a55d8dadc628a1860d142abb1cab2e7",
+    "paragraphs": [
+      "Gafas de nariz D"
+    ]
+  },
+  "boot.401d74": {
+    "source": "2e1b47bf08840912d103184cdec28d9531c96aa0471490d68222b1b0831afa44",
+    "state": "approved",
+    "review": "210455cbd84f90be38901b9f2a9590b2dbda458f1a641826c72ea0ba49fad441",
+    "paragraphs": [
+      "Gafas de nariz D"
+    ]
+  },
+  "boot.401d84": {
+    "source": "a634543dee8c33ebb1187dedc11b5be44b0ec8b08b73c1a776da413c01904906",
+    "state": "approved",
+    "review": "c6c27ecd62daa9c5047f853153af4b990bd1e58fa935268a316cfd5c67b6642f",
+    "paragraphs": [
+      "Gafas de nariz E"
+    ]
+  },
+  "boot.401d90": {
+    "source": "77cf9c0b4dfc4f9e36fafaca72fd21528497a602d3f8088685262b0440d3bcf8",
+    "state": "approved",
+    "review": "2c0fe1969d469215cc846318e0d45fdf000bcc0145180979222401d3185ef008",
+    "paragraphs": [
+      "Gafas de nariz E"
+    ]
+  },
+  "boot.401da0": {
+    "source": "6377a9cf5fec08a4690dbb19b4dfd054cc27ad6e3cc6a3908442b4373df68676",
+    "state": "approved",
+    "review": "2f793165809680388dd55d42e1459d76b097fc8a229cc56aea6a6e5930c8f448",
+    "paragraphs": [
+      "Aleta de tiburón"
+    ]
+  },
+  "boot.401dac": {
+    "source": "a66716975de61dcbd70d6ae7c28b907ec9053b7822ac4ed2538db36c3c09b74a",
+    "state": "approved",
+    "review": "fae5da5ca93b8e678694d573ba94f245ed76fd625e55b46dbeb51fe89f6be189",
+    "paragraphs": [
+      "Aleta de tiburón"
+    ]
+  },
+  "boot.401dd0": {
+    "source": "c47ba43dfe83b84fbf065af8f92b2ae7c35ad462d7570d9ffeac7f64ba687c25",
+    "state": "approved",
+    "review": "17f3238ebb44114b0aa6fd61cc7f0414015e2d7bbc95bae1d9118f22271cf4f3",
+    "paragraphs": [
+      "Hishi mochi"
+    ]
+  },
+  "boot.401df8": {
+    "source": "2cda025591dfeb21713b9c921e483b061ac28b68185d52ae1ba28c6d99b1e82e",
+    "state": "approved",
+    "review": "680674d4897bb6098c6c2d6d3a62a9d628ac8d41a7f5cc186ab0dd73e70bf10d",
+    "paragraphs": [
+      "Bandera especial"
+    ]
+  },
+  "boot.401e08": {
+    "source": "4944470644fcde22acaede6a221906d40142db125ba19461671c5d4b92649d86",
+    "state": "approved",
+    "review": "a4a7cfa8cd96d7dc3a74e5a03708545059d43582d259c8d265f92312e6719f08",
+    "paragraphs": [
+      "Bandera especial"
+    ]
+  },
+  "boot.401e38": {
+    "source": "60bd360b10e37447e70da58f16975b37021ea9a4360cf461c6e179c508e9cb1b",
+    "state": "approved",
+    "review": "b4d2c1082c02e0273ae33219e0a122d212f08d440d0d782ac600831bd667305e",
+    "paragraphs": [
+      "Máscara de Judas"
+    ]
+  },
+  "boot.401e4c": {
+    "source": "dccbc79bde775160b2830f826bdb1c91f8e27b4d9a14c0a90d74af955a85ae98",
+    "state": "approved",
+    "review": "dbc82b7a345f6968e1190efff6bd34b61fc0ee0943c9dfe73ff1c805bd67cb68",
+    "paragraphs": [
+      "Máscara de Judas"
+    ]
+  },
+  "boot.401e88": {
+    "source": "65d693ea70b5be828145edbaf43510f09fcf233376ad925f8d596f6ac84758a9",
+    "state": "approved",
+    "review": "2c46dfd5cc115f6c220127bebbc1050dbd8952be1a242b3b4f16ce1df7a9c137",
+    "paragraphs": [
+      "Sombrero de Claus"
+    ]
+  },
+  "boot.401e98": {
+    "source": "db016e5e3e95cce05235f99a8d95bb47c557b6d6dd5d36f30d2c049b8437abc3",
+    "state": "approved",
+    "review": "db2e230e58567d94c90fcd20c5109226c8fb631c84baaf507503ec10f9a54239",
+    "paragraphs": [
+      "Sombrero de Claus"
+    ]
+  },
+  "boot.401ed8": {
+    "source": "2f3c3949e1b76c339ae5639e2a5136d37fb67cb8b7b015aa583c16ecdc51d302",
+    "state": "approved",
+    "review": "a0dcccfd070f5a215d18b808edaa617b3464f5bb7184c997c8fd2e6896bf961b",
+    "paragraphs": [
+      "Gorro de Aifread real"
+    ]
+  },
+  "boot.401ef0": {
+    "source": "c65f766626aa187ccda8b1d735c33e22deab44e1cc98cbe15e926c81c80f9952",
+    "state": "approved",
+    "review": "dc525f4c2e60c378b88ce587c47479043fa10823c8d2f208f6f5f07fa49ebd30",
+    "paragraphs": [
+      "Gorro de Aifread real"
+    ]
+  },
+  "boot.401f38": {
+    "source": "ce31219d56dad8b20370cc55a6fcef7b5181d56cdd230bc1154fef122d2f2909",
+    "state": "approved",
+    "review": "e1f6b90714a36b33c4c894aae5951b1ecd725655c5d8585f94f3d5e80a712bfe",
+    "paragraphs": [
+      "Diadema de doncella"
+    ]
+  },
+  "boot.401f4c": {
+    "source": "cf61b8feed36932f14865774c47eeddafcb25cc2de44c88efae93f8f77375262",
+    "state": "approved",
+    "review": "c1ac010b1230f38193dcc6d10f3949a2f00b9eeca6601c1cefbc161da3df0c00",
+    "paragraphs": [
+      "Chocolate de cortesía"
+    ]
+  },
+  "boot.401f58": {
+    "source": "52ad3aaab08be3b49ea4a09616240956454273baf5ecea77b3b445dc4dc44c91",
+    "state": "approved",
+    "review": "e39738075e16ef20e36c93cef8b4d412c40f93c485509a454c703d6bb435094a",
+    "paragraphs": [
+      "Chocolate de cortesía"
+    ]
+  },
+  "boot.401f88": {
+    "source": "39a25e2d8050c1d79a9bcbb2dd1f1f5c308c2ac975dc516ba9d76f99e60f0cbd",
+    "state": "approved",
+    "review": "f8fe29ff731ace0614f307af61fb15939245c6e5f467153ac42ad1ae0816722a",
+    "paragraphs": [
+      "Chocolate de amor fiel"
+    ]
+  },
+  "boot.401f94": {
+    "source": "09ef76de4b1d632ec09e51a584c31932c43b304432713061cf6d2d3db9e27827",
+    "state": "approved",
+    "review": "3bd11fed9bdf6eadd16e35e1fb7fdbf21e5903d4b4f04e14790052fd550dd763",
+    "paragraphs": [
+      "Chocolate de amor fiel"
+    ]
+  },
+  "boot.401fc0": {
+    "source": "a05fbfc5b6670252757d6ebe8feda1aa1740c1c6852f3c5e5f9d5b22521342a3",
+    "state": "approved",
+    "review": "41e6d62998d007263a2ff7d0f760bcea3a9d22df985f9be817635816c6e9f384",
+    "paragraphs": [
+      "Don Wada"
+    ]
+  },
+  "boot.401fcc": {
+    "source": "4988321dea744bbde454758d1936f19b30cebbc3687b5cf9a3535cfd153112a0",
+    "state": "approved",
+    "review": "62f3b4fe11656e62808f41d83196e829cce1948e1c523a6042bcb275cc8b452d",
+    "paragraphs": [
+      "Don Wada"
+    ]
+  },
+  "boot.402004": {
+    "source": "3a8f9cef7786bb8704869408cee33f0e774e15d339e9df8b66db7972206fe600",
+    "state": "approved",
+    "review": "e7e460c137a6dbd2e94b540b3788f176fc77a087e92545c156dcf663aec7e9e0",
+    "paragraphs": [
+      "Katsu Wada"
+    ]
+  },
+  "boot.402010": {
+    "source": "9f2c92e8d65d49eb3818919d032573a670e565cc5e98c4f1b2c3fb56f88bff3c",
+    "state": "approved",
+    "review": "e975534bdefa295a4cd1c4698f373961aa10adf634ef58d0add602a7ffd36059",
+    "paragraphs": [
+      "Katsu Wada"
+    ]
+  },
+  "boot.402048": {
+    "source": "1f87c74902ed0bf5f6bbbf0f171d8336d76c112e07fafc9c7d4050ea215fdec4",
+    "state": "approved",
+    "review": "2d4cf220457be22664ec15d48926ed775fb971bb1628ab8970b7871ae76dff7c",
+    "paragraphs": [
+      "Platija"
+    ]
+  },
+  "boot.40207c": {
+    "source": "5f3d1119744c383553cab004f07773636aeacda1ed1d55680b3c7c8b5edd59e7",
+    "state": "approved",
+    "review": "8d32fdbf1989e4d34b0da43377b6386625a901313d4d18887f513c2af6cc193c",
+    "paragraphs": [
+      "Escudo de haz"
+    ]
+  },
+  "boot.4020a0": {
+    "source": "7c9b72aff3605dbdc583dd8ea04e3acb22d696f042e0c52d24025e7a4eddf270",
+    "state": "approved",
+    "review": "0fb8a63ede9f41f1e39cee7a0f72c336d0e028ca3b7a70dae891a5ca11c6bd31",
+    "paragraphs": [
+      "Escudo raro"
+    ]
+  },
+  "boot.4020e0": {
+    "source": "76a1515e6ef7611098327b4844612bb0ac1e6f96e92b0ebabb0cccede3e9261d",
+    "state": "approved",
+    "review": "45a733543c33617b80c15749df5b23bff3ce7a95a20b871229ff1397d4ec1d5d",
+    "paragraphs": [
+      "Reina de Corazones"
+    ]
+  },
+  "boot.402124": {
+    "source": "07b1c2f5512bcef0c224f0dd1554e0df67fdb1e9a3d55e4ee59354cd4de840ef",
+    "state": "approved",
+    "review": "7f8519389789bbd4bb4dbb91d88fc10ae9ccf7d565d1c21afc1f40163c41b4ff",
+    "paragraphs": [
+      "Bacura"
+    ]
+  },
+  "boot.402150": {
+    "source": "232cbfcbc9b75ff6a4401dbe21e53d7a528dd1a1b13bb8cc465fde0a756e9bd0",
+    "state": "approved",
+    "review": "eb4481515e024523320acab948ca3bbb21710647fcc67d003dbbe5515bdcafb2",
+    "paragraphs": [
+      "Máscara de Sync"
+    ]
+  },
+  "boot.402160": {
+    "source": "90e73fd5b37542deef066027c386e416e4262c462fa68e253bf97a0639fe9b55",
+    "state": "approved",
+    "review": "0269e1f9ac27272709587467c929350f33eb327dbde139e5a5fcf6e3d0ae3bab",
+    "paragraphs": [
+      "Máscara de Sync"
+    ]
+  },
+  "boot.402198": {
+    "source": "b51386d72ebca0d2d111a85900201de7ebe05e5a764f91fd35a6f79ddeeb8875",
+    "state": "approved",
+    "review": "1fe449462cabbdbcbe39e97c7f887dbfc5aa1d09e64541d4d59e561a09d5b561",
+    "paragraphs": [
+      "Chaqueta de prueba"
+    ]
+  },
+  "boot.4021cc": {
+    "source": "e274e433bb22ee30e61dba3104e55a7b4019f252dd4ebccac562483814bf2454",
+    "state": "approved",
+    "review": "c7f221cd80a9bf04f5a27225d7c5860830ef45ae19afb2ba5e33ab83ea7f72a1",
+    "paragraphs": [
+      "Guantes de prueba"
+    ]
+  },
+  "boot.4021fc": {
+    "source": "e32eb6d68a358cc77f5b431332dd0e34490326f06e31c929489282686a3f82c9",
+    "state": "approved",
+    "review": "f4e4443c8824ba60492d05aac1223c8cb28851c41c28a8cf10194387c429e4b3",
+    "paragraphs": [
+      "Botas de prueba"
+    ]
+  },
+  "boot.40222c": {
+    "source": "7542c9c8abeb92ccbc5272274f8ea01ffea0a94550bb00f8e5f014dc46899e32",
+    "state": "approved",
+    "review": "3ff84180052b43d47bc67b676501e61c3ca1b9eb2e3b2aa14d3a14529997d55b",
+    "paragraphs": [
+      "Hachimaki"
+    ]
+  },
+  "boot.402238": {
+    "source": "9aa821fd3014007be9d06f60fe6dbc17cc7275f74817c26c15aef170f7d28f65",
+    "state": "approved",
+    "review": "cae2f9dd87fa091973ad4748674345f4b1accd1619488e9ecd3c3c5ce103c920",
+    "paragraphs": [
+      "Hachimaki"
+    ]
+  },
+  "boot.402268": {
+    "source": "8a4c6d03710f19fdfd25d189bc1b2c5c8516a33c9c34290a38842f38a80dcd7f",
+    "state": "approved",
+    "review": "70b66855bb0d4baaa6f472091727efa5e48b525b887e73d134f39f19ee52f83e",
+    "paragraphs": [
+      "Cuerpo al natural"
+    ]
+  },
+  "boot.402278": {
+    "source": "b375a0571d3f25de9b9c86825a68e7f4595713d3db1c2b8b2ea9b8132bcb7334",
+    "state": "approved",
+    "review": "db587620beca8b5fb4b88de786c04cd4f50c37dbcc762ee7e5e030f886645f97",
+    "paragraphs": [
+      "Cuerpo al natural"
+    ]
+  },
+  "boot.402298": {
+    "source": "c6b52eabd8321657df7c3f8c32dbbef7ddaa302f3858206edf850c8074707745",
+    "state": "approved",
+    "review": "19774d2044478b3bb2ba340d26d4b804e0914e398cae307cecae8344fc1e69c9",
+    "paragraphs": [
+      "Hoja de madera"
+    ]
+  },
+  "boot.4022c0": {
+    "source": "d978bf38f4925f63965eefec2f5d504926b19272a77e1f4f2c2e5caed8cd6066",
+    "state": "approved",
+    "review": "a49d3bfc884e16b2028e62452039530001bffad6aef8052bdbe4408b40e27b5c",
+    "paragraphs": [
+      "Sable de haz"
+    ]
+  },
+  "boot.4022f4": {
+    "source": "7c4eda5a0e3d7f48b78e9d585a8f4930c5bc5ff729c99ff6e0bdc698be5155a5",
+    "state": "approved",
+    "review": "a71f18615bee4f8dc69da5a4243bfdf36ce91b8bdba3522a08785382d5ae1f3f",
+    "paragraphs": [
+      "Estoque"
+    ]
+  },
+  "boot.402334": {
+    "source": "3d75117b69bae50447fe7a36cc807973c6f880d506da6b590a350012ae920c66",
+    "state": "approved",
+    "review": "9ae91c1165b6760e8cf369b65a4e94d979503c129bfc84ce3a19a3a9be53cb09",
+    "paragraphs": [
+      "Sable"
+    ]
+  },
+  "boot.40235c": {
+    "source": "b477fef59888b715f223173878c237f78a94103153fe93577bc4bf5ab765fcca",
+    "state": "approved",
+    "review": "0d9ab7a492fcb558acdb8623cd0f29de69ae2590315454947a0643d1e2525115",
+    "paragraphs": [
+      "Espada de bronce"
+    ]
+  },
+  "boot.402380": {
+    "source": "a9b97c897e2d5427b8dca716e4972af2eb1ae7e1459ab23c07f9e08cf309e8d5",
+    "state": "approved",
+    "review": "a25750320f60f2d2e491c8e1dbb1fd120846c3fb053a5ef389c848295e4618f1",
+    "paragraphs": [
+      "Espada curva"
+    ]
+  },
+  "boot.402388": {
+    "source": "173ed2f666e5750c25dbc04c6db2c708b0699835832fe3598285b17efb0d0e34",
+    "state": "approved",
+    "review": "1dcff619c74af7a736c943606f34da723d4265086914e775e2d4a7ce696f6b2a",
+    "paragraphs": [
+      "Espada curva"
+    ]
+  },
+  "boot.4023b4": {
+    "source": "b5bcb30d0eee56e78ee7957cd9791a0586ef922064cd04fa88f636d602e19c13",
+    "state": "approved",
+    "review": "1826e00fac5b310fab6ecd2503a1d71a47a1d22fb3c7092f227ef1e183865b58",
+    "paragraphs": [
+      "Espada larga"
+    ]
+  },
+  "boot.4023d8": {
+    "source": "47095250598e31ef1719f4e6093543343947d9bc7908d8b2bd148a2c9a8ec354",
+    "state": "approved",
+    "review": "607aedf4595b4a7ceefada3a0fbe28a57aff08b004a465dc8c9b2b5c92b78190",
+    "paragraphs": [
+      "Espada bastarda"
+    ]
+  },
+  "boot.40241c": {
+    "source": "b2e1b106e5d15c57b0b5094d1f0d17eb5243e47723d3bd3525b10f1f900f1aa8",
+    "state": "approved",
+    "review": "454cbcfe3f3be5933bef180816308085484430175ea3fe9f9210dc612857f24d",
+    "paragraphs": [
+      "Espada de duelo"
+    ]
+  },
+  "boot.402450": {
+    "source": "d5f1bb7b4e712cda018da447bb12d82cad9761705532cb8d994d8b1fa1d64a7c",
+    "state": "approved",
+    "review": "23b576f552beb203157e07f5a0f0f1e93901a34b91db551b2d8811bf22cc9051",
+    "paragraphs": [
+      "Sable de hierro"
+    ]
+  },
+  "boot.40247c": {
+    "source": "98b56f675f1eddbfb1e5d75998c605f7ee54e50a471aca64f1b18c54152b4e5f",
+    "state": "approved",
+    "review": "00223e9ec5bdcbc3b89532eb078b0efe01abd44d15b6b507827c1b4159454db7",
+    "paragraphs": [
+      "Falx pequeña"
+    ]
+  }
+}

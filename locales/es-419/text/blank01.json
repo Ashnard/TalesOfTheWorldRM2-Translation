@@ -1,0 +1,23 @@
+{
+  "boot.41e5f4": {
+    "source": "d37886c30ce26a4910d2654c8e6647c4d2bca633bfd2aa703e3092ce02c1444c",
+    "state": "kept",
+    "reason": "Relleno en blanco: solo contiene un espacio ideográfico, sin texto que traducir.",
+    "paragraphs": [],
+    "review": "3c26134337fb5fe41afdb6bd0816a0cfc5990d1e3482bf143979510aa8e203c4"
+  },
+  "boot.41e5f8": {
+    "source": "da656ea5059ff60c3ecb407d076bdb8b91dc3b147a82a7fc7c8b1160a10848ca",
+    "state": "kept",
+    "reason": "Relleno en blanco: solo contiene espacios ideográficos de relleno, sin texto que traducir.",
+    "paragraphs": [],
+    "review": "1d78eecb078e4cadbd80ee10fc47869f720c61ac22907535a995f9cac954cce8"
+  },
+  "boot.41e654": {
+    "source": "39786bb04842636ed75c9a6d93e97a769adc666abd8e36f51ec9d6fb5fa625d4",
+    "state": "kept",
+    "reason": "Relleno en blanco: solo contiene espacios ideográficos de relleno, sin texto que traducir.",
+    "paragraphs": [],
+    "review": "706a5729e9334465066971cabb20fc33a288c44c36f3b36557c0438bdd20d9cb"
+  }
+}

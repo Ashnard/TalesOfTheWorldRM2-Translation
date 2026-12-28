@@ -1,0 +1,538 @@
+{
+  "boot.41f72c": {
+    "source": "52c1aa2c2433e2a4582e90d9c2c997a4f121b139dd7abada85f42850b5ef80f7",
+    "state": "approved",
+    "review": "34603e8530882e2271925a4191035df8d466b12d7750889c5e944fe60930ee17",
+    "paragraphs": [
+      "Niata"
+    ]
+  },
+  "boot.41f740": {
+    "source": "2770eca22459272f7728de0e561a5719100679fe897dc3665b852784704cf088",
+    "state": "approved",
+    "review": "684985a9a4cc637ff742fd1dbd55e8d2e183eb8a8694f27a67e2f3bf73f69f0d",
+    "paragraphs": [
+      "Hombre del gremio"
+    ]
+  },
+  "boot.41f74c": {
+    "source": "eddb3cde423f094e21f0f85395d2b64cb9925ad60d49902bd948d28ab0015423",
+    "state": "approved",
+    "review": "87b857ffcef3fa38357ac5944ee537c77506bd99749f5383b086d883fec408c3",
+    "paragraphs": [
+      "Mensajero"
+    ]
+  },
+  "boot.41f758": {
+    "source": "e8efa9662dab3bd66978e4039241891154e199afd5bc98b5606ce62da61475dd",
+    "state": "approved",
+    "review": "8917ab7d8e2cb1cc530bdf4d0e39532b0d6f7bd4d20f3d0e990bac9a777d11bc",
+    "paragraphs": [
+      "Enviado de Grandmanier"
+    ]
+  },
+  "boot.4261e8": {
+    "source": "a70de2780bfaec38699f759ecb61021ab6ee17e36d6edd8397e3de746faefff9",
+    "state": "approved",
+    "review": "7cef690492e0af90613023d1a8985b8c3fd50fb89abd2121f17886eb8952793b",
+    "paragraphs": [
+      "Farah"
+    ]
+  },
+  "boot.4261f0": {
+    "source": "4e8327e72466a3bc114624f04322017b90ae126750e2b9a06e6dcc3c47ac59b3",
+    "state": "approved",
+    "review": "7aca4c692a7a6ea276c10036f689d2384e4122b85064d6ef137238380b5076e5",
+    "paragraphs": [
+      "Keele"
+    ]
+  },
+  "boot.4261f8": {
+    "source": "6421bf7784106f12f3cbe73f516d039bc7ea81fbe07ff373807c7539811e95d4",
+    "state": "approved",
+    "review": "2a07640eb79335e8f943e246ebee7ca73cd1c1484a26ef923e0d46a7a2235083",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "boot.426204": {
+    "source": "e76a9d3cb71e82ce95e85264aea4ef69fad85c210776ae9e2b16815d2a8b439d",
+    "state": "approved",
+    "review": "36e3c5762eb6396d1d2debac32cf5e08a6fd2cdb6d225be053da7ec21686a1cb",
+    "paragraphs": [
+      "Reid"
+    ]
+  },
+  "boot.42620c": {
+    "source": "b766a0ef8e8b0669d4014e83b4e83f24742bcad084ddcb9482f8b351c5aaa3e6",
+    "state": "approved",
+    "review": "cd7e9eca129b9281f48a38f8f8c953ac6ed0f8597dc26124807dc4a22ebf9888",
+    "paragraphs": [
+      "Chloe"
+    ]
+  },
+  "boot.426214": {
+    "source": "243afa2c7cf5e883611280ff09242b319bbdd1b0e4fa58b3c1ee0fc76d40403d",
+    "state": "approved",
+    "review": "86ccea7b5de24d5d3b6b13f77284ef1c980b19772ab142059ef90496469074bb",
+    "paragraphs": [
+      "Senel"
+    ]
+  },
+  "boot.42621c": {
+    "source": "486b17f0f8c2a99f38c09504651a3771498c59df53d6a97e1932d83dff26a370",
+    "state": "approved",
+    "review": "61d6cdc63aeb1f1a871898e36585889b693ee5d703a7975695f6293b8b7308a8",
+    "paragraphs": [
+      "Cress"
+    ]
+  },
+  "boot.426224": {
+    "source": "4110a84dbcc3e42fa82f0e39ca1c68ab1602d8a11fe3d88077070e428d41e140",
+    "state": "approved",
+    "review": "3c8ab491e940915e075920e19db47f9d743d4abb4ff841f92c43a35b5d5fdec9",
+    "paragraphs": [
+      "Suzu"
+    ]
+  },
+  "boot.42622c": {
+    "source": "0f44421a3919b62c6a3e2a3f36cfa796939ba0edd601bffa6a4022b26a94aac0",
+    "state": "approved",
+    "review": "39c03993489566a09345568d75ab137867a0beb2b632a2cd5e40cee97a288b51",
+    "paragraphs": [
+      "Mint"
+    ]
+  },
+  "boot.426234": {
+    "source": "b089c1b9d1b1034ea2e4c9ee0587996111346a30c6dda2b0d20e0faed1e3df1a",
+    "state": "approved",
+    "review": "1818c6d9df3e962aca2f9a6e85f7c0920798c1747da9fc6e455aa076df843d88",
+    "paragraphs": [
+      "Chester"
+    ]
+  },
+  "boot.426240": {
+    "source": "059f533b99123af63711298c9369b753166e80d929fc1b41001364e93cd2c9a5",
+    "state": "approved",
+    "review": "e31c7bbd8bf00a1597b6e4831ab7ac7061c3af172434d2d855cbb678c6c9ed92",
+    "paragraphs": [
+      "Arche"
+    ]
+  },
+  "boot.42624c": {
+    "source": "20b64111e0f39efb0422b0ba492366b9755e10de2321b86e4554ddb7a12d69f3",
+    "state": "approved",
+    "review": "aea7717a3a53e207adb6ca8d3bee78759998dccd139bc139a7fc63fa3750391c",
+    "paragraphs": [
+      "Mao"
+    ]
+  },
+  "boot.426254": {
+    "source": "ebe0b232a6d62e1b5f16a322276da81a465fbcbd84e7b6d26e9b6afaee1c05f2",
+    "state": "approved",
+    "review": "53d8c3171f4034af6799af296c51277a8e1a6bdd0dd3f5bf14a5b6de486fbc3d",
+    "paragraphs": [
+      "Veigue"
+    ]
+  },
+  "boot.426260": {
+    "source": "198c629caa7e1bbe45fff89f0f0cada89dc222c19456190a23e0712c52fbb339",
+    "state": "approved",
+    "review": "53a850d9c5efd3c239ba32959bd318efe5cb7e186beb1055b477507b353152cf",
+    "paragraphs": [
+      "Claire"
+    ]
+  },
+  "boot.426268": {
+    "source": "7f78185449806f7d9cd94273174f7f8a75c6a2bcf124e3e353caece8c2281218",
+    "state": "approved",
+    "review": "0e43ee4bbcd06f6368ac758a5dbe553d3e21147a62c4b20f6ea40a60fa82c918",
+    "paragraphs": [
+      "Annie"
+    ]
+  },
+  "boot.426270": {
+    "source": "51cb788c3e9ccf6eb17a0486c224ccd3d1d02f517ebc2376a2f251677373de8b",
+    "state": "approved",
+    "review": "fbfa3c6d0343d9f877cb189642b8af9f1a62967c12c3c45183f52c236bd5dc4f",
+    "paragraphs": [
+      "Eugene"
+    ]
+  },
+  "boot.42627c": {
+    "source": "df10bb95eb136a34138668a80624c248fb60d4ab55cf8936306c8f6bbd4171d6",
+    "state": "approved",
+    "review": "1cf74e6749fac6d644c3b8d974f678395c3b58cf2363e275ef5cc94aeb9ef36f",
+    "paragraphs": [
+      "Zelos"
+    ]
+  },
+  "boot.426284": {
+    "source": "11cc1e6c7fae981ecaf226bef2ac5bfe8613e6d15fdcf6254fc126c54e200f40",
+    "state": "approved",
+    "review": "f994d018cfeed147981d89b6cfa06f3196bcdb45d23b4a52777bb0a5e4a210af",
+    "paragraphs": [
+      "Presea"
+    ]
+  },
+  "boot.426290": {
+    "source": "d5ea554f8eb6f0baa1a407a91ebe08ee6daf3b9fc820e9b1427f037bcb12e1b3",
+    "state": "approved",
+    "review": "1fa1085b8bb2e8f5ccffbeec9b1ab7576271e4e6a78d68e25294c0634b7daec6",
+    "paragraphs": [
+      "Colette"
+    ]
+  },
+  "boot.42629c": {
+    "source": "bb9ac742e1533404427edfa13a3da75987f697b920fa638973496ac7971a8c0d",
+    "state": "approved",
+    "review": "3c5162b3d0f6903be80534f874fa8d53395a84b1cbeca3f15ba0112785bc500e",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "boot.4262a8": {
+    "source": "6540b1c5530986745a588fb348d81e89ae0c3f720d198a971e1a325041327981",
+    "state": "approved",
+    "review": "70f91e1bd27f7f62a95f41132790954407dcbd88b9841c9b709cfb5bbb622d9d",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "boot.4262b4": {
+    "source": "d774c8e81dd25900f3a524422f7316f006b5f5aac86bdc42285ae341bb26afec",
+    "state": "approved",
+    "review": "ff459055795f74feb40d10efb46c6e07b79d94ff011eefea016aaaf974135565",
+    "paragraphs": [
+      "Lloyd"
+    ]
+  },
+  "boot.4262bc": {
+    "source": "172e854e67e25daa214429905dad84fc96b51e03861bdc560e10f77cb3f85db1",
+    "state": "approved",
+    "review": "bd85ebbcf5b5c648335a4e1742401def60a00c44be976a1e4ed29cc3042a2ee1",
+    "paragraphs": [
+      "Genis"
+    ]
+  },
+  "boot.4262c8": {
+    "source": "1dd8c75ab835391fc84a95be05c347c29946a3ef71f959280b2e34df0940961c",
+    "state": "approved",
+    "review": "488b5ec61a9d75c02e3c28dc73b8917b243c61c7e6091ee0b922fcc9fb96b483",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "boot.4262d4": {
+    "source": "0b32732cc5d3b26b08c54620e1cddb6982999c84d256dd560a4e03656db6126b",
+    "state": "approved",
+    "review": "f8593abfbfabde7ce58162c460d163fa0fffcb8dbb7959a66df9c8a16b929571",
+    "paragraphs": [
+      "Caius"
+    ]
+  },
+  "boot.4262e0": {
+    "source": "cc27ab5665c3130f028d32f2f03987f93f9def27ffa1b06c84a6352f4b2317dd",
+    "state": "approved",
+    "review": "087f4bcb2335a482de554677c293790222b5ee592c16c95f2b649d0d93b58458",
+    "paragraphs": [
+      "Rubia"
+    ]
+  },
+  "boot.4262e8": {
+    "source": "fe9faa0c79b4fa02492652f72488d8fd06ce5fea7b85a02c215bea1a627eacc2",
+    "state": "approved",
+    "review": "29d2273b63726264e15b41af65b0cab988d69158b0468b86088d27fc367d9ca2",
+    "paragraphs": [
+      "Kanonno"
+    ]
+  },
+  "boot.4262f4": {
+    "source": "175407d1aec36e6f11470dc324d1b6152848f47555165a0eabb73ab1eec594d1",
+    "state": "approved",
+    "review": "f383863498fc1e43ee6969408b11840d4dc67d3b975bbd2d06c420c358b522f0",
+    "paragraphs": [
+      "Ruca"
+    ]
+  },
+  "boot.4262fc": {
+    "source": "3f48f02661d3e9ed7623355c28af788a67cae976cde57c003c5799cd2d6125aa",
+    "state": "approved",
+    "review": "46ffb5e740d1ad2fc850331c2be0f9ac822213805e815ecd85dbc17f51d176d3",
+    "paragraphs": [
+      "Illia"
+    ]
+  },
+  "boot.426304": {
+    "source": "4be65997b778cafee28908991cd1baa6c998237f80127efadb4894afe7296030",
+    "state": "approved",
+    "review": "de19ac9e4cad2ad58e318f77409ffbeea8aed6635f83f9a1fdaa48f5280668c9",
+    "paragraphs": [
+      "Syrup"
+    ]
+  },
+  "boot.426310": {
+    "source": "b9df26c8b8aec7355323256a9bda76d50bd0dafcb741080b5db7f14f1a921e41",
+    "state": "approved",
+    "review": "4e9bedab5af022c49991d9c2d0402282c5757ce0c8ccc63faa568dbb3478bbcf",
+    "paragraphs": [
+      "Spada"
+    ]
+  },
+  "boot.42631c": {
+    "source": "d3b7aad75aaed85ed55bab155b2edf8047a11ffb30abe47697d310836c2dc9b1",
+    "state": "approved",
+    "review": "5110762513cd13c2b843ebdfd26697b47f4c9d1e3b08ba392a9dd8c078103ffd",
+    "paragraphs": [
+      "Niata"
+    ]
+  },
+  "boot.426324": {
+    "source": "8a8d78430f1f76432a3af4fe217019bbbb592620d6e8aad4af27662b42a91b39",
+    "state": "approved",
+    "review": "b2dddcfc2a9dc866fdf7b9a73f38cb29ee8ca77faf0a38f333741eaca86db941",
+    "paragraphs": [
+      "Kongman"
+    ]
+  },
+  "boot.426330": {
+    "source": "04d2475768f582dcb35d661fe52e91ed8530df19d7df79f462b468aa43512971",
+    "state": "approved",
+    "review": "b71219da061d7fe9fbde9717017b93e5278eeb49cf8319c1849509a3d5ea6892",
+    "paragraphs": [
+      "Yuri"
+    ]
+  },
+  "boot.426338": {
+    "source": "96cf1d1a7e6e3920f889494bdd09f3bf2ae321478c1912cc11cef5571d119cc1",
+    "state": "approved",
+    "review": "bc24ada5cd7a2cae44d6f8020e349b91a97e44163354344f9590f10ea5d9f65d",
+    "paragraphs": [
+      "Estellise"
+    ]
+  },
+  "boot.426348": {
+    "source": "3c477de3d11557da5e60d248dcd4f898e21fd716be01926ece1c33b06115dc50",
+    "state": "approved",
+    "review": "df37199ad757db2e658988425a735e18f3e72f2189bc3d1fe194f466918d51e1",
+    "paragraphs": [
+      "Capítulos 0-5"
+    ]
+  },
+  "boot.426354": {
+    "source": "f4fd8c953e1ee70b8902ff8b2f0a84f7b7a6f44c03ce738c530323ccfd07777c",
+    "state": "approved",
+    "review": "fc1496b756ffd96dac55dfdbbc6be8bc69a8627ad75e310a66f0601fa8b3e810",
+    "paragraphs": [
+      "Capítulos 6-10"
+    ]
+  },
+  "boot.426360": {
+    "source": "94605580771318e209069ef6f8b37a9253f2d48e0384f5350e4da12e66ebe5c9",
+    "state": "approved",
+    "review": "07a8ba657d570399ef099ad3d642a9cdfe5863c6eeb1d7a1d4b50f83427b5d99",
+    "paragraphs": [
+      "Capítulos 11-15"
+    ]
+  },
+  "boot.426370": {
+    "source": "b9b39b8317cefa7fb0a8cb2fd3603617979b3d0ba95e949665efc0c3d1590aa0",
+    "state": "approved",
+    "review": "afaa9144b6332a5a0f434884ffaf3fdc7a0b3ebebed721c5c3ddecd756682e30",
+    "paragraphs": [
+      "Capítulos 16-20"
+    ]
+  },
+  "boot.426380": {
+    "source": "8cff2f35252b7d837760a2cd6116e09fd459bd5586914b23589173ea79a358b3",
+    "state": "approved",
+    "review": "5620a9f6238b608f059c2a2dca6bfa74abe3fc7d9b138ee384fc174a749f573c",
+    "paragraphs": [
+      "Capítulos 21-24"
+    ]
+  },
+  "boot.426390": {
+    "source": "623217d3bb2e2cb17aedaf85a15b3ab496c7d8eae1840f09240dc6e780f4be74",
+    "state": "approved",
+    "review": "8fc01b7b1a19fb1f73afaba916a293275acd7d177d8ee861d8d6e55acea06349",
+    "paragraphs": [
+      "Capítulos 26-30"
+    ]
+  },
+  "boot.4263a0": {
+    "source": "1fc19f300225df1277be4a618b1419994205531b2ee632891b4cbca274fd9043",
+    "state": "approved",
+    "review": "941a4747cbf66f595e8b077a787be8d554b7708c8e21bd4566b50fa7ab8a3bd9",
+    "paragraphs": [
+      "Solo segunda partida"
+    ]
+  },
+  "boot.4263ac": {
+    "source": "dde2621de5b423185f70536a1b2e7f5b4e68590f26a4c56048ebd8ca45c51df5",
+    "state": "approved",
+    "review": "2b25680e106ae3fb39a9229296ffd2685821caae09e59aabd59ad5166502223e",
+    "paragraphs": [
+      "----"
+    ]
+  },
+  "boot.4263b8": {
+    "source": "46319c1a8f6debb83f504351749fd136672267d3f2466377949f4ae4d52a945d",
+    "state": "approved",
+    "review": "aeef054adafc3b1d354ac13b7b1bbcbf7f7058a6e05eaab9688cb7380d7d2965",
+    "paragraphs": [
+      "Dhaos"
+    ]
+  },
+  "boot.4263c0": {
+    "source": "7cb6c0221e56bd3f5e8d47466de7c3c9eb54c65b9403231c332f123bc13fca3f",
+    "state": "approved",
+    "review": "cf2b30d67f3a153beb3b2b710ff2652b733372556e6e9b76fb4964965d7a90e3",
+    "paragraphs": [
+      "Barbatos"
+    ]
+  },
+  "boot.4263cc": {
+    "source": "e95664495a42c96ac47c337fb49db1571337fec81355f3bc80da8fcb048f40eb",
+    "state": "approved",
+    "review": "7270e061d871b12b676fef83b01a0098f3609be5bbce9fddcfb5923f442e97bd",
+    "paragraphs": [
+      "Estelle"
+    ]
+  },
+  "boot.4263d8": {
+    "source": "92034d0d3fee68fd1566cb5fb5c611d9b716fa101dcd1fe557e7584c54b709a9",
+    "state": "approved",
+    "review": "f31ad74025a2735f4c7afe6b60d72da5add3583e8990946daa5428343fc31840",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "boot.4263e4": {
+    "source": "385e182439533398881be3ca8524b2a93e83df288376f17f1f2f2ee463577d46",
+    "state": "approved",
+    "review": "12a3d2b2161a5fc88375b8ea6fc8e30f9b6cffde1fa9e757f11556efce897468",
+    "paragraphs": [
+      "Janis"
+    ]
+  },
+  "boot.4263f0": {
+    "source": "3e2ee2326c80853188fd5db932260896890ae3aa670db3ac4297321a311255f3",
+    "state": "approved",
+    "review": "8dfb487906218a0b2d2451258a206df5d4d80aa2e19870363971f32415592145",
+    "paragraphs": [
+      "Asistente"
+    ]
+  },
+  "boot.4263f8": {
+    "source": "e5dec902eae746d3c5da0e1bd4cfa9682e8a3cb659ff13b7a7f7f06f78961361",
+    "state": "approved",
+    "review": "512795b30863d1f6cbf2fa4fb04788c3b798057fa3d7ce40cb96a0109e4cb3f7",
+    "paragraphs": [
+      "Gede"
+    ]
+  },
+  "boot.426400": {
+    "source": "daf2d4c9463dbad9709dfe11256b207524bb56ad6581ca14eaf5d4bea971f0a5",
+    "state": "approved",
+    "review": "08bc6f5dc5fce66b841ac813548f71d05fdf6c16aed3940a246d3c9252a8716b",
+    "paragraphs": [
+      "Show Colon"
+    ]
+  },
+  "boot.426414": {
+    "source": "52f6b27c1b1ce8c3b54ce8a2ba48023646fcd1d3cf20ac6739894f50067b0a46",
+    "state": "approved",
+    "review": "038b9a54b33b48211f0e02c2e8a3113df0fcd640f8c90fa4309a4969d409c81b",
+    "paragraphs": [
+      "Echo Flower"
+    ]
+  },
+  "boot.426428": {
+    "source": "0ca33455f19bb110d35deb2eb56e3abc0f5bbc2088a7d868b77fbf077be77289",
+    "state": "approved",
+    "review": "495fe114a1daf2f2e3957faaee36732913b1af5c19a495cdf9566ec7ac89d01a",
+    "paragraphs": [
+      "Miembro de Nadi"
+    ]
+  },
+  "boot.426438": {
+    "source": "8a1d9f4db121a2bab5cd1ad49644c5620ac0f7f3dddb8900ab8a97492c420450",
+    "state": "approved",
+    "review": "bca6ef6d53b69d6599f155ed4a111c6a7630348fa0044f4f2be15f8ba972f086",
+    "paragraphs": [
+      "Victor"
+    ]
+  },
+  "boot.426444": {
+    "source": "e3a5c4a0837cdc28571e1139c751a9e9768d40e507726bd8d10fca08c6de72d8",
+    "state": "approved",
+    "review": "cf9d26f69981c6aefb8f9fb0a7cbc40098813284e0426b52e3b2f4d692fc4ab0",
+    "paragraphs": [
+      "Soldado herido"
+    ]
+  },
+  "boot.426454": {
+    "source": "39dcc0cd35d8a5b4e16e6c620098bd9088a6ed9f00c995a82c693b0f592a545a",
+    "state": "approved",
+    "review": "35ea854ef7cbdbefffe082913005c316863d2afebb0aef1e846c34ea9f79f387",
+    "paragraphs": [
+      "Joven"
+    ]
+  },
+  "boot.42645c": {
+    "source": "b36d7f609f4c52446dac9a02e6c384387986a4d7c30417c0859bc8b26b9e9239",
+    "state": "approved",
+    "review": "2f44c38afde40dd01358e4eced45f21b3aa787c6d17957c74aef4cbdc498bd54",
+    "paragraphs": [
+      "Hombre"
+    ]
+  },
+  "boot.426460": {
+    "source": "a61725ecc216d75063612ba7e96daa3cd129c3b3f7d0af146635f26dd67e4829",
+    "state": "approved",
+    "review": "ec3582a6dcc873e9cd4e1cf3ee53f443175635fc00ec05a0b0f68b14986feb41",
+    "paragraphs": [
+      "Hombre misterioso"
+    ]
+  },
+  "boot.426468": {
+    "source": "df55fc47c13ac0b650ac3d457f84cb8a5c8b33a4028e8cee091706def45bccfa",
+    "state": "approved",
+    "review": "d373e9153fae73323f3f63320e58d7b71171aff44343e7a93b3ef7c680c9a00f",
+    "paragraphs": [
+      "¿Anise?"
+    ]
+  },
+  "boot.426474": {
+    "source": "1f9e887b8f206f355ba7a0562a14bd4e70333a3381addcfa766b8f15a56cd448",
+    "state": "approved",
+    "review": "a0ea12e5a00823d38ca3be8eaae064404bdcd9ea1c07539d5a779cee41c460cc",
+    "paragraphs": [
+      "¿Chloe?"
+    ]
+  },
+  "boot.426480": {
+    "source": "cd4c21cdb936aeb12ee4e560a9b51b4d8a242a338d8565b5c800ab2d6c161c27",
+    "state": "approved",
+    "review": "88ea6d8fff64ddd796f053b3fbcf1a4b0f7a764d576648078c575ec7b4ac9c08",
+    "paragraphs": [
+      "¿Farah?"
+    ]
+  },
+  "boot.42648c": {
+    "source": "70257aa5b37aacbb59334c302fca6ad2aa4688d803d4862926e3db40c9614f7a",
+    "state": "approved",
+    "review": "b97ee8a877330984f72f4e9d63fb07cd06920bbf9da7471a23235a3be4dcd00e",
+    "paragraphs": [
+      "Recepcionista"
+    ]
+  },
+  "boot.42649c": {
+    "source": "aa52885714f811a0e99a870d4a9df773b926206c1288ce9205c1a091fbbd8b83",
+    "state": "approved",
+    "review": "c33f0238c5431a182ec1020f0f0b9aec8fc4111f8bc55e6af5f66465d4e74d0f",
+    "paragraphs": [
+      "Pasca Kanonno"
+    ]
+  }
+}

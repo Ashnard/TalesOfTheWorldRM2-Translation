@@ -1,0 +1,50 @@
+{
+  "ev1110.018": {
+    "source": "3f8083e6c84de2dd517bd394b20216e5d59eb64948f8689d9b3a8c5d71159747",
+    "state": "approved",
+    "review": "1738b8742bc2ddeb765e69402b4220a598479ed43390cd3591ccf3ef14a2fa47",
+    "paragraphs": [
+      "Lilith se unió al gremio."
+    ]
+  },
+  "ev2208_1.010": {
+    "source": "719a4020b7a7223721844afcecfe4ce2d09e07a25c365fe14ef114fe51ac20b4",
+    "state": "approved",
+    "review": "22f3bcb1bf1a13fb41124ea6fef2557a453fd43e37d8a453ca322b9a39165a15",
+    "paragraphs": [
+      "Chloe volvió al gremio."
+    ]
+  },
+  "ev2308.018": {
+    "source": "de763f5e4dfa3a525bb953d9aa15e25a6867b984f03319a7e732f3b96142227f",
+    "state": "approved",
+    "review": "6c612820f9a6ed4479937579f78060c1b3ee67ff0b232ad6af2ae8d985a3c159",
+    "paragraphs": [
+      "Kanonno dejó el gremio."
+    ]
+  },
+  "ev2407.015": {
+    "source": "fe731406d344e352164801694a2107a4af9248241324a1f6d3b06317c636bf4e",
+    "state": "approved",
+    "review": "c9b814d10c8310a3e336cd5824475134b8085ded5610828bf1133fc991935fd7",
+    "paragraphs": [
+      "Farah volvió al gremio."
+    ]
+  },
+  "ev2708.013": {
+    "source": "c4de2c5dd3c891b9ea9c71975e3bb670237ea02dfe83a6ebf37546122cc20ef7",
+    "state": "approved",
+    "review": "cb0bb0861578378469321ac7c92646add29f4cd1049846bb9b72541ee7bc7f67",
+    "paragraphs": [
+      "Anise volvió al gremio."
+    ]
+  },
+  "ev2801.012": {
+    "source": "e2bccb971de234030e97dc5054b62e656efe17e5d44a4aecbb74379ebb48cfbe",
+    "state": "approved",
+    "review": "6a55b97e5a921a0a412a9f66fd4570465ddd7be2e700cd714d9a8d851e8c05c0",
+    "paragraphs": [
+      "Kanonno volvió al gremio."
+    ]
+  }
+}

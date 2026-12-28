@@ -1,0 +1,1602 @@
+{
+  "boot.40df3c": {
+    "source": "21f339d554a8204816f9333c76746f7800b5eace61ccc9335643cc6a83580fde",
+    "state": "approved",
+    "review": "5b6bd741cafe0f463f8ccad59b6697be515bcafcbd21ef6735fb71ca16817e92",
+    "paragraphs": [
+      "Fruta muy ácida."
+    ]
+  },
+  "boot.40df5c": {
+    "source": "d3d63f2b6840cc028ba8867ea0bb5e1ec377e9177836d19aa9f74691d9b52958",
+    "state": "approved",
+    "review": "e9bd178169a0cad518335a085fdf54702e0c1ebf681814cc64e97ef359245c05",
+    "paragraphs": [
+      "Aumenta la defensa un 5％."
+    ]
+  },
+  "boot.40df7c": {
+    "source": "ffbb89c2c0a1b5463816bda9aa00f07e89a4845a60a581064239313bc80336b3",
+    "state": "approved",
+    "review": "9460da6651be616bf7f6c242a145d611b38e171c66b374930a1ee4a032c301b7",
+    "paragraphs": [
+      "Recupera un 10％ de HP al derrotar enemigos."
+    ]
+  },
+  "boot.40dfa8": {
+    "source": "e28519f683aaf0b9cf30aec64670cf5f582f46f603cd562cc6e7b69599d7f147",
+    "state": "approved",
+    "review": "bf57fbdac8f8e5b1cc02a419562ff0c8445d47106733ce071f08db697c8d3f50",
+    "paragraphs": [
+      "Recupera un 10％ de TP al derrotar enemigos."
+    ]
+  },
+  "boot.40dfd4": {
+    "source": "a19719a78b0009f07a08a3bfe56fcc4d42298c96a35e566550e5969008947146",
+    "state": "approved",
+    "review": "8063d2fe17fbe1d40d717dc23eef87a6422f09ae0a329572d024679446667397",
+    "paragraphs": [
+      "Aumenta la defensa un 10％."
+    ]
+  },
+  "boot.40dff8": {
+    "source": "a8ed947d079fd99f49363f6a019c6fe12653451507c3b7dd4547f12930938b6d",
+    "state": "approved",
+    "review": "bc72b6c1ad2864643749d16a0be11933de8e8e99c5dbef7624a67c0b8a54f162",
+    "paragraphs": [
+      "Aumenta el ataque un 10％."
+    ]
+  },
+  "boot.40e01c": {
+    "source": "4b25abb9928cb70ba41de9ddf9a3be120049bc9243a75f9c1f0523cbe9b4f47b",
+    "state": "approved",
+    "review": "043b9d285321f095d92bbfd420fad8156a86ebcd24d72d9ed98bbd02a6b2f04e",
+    "paragraphs": [
+      "Evita el veneno."
+    ]
+  },
+  "boot.40e040": {
+    "source": "77ee825c46f65dd9052a53979ff06b3f18d35ca8b736313bbee4c46f74c8c3e5",
+    "state": "approved",
+    "review": "5822390c16ce13029250338b131a7f660987a2f6bf8851370849f206daf5b223",
+    "paragraphs": [
+      "Evita la debilidad."
+    ]
+  },
+  "boot.40e05c": {
+    "source": "cd2bc4c896bba17a93736e1f22751a4d89e6e5d20708843bfa94a6fde5ae05b0",
+    "state": "approved",
+    "review": "ca01dd5be5723b9c1762a244c3c44f13e759627ea046d249315705bd6d26afe8",
+    "paragraphs": [
+      "Evita el aturdimiento."
+    ]
+  },
+  "boot.40e078": {
+    "source": "6369465d1d9688e6043c3680c0938b5c82ad5fc71cc2871fe575f5f657776eac",
+    "state": "approved",
+    "review": "1e944f15a3c6b73b3662637675f245c6d17b97acba437373e837eb6be6a8413b",
+    "paragraphs": [
+      "Evita el sello de artes."
+    ]
+  },
+  "boot.40e09c": {
+    "source": "edfd158041680fa1bfc814187fed0e6e6327d89ea4dea7cc37d4f406c5670b75",
+    "state": "approved",
+    "review": "e27b87b39bce756cfec605faa31be94c3392bdf0f85d231ddf953d8d9677989a",
+    "paragraphs": [
+      "Evita la parálisis."
+    ]
+  },
+  "boot.40e0bc": {
+    "source": "4bcf16f659ffca5d106626cd1ccd369cb2f65fd4ebe73fc6b6d031e6e0bc52e3",
+    "state": "approved",
+    "review": "c27685fdd5e479df1aa67841e75807fc7a284a287b0504a97aa449a87a3fe5ad",
+    "paragraphs": [
+      "Evita la petrificación."
+    ]
+  },
+  "boot.40e0d8": {
+    "source": "25bdc9068eceeec7c4edc3253c54a8588f75f7fa8af0766ecce0387cdd2d8b99",
+    "state": "approved",
+    "review": "59ba292b209934ff65655b66dd2dd479c070005e1d7afdd29e30575accf20fbe",
+    "paragraphs": [
+      "Defensa con elemento de agua."
+    ]
+  },
+  "boot.40e0f4": {
+    "source": "f9740305ec2fec7f995b80259990ff33f30c513c731d21e8e5e756ecfd63ffc2",
+    "state": "approved",
+    "review": "d9b749f22dca27d4311e397130c4f35c8821c68dd7bc8fce0b9751c28d3172bf",
+    "paragraphs": [
+      "Defensa con elemento de tierra."
+    ]
+  },
+  "boot.40e110": {
+    "source": "03634c5d05342ab64ecffffde797a89f0ccdb2cbd6ad21d960c06857db7c4d33",
+    "state": "approved",
+    "review": "c4d74c7552d6d8e375d3eeb0aa57c1042a0218e39ad6f2e880665eff29e04ea6",
+    "paragraphs": [
+      "Defensa con elemento de fuego."
+    ]
+  },
+  "boot.40e12c": {
+    "source": "37ed476bca51c46d44a1bc7570a9c53ae0582ba8f47c6474f2d7328f3b9f944c",
+    "state": "approved",
+    "review": "36170113b8598f2dbcd25f630a1e8687836185f1b2a4d5bcbfea0dba7cc00826",
+    "paragraphs": [
+      "Defensa con elemento de viento."
+    ]
+  },
+  "boot.40e148": {
+    "source": "faa6d11bdd5367d2c6b427abd8f21038fe3634e6fb95006b6d09b9e6c07ea957",
+    "state": "approved",
+    "review": "985c8955c46cd64cddea113bcc9510e66c4ba40020d84d91e87d7e9e2e512b80",
+    "paragraphs": [
+      "Defensa con elemento de luz."
+    ]
+  },
+  "boot.40e164": {
+    "source": "6f13b4d5714e07735428ca71561d4897605555db3a81154b5a24a47f7b65734b",
+    "state": "approved",
+    "review": "fda72c737854f7d737c88433e9e98e943be3c8018294a4f584cbf3a50bb22bc8",
+    "paragraphs": [
+      "Defensa con elemento de oscuridad."
+    ]
+  },
+  "boot.40e180": {
+    "source": "03c0abacd4f8938a511614da4c32f0b7c97243e4910ed0c848ad045cb190bc16",
+    "state": "approved",
+    "review": "31b1476ee356fff4a4e4ab7d48f183f28c95f111c38647d21752c308fcb35042",
+    "paragraphs": [
+      "Aumenta un 50％ la velocidad de huida."
+    ]
+  },
+  "boot.40e1a8": {
+    "source": "d84cc4eecc9b891b3d76f52949185f2990ff794fb96021dc323b16bd679b838c",
+    "state": "approved",
+    "review": "d5f4aaeb0af11d45e29c4da68d4822c3ae8c6e74f53ef76e2bd01e22be2f137b",
+    "paragraphs": [
+      "Aumenta un 30％ el HP máximo."
+    ]
+  },
+  "boot.40e1d0": {
+    "source": "aee26cd2a7461737fa23f5b8ab6da00583685958bf8a4f0a92d6a0eee5e4eee7",
+    "state": "approved",
+    "review": "b5c9a99dc09abee4e71bde622bc8e460f36db8003983075aa00abd393b358117",
+    "paragraphs": [
+      "Aumenta un 30％ el TP máximo."
+    ]
+  },
+  "boot.40e20c": {
+    "source": "7bb3fe82bf37d7628f5e5c18ed9af3de06aaf9cc38bdf0a30b71a224b802e9da",
+    "state": "approved",
+    "review": "c66bd1ae589c7b3a71e33417229f23f2e48fcbf26bee2a7228f6f113e17a87dd",
+    "paragraphs": [
+      "Equipo solo para Guerrero de pleno derecho."
+    ]
+  },
+  "boot.40e25c": {
+    "source": "4ccce2975c2f7c319139cff002d3ae6a1e56fcb26c5b327d5794c3ac3444ab75",
+    "state": "approved",
+    "review": "e3f9a6a55f52a9f8115fd2ff3c28fbc3fd1959f2a77d4b3b457f2bfddf609cac",
+    "paragraphs": [
+      "Equipo solo para Espadachín de pleno derecho."
+    ]
+  },
+  "boot.40e2b4": {
+    "source": "57f24c587fd6f855e1d4b08a3bc5a6f9a6859726bdbd95e5f5cd018e54bb8e8b",
+    "state": "approved",
+    "review": "bada454c34417299b64a697529c80456fa854316197d5af65a6687bc619d1ec6",
+    "paragraphs": [
+      "Equipo solo para Hoja mágica de pleno derecho."
+    ]
+  },
+  "boot.40e30c": {
+    "source": "554c4816f2b04043b6113aa21275be1b60c349ed961f3a00048c0836e39154e1",
+    "state": "approved",
+    "review": "c5c80866a5cf25715ec688aa0a6833afd2c17cc4c815de340701ce391a70891a",
+    "paragraphs": [
+      "Equipo solo para Luchador de pleno derecho."
+    ]
+  },
+  "boot.40e360": {
+    "source": "cf0bd37db4904c10c38d1777fc4ed86a744e35e4bdfcf516bab410fd13708a0b",
+    "state": "approved",
+    "review": "75230008311f57154c854e939c131205a359e99d426cc07589a3b6a7a7d1fa8b",
+    "paragraphs": [
+      "Equipo solo para Cazador de pleno derecho."
+    ]
+  },
+  "boot.40e3b0": {
+    "source": "4becfe2603e47d1f1305d0eff6beddee2311b107f93c5db93a419253a6d01e48",
+    "state": "approved",
+    "review": "887fa3daea24731bf7276f36d31870c377fe66c1e89e7feb02713722d749bc7f",
+    "paragraphs": [
+      "Equipo solo para Ladrón de pleno derecho."
+    ]
+  },
+  "boot.40e400": {
+    "source": "ce30c36210b47128088b69fc1f5747d525b5b205dcb600981b92b8789a913867",
+    "state": "approved",
+    "review": "e5baad7ea95d678d39f78f99ca07be806a40468d0ab6abdce9bc848399968152",
+    "paragraphs": [
+      "Equipo solo para Ninja de pleno derecho."
+    ]
+  },
+  "boot.40e454": {
+    "source": "af6924b6aa919458a5555c7d138d056cea50569a5b1ad69f2c87644630c7093e",
+    "state": "approved",
+    "review": "28c559e558c63ec494e33d2bb5b64f860cc0cdda80b4a6df073db3f911f8e0a9",
+    "paragraphs": [
+      "Equipo solo para Mago de pleno derecho."
+    ]
+  },
+  "boot.40e4a4": {
+    "source": "43b579d8a74a82955bb07e2d17bdbee2f8f644117b27e0f8525546cdf61b2ef4",
+    "state": "approved",
+    "review": "d585e7cf09b4cc4ce75a1f51d35e44f098a56f9714f4ec9fdba03b430d27749a",
+    "paragraphs": [
+      "Equipo solo para Clérigo de pleno derecho."
+    ]
+  },
+  "boot.40e4f4": {
+    "source": "5cfbe10fbb8b264c7b1002378da53bbe19a4f8f373a7d15b2624c46bbca06e84",
+    "state": "approved",
+    "review": "a1fb87bbff1afa20b337ab67a7bafbb2b89565c5b9268c42831aafe541fc926b",
+    "paragraphs": [
+      "Equipo solo para Obispo de pleno derecho."
+    ]
+  },
+  "boot.40e550": {
+    "source": "cd3e1dddc529107baf9b71c27b55c94209a14da4485f07a1664dcf7329211ba2",
+    "state": "approved",
+    "review": "71d37c5e6e8db29d3b797aa3f4d422dd7c1a28e95798e3df4f9c50e89c35b8f9",
+    "paragraphs": [
+      "Equipo solo para Dos espadas de pleno derecho."
+    ]
+  },
+  "boot.40e5a4": {
+    "source": "9c35d021a76dcefc03b3d70439f6fa135447af3b2dc1444f4698f6e4a287d919",
+    "state": "approved",
+    "review": "1b58b463d9fe1d670a274f235fcf9b5276151fa7cef31ffdf79525e7107e6df8",
+    "paragraphs": [
+      "Equipo solo para Espadón de pleno derecho."
+    ]
+  },
+  "boot.40e5f8": {
+    "source": "d9ee8d00d4e748ffa169ecab5527121c09c340188aa3fa0997349ba2168adba5",
+    "state": "approved",
+    "review": "8a3f81499505a6a5f8af90e752d63244ac410d80b3e0d801bcc5c45675c24cb9",
+    "paragraphs": [
+      "Equipo solo para Monje de pleno derecho."
+    ]
+  },
+  "boot.40e648": {
+    "source": "46aa792aa4e8b930eaa2fdc426df15db5188481735eba3f29744acae93370f0b",
+    "state": "approved",
+    "review": "19ec9d1c1b9bc69add6cfe216b322c8a3a104516050dcd039f75730caff449a2",
+    "paragraphs": [
+      "Equipo solo para Pirata de pleno derecho."
+    ]
+  },
+  "boot.40e69c": {
+    "source": "9e0815cb3718d300f0b0ec5388efb16d57ecb0f417ae37b1ca4cd7b09d862ea5",
+    "state": "approved",
+    "review": "cce91609d6db788e0d43193ebe42cf22a8ae27a6cf1895e580e3e8f1294f1d1e",
+    "paragraphs": [
+      "Equipo solo para Paladín de pleno derecho."
+    ]
+  },
+  "boot.40e6ec": {
+    "source": "130c992cd2d2477f1690ffbee657f6b7129f4c38fd56bc5b43ebe9f9cc792030",
+    "state": "approved",
+    "review": "131ca1230e63f4172c60455fe63a969f1b71ac769dc193012fcf65f7d1ca4944",
+    "paragraphs": [
+      "Equipo Radiant legendario de Guerrero."
+    ]
+  },
+  "boot.40e72c": {
+    "source": "b8edb869da2bbaf34132eb88c17682604609903b84d0c16b9f0d507461055d67",
+    "state": "approved",
+    "review": "e922aa8a43c9a303040345fd219a46ab61a19877478ae1d90e018a26ebdab11e",
+    "paragraphs": [
+      "Equipo Radiant legendario de Espadachín."
+    ]
+  },
+  "boot.40e778": {
+    "source": "7b24e524ee8dd91e9dc57ba3ed3e4fa9a3e87097c91d2a5ee7f6556611865eb3",
+    "state": "approved",
+    "review": "50be61407e1fa40134893fca8d5ae8377e8d8d85f7d34dadc9ed12d2f84daacd",
+    "paragraphs": [
+      "Equipo Radiant legendario de Hoja mágica."
+    ]
+  },
+  "boot.40e7c4": {
+    "source": "6e7d3f6802de8a3032c40de576d74f1e86c55b3c1f7d46614802149b057c7a8c",
+    "state": "approved",
+    "review": "26aa3bd59c6e906e020be90c124f2719b110a7c578823fd802d77dac7190c171",
+    "paragraphs": [
+      "Equipo Radiant legendario de Luchador."
+    ]
+  },
+  "boot.40e80c": {
+    "source": "f3bcb9cca46d020c7fba93bcc555013c2154a69665333a90d49f8574876dd586",
+    "state": "approved",
+    "review": "46af010589deea6d3587304d3b43a04e9bd3ec0d872afc77e5fdaf4b6f1e9239",
+    "paragraphs": [
+      "Equipo Radiant legendario de Cazador."
+    ]
+  },
+  "boot.40e850": {
+    "source": "598f1e01b8aba9599f8e890ee0496b5db89de85067f0751267347a6cd0842fbf",
+    "state": "approved",
+    "review": "3f9fff2f01d87db0c0b1c68246e715caa2f53080b5983cbbfe6999f89d94e599",
+    "paragraphs": [
+      "Equipo Radiant legendario de Ladrón."
+    ]
+  },
+  "boot.40e898": {
+    "source": "2e0cd5b9d6a7185a2882f41e3c15684bf64f515c25cef6efccfc91b225ce10a5",
+    "state": "approved",
+    "review": "49759d61a939a43918b55c2519fbd4759b593ed6f510137b5aab31125b7d7c7d",
+    "paragraphs": [
+      "Equipo Radiant legendario de Ninja."
+    ]
+  },
+  "boot.40e8dc": {
+    "source": "adb954f6ec1298d1050917f8c9bf157394e54cf09957e8b7713614dff93f70dc",
+    "state": "approved",
+    "review": "003bc94953f7e35c55b041b249dc9e2ea4ba944e441d12beaec2b3133a786dde",
+    "paragraphs": [
+      "Equipo Radiant legendario de Mago."
+    ]
+  },
+  "boot.40e920": {
+    "source": "c0ae14f7111d1979ea63ce03d78ee6501651b49885789a4e2cc9ca19769678af",
+    "state": "approved",
+    "review": "b9aa9179d960a9fb4e8c746a54424488f60bc62f29e1ed58e20783d3e60c0a55",
+    "paragraphs": [
+      "Equipo Radiant legendario de Clérigo."
+    ]
+  },
+  "boot.40e968": {
+    "source": "67b28fa1a9adbfa5bc7b9e3462d975bbcc484962de3a891ee1ecc55922769397",
+    "state": "approved",
+    "review": "f96b7c6d2f5c4e4485564475a028bacaae0d446c8c821dbc0f6648442416f249",
+    "paragraphs": [
+      "Equipo Radiant legendario de Obispo."
+    ]
+  },
+  "boot.40e9b0": {
+    "source": "0f814d7f74a0db35e5a523b69dae723b75075d697c914c2a7681bdb9ad0d6a19",
+    "state": "approved",
+    "review": "ad1f0a14eea7550a9ed0ace611044f0ff1463be3b9b3873e079d4a59696fbd47",
+    "paragraphs": [
+      "Equipo Radiant legendario de Dos espadas."
+    ]
+  },
+  "boot.40ea04": {
+    "source": "3362f7ee084c957d7138cfdb89a66b04f1f04564886aef4a9e31381687428c69",
+    "state": "approved",
+    "review": "5439e27b089d33c65b66bacbd20e1d144c7e10fa3707533be325a15921b3e284",
+    "paragraphs": [
+      "Equipo Radiant legendario de Espadón."
+    ]
+  },
+  "boot.40ea4c": {
+    "source": "6cfe2f46115621ca77b4eb69207d9306c470c8fd518d05e43ec39e44bc58d160",
+    "state": "approved",
+    "review": "9b5915134c670439c03c818f0a03b6ac4307f31caca7ab888d19b6c70c5ab2b9",
+    "paragraphs": [
+      "Equipo Radiant legendario de Monje."
+    ]
+  },
+  "boot.40ea9c": {
+    "source": "053ef689303231b72279770aa0fac95437214e62457904597f3149cfc6f652a2",
+    "state": "approved",
+    "review": "434cc6af7b85a63cb0ee50b70872b083ffb57e5f5895ed7ca67b266989b5e18d",
+    "paragraphs": [
+      "Equipo Radiant legendario de Pirata."
+    ]
+  },
+  "boot.40eae0": {
+    "source": "e18dfa0f3fe11570ece836d72d53409245832c0453565cbb75f9ef041c33c17b",
+    "state": "approved",
+    "review": "8dd0c40d25edd7cbef0d5cee9b5dfbc25c2fa9ae9cde7ff2d80506fba297ef68",
+    "paragraphs": [
+      "Equipo Radiant legendario de Paladín."
+    ]
+  },
+  "boot.40eb0c": {
+    "source": "423983d87a35d540ca12357c8e43eac660177a0ceb2c5b65f2e647baee6324fa",
+    "state": "approved",
+    "review": "c066c4c66b27ddc315ce4970e57fd3c680b740892d47674da1f9449a747fe716",
+    "paragraphs": [
+      "Medicina en gel de manzana y base de gel."
+    ]
+  },
+  "boot.40eb48": {
+    "source": "b4616c2312b3700959e7a97ade5a93eac8fae49d933a5cd0210536287d446d6b",
+    "state": "approved",
+    "review": "3f5ac3b05c01c1e5fee809c23666359ed5a0626e3c262699c452ba17f2dc16e8",
+    "paragraphs": [
+      "Medicina en gel de naranja y base de gel."
+    ]
+  },
+  "boot.40eb80": {
+    "source": "9b4d4ed720eaf4f9847175ee205f52c23e579d051752716a08abefa02bdf5e9e",
+    "state": "approved",
+    "review": "8ae3c01f6ba61fe511bc76f8434223f43f8757d30d355d1389e5228f3b9a5668",
+    "paragraphs": [
+      "Medicina en gel hecha con limón y base de gel."
+    ]
+  },
+  "boot.40ebb8": {
+    "source": "be2b013cb497c1ca3cb4642d5e07b633690670ad6c6ece653cbb79bfaab40bc3",
+    "state": "approved",
+    "review": "81c273ee207bf4cde2fe478e7a1dc4957d6f03f1c329208bc8de68419c985ca7",
+    "paragraphs": [
+      "Medicina en gel hecha con piña y base de gel."
+    ]
+  },
+  "boot.40ebf4": {
+    "source": "a06fdf4e11ba0ec4d03dbc98e3cf21afbdb56b61e5758eb69b327b196b83058a",
+    "state": "approved",
+    "review": "b4c3192c299b5be1e3ae5c017e737b26bd305ed47feaffef8a81f1e3b20ba399",
+    "paragraphs": [
+      "Medicina en gel hecha con frutas y base de gel."
+    ]
+  },
+  "boot.40ec30": {
+    "source": "c4c184442861b0d48282d3ebc31f544c3e1928078caecc27fc1bd17e71b11821",
+    "state": "approved",
+    "review": "66f3f0cbd3053d0cb06c9b5c9e0ab94df7702bf4ab031f91c58806a0180f145d",
+    "paragraphs": [
+      "Medicina en gel milagrosa en todo sentido."
+    ]
+  },
+  "boot.40ec64": {
+    "source": "6a6034ea69836ba3b3d842336f9ad5db5e761ece86dbcf94dd3fd23120ba3d8c",
+    "state": "approved",
+    "review": "107f1d5c233f9aaea0da55b8ca2ba7c0b87b535a99dba65234528adb236fd606",
+    "paragraphs": [
+      "Medicina en gel con nuez de cola y base de gel."
+    ]
+  },
+  "boot.40eca0": {
+    "source": "adbc26361463990691a47436dca57cb6e7e4cd1396aea6dbd7acbf603efdbf0d",
+    "state": "approved",
+    "review": "564fc74502992b5aae7f8325eeb57c66098bed762b628e12eff759143045e948",
+    "paragraphs": [
+      "Medicina en gel con uvas y base de gel."
+    ]
+  },
+  "boot.40ecdc": {
+    "source": "8f53147b18dc419660960de7f8ba9ec92934a85333f0c79dc956788fdd31adb8",
+    "state": "approved",
+    "review": "3a23229e8d3f7f827f06fcc074bad2eb4a7dca9564299b0788eda8d990fd893f",
+    "paragraphs": [
+      "Curalotodo: repone HP, TP y todos los males."
+    ]
+  },
+  "boot.40ed14": {
+    "source": "e823ac91ed1285be6fc5ff1d8784f35abf9fc20cc5a04bcd9a132bd69465f7d4",
+    "state": "approved",
+    "review": "36253837ea3b20815e42f3b84471eac145b5cc8352dbd620966790fb90c799c2",
+    "paragraphs": [
+      "Analiza las estadísticas del enemigo."
+    ]
+  },
+  "boot.40ed3c": {
+    "source": "487d6dceb94d9748b886f7810bb8629d357d3d2d693c3d28849a2545405c414f",
+    "state": "approved",
+    "review": "0787638c9fa0e46bbfbf408fd6609f1bc8304fe0dc00c29e92cb8a8fb677ec4b",
+    "paragraphs": [
+      "Medicina líquida que cura todo estado alterado."
+    ]
+  },
+  "boot.40ed70": {
+    "source": "44f5d9f1b3bb340fe130ccef989729508fcd2764610e887e7ebeba140f110efa",
+    "state": "approved",
+    "review": "5dd16880d3acb92c2e252e5c5a19b00203a0207d80ba315ff6c30974b5adaca8",
+    "paragraphs": [
+      "Medicina líquida que cura cambios de estado."
+    ]
+  },
+  "boot.40eda4": {
+    "source": "dbac37855ea3f631c6a706c33beec564114a56cf7c7c955a74d28dd937e5ac13",
+    "state": "approved",
+    "review": "18fe214f048a363673b23054692b8d72fb16d11224a4b74b466e8ef8e9f820c8",
+    "paragraphs": [
+      "Cura estados alterados y cambios de estado."
+    ]
+  },
+  "boot.40ede0": {
+    "source": "60311bc817178940d935dececead9bfd8c772b509a48c82e0b4c08d0e1027a8a",
+    "state": "approved",
+    "review": "a7e0e72374d6cb01f2c84002157bdb0257515b2a4d758a8de2dd7d5011f8df02",
+    "paragraphs": [
+      "1 minuto sin cambios de estado. Ataque -20％."
+    ]
+  },
+  "boot.40ee20": {
+    "source": "9d1dda0c23463a788fa401b7917d08bb871bd596382310ac06799aa6373e508f",
+    "state": "approved",
+    "review": "addde07c812523b1167d9422b06f14dc83dae50b3c5cbd9b49fa48a7f9f39e84",
+    "paragraphs": [
+      "1 minuto sin estados alterados. Ataque -20％."
+    ]
+  },
+  "boot.40ee68": {
+    "source": "d4307ffb99e8baeb01946d4bc8a9667a3f908a84fc28aa4cfff84a004c46a691",
+    "state": "approved",
+    "review": "38110db669e2e995699de4b84e9f30aad17bd48e34411603da7ace2e00396c6b",
+    "paragraphs": [
+      "En combate, defensa +10％ por 1 minuto."
+    ]
+  },
+  "boot.40ee9c": {
+    "source": "9638eb95d5b74ce81c962a4137bbbd5b2b8a1445da20b6fdbd4d6ac0a29273c3",
+    "state": "approved",
+    "review": "c77ace06b686d89f3cfd39dbf2917088862f91493387bd2181b3d77a34d71565",
+    "paragraphs": [
+      "En combate, ataque +10％ por 1 minuto."
+    ]
+  },
+  "boot.40eed0": {
+    "source": "909defc849a912cbb00e1e9a1468913ed55c0150137b3cb6f7c125aa33ddadb5",
+    "state": "approved",
+    "review": "de6fe62d6dd805157e28a3ef1ebecd92529f1bdf8f3d27fe93452c3b12d81c72",
+    "paragraphs": [
+      "Medicina líquida que contiene agua de vida."
+    ]
+  },
+  "boot.40eefc": {
+    "source": "779692735f2904fdadfb359bd9e1153ae24d44e418f4aaac32ef674eab6d21d2",
+    "state": "approved",
+    "review": "c964f91bb870487a12f38f05776bb19f652293ad488c04bb2451883495bde746",
+    "paragraphs": [
+      "Al moverse 1 minuto, salen más monstruos."
+    ]
+  },
+  "boot.40ef38": {
+    "source": "57f4cff3ad95b35e37f36a326e05af7e7d1e80f557b82a598b4a2aee428fb5ae",
+    "state": "approved",
+    "review": "dde759b3906deb3a7571c04f21cd2b1e04c97208de5c18861b136c8171ecf91c",
+    "paragraphs": [
+      "Al moverte 1 minuto, te persiguen menos."
+    ]
+  },
+  "boot.40ef8c": {
+    "source": "f9423682a499f17ae1c249e44974ecbc04dd30d69e55f4a83498d994aebe1da3",
+    "state": "approved",
+    "review": "6d6a0a2e9e8595375fe5dcc7943d71bad3bf02202b342fe527daa800fc37ac10",
+    "paragraphs": [
+      "Piedra extraña que semeja las fases de la luna."
+    ]
+  },
+  "boot.40efc8": {
+    "source": "92ef46f8942680305713a1d6a8c6791f9545d905c43d3483dab832116ce0ffac",
+    "state": "approved",
+    "review": "e9f17e557aade4f636dc6de1311f90f1eef59fc77559b61a6d946f55645346a9",
+    "paragraphs": [
+      "Llave de cobre. Abre cofres con cerradura."
+    ]
+  },
+  "boot.40f000": {
+    "source": "bfb8baabc9602b1a387e4a9f8ece2b359c7c85cdb18eafd3ae5caa4b9956cca5",
+    "state": "approved",
+    "review": "fda7509e95b25e1e541dd439dd4686b488eeb709a11c63609877c98f740a5883",
+    "paragraphs": [
+      "Abre cofres con llave. Objetos hallados +13％."
+    ]
+  },
+  "boot.40f044": {
+    "source": "c4bc412ab88bf87955ad5446ff0dcd2c56a095f503647a88995c422c27bfa4e5",
+    "state": "approved",
+    "review": "7e1cd1536017ff8a05e88ea9e2a020f37dc24ad29465898578381988c030a373",
+    "paragraphs": [
+      "Abre cofres con llave. Objetos hallados +21％."
+    ]
+  },
+  "boot.40f088": {
+    "source": "d0b360225cd969b46811e389a9ddf1fb7c9ed5750ec3b913956733dd4121c8d6",
+    "state": "approved",
+    "review": "4fd98427f4344ba06e957014ed8b269f0d1e776dddf348c9e16808c75dea4b2b",
+    "paragraphs": [
+      "Pico para usar en puntos de minería."
+    ]
+  },
+  "boot.40f0c0": {
+    "source": "3b2fdb3c05de6157fc9d0a139f774c027c48039a66c4ddc27d2fcd85167f7686",
+    "state": "approved",
+    "review": "8b7d9209aa4d6ccd814209077fd04b4cc9e533e8f4940699959192361fada4e6",
+    "paragraphs": [
+      "Pico para minería. Minería +13％."
+    ]
+  },
+  "boot.40f108": {
+    "source": "c06a7d331c5d9ac6a20814985af2b60adacf1a0e2b964fd8e8ea10071ecc7611",
+    "state": "approved",
+    "review": "4ded1806c03b55f913d31dde5558c6c709c800723d61b22b605c149fb29d8010",
+    "paragraphs": [
+      "Pico para minería. Minería +21％."
+    ]
+  },
+  "boot.40f15c": {
+    "source": "2124a587ec0045402ddbae338ec804a470af9696810a1b1f378f7ae8ae40e280",
+    "state": "approved",
+    "review": "7ffe6cf0ef38e196596678debc31979a98e032083849b0a1602d484d441d4bf0",
+    "paragraphs": [
+      "Hoz para usar en puntos de recolección."
+    ]
+  },
+  "boot.40f198": {
+    "source": "8f22e22541c12e523634fdf82635f4fa15dd8c910da7c38aface7ebbac5b2cf6",
+    "state": "approved",
+    "review": "cbb0020980917ee2904dd1a3b45f1cefbab9c1d3ce4947c253fe31108744dbd3",
+    "paragraphs": [
+      "Hoz para recolección. Recolección +13％."
+    ]
+  },
+  "boot.40f1e4": {
+    "source": "3b2998a7698587baaefa5d7968edd740df2d9f8eb4d306bf375c11fd717daeba",
+    "state": "approved",
+    "review": "4cf7229a099fac9d8b81087f8d234052159ca5728c86d8978e41183480e48e27",
+    "paragraphs": [
+      "Hoz para recolección. Recolección +21％."
+    ]
+  },
+  "boot.40f238": {
+    "source": "3862d0fef4a5e70b29eef7737d96bb58ef042b0b66d73341f4c7726608f3556e",
+    "state": "approved",
+    "review": "12cfdc9383157040963135d17805ded64a12831391395038b99c85e9a50eeabe",
+    "paragraphs": [
+      "Pasador con flor de azúcar y conchas marinas."
+    ]
+  },
+  "boot.40f28c": {
+    "source": "d016df06d8f4e3e99db57129cc98642c8d155c9cf08b0fa0581cdf9131e5796b",
+    "state": "approved",
+    "review": "67e66653e53f272a0f2d5fbf78e01e4f65ef28aa2f0271e29a8504b93021e63b",
+    "paragraphs": [
+      "Extraña lámpara: la abeja sobre la rosa brilla."
+    ]
+  },
+  "boot.40f2d0": {
+    "source": "52f6061f62d067b6beaf1222069d4ba5f426a48cfce417e6871eb9ccb8f53c8d",
+    "state": "approved",
+    "review": "d1bad06a47eeb31ece5f85b974b737599e3cfef813a2e25092d4934a703f8a74",
+    "paragraphs": [
+      "Gel al que se le olvidaron los ingredientes."
+    ]
+  },
+  "boot.40f2f0": {
+    "source": "fe3dec4b9b0ef0c9fe3a405a1796d81d2d7f5fb3c7cfcafc7568d5f868e8ccff",
+    "state": "approved",
+    "review": "62c44c731edabd557d19803bc503c6e0f8361808af20c029338d0f09ff10f773",
+    "paragraphs": [
+      "Basura."
+    ]
+  },
+  "boot.40f30c": {
+    "source": "d27fdc6d38ca1e55aa5ef1cbae72d4fbd487744872b56771729a7ffbf28848ce",
+    "state": "approved",
+    "review": "505c4e97c78d5048c585dd68db60c1011700df1e20cec8d200d34705bc68e25a",
+    "paragraphs": [
+      "Queso con poca humedad."
+    ]
+  },
+  "boot.40f344": {
+    "source": "04500af4c4479939675b0b86c6ae4368a6711bfc5d7c1ecc79134c9659be91fd",
+    "state": "approved",
+    "review": "921d007964d074a53cbb7ccc3b1e405296616b0486f889e4b6169640f450b061",
+    "paragraphs": [
+      "Piedra blanda. Se siente bien al tacto."
+    ]
+  },
+  "boot.40f39c": {
+    "source": "eab429817dfd71af45a9f2b10d7d599698ab2f3ccd401676cfb4c8353044dde7",
+    "state": "approved",
+    "review": "f3993cf9df8f83988388f4c5e685b9a6e7505f620e46f151857967ef6e974f18",
+    "paragraphs": [
+      "Filete fresco de Wonto."
+    ]
+  },
+  "boot.40f3d0": {
+    "source": "885c1880902717a7f4c03b5c5d0cf4e4c3f8a83ace65664e943b61fdd46e68e9",
+    "state": "approved",
+    "review": "ccf60dba62d0a7bfada967498676f7e00f0908088f6d2c5f05ab56d0938b31e8",
+    "paragraphs": [
+      "Pollo aguado. Tan soso que no se puede comer."
+    ]
+  },
+  "boot.40f420": {
+    "source": "86340cbae5ecc029aafd375805dd8ad9a9b9cb6d62025fb9571efe918a18ad48",
+    "state": "approved",
+    "review": "dc3d6362035b203d433470ecc769ab0b8073734859da19f1ee6358c964902fc9",
+    "paragraphs": [
+      "Colmillo de lobo. Bastante resistente."
+    ]
+  },
+  "boot.40f460": {
+    "source": "935d13cb6d4ff0e6b651a142f63705734739ec569850c94344aad8599109a9b5",
+    "state": "approved",
+    "review": "a3a0d83cb46b94b3bbb5e4dac0a975a39be10ecd3ef3c5996bac6d0d864e07e1",
+    "paragraphs": [
+      "Colmillo de Elenossus afilado y selecto."
+    ]
+  },
+  "boot.40f490": {
+    "source": "e77a54cf9ad4b55cf37a20da6dd10c41e0e83bf89cfc81aaca3b6f545b3d8d0c",
+    "state": "approved",
+    "review": "4d917058a2309a3c59a1e0996cd75332edf18fcf167e8f4c3b916e854badc8c8",
+    "paragraphs": [
+      "Gelatina que se extrae de un Otaota."
+    ]
+  },
+  "boot.40f4cc": {
+    "source": "24ea68cde421b739c744380cb669605889206ade6f66a5c14ff42405e0ad6465",
+    "state": "approved",
+    "review": "635a43f5d7303d13853f07311a96feea44f3c7c8452fe423bf6187984809d56a",
+    "paragraphs": [
+      "Pico con forma de hacha."
+    ]
+  },
+  "boot.40f50c": {
+    "source": "71613aba32a0c903cd1361d2befe838a109d7e008a8cc2d0b604b991269e4780",
+    "state": "approved",
+    "review": "ff517304456073ab9548ddb2de89bf77bca0cf01b749bac42e9eda8b3c1200be",
+    "paragraphs": [
+      "Resistente y afilado. Un básico del hogar."
+    ]
+  },
+  "boot.40f548": {
+    "source": "c6e7734e25caaf8942e942bb4ba8caefc04c2aed1c11e5d3a0c39ddcfd10e47b",
+    "state": "approved",
+    "review": "fbf1c5d0269d44817a3b170888c5ee1a4b0534a92f5c0aac5e6f8ed46e66b45d",
+    "paragraphs": [
+      "Pollo que arde de picante. No apto para cocinar."
+    ]
+  },
+  "boot.40f598": {
+    "source": "d82c99df276dbdfa0ad51eeab03318f9c9a3b72459bd2b96d807fd1f4f9e1df0",
+    "state": "approved",
+    "review": "0440ae81a28c0bdcb57bd24fe3d3bc79f405a45202c675e37b9ec0a6ca37ba06",
+    "paragraphs": [
+      "Lengua suprema: solo una por cada varios."
+    ]
+  },
+  "boot.40f5d0": {
+    "source": "eff8f1af990ce4fcc4e94388692210ab8afe54a11afc09f69dab0685b6bcd346",
+    "state": "approved",
+    "review": "8dd302d8af79b5d547621c23d2367e6a51c6312d0c2e13024bc6cdfdc8e007ec",
+    "paragraphs": [
+      "Caparazón de tortuga."
+    ]
+  },
+  "boot.40f5fc": {
+    "source": "097faa91021910c4b06eedd7a729ca04710739aea2dfe8a504b7bd937569528a",
+    "state": "approved",
+    "review": "1d450884b418381a2b3a4b4a0bcc3b0ed649c2679824b2a4861af9455a7fdf66",
+    "paragraphs": [
+      "Espina de cactus. Duele si se clava."
+    ]
+  },
+  "boot.40f62c": {
+    "source": "3cdf4361496bcc997051e1db7ddaaced6f22c2107b6bb8fd32e1b03378c9ddad",
+    "state": "approved",
+    "review": "c747b8e80347c22f774c700db1192688de37fa2626f5140926e3cf3fcfb143cb",
+    "paragraphs": [
+      "Lleno de vida, se retuerce. Color de planta."
+    ]
+  },
+  "boot.40f68c": {
+    "source": "50530a6d1c02e50058c65fb73b676e6a5782a19ecb66da9ca51cbb4c0fff966b",
+    "state": "approved",
+    "review": "734ed0c6b7fea45ae93384aa4fed7adb23167c66f33c170eca869b85ff81fd01",
+    "paragraphs": [
+      "Semilla de Snow Treant. Los animales la adoran."
+    ]
+  },
+  "boot.40f6d8": {
+    "source": "f0b8d97eadaab2080d15bc99979b87ebf137d71d7e1a6603dd4de467285a1d5a",
+    "state": "approved",
+    "review": "ffac5d0dd1bcbfee030dc5430cb9f077038f359bf2714a6584c6264cc280aa57",
+    "paragraphs": [
+      "Trozo de estatua. Podría pasar por un guijarro."
+    ]
+  },
+  "boot.40f72c": {
+    "source": "09eb640d440e47a9022435bc3945eed4045bc086eecc9d51949d83e98c9d69f3",
+    "state": "approved",
+    "review": "c2c4a3374f4e7a389fbdf42f2ee578d7dd40bf42ec6a9259fbfadea82f6ef450",
+    "paragraphs": [
+      "Flor de aroma suave que anuncia el otoño."
+    ]
+  },
+  "boot.40f764": {
+    "source": "044be0144d88a81cfb935af504544bcb11ea20e4f0ab127de23812eb6089d734",
+    "state": "approved",
+    "review": "70068bf3a870f9beae4fdfd39962b479169665899ebe96e3be5c23a75632d28c",
+    "paragraphs": [
+      "Cerdo supremo. Sería un crimen picarlo."
+    ]
+  },
+  "boot.40f7a8": {
+    "source": "49e919aa909a24b1f740b1be41212a8573c2b76066014db4fb5e7fb22478e8ba",
+    "state": "approved",
+    "review": "eb8d1369fb868dae6ba3fa70cef702d760a540d3d2b805079857c9c1d84e0a48",
+    "paragraphs": [
+      "Res suprema. Sería un crimen picarla."
+    ]
+  },
+  "boot.40f7f8": {
+    "source": "e2afa8b69cfbc842afdfb42253d92430df6fa97d63cb9c92e144b9f1cbfc4eeb",
+    "state": "approved",
+    "review": "927bb233d732b4e249385c7bcb8c7d085358ab2d7f9b94d06bee6804501e88c7",
+    "paragraphs": [
+      "Tentáculo con púas. También útil en medicina."
+    ]
+  },
+  "boot.40f844": {
+    "source": "3244f9689e896486a344f7767abf3b1dff7aefcf8199eb7b2a50c9d75f73b870",
+    "state": "approved",
+    "review": "307e92d41a155cf9903c83defbc83e2f2b1b9bf817d40276b48bf3eed406d739",
+    "paragraphs": [
+      "Sangre de animal chupada por un murciélago."
+    ]
+  },
+  "boot.40f884": {
+    "source": "adb104aa784c2ec2fcded9a5bd5728311cceef7d132a3bfa4838870dcfe6d987",
+    "state": "approved",
+    "review": "988cfd25aac66f81d436453a5f4e928d595039505e65f1903fc5b42910b01397",
+    "paragraphs": [
+      "Aguijón sacado de una Killer Bee. Duele."
+    ]
+  },
+  "boot.40f8d4": {
+    "source": "6f173f27857c0d8c830627c22cdc80a6ba1f5d6b3d4f445fe4841ab56e53e126",
+    "state": "approved",
+    "review": "2dee946b2ac6c2b1f76626f7648cd91cc64efe3a1051270a4a3ca3a3d23ed58d",
+    "paragraphs": [
+      "Hoja con forma de ala de Petit Puri."
+    ]
+  },
+  "boot.40f918": {
+    "source": "8caad6b266b4eeb1915be461205330305bf1c6c081ca3bf55a058ee1068e83ea",
+    "state": "approved",
+    "review": "9cc4a91e0dcb991f5396c483c1794f5e3cc9aad01a90a0e0709b9a63c9cf65ce",
+    "paragraphs": [
+      "Sangre de murciélago que arde y hierve."
+    ]
+  },
+  "boot.40f954": {
+    "source": "324c8e47a6bacaa77d675f612764c81f93ee41bd090d2c26aaffb1ee07ec4b96",
+    "state": "approved",
+    "review": "69b6e299639b741f404c9106776389171d716f0ef61cea1cb8c02c14be135620",
+    "paragraphs": [
+      "Tentáculo rojo como llama. Quema al tocarlo."
+    ]
+  },
+  "boot.40f9ac": {
+    "source": "8c0573b0fb988f1b7b21898ecd59a358ee51a7b21287a958a221268c5d20992a",
+    "state": "approved",
+    "review": "5a7d8a9cc8a8943f83aae8499cc0917e545095881d38ddabbbb3ea5c66a273cb",
+    "paragraphs": [
+      "Raro bulbo con forma humana. Uso medicinal."
+    ]
+  },
+  "boot.40fa00": {
+    "source": "e01da47034876353b66ce105dadeb27cfe7f0b90fbb38afb899481d2fe296c94",
+    "state": "approved",
+    "review": "6bcb02bfe337608f3aa33cad055e65fea533ef2baa57efabe134e949c1f48fa8",
+    "paragraphs": [
+      "Lleno de vida, se retuerce. Color roca."
+    ]
+  },
+  "boot.40fa58": {
+    "source": "dead28cf749bfc6b12b8b93ef16d1be4f1c60428e86d1ccf23908cd3941fc350",
+    "state": "approved",
+    "review": "40e4af8e2a94dd8de9632f14843a817deaa31e528929ddc1002ae9e8b17f6a73",
+    "paragraphs": [
+      "Trozo de Mirrorgoyle. Parece un simple guijarro."
+    ]
+  },
+  "boot.40faac": {
+    "source": "432e36d655080b353faeabbd1307da5c34a4064e86ebe3e55d6939cc0e5dfc7d",
+    "state": "approved",
+    "review": "9e9d403f07085b41e4829885ee4d090b97af87b5b4a7c14160b38822ddb12eb8",
+    "paragraphs": [
+      "Semilla de Treant. Los animales la adoran."
+    ]
+  },
+  "boot.40faf4": {
+    "source": "28d234bd5062f87c9b31b38621ff6411d8f18ace0def8f551d52d1a9580fa515",
+    "state": "approved",
+    "review": "a7851918429811425602d64d127c38fc56725ecf4b60ed88e0abf8793fc804b3",
+    "paragraphs": [
+      "Ala de Garuda. Fuerte y flexible."
+    ]
+  },
+  "boot.40fb1c": {
+    "source": "0548db3478a17ae6626bc79a92f6118d75e50cf5d607a0432c8b3fb5a2d6c941",
+    "state": "approved",
+    "review": "863b4462d61ec2c20527a2ddd5fafafcf8008f9ad7f8ae45ed58f5c269a14267",
+    "paragraphs": [
+      "Planta de hojas en forma de aguja."
+    ]
+  },
+  "boot.40fb40": {
+    "source": "0606fb49a66e7871ce920604b5dc3bd5b2712a9120cee12ca41bd92a55ccda02",
+    "state": "approved",
+    "review": "f9a6ca3f228981758c4d00428cdd5aa67452f5c5fedb528b2878ce1d185a9bad",
+    "paragraphs": [
+      "Animal peligroso con pinzas y aguijón venenoso."
+    ]
+  },
+  "boot.40fb74": {
+    "source": "cd9a760a73c2936769b69333b5022c5ed3f8c6511917648f701db2340600c84f",
+    "state": "approved",
+    "review": "9c0c5ce69eeb8a223179d29be96abddf61cbb8e82e08b04c0c9927c8a4586647",
+    "paragraphs": [
+      "Planta que crece con la humedad del aire."
+    ]
+  },
+  "boot.40fba8": {
+    "source": "85f57a7f3d3b08d013474f1372764adf625cdf45fb22e03228a1a5cc8c9dfd9b",
+    "state": "approved",
+    "review": "c38752e0084ddd0f36da8ced48c37daa54ac51cc18fe7cd99447f1e6ec05c4c7",
+    "paragraphs": [
+      "Planta para curar heridas y enfermedades."
+    ]
+  },
+  "boot.40fbf0": {
+    "source": "f9e9879cc28f25f01528dee77219ab58abba33d0c26c990871f5ba79a5f3ec3c",
+    "state": "approved",
+    "review": "adffed5f641639429de9733c53f2d58043d8244a67575532c71133f45f3686a4",
+    "paragraphs": [
+      "Raíz de planta que da fragancia."
+    ]
+  },
+  "boot.40fc18": {
+    "source": "5c9aa8d571805274fe1cb2b03439d39b4181d09a53a0e226dc4fe5096e2669ff",
+    "state": "approved",
+    "review": "7f3309dca1b508071e64ca4644d5b5dcd34037e52279b09c608463d88fbf3e80",
+    "paragraphs": [
+      "Cuarzo con hilos de oro que guarda luz cósmica."
+    ]
+  },
+  "boot.40fc5c": {
+    "source": "02ca021992c0b29be37c8d06ee04fd3258d5ad45b8e66b7d2b4e55df27442c52",
+    "state": "approved",
+    "review": "d2e04cf3a105acbf20061205fd25b3e7afa235460e02ed881a169fe29e479d27",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fca8": {
+    "source": "1e03765c31fcfaa9c5942cac98e8b44a25308c086fa523b8e77ced9eb9b5b7bd",
+    "state": "approved",
+    "review": "35c960842321f8c61a9b41a847197331ab7a6c0045ed6818f86a224d2fdd756d",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fcf4": {
+    "source": "fa458f4966817614e347899be3af90e3ee835f2fa32c03921fe3ac322b7c6a38",
+    "state": "approved",
+    "review": "5205a033d4372a92cda7b56c0832c7d0cd5f56768f1103f4c223863cdbd9fbdf",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fd40": {
+    "source": "28be4592f582fa98dce416333eba0df83260bf81c19decbd860595f17dcdc0ca",
+    "state": "approved",
+    "review": "54e1e85f0fd555ce69cbcb3ea261e1eee468bb19ed4122ea956f1199deca9243",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fd8c": {
+    "source": "ec5696af720194b00f7b056751e09fcb67debb0826c03e0ac1588883cc233985",
+    "state": "approved",
+    "review": "192761d125a9e83510c7058cd96f4636470a00ddffdccd53bd8766631823efab",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fdd8": {
+    "source": "b479d87b0078fd679297ecd663ae012b67e6473b527f7f24c8f0bd985ca589f2",
+    "state": "approved",
+    "review": "f3f4b7c2e77630eb14064e7953f7cc340767e04c2660bb5517ffa49125308868",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu de agua."
+    ]
+  },
+  "boot.40fe24": {
+    "source": "21396c11486e67e702e268766103e18a22a6afd3116fce1c3db165c157cce0fe",
+    "state": "approved",
+    "review": "ad6270ce1cd168dd65c23a220d84806c686241181681b7049f27b314eccc516f",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40fe70": {
+    "source": "bb1a903a9d05e1891e280f554c8f6f6077e84a2e66c03d85e25c312e473d7b5f",
+    "state": "approved",
+    "review": "f974051e7f6e4024eca8fde73230d5a3aba12bf18a51c9583a2283c8f92d423a",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40febc": {
+    "source": "9f621387ddf75589b95067dc0fd9d7203fbdf59b00af91b0ea451530da7b16c0",
+    "state": "approved",
+    "review": "3822545ab63cccff397c743e8a9cec653b9c3febdae4fe13c511083563b10dd9",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40ff08": {
+    "source": "bbb40fed14f9bf0a116aeabab8c7428f1801d3d10e2c12864c2d084bc778b08b",
+    "state": "approved",
+    "review": "cd626f8b9772d90d9e5a652e0c6a37085cba976414174b3f3a8e85d172804e06",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40ff54": {
+    "source": "e566da2e59efb06e5054e1f48d29a45a9b9a036c0810fed318634618f78d48aa",
+    "state": "approved",
+    "review": "567f39b7f98d4d64ecc54a9f917aa213bdd83c90df1d72ae7171c44a76aa6c03",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40ffa0": {
+    "source": "6666a4c3c2fe1fd658ecd7e047d33f5507286421937e383d775e17c10bb6226a",
+    "state": "approved",
+    "review": "9836ee2bcc3af317cdacd1ac6a9d93d379027c6f727b20cf322c8d49daeb6a89",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu de la luna."
+    ]
+  },
+  "boot.40ffec": {
+    "source": "b7178b40c6cdb9d10fe64b56ce49c5edf529e6cd417fa88eb87ccc7a9868a5a4",
+    "state": "approved",
+    "review": "ea93928cde80ca5b15a307407afd87f0faad5197ccd815053feec32e4c8171de",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.410038": {
+    "source": "e8122ad9e729033b19349fb94dc9714ea2b05ba731ebdc71a6a2df393c5b21f2",
+    "state": "approved",
+    "review": "2dbe57013ffe1c63e0bd796defb7ef8accf2b3f5cb1b3f8d32d27bb09158b75d",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.410084": {
+    "source": "41066ca8b1e8212ccd588fea5ff457b53009d442265c0869e4564855d7d9e9f0",
+    "state": "approved",
+    "review": "035b47bc358b83ed97e4a32c70deee7c51476952688a1821ea83d2fafebb27cb",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.4100d0": {
+    "source": "8fd49ee300fd2ae9a7fa08e94d7da0ffea3f55d2076915b0eaeacedccda750f7",
+    "state": "approved",
+    "review": "51ca12cb8e03754537a216da375591110e7385ab9bd810b1843a2d8c6940cc00",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.41011c": {
+    "source": "8a9617d653663056e4feeb86de511ae64717d17fffbd778f402c875f62b27f59",
+    "state": "approved",
+    "review": "82d2e4aca5ffab32bc00d902d812e6e585b2dc6a22ed70282f2a051fe5286b17",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.410168": {
+    "source": "4f38c4b36b240c09a806fb8f2d686c19cb03d79735c3a40632540644fc77a15a",
+    "state": "approved",
+    "review": "00f3176da4885010bc29ece2c2ce82b6bdab91cf330339f145cefafdd96b6308",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu de la tierra."
+    ]
+  },
+  "boot.4101b4": {
+    "source": "4fe985af9b84c48a16b02409c216d88213de005dcc6f7ca50f7658805c1f0ccc",
+    "state": "approved",
+    "review": "8dce4df861811252f022cce29f7c46dc3ea13fad8653cff197f5813ef3581186",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.410200": {
+    "source": "541cd678f5a7609a24c0248b54312e69565888b04e2a2eb7a3bc082598ceb512",
+    "state": "approved",
+    "review": "25d794b8030909bc6e9e10c3ecfa40f3301c8b7ec99b33551ddf0de2eb53767b",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.41024c": {
+    "source": "4f4e1916c6cb99331211d8d5b7ffe0b6ce6c5bcb97e888c532c54a82840eb1b3",
+    "state": "approved",
+    "review": "8e0428b4de4975e6627e529ecd720c93fe6a81670e89440d7cf41faaf8da05a7",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.410298": {
+    "source": "27534500f91f514b178ae1c54f2a0292e8735d5fdd506c020778b057c7a8b3b2",
+    "state": "approved",
+    "review": "ecab34b7602eba7be844fabb3d3bd54d73711b0ed4b2a41ec8f93464e54fecd2",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.4102e4": {
+    "source": "457437e49af5acfcf059adf207dd865849659ea479f07437c782bdd30dfbbeb2",
+    "state": "approved",
+    "review": "39a70f3945961db1a2b6d428553cd0097c9adc6b10b7a2ecadc7d84906faa1cc",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.410330": {
+    "source": "6f0694b69abb6d8c0e41b7274a1ac4768470606af941ccf77a591deb49e383ee",
+    "state": "approved",
+    "review": "cd8f168162ef17075002cbdfa48fc6458c3db070035d09c31cd63f6da1bc2584",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.41037c": {
+    "source": "2d17e79f0ad5601170e3a02c96d09eae6387200f0e7c8992d72a2c9623042c9b",
+    "state": "approved",
+    "review": "b598ae2dcd70e9ec8a17df1d8b1ba414483a1c61398fff30ac68f27b53d77257",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del fuego."
+    ]
+  },
+  "boot.4103c8": {
+    "source": "c02796b59ea9e2476e24459a66481c059a35546396129d711bc3e13d0faa2f86",
+    "state": "approved",
+    "review": "ab1bfa9116eba312f43beccb9b3e16e3992e6c15f82bb820b6b0ae519b89a734",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.410414": {
+    "source": "f4e97ef51f8ef5dd568881aadd2b0124647c249521aa74449fa6cfefabdcec47",
+    "state": "approved",
+    "review": "7681e2b6bb455dc6404cd578077c88b43b3fe27e99503892197e8a2f5e7bf7a1",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.410460": {
+    "source": "c0d04207d539703787339047de8a646d466a0f201903868550406617ebbd676b",
+    "state": "approved",
+    "review": "5ccba889aa169da6597b98f381216504316017c47553e8503d99c70bcaca67eb",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.4104ac": {
+    "source": "ed9e3f050cfd4dd35cba9f55711291de0ec9b3527e66771bd16ad78aacf0ad79",
+    "state": "approved",
+    "review": "007f02b30927926da45a2db711b422c7d28adda00efa39fff3f18cf2a1d10c77",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.4104f8": {
+    "source": "b1c3b07985a7a2e48b753be6ab6fe0af785cca49b50196aecdb64eacfaea7d1e",
+    "state": "approved",
+    "review": "f08852970105dc65bd7c20360ba805da9be833a9f7d8781f391ab9e06ec1b796",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.410544": {
+    "source": "cea9a1c33fd3b1f66132466c28ee219a817aa2da86501466a787d20e07e2b565",
+    "state": "approved",
+    "review": "90065ff30afc43f6f2976d0d092ebf6f45c059dddc57a44903284af80b637a97",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.410590": {
+    "source": "61af8826b06c776f94a331d7f8d97226abc4b8670a4a82911d5116bd5c100599",
+    "state": "approved",
+    "review": "2f4d03aa9f09d76d5ce25d70cbd9a0aa6e4c320986f1eafe5fe3af36c35cdfb0",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del árbol."
+    ]
+  },
+  "boot.4105e0": {
+    "source": "1dfe1c982dc054af9da90580b6a831f58f3d59fe269ca1e01b3008dc6f60da8b",
+    "state": "approved",
+    "review": "ba80dc41bec5be9dd1893b5a36223c1e455b74460f8e7c995425033778d61442",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.410630": {
+    "source": "6486b5d5dcbf3083320c2ede04d38b05d82051c6b11a397ac89bb46b52981413",
+    "state": "approved",
+    "review": "c3d23f98567b51b0e615716a30d95fa62591f643cd565c86e05b3a92279d9ddf",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.410680": {
+    "source": "235f32db830cd5664211f1c7026f060faad673dbcc82666794d26a48088526e6",
+    "state": "approved",
+    "review": "c796c1c8ccf53c76b190dd4921bc34bc3e90f838ebb4614205df8677447c72d8",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.4106d0": {
+    "source": "f6188b468c486607488b503043e7f86a7db43905f911e6285d5f24567bb8e32b",
+    "state": "approved",
+    "review": "7c66e72fa5a2ece94d1b4c61e1609ee9bdba35c2515c7487a92de45181d43544",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.410720": {
+    "source": "356b20088d4603988b480ad9bad46cbc9c98a05c75987ce9029832659934e9a0",
+    "state": "approved",
+    "review": "c98717a2031e4728038b7ee2f07e42b548896e8a7c0ef8a8ed1c9681199f1804",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.410770": {
+    "source": "d006c84ba0787f3962abd9f367caa430f72b0220cd50aa18dbb662c66fe290ce",
+    "state": "approved",
+    "review": "b73507091308a9605a002396c0fbbc5beadfb621ed454044c170585a2f752240",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.4107c0": {
+    "source": "c642a38ac3252d9c16732965c5c53dc35d1f3997bf2543ec0202928b1602f041",
+    "state": "approved",
+    "review": "fb58e2e227bd92894137fa425b63b1e8a76f78c87f89b8b8c35cbfc4fbcce2bc",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del hielo."
+    ]
+  },
+  "boot.41080c": {
+    "source": "185d9399a9ed01ced9841dd7375e02ed447dc22fe48ac1c62a8d58e73c325b56",
+    "state": "approved",
+    "review": "2cd0d4f78f47424c1294d354796886e8a5cd76c20c952371366c722e8987c5ef",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.410858": {
+    "source": "ab98121c4969adf915af4d810dd4c785e63a077d938fe1a09d1065bee567d85e",
+    "state": "approved",
+    "review": "9edca8a7a6b75a838f11d054291910ee71a24ad5bd04234d8b21167c257bb8c7",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.4108a4": {
+    "source": "8d085b43bd6f7ca1bad4b489488a908d3f9123d67496f5ed3536b844c4c6ad15",
+    "state": "approved",
+    "review": "18471055eb1e41a5affcc5b812c9040e5213c0a429b2ed0b4b3e8943a3682e12",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.4108f0": {
+    "source": "7bf8102ae25863d8ed196bd4c58a207aee3fbb26110e29aa7d929c28dc835dc7",
+    "state": "approved",
+    "review": "77ad6eba0209e15c1e1c6d226186064b5ef6b99f75dfb84e4c096de917e95af4",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.41093c": {
+    "source": "e2afac8aae6279ff1187253cc03ef0f820a8aa9aaa5aa2efa59898277ea15065",
+    "state": "approved",
+    "review": "a8d687c298c462fafd1ebe09f10d87d82929ab1c7f888cb06496ac46cd930fa3",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.410988": {
+    "source": "4c50cb9f2d6929977853b1268b96260690ba489f6f78ccc87bef37202caddfca",
+    "state": "approved",
+    "review": "130beeac1626bb569fd2773536b2e8b6c0ffe2d09e94fbdea0cb190889aa4ead",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.4109d4": {
+    "source": "0cb3e4210332a5c2da8e53bbb4fcde452595289e9e212031da4670d1fee33753",
+    "state": "approved",
+    "review": "1a1d57d51f45fe12fbb250836497403411e1795bbf2b70498cac2173648173cf",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.410a20": {
+    "source": "10dc4d8388bb743c7d4d5881a981572da3c45fc0560d330f9759923e254f32d0",
+    "state": "approved",
+    "review": "6b5e79caf67b7a522651fc2671835b20b0b926cc25eae24ef7cc66c97584bae1",
+    "paragraphs": [
+      "Trozo 8 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.410a6c": {
+    "source": "4816a5c7e81b0365a0d91a3a7700f5fc40011655d960995607ba88944a6ccadc",
+    "state": "approved",
+    "review": "864e0aa3cced809bacfc1f6ad54d5d9119e12d801c436ab8222a32f15ce711f8",
+    "paragraphs": [
+      "Trozo 9 de tablilla del espíritu de la oscuridad."
+    ]
+  },
+  "boot.410ab8": {
+    "source": "ddff2fbfba1ddeedec6d7768ec898e155fc02f6790d9237e9ca69d291ba7b2a9",
+    "state": "approved",
+    "review": "bec4f6ddf1eb39dc311497409320bbaf2eb81c0b257ea3af86d62cfe9cf110d4",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410b04": {
+    "source": "f16888108a491f20745a6527a584c4105eba4fb0dbee5ff18cc0da8251e29495",
+    "state": "approved",
+    "review": "b04d3fd0d5ea1ec1bbf762463095a25102560f1fa86719b02e0ff5c342e25840",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410b50": {
+    "source": "561abead12e0cf772be15501df42213099e25c124ef572fa27efd4d3f9ad83db",
+    "state": "approved",
+    "review": "f18f27430829a952584e880a92e57378aca30ad480ab2d26fea3c991ad8a136c",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410b9c": {
+    "source": "f6f82521635367ce657601016848338d7ab47fe7e228fa13a13ece33934b96be",
+    "state": "approved",
+    "review": "920554841b8992dbd0e968cc2be37789e211f5694a59500e5ab306a20a034cdb",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410be8": {
+    "source": "03e5ed7c560a2082f1cbf14d31987f18c1825459d21a685dde29bd707748e1c6",
+    "state": "approved",
+    "review": "68f46419da227985d3f882825316f8c38b4684b100c1968008539872e7129723",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410c34": {
+    "source": "9657bfdf2730529bca329dc085aa7599f1e9e0ab25ce62d9032d24e252d11743",
+    "state": "approved",
+    "review": "4a0569d72c51b44d1b2b1f4f2d57bae4bda74514b20a3364552009deffbc8f2c",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410c80": {
+    "source": "dd6347940ea832db93143d169c6698cbe23f7bb07b31f8ae6d4d6e9e55689469",
+    "state": "approved",
+    "review": "446001ec5691d789b3eaf24f9a1035768e2cbfb79a004e2e5b8e8fd40a4cf3d3",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410ccc": {
+    "source": "c307ee99919d853b2638c815475ed3883a1b4db3c07c8bfa3c8ed5ad50882274",
+    "state": "approved",
+    "review": "78208c0d886051b120bd4cb4d06d46dd20b53bc6756bfbca1bd3af82f129fa24",
+    "paragraphs": [
+      "Trozo 8 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410d18": {
+    "source": "1710d55247e89a673acec61a200ada7098b6f3d28ff3fce62794f5a8eb787b7b",
+    "state": "approved",
+    "review": "308c52041dc003de4901bd09cda1512f27975d1577f0efe7ee2dbc078b9271f6",
+    "paragraphs": [
+      "Trozo 9 de tablilla del espíritu del tiempo."
+    ]
+  },
+  "boot.410d68": {
+    "source": "8d155e27c9ae4f50262e6e9ea2f18f29a38955509ab292a74b5640090555ea3f",
+    "state": "approved",
+    "review": "9656213e8cf0793ede66749ba62fc2129cdead9d21136dbdf805cd665aa52589",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410db8": {
+    "source": "a6dd4ed427472c739c303b289143ee58988eda0f1234f3f99a645a037e60a361",
+    "state": "approved",
+    "review": "ee3040b479f26880b99a205ebfe73f0cca1b24f22975c3082932dd4547302441",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410e08": {
+    "source": "21d83a31cf1b1fcf19931af1b58926d80e58dc6719de8ac48079c0e30cfbd744",
+    "state": "approved",
+    "review": "3206d70b7aa80a58790a6e6348035a1538d46647b2fc364d0cf0bc70d2cb6c74",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410e58": {
+    "source": "687bb14d5cc8b71758dd760e4f7ef171f57e51a9b4d333713bb6ce4863e852ac",
+    "state": "approved",
+    "review": "aa29088bb5f2c1cf13e8e86d6a5643b6157603813c7f540f90321dee25db7bb0",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410ea8": {
+    "source": "460bd332867d9843d00810125f90c2f062a16ded7cff6e0bf091e3607babe55c",
+    "state": "approved",
+    "review": "eafa2bfc9bb4893a75cd1dd408a62fafb8749c75f34af81e68fc18ee295c9d77",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410ef8": {
+    "source": "8025b8e32aaed11eb293f31aa15a1bc2e86c33c66dffefd93f745f11064a8e39",
+    "state": "approved",
+    "review": "0099b798bad036590dbe3bf434d4a864f620bf689087b808dca7bcc32e28077d",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410f48": {
+    "source": "ec0d6fc85c7d1708139e20b57792ba8c1cc21a54647de786c875beb771d809ef",
+    "state": "approved",
+    "review": "c5bdea3ed5d7924fc8ede40ef01824a9bfa52999bd379b1586beaf22468fd6f5",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410f98": {
+    "source": "8e7919c79277cc992cdc53e139d27a73da4d64d4b8315df078fc738b6b98d1e3",
+    "state": "approved",
+    "review": "59602ac3706d4ee4154c6cf88f1ffd7d91087c18f7d64747eefbb557753cacfb",
+    "paragraphs": [
+      "Trozo 8 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.410fe8": {
+    "source": "82a80dbf52054da022bbaeb633f03ec0514c0200ca1a827d244afab661acb165",
+    "state": "approved",
+    "review": "ef15bbfa89b7aba22c4bd878adbfd614169f72ca6da7a16c12722868fd5236d7",
+    "paragraphs": [
+      "Trozo 9 de tablilla del espíritu del rayo."
+    ]
+  },
+  "boot.411034": {
+    "source": "be9e62aba2bd7c31a1210717b3627214789c367091b88b795e690b93a20d4250",
+    "state": "approved",
+    "review": "23b16c5fbb92e85b2ff7cd86bb6ac185b61cb46ac7b0d1a9498751549664e556",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411080": {
+    "source": "009ca72ba4edd9251f7462f36cffd403c144b45bae90c27cf5df639755436176",
+    "state": "approved",
+    "review": "191f0fa6734abcb0630ddb11229355a4d8e38d51d2eafe6a97f4987ca3fdf2f1",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.4110cc": {
+    "source": "bde1689335c238ec274524fa204bcd7d459e627d07f1a2cf892e6c98ee08785f",
+    "state": "approved",
+    "review": "9dffa527d23e57093a559cd60990528c7c7cd48786bf14219bf3a0078525ee79",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411118": {
+    "source": "d7090deacb0d8a04bc0c68c9b0d487d78f2592b9a570a839d4506af4b77ba524",
+    "state": "approved",
+    "review": "3ace1aea11e5ea659040be03f9b928e56a8290475308de22c1f6add50860167d",
+    "paragraphs": [
+      "Trozo 4 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411164": {
+    "source": "f9d13d2871fa740ab35124bb0d0beb86c43434a401c03f4e176c9d56ce631e25",
+    "state": "approved",
+    "review": "843ab8fd07530b426b33bc56c0bf02e5767e48bbfb80b1b5ae506beaf9afbb04",
+    "paragraphs": [
+      "Trozo 5 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.4111b0": {
+    "source": "51202735e93508692778f56d9eb19bd3fe3176cc5fe387520473c26895ceb856",
+    "state": "approved",
+    "review": "4fd275d5026533da75883ab2c2758b25a29e394a29110066bdb53357c43b1c2f",
+    "paragraphs": [
+      "Trozo 6 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.4111fc": {
+    "source": "6eea3aacaa77821447a3b40cf70e85ce8ae8dce249b4f513fdc6085c0e61fdd3",
+    "state": "approved",
+    "review": "89476121233dba6c898bd4aca9d9d7ef8e709a7959560b304421cc3ceeb4006f",
+    "paragraphs": [
+      "Trozo 7 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411248": {
+    "source": "34dd8542d05dea735bdaeb1d159d0c97093342f1e2fd3dce85ff15ae84a155b7",
+    "state": "approved",
+    "review": "9d7ef3daff7457e48acd83390cccd00a77b30f882ce6529d76fee45f3ad14568",
+    "paragraphs": [
+      "Trozo 8 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411294": {
+    "source": "59fa4cbf483d5d12a575897a0eba8dcc8c32feb9f4c0d0011ead413618ba698c",
+    "state": "approved",
+    "review": "a091f3f6071ba2c5997ab5c7dea5245d06a8e8d983b961eb82fd86e6e27840f7",
+    "paragraphs": [
+      "Trozo 9 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.4112e8": {
+    "source": "c42126ad2e2f34a1dddbb95d7c969202ec168aa033a1abf582d0a7986ade61e8",
+    "state": "approved",
+    "review": "5e234924057f829db7de0d131bb9af81cbd86522c70273c4b116bbb8dc17a743",
+    "paragraphs": [
+      "Trozo 10 de tablilla del espíritu del origen."
+    ]
+  },
+  "boot.411338": {
+    "source": "5f06951088992c3eb416f2411a550177d7fb4f27672d0706711584d7c920d1d6",
+    "state": "approved",
+    "review": "bc31e66504a6705e4d6e2bc9d0232f9d028a88700d14c50425ab4a7440fbcf85",
+    "paragraphs": [
+      "Trozo 1 de tablilla del espíritu de la luz."
+    ]
+  },
+  "boot.411388": {
+    "source": "098ad4056943f621c6f92c3b209080d5bd171541dc6c4ea1341a8eb55fa820c1",
+    "state": "approved",
+    "review": "a6ceda15a100cdadf8f8d140591020990178c099b6c44a90d1c7ae01ba261ddd",
+    "paragraphs": [
+      "Trozo 2 de tablilla del espíritu de la luz."
+    ]
+  },
+  "boot.4113d8": {
+    "source": "ccada76aea183a1ca31d6ed0de1bd31c272cb238249b9b173830dac299c5cb3b",
+    "state": "approved",
+    "review": "3ee015f57b288674a8da87ba019fc71f816f9dd3e7fe64ebbc726cc020c57e35",
+    "paragraphs": [
+      "Trozo 3 de tablilla del espíritu de la luz."
+    ]
+  }
+}

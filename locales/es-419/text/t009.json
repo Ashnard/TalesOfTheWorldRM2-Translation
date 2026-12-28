@@ -1,0 +1,1434 @@
+{
+  "guide.007t": {
+    "source": "7a098bcd0d7bf5029bc794c7d2fa2d4798825d8e6f98b97eb6817e15a5f5a8fe",
+    "state": "approved",
+    "review": "9678f33c6fccd30c0b1b7e5585d68d5855de495909d25a4c529fa02bc11b8701",
+    "paragraphs": [
+      "Armas"
+    ]
+  },
+  "guide.008t": {
+    "source": "a7a9ab05ab6b9b50a38bc43bcff518dfabcef8b8a92784befae8114261c076e2",
+    "state": "approved",
+    "review": "91ccdd5d3c1dc059d93ff9b635ba5f5608ed53de5521b1f88eefe00ce1506a52",
+    "paragraphs": [
+      "Armaduras"
+    ]
+  },
+  "guide.009t": {
+    "source": "5a3ffe52eee95fd6352963337216ef0ae37793dd2640f651429c5afe18735bed",
+    "state": "approved",
+    "review": "70b330f851684c65ea2ed7bca652159d6d4133cc578be227f632886b1a9f0136",
+    "paragraphs": [
+      "Accesorios"
+    ]
+  },
+  "guide.010t": {
+    "source": "83499a3569a249c46558257a0176af3e365dcfc0c5216afd6cf65d294c22d94d",
+    "state": "approved",
+    "review": "901f0d3130b42e4c1f807de3282c9432cd6da12717383cacd5c51193c7a241bf",
+    "paragraphs": [
+      "Objetos"
+    ]
+  },
+  "guide.011t": {
+    "source": "2ccd4203c36c9ee7bc5dd1a0b3a9b9737d61b71a5c01db4f4abd89b61ef5dc08",
+    "state": "approved",
+    "review": "aeda4db446bff9f3a3f1f0756c4be515f80a8d8ffac2a9b0648078908026e07e",
+    "paragraphs": [
+      "Medicina"
+    ]
+  },
+  "guide.012t": {
+    "source": "942230d179c282469cb2f716888fcdf501a1ea3c4fc7ec0a153fd4501b2320a3",
+    "state": "approved",
+    "review": "fb1a6fccaaf6ca19f137c82b974f87aefe5744823fbbb69f82c4ad6de6e2d36b",
+    "paragraphs": [
+      "Geles"
+    ]
+  },
+  "guide.013t": {
+    "source": "41cd582f6dc2400903fb038e3d431f6e297013b5b03d3dc40b26586c12934b70",
+    "state": "approved",
+    "review": "0f31ffe33a095af469bc5e2847eb3bf4eb12ba7d3e14ddf975d1d44279095cef",
+    "paragraphs": [
+      "Frascos"
+    ]
+  },
+  "guide.014t": {
+    "source": "c2fdad19c85e56949f1eabf07c0bbe70ab217b4270d9be1c1663926d42708323",
+    "state": "approved",
+    "review": "12f318156eb70e576bf051b82516a82c2cee836e2c79f7531615877c16c9b2af",
+    "paragraphs": [
+      "Materiales"
+    ]
+  },
+  "guide.015t": {
+    "source": "15009a1b680eb0b633c0cb2c871005624f900dab61f2ec69a072e1300fc3af69",
+    "state": "approved",
+    "review": "71ea39d2ffe3879613bd23b0d0ed0e98247485b99229f9a68b03004a689963c6",
+    "paragraphs": [
+      "Valiosos"
+    ]
+  },
+  "guide.016t": {
+    "source": "1a787ae472a891f3fc21879ec4de43b9228d803d3b837c5702377419d9469232",
+    "state": "approved",
+    "review": "f0817c73730523f8a3234c45184fa410eb1ea9d40314e944ee4cda2a54ae6ab9",
+    "paragraphs": [
+      "Tácticas/Formación"
+    ]
+  },
+  "guide.017t": {
+    "source": "1e4df597de8b453def8fa2715fc4aa4c65e3c9248e50f219ac14640791018154",
+    "state": "approved",
+    "review": "0fcaab4daf068aab90cf03ce73676bb9c308055b73c3376c7ebed22a3441f79a",
+    "paragraphs": [
+      "Acciones básicas"
+    ]
+  },
+  "guide.018t": {
+    "source": "2032fc5ac67ffb280899e807bf5c6f010dd745584631b0222488624cc328376c",
+    "state": "approved",
+    "review": "87f8e35d27181f3fd08b36a90e6e86c9778ef5c9e57c642aa23cf0e1ae391f25",
+    "paragraphs": [
+      "Combate libre"
+    ]
+  },
+  "guide.019t": {
+    "source": "7a42ec771b9abf19149926e323d1091a4f0d37a9dd00f242863e4625d377f455",
+    "state": "approved",
+    "review": "f544ce83ee89b2d7e0f7eb745c1d8a4b7775714c0a80b6040906cbce1fd4af49",
+    "paragraphs": [
+      "Combate total"
+    ]
+  },
+  "guide.020t": {
+    "source": "2d418e48641aa0eef17efd87207a3c793ad677257bf11652812c2ce3f8ba52cd",
+    "state": "approved",
+    "review": "f1f30f5ee5056c80b980b655d6d0f1ef243d3db641cebde36a35d8d1b7c4f3cf",
+    "paragraphs": [
+      "Combate cercano"
+    ]
+  },
+  "guide.021t": {
+    "source": "af116c5e2b8f64b29ce6836802550b5d92f2f7d6750eff2f50faacba4ed7913e",
+    "state": "approved",
+    "review": "d9f8210017aeb43b7660702c04d245b93d028fb36f7ee1c48e3a53934a749d59",
+    "paragraphs": [
+      "Combate a distancia"
+    ]
+  },
+  "guide.022t": {
+    "source": "ac8f9bdeb91188474dabe8cffd7c6597799618486aac28261bcde286053a410c",
+    "state": "approved",
+    "review": "688d09155966f7100b740d1100009b34af26264da581869f933b8236a0fa5733",
+    "paragraphs": [
+      "Combate de apoyo"
+    ]
+  },
+  "guide.023t": {
+    "source": "dedd6c5affe2dd8158e5a3fb8a84f018aa3b4400d9293610ee539920f63d60f4",
+    "state": "approved",
+    "review": "82bdd29e89c0cc554173e2371d44d5ce8b906c064d98c9feac625908c748d76f",
+    "paragraphs": [
+      "Combate defensivo"
+    ]
+  },
+  "guide.024t": {
+    "source": "1711fc0fb67ee9a39a65486e13376988dc72d2d9a3c4f5e4d52436caeae2019f",
+    "state": "approved",
+    "review": "e41ede5407a7fb1e2990f32adff63b22b82b0571f15b487c6816a4c9a7a0c97c",
+    "paragraphs": [
+      "Ahorro de TP"
+    ]
+  },
+  "guide.025t": {
+    "source": "bdb1886f236fa7214ec9ad23ea46370a1469d33fe4bc5fc975874636a5146516",
+    "state": "approved",
+    "review": "7c460194b172df55f93499ab4a7bd716c2bb3546d28515bf16f51f5a12c9ea13",
+    "paragraphs": [
+      "Acciones prioritarias"
+    ]
+  },
+  "guide.026t": {
+    "source": "6e1068f7bf0d17773a830c7333d2dbde4b5631cbbfe36454fa38780c64fcbbc4",
+    "state": "approved",
+    "review": "4e66e27ad54cce8db2a488b741c9d08a4fce00e1e0ca9c6130c0588350e24665",
+    "paragraphs": [
+      "Prioridades de acción"
+    ]
+  },
+  "guide.027t": {
+    "source": "32537eb9f75c5d70c3be59ba83ca2a7c6e5cb786f9e218d16900bddc94dcafe7",
+    "state": "approved",
+    "review": "6cab4f46294d44470e6f34f09e697f20e0e6cb9a184bdd26c8323d5a6c61ea84",
+    "paragraphs": [
+      "Trucos de táctica"
+    ]
+  },
+  "guide.028t": {
+    "source": "6f2c1db4da7ad692a9e0d9afefa6d6c1f3a88124023f867380bc019d83b710b1",
+    "state": "approved",
+    "review": "1ca39247347dd7bcbcf5d033fcee6caa97e9607893632666b6c3929b5baccb10",
+    "paragraphs": [
+      "Formación"
+    ]
+  },
+  "guide.029t": {
+    "source": "d5a2776c65458b89804e9ddb932d5a61dc959564f3cd11d734c3b694bc0df350",
+    "state": "approved",
+    "review": "91f430bc3efe81eb11a8ff041f2502fff59b866a9f5d5f55d4c87cb94578d065",
+    "paragraphs": [
+      "Estado"
+    ]
+  },
+  "guide.030t": {
+    "source": "88254e84af08fe153605495c3e261897e10c226dec0641101d9c97c708fa3a1b",
+    "state": "approved",
+    "review": "3fdd8e2f837c227ac994163b50afb85e962e07994d4ae3d800f8ca615be3c362",
+    "paragraphs": [
+      "Parámetros"
+    ]
+  },
+  "guide.031t": {
+    "source": "cf123d83eb50d34c3b813dd29c1f8e406b3348b4aba7819b5fa5d988abefd45b",
+    "state": "approved",
+    "review": "34229ad0e7c93500a9c28546d66046ed2654d13a444510706394f6009699ec91",
+    "paragraphs": [
+      "Ataque físico"
+    ]
+  },
+  "guide.032t": {
+    "source": "bf5af4cd65a7c9cc7ecf109695c0b7cefd4e11b3b3708485ff74c7304b1de487",
+    "state": "approved",
+    "review": "b878714ea3de0d2159acbc14253b5553ae91da9f89448505dbbf3cb047dc7435",
+    "paragraphs": [
+      "Defensa física"
+    ]
+  },
+  "guide.033t": {
+    "source": "bdfdc5149ac95f22e1bd3c041385d85d28cd6bb0bf5be567888079237699ef75",
+    "state": "approved",
+    "review": "1a1004d45b6ad3d94a6e9850c5d6b6a072f4e09a3a211337d90db397166228ca",
+    "paragraphs": [
+      "Ataque mágico"
+    ]
+  },
+  "guide.034t": {
+    "source": "8aad258b545d6f33f67e984f77cb941395671df0932cba57a39960523240fedd",
+    "state": "approved",
+    "review": "641a853b8b9e89786cbbe4a6e19d64f28c826f6d013dc9ba99b930b6387cc0e8",
+    "paragraphs": [
+      "Defensa mágica"
+    ]
+  },
+  "guide.035t": {
+    "source": "0a83936da1b47f699036c6ac21f454b3505174a3fe68a6e6a16f6514af85dc39",
+    "state": "approved",
+    "review": "9841a44006fde8820efafb7395ea1f7df58769a8fdf88bfd07ad5a626063db12",
+    "paragraphs": [
+      "Suerte"
+    ]
+  },
+  "guide.036t": {
+    "source": "288e462aa3d907e41f16541317b021304b851a5032482485c0e0b516828ca6dc",
+    "state": "approved",
+    "review": "786023f223d5a670e69edca7c8f0621075d23c47de46f2f3d349e4b747e66ade",
+    "paragraphs": [
+      "Técnicas de creación"
+    ]
+  },
+  "guide.037t": {
+    "source": "05997a09b67a50410f8c3d1983c4cb83304d6b1d575902a7a1def3df65c5efaf",
+    "state": "approved",
+    "review": "017745a49dbee4f46fdebe838ea6a86b8f1b29b508780f4d9f5b2f79978fb588",
+    "paragraphs": [
+      "Títulos"
+    ]
+  },
+  "guide.038t": {
+    "source": "0228d07bf1244903a57ac6731a77988ee123a2cebe824ace5af06931a547aece",
+    "state": "approved",
+    "review": "ea835cf4669810b27f615072898eac584d9cbb8f72cb30274a70ce6b725de31a",
+    "paragraphs": [
+      "Creación"
+    ]
+  },
+  "guide.039t": {
+    "source": "6982af735904e7ee77dd5c0f84b51a6f3343de32ce7ac55991f857386c786f44",
+    "state": "approved",
+    "review": "8edd389f2dcc35304c6e475714f9e3c0f2ea0d2a00988c26a609d6ddc90237f3",
+    "paragraphs": [
+      "Cocina"
+    ]
+  },
+  "guide.040t": {
+    "source": "477793fb7ce304b948157667da9ab6783f7b3f5c552290b9ba3a2bae7cea527a",
+    "state": "approved",
+    "review": "44e44f607e9b264264c076a02bc511d6957f14308f1d4b2df99b1d1cb8cfeccf",
+    "paragraphs": [
+      "Herrería"
+    ]
+  },
+  "guide.041t": {
+    "source": "3f40809aca231883213b1bc81be15a98517e8303464cca00b0d94df30d15d8ec",
+    "state": "approved",
+    "review": "6441201c6d17e757ca4a678f5413b94e13a3d100e30620b74bb2cdc311a39231",
+    "paragraphs": [
+      "Costura"
+    ]
+  },
+  "guide.042t": {
+    "source": "7b2103441d242b644de16d36aa3d33bf4eb4ae8bf74acfc7e2fe139f5a0b2242",
+    "state": "approved",
+    "review": "99d6133df6e8c5e59b4a58e6b0054dadbfe2bf45140fb938385519172e8d5e12",
+    "paragraphs": [
+      "Oficio"
+    ]
+  },
+  "guide.043t": {
+    "source": "1d99c8789ffbb4444c2d72aa0ffd9bf3728ccd7282a8ce873ab2990273b19908",
+    "state": "approved",
+    "review": "e3afbb1877a963375f509eb73e513ab46d1426557826fd4bfaf69fcef3c8a35f",
+    "paragraphs": [
+      "Obtener recetas"
+    ]
+  },
+  "guide.044t": {
+    "source": "b72ee60a2b24b0e6b0bd9aa96e1d9294734f1e13e981122c8a7f63e921679f81",
+    "state": "approved",
+    "review": "d2e98813b1ce36d1ee324969f6f674aabf6a8530f7f2ebe44c0a3e30eb1bf203",
+    "paragraphs": [
+      "Trucos de creación 1"
+    ]
+  },
+  "guide.045t": {
+    "source": "ff8485cc1219e0c6a9b00064122b9aaac22a6d6053da292d1af97c4a3184558b",
+    "state": "approved",
+    "review": "9ed01ca1e4ad0a18c80b6d337fcb1ffc61c26e9160c30cb4e1080692e83265cb",
+    "paragraphs": [
+      "Trucos de creación 2"
+    ]
+  },
+  "guide.046t": {
+    "source": "08307c385f27b766cb868e198a654a049583e5a2f7497c5ebe53af0040e2d5ef",
+    "state": "approved",
+    "review": "d32134943b3514fc78028f944556d701e3df1bd1186951940ae9e11267e7813f",
+    "paragraphs": [
+      "Misiones"
+    ]
+  },
+  "guide.047t": {
+    "source": "f84d45f0abd6a7e752a254a7f4e8db856f300069237561920195e7eab5c44eb6",
+    "state": "approved",
+    "review": "79e011a6b4645bc9403f19956694a118ce62c6c7487beb3d292e3e8297e6f0db",
+    "paragraphs": [
+      "¿Qué es una misión?"
+    ]
+  },
+  "guide.048t": {
+    "source": "508f073d09696a8de97e7b997f27cc7cf36ddf6289b9f33e7332f0c7e94c8ea1",
+    "state": "approved",
+    "review": "c769bf36754b1e84895e8e8d3ee51b4e285eafe2530b488e147f91af97a7a37f",
+    "paragraphs": [
+      "Tipos de misión"
+    ]
+  },
+  "guide.049t": {
+    "source": "b08cfba6cbc46ed15d2d3e010b2dba280b1d383ac3303f3f36c7abf0ec133d92",
+    "state": "approved",
+    "review": "549b22b1f385fc273f0355d7e792d7d045de1bce3549df4adc4f7815f9d9b5d9",
+    "paragraphs": [
+      "Misiones de exterminio"
+    ]
+  },
+  "guide.050t": {
+    "source": "76dfc2b7fbfb7ad13229ad7ab501d2181752cf2dbb8c4bc127cf49909b3fbe36",
+    "state": "approved",
+    "review": "e73057a70a9c924253d71375ad0379ad8b260c1b542e46baea1b658d3447215d",
+    "paragraphs": [
+      "Misiones de caza"
+    ]
+  },
+  "guide.051t": {
+    "source": "4d4b7acd5ff8618aa8fa8895c3c572db61feab80cc6dba974b9b1c094873d9db",
+    "state": "approved",
+    "review": "ea89ac8a515ee3b16ad6c4e0391364227355858c5a05d81e97f4fa2ee627bbfd",
+    "paragraphs": [
+      "Misiones de acopio"
+    ]
+  },
+  "guide.052t": {
+    "source": "6050a36867f498e67eae26371aec23b6a00f4326acd3ccd0ced95318cf8bb948",
+    "state": "approved",
+    "review": "def5bdf2d2fde1c2a7ec2731fd17599e120478de001f1e890bde75a11dbae83c",
+    "paragraphs": [
+      "Misiones de creación"
+    ]
+  },
+  "guide.053t": {
+    "source": "d7361a66bd914794e33f64469d1bd476082c1c58bb7eeea14539ffc07a82ac74",
+    "state": "approved",
+    "review": "59bcaa582f97dd17b71b27c8a9be2e5dd64c9459a63a0365b16ad1672c0c744c",
+    "paragraphs": [
+      "Entrenamiento"
+    ]
+  },
+  "guide.054t": {
+    "source": "533755a3f9f8a7054e861d8acafb9e618cc827547ce88bfbd6215b190114ca6d",
+    "state": "approved",
+    "review": "b5191d23323529faf076cda6b92ae84a3d7ef3cb177cc3393dfa0a515b14cfec",
+    "paragraphs": [
+      "Duelos"
+    ]
+  },
+  "guide.055t": {
+    "source": "82b74c99ec88aeecbdf263f6fef469cc11d13c5ea58cafc64e69dbac5c235f28",
+    "state": "approved",
+    "review": "0853c7b26b4fddb19a5032c995518813f0e42e7c37351bb107ef5e06c9f567c4",
+    "paragraphs": [
+      "¡Misión importante!"
+    ]
+  },
+  "guide.056t": {
+    "source": "afe0636c9a6f08c74e8aa860733978e20daed179b53c1596a106109a1d287ff6",
+    "state": "approved",
+    "review": "b9ae98e6200aa6ae7cdde98b8376d900c573b9b1f2e3a8ed7e07fa7ebeea43fe",
+    "paragraphs": [
+      "Misiones repetibles"
+    ]
+  },
+  "guide.057t": {
+    "source": "da2c8bb76bb9de45ab7e1371fa6c932802463083476a0ad419b18256a7e5eeb2",
+    "state": "approved",
+    "review": "834c1ac09e7df34a9a0f080609a25cf6b64a692837cf88fae8c3d6365966aa1e",
+    "paragraphs": [
+      "Premios de misión"
+    ]
+  },
+  "guide.058t": {
+    "source": "eee1f8e89221599f9c477fa4fc30f75a60b03907088a18bf7844d1dd6835a502",
+    "state": "approved",
+    "review": "041c877ef54494057d09b3a1f46f2a18224f7c004b6f8f82c2d9ad69afca29dd",
+    "paragraphs": [
+      "Gald"
+    ]
+  },
+  "guide.059t": {
+    "source": "b9a715c2e28912c04e227f83221a4491334065dae9196e1b39baf79f33f8851e",
+    "state": "approved",
+    "review": "5df39dc6d10947a4330b5dd93074d273dcb26e45cea7d30d28ca70c816622be2",
+    "paragraphs": [
+      "Grado"
+    ]
+  },
+  "guide.060t": {
+    "source": "7bccf82790050c1458e87f26a8a957dd0177cca584e5f93ff0b23d4148858c72",
+    "state": "approved",
+    "review": "696af76b645c46b68dfad98321fd9b97031ff1d4f5d73c8f0fb76b8d4aa9d583",
+    "paragraphs": [
+      "Fama"
+    ]
+  },
+  "guide.061t": {
+    "source": "7b59ec3223ab1804f31cc85ffca89ed6e0291d5687a6b6ba58328cbeda2c5e95",
+    "state": "approved",
+    "review": "b421fa842216433828428fc89219c6b03e197979d68da0a6deb04439a4aa8636",
+    "paragraphs": [
+      "Objetos"
+    ]
+  },
+  "guide.062t": {
+    "source": "85cf715918febd32974c36d9d0182a529a7e014a04e7430e5e64e4304f04abb7",
+    "state": "approved",
+    "review": "d5846709c1038980817a5759f29666fb4c9ceb11a01a4a656f8e05205f92a26e",
+    "paragraphs": [
+      "Biblioteca"
+    ]
+  },
+  "guide.063t": {
+    "source": "1d0c4808fb9d8bdad139ff33f5f0595aeaf68183ab6df17c725e66f7bdf52253",
+    "state": "approved",
+    "review": "68ef3e4fb9cc3b5f0c53e4d9257da9293a48aec1d93071d64503f53980fb4f62",
+    "paragraphs": [
+      "Misiones"
+    ]
+  },
+  "guide.064t": {
+    "source": "759da57f276ca6014b0527c0b4e5f6fd834b6c11677989a36ce150f6045621f8",
+    "state": "approved",
+    "review": "3922dbbd66feada041ec518ebafcaa55be2d2fd4146243b7ad735d4b046b3d50",
+    "paragraphs": [
+      "Resumen"
+    ]
+  },
+  "guide.065t": {
+    "source": "f6991431b825911c41712b05a1e7fe577008c4695455850d1e02146971be3968",
+    "state": "approved",
+    "review": "1ecac7b9cfb0139025ffd2fd6d2cfe0faeea8fcc1101a1002bd83bf988c6092e",
+    "paragraphs": [
+      "Bestiario"
+    ]
+  },
+  "guide.066t": {
+    "source": "de75416964a8057a0e37bb9570cf1b393096f189270edbac8c78d2024104745a",
+    "state": "approved",
+    "review": "1c03d4aa01951c854219c2ab02fca0955bb13dbade5de9b40277e199e80e628d",
+    "paragraphs": [
+      "Tablilla"
+    ]
+  },
+  "guide.067t": {
+    "source": "4652c29455ad3823f82e415daa4eb8c6f7b3f4d0a3ef318b9da1189cacefde7b",
+    "state": "approved",
+    "review": "ffb626d9f092fcbaebad2d14670630683ca6da22ca509e378039850547befd8a",
+    "paragraphs": [
+      "Guía"
+    ]
+  },
+  "guide.068t": {
+    "source": "f73997da6086302f0b451f6a5e0b74254d7ac44bb2978d7ceb1893e415c24e78",
+    "state": "approved",
+    "review": "2010b14ea1514bd1d44eada919db9569bd5d0c4432219bd3858980ceed1ffe97",
+    "paragraphs": [
+      "Van Eltia"
+    ]
+  },
+  "guide.069t": {
+    "source": "fd7ec2ff47d9f03a7c06d209d408c4c9d7a0c31ae7327f20c7436f2bccf53861",
+    "state": "approved",
+    "review": "d079c06c057e534f82a35ae58831acbe6ae0d6aaf3f6fda067a1c12731556cbc",
+    "paragraphs": [
+      "Chat"
+    ]
+  },
+  "guide.070t": {
+    "source": "875294ad739407bbc4f3b72aee1763659edf79044f91a1637334cde83c0747c7",
+    "state": "approved",
+    "review": "f594f7d9d7fa42e91d847c84bde1a74a9f4ec99407f2903297d819be54ee59c4",
+    "paragraphs": [
+      "Aceptar y dejar misión"
+    ]
+  },
+  "guide.071t": {
+    "source": "e5b112be9f1291de7a14dd027570cd86d7e8f1793d0a2bb92a8df87c8e974029",
+    "state": "approved",
+    "review": "335586b2a23c27aa42d3d3d0ecff0cf94afd4b7ac70d5d6b54dd17cb329fe750",
+    "paragraphs": [
+      "Crear y disolver grupo"
+    ]
+  },
+  "guide.072t": {
+    "source": "18bcb2c3086514de88822a22feb585be4bd3792d21862cc3888266958808d223",
+    "state": "approved",
+    "review": "6ba1a5d87de78417f05e10333e1747c017129972ab674f4281502fbda81a1167",
+    "paragraphs": [
+      "Consultar afinidad"
+    ]
+  },
+  "guide.073t": {
+    "source": "40d35b4ba54a6966d2417fd2b1c8d34173a2f011eb5ec12b390815bb2393dca0",
+    "state": "approved",
+    "review": "168491756ed8da3c627443707f102cd1802238b1de4fc29039777eae87986fda",
+    "paragraphs": [
+      "Cambio de clase"
+    ]
+  },
+  "guide.074t": {
+    "source": "1018d70bca01133d9d35f227ed0fb73b0b296ef94f7bd0a17cd916bd332d3f4e",
+    "state": "approved",
+    "review": "e9f95a9d4231e868c30279dc6e8330b924dcf545abde6b35b77262182e808c09",
+    "paragraphs": [
+      "Panille"
+    ]
+  },
+  "guide.075t": {
+    "source": "8c96798448c9be75649c8bd106bc79a3f6df8ecd31daf995579853e47942c9b0",
+    "state": "approved",
+    "review": "1ca64b90d9731b8487f55b1a23946bc0fc05bbd6716c1254c495802ceba1f7b2",
+    "paragraphs": [
+      "Guardar/sacar equipo"
+    ]
+  },
+  "guide.076t": {
+    "source": "2856668429433c21371ac48325f5b88b16429aa73b26b5b08d01b33ec3d907a0",
+    "state": "approved",
+    "review": "327e943f25b14d9e70f6d9ff15d1e1903b6ad8a44aec78162c65bf25cfc9bd24",
+    "paragraphs": [
+      "Retirar objetos"
+    ]
+  },
+  "guide.077t": {
+    "source": "f35157306059e7cb7793b1af11453fb8e93aa1cf893372e9cdde1ed371f7e998",
+    "state": "approved",
+    "review": "cd10aadb77506a4af78bce6596868d3d8c2e431fe0c598e46749ecf57dbafb7f",
+    "paragraphs": [
+      "Valiosos"
+    ]
+  },
+  "guide.078t": {
+    "source": "e74aa9a7f16da42ff4c23e9d7f965153bcea95f2dbd49f28802cae3b9d522dd6",
+    "state": "approved",
+    "review": "d4a8f6d2b18507145d166d53a97371ce7ff9086394b6c2ffc2adf5ef3428b30e",
+    "paragraphs": [
+      "Tiendas"
+    ]
+  },
+  "guide.079t": {
+    "source": "61dadf2ea0eb262c3f2689818670a806a0555dadaea3c36bee03cdb5008563ea",
+    "state": "approved",
+    "review": "df9eeab39b94dede00ac086a6c8097fd80ec380fa57094e6b4219e9f8f858c34",
+    "paragraphs": [
+      "Armas y armaduras"
+    ]
+  },
+  "guide.080t": {
+    "source": "39c6c7f95d1a6b610de3900cfaa874f3a0719a052a3e145b47d88d0fe098f718",
+    "state": "approved",
+    "review": "bb6a89ed8747ecd83de32a618c31757d21f39b78e15909e2f1473272cd95bc5e",
+    "paragraphs": [
+      "Tienda de objetos"
+    ]
+  },
+  "guide.081t": {
+    "source": "a4eeef673ba59eee2280866175b484405d0ba3a2192eccc9b24c4a84926ee2e0",
+    "state": "approved",
+    "review": "b5f68c98bab0a2e82f7307d705e379aeb41dd3a7be34227ed50c0d8ddf3c34ad",
+    "paragraphs": [
+      "Tienda de grado"
+    ]
+  },
+  "guide.082t": {
+    "source": "eac8854c1032e70016c0efde7e0bdc08d7f83553c58db2df43b2f9f2c1cae0f9",
+    "state": "approved",
+    "review": "e8934d2b3f49ac5ff6b4c80537680b6f55eb3a400f834f0d726b9fa2c83cbc0c",
+    "paragraphs": [
+      "Moverse por el barco"
+    ]
+  },
+  "guide.083t": {
+    "source": "7dad835736b29b6112113bafea777d10314ff883e8cc43bd0433af1830616e0c",
+    "state": "approved",
+    "review": "69093ac2fe81b2dbc35fcb620df9946af5d11acb00d86aad5f6d48c2b01c2cf8",
+    "paragraphs": [
+      "Mapa del mundo"
+    ]
+  },
+  "guide.084t": {
+    "source": "691b3a0314975cddc09150e25e794eb0afdddd311d8552febcae81403207d18b",
+    "state": "approved",
+    "review": "35c9ebfb46966e4f66d465992aa721331f9f6e0fdaeabf3f5a28cfb117ea63cf",
+    "paragraphs": [
+      "Botín de enemigos"
+    ]
+  },
+  "guide.085t": {
+    "source": "b55658125658155c692127d3ad8949e3f63d751325c6474013fd68cb788c0a43",
+    "state": "approved",
+    "review": "f68be504549b7300daa73e1e466987679a8b8a6e98dd488e098d288df26230c5",
+    "paragraphs": [
+      "Objetos y materiales"
+    ]
+  },
+  "guide.086t": {
+    "source": "ac1beb54d7233f230dd21b950513124656d4406e62d7845837e3f0210a305f29",
+    "state": "approved",
+    "review": "0fd2185333e6a23e82ea9ac75c8cd772a5639d0336306377a20e2c8a67a22117",
+    "paragraphs": [
+      "Equipo"
+    ]
+  },
+  "guide.087t": {
+    "source": "96326bf6dea039330c3f8bff72e6ea353ff91c5529c03af516fd8f9572f5d36f",
+    "state": "approved",
+    "review": "05e8b31808548b1d4fcf07f72dbedd920e5bb2b6b9f03eafd730cd7c914329c1",
+    "paragraphs": [
+      "Equipo común"
+    ]
+  },
+  "guide.088t": {
+    "source": "322affbd2d6f77df54ba8008ad32f19875ebc15a81d37119b83ebfbe7587ac04",
+    "state": "approved",
+    "review": "0640b216f6bd56027380dc0c382ba6e191386d0a52931df0f06fe7d46c3fcd32",
+    "paragraphs": [
+      "Equipo raro"
+    ]
+  },
+  "guide.089t": {
+    "source": "22e7af7414196abe678a89b3791b5927ac5e8a5be53d07cf380af0ab14973b30",
+    "state": "approved",
+    "review": "f5a07d25d90ad1e7abb1dd300d31906553b31eb92eb8e371c99db901e8a88afb",
+    "paragraphs": [
+      "Equipo único"
+    ]
+  },
+  "guide.090t": {
+    "source": "949f824f2808464be0ac37e37b2d6bdad43169db2d09adf5e83bd0a33e4d6eda",
+    "state": "approved",
+    "review": "ae9bb3feb2a7d2aef71bd86bc52fcde4a2ac9c54fa0fefff0dec249b7b43df63",
+    "paragraphs": [
+      "Equipo Radiant"
+    ]
+  },
+  "guide.091t": {
+    "source": "64b2bf67071d09eaab6753e95e69cef7879d08fdf64688d6d1c80dc10edc98f0",
+    "state": "approved",
+    "review": "b54bf700928775922fca18d86979ef127645519ad072596ee1d7a6e436d8f776",
+    "paragraphs": [
+      "Guía de mazmorras"
+    ]
+  },
+  "guide.092t": {
+    "source": "ab3dbb919a6b077e4223d0170cc93f6fb641df343b5b70eb0898c4e46218b5b5",
+    "state": "approved",
+    "review": "abc58b86cf1d563594bb0d5391c6bfd6db33699da8ff6da0fe8fdfde694c9619",
+    "paragraphs": [
+      "Minimapa"
+    ]
+  },
+  "guide.093t": {
+    "source": "7954da7ca2294dfe92bd359f7c515f31c1aa5a0e266fdc02447f4c0442e25eae",
+    "state": "approved",
+    "review": "c75531afc355a1021a2257d4936d7397b18e951d27f81f8b6bdaabc73fc7d27b",
+    "paragraphs": [
+      "Minería"
+    ]
+  },
+  "guide.094t": {
+    "source": "709656a2d54f0c8f53386973b49c290b6132b82845255779348a50896e53ed7f",
+    "state": "approved",
+    "review": "ee99f1b6c9c128a7e3e7d173bb34ed13e7abd1ee4ffd6782a6fe19c773ed0789",
+    "paragraphs": [
+      "Recolección"
+    ]
+  },
+  "guide.095t": {
+    "source": "67cfbdaf7d7082423d83d70b679637d2bc7235a8531c2bbe8cf58e8c6ccc4933",
+    "state": "approved",
+    "review": "43894ecd4b88ab914fc4d444b72e701af4e5d9b5994a77446f8e391e816cf211",
+    "paragraphs": [
+      "Cofres"
+    ]
+  },
+  "guide.096t": {
+    "source": "2b6e020063cd78e4de6f47635f44596615da8b919aa9529dc15776bf9d4f1efb",
+    "state": "approved",
+    "review": "c4196baca7d76b743b087fef3afce9ddeef2750bd1807bc28cd5ce883e784b00",
+    "paragraphs": [
+      "Cofres rojos y azules"
+    ]
+  },
+  "guide.097t": {
+    "source": "33eeeb435179f329294545be3de66ce8ac3b5646acee5311aea3e1e7008f0335",
+    "state": "approved",
+    "review": "a8362ce51fad482014c2b8f655b8a3a230d0de1780f500379fae6882e731fa41",
+    "paragraphs": [
+      "Cofres verdes"
+    ]
+  },
+  "guide.098t": {
+    "source": "baf2b4d040ab936ab2cf14ddc24d9867d4bcba7f950e561f519bda6c6d44cdd6",
+    "state": "approved",
+    "review": "5e5e2e9545772bf5791ec1a3807da62d668098b68d6ab52adbecae8bcc2e77ef",
+    "paragraphs": [
+      "Cambio de mapa"
+    ]
+  },
+  "guide.099t": {
+    "source": "22b8b9017926cfd7d597afc789aa2c47241631fa38cc2cffe19ba7d080fa6838",
+    "state": "approved",
+    "review": "4b22bbfcdf8639901446728186e40c2b1576ab42af7fa7ace60c46ba2426d965",
+    "paragraphs": [
+      "Salida rápida"
+    ]
+  },
+  "guide.100t": {
+    "source": "157f51c0490d6257b480bcc84521bf4d6010dca0f5cba87a628c07a127842f38",
+    "state": "approved",
+    "review": "bbe99af7bc40a6621ff32d7ea328ddfebcc4aac7a8dfea486a8d96241bcef1a5",
+    "paragraphs": [
+      "Puntos de guardado"
+    ]
+  },
+  "guide.101t": {
+    "source": "9134801755cba88292a3e8b4b1260c7f15c4b624935a150e39420ac1c0e914dd",
+    "state": "approved",
+    "review": "306354aaa9ba2131ddcb88ca5533c0b86434c46981f24cab2db8a26b2f5fa5c3",
+    "paragraphs": [
+      "Encuentros"
+    ]
+  },
+  "guide.102t": {
+    "source": "5aeadba29dce69d31078374a7f9b6c16bd7ccea13b797c5ffd418d496694df04",
+    "state": "approved",
+    "review": "5a60d5605422d2c3808ce7cee4db4f8a5169e6bc3d99546a04b6c6a374e7c1d3",
+    "paragraphs": [
+      "Encuentros normales"
+    ]
+  },
+  "guide.103t": {
+    "source": "4ba4a9a6701aac0525093f886f102ae46c89c51e639246d09496149ac00adf10",
+    "state": "approved",
+    "review": "60e418fe75a642480b5a9c4f09a6ee2cdd0d72eefbbb8ed103ce48f75d0785ed",
+    "paragraphs": [
+      "Ataque por detrás"
+    ]
+  },
+  "guide.104t": {
+    "source": "b253774e272a3a578072f3c382641559e918e64cfc5ab0cfe1100a1f31838631",
+    "state": "approved",
+    "review": "12b45f625521d44744ffbcae64422a68388a378ff08d1dfd81281c4723c0aa60",
+    "paragraphs": [
+      "Guía de combate"
+    ]
+  },
+  "guide.105t": {
+    "source": "13a971606237e05ea73f887f18b85c25a719f9c9233d93abb173714c5937db2c",
+    "state": "approved",
+    "review": "26967dece79330f89d429728d7a40d9ae59ec46a7ecd415e8769a3b678846fc6",
+    "paragraphs": [
+      "Controles básicos"
+    ]
+  },
+  "guide.106t": {
+    "source": "db7540cc2e8758f5ef4f894e8e0a553747798005eda13994741d0c167a0b2053",
+    "state": "approved",
+    "review": "eab69d6a54ec58f058e8bcc48035217e6918a1a186946403793d4fdd06fcffba",
+    "paragraphs": [
+      "Movimiento normal"
+    ]
+  },
+  "guide.107t": {
+    "source": "bdd24c5247ce411f3efc9ef67b611e79bd5c8219516b56b69811e6a3595e2827",
+    "state": "approved",
+    "review": "074ceb45298b956785694a5af6427b4a1dc0a551a07f8825055e6e880a96e583",
+    "paragraphs": [
+      "Correr libremente"
+    ]
+  },
+  "guide.108t": {
+    "source": "9342b3a206d29ecb439c058eb8e300ef8b075b4239bbc0c6103df11731225a07",
+    "state": "approved",
+    "review": "fc6cc5f0463bea08421fb06ed1d62424b802feb99d5ee30f024802da675407b1",
+    "paragraphs": [
+      "Campo de batalla"
+    ]
+  },
+  "guide.109t": {
+    "source": "c228595b513b6ea4e7613ab3dd0ba3125bb17569a82a9178ac54808084897154",
+    "state": "approved",
+    "review": "136506d05820fd4b0b72074e2c2df4e69a3f36ea3ab6b1573857f60bfef51f9f",
+    "paragraphs": [
+      "Objetivo"
+    ]
+  },
+  "guide.110t": {
+    "source": "8423afb47438f3b2862560ae2417d01b7cb992df990d8b0f751d53d97bd33e64",
+    "state": "approved",
+    "review": "eb604bbef2fc052312e6cf611e0fdce7dd3405b41c879061b41c64745813c16d",
+    "paragraphs": [
+      "Grupos de artes"
+    ]
+  },
+  "guide.111t": {
+    "source": "87dd1488559a76560c3d16843a08170bafc2e93bbd33034a588dbb1777eb457d",
+    "state": "approved",
+    "review": "3f07ff9c3550c2317bcee351f57475d51f348c4ffcb941077ad89d82d352c7ae",
+    "paragraphs": [
+      "Cambiar de personaje"
+    ]
+  },
+  "guide.112t": {
+    "source": "0b43b58d1752c02352f05a67413b054d3aa8f9ae55fb0bcff1687c81ecba4f9f",
+    "state": "approved",
+    "review": "f047920bea101d2fe05ffcd43d8ca64cdfa187693f49b0966334646da5dc066c",
+    "paragraphs": [
+      "Cambiar de modo"
+    ]
+  },
+  "guide.113t": {
+    "source": "2c570254cb27101753843dde3323486e916846d860a40d2098ca63dcd106da43",
+    "state": "approved",
+    "review": "27207ef075c02ae4bf36e06f462bd7ca1d758be85376aec74880ad0852337eb2",
+    "paragraphs": [
+      "Menú de combate"
+    ]
+  },
+  "guide.114t": {
+    "source": "3ef25ddbde69aadcb76a7bfa4a55083bfd8c01c334189f0c770309f7a74c8ee8",
+    "state": "approved",
+    "review": "737006a8a0dcac032c29c70be4f985b487ee37c9ee87761995e2b0279f59b733",
+    "paragraphs": [
+      "Usar artes"
+    ]
+  },
+  "guide.115t": {
+    "source": "d7062a803c6f20f6e6de86a036eecf4ae0c5d454c6a2656d22abbb42f12093e5",
+    "state": "approved",
+    "review": "6cf3d8c8e4a9ed6d8eadd995079df60276e05211baf81a551c09adf56212a974",
+    "paragraphs": [
+      "Asignar artes"
+    ]
+  },
+  "guide.116t": {
+    "source": "8953aa75cc8898e3ed4d03b053b4a7f17bf2a79fa3621b808ccdaa62f089419d",
+    "state": "approved",
+    "review": "ffa561ad077538041235ee95652ec987db7082a566e4b6a6a5c9e9cf25fd8850",
+    "paragraphs": [
+      "Objetos"
+    ]
+  },
+  "guide.117t": {
+    "source": "305b637bdabc4002aac6b88b86bb81a37a7a643fbc78c7d80f1a5b697168bc42",
+    "state": "approved",
+    "review": "41f4847d9d6a581a8ce20e6f15d86585a2f1fe40bcbf3ed700f7af068232dece",
+    "paragraphs": [
+      "Huir y cancelar huida"
+    ]
+  },
+  "guide.118t": {
+    "source": "a187f49da70049b26a6638fdbda171a102d1a6d72ec02805969d752288b0cf8d",
+    "state": "approved",
+    "review": "2e481c878846850bc3934a9e174e46ab40311f1a4aaf9ac1ba97b6d31f9979df",
+    "paragraphs": [
+      "Ataque"
+    ]
+  },
+  "guide.119t": {
+    "source": "ffa228b4c831c479d93cc167e5456605797f070cfc4b07c75f36c7bca022c79c",
+    "state": "approved",
+    "review": "aa8ef14bc0d15b97e25b40544745098309fb2e3a6d92d9e04f7e046f51abdbfa",
+    "paragraphs": [
+      "Ataque normal"
+    ]
+  },
+  "guide.120t": {
+    "source": "ec7801ce9d565e7a07071372a086254be945d701d1bd5b97e2b157ac83f0c888",
+    "state": "approved",
+    "review": "90d4d9f08509a63d0d309b3693abce5a63223736ff4825334c21cf3c7c44db59",
+    "paragraphs": [
+      "Artes y magia"
+    ]
+  },
+  "guide.121t": {
+    "source": "0d16f450a9b7e3b45dd8b2e968bc294faddebcd58139399fac11b7f99c51e3a7",
+    "state": "approved",
+    "review": "b82fd0dbbc9f54ffe3b45230d0cd26fdf2469484e59ddb3c09ad7b5ba6606523",
+    "paragraphs": [
+      "Artes"
+    ]
+  },
+  "guide.122t": {
+    "source": "6d01765241c1c53ccd6f2ad079d62697904614414ac5331fefbe1bd8861a7886",
+    "state": "approved",
+    "review": "dd2a38d3a247df6c5dc35896bd5db7aa8fc6153b7f261ab09a70705b7847afad",
+    "paragraphs": [
+      "Magia"
+    ]
+  },
+  "guide.123t": {
+    "source": "60ca148a459e5c9777b01d3f4894dee0971a03680afc1db204d9198d7451d190",
+    "state": "approved",
+    "review": "382e3e656b31bcdc9f3eb6d168d5620448eb11230fd1e4abc4675924d60ea2b7",
+    "paragraphs": [
+      "Otras acciones"
+    ]
+  },
+  "guide.124t": {
+    "source": "a68c02a1a24868ca7d069b3d4e59ec9d3d196c44850b64bd4c27fcdb33dd2cc0",
+    "state": "approved",
+    "review": "245e7db5dcaac974c36b358aef77c726a0cac1a5e0b050aca2a3982a55dec095",
+    "paragraphs": [
+      "Lanzar"
+    ]
+  },
+  "guide.125t": {
+    "source": "545722e341d233beee7b7e111f88a02191af06c0753e9f041ee2871132666bfc",
+    "state": "approved",
+    "review": "d315efb2a5ba897cffd2bfe58fd389ecbfe8271d625993362ab62b5790e398d9",
+    "paragraphs": [
+      "Robar"
+    ]
+  },
+  "guide.126t": {
+    "source": "e828c130600bfd03e1ad0021cde26c8cce8c1003997eff83524bed702116acf8",
+    "state": "approved",
+    "review": "1783b87a536aeb198a667f3338fb948695f700e451252589d7518a22142385a1",
+    "paragraphs": [
+      "Examinar"
+    ]
+  },
+  "guide.127t": {
+    "source": "30424af5dd9d15f52f9fa37a5c91f1a6ea67d950baa09258fb4a6c36c9f991f5",
+    "state": "approved",
+    "review": "e316fe99f10c284c3ebe92957f8d60396687960e0e3a85ee4444708794330f6d",
+    "paragraphs": [
+      "Defensa"
+    ]
+  },
+  "guide.128t": {
+    "source": "55bbba7e1dd12f2db219be3a871b55c449d5fad3808da27e406480cbcc14be10",
+    "state": "approved",
+    "review": "89c725847860623dd3e3dc3711916046a803574519f7f81bef9f9a16d67d98b0",
+    "paragraphs": [
+      "Guardia"
+    ]
+  },
+  "guide.129t": {
+    "source": "bc32ab8275521d6c6e3af242fd5384c35bcf7dea50f2a0ede79588fa13a7b332",
+    "state": "approved",
+    "review": "a41a2d469c75464b05a8922912ab9c57c9d11a5e3491f157400f400fed63d9c4",
+    "paragraphs": [
+      "Guardia mágica"
+    ]
+  },
+  "guide.130t": {
+    "source": "3e7fcc835320a8116702afb9d2ea6a0d43f3e95ae89cad1f268c2dcfbbaeab8b",
+    "state": "approved",
+    "review": "981505020996b21704f4f918e966d9490cf6f45ba8701653acc8245bef9c7780",
+    "paragraphs": [
+      "Guardia crítica"
+    ]
+  },
+  "guide.131t": {
+    "source": "421ff62077be2d0b03706f6aee94929e0a15f492cbfd35cb800965ec3f1afe31",
+    "state": "approved",
+    "review": "a8eb48bb9da2165224f16df47197e00473dc3bfa5f8274fa102b6b98e4a40a39",
+    "paragraphs": [
+      "Atravesar"
+    ]
+  },
+  "guide.132t": {
+    "source": "ea640a9c675fca959b16fca8bbba59c8a2166bf2d4d98baf25a783180f970566",
+    "state": "approved",
+    "review": "057d678bdea6585ddf708db6dbeb70eaae5470216fc183688ba030b5d714743d",
+    "paragraphs": [
+      "Paso atrás"
+    ]
+  },
+  "guide.133t": {
+    "source": "84de03eeb27f56e5a1d9335a07e74795cf329a41575fea4539611eb09842fcdd",
+    "state": "approved",
+    "review": "1bc567888ba8d47bcf3690b2c7cca409f903653cdb953eb893067d3c2b5b8e08",
+    "paragraphs": [
+      "Recuperación aérea"
+    ]
+  },
+  "guide.134t": {
+    "source": "6e488f3cfd2f49c7e61b8cab8004eb2688d62931bf48da30c806d4611a633fd9",
+    "state": "approved",
+    "review": "9bc98812329a85ac03922904d109af3bea56789180c4eb96a312c05ff8e6c265",
+    "paragraphs": [
+      "Sobre el daño"
+    ]
+  },
+  "guide.135t": {
+    "source": "b49d3d8804c3e87e6d2e7f32c68fcc155a87aafd04e4bc3c2529a52312f25745",
+    "state": "approved",
+    "review": "25a73b3818a7624832234e490e062d1c4b629a50cdedb819505b4ac53dcaca9c",
+    "paragraphs": [
+      "Daño normal"
+    ]
+  },
+  "guide.136t": {
+    "source": "fb7b43cf2a2be1cda1aeef5ebb71a36f6e402a14386e00efd487e998c7286d74",
+    "state": "approved",
+    "review": "41729eb3d599fb14f6ff48a7f7f6207d95a27b69bbc913646147035ce294c8ef",
+    "paragraphs": [
+      "Crítico"
+    ]
+  },
+  "guide.137t": {
+    "source": "db16f6c57f1c48713a6e9be2471e446efa985f6060f5d39b124cc6a3c321df35",
+    "state": "approved",
+    "review": "f873255dd711838c4dd04c67675fa4e5351f9154283fbb2407a17967f9f8fb98",
+    "paragraphs": [
+      "Combos"
+    ]
+  },
+  "guide.138t": {
+    "source": "e5654045928fbf92178f310fc323c8ebb56ee72569ba761bafb11edf948fc4c9",
+    "state": "approved",
+    "review": "65eb7dc75655b0518dfaead18c626f0ad91c3eaaaafbd62436df1b602a987e19",
+    "paragraphs": [
+      "Elementos"
+    ]
+  },
+  "guide.139t": {
+    "source": "895fa530edbd79806a721748a1757d97f7130be1c205deea078269eef701f97b",
+    "state": "approved",
+    "review": "81fddedd8f84edbda8b8ca3d417ec3ce765700ffa717118de5f8ffb37879ec6c",
+    "paragraphs": [
+      "Estados alterados"
+    ]
+  },
+  "guide.140t": {
+    "source": "4193c23240218d2ec04f52c2626b9257ea724523769e45a76668078b97bb3deb",
+    "state": "approved",
+    "review": "c760aece7a2eadebee8f07d638ded1327eb85c367a52bb8eedac59196b469bc3",
+    "paragraphs": [
+      "Veneno"
+    ]
+  },
+  "guide.141t": {
+    "source": "f7b40ab068f4394df6d5fb9911208cd1619d596f7caf853a2a4c47217516dd8b",
+    "state": "approved",
+    "review": "be42cde8dd06d513c2a06550a8be49611b1c3cc34c7e29505a23a8aff9f6df7c",
+    "paragraphs": [
+      "Debilidad"
+    ]
+  },
+  "guide.142t": {
+    "source": "69498d968515724687bfa8cb98f75761894a4c7f04d3077b50362b6a55024a9d",
+    "state": "approved",
+    "review": "0c1ed5c4a30e66434f6116980a9a26b4a54c6c29ad30644cb41cbb045cd91302",
+    "paragraphs": [
+      "Sello"
+    ]
+  },
+  "guide.143t": {
+    "source": "9c044f4aeed10e887511cf9cd83019092a15e664988dfe2aa36858fcbca632a9",
+    "state": "approved",
+    "review": "9c0625474b31742e529da84a4f6760a924a825609e05542dbb23d8d90838710c",
+    "paragraphs": [
+      "Parálisis"
+    ]
+  },
+  "guide.144t": {
+    "source": "90917d7706d70ced96d27821b07484bf799284321c128b1bf0cece992fc4f5fe",
+    "state": "approved",
+    "review": "bddea4880b22693c6995ea8105e6c23174ded3a9a1969d3c1cb08d2e80cf8588",
+    "paragraphs": [
+      "Petrificación"
+    ]
+  },
+  "guide.145t": {
+    "source": "99882770f7d62c96779d86b479474a26b140039f48c18c5f9bd35b5085f58d7f",
+    "state": "approved",
+    "review": "9936bb988ba42068257723bca933d103e488311c0ad6f164eb355d336db9ef91",
+    "paragraphs": [
+      "Aturdimiento"
+    ]
+  },
+  "guide.146t": {
+    "source": "133f15dee52db2cde9039e26967b5f4b8d7205bfb2f038ad7512dd5256a4bab0",
+    "state": "approved",
+    "review": "62ccbd84ca0e23772b907d5b6085da175f7e262e814bdbbe851893c5f926b70d",
+    "paragraphs": [
+      "Fuera de combate"
+    ]
+  },
+  "guide.147t": {
+    "source": "41c852a8317354f64e5f8287611612e8253f6bb9840df4645d340532543a0b35",
+    "state": "approved",
+    "review": "6f7a94e9171ce7936b8c208db04e1eb86cb199154ba645a3644f9cd6f86947a4",
+    "paragraphs": [
+      "Cambios de estado"
+    ]
+  },
+  "guide.148t": {
+    "source": "7509410b35032c9aba87ca6e57f5fdf6d8c26096781fa3291def0ff09b06a0f0",
+    "state": "approved",
+    "review": "5f711d659b20fad7e7362ccda84699f51777d4245d7b99e644170430eee4d4ce",
+    "paragraphs": [
+      "Ataque reducido"
+    ]
+  },
+  "guide.149t": {
+    "source": "416f88efb80db9123e0cbd2d9a1c4dd749c605a71a3cc592dd4226366dc58181",
+    "state": "approved",
+    "review": "556818d982a50e1b4d9b83ffbb84d3f7b05a448856e3e1e3ed029f1ebc150ea1",
+    "paragraphs": [
+      "Defensa reducida"
+    ]
+  },
+  "guide.150t": {
+    "source": "8ef9ca38c08aeb6c60aef4985d9c56968916241228b955d5db2cd88ede89aee4",
+    "state": "approved",
+    "review": "6f563aa6c041184e4891b6550a4aac1b1bcfedefacfd71588112190628f28f15",
+    "paragraphs": [
+      "Ataque mágico -"
+    ]
+  },
+  "guide.151t": {
+    "source": "9d96d3f7c3ee92d7ea694c600a3e547b7713d7776f69f400394cd79a257a796b",
+    "state": "approved",
+    "review": "ec9888342824b893ded4890ba8e832339bef614d68ca53fe4619fbd8a760dba4",
+    "paragraphs": [
+      "Defensa mágica -"
+    ]
+  },
+  "guide.152t": {
+    "source": "2c24660bdaac2179fb17a0f7c187d03c1fce869fbbf29b032db909483541037f",
+    "state": "approved",
+    "review": "1e07e84e1ca50dde165881f9a3de86c3f6f4db499c056f98155770a60eb108d8",
+    "paragraphs": [
+      "Otras acciones"
+    ]
+  },
+  "guide.153t": {
+    "source": "b7f8f04cfb47c984770436c85f3707bc99f9871d2ff2959389fd20ff7d94c54f",
+    "state": "approved",
+    "review": "88f978d7f4d78748e446d098518c1d37e4bb2bab9e57e8cde775dc64871539ab",
+    "paragraphs": [
+      "Derribo"
+    ]
+  },
+  "guide.154t": {
+    "source": "81950009a4fa684c136d689507e30d19e359b867e9b1cc5287993c636d771dab",
+    "state": "approved",
+    "review": "455e570194a2218d677b07d6692772da513e73f94b518917bdbb81d2f63daef5",
+    "paragraphs": [
+      "Tambaleo"
+    ]
+  },
+  "guide.155t": {
+    "source": "2e977b9190230c8234287c2859ee39b8172abad609c0fe2473ee1d16e5dcdf91",
+    "state": "approved",
+    "review": "9bab7cb2a354a3358b57edbdfdf5a1c63fd8011fd47011458ec5f432193a5ce0",
+    "paragraphs": [
+      "Ruptura de guardia"
+    ]
+  },
+  "guide.156t": {
+    "source": "75269e6cac738b3f47e66c314a58def8867bca3e2b4887e363f28872da0392fb",
+    "state": "approved",
+    "review": "d22d6f97d550d667856e748e2939af10b29c9d481abbef31eadef42bc976a356",
+    "paragraphs": [
+      "Sobrelímite"
+    ]
+  },
+  "guide.157t": {
+    "source": "de51b8b31254eb9689b7a07ff1c3515273f870a2fdf6bd90e7e0327032e79832",
+    "state": "approved",
+    "review": "ee058eb29a8c91abbb280e699029184f84abbc9a6805f67b8268190184972bfc",
+    "paragraphs": [
+      "Medidor y activación"
+    ]
+  },
+  "guide.158t": {
+    "source": "ba4e999447de96209de0508c9097183c807994c131f7e6b52a068a07ecea9e95",
+    "state": "approved",
+    "review": "358fcccca583d22e5e22f3f4763448197ce77b841863379f5dce7318cca6c3e5",
+    "paragraphs": [
+      "Infinity Jam"
+    ]
+  },
+  "guide.159t": {
+    "source": "8d597be4d7f4a6cdc53a1287255d57e0af069e317d136ea81da92f5ed46b916d",
+    "state": "approved",
+    "review": "34838df242a48710b54706cf6c3340c122fbf5a4fc704ed5bcd5ed859761d4db",
+    "paragraphs": [
+      "Artes místicas"
+    ]
+  },
+  "guide.160t": {
+    "source": "962979c279168463e47c04c3215a0d3dfdf6af28affc0dab68538af6ee627fdb",
+    "state": "approved",
+    "review": "0ecf440243371a62415dd527f2934b60c727dd96906bf662fea09bf4f0cb6e39",
+    "paragraphs": [
+      "Arena"
+    ]
+  },
+  "guide.161t": {
+    "source": "980420352d568aaaef35f9329dfa39006f46cb62093d82126bdd640863ed16fb",
+    "state": "approved",
+    "review": "19063360e336de117d915449f7057cf1e9cc8bb0e7d478a5522c9c46156e62e1",
+    "paragraphs": [
+      "Misiones"
+    ]
+  },
+  "guide.162t": {
+    "source": "9bff4c7dbf05032f47647e8e495997cb52f14ec4ba6502e8aa35c5c973c1f4b9",
+    "state": "approved",
+    "review": "781221f41e3a0d44c82d40dbfea61840e8bd248fb6d2dad9c35d66a0fb148ed8",
+    "paragraphs": [
+      "Reglas básicas"
+    ]
+  },
+  "guide.163t": {
+    "source": "70011282684118b7184207872beb84510f269952dcf92b18e7e5de65abfdee70",
+    "state": "approved",
+    "review": "52e5e21f65aa752ffc2fd649b8247f2d8460ac0591f65ad7df67a3b6670fd489",
+    "paragraphs": [
+      "Guía de clases"
+    ]
+  },
+  "guide.164t": {
+    "source": "add388e96f4244772b7bf68a63d2c56251a325af4d6e6156e32bc7f5e47ca6b7",
+    "state": "approved",
+    "review": "4239fb4281bde7bb5b3872c798f5022fc36d9c072d364942898b0f4527da6d51",
+    "paragraphs": [
+      "Clases básicas"
+    ]
+  },
+  "guide.165t": {
+    "source": "ddb805b1eda26ba8c7a79a9c0272c44e84595e0d173c9cbc842a55c8d889be3d",
+    "state": "approved",
+    "review": "e4f20f9906871c5da01f61340ebcb9114092e3b6ac84e8afbac9e3da8bbe2c32",
+    "paragraphs": [
+      "Guerrero"
+    ]
+  },
+  "guide.166t": {
+    "source": "4abfafbd8908311eb03aaf0524ac6d442ae1f7150d9ddd6bc4b494988919ae37",
+    "state": "approved",
+    "review": "a3a2458aa09350b52aa2a450e1567e208112a02ccd4b2858cd24a735978ade08",
+    "paragraphs": [
+      "Espadachín"
+    ]
+  },
+  "guide.167t": {
+    "source": "43e698d56f4e4e40e0a8bd368af1096c06c7a309f3312c4d3d43369d00b87e48",
+    "state": "approved",
+    "review": "706870eb43bb99a098fc880c8a98ec43a92c213d91d242dd41f9fff023a543d6",
+    "paragraphs": [
+      "Luchador"
+    ]
+  },
+  "guide.168t": {
+    "source": "de207d1ed65635fb8101361c0bf25df488d63c998f255f21955a732d39a90cd4",
+    "state": "approved",
+    "review": "fc184d83499ae523073132d6cc9cab978dc950c17931f1738cb5141ecb2e3753",
+    "paragraphs": [
+      "Ladrón"
+    ]
+  },
+  "guide.169t": {
+    "source": "faa1db305cf9e140c4884b2ba6bb9057b2fe38da0945867abb8d2a0d4028da30",
+    "state": "approved",
+    "review": "497292c441b7dd4f81c039ff0be92f8e4ec9fcfd94680cd0405ff7bffcf16e2c",
+    "paragraphs": [
+      "Cazador"
+    ]
+  },
+  "guide.170t": {
+    "source": "0aa2a4b77b20938580079885e2aa6425cd94ac7eadc897c9eeac7a417496a0a6",
+    "state": "approved",
+    "review": "d5d41b690541eb1c0496f7db0f74ea0d73063521728de66b0ab6a9e88529d35c",
+    "paragraphs": [
+      "Clérigo"
+    ]
+  },
+  "guide.171t": {
+    "source": "72010ebcac047c953a283d5ec7f7a585b8f2abc25af1136c66f0d6b3f302bcc0",
+    "state": "approved",
+    "review": "f6b3e6fa57ab602675a422faedf850980bc18138583b4c324866e34432776c7d",
+    "paragraphs": [
+      "Mago"
+    ]
+  },
+  "guide.172t": {
+    "source": "fe402d132b7198c4ba2617a9ca91402efaf1e3cc1bddca51c41b5a6ed56c9ed0",
+    "state": "approved",
+    "review": "a3ad61579636791f4984800220c5be7400e15474b4a207604fd2dc573a86cf99",
+    "paragraphs": [
+      "Clases avanzadas"
+    ]
+  },
+  "guide.173t": {
+    "source": "9d5b29d50e93865a6d0b94ec0512808864b164400eaa47b1f0c1ea20b3e852ae",
+    "state": "approved",
+    "review": "a32e5a342c555747eb56a5efcc7801a579aa54c59ba8366a64509ab19b36461c",
+    "paragraphs": [
+      "Dos espadas"
+    ]
+  },
+  "guide.174t": {
+    "source": "c223aea478353da93fe6c9d7d0548a54f3ec39ecd9a113c1ef01e67379393e65",
+    "state": "approved",
+    "review": "aa2b979058545d4d526fe5553b80c8624fa7dd99c5d89af4002cb72cff62637b",
+    "paragraphs": [
+      "Espadón"
+    ]
+  },
+  "guide.175t": {
+    "source": "fdb5c89e4fc96ded7071d267738c9dbeb8d97b2779d8a68813c2b2eebaa3618c",
+    "state": "approved",
+    "review": "702d10db162d6da9acd67530b8cf63e7eb912ff3cee618da8d02003d9971ebff",
+    "paragraphs": [
+      "Pirata"
+    ]
+  },
+  "guide.176t": {
+    "source": "f70573537626d8ff1f91583f96b501170be8e5848bd3f1381dab542a5f65b97e",
+    "state": "approved",
+    "review": "27ae8250ce35eb39bc41af1e472d59b9bc27239059bb20670d77f2f472b0d953",
+    "paragraphs": [
+      "Monje"
+    ]
+  },
+  "guide.177t": {
+    "source": "22e722822c5262768d0496988ba672c2ca85965d0c746534062ebf30df78582f",
+    "state": "approved",
+    "review": "5b002824a34cb67d75ff0f331b54c9a401f3572e29dbd352048bb3b9e191aba4",
+    "paragraphs": [
+      "Paladín"
+    ]
+  },
+  "guide.178t": {
+    "source": "7b7eb6bcd9467b97db3b8fd4d3f071d7dbb2babfa9014350523cb5cc952d4a79",
+    "state": "approved",
+    "review": "ef75bc4ecf62d6f7ff4c3217160663430c13984dfbc35b96c255598a4460b9b5",
+    "paragraphs": [
+      "Hoja mágica"
+    ]
+  },
+  "guide.179t": {
+    "source": "9b565ab11d78109ae5268f415ae6ff6407e480b5d8ff1638024b43ce1b2e1842",
+    "state": "approved",
+    "review": "69ad3e7ad8b8326612773ce6633b4abba6b9bd9a315b592870b5cc6fc9512b0c",
+    "paragraphs": [
+      "Obispo"
+    ]
+  },
+  "guide.180t": {
+    "source": "100e2e555221996ef0c39b5b579f8b60fa7f605bd2d0db9227e9ade4623097f8",
+    "state": "approved",
+    "review": "d02884d911f8abbc6ab2de3c1796e67b08871c0f8a7695a0099df4981d3b6053",
+    "paragraphs": [
+      "Ninja"
+    ]
+  },
+  "guide.181t": {
+    "source": "0a9765a196d188a79e8bc44427c10feea0359b43323dedce7e7a1ef415542873",
+    "state": "approved",
+    "review": "3366c16121e06e2a3d55a48140afe69bd8b91f0494ee459ec2fe21d4fd56f1e8",
+    "paragraphs": [
+      "Guía de mercenarios"
+    ]
+  },
+  "guide.182t": {
+    "source": "156408c75c362b704b5cfe5618296faf217f328fd417a37761028b490f3195ca",
+    "state": "approved",
+    "review": "5be4df535412ded4efac2bcf6a39d7db3f408a9723873163b7254cb839367079",
+    "paragraphs": [
+      "Mercenarios NPC (1)"
+    ]
+  },
+  "guide.183t": {
+    "source": "e417601aafa952621be1c1ae890b1022d80addab4c1fd9429f265a8b6020e744",
+    "state": "approved",
+    "review": "d9f716ccabf7d022d916239c37622f45456992036c543daa4cecd8cbdbfb394f",
+    "paragraphs": [
+      "Mercenarios NPC (2)"
+    ]
+  },
+  "guide.184t": {
+    "source": "76564b84527e74f3e4d13e91d1f86da71de03c8c5a8ce0ec9befda10fa1cfd27",
+    "state": "approved",
+    "review": "9ab5b5a419861b9eea208e07eab07a72f35129a59c1f1023fcbed4a3e20f7784",
+    "paragraphs": [
+      "Descargar mercenarios"
+    ]
+  },
+  "guide.185t": {
+    "source": "f60bf42b91c9ffb75d8473968cd0427ac53a37e62e567ba9025cacf5437eca07",
+    "state": "approved",
+    "review": "337b6e94817fccd54298406b51217628e8acc06eabc3e0b03e991105cf55f0c8",
+    "paragraphs": [
+      "Ir a las mazmorras EX"
+    ]
+  }
+}

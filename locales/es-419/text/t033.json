@@ -1,0 +1,2402 @@
+{
+  "boot.40c4fc": {
+    "source": "77dbe05a7382af1ecc00527c4b8a585885d33a2a2af84793dc312ee30eb593be",
+    "state": "approved",
+    "review": "b048f188d2844cc5ec51ce2da0f7b2e615ecac76201d6e07fddb0adf44bec0ce",
+    "paragraphs": [
+      "Salteado herbal"
+    ]
+  },
+  "boot.40c510": {
+    "source": "3fb820f8d1fdb0f72513ed61f9dbb02de816a73acaf489df55f2e3fae0070f8f",
+    "state": "approved",
+    "review": "3fd3e1caa2468c78705fb728222afe78d866ecd1fe2887f7604eb15411e98f42",
+    "paragraphs": [
+      "Salteado herbal"
+    ]
+  },
+  "boot.40c548": {
+    "source": "af19003d6db47af87dabf6da32fb5e9e0f05d6a77c344192cb82e3848d566e43",
+    "state": "approved",
+    "review": "f352389b9129c4c78c5a62bb178451caa4f58f691efd38a1e59698745d5a14b8",
+    "paragraphs": [
+      "Pasta recocida"
+    ]
+  },
+  "boot.40c55c": {
+    "source": "dd177e6989dad769c0c6dd824337c582e85bd96f8bf0cd70db54574c8ab7ae7e",
+    "state": "approved",
+    "review": "16711c1a9da267ee4e63bb65727d1b2d7c8b0d4f543de482da70f93a04c39b50",
+    "paragraphs": [
+      "Pasta recocida"
+    ]
+  },
+  "boot.40c598": {
+    "source": "f59a031e24cf734ebf1c4f02a60a137d1f5024d47a9bd17a0773cdacfa637bf8",
+    "state": "approved",
+    "review": "5cc96eebdffb6b7f21b1c2e86c9fd2d3932a5dcb257c3b1af25cf476ebd1bf91",
+    "paragraphs": [
+      "Pan quemado"
+    ]
+  },
+  "boot.40c5ac": {
+    "source": "5ef83b8091e609b2247ffa11660cba5733488323eddded31ab3ef331f633a49e",
+    "state": "approved",
+    "review": "3990286965d9000fc7d60a8806864352f8cc97304ec5a492094df58f4e678fba",
+    "paragraphs": [
+      "Pan quemado"
+    ]
+  },
+  "boot.40c5e0": {
+    "source": "9c2aa71814e77221feb9de8dfde00ee361c6609cbf8022291ccf2eed4119d831",
+    "state": "approved",
+    "review": "f22c848134741f71f9a255d056b8644f55f5a50eb589fc7335e519218953f33a",
+    "paragraphs": [
+      "Plato sin gracia"
+    ]
+  },
+  "boot.40c5f0": {
+    "source": "4a9bcd514cef0734c448ad08d17d68fd5b3325facf47e7602d80bb2011621b70",
+    "state": "approved",
+    "review": "bd885e3a88e1902eef2591180c3e57708cce5ac3d597555eac0ee1eba0c39ec9",
+    "paragraphs": [
+      "Plato sin gracia"
+    ]
+  },
+  "boot.40c620": {
+    "source": "d77df4a7c723ff9189f396e4d4b6906889707ce9eba225a1f679a079523e5316",
+    "state": "approved",
+    "review": "8b311e2d90df821010a07dafacd0300c26e3a43bf40eda4adc343874eafcd648",
+    "paragraphs": [
+      "Algo salado"
+    ]
+  },
+  "boot.40c630": {
+    "source": "4b8021e8341a679ac5da2dbd095ab91b21903d301399dd5b540ae1cd52880670",
+    "state": "approved",
+    "review": "8f664252efada942b6044d3b802110242cc3ea8a0f52f6c637106e4fed09148f",
+    "paragraphs": [
+      "Algo salado"
+    ]
+  },
+  "boot.40c670": {
+    "source": "6daf80f57dbc1157519e01bfa74b883e2bc954ee3d7ae83dbae394a7bdbbfdc5",
+    "state": "approved",
+    "review": "1acdacaec50f5e5c20f522459500b908e23ab743052c90a19791fe5750bf3bd6",
+    "paragraphs": [
+      "Broche de ópalo"
+    ]
+  },
+  "boot.40c6a0": {
+    "source": "b45ed6b0fe9c49c0ecce533e773b396f76c18895655bf971d2446d23239a3bc9",
+    "state": "approved",
+    "review": "442f88cd38871358c27ac6c452db1b3e1c3890a3fdf23d81a69f327672dd12cc",
+    "paragraphs": [
+      "Broche de amatista"
+    ]
+  },
+  "boot.40c6d4": {
+    "source": "f7b44fc1c9fc006b19d3a0caebf6a701f232af2f4c7a25b1172794db3317d704",
+    "state": "approved",
+    "review": "6613ea804c001bcc5db7b2a961d4b217e4f42cd2b20bc939cb32ef4cf0b409bd",
+    "paragraphs": [
+      "Broche de granate"
+    ]
+  },
+  "boot.40c704": {
+    "source": "8994469e44f15ecfa34d83a785cf90954afdf8317d59455a4b8547cb873b3d91",
+    "state": "approved",
+    "review": "9d1a18590362dc9c719dedec7f23bcf5ee701b99877e04d2d2fc89b039094e71",
+    "paragraphs": [
+      "Broche de aguamarina"
+    ]
+  },
+  "boot.40c734": {
+    "source": "200cc24bea12e1c69e1db31863ae1cc691c610d2cdab2794f438c3118cd0a326",
+    "state": "approved",
+    "review": "28fa0b6cbab2699827c94deea6d20b98a39829e6f5f5865c18b2b529cd6b13e6",
+    "paragraphs": [
+      "Broche de esmeralda"
+    ]
+  },
+  "boot.40c75c": {
+    "source": "d4fc5cd79283838384ef2878d8b85f3d48a661dacb813f5f0ab817a104c55f4b",
+    "state": "approved",
+    "review": "5c84641e79961b466cc5964f16313ab0253ef8cabd985ac242ddd726a1e7be83",
+    "paragraphs": [
+      "Broche de rubí"
+    ]
+  },
+  "boot.40c788": {
+    "source": "92f1c8b1d2bcb10e38613b0131c61ca125c1cb06271b646365c0e5161f3e8a14",
+    "state": "approved",
+    "review": "cc26d4f0de856e6f2abe9b1666bcf1236a490b1d0f282d78d02609292123a224",
+    "paragraphs": [
+      "Broche de zafiro"
+    ]
+  },
+  "boot.40c7bc": {
+    "source": "6a0c3e37e6c8298b77cb3441156e3b17320f0bbbd0496018f303fc7454e3eb22",
+    "state": "approved",
+    "review": "92a9dde60de4cb1723d5d931843b640f37550ae58820ad7ed9b97c16ae1dfa56",
+    "paragraphs": [
+      "Broche de gibeón"
+    ]
+  },
+  "boot.40c7f8": {
+    "source": "f6dfc7bbb26e99fcdd35aa4b1d76f0143656b6f94dab46e81ac3f6022823f227",
+    "state": "approved",
+    "review": "2895563aa7e68e496ca37bd4530d1a8ae2ab9dea5b3178f2caf1ca5af37bae4c",
+    "paragraphs": [
+      "Guijarro"
+    ]
+  },
+  "boot.40c800": {
+    "source": "038671ae7f34aa6fcd1ace377ff529c8afa4baaf56fcc16e643f00ff67cec76b",
+    "state": "approved",
+    "review": "b4d6c6961171ef3990e0c6865cc47582ddeeb3b7f0477cf9770f18422eb82570",
+    "paragraphs": [
+      "Guijarro"
+    ]
+  },
+  "boot.40c824": {
+    "source": "58fa4b7e088d1147787f2c52682eb01d4dfc578572d787f8d797c729050c7843",
+    "state": "approved",
+    "review": "e49380541d5395c6355d4cae5af6a77febaf92990a1f7d544948bc64d2d78f29",
+    "paragraphs": [
+      "Mineral de cobre"
+    ]
+  },
+  "boot.40c82c": {
+    "source": "8b4c0b4eb4441b316aa2e0443fba6799a7a4f38536cc7a5cd8f4cb9377aefc16",
+    "state": "approved",
+    "review": "a9c767731ccf486859076feabc94bf610243230d491a9c21b0b7bab9ea43370b",
+    "paragraphs": [
+      "Mineral de cobre"
+    ]
+  },
+  "boot.40c850": {
+    "source": "e408e873d2bc6f67efd5f6176e33b6b1cd6470bea2442097740d8149f6aa6819",
+    "state": "approved",
+    "review": "89ed4544caa3183cf5630935a80bdcdc166b452f3469881c87f199fb7f0a16cd",
+    "paragraphs": [
+      "Mineral de hierro"
+    ]
+  },
+  "boot.40c858": {
+    "source": "3f74c78dda409759e5697432dcfcdf4af3fc520d72f0ffc75b33afe62011b63b",
+    "state": "approved",
+    "review": "be839df58bea85d598ed72b622060824d99714ef9f2246786b4d45ab5f397c87",
+    "paragraphs": [
+      "Mineral de hierro"
+    ]
+  },
+  "boot.40c87c": {
+    "source": "3e731f1ed68965b06ef7b51fc96c72dc75dc72b47c95aa6bc1c15dfe0a86c7a2",
+    "state": "approved",
+    "review": "dfd86af6ee7213c46f2d00390226af1b049146b5e1d5addfe13b269ee543e3cb",
+    "paragraphs": [
+      "Mineral de plata"
+    ]
+  },
+  "boot.40c884": {
+    "source": "df70736e8890f2942dacaf4dcd6102fcd52acc15e259d876981013c325b1615f",
+    "state": "approved",
+    "review": "01dc9f862c842bdd64c4e664f0232016e87bb851536b0af5386a2a2a9bc25af6",
+    "paragraphs": [
+      "Mineral de plata"
+    ]
+  },
+  "boot.40c8a8": {
+    "source": "71aecc99b99c6b93b87aa6ed11c7e6063dc7c0f22d2724beaf6d7889c0da6a33",
+    "state": "approved",
+    "review": "fac946e55b45b0e8bf169388149b92b6bc65aa863bd5833920ba32efed0b6bb6",
+    "paragraphs": [
+      "Mineral de oro"
+    ]
+  },
+  "boot.40c8b0": {
+    "source": "d2d46bc495028d57dc127b4ff4d6119642fc1d8ca32f44081fbc57145d8f14ac",
+    "state": "approved",
+    "review": "1f95d7fc92a1170e01069c64a476e5045c2828399c66083d16a8118ccf65cab2",
+    "paragraphs": [
+      "Mineral de oro"
+    ]
+  },
+  "boot.40c8d4": {
+    "source": "00602b810d0836dc595b43d909d14a072994aad1cfd7b86120f6edf93ca351c0",
+    "state": "approved",
+    "review": "f5e7c93377405d393093f08d0615d351ae8f7d256d4a2c0bbf4a78a6038a460b",
+    "paragraphs": [
+      "Mineral de mitrilo"
+    ]
+  },
+  "boot.40c8e4": {
+    "source": "92c7bd05d6831e76e469edc3cafe809558082a460af508d880aeff8cfea42409",
+    "state": "approved",
+    "review": "8d459e1a1ebdf715fecc97608ff4d3cfb625ed05d12cc359c064358f308d572d",
+    "paragraphs": [
+      "Mineral de mitrilo"
+    ]
+  },
+  "boot.40c910": {
+    "source": "0762c39847ff4b8307a14a67cb29a4380e75ae8e29fbc0f8832a4561edb2e51b",
+    "state": "approved",
+    "review": "bdf27205fd5144666fe70de4e54d1a5c14b80577d2728e50d9dbdf94ec9a833a",
+    "paragraphs": [
+      "Mineral de platino"
+    ]
+  },
+  "boot.40c920": {
+    "source": "ead2981128458088b7e36d108971bb573f702f630ee44c24829ac555a0230f37",
+    "state": "approved",
+    "review": "198926632ff890398bc2615a46a050ddfda180ad7348ac75bb031ed3c7dff7bf",
+    "paragraphs": [
+      "Mineral de platino"
+    ]
+  },
+  "boot.40c94c": {
+    "source": "0e7c9502edb6969f3badb9ebbd142b4daf583183e18b0b61016794caf83660df",
+    "state": "approved",
+    "review": "d146aaef9226ac0140d9b0892088011d8f4f967ce8e6531ec971a24b2c954adb",
+    "paragraphs": [
+      "Mineral de haroldio"
+    ]
+  },
+  "boot.40c960": {
+    "source": "e6ec247e8c4560c3095c025ce2c73ae74cf1ed0512e8d6b8b4299eaebef89da3",
+    "state": "approved",
+    "review": "cccc15639778a88c41ccac938e0f3535898109fe5d5919a62020c65071503464",
+    "paragraphs": [
+      "Mineral de haroldio"
+    ]
+  },
+  "boot.40c9ac": {
+    "source": "56cb26bcffee9fd901b3a3eb6aa061565c7e0686c5744dcbb81a910b8f9e91bc",
+    "state": "approved",
+    "review": "b93ef94a934f15af1cce66eca4a0fd42a2af6417dfc017be163d0b272b8b58ab",
+    "paragraphs": [
+      "Cobre"
+    ]
+  },
+  "boot.40c9b0": {
+    "source": "ae71ab6bffb831e47865c0d91b16b91dc8bab7bd152116061a6dec8b27a4249a",
+    "state": "approved",
+    "review": "b50b00490d55c2a284ce5adb8768d26fb3c41470d8c2684d60571dddc6082c90",
+    "paragraphs": [
+      "Cobre"
+    ]
+  },
+  "boot.40c9d0": {
+    "source": "3bd29a57ebc5ee7198d42bd69d7d8acc38f21cb25c7ddbc5d0d69d31508c47b6",
+    "state": "approved",
+    "review": "868cbe12f7727dc8a50d0681219e253f793b140fe8b672f0677db8c867c4232d",
+    "paragraphs": [
+      "Hierro"
+    ]
+  },
+  "boot.40c9d4": {
+    "source": "b2355add215b3e14478a4a366dd1d673dbe54e47220b850d04df4603d384ff77",
+    "state": "approved",
+    "review": "23db3d3d8451db1beef321b8c6da5254c1c880d18f4750df91cbf453111dfc61",
+    "paragraphs": [
+      "Hierro"
+    ]
+  },
+  "boot.40c9fc": {
+    "source": "dcd0941411277ebe52487d5c43f047187319ae63870d81ea2cbbb4ceffe94feb",
+    "state": "approved",
+    "review": "0e1ac683a0804eeac0f26849de6758decccb5d2d1a8e4fabfd5673145eb45def",
+    "paragraphs": [
+      "Acero"
+    ]
+  },
+  "boot.40ca18": {
+    "source": "095d3f835954b1da5d7344c819c4f6aa006fed2d89f191674a653c351fe25784",
+    "state": "approved",
+    "review": "5fa02ceb1a9b8428bc8572f205ccc8bb41f94c2dfc0da610618a2b5c78f50cfc",
+    "paragraphs": [
+      "Plata"
+    ]
+  },
+  "boot.40ca1c": {
+    "source": "d10616c25d4466ce17306dd60b8638053db368d8fcacc667056ce0ed8320594d",
+    "state": "approved",
+    "review": "cef1bba6d5d33dfa34d79be53e5e9e53ef4909e817a94bd90f4abcb4da0e7f59",
+    "paragraphs": [
+      "Plata"
+    ]
+  },
+  "boot.40ca44": {
+    "source": "80a285279189cb9885fe8af0205afed58215d0cfdbcb722e51003e745697ae27",
+    "state": "approved",
+    "review": "2f8ad6a4dcf368707c85a4584b02930ba2b251d9d2ddca49c17e1e3d9ff1d816",
+    "paragraphs": [
+      "Oro"
+    ]
+  },
+  "boot.40ca48": {
+    "source": "8efb12bfd9cfd154fc36959804d1cf52e355e132081579842513d5d3ac5aac06",
+    "state": "approved",
+    "review": "ddc4511891fa2655eea7223aa84087d181bc754b1c1a648a679ee3e710c8d79d",
+    "paragraphs": [
+      "Oro"
+    ]
+  },
+  "boot.40ca78": {
+    "source": "b479de6d6d7f85a8cae978677bf228446471bf922b19ba7655021335bfc8e89b",
+    "state": "approved",
+    "review": "96042c67ff280e884c7721e843301557532cd3af57e508fca3dbbba9cec239d3",
+    "paragraphs": [
+      "Mitrilo"
+    ]
+  },
+  "boot.40caac": {
+    "source": "14224c911ad506a29ca7ea5a8ae90e5f0b26f1d3baa27362b093b0413f2c104b",
+    "state": "approved",
+    "review": "8e3f625fede0ba0a378919bdc2658d9acc40b74a27ac264ec6c04d959267544e",
+    "paragraphs": [
+      "Platino"
+    ]
+  },
+  "boot.40cae4": {
+    "source": "f6a53b01f252cbb886f9195a130c3b424ac4e0a7beb79001d71b8d8674eed609",
+    "state": "approved",
+    "review": "8c0b213716f24df2d84fa2b825478eaf84785e8c6c2c82208bd92e9373fb04f4",
+    "paragraphs": [
+      "Haroldio"
+    ]
+  },
+  "boot.40cb1c": {
+    "source": "80e227ff66f5400c16e967d6434447ff34955e2032b4eacb99a20c0dd158aa83",
+    "state": "approved",
+    "review": "3f9aab9df4bbb924f18a167ce670d9c34e755f92fdc583639db4cdad8f919bb5",
+    "paragraphs": [
+      "Ópalo en bruto"
+    ]
+  },
+  "boot.40cb2c": {
+    "source": "edd8e5453a9df645563a7f4f48c85ce71ddb91efb4132e4a5949c9ccd2b78ff4",
+    "state": "approved",
+    "review": "085413459ff077d6c0bbac5874f5db2af1e9efb24970ba37e494c95d1877ff96",
+    "paragraphs": [
+      "Ópalo en bruto"
+    ]
+  },
+  "boot.40cb58": {
+    "source": "cfe6bc73b2de0f84e5dd0994ecca3af22b359507cfee7517a51b52d36d1f9c41",
+    "state": "approved",
+    "review": "23c5c30b0a39004ed05a3d9fe19f188f2d23825365c51c2529cca5dfa3822711",
+    "paragraphs": [
+      "Amatista en bruto"
+    ]
+  },
+  "boot.40cb6c": {
+    "source": "3ac58c2590c9f8f5b3b586559fa2797bf487b932942aae86a7cb59000c02316f",
+    "state": "approved",
+    "review": "fcd130c5ce12e088b008d16b2c10d5aab4eba64603079aaf477a82a247f159dc",
+    "paragraphs": [
+      "Amatista en bruto"
+    ]
+  },
+  "boot.40cba0": {
+    "source": "3df9fe102a166526a255af9ee83148e9dcfd54374abd4f36e6abfc5c5a65c2de",
+    "state": "approved",
+    "review": "003bbfbbf2f1c45498985eb0fa0d89eee69ca7c6c1f36a73dfe65b0401df2c06",
+    "paragraphs": [
+      "Granate en bruto"
+    ]
+  },
+  "boot.40cbb4": {
+    "source": "283538b518eabc5f34ba3906b4675b304a6ec9c9a3108c4f92004ec7f765d97a",
+    "state": "approved",
+    "review": "b1481c7dc48102485e4edfb1f6d4572fc877e899db2137bd628f1a0970a29575",
+    "paragraphs": [
+      "Granate en bruto"
+    ]
+  },
+  "boot.40cbe8": {
+    "source": "735a9a51d5008f7ceb4644f26f35958060acf41cde5a7c4caa2e2ab2d7651d37",
+    "state": "approved",
+    "review": "7f70b52786516fd3abeff0325041c3f0afaf0ce912e79f16924e2760d412e3cf",
+    "paragraphs": [
+      "Aguamarina en bruto"
+    ]
+  },
+  "boot.40cbfc": {
+    "source": "2e5865a77fe3ca68404dfab0fa837fd4a3c7ba9b363ea04e7ace4a672ef5a159",
+    "state": "approved",
+    "review": "4e19e5a97226cbd6bdecc696ad5c2cc8e7fec7724767c41f087deb4b8eb49089",
+    "paragraphs": [
+      "Aguamarina en bruto"
+    ]
+  },
+  "boot.40cc30": {
+    "source": "2834af61f75b98e8db7c22833b561f82178f6e4e9b8ebf9a0add565bc33752ee",
+    "state": "approved",
+    "review": "7f922d88d9422665ffb58d5cfaa8e6f75cd68a3ef187f0cc1842643b229fa99b",
+    "paragraphs": [
+      "Esmeralda en bruto"
+    ]
+  },
+  "boot.40cc44": {
+    "source": "9171e28e89c2b8dd1cbafd61e96764e56cbf13bd45cf20c60156ef4a8fa68b4a",
+    "state": "approved",
+    "review": "478d8faf25510c3d8953d6a6cf50bb2cd7b419bb65147c69a9d6bc7d97e0eee2",
+    "paragraphs": [
+      "Esmeralda en bruto"
+    ]
+  },
+  "boot.40cc78": {
+    "source": "da8b76ab61b88edde423cd6d43f597b49fefcee2e574d0fec15407423863947f",
+    "state": "approved",
+    "review": "4ddc0ca84843fa255632acd57035e274a679590950fe67b7f0b7f705cdaee735",
+    "paragraphs": [
+      "Rubí en bruto"
+    ]
+  },
+  "boot.40cc88": {
+    "source": "a794fe9a14a639518034f3a00c67a429ac56326005282eec30e69c136d7da955",
+    "state": "approved",
+    "review": "059e33fa08bf87b9ed05da3e50636acef833adb5965d800f0980bff61077128d",
+    "paragraphs": [
+      "Rubí en bruto"
+    ]
+  },
+  "boot.40ccb4": {
+    "source": "21f9a72ceba7ff2832c29e11a3d0c3d0f0d0934ecb8ffaf5aefb9e92a0336bc1",
+    "state": "approved",
+    "review": "3dcce360fa26d8854fc0eabb5c28860081f11e348a9454067138f66287f60db3",
+    "paragraphs": [
+      "Zafiro en bruto"
+    ]
+  },
+  "boot.40ccc8": {
+    "source": "f91a23d18718023dbdb88e019dd3c2b0c6da3d80d580447a41ca9181853ca0f2",
+    "state": "approved",
+    "review": "cff257c02c0ae31f538c60deb039bcd9b352b1bd793b156c3621a95f9a8eeb8d",
+    "paragraphs": [
+      "Zafiro en bruto"
+    ]
+  },
+  "boot.40ccfc": {
+    "source": "455eb7573f89626770e008fdb7bfc9ab91098c699671cd0bfd881dacd2f28e49",
+    "state": "approved",
+    "review": "863833de333b86f8c39a51bafb743db836fb1af838779c72c04828737e8a71c1",
+    "paragraphs": [
+      "Gibeón en bruto"
+    ]
+  },
+  "boot.40cd0c": {
+    "source": "dbbbeefbf2cbf2e3cb2b884aebbcce2ca45ffebc47d534a930de54b99fcf8c3d",
+    "state": "approved",
+    "review": "7e75abd3daaab0543270dda48eb640139c10a0f1da3c6ea8c2112c1e7b566e13",
+    "paragraphs": [
+      "Gibeón en bruto"
+    ]
+  },
+  "boot.40cd44": {
+    "source": "e1c4a20e0f3ab0c801b01fd128b0fafac0ee78fc8765f39650d8eb2bb24f5aa0",
+    "state": "approved",
+    "review": "00ce02f7f6b78faba039367f1cc60c4fdac044b8d624db1fbfdd67cc8a6a6ee8",
+    "paragraphs": [
+      "Ópalo"
+    ]
+  },
+  "boot.40cd68": {
+    "source": "9d01f883d987a4021bf7c5f673ac851649eadf95d810ec35e461442a4c3126ca",
+    "state": "approved",
+    "review": "f45813c5ce5f1c028078f65cd096fc629ae32a5600e67cc65f4d2b7fe58034cd",
+    "paragraphs": [
+      "Amatista"
+    ]
+  },
+  "boot.40cd90": {
+    "source": "d55ba120a4cd8776dac6964ec1ff9d5b2550e671c827b435f0e20b858025e56d",
+    "state": "approved",
+    "review": "b8c6457c66e0c52f36dff332687a2bee0e0a65a2516d5ddc62caadf00506faee",
+    "paragraphs": [
+      "Granate"
+    ]
+  },
+  "boot.40cdb4": {
+    "source": "822a6b553044050e0bd52780c70af15cbc6d44db0c81435bccb9dbed38c0aba2",
+    "state": "approved",
+    "review": "db6e0206eb5e062e5343c7958fe8f9cc209c2e2fad89e3ae80c1c800c9087755",
+    "paragraphs": [
+      "Aguamarina"
+    ]
+  },
+  "boot.40cdd8": {
+    "source": "6567216739642266c6a8ce437073b50eb82d341cb1306c2db86fe14f19230f0d",
+    "state": "approved",
+    "review": "f6ff9aa89c5ab306ba85df0d4b763a6317d97f0edd76718ef370ba61235dccc0",
+    "paragraphs": [
+      "Esmeralda"
+    ]
+  },
+  "boot.40cdf4": {
+    "source": "3faf93babd0a79fd0a15e2152bcad77f545ddc6f628fb39c132648f1312b67b9",
+    "state": "approved",
+    "review": "8d7a53d4fee08450758b7a5f1900f746ded876c7fcdef4d28f6a759c65324c3b",
+    "paragraphs": [
+      "Rubí"
+    ]
+  },
+  "boot.40ce14": {
+    "source": "edf56deaf747592549c13161c20dfc16662fec9e9d32697a43f26c8d46a21f03",
+    "state": "approved",
+    "review": "ee39f080681665956cc8e04d844d0b37269ea726607572359a7261147305b406",
+    "paragraphs": [
+      "Zafiro"
+    ]
+  },
+  "boot.40ce3c": {
+    "source": "03b2698b379621a69781292d6d37d1f80098e73ba8a5fc45e892da0befdad9d7",
+    "state": "approved",
+    "review": "3b4c3e7cac8490fb727eba11c3b0c15932382d6eb142a544a003e140dbcdd6a9",
+    "paragraphs": [
+      "Gibeón"
+    ]
+  },
+  "boot.40ce6c": {
+    "source": "574365abb08590dc28cfb67a8757f5f0e792dbdfea64bde5ab451da4e8d0cc4f",
+    "state": "approved",
+    "review": "0dd1ab9e8caba53ad2485f21b0ef57a78ef055051d44312a6fbbc450ced908a8",
+    "paragraphs": [
+      "Hongo de Kelblan"
+    ]
+  },
+  "boot.40ce7c": {
+    "source": "0e88a50db3ef36516ea9f10d468c94438ed3ace34cba0fbfaf933e647d964e66",
+    "state": "approved",
+    "review": "2b73d58a4fca908264e4031597b5203ec9b16088fa8d5a96e3ac8eb7656f2d44",
+    "paragraphs": [
+      "Hongo de Kelblan"
+    ]
+  },
+  "boot.40cec0": {
+    "source": "46acc93763b297606f9f74aa36677be02fd41d3f441938e4e72a83bff438227e",
+    "state": "approved",
+    "review": "a52d9bb62f8ddcb9948e2f3adb88458f7947d787e48519edfd99185f43024d79",
+    "paragraphs": [
+      "Tronco"
+    ]
+  },
+  "boot.40cec8": {
+    "source": "f73b46055b7afca93a6e495d455d1ed4d0258db0ed97c10a796c275a18e142bb",
+    "state": "approved",
+    "review": "36fc7cbdaae256625666f3ddd91e2c89f50f65123e2753bccfa39db138e082f1",
+    "paragraphs": [
+      "Tronco"
+    ]
+  },
+  "boot.40cee8": {
+    "source": "6f59c76b69b77d5eb072e30f06a70552b4bdff84d451dcb68dab9b63790bf7ed",
+    "state": "approved",
+    "review": "c71dffb9a3c70e19e4b3795ef0304c2e6f722c7f79403c973c93ac6640a6a263",
+    "paragraphs": [
+      "Madera"
+    ]
+  },
+  "boot.40cef0": {
+    "source": "64787e7545dac4780e980b665f323696a951d6641040ec547d370cd2a3cb8c0c",
+    "state": "approved",
+    "review": "be49d9df5ac00de1b4e20562da9e7191a76006179515193dcf169cacd4257218",
+    "paragraphs": [
+      "Madera"
+    ]
+  },
+  "boot.40cf18": {
+    "source": "58789d123f9240066108156ec25b1b5b3691b58e86b59558d3c7f2366a24a4ff",
+    "state": "approved",
+    "review": "a3e18e6e441c7cedf4f50d25a7e199ab1a9e9f6e093ee21b14cb12a5e3e8603a",
+    "paragraphs": [
+      "Abrasivo"
+    ]
+  },
+  "boot.40cf20": {
+    "source": "d6d18bbcc4ab0cd0b9faf554139c5248e04ce265aba84fe60650f34839f95cc8",
+    "state": "approved",
+    "review": "70bbc2252a431730f1df416e28e7bb531b5bc9a63a48233c0493ec9ce09d3d33",
+    "paragraphs": [
+      "Abrasivo"
+    ]
+  },
+  "boot.40cf48": {
+    "source": "0c1f85cc14a95c440f876d577063b82c35246e6d474ef524737f7bbfb88e5a44",
+    "state": "approved",
+    "review": "810a76256e7e66848470fec1b136c6c75802fddc69aaeb22c478540da5a01af3",
+    "paragraphs": [
+      "Base de gel"
+    ]
+  },
+  "boot.40cf54": {
+    "source": "d046a429941122bf540af1e158d02dedefa03f9beedb93212f5c57db5439e787",
+    "state": "approved",
+    "review": "ed68789c5709d8abeab9867194d9b1dcc31cf99defb2517a02a1977c9f579421",
+    "paragraphs": [
+      "Base de gel"
+    ]
+  },
+  "boot.40cf74": {
+    "source": "b895530a751cee3ea6861be74e77e2c9a2ec6f1bf273c441c4df637ad2ba66b7",
+    "state": "approved",
+    "review": "01fb0b91e762c609e3fdff21f2df5a229a48012aefed7198ea312b673162edc8",
+    "paragraphs": [
+      "Botella"
+    ]
+  },
+  "boot.40cf90": {
+    "source": "f02736418197d74a730ff402fb994f47e91a20f3ff451154aa0d33fa30c5c257",
+    "state": "approved",
+    "review": "97366c5dbc858fc2da530177414958d97c872557e469924be79d507654f0215f",
+    "paragraphs": [
+      "Broche rojo"
+    ]
+  },
+  "boot.40cfa0": {
+    "source": "32a07a89848a6ee8a748f57eab2164331e45bd3f68d776fd22a5b2b03e188991",
+    "state": "approved",
+    "review": "7badf298c874bd7b17a7de9921284fc4671323c0ac93fd9c5bb85aa85d856071",
+    "paragraphs": [
+      "Broche rojo"
+    ]
+  },
+  "boot.40cfdc": {
+    "source": "28228ed35194d0b7a5e2ab23eb6ff81a712267107723bbced2bf928590aa78c3",
+    "state": "approved",
+    "review": "d388af3fd49ce910c6a6bf6199c0fdf0d46c369416d2bc1b84fbc7774cbcf1e2",
+    "paragraphs": [
+      "Broche rosa"
+    ]
+  },
+  "boot.40cfec": {
+    "source": "e5ae352a1108bebd026295512b5ba2656c4d2c2d91648ff91b9160a4f6e548cb",
+    "state": "approved",
+    "review": "448fe3e193e75aac46e25737e2268383ff18edbe27c50aa0c0561be74957029c",
+    "paragraphs": [
+      "Broche rosa"
+    ]
+  },
+  "boot.40d028": {
+    "source": "646dd2f1c53fed893a80b875666729ae04520de0c2e89d4f7e3a0eb1da35a493",
+    "state": "approved",
+    "review": "556b4286baf3ed1da696d079f2cb2cecc6bb18267380d76fd82b5683e5339881",
+    "paragraphs": [
+      "Broche blanco"
+    ]
+  },
+  "boot.40d038": {
+    "source": "66f6085b369230c13eaf4063fd3f76a8bbb3e245ebac6dbb164731e060f37bdd",
+    "state": "approved",
+    "review": "8ed24ca98e62e08aa4554646147a3205fbb929f2a0373085d919dc8cb24efe22",
+    "paragraphs": [
+      "Broche blanco"
+    ]
+  },
+  "boot.40d074": {
+    "source": "85a209a07f640af98d521741954bdc64ffc97954946e84f63a5593a758d15fe9",
+    "state": "approved",
+    "review": "3ab19f8f52fd51962836bf5f08bfef6aefe3abd39396042e6c4477eb473713cb",
+    "paragraphs": [
+      "Broche negro"
+    ]
+  },
+  "boot.40d084": {
+    "source": "855c9c61df0e5c9733ef5af136866bdb887d1074eccf99f33ac5e97e1f201c3e",
+    "state": "approved",
+    "review": "c94b8e4ce59e6a25d6a40871fc3e498d3e33b867448ea513d58ab4a3f4283604",
+    "paragraphs": [
+      "Broche negro"
+    ]
+  },
+  "boot.40d0c0": {
+    "source": "3ee154934cdd60a9c074a488a35954708c489a58af9fdb9b59e2857c27c59d05",
+    "state": "approved",
+    "review": "d0635a61497e49615d6052829846f53a92c5ad2f282a96c734e12a1bb24c84cd",
+    "paragraphs": [
+      "Coral rojo"
+    ]
+  },
+  "boot.40d0cc": {
+    "source": "aeb238f57be918450374dda1e83143227dfffed5a0668d5a035f30cabfc5b54b",
+    "state": "approved",
+    "review": "7926a19d01d2c3e5600894e2ec12e8af26aa4003b9bb4617e132f5142d67015b",
+    "paragraphs": [
+      "Coral rojo"
+    ]
+  },
+  "boot.40d0e8": {
+    "source": "5b92f62676594e9184cebcb1c0867c8cc0e2f457bb5b8f80150a25d365fd2458",
+    "state": "approved",
+    "review": "5a3a4b71dc4858b3c72786be7d60fe23d0a72ae573557505c2378bd06df1e5b8",
+    "paragraphs": [
+      "Coral rosa"
+    ]
+  },
+  "boot.40d0f4": {
+    "source": "abc018c6a83f9c4cdf455fad43cfaf94851479d001e8abcb33137f88c68845b1",
+    "state": "approved",
+    "review": "07688dab9202de33605ed3efbfd215e4b6b13344d300a005f08f3482e935520c",
+    "paragraphs": [
+      "Coral rosa"
+    ]
+  },
+  "boot.40d110": {
+    "source": "f0332e3d2659d942dc463d52719731850fca012be9829919534c0f7a06e715ad",
+    "state": "approved",
+    "review": "093e39a066695f83f983710f63a125ead5dd2aa42bfff547e4bb1f3b09032038",
+    "paragraphs": [
+      "Coral blanco"
+    ]
+  },
+  "boot.40d11c": {
+    "source": "a93b37cdbaea3cd333fab45cfbaded24d134abd451717e399f1479499a1ab246",
+    "state": "approved",
+    "review": "1d47c34c6cd87524c9d37df62bbaace18705433bc6c4f5a691b8735c8d372d97",
+    "paragraphs": [
+      "Coral blanco"
+    ]
+  },
+  "boot.40d138": {
+    "source": "610d346cf46598fd951f01bddfec7a2d3a425366a6e325c32fc46b77f66f084b",
+    "state": "approved",
+    "review": "9b16bb88e5e9e0473e8f0fc6162cb85d7f9f11bfeb9328e2b8d2df9396e77900",
+    "paragraphs": [
+      "Coral negro"
+    ]
+  },
+  "boot.40d144": {
+    "source": "455ffffc71926a5eec1904414320c7ff16df00c655c1828cf097a956bbf114e4",
+    "state": "approved",
+    "review": "1bd3fa7d4ed4ee4fc35115c8df35a5cecb812b89ea8a556c00ca70a7dfa138fc",
+    "paragraphs": [
+      "Coral negro"
+    ]
+  },
+  "boot.40d160": {
+    "source": "ed4412f0a02677ef20103ef9b334b9dd169f48547bd27a8f1709b919f87ff58d",
+    "state": "approved",
+    "review": "c113b33ae7407cd85342351a63354953e7614d8da9c58fa3bbfedb3ea28b85e2",
+    "paragraphs": [
+      "Perla roja"
+    ]
+  },
+  "boot.40d168": {
+    "source": "4244009b6bdbf3e8b259b4a193008411735fe934dceabd319321ae87ce9e9f57",
+    "state": "approved",
+    "review": "809cf32d0ce4c0970600eb21085460d8f454516ee6ac89920cc58a08ea0ea281",
+    "paragraphs": [
+      "Perla roja"
+    ]
+  },
+  "boot.40d184": {
+    "source": "8ba9f00df34fa387c736a9d62f15c4f70207dba5093f1f4e7499b2ac5729a529",
+    "state": "approved",
+    "review": "6742458a587d08d9d04adc61da9a578445d681a3f399854b239afa96eecd6fc7",
+    "paragraphs": [
+      "Perla rosa"
+    ]
+  },
+  "boot.40d18c": {
+    "source": "415a759f62e363800d31577ebe9ef85de4f405a5a981c71beb8b9ee66f7ac0d2",
+    "state": "approved",
+    "review": "43cdc4330176825cdf351c811a76abc52a6f58dd99c3d1b5bc4d209f014c6ab4",
+    "paragraphs": [
+      "Perla rosa"
+    ]
+  },
+  "boot.40d1a8": {
+    "source": "d0d071570a924af6a7725be8c836c8cc06e53617a4dc0726c26423c648256220",
+    "state": "approved",
+    "review": "0a11e858b63a319df070076758527183672b5bd23308e779933efc5f960fe2e9",
+    "paragraphs": [
+      "Perla blanca"
+    ]
+  },
+  "boot.40d1b0": {
+    "source": "8e2a83c138197d05953d32048d78e2832f6284bc5f05e15285f441cc77d9c4d8",
+    "state": "approved",
+    "review": "b12460342fedfb7d83572b000f7f593010931718306310bed6e121f2415d9094",
+    "paragraphs": [
+      "Perla blanca"
+    ]
+  },
+  "boot.40d1cc": {
+    "source": "8fbcae23bcd0fea0dc8be26600de05235d356f25ee5115b1e8520f9c5777a31a",
+    "state": "approved",
+    "review": "7bb635135c920a3754a1e2e2f4690a32b9146d30de005386e063bbf94c4d705f",
+    "paragraphs": [
+      "Perla negra"
+    ]
+  },
+  "boot.40d1d4": {
+    "source": "8d2e0dabae95b7aeda5d9427aa8612d1d6b09f13986a753ec4c2d1bdbe4c3aae",
+    "state": "approved",
+    "review": "6aa76eae1dc02213f311b43af849a9e0a0eda920e4d10e8bea11c631acc0cafe",
+    "paragraphs": [
+      "Perla negra"
+    ]
+  },
+  "boot.40d1f0": {
+    "source": "c213224953a320e2196e10d4c75cd6bc705c0a5aafc37293afd7592c295e03cc",
+    "state": "approved",
+    "review": "adc1f67a03230f2382dbfcadb349fdba93760defc210d4b644e67bde59655284",
+    "paragraphs": [
+      "Fósil"
+    ]
+  },
+  "boot.40d1f8": {
+    "source": "6f8bed9b7a4cf0779a44fabdefb1d46a4ad2bcf745fc97c0599ffa69ed1e7113",
+    "state": "approved",
+    "review": "6ced9a2c7d2c747d2fda15b61e30aaf56126c9c8de6f2db9e35e04fed3f6ddb6",
+    "paragraphs": [
+      "Fósil"
+    ]
+  },
+  "boot.40d224": {
+    "source": "19d1a05fee1b623679eb6d16896169d1eb570dec89bfdd473534a9e473080141",
+    "state": "approved",
+    "review": "fb914e9410c31eacb072dfa62267dc4c532d31160922c323229d7a92ea2590c5",
+    "paragraphs": [
+      "Rosa del desierto"
+    ]
+  },
+  "boot.40d260": {
+    "source": "79bc107b82ec733244ad614ac7d5b9532997032890dab313b4c11343c3d5c005",
+    "state": "approved",
+    "review": "36f157f3ec09f30c9f9345354156a0bd92c66b40c7173e5064139f9d923ba1ae",
+    "paragraphs": [
+      "Concha marina"
+    ]
+  },
+  "boot.40d268": {
+    "source": "ed9a4d71819120b3b1a307c0ba0be415d2fd728e9af7c196c52a569e221ebd9a",
+    "state": "approved",
+    "review": "ef03d90d007bd3656f0e9a269daedadb65e2085323d0501708d6ace5f46c8a5b",
+    "paragraphs": [
+      "Concha marina"
+    ]
+  },
+  "boot.40d288": {
+    "source": "1b125e0c657421c2907899c299e6bad0bd211227630906fe0fbc95b1e853a743",
+    "state": "approved",
+    "review": "d5b1af4af9eb1bc1470d5ee0f0654274030b25af97d8e416a9fbf7cc3e109adf",
+    "paragraphs": [
+      "Agua de la calamidad"
+    ]
+  },
+  "boot.40d294": {
+    "source": "64eab60a7fe9ca8c469a67096623f47954bf7631562d370bfbf75721a56ece6b",
+    "state": "approved",
+    "review": "22b1bf346e0f07c1a46f5117a3e902bb686889de5a20e042e1926ac56eea5e74",
+    "paragraphs": [
+      "Agua de la calamidad"
+    ]
+  },
+  "boot.40d2c8": {
+    "source": "7ae97a09fcdab12b1e7fa236c2e084059702e85a37f24925c31863f2ba929eb6",
+    "state": "approved",
+    "review": "2a602787752dd169e576452fd8a3333972c0e8fb73cae4ac77246a8bd19d3506",
+    "paragraphs": [
+      "Agua bendita"
+    ]
+  },
+  "boot.40d2d4": {
+    "source": "c073deaf343bd868ca8bb664fa0257a38589dd73d25027c5b38f7182775f0388",
+    "state": "approved",
+    "review": "469150524f8088242b030bff1ee53ed92d92398d10bdf1c69ad6c50b9a58a0bb",
+    "paragraphs": [
+      "Agua bendita"
+    ]
+  },
+  "boot.40d308": {
+    "source": "89871515c8dd52ac35f7ef55f7f9ae9e0fa0ee869f11c08e7c4f9c0a50c69005",
+    "state": "approved",
+    "review": "70fac446b0642288a117baf0e5925923348109b7894d583199e16e3550b2016e",
+    "paragraphs": [
+      "Agua de vida"
+    ]
+  },
+  "boot.40d314": {
+    "source": "ec485b4f929233d9a1d3272b4960ace05bc59d6b75eb132aab9a6549a4f47335",
+    "state": "approved",
+    "review": "bbcdc36bbdc1d50501a538a8cd9c8bbe169ab98ba7755f4e8a9a5aaccbd8bd20",
+    "paragraphs": [
+      "Agua de vida"
+    ]
+  },
+  "boot.40d348": {
+    "source": "9eb51ef9df31d05e6cb9ae0241c898a4beb3e4a32fa4938cb5e8acb043a3f8ce",
+    "state": "approved",
+    "review": "fca8e07829864e868d8d80dac36b061b7e2c4f95b7569b1183b2a75a5b336ea4",
+    "paragraphs": [
+      "Agua de la armonía"
+    ]
+  },
+  "boot.40d354": {
+    "source": "8d4cf3210af185af54dfa3f7722cbcab992018afe8298278b13bbbfa10e76aff",
+    "state": "approved",
+    "review": "19e9ab183d7e4e43b925b5e16a8f196ad4155a5ce48080091d78b19f02a36054",
+    "paragraphs": [
+      "Agua de la armonía"
+    ]
+  },
+  "boot.40d388": {
+    "source": "77afe4d201fd3f957871fab81f8e052a550f56d4f5ec217efbce13a77e5e538a",
+    "state": "approved",
+    "review": "2d93c2125026741058c57042c751c3c550244d9f37523cadcdb5ed46fabf3ca8",
+    "paragraphs": [
+      "Abeja eléctrica"
+    ]
+  },
+  "boot.40d398": {
+    "source": "058c68da5a28e1730b33378ab13de0d23c1cb85f4894e5e628d26927be06acbf",
+    "state": "approved",
+    "review": "c2ef761c3ce252753db0250093606592bc237eeeada41186f2e587e541dc346f",
+    "paragraphs": [
+      "Abeja eléctrica"
+    ]
+  },
+  "boot.40d3d4": {
+    "source": "73250223843319fa8a8a713551f76242d2bd33712eb1e1ff96b8038f83bec16c",
+    "state": "approved",
+    "review": "de0be35e7cf2c7ee0bd375b7dfb82586be2e79965506c9781f18f93df37f9c3c",
+    "paragraphs": [
+      "Flor de azúcar"
+    ]
+  },
+  "boot.40d3e0": {
+    "source": "3e6e67cae8ae7889056f44a1c48b736c2571c15e6913bf0ca6c1d6a883e0bb75",
+    "state": "approved",
+    "review": "dc7d3b10e9ed26ff74ea0e7f82356470fea9c1ed97a1d7064782f3a05e50efee",
+    "paragraphs": [
+      "Flor de azúcar"
+    ]
+  },
+  "boot.40d420": {
+    "source": "17aa3536f952efca4deab3b7b0bc21f9f9391af277083b727b7511d1f8d5df74",
+    "state": "approved",
+    "review": "17f552be5dc0a5bc3147f0a20a9d4a802d013d20fb39c7bf9394ff9ec4d2d4da",
+    "paragraphs": [
+      "Arroz"
+    ]
+  },
+  "boot.40d44c": {
+    "source": "658407360a0999cce1ea784da4114fd85843bd9cd3eb21c9ffb6992aecef4206",
+    "state": "approved",
+    "review": "b05cf452b1e5fa20208d12e8a1ebed7c6269146cbfa5109997dc4889f08fedbd",
+    "paragraphs": [
+      "Sal"
+    ]
+  },
+  "boot.40d450": {
+    "source": "a9aa2a286c657edc99503a02d37639f3f2dc521c5b8c3bfd7f9ebdb4b48312da",
+    "state": "approved",
+    "review": "6acfefe1bc20362415530d8d469c425483780b4db5e97f2f9d9f0ae08db88485",
+    "paragraphs": [
+      "Sal"
+    ]
+  },
+  "boot.40d468": {
+    "source": "ed8d03df4c6782f096d9a08715fbcf4deb2eb84fc2b5e233e302d621869043bc",
+    "state": "approved",
+    "review": "45482e240d1c56bf4fda82d1e3c75998370a4f4e4cb33eedc5bcd53d885e5251",
+    "paragraphs": [
+      "Harina"
+    ]
+  },
+  "boot.40d470": {
+    "source": "6d11b9c522b3b76f232649846cce2f28d8178dc2499d3548ad8b83d2fdd30305",
+    "state": "approved",
+    "review": "eebae8c514ababafaeea0f9b83c8c1ffbadd0d0fb7f0bc065bc6bd41df73f6a1",
+    "paragraphs": [
+      "Harina"
+    ]
+  },
+  "boot.40d49c": {
+    "source": "314e7ac95e8346cd114ffb0d5365b1084b542d0f6e0d954808c091fd04b41e6e",
+    "state": "approved",
+    "review": "e1ceace0f82677349227f8b096fa6a38d0f3f32e6af078be42c03c3c76f601d8",
+    "paragraphs": [
+      "Pasta de pescado"
+    ]
+  },
+  "boot.40d4a4": {
+    "source": "af6937509018b9cb8c04c8c65927900f728e06fdbc4f81c5e9069c17ecfe17a0",
+    "state": "approved",
+    "review": "3495684d5e8a26568b670ce8a9958f827680d1daa8b7717e081d31309f3f0060",
+    "paragraphs": [
+      "Pasta de pescado"
+    ]
+  },
+  "boot.40d4d0": {
+    "source": "ce06efd2f50813e8a5924ac0fc9bb1fcee8bbc230ca774f869cc26b14b7adfc7",
+    "state": "approved",
+    "review": "8b5dd849285fb31dbb85355da54b89cda17abc5dfa13e23a270d6cb553b59cc4",
+    "paragraphs": [
+      "Crema fresca"
+    ]
+  },
+  "boot.40d4dc": {
+    "source": "2b6dddf66265733360f52a986928077832486521c8922a942915b4722f4e54a4",
+    "state": "approved",
+    "review": "51090df7110cbcd8ba96e36dc92e952159721361a7e8e02f538e217357a8c6da",
+    "paragraphs": [
+      "Crema fresca"
+    ]
+  },
+  "boot.40d51c": {
+    "source": "d7568b3c4248805941c801a151a1c658eb13f6bd8d7011848f4734912272de25",
+    "state": "approved",
+    "review": "63bf5238914dda553b1695c0faf6f49e3ad25715f4f85e9be23de2bf0b2a3755",
+    "paragraphs": [
+      "Carne molida"
+    ]
+  },
+  "boot.40d53c": {
+    "source": "b95afba4ecb3bafe7f444596cc2bfb0dda9ce8f53f3c87540de5ce1be20557ad",
+    "state": "approved",
+    "review": "242be882528318c4f206c78dee3eee6cda1d3db5a51c09553b41cfbc9c129021",
+    "paragraphs": [
+      "Mantequilla"
+    ]
+  },
+  "boot.40d568": {
+    "source": "090c2559b5175912cb27915e9c3d3eea2b57ef1fbec7e4488db289ea605ebdc1",
+    "state": "approved",
+    "review": "5855fa91d413410cdda4063e48ac70a90481c01d4e6ca5368769778f8a2f3ad9",
+    "paragraphs": [
+      "Queso"
+    ]
+  },
+  "boot.40d594": {
+    "source": "fa065c9b6737e3295c300d1691fd7a940707c21bbc11da1fa1c8ba614a88b8e2",
+    "state": "approved",
+    "review": "092874a941995a053b78a55935fb75cf753c29333fec2d821fe5b078f3b242b7",
+    "paragraphs": [
+      "Pasta"
+    ]
+  },
+  "boot.40d5b8": {
+    "source": "c578854d049e554d4fd5c411a526f3c0ca2a564727d22f5b3a44b91c0ebcb157",
+    "state": "approved",
+    "review": "ba8461ba27385ec467034d9f3259fa21634d2adfb035fbfde8a47d32e7d34b0e",
+    "paragraphs": [
+      "Aceituna"
+    ]
+  },
+  "boot.40d5e8": {
+    "source": "aa56c4b9ee0bca973d3e1433c84eb7d6d6a96b42cbcbfe6f46dd78be543801a3",
+    "state": "approved",
+    "review": "31bb6487a68b97a0625798809e1c6afec85514ca0d1fe1c9357102eb41cf3e01",
+    "paragraphs": [
+      "Calamar"
+    ]
+  },
+  "boot.40d604": {
+    "source": "60ec694680e7f7615bbd8a2f961bc0664a7e84fdd83bc718234cfd4231641431",
+    "state": "approved",
+    "review": "7a7bd6536f49ded1c7bd65c1994c834057ab4708617c1b2c21773ead97b1fe4b",
+    "paragraphs": [
+      "Res sin gracia"
+    ]
+  },
+  "boot.40d62c": {
+    "source": "60b39129704f0294fb8077b11122ea776ee5703490e2c31eb5f66fee0f8e4ecc",
+    "state": "approved",
+    "review": "0be5135c457b22202379a0801bf0e11de5273fd87e97f6fcc780d819f59f0257",
+    "paragraphs": [
+      "Cerdo sin gracia"
+    ]
+  },
+  "boot.40d654": {
+    "source": "c51fc37d17f9772b0924c15c3c82519fc682cafbcdc6a2aae2527f50c7ed4740",
+    "state": "approved",
+    "review": "12da4271f7d456b1481111dc1bbcc0d7fd323e99a528d334746d09c7773e6042",
+    "paragraphs": [
+      "Pollo sin gracia"
+    ]
+  },
+  "boot.40d67c": {
+    "source": "7d1b2408b9869abc1ca2ed987bd0fad0b39f5e2819289af6116701813b64dd65",
+    "state": "approved",
+    "review": "c3cae7b23ba7863050a6175ee1d72e154e7e85b94113d7ca02702af9cbc75c90",
+    "paragraphs": [
+      "Sardina"
+    ]
+  },
+  "boot.40d69c": {
+    "source": "2be6d093d6564682b0f1b986ff5875cd741ecbb3020e6c04a79e5f8dcac9d3a2",
+    "state": "approved",
+    "review": "8893f16b461ed3e306cb552542e23e98f2b0cbb35fe421e620d56160b15ec9d2",
+    "paragraphs": [
+      "Té negro"
+    ]
+  },
+  "boot.40d6a4": {
+    "source": "72243da50fa2a04afacabe9d79b6c2885f754c6a80180710f92d1a58e62cd162",
+    "state": "approved",
+    "review": "83d98898aefde82ca54a40bb63acf40903883976abf8740a872ff289126388c7",
+    "paragraphs": [
+      "Té negro"
+    ]
+  },
+  "boot.40d6e4": {
+    "source": "f6ed72cae138963086db8650b99a56e478d6138219e757891764df1767c192f1",
+    "state": "approved",
+    "review": "ecde2b95f4b58947bd2cdd01396346d67fca75a8943c8468565a9b8f3fc4ed7e",
+    "paragraphs": [
+      "Salmón"
+    ]
+  },
+  "boot.40d70c": {
+    "source": "44ee2b90dbb1f5a1468c88917722abf9ac1e0b3e353eef900bf440cf0f35a612",
+    "state": "approved",
+    "review": "63ba429eebfbbac30fcb89dc24f04d6b56142c1bce6706947beb76ec92fcd407",
+    "paragraphs": [
+      "Pulpo"
+    ]
+  },
+  "boot.40d734": {
+    "source": "b2256f5c34ae6a7c4a0c65b87ba384d78c9420d031eff0250edb53c53a9d10bf",
+    "state": "approved",
+    "review": "e46ae3aa7778a03be761e14ae0572f1c45d423caab16e9c967c5419621f9bfaf",
+    "paragraphs": [
+      "Huevo"
+    ]
+  },
+  "boot.40d758": {
+    "source": "d93cf7f6deb6c320b9e6c2626564da49694b10298ee29b6c94ef4e59ebe16860",
+    "state": "approved",
+    "review": "dc3c18fe6c5bb0baecc93357c5867c0d3b3227771c039a9318c68ca88b926e9c",
+    "paragraphs": [
+      "Pollo"
+    ]
+  },
+  "boot.40d788": {
+    "source": "e95f3a52820836b78a88a88f98dcab3b1b297b3a16702e66ea21ce621a1240ae",
+    "state": "approved",
+    "review": "6fa04fd857651fc86292f7eec88519c5acea881ec0cbc310314ababb9c2333e0",
+    "paragraphs": [
+      "Carne de res"
+    ]
+  },
+  "boot.40d7c0": {
+    "source": "b319434a70349f9fa5182959ad7e226f01b12dadcbc320fba97f9d2dd3afffb7",
+    "state": "approved",
+    "review": "cba7002336f007b38d915f35496c5ecd25eb6e04fd65012f15068baf9a646ee7",
+    "paragraphs": [
+      "Carne de cerdo"
+    ]
+  },
+  "boot.40d7f8": {
+    "source": "aeba975c6411c2ae6102984aeeb096b800126bb6060fac2445ca7fcc71fe759d",
+    "state": "approved",
+    "review": "0c98216dbfe63f104b1238769dff8147ca504c56da189541618dd8c747e552af",
+    "paragraphs": [
+      "Atún"
+    ]
+  },
+  "boot.40d818": {
+    "source": "e97cd3e094bb33247596f59dc1d7ca6ad3258b64c8b9218308f0c73c10b704a5",
+    "state": "approved",
+    "review": "950a746cd8b682d4393f24771d44cc4622a496350b1fd61b3d0614cea0cd79b8",
+    "paragraphs": [
+      "Leche"
+    ]
+  },
+  "boot.40d834": {
+    "source": "06a316cb434822633b12d0b34c9567d2c006ec72f02b0d3cb12b80bdcad9dd1f",
+    "state": "approved",
+    "review": "aeaa86506b11575c53c22a88ad416a5fcd90756150b590b8dccc397eac75e9b3",
+    "paragraphs": [
+      "Tofu"
+    ]
+  },
+  "boot.40d83c": {
+    "source": "2b39eac04c6fffb02f19c750cbf0641ffff2ac27f1c1411d8ddcfa1bde991a7e",
+    "state": "approved",
+    "review": "486a8fccb460a37cbb7eb621f425ebb50591098182605f66afc18c1434e6454b",
+    "paragraphs": [
+      "Tofu"
+    ]
+  },
+  "boot.40d868": {
+    "source": "01a2d12c3cf22d058c28629d54fc2da1da2b535ee80665f31d485f85e545bdb2",
+    "state": "approved",
+    "review": "76c20ab3ba4e3dbe9ceab0d241a8733435d99eb9006754aa980a8e7edbeb4094",
+    "paragraphs": [
+      "Salvia"
+    ]
+  },
+  "boot.40d888": {
+    "source": "3e90456c153f0f7887d4554a4ce0c57e0d74914988d50c901bc554f2c526760a",
+    "state": "approved",
+    "review": "830f5ec5a7fb2663f68bea0cc4196ee08b023a6860e641da9be1864bbbad5d12",
+    "paragraphs": [
+      "Ajedrea"
+    ]
+  },
+  "boot.40d8a8": {
+    "source": "a41a0f59258cbbc35beb96c51ba10a29fe4ee562ce62eb1c78ec5e18b327ce85",
+    "state": "approved",
+    "review": "0db120d3293a1089a3f7da43f9b9ef0dbce8b2c3fb0a5feb10d782775f8dcdaa",
+    "paragraphs": [
+      "Albahaca"
+    ]
+  },
+  "boot.40d8cc": {
+    "source": "318105e0a13a56e2ba34b5958d2e6d0fe9c6962933cb43a6627b27624f3dee8e",
+    "state": "approved",
+    "review": "68614f4c4055e5bed7644e1585b2101434bed831b109aca4d25588bd32f00c02",
+    "paragraphs": [
+      "Verbena"
+    ]
+  },
+  "boot.40d8f8": {
+    "source": "1ea43cdc65716388a0347387240a59e7ae2622a65e3ead8e69a4e8f525e435d3",
+    "state": "approved",
+    "review": "240185d4c2ebdd6d8e8db0e353054d00b264b6dabd98dc71d862c358ea8e3537",
+    "paragraphs": [
+      "Lavanda"
+    ]
+  },
+  "boot.40d91c": {
+    "source": "443505e84dfe4ffbe061fb44dd0e7eed2e9e06077d845a61aadd96e54a08c64f",
+    "state": "approved",
+    "review": "99ebbacb265624f7d78ba18c95ac685148e9ff25d84e69ca6dfe55bd4b531ac9",
+    "paragraphs": [
+      "Salvia roja"
+    ]
+  },
+  "boot.40d958": {
+    "source": "81f33e631046ca0365c12ecd9e529c69065a4946a58fffbbe5c54c82a9be2bd2",
+    "state": "approved",
+    "review": "fa3e8221705cb29f72da779dd7c4068773634afa0612b27144528a52b4e0da2a",
+    "paragraphs": [
+      "Ajedrea roja"
+    ]
+  },
+  "boot.40d990": {
+    "source": "dfe47fad225b49d0524dd8bd266d90ca625fb4983729c0d5cff2a8a35d9ab2c8",
+    "state": "approved",
+    "review": "7e7bc534cb3df14348436dd5c80bd91e2e9bb9a2fdacb6cc7449a968205027a5",
+    "paragraphs": [
+      "Albahaca roja"
+    ]
+  },
+  "boot.40d9d0": {
+    "source": "773e493c1c3a7b0c3d42b117d163b4ae1f51a2250a2ca7fdfdb56061b26444a4",
+    "state": "approved",
+    "review": "335321862131d5b10e577c232588c92717c98d04e5b4062c2f195a894148983f",
+    "paragraphs": [
+      "Verbena roja"
+    ]
+  },
+  "boot.40da0c": {
+    "source": "8086439c6ee675d7e262042c43486c0b498b1796704312dedf50ea15798cdbb9",
+    "state": "approved",
+    "review": "1c7634568cbf9d45a351d00e7313bac66f05c5f65350067e3815ea528a909965",
+    "paragraphs": [
+      "Lavanda roja"
+    ]
+  },
+  "boot.40da4c": {
+    "source": "1c6627111aed9b4138ef1c96f44f38055bff3173004beebcab22258e7fb33c27",
+    "state": "approved",
+    "review": "532042c4fabbb9ab4719910d48747e795c5d68d4adcce9b39dc8e4483aff0246",
+    "paragraphs": [
+      "Chile"
+    ]
+  },
+  "boot.40da54": {
+    "source": "786b4f80e2ecd21b3af83497537529c7e5e4f3a88252cca34297630ca52e34a3",
+    "state": "approved",
+    "review": "a7300a9d4e257169baf880d93fe6d4db1f59dc01f684faa485378e68beb17a9b",
+    "paragraphs": [
+      "Chile"
+    ]
+  },
+  "boot.40da90": {
+    "source": "0abad2a879dfe578a23e5b64d91bfb90dfe0f47f1f4616f769ad2f47886e23e7",
+    "state": "approved",
+    "review": "07c44b0b6389dfeb435b6302701edece7cb4550b9319e95e13637d73651fff88",
+    "paragraphs": [
+      "Akebia"
+    ]
+  },
+  "boot.40dab8": {
+    "source": "247fc33e2ff0e28ecdd3820cdb07481fedcc438bd01fd6ac3e3c0d052932f735",
+    "state": "approved",
+    "review": "0ce1c791767f3ca72cffaf5cbb70b79799ca161fd71f6406c223feb0e554f087",
+    "paragraphs": [
+      "Papa"
+    ]
+  },
+  "boot.40dae0": {
+    "source": "0ac0078671115c692824eb39fd4349f0afc73382f35aca003299f8eb08bf10c1",
+    "state": "approved",
+    "review": "3ae55a78ce6ed7915a7cb1832716f5a76fd2cb39de219602732c758f08734030",
+    "paragraphs": [
+      "Hongo"
+    ]
+  },
+  "boot.40db08": {
+    "source": "6f0a46a8e88824f31f8368aba0901855c7f42afa525923dfb14eea67449dda82",
+    "state": "approved",
+    "review": "49cc4c0708a52a2e59f0443e67f84c5f31dfa0e58a80b2a9a1cc242331fa6f92",
+    "paragraphs": [
+      "Repollo"
+    ]
+  },
+  "boot.40db48": {
+    "source": "b71c815c799cdb0f970784770bf1af4ee382f1efb14033b3cdb76ffbc63f8575",
+    "state": "approved",
+    "review": "77b215953a83abe3db9944dbe2649f48d4b8a019b61bb8e46d18f7c3f5156cb7",
+    "paragraphs": [
+      "Trigo"
+    ]
+  },
+  "boot.40db50": {
+    "source": "ae09a8f697cd3c0d8663b717e03d6684125ba2f6e910eb270b139960eeeb5530",
+    "state": "approved",
+    "review": "4ef9d456f8173429c482b2f4dd5176e2f97a1661ffaf01b71d374383c6657bc2",
+    "paragraphs": [
+      "Trigo"
+    ]
+  },
+  "boot.40db68": {
+    "source": "04bbfb68a5cde9759e1391157f544e5b5b84e12894d28092a58f54f8635fd433",
+    "state": "approved",
+    "review": "af4a10053e835afb00af5ba8dc9b9359a94863d45e45c0eb32b924c643505a6c",
+    "paragraphs": [
+      "Apio"
+    ]
+  },
+  "boot.40db98": {
+    "source": "c04eeca710741a77b0915ffc706e04f2f84fd3e8a4760063f42d2266c9b61728",
+    "state": "approved",
+    "review": "a16b03a881739adc7be75c275bf37023b0ecdcfc36cf69563bdcb098c1ffcd7d",
+    "paragraphs": [
+      "Cebolla"
+    ]
+  },
+  "boot.40dbbc": {
+    "source": "5ec1f545c59593d683db7afc7bc78cdbdeaafb97e0846e1d108bf8af4b2d9608",
+    "state": "approved",
+    "review": "7433cb6ed2c1bb3fc188d7c792d50c3bc3a2cb480fe2a3263a0e7da78b177e57",
+    "paragraphs": [
+      "Tomate"
+    ]
+  },
+  "boot.40dbe0": {
+    "source": "a75bf5085238d56d6bdd6f1c9f819ccbc667de2badc543d062bddf20ed5a281a",
+    "state": "approved",
+    "review": "59e5933c94de465c6573deb32ccfe3a8006306f9a2f4c94eedd18c44b7f2651a",
+    "paragraphs": [
+      "Berenjena"
+    ]
+  },
+  "boot.40dc0c": {
+    "source": "3dfb9aa05cb7922aecc057ae9bfeb316e24ceb4dd53984318e238eb64f3f7498",
+    "state": "approved",
+    "review": "a539d049917434b57f7529d4f8ae2bc964796d48f3b2deed429d991e0748daab",
+    "paragraphs": [
+      "Zanahoria"
+    ]
+  },
+  "boot.40dc44": {
+    "source": "98df011da134c49890b32188d9a8db623f5f3ae5e20167fe70b8252a47c87af5",
+    "state": "approved",
+    "review": "6ea5b1df8b869319483a36c1649c8d53636af4d5db50e2e72bf577571f9bbc48",
+    "paragraphs": [
+      "Pimiento verde"
+    ]
+  },
+  "boot.40dc78": {
+    "source": "d46f047f9fdd725dab1bd48ce46454d60131b57ecb630005a23c0c4d23003219",
+    "state": "approved",
+    "review": "b50bf23b8fde7163b12854a223e02ecc70afde746c6d55e259ffa574fe45a5af",
+    "paragraphs": [
+      "Artemisa"
+    ]
+  },
+  "boot.40dcac": {
+    "source": "b7aa4108bb219c8fb7e3a566aabea3a739c001e3e32f7d243fe2314201a1f4de",
+    "state": "approved",
+    "review": "b2b7b151039b5a03a156959e0debfed3b6b6b945108f3b1432bf8404d60c471d",
+    "paragraphs": [
+      "Clavo de olor"
+    ]
+  },
+  "boot.40dce0": {
+    "source": "6d53c3164707e4700a64f80cb73e6fa91bddd8e0e2c1f12912e032c444cb9fed",
+    "state": "approved",
+    "review": "32eaa08d55cf20ce1e4be37a0c39f09f9d590b6d0831a4ee779dcd36596b71fc",
+    "paragraphs": [
+      "Pimienta"
+    ]
+  },
+  "boot.40dd10": {
+    "source": "b58c85a3466205838b1c6fd29d861b00fa5ec1bfa9c53e68d8e9a7693fedd0b4",
+    "state": "approved",
+    "review": "6d2c1ddf8f01afbef8bcaf9095d7a6a0ed28e63e3dde453eaf2b92be80a06341",
+    "paragraphs": [
+      "Canela"
+    ]
+  },
+  "boot.40dd3c": {
+    "source": "270458242f3f839c1508b1302d1bdd69d58eb66c315a12bb36bc2825ae06d51d",
+    "state": "approved",
+    "review": "8a44434cc68d6054fad63b6678ade90d5d9b7bf993ff4e881e69b04ee7e52b2e",
+    "paragraphs": [
+      "Calabacín"
+    ]
+  },
+  "boot.40dd60": {
+    "source": "f9c58ad259c0b33cdef17b4b8940f32cb5a333dcd66979185b16ee3c7baabb5d",
+    "state": "approved",
+    "review": "6ec4c03a73948dec9061d1058430ce277675fb15d249800e2350573c9549e1eb",
+    "paragraphs": [
+      "Ajo"
+    ]
+  },
+  "boot.40dd84": {
+    "source": "6aabf55509ce4f901bfb89a4f1d9c94631d0bf7efb0748b125f7244c822440f8",
+    "state": "approved",
+    "review": "81d2956512a43d3799bcfc1786826dec81df4e62b9a698730e316f8272db6232",
+    "paragraphs": [
+      "Matatabi"
+    ]
+  },
+  "boot.40ddbc": {
+    "source": "f81374be08f735c2fa9e46ffbcb166c2bd85bc180407dc6693fcf21dbb46ae11",
+    "state": "approved",
+    "review": "b70feb95cc4d173dc7f922ef8dbe8b64bd05de156c5e9a9290e5848440b8b7af",
+    "paragraphs": [
+      "Camarón"
+    ]
+  },
+  "boot.40ddec": {
+    "source": "0a016e7f97f394369e75488f137fa7829b91aa3ce0b4e5fc4a3e18b36a65c151",
+    "state": "approved",
+    "review": "87aab8625f3f31cd36b2dbf305653ebb8ea10c47755852c64675aa3b3319dca3",
+    "paragraphs": [
+      "Alga nori"
+    ]
+  },
+  "boot.40ddf4": {
+    "source": "5ce3afc2359334e1119fc82faddf622e8ce0e579193b5e320dff709f43602b57",
+    "state": "approved",
+    "review": "0412364c35068ed08d97c4246fa83a1fa02f8bc07099f09765f14964558704d2",
+    "paragraphs": [
+      "Alga nori"
+    ]
+  },
+  "boot.40de18": {
+    "source": "b14506e49bef044a4db799650c46f1653a4fa9e77b5b4e4df7633e594fd77b09",
+    "state": "approved",
+    "review": "b500738e38b7ec9789f0e99ffa2cb9dc7e0d6ee37fda0597e793e2b5669f3bde",
+    "paragraphs": [
+      "Alga wakame"
+    ]
+  },
+  "boot.40de44": {
+    "source": "bad5abed4e1a84348a459f00954fb92201d3b78e5a05c4f66589b207e39e3fe1",
+    "state": "approved",
+    "review": "d0c601809fe9d99dfb042a9f1d7219d3ef5ad29e688b3b2b77e0a051efc61870",
+    "paragraphs": [
+      "Naranja"
+    ]
+  },
+  "boot.40de74": {
+    "source": "17b8a1ce147e04c9329fe07ef97d34c57edcb06123944ab924329485c36223a3",
+    "state": "approved",
+    "review": "011f68a91a1064a24e1c6ac630427963f82de11d54c9b682727d92b912bf14de",
+    "paragraphs": [
+      "Uvas"
+    ]
+  },
+  "boot.40dea4": {
+    "source": "77960fd9a8851b3227563d43429c1127dd76c27ce96ca55bc24d31143b141223",
+    "state": "approved",
+    "review": "89e936beefe04b27d0b670217c105d227f377d375388454777c6bd8652cc4e6e",
+    "paragraphs": [
+      "Nuez de cola"
+    ]
+  },
+  "boot.40ded8": {
+    "source": "c121fbf08280d54b3ad4af2aa62da1960cd31594dfb16f6f6c83bb4d515249bb",
+    "state": "approved",
+    "review": "793cd3aeccff07d42d521274892b87715cb0d65e9d42114a915ceee5c220d9f7",
+    "paragraphs": [
+      "Piña"
+    ]
+  },
+  "boot.40df04": {
+    "source": "e37e6a68517855b09e81a818abd52aeffd7fe84c3d79b8e98070b5f5d4f0a2c4",
+    "state": "approved",
+    "review": "bc5a7de8bafaf3b3284fd142b1afac290b153d75cf578bc82bf004339917dad2",
+    "paragraphs": [
+      "Manzana"
+    ]
+  },
+  "boot.40df34": {
+    "source": "f6fe3deb16c64d0ad00c489f98cd660bb563dbc9dffab1b7b247c0af3c37f958",
+    "state": "approved",
+    "review": "4d33a1e259cb1e32b0c97890fdd361b39a004deb521eba5b729a355f40c0038c",
+    "paragraphs": [
+      "Limón"
+    ]
+  },
+  "boot.40df50": {
+    "source": "423eaaffc9dc3d68cf7adae38f741842d3749378b9741529bf34603e11c58263",
+    "state": "approved",
+    "review": "6bf62d723ff034ea004259c6d10fefd06430eb0333706d3a48db03f7aaa401dd",
+    "paragraphs": [
+      "Talismán"
+    ]
+  },
+  "boot.40df6c": {
+    "source": "ecac57d1c91fab30ca2a4120c3667df59e2728e9cc5684e8e20eb0c2e216714e",
+    "state": "approved",
+    "review": "7578f2285e2fdaf71b9a309add32cdc860f478d280adb0469e647038de46f2ff",
+    "paragraphs": [
+      "Brazalete de curación"
+    ]
+  },
+  "boot.40df94": {
+    "source": "09bf63355041499458223684533a36fa73e3174cc75a5c352df6c3f12e176e2a",
+    "state": "approved",
+    "review": "8016cdbb6baf6eeb3d79683950634ed72ec4e55feaba635634a7d073168800f5",
+    "paragraphs": [
+      "Brazalete mental"
+    ]
+  },
+  "boot.40dfc0": {
+    "source": "61eab8c6cb9c126664dd2cbbf8eaee05b95cc9872773df68b89b5334b5ceccf1",
+    "state": "approved",
+    "review": "0c131a1229e1451ea560bbbf31c9ceab2ae443e574783279c5e25d173ab00029",
+    "paragraphs": [
+      "Talismán azul"
+    ]
+  },
+  "boot.40dfe4": {
+    "source": "055d68705666c0d7c1f52e0eece03f78bf4e061f01b9267e32438eb02d3d4623",
+    "state": "approved",
+    "review": "bce0a02b5c807d9c36fa43507c4d78c7d8673a6f2865263b98b49afc62b538d8",
+    "paragraphs": [
+      "Símbolo de hazaña"
+    ]
+  },
+  "boot.40e008": {
+    "source": "1e793904eda8a9a92652cc2c14a98c6cd3b1010b070b5b4eab65589fd4681eec",
+    "state": "approved",
+    "review": "8b59c0d9327bfa3f17d4aca37a2eecc2cc1238bee0f9f5c254e112b145023f2d",
+    "paragraphs": [
+      "Evita veneno"
+    ]
+  },
+  "boot.40e028": {
+    "source": "8c14239779dd49cabc1f4f85a365c4ba595f7a153cabe902dcda4590d7fd78e6",
+    "state": "approved",
+    "review": "ebbb7b6d277a10220c2d5b852ba0f12b848c5afc05fa5208ac7ab97e8f204159",
+    "paragraphs": [
+      "Evita debilidad"
+    ]
+  },
+  "boot.40e04c": {
+    "source": "b93de1796e6ad2b2a732be885e3277cbec20be3b3e103d4a944bfcd742d84c5f",
+    "state": "approved",
+    "review": "065934a9195dfeb4dfcc52348037652426533f28d4cd27c6cd4b6b58422004c6",
+    "paragraphs": [
+      "Evita aturdimiento"
+    ]
+  },
+  "boot.40e068": {
+    "source": "560c2465871d13a56325f505f14077fc1fc977f9fcd2f8d6e7ab10011289a134",
+    "state": "approved",
+    "review": "3d487fda36f398599c32d5727a2113e9b6682abf05dd31747ba722d9b9f70d6f",
+    "paragraphs": [
+      "Evita sello"
+    ]
+  },
+  "boot.40e088": {
+    "source": "e9b6d4241cb1f3e30b43d0c11a865840432bcc1dd68691eff71b324d64bc61f4",
+    "state": "approved",
+    "review": "45e564c2f463eb5fa4bbf4ea3a165807e6be484fe37c66071911a41e88448ecf",
+    "paragraphs": [
+      "Evita parálisis"
+    ]
+  },
+  "boot.40e0a8": {
+    "source": "68ad5857a57c98d9af2ae3291e38cad1caf03c3a5519db52537fe402416a7b90",
+    "state": "approved",
+    "review": "933aa5f9896e18d3dea2e498accf92bcd5dbf5eb33391de480218a9477327165",
+    "paragraphs": [
+      "Evita petrificación"
+    ]
+  },
+  "boot.40e0c8": {
+    "source": "b7b26403cc02be1c30efcc00f2a15ce2bf5df9ab252447cff1fea6ae289e4248",
+    "state": "approved",
+    "review": "e903fbd3a80414ff1856b3f297d57159b25d0549c0fd73b355cdae9392b07583",
+    "paragraphs": [
+      "Manto de agua"
+    ]
+  },
+  "boot.40e0e4": {
+    "source": "da366e571416473fb5fcf6a3bdff42756190584d7225c260f72aaef85d915bff",
+    "state": "approved",
+    "review": "dcf6684cbad49f8bd79acdf0a7d3319925e9292fcc9b22a2e98997543319d5a7",
+    "paragraphs": [
+      "Manto de tierra"
+    ]
+  },
+  "boot.40e100": {
+    "source": "1d4e3ee88037edafd39dd71c52900bb7959cbc430336e64b26b45897aa49ddcd",
+    "state": "approved",
+    "review": "3c7d6fb7aff5c08415b0eccdbf297f9ea2d988b406e37d0dfdb9fac0b02168dc",
+    "paragraphs": [
+      "Manto de fuego"
+    ]
+  },
+  "boot.40e11c": {
+    "source": "e0c784f7989d0af8cda78338f6208d102f16f563e6f282b0c61614fc5210ac17",
+    "state": "approved",
+    "review": "5ad8630d59ac9d3e0e1c14a82c838cd3a0a7f526a93b7e7b1459b054b9fccd09",
+    "paragraphs": [
+      "Manto de viento"
+    ]
+  },
+  "boot.40e138": {
+    "source": "b73b4be6753f5e94a454c61a51520b224892e4b63265e68b48453f3ffabf4dd2",
+    "state": "approved",
+    "review": "24ccd164269a11fb97c9e57dbb10bccc19d79e4999f3500a57af6a512df71875",
+    "paragraphs": [
+      "Manto de luz"
+    ]
+  },
+  "boot.40e154": {
+    "source": "d169338d5ffc87e15dba7448bef8a6ce4823ffcb4316b4fc6d79c533078df58a",
+    "state": "approved",
+    "review": "a3a3ea8573248b3adcd96781ed7ede9adf11ad46ffae5b8569d832b19e99b531",
+    "paragraphs": [
+      "Manto de oscuridad"
+    ]
+  },
+  "boot.40e170": {
+    "source": "50d110e503f4b71b462d1647ebb2aeeb930f04f8b1a76709f04d83643017637f",
+    "state": "approved",
+    "review": "d0fc71a6e96132a233bd33950414de6de789c814b92190317873c0be808e9145",
+    "paragraphs": [
+      "Niebla mágica"
+    ]
+  },
+  "boot.40e194": {
+    "source": "70f2ef3fb9dacadc89477b1600fee2ada24f49f231ec4d9d72a787bf184549da",
+    "state": "approved",
+    "review": "7df16530866b41fb1aa27e35e6afc7c04ba617635d2783d9409e5d432605c5d0",
+    "paragraphs": [
+      "Ónice negro"
+    ]
+  },
+  "boot.40e1bc": {
+    "source": "9a1e83b52c196ee3acebe991ef7fafaa1e5dc5fe41d7c4bc5e9a6327c5092cd9",
+    "state": "approved",
+    "review": "fd64a26e214e1c8bf407773504cc9fe15de38de908bff634927e24e1afc22f27",
+    "paragraphs": [
+      "Cristal lunar"
+    ]
+  },
+  "boot.40e1e4": {
+    "source": "a5fe6f349f6135e977e35123784d9c3e7853702dbded2f8422dc97eeeb58b301",
+    "state": "approved",
+    "review": "cb0c9e9fa17a0e5cfdb6f61234013e5343558942bc37509a5e2d89a4f54d9a5b",
+    "paragraphs": [
+      "Equipo de guerrero"
+    ]
+  },
+  "boot.40e1f4": {
+    "source": "5719c2e663e27d114da73a394c888e4640355730f9bb3266344fa66f046fa21b",
+    "state": "approved",
+    "review": "6ff084bd44a0fab0ac1cb9f92191e2afa1bd2de223f1d51f238054b27d3eba42",
+    "paragraphs": [
+      "Equipo de guerrero"
+    ]
+  },
+  "boot.40e234": {
+    "source": "1b35ae351bda685921a754e816c13c2583ce68f76ce3fd81a4adcd5f4b585dec",
+    "state": "approved",
+    "review": "da419633c54a50ee364e7a9b5d899193530fc19b74fead3f4f9559940d3055fc",
+    "paragraphs": [
+      "Equipo de espadachín"
+    ]
+  },
+  "boot.40e244": {
+    "source": "390fc92a6e3bc0b76a4a21aa9266d5351b3d25c48db694bff07ec650249a196f",
+    "state": "approved",
+    "review": "ba656a947bec98d28d6e913cc3a59874b69f73a71d1157ecac300d5f5969814a",
+    "paragraphs": [
+      "Equipo de espadachín"
+    ]
+  },
+  "boot.40e284": {
+    "source": "44a055953255bfb6bef01b02f3b65db2cb366c2961460c14089ee4c8a91ef79a",
+    "state": "approved",
+    "review": "249d5ddacdf1626af300d98be9ccf25275ff88dbba920f7a1f68431ca2bc3de8",
+    "paragraphs": [
+      "Equipo de hoja mágica"
+    ]
+  },
+  "boot.40e298": {
+    "source": "75a2cdd32715230fb3af8484c88c19f7f6f45a7fff3b4270901feeb8bc57f120",
+    "state": "approved",
+    "review": "227a7eb923b27cd351ff51267b1ccb4c2881ce27315e9cd4d110af16a246675f",
+    "paragraphs": [
+      "Equipo de hoja mágica"
+    ]
+  },
+  "boot.40e2e0": {
+    "source": "13dd00406e05d93cbad356930602f227d6bff116cd9b557e18d5db8520131a7f",
+    "state": "approved",
+    "review": "46ab21a743b28629710b222c11637ce50d776fcf3b284359dc761d0518ce6372",
+    "paragraphs": [
+      "Equipo de luchador"
+    ]
+  },
+  "boot.40e2f0": {
+    "source": "f4357d744acb1ed747015c0efe96fbb54e63882ec7fb87a802b7eb43d8f154d4",
+    "state": "approved",
+    "review": "c67696cff9858bdf77b9b6367f416e98bd8c7942dbe680cc0ff5a6527f1dbfa7",
+    "paragraphs": [
+      "Equipo de luchador"
+    ]
+  },
+  "boot.40e334": {
+    "source": "befd1d4f0ac3593238f6aa8630bfc1dcedcb74ac2ec6dd829816868807410a60",
+    "state": "approved",
+    "review": "77cbef1127d2e6b12fe40886ac32bdc9ac84779b330c75c86dca300879f0bec0",
+    "paragraphs": [
+      "Equipo de cazador"
+    ]
+  },
+  "boot.40e344": {
+    "source": "fd8b5d125acdfd8ed866a4b3e6cb6bf2c27e8a826858b48e2b99f5f275a1ffff",
+    "state": "approved",
+    "review": "b5c5110b55be4d64f37493860ed2c74edcc3ff03d3e208a73f4275185d9b00a7",
+    "paragraphs": [
+      "Equipo de cazador"
+    ]
+  },
+  "boot.40e388": {
+    "source": "f28f09008524b82173757d3b7167cf010c45317f436d9c2e72c9121b277ce2c8",
+    "state": "approved",
+    "review": "9026a2393a6bf9eb9b2ac943aae34449f6905cf99c198b3ecaaf6e12d042875a",
+    "paragraphs": [
+      "Equipo de ladrón"
+    ]
+  },
+  "boot.40e398": {
+    "source": "0a9103325c60d62f68041eede994d194fc4d32995adc0a6827ba0a081521fb44",
+    "state": "approved",
+    "review": "d50bf7fda03649337345181ad04c81054b248d93fcde4296445e40dc58c1a9a0",
+    "paragraphs": [
+      "Equipo de ladrón"
+    ]
+  },
+  "boot.40e3d8": {
+    "source": "1abe390eb16ed7ca69b500d3af3e7550f25405eb791d675b3e089a1428b1ff5d",
+    "state": "approved",
+    "review": "a006d8b24ccb4a601fee801c9db96a42de5c5b6c4280858cb1382f5c1b4dfa1e",
+    "paragraphs": [
+      "Equipo de ninja"
+    ]
+  },
+  "boot.40e3e8": {
+    "source": "1f1182f76e814415536f4ab1a827509a9e43e0c7609191b8a5c80b1733dc08f6",
+    "state": "approved",
+    "review": "5e42e6b304821b93c7faadef050d89a4a5d1a4d92dfbdbd543777626b67a5ee1",
+    "paragraphs": [
+      "Equipo de ninja"
+    ]
+  },
+  "boot.40e428": {
+    "source": "928893bb4b2e1d3555a9497f9f063f5cc7d6784cc063b9093faa66cede90fa62",
+    "state": "approved",
+    "review": "4b324818e20dbffcc84018a9cb68d8b89c06dcdcd29978dce6b7cdd950901390",
+    "paragraphs": [
+      "Equipo de mago"
+    ]
+  },
+  "boot.40e438": {
+    "source": "9a6b19c9472f335dab8f2e3138c3bfeb772de1c56978b975c6c7d305a6b90bef",
+    "state": "approved",
+    "review": "204e35e270e83c43966bab4330e549d8957c08e9545ff2865fd2351ebf04472a",
+    "paragraphs": [
+      "Equipo de mago"
+    ]
+  },
+  "boot.40e47c": {
+    "source": "e3672521c47fd8f88f0fc49966d10e73ffcb3eb2771350c59ec21dbac990fc24",
+    "state": "approved",
+    "review": "749ba436dbf5de77de52c831ce824a7f31a0ad1049498259b0cc6c7e7bb51f1c",
+    "paragraphs": [
+      "Equipo de clérigo"
+    ]
+  },
+  "boot.40e48c": {
+    "source": "877552c4de53487d8adc431d4f122ade042d2f2ee6e3514d8e8622930a5015ce",
+    "state": "approved",
+    "review": "3f171f0397609e83f3e55f256f874e33b349da302165a82b7bc5f7f1806c7d58",
+    "paragraphs": [
+      "Equipo de clérigo"
+    ]
+  },
+  "boot.40e4cc": {
+    "source": "9d0abd4e6f56a112444b85d2f251db612b1d7e11fca14b10cd87df8738794231",
+    "state": "approved",
+    "review": "f70c25ac4947c87d0062da77bcb4fe19b67011929f940602adca78f520fb0ad4",
+    "paragraphs": [
+      "Equipo de obispo"
+    ]
+  },
+  "boot.40e4dc": {
+    "source": "e74191d125e5bd6e80ea8fdd986ed608bc115e71ca1acaf85e6734a934b7b181",
+    "state": "approved",
+    "review": "176e2934a47af43c0010b3d20ef3d89a12397975e0780d2af368f2e58db642b1",
+    "paragraphs": [
+      "Equipo de obispo"
+    ]
+  },
+  "boot.40e520": {
+    "source": "7eea6bf7c4389c9733d76099b10255e44f4c61db2fb7a57a49aeadee8ca5cfd6",
+    "state": "approved",
+    "review": "f28d1ca0ef76dd32f3a982143fdda7cc1b585412e6de26dedac467b426e1aff9",
+    "paragraphs": [
+      "Equipo de dos espadas"
+    ]
+  },
+  "boot.40e534": {
+    "source": "577d7a83590c2b79b83bd87f184e80d42bfa51abaa335b0bab941d04585ff6e6",
+    "state": "approved",
+    "review": "15b7cae6cb0ecf2264cb1ef56d55375d3003d280957fa830d2ef55511e7c0807",
+    "paragraphs": [
+      "Equipo de dos espadas"
+    ]
+  },
+  "boot.40e578": {
+    "source": "60d01f8740f43cd2996562a206886a19a4b7ac432cbdcd28ddbb19fd63f47746",
+    "state": "approved",
+    "review": "e0458631075d259d9a7b46aab793323f3d7457fe6f5849cac70f4accc150aa42",
+    "paragraphs": [
+      "Equipo de espadón"
+    ]
+  },
+  "boot.40e588": {
+    "source": "fcefc5a7459643b8c0ae3682a8a81603d4bd043aa3607f10426a37b22ea3b35e",
+    "state": "approved",
+    "review": "1a01115c036fbd52b26c0bff31f128d0d576dd4391f110e7ce8232d095e8c1e6",
+    "paragraphs": [
+      "Equipo de espadón"
+    ]
+  },
+  "boot.40e5cc": {
+    "source": "07e1df77d60463a389f9b6de6076d457cce98fc3fd27bcdc071845c62d56a4ec",
+    "state": "approved",
+    "review": "25e1b74972c854a5acf206ac69474fe63555903aa0c894313ac0801d4bb1a994",
+    "paragraphs": [
+      "Equipo de adepto"
+    ]
+  },
+  "boot.40e5dc": {
+    "source": "f032948fa9b9b7f3b45da6684bab7e30a53ffd3ead74535babe965a84accd7b0",
+    "state": "approved",
+    "review": "fa3f3f50294ea2e5a78c735db936d352c4a0ffda442c67d5934ddcc233762b81",
+    "paragraphs": [
+      "Equipo de adepto"
+    ]
+  },
+  "boot.40e620": {
+    "source": "45ecf655d51f9a46a3285a1457dc0951991fb072490fe37ecd03c7c40328c6c9",
+    "state": "approved",
+    "review": "f5778a05db88173068672fcb3961440f1f72f3e6cf0c38c3c49965f3b961a68b",
+    "paragraphs": [
+      "Equipo de pirata"
+    ]
+  },
+  "boot.40e630": {
+    "source": "c861b5c7c29ce67df763852621b77d1163ba5bf5af174cfbe34eb241dcf49e5d",
+    "state": "approved",
+    "review": "db5baf3c74f3c5683a8bff088c979a8d29440cbbd07e93eb426428c2c52b2242",
+    "paragraphs": [
+      "Equipo de pirata"
+    ]
+  },
+  "boot.40e670": {
+    "source": "138e39d0657da2981ea30b36da31de069244b1a37db968604e9592defb3c3bce",
+    "state": "approved",
+    "review": "4042604ed4db0f6dd80f9dcd86a2319313331a3761aa382e968f3cfc3e72e21c",
+    "paragraphs": [
+      "Equipo de escudero"
+    ]
+  },
+  "boot.40e680": {
+    "source": "fa502e5b9e658b1796296ae12e218e1236b8ffffc2e431a915a3d8404c3d4760",
+    "state": "approved",
+    "review": "73ea88fe43d204f00ee18970bf26209dce074f0f4663f646bf0ef940b09744b2",
+    "paragraphs": [
+      "Equipo de escudero"
+    ]
+  },
+  "boot.40e6c4": {
+    "source": "0cb669b115b9dff0c3bf0fe0795cee8cf80f5a1e759ba260d4f4248062886d97",
+    "state": "approved",
+    "review": "1cb53c41195fcd330b179173c1b9b7149071c850a046841e85ac8d0094b3b7cb",
+    "paragraphs": [
+      "Equipo de gladiador"
+    ]
+  },
+  "boot.40e6d4": {
+    "source": "4e53e2cb118fec84dd6602c0b3482143074b17491310d2c47d82aa977c91fe6d",
+    "state": "approved",
+    "review": "03143fe5160aa39efe5dae3d52bed509227035ecbd10a2cf1da88c7e15c089a8",
+    "paragraphs": [
+      "Equipo de gladiador"
+    ]
+  },
+  "boot.40e708": {
+    "source": "19955078d6a3e2a1093cd1d943616ebec068ecc945ca28eb3a6fedde2bd266a0",
+    "state": "approved",
+    "review": "37001acfd9dffecdab5571bd110d2cc192b03461cd8e2e525c6ab29715048d4a",
+    "paragraphs": [
+      "Equipo de caballero"
+    ]
+  },
+  "boot.40e718": {
+    "source": "8350d943d10d1ddf60866cc60c9e55250f9a66e53e690c3fe21c3f8f5ae6d77f",
+    "state": "approved",
+    "review": "59c30cc77a12870174b6fe92a77b9e18b4d1621e4ec248a897736329d5dcec14",
+    "paragraphs": [
+      "Equipo de caballero"
+    ]
+  },
+  "boot.40e748": {
+    "source": "0d4bf6c5153dacd50273d2a58c5b0cfd890b71afe615208e5e705c5f5809eeae",
+    "state": "approved",
+    "review": "1a8611b395a41b700a0a69f6176fefa9118d18f0e8e6ea2af04e49e1133de200",
+    "paragraphs": [
+      "Equipo de sortílego"
+    ]
+  },
+  "boot.40e75c": {
+    "source": "1771e1c2474fc3ff772109f8424c9d921f0427b7a7c958b25c356b681560da51",
+    "state": "approved",
+    "review": "ab65b579a2404cbb7addeb29fb0e44c4219dfb80fc67023e1ddc40e0c6116179",
+    "paragraphs": [
+      "Equipo de sortílego"
+    ]
+  },
+  "boot.40e798": {
+    "source": "f97defab2f66ad54beb137023c07c30dab208a95c65f0e60c29ab9a1ff754298",
+    "state": "approved",
+    "review": "f4d87382a26933825f5267c2e50993cfd1ba9bbfab8ccbcb63a4a14cca2337a5",
+    "paragraphs": [
+      "Equipo de vencedor"
+    ]
+  },
+  "boot.40e7a8": {
+    "source": "6f1c055108c07c9cf61a80a688b687282db643854f7f5ea920dc1fe2e7f0a1a5",
+    "state": "approved",
+    "review": "423d8f98c7b35d17068bda7da045e3d0be3fbc0757f0824c40f786e8169c06da",
+    "paragraphs": [
+      "Equipo de vencedor"
+    ]
+  },
+  "boot.40e7e0": {
+    "source": "ea5845b8eec7ec2d6ff58f99d36cf9f35ac0fcfdfee05d5a83c23a8b30ae4f96",
+    "state": "approved",
+    "review": "e31cca41a186fb5ad8b443bc1b2720788e4f164e32c3ecf6d7f8450bf6d5cc84",
+    "paragraphs": [
+      "Equipo de tirador"
+    ]
+  },
+  "boot.40e7f0": {
+    "source": "2db09dc14243af237a4ae5c3c5cc10b658225c9e3e7f6c6f0457457487de5ca6",
+    "state": "approved",
+    "review": "b935c1da7b1881d71d263da3e43a74ed45edfba59776ae0bf0559c6cad8d5c92",
+    "paragraphs": [
+      "Equipo de tirador"
+    ]
+  },
+  "boot.40e828": {
+    "source": "995166f2939c44b8e85bbbe9349d5533c8bf7cd41cc8917d3bbda414db1b4f20",
+    "state": "approved",
+    "review": "6b4dc77fde9f5ab5671a17b1f83097ee550c1efa871e87b4a17cf5d20f9f9e77",
+    "paragraphs": [
+      "Equipo de ladrón noble"
+    ]
+  },
+  "boot.40e838": {
+    "source": "d29d6bbeb98199035d94c0349615d3a20612b305e23cdbd992233029696bda9d",
+    "state": "approved",
+    "review": "1a0598261d2a1e8bb31314f438105c6e7223683f88034c74e2cfd0b76f29c001",
+    "paragraphs": [
+      "Equipo de ladrón noble"
+    ]
+  },
+  "boot.40e86c": {
+    "source": "2b5c04e8456deb47f632a456d9fc2abfbe1c3d7cd83fd9b02f2473cc17061850",
+    "state": "approved",
+    "review": "9c21526549a0ab85a1eb113894c5ddd6bf3dfb0bcf8193329db57347dca40fa1",
+    "paragraphs": [
+      "Equipo de jefe"
+    ]
+  },
+  "boot.40e87c": {
+    "source": "f88388c36d21f31f6c4b9bf32ad6322aba16f19a969a355303b41c3176e6c134",
+    "state": "approved",
+    "review": "3aabe6b9f2c6ed37bc7ffebce987e3a4967d804e25863498805bfc896d88c630",
+    "paragraphs": [
+      "Equipo de jefe"
+    ]
+  },
+  "boot.40e8b4": {
+    "source": "9d1d62c26e35f32499e98a8b1ebedde769d61683e3584231d6664e0fda25885d",
+    "state": "approved",
+    "review": "2f03a991be5b4941ee6fe3a86de4371505bf70b8d197482874f8caea5a3561b9",
+    "paragraphs": [
+      "Equipo de hechicero"
+    ]
+  },
+  "boot.40e8c4": {
+    "source": "e8275b792432307b086afd98deab696bb0572ede884074a4b8c9e59a10aa9646",
+    "state": "approved",
+    "review": "1b1f3dddc519274b50cb9bb93dd015ce095585e9dd8ec32df9f0a86e89d69fbe",
+    "paragraphs": [
+      "Equipo de hechicero"
+    ]
+  },
+  "boot.40e8f8": {
+    "source": "069d6c0c4d777eccabf00b1096cb577e39161b4d8ee05c81931085d85335ec92",
+    "state": "approved",
+    "review": "456d96c03e7d502181f25bced7a782b0bcc3ed96c57145d3e0574fc08f5b3690",
+    "paragraphs": [
+      "Equipo de sacerdote"
+    ]
+  },
+  "boot.40e908": {
+    "source": "91ea6b872fd27418b28ae8f4fd904fa4d8d47836ff6644e929b29013e0697e56",
+    "state": "approved",
+    "review": "e09042674dec93d1cf2cd579c9f751d3fcc601d9acf8143e438ee9800b035cf5",
+    "paragraphs": [
+      "Equipo de sacerdote"
+    ]
+  },
+  "boot.40e93c": {
+    "source": "15f63f2bc605b0265e68afbf6c215add73bcdb1f00d3bf95924e7e83b4c9f351",
+    "state": "approved",
+    "review": "147413c048701bf5cde9919be864fec6a69bdb04ab9954d463fc3687ec558bfd",
+    "paragraphs": [
+      "Equipo papal"
+    ]
+  },
+  "boot.40e94c": {
+    "source": "b8c2086f853f2805906b25dad10d272d3fcf1b027dddb1ed7ac483b2d94718e2",
+    "state": "approved",
+    "review": "5b1cc47894d7f37d726890b0bc83a54a83f50d02117178466833ec12ec616ada",
+    "paragraphs": [
+      "Equipo papal"
+    ]
+  },
+  "boot.40e988": {
+    "source": "ed98150d48de784c163a0ae39caf540cd6e8f629639ef11c54f8729f2d66a47a",
+    "state": "approved",
+    "review": "fe92fcf4c5ad0d5afb781181a1d348f6deb55b72a109ce108af3379faaf0cc00",
+    "paragraphs": [
+      "Equipo de Niten"
+    ]
+  },
+  "boot.40e998": {
+    "source": "0180723740a796357046b9facb89d5289c1eb779a193e56d5481338ff7dceaf5",
+    "state": "approved",
+    "review": "f91725e03a252400d14fa794b7fe41ac7bd0680f13dfa2ec442c48516ea4bd72",
+    "paragraphs": [
+      "Equipo de Niten"
+    ]
+  },
+  "boot.40e9cc": {
+    "source": "a71e21c3740a637257efef282b956dec5bc1a3ed72942935ba42999cc9cd1c64",
+    "state": "approved",
+    "review": "b8b6180eed161b38d1d16e78070a8539a1ebd2b92777543ded913a5d1b6990bb",
+    "paragraphs": [
+      "Equipo de verdugo"
+    ]
+  },
+  "boot.40e9e0": {
+    "source": "6eb8903f91779b4f435f8093c5bd8131bb58911c9356c3f9b952354aacaf4500",
+    "state": "approved",
+    "review": "c342c258656233ca2e02e7d313078c119c279915b34949fc3eccfebba8fd8b40",
+    "paragraphs": [
+      "Equipo de verdugo"
+    ]
+  },
+  "boot.40ea20": {
+    "source": "3f7298831c2de266c985f356dcf5073de7b525586ae3d4c19ab9bb822d2149b3",
+    "state": "approved",
+    "review": "14177b02a766ed009a253ca1359b6647c4ca3f62a4ef21393a44fd4fb91801ce",
+    "paragraphs": [
+      "Equipo de maestre"
+    ]
+  },
+  "boot.40ea30": {
+    "source": "d4fbc75def060ac6b9489e515bbfdf92b3231c481e787fd1ed7098981486a306",
+    "state": "approved",
+    "review": "2474770c5866a9f0065e65e7b117085dc14147448eadd5fb5e1fb637ae941b1b",
+    "paragraphs": [
+      "Equipo de maestre"
+    ]
+  },
+  "boot.40ea68": {
+    "source": "360a3df671cd55c42102eb8b1c2fb53a2d6157f67b152745e73064fc35754006",
+    "state": "approved",
+    "review": "d1ef206db3ef8582c661f49b2b8a3cd7c5043722b9fa7db8aa6849cc8d8b83db",
+    "paragraphs": [
+      "Equipo de vikingo"
+    ]
+  },
+  "boot.40ea80": {
+    "source": "d3d02d6c0888cfe5987ba9adf84059f1a9133d8d000558fb10c2389398d2ba67",
+    "state": "approved",
+    "review": "9820640cabe9946b2c72fd5acf4234ee54c5e2eb09936ca4c361ce4c95085ece",
+    "paragraphs": [
+      "Equipo de vikingo"
+    ]
+  },
+  "boot.40eab8": {
+    "source": "eab8b1312c31c1dcdec1c8294c44791e084d0ee09f86d2bc6945961f58a3b1f1",
+    "state": "approved",
+    "review": "605fc2a32ff82c6fbf5c366c1507e28a0a9709e969d029441a3c1c9d0731de40",
+    "paragraphs": [
+      "Equipo de Kensei"
+    ]
+  },
+  "boot.40eac8": {
+    "source": "b773baffe3f960bbc4fe73b4bdd202739aece5bdce5e9e2a38e6a573ec2629a2",
+    "state": "approved",
+    "review": "11042bb1b95b9292d030e1e31b64bc3049e378f3cb7bcd11fb7df0eff5c015fc",
+    "paragraphs": [
+      "Equipo de Kensei"
+    ]
+  },
+  "boot.40eafc": {
+    "source": "79cb3796fc354263a9b13fed73076570f373e3d4c95def78a27377bbd3d1933b",
+    "state": "approved",
+    "review": "d33c31a668441a4bcd03bcdfd902d8e0392614fff786aa0ccde77be295aa3448",
+    "paragraphs": [
+      "Gel de manzana"
+    ]
+  },
+  "boot.40eb38": {
+    "source": "17e4be4736b90bdd7c4095da10ee040630b82decee11413e98a241c521f11153",
+    "state": "approved",
+    "review": "670433b13e583b1517445ca623f7c06b9320c3f9c1d669c26831e2343a9efbb8",
+    "paragraphs": [
+      "Gel de naranja"
+    ]
+  },
+  "boot.40eb74": {
+    "source": "d82c7e719d982cdd42c7a0ae4ffb3965a185a5da763a2795be87a84dcbdfed56",
+    "state": "approved",
+    "review": "269a34fb5882131f20e4e5a7f871887fabfd07d3c95a5eae0bf6100539e04d11",
+    "paragraphs": [
+      "Gel de limón"
+    ]
+  },
+  "boot.40ebac": {
+    "source": "9788b91f92eaee2e1a5a20ccb856fbbf75377234862b465726aa4a65ddae7694",
+    "state": "approved",
+    "review": "9d5c366da02331bc2329a52121c12e2319c294ef5d7aed577c6612611627c599",
+    "paragraphs": [
+      "Gel de piña"
+    ]
+  },
+  "boot.40ebe4": {
+    "source": "6b658c006607a67a4834ed0558844f977d4a732bfbddf9a9b7a1dccb0c0e278d",
+    "state": "approved",
+    "review": "fbc7fdec2eda816b0010adbb3bc9e2fd9adb6feef91dfc361594eaaa8dece80b",
+    "paragraphs": [
+      "Gel mixto"
+    ]
+  },
+  "boot.40ec20": {
+    "source": "deea53d185d5a7ea00bbeb6e5a2bfb005bbad2e5a4dafbeb20a51633bd08535b",
+    "state": "approved",
+    "review": "d94b4c3779425d0fd2ff33ee56900216ee0dc77320505b7a6d3aa15342e43285",
+    "paragraphs": [
+      "Gel milagroso"
+    ]
+  },
+  "boot.40ec54": {
+    "source": "14d47edd5424336db98088d6859a244dbb8041941497644a675adf64df200dc0",
+    "state": "approved",
+    "review": "6f120ed39edc3d6a8600b5e9c49b7c894011511cd8bf00c5b8f0fb4568044e2e",
+    "paragraphs": [
+      "Específico"
+    ]
+  },
+  "boot.40ec94": {
+    "source": "8f305e5800740e73c961147148f5794acd4bbc69b0fb43a2bce56b4638eefe30",
+    "state": "approved",
+    "review": "6b0a9ff1d5ad983926e674a9e552782e25b53a931663e810143f4bede01371be",
+    "paragraphs": [
+      "Golosina"
+    ]
+  },
+  "boot.40eccc": {
+    "source": "15368bddcfbd1d31cc2f473f7e6815576f91fef0d6bc1189560b5cae42fd251b",
+    "state": "approved",
+    "review": "b26f208c7c7cc1a6d782776ff2e73e0f2e101633db8cf5cb63861596ba8e30b8",
+    "paragraphs": [
+      "Elixir"
+    ]
+  },
+  "boot.40ed04": {
+    "source": "2a13167ad9f3876465bbb2583146a126816ff8de6f46f8a287e1908e7a32fd9b",
+    "state": "approved",
+    "review": "80e4d1d14a876867d36e96eab1dc8578bd8489ee8e824491dbcda6adcb03861a",
+    "paragraphs": [
+      "Lentes"
+    ]
+  },
+  "boot.40ed2c": {
+    "source": "5a67aea6a162e269c2d37c09ac65506b78b1fa14caf0b3c68945575d60b45871",
+    "state": "approved",
+    "review": "b977370eac7d13e991ff0668fd3a708659ffbfca4280e8150a886fcc014c95ff",
+    "paragraphs": [
+      "Botella curativa"
+    ]
+  },
+  "boot.40ed60": {
+    "source": "a50b618ec0794b414ca32610834b55f8a4ebb32285aba96b349822e247d80260",
+    "state": "approved",
+    "review": "8127bf13b01abbe7d47b4f55fa995a7ec0a94f04fde92a5a57da65254a7edf80",
+    "paragraphs": [
+      "Botella de anulación"
+    ]
+  },
+  "boot.40ed90": {
+    "source": "3387169d094f1fe267abd5aa3e3b9640d25a30e8829b1ab3fcbc25bb63a77992",
+    "state": "approved",
+    "review": "6ad70c1a74d50b9c1bad7bfd87100ba0884f8081562043dfee4920892bbb76a3",
+    "paragraphs": [
+      "Botella de panacea"
+    ]
+  },
+  "boot.40edd0": {
+    "source": "a925b753c4182cd1d8c2d61b5fc03e1c6167fc203f35a64f323ef89345312ff4",
+    "state": "approved",
+    "review": "3d28574d0d348ff85c512bc9ea7003ebe9249188238212fc331be7dffb7221e2",
+    "paragraphs": [
+      "Botella protectora"
+    ]
+  },
+  "boot.40ee0c": {
+    "source": "ef3366f20b3e4b6c202c45f2e24bd4c0ca50d32746d9575618363014cd5b464e",
+    "state": "approved",
+    "review": "19d4d56f15020d615cd9fe3f2eae09a006ab22441de3fa9bb65750e5a70049f6",
+    "paragraphs": [
+      "Botella de licor"
+    ]
+  },
+  "boot.40ee58": {
+    "source": "1a8faa39924113464cb555725ad529d0d4fbd025e235f45d93c0a80c1f8fabcf",
+    "state": "approved",
+    "review": "25d0b850ac946fba7d9c079231171bd25d615cf0bb27e951eae29bdc0ac86fcc",
+    "paragraphs": [
+      "Botella dura"
+    ]
+  },
+  "boot.40ee8c": {
+    "source": "6ba252657d08a3ab37e8ec5f0ee9e4635c187213766058c90f5cf32ee73dece2",
+    "state": "approved",
+    "review": "69aaa35870191611821ebeb5cffcfbb5529314d965b4ec889d05c6e328815d73",
+    "paragraphs": [
+      "Botella de llamarada"
+    ]
+  },
+  "boot.40eec0": {
+    "source": "62c740d00d3c9170722cc3757b9e47ce5c77dc910a242864164283e084a9ce5f",
+    "state": "approved",
+    "review": "09eafc1da63b77f319bd9084e686b4d9591c8eed5fe4ded8e1a9cb7a5b159aa4",
+    "paragraphs": [
+      "Botella de vida"
+    ]
+  },
+  "boot.40eeec": {
+    "source": "8237e024c2f63d8622ea20922e3840d2d0e5f7ffb8b92cee2303ec5e8da5d7a1",
+    "state": "approved",
+    "review": "a96d163c9232ce08374440cc1b9254986676c56c0a3896316e1d5255e4e9e39a",
+    "paragraphs": [
+      "Botella oscura"
+    ]
+  },
+  "boot.40ef28": {
+    "source": "51ca913ef148195c111909a56f500a3563d5157b3dfb9af26a3e9f4ec95a24d7",
+    "state": "approved",
+    "review": "c94076bf0ab7bc4e9d2efd3d850c84401e18c564a7e7dad74ec19acdef35d038",
+    "paragraphs": [
+      "Botella sagrada"
+    ]
+  },
+  "boot.40ef6c": {
+    "source": "f55b7354998bb8bf8a694d9e6ff816406d5c104ed168214c6d015731bc5c1546",
+    "state": "approved",
+    "review": "ff1c593cce1195a0bc06b83a7cadca2a5b0f21b31475b643e3bbee305eb62cb2",
+    "paragraphs": [
+      "Lágrima de eclipse"
+    ]
+  },
+  "boot.40ef78": {
+    "source": "89be34b0e1e6080e710033160dc0dab06e57cec012bca004fdd14cd22c5d3d0a",
+    "state": "approved",
+    "review": "ff2effc9292819b6e263535fa4bc97bc045e6b4567471736aa34f6c77f53cda7",
+    "paragraphs": [
+      "Lágrima de eclipse"
+    ]
+  },
+  "boot.40efb4": {
+    "source": "cc00276d6ba5db76d890ed1a0fc399dff7d43f1cbbca403ba36544c88be7e8cc",
+    "state": "approved",
+    "review": "ff3c59f9319e6d4bd6b9d1c0492c3e7f87a82a973eb37a8f5166e331ef972c7b",
+    "paragraphs": [
+      "Llave de cobre"
+    ]
+  },
+  "boot.40efbc": {
+    "source": "df61dc6087d2e1ae47bbdfbae4a5b0f63a071b2d65a7701ff996152de01e357e",
+    "state": "approved",
+    "review": "cbd920081a98bfd72a407c0eaeb046fda02b26c3ce9bfd1dc487b05cb1f3609b",
+    "paragraphs": [
+      "Llave de cobre"
+    ]
+  },
+  "boot.40efec": {
+    "source": "677494a12950dae1c625b908406af9ef98bac6ed63f77dd0a90874b7642e986b",
+    "state": "approved",
+    "review": "db799729a62b29618aa084428659f317abebd4a44d683d05ad216fd8313a8910",
+    "paragraphs": [
+      "Llave de plata"
+    ]
+  },
+  "boot.40eff4": {
+    "source": "b8fef5ebee6d12befb7bf42736a006aee38d91982e334701ff4008ae827603e8",
+    "state": "approved",
+    "review": "55304e3bd8c05b392bd8f828d96de5253c5ee188b9762fecf2ee572af9fad8e3",
+    "paragraphs": [
+      "Llave de plata"
+    ]
+  }
+}

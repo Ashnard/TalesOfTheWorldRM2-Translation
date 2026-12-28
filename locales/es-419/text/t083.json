@@ -1,0 +1,1442 @@
+{
+  "mapBattleStadium_0.000": {
+    "source": "ae8c7f17eb7f30d4db1eabb5a51a070855b43f2c70c9c37fc46132e69f9b3f44",
+    "state": "approved",
+    "review": "558bc3837622ba20724815198c451f8d4557a32cab0a3523b6ef814db3ae878a",
+    "paragraphs": [
+      "¡Te damos la bienvenida a la Arena! Si quieres participar, elige una misión. ¡Muéstrame un buen combate!"
+    ]
+  },
+  "mapCaveAmer_0.001": {
+    "source": "909d4498ca7e4561c3e02b0c1d4f85d890d2a744f81451ae860d3410790568be",
+    "state": "approved",
+    "review": "0ee5a0c5796228fec7e645ba12dee79dd447141ad13ad98e0157688307dd459e",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapCaveAmer_2.001": {
+    "source": "9743db0deae13acb775d427a63ea4cf1c35fc5a4301b4fe60dbdc5e044cc8b75",
+    "state": "approved",
+    "review": "3c2538e4b4874536d75c3f0a379ecd9933adade4a02eea46f6be10efdea4e336",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapCaveAmer_2.002": {
+    "source": "4b6d8699f8c62d8b5e72bbf788c8bd2a231620bdcf733d1a082992da9a2ef3e5",
+    "state": "approved",
+    "review": "89918bce566a0a149aece7151a3224130e97aeb953123b1dbd3ddeff4a76d730",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapCaveAmer_4.002": {
+    "source": "1c5c6b3a70af0a3262ed97a49ce48cfa7b0c6085b436908b125c2db874d3b83b",
+    "state": "approved",
+    "review": "0783e1960fec4220401c85a40f4db8f4eba2561983b21448531d69d94956eb6f",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapCaveAmer_4.003": {
+    "source": "4146399848746c3556897a7c896ab6a1c9f34e06b7694b63a1fe1dc26b2ea665",
+    "state": "approved",
+    "review": "0bc554358f311602a8057bd76e875ef52082bbe5467e2ec15c87b2e04d664dd4",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapCoralWoods_8.001": {
+    "source": "c3fc553465329430d4c384cab4a691a8ad4e07a503be4175f8f95d29cbdf6817",
+    "state": "approved",
+    "review": "ae7c4294d48fcc77b758437b2304158b1b98abd51d70e5d09d5d016f0d573f04",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapGaletteForest_1.001": {
+    "source": "544758d75caffd7b880c222cd7e934d2f99d71da8d856f6adb236479feca62bc",
+    "state": "approved",
+    "review": "878ca280bf0548230d0e85f56abd6cc75f5b44704e423f751440846dedf00549",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapGaletteForest_1.002": {
+    "source": "a72817a7567c39bea7aa21d6c1828ff98700a1dc412f8423b3ef893169ba494e",
+    "state": "approved",
+    "review": "41f92525411d2e1a60298948927ff3b8d70823d9b80c5ba1970d62517b7c765f",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapGaletteForest_2.001": {
+    "source": "e231e01660624abd8ced42c4fdb5d07aca33d3536ca06b01c1d0b9fe5b3492dc",
+    "state": "approved",
+    "review": "ceb7f0fd766e32a9cbacb9b91e2df040fbf6bba1cda4f9d6b120fed712371619",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapGaletteForest_2.002": {
+    "source": "e8cdffd6fac38579426988a8b54194fd2ba94135df2e3352c5fb561ca9509d3a",
+    "state": "approved",
+    "review": "8c34784cb73f50a4f8e4864d34d702b329891513306b456d1584f5d896a0510a",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapMezcalMountain_2.001": {
+    "source": "6874e3c073d99d99b7c873bec62323990cd80653de59aba3981a12d6cc9cc521",
+    "state": "approved",
+    "review": "d3ecb18b1b7a8c294da485cfd94ae8571a3e934a7ba5d46930d5d86a5839f8df",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapMezcalMountain_6.001": {
+    "source": "7aa1c61a6cea299b662719ea596e1d6702838df31a480019122eb0a6fa06a532",
+    "state": "approved",
+    "review": "6dde7ae20b187550240a052ecda8c24f331639f10ae5dda8131479c25cebac43",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapPerryMine_3.001": {
+    "source": "b159ab373bea93a8723416d61e57eab019479bc2a3727d5dcf3f0b2147b2ed3d",
+    "state": "approved",
+    "review": "9ba0118cb47bc5df28fc237d38c266c01dc9f6080854abba17d3811f657a65a9",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapRaisinVolcano_1.001": {
+    "source": "a728a0a28b85814d4e7413423a71d14de34dd87bc27dda74ef549f6c09b83fb9",
+    "state": "approved",
+    "review": "ae455fce4435db5cd4c5905402676eaec649bb4efb69c67532a0d04fc86811a6",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapRaisinVolcano_4.001": {
+    "source": "11f43072caf1afa65f94977d4c6df4457f4049198d5c80207f1e15ab1f5d26d2",
+    "state": "approved",
+    "review": "a785b4647da603aa41fc4689b78b65d05f56a41ec94a19c5693276323220de8e",
+    "paragraphs": [
+      "Sin datos de diálogo"
+    ]
+  },
+  "mapShip_f0.000": {
+    "source": "0a711f5e3b3af25bcf938e0c9f910937787522d8472d8d3cea233e39933ded1c",
+    "state": "approved",
+    "review": "87c3480bee59796ce36b446d2b1b2b50f105f375ab3cedb8ae6392d471a47e8e",
+    "paragraphs": [
+      "Ah, sí. Preséntate también con los demás miembros de la tripulación."
+    ]
+  },
+  "mapShip_f0.001": {
+    "source": "55c2ff557efed2b1378fba1a61184c55326bbb5307c9a8157c1e6df13ec90bc3",
+    "state": "approved",
+    "review": "85777eebcb8a2f7b781508f3e740d643d31abb40bc96854eb5b656563a9307b8",
+    "paragraphs": [
+      "Bueno. ¡De ahora en adelante, trabaja con mucho empeño!"
+    ]
+  },
+  "mapShip_f0.002": {
+    "source": "54de4edd5db504f7435edc8d8226815582c7b4466cc5650e4191140f8177ae9f",
+    "state": "approved",
+    "review": "27f49a887a690a95e2f9917a69cc2c9a596d4a18db0f13f907e500d75483c965",
+    "paragraphs": [
+      "¡Aprovechemos esta oportunidad! ¡Rescatemos a la gente de Grandmanier y haremos famoso este barco!"
+    ]
+  },
+  "mapShip_f0.003": {
+    "source": "24b3e43c094b0bad05717ffb91494322e1495c0e827700f2e6d8780cc992d88d",
+    "state": "approved",
+    "review": "ec9c7a196d8f16d5bf4464e09115f59afddbc6ec8f9940e9fd138182184fe248",
+    "paragraphs": [
+      "¡¿Qué se cree esa persona?! ¡Después de haberlo rescatado, su descortesía no tiene límite!"
+    ]
+  },
+  "mapShip_f0.004": {
+    "source": "80ac6a155e7e1d65a7d39021eff26c9824cf0ff91be532fe0eb2126dffdcb496",
+    "state": "approved",
+    "review": "b91b6fcbc0787523a631f658d284abf24266978d8da4fe7e26fbed48ad4b0dfd",
+    "paragraphs": [
+      "Sí, sí. Si el gremio sigue creciendo así, ¡ser piratas tampoco será un sueño!"
+    ]
+  },
+  "mapShip_f0.005": {
+    "source": "902d45f1ab1686346c57aa23774ad0e969d7336790ece25cc61104ab27f1826d",
+    "state": "approved",
+    "review": "b7578888e5768403f8147374b449e67da3d1d4fe4beba9106f5772d456e44fee",
+    "paragraphs": [
+      "¿Que Guy y Tear dejaron el barco? Sí, ya lo sabía..."
+    ]
+  },
+  "mapShip_f0.006": {
+    "source": "27504d4d7565e603821b28189558617c7c75f7665abe07a64d720fc4d85874f1",
+    "state": "approved",
+    "review": "14f15efa10fb2e6a0e0b7a54a913372b02ad1e90f68c5b804e8711f6ac88f50e",
+    "paragraphs": [
+      "¡Jade ni siquiera me pidió permiso! ¡Qué descaro!"
+    ]
+  },
+  "mapShip_f0.007": {
+    "source": "22bded2ba6b45b13f29d8c37bb9114037689b975e1de1630dc03158db560e8ae",
+    "state": "approved",
+    "review": "ad848999a3aa4e41035b7726934d398435a97f0b7e87c1a30b5939ae57b3cb13",
+    "paragraphs": [
+      "Qué ajetreo... De pronto empezó a entrar y salir mucha gente."
+    ]
+  },
+  "mapShip_f0.008": {
+    "source": "57083a25e54155729a000739bf58b885d7e91f885e0c89c2a45ace68f136799e",
+    "state": "approved",
+    "review": "63c340244dc8cab6f4c940a634fa4c3c96dd35eee9e396d850faf2fc9ec0fb91",
+    "paragraphs": [
+      "Me alegra que aumenten mis subordinados, pero no olviden que la capitana soy yo."
+    ]
+  },
+  "mapShip_f0.009": {
+    "source": "c13f0692240db09f5562c9a846380aea28523cfc321ef8d5ac4f75c63e32f620",
+    "state": "approved",
+    "review": "906ec65f14fe21840f4f82e2cef57717ee867567ce29efdc3817c5e9d5e2fc24",
+    "paragraphs": [
+      "Que refuercen el barco está bien... pero ¿sabrán manejarlo bien? Bueno, confiemos en mis subordinados."
+    ]
+  },
+  "mapShip_f0.010": {
+    "source": "195fc70db4c77637867985547c086ab55cfc5bc4cd6842b1fab2e4e99241b9dd",
+    "state": "approved",
+    "review": "02c69aba7cfe33f35121358aff540eaa12f0c43d775a9fbb204f2024a7ca129e",
+    "paragraphs": [
+      "La modificación del barco terminó sin problemas y ahora podemos llegar mucho más lejos."
+    ]
+  },
+  "mapShip_f0.011": {
+    "source": "77c2effb15af2e73fa3fca188e79b7bcd9408fdcb8f17eaa35175eb91f64a0eb",
+    "state": "approved",
+    "review": "b86a4322df7868156539b099bfc1c80112942143d103c54e6e4b6c3fcb1018e0",
+    "paragraphs": [
+      "En cuanto recuperes la memoria, podríamos llevarte a tu tierra. Ya veo... ¿Todavía no recuerdas nada?"
+    ]
+  },
+  "mapShip_f0.012": {
+    "source": "661d7677b7ab00bb7257ab5160ea48c270aca3916f11fdc6cf71e4f9191ba57b",
+    "state": "approved",
+    "review": "1ec35be5f5b82ba217c23ba2027c74ec4acaa4512f1cebccc6c899c1c2a12ff3",
+    "paragraphs": [
+      "¿Cómo se siente el barco ahora? Cómodo, ¿cierto? ¡Esto es el legado de Aifread!"
+    ]
+  },
+  "mapShip_f0.013": {
+    "source": "303c722a36b154098b3b46db3da2106b4ad7a4531e2b2695db489d6707e2395a",
+    "state": "approved",
+    "review": "2e652e960c8d92ab759b986b99f5f6fdd115192895eafac0a2c771a623484427",
+    "paragraphs": [
+      "Mmm... ¿Qué escribiré hoy en el diario de navegación?"
+    ]
+  },
+  "mapShip_f0.014": {
+    "source": "4be3fcf83de12bd220c6cc380853561accc901b00f449bc2e4ef110d7d4aa1e4",
+    "state": "approved",
+    "review": "241f4874296bc2ef8831823bcf77d2125e1b8a0599231cc5e74a67c2cc277af5",
+    "paragraphs": [
+      "¿Oíste lo que dijo Cress? \"Ad Libitum es tal como lo describían los rumores\"."
+    ]
+  },
+  "mapShip_f0.015": {
+    "source": "019ae136195b30992919b11b03f6fa4446ba4d6e44c915005e34a5c7e2e9e765",
+    "state": "approved",
+    "review": "5aa0fc7e1f52b49347298cd2040d76ca8fff5c0585a274210636852af46371e7",
+    "paragraphs": [
+      "Vaya, parece que este gremio ya es famoso en todas partes."
+    ]
+  },
+  "mapShip_f0.016": {
+    "source": "63e1ee6ceab6b81e21d1b02702c821b88e52ed554d21123d480ba58f57aaf46a",
+    "state": "approved",
+    "review": "691ebc27c8e2f047f2ad7356ad666e010785f5351d99a7c269fc2645854fb9d6",
+    "paragraphs": [
+      "Las máquinas son... sublimes."
+    ]
+  },
+  "mapShip_f0.017": {
+    "source": "1331b86c20fd39fb7dc3287040514d211662524aac84cf309b109fbe8c7664a5",
+    "state": "approved",
+    "review": "17bb56ed38cbd55d61eceef875817c6e3ea1cece006e1ed665777d926c179e08",
+    "paragraphs": [
+      "¿Por qué no revisas de vez en cuando lo que opinan tus compañeros? Si te intriga, pregúntame."
+    ]
+  },
+  "mapShip_f0.018": {
+    "source": "c5823bf78e006f52f4b8e3fe408dd94384c0d8abaf9604eb0b2322c3c39accad",
+    "state": "approved",
+    "review": "f094b2079211ace0a78d0400a6fcde37246406f315366d504ff1b5f2fda1378f",
+    "paragraphs": [
+      "Ojalá pronto lleguen encargos de nuevas tierras."
+    ]
+  },
+  "mapShip_f0.019": {
+    "source": "2c17522de18d760ac5371bc626c425264f628835399620530b26eebb2da12202",
+    "state": "approved",
+    "review": "a830ab3544c9bdb956867dc3188898b652549ec51e6bcd93c79e799a36f4f687",
+    "paragraphs": [
+      "Pero para eso hay que trabajar más y hacer que el nombre de Ad Libitum se conozca."
+    ]
+  },
+  "mapShip_f0.020": {
+    "source": "155b0db33b609379eec3732ba76495ca84ccf0c4165528efa784d96d0d1d382d",
+    "state": "approved",
+    "review": "2d0b556f6300685b48645c6a79a02c4aef0ae3b2534e6f4e05c66207f65efea4",
+    "paragraphs": [
+      "Yo no autoricé que mis subordinados salieran. Jade volvió a decidir por su cuenta. ¡Eso es abusar de su autoridad!"
+    ]
+  },
+  "mapShip_f0.021": {
+    "source": "e453d2b51d3415fac8d7d53000f09f03687aa30d3499375fd4294e94b27bf90d",
+    "state": "approved",
+    "review": "11ea823be8d19d2c74532a2a109582f95334063361970a390e63bd305049e242",
+    "paragraphs": [
+      "El encargo de Show Colon para buscar a alguien... El destino son las islas Currants, pero ¿en qué parte buscamos?"
+    ]
+  },
+  "mapShip_f0.022": {
+    "source": "42cf90b1cea64dc842b6853ffb5170017371eca4660588f6f0b4148eb855bc3e",
+    "state": "approved",
+    "review": "777f68ba316b1ccadc9264d58c58b7ae755bdbca8e023b85693945aa46f0e1ad",
+    "paragraphs": [
+      "Menos mal que logramos determinar dónde está la persona buscada. Pero ese lugar es peligroso."
+    ]
+  },
+  "mapShip_f0.023": {
+    "source": "cfa6d92a3f9f34e57eeed5cd052e486559e32a120df0501f4177de5abf43d904",
+    "state": "approved",
+    "review": "031575ea5f2efaec456ffff7764c0106f39ce1eaccb76ee4fe15f4598d68486e",
+    "paragraphs": [
+      "Estoy totalmente agotada. Ay, ¿habré decidido mal...? Aceptar a alguien tan raro como subordinado..."
+    ]
+  },
+  "mapShip_f0.024": {
+    "source": "64af68411f20d1bcf0eaa237cadb91ad35bc52ac36bef989211104459ecba2a9",
+    "state": "approved",
+    "review": "f6282075bd9c9d0eb5e6397eaecf49ff78034a39bbb8d62054c1431d03beeaf9",
+    "paragraphs": [
+      "Ese ralva que trajeron... no va a explotar aquí dentro, ¿verdad...?"
+    ]
+  },
+  "mapShip_f0.025": {
+    "source": "4b7d672508c318984cc5cfbf93df19346f2f6af52d33a030d139c3e364149d86",
+    "state": "approved",
+    "review": "88c664279b491b0b0fd3626d065073e65dfe6b4faaebbb26c5e74bc36d0ed7a0",
+    "paragraphs": [
+      "Pero si quien lo maneja es el señor Harold, me da miedo..."
+    ]
+  },
+  "mapShip_f0.026": {
+    "source": "39f8f77e8ac30443a4be5c9014a5d7c5829822263dffe8d47ebef382035c2328",
+    "state": "approved",
+    "review": "1f68c63c1e154c844173694bb12814a8bcdd1492c60ee97be8ddf49127fbcbe0",
+    "paragraphs": [
+      "Si no detenemos pronto los planes de Janis, la situación se volverá irremediable."
+    ]
+  },
+  "mapShip_f0.027": {
+    "source": "8054a0e6ced39e83e8c48eef967b5b3d5a6f01f180594c2acf5db57381055052",
+    "state": "approved",
+    "review": "a4c8f8a23a45be29c639073633519e62099f8c5eb9780c23ea656f72fc571d45",
+    "paragraphs": [
+      "Las raíces del Árbol del Mundo son duras y la mano humana no puede dañarlas; no hay por qué preocuparse, pero..."
+    ]
+  },
+  "mapShip_f0.028": {
+    "source": "040a8da0c572d8b4a7e5f5b0f30f15b9de0e2c7a550ea31584c74a91d1a09e02",
+    "state": "approved",
+    "review": "931faa17ac7228ffdf28b708a8770ae1810c3f46cb2412d954a2948aefe6c91d",
+    "paragraphs": [
+      "Si se trata de Janis, el inventor del ralva, también hay que considerar ese peor escenario."
+    ]
+  },
+  "mapShip_f0.029": {
+    "source": "7dca7e7336c40e836f61b7ba578f236710c675a4718c1ac7dd1159811c3cd216",
+    "state": "approved",
+    "review": "dc7403da445c8dacf9d3dbbcd9b408e82c68e0027b8bd8a66018c08207f83be8",
+    "paragraphs": [
+      "Uf... Que Ad Libitum sea famoso y reciba más encargos está bien, pero de verdad no damos abasto con todos."
+    ]
+  },
+  "mapShip_f0.030": {
+    "source": "02c4befc69951c184886098f2a7dd665a68ec757faab5dba9efa1f5ccacc81f5",
+    "state": "approved",
+    "review": "dfcc2a9882d7e04cf29b11fb38c9078a387fa1ea471e0f8cffefb77dfcd86742",
+    "paragraphs": [
+      "¡Ay, por favor! De nada sirve desanimarse. ¡Vamos, en momentos así lo mejor es trabajar!"
+    ]
+  },
+  "mapShip_f0.031": {
+    "source": "6aa53d8f95dcec9f037096c93e3161646adce31042502a3ac3e232a52941f075",
+    "state": "approved",
+    "review": "d64f766de9c67ede5e5248173ae2f415c8d1b371c06e6893db9b3f3f7f472eda",
+    "paragraphs": [
+      "¿Ahora Harold salió sin permiso...? ¿Acaso todos olvidaron que la capitana soy yo?"
+    ]
+  },
+  "mapShip_f0.032": {
+    "source": "c208a67efcbdf9ba5827f5c4b4bb258008912afb7e24ecf16de9e6dfc5bf69ec",
+    "state": "approved",
+    "review": "ea166bc634f298c1c8b4d1d8f9f646c2ebee130a4b372c9f2c7d269df19a4d8c",
+    "paragraphs": [
+      "¿De verdad crees que existe el Descender? Raine también tiene un lado sorprendentemente infantil, ¿eh?"
+    ]
+  },
+  "mapShip_f0.033": {
+    "source": "1a4245b4138635df916e59981aade3fcab695156eca24d6a727470978e19e79d",
+    "state": "approved",
+    "review": "c0929a1a5469b6eb1a391b43aa49ab78a716605b9d6e81ef31824c71585e2538",
+    "paragraphs": [
+      "Ahora es pleno invierno en Galette. De por sí ya es un lugar frío, así que debe de ser la época más cruda."
+    ]
+  },
+  "mapShip_f0.034": {
+    "source": "94ff3c678d3aec614c6c760c58c920123c3c334bee66d3298c8cd0d70c7be3c9",
+    "state": "approved",
+    "review": "eb9c7c964ac75b62e610d77d60c880d88cb156ead634a5c7130f7183fdd33ec6",
+    "paragraphs": [
+      "No será posible... ¿Tú eres el Descender? Preferiría pensar que es algún error... Te ves del todo normal..."
+    ]
+  },
+  "mapShip_f0.035": {
+    "source": "fecbe4494d842d5b5d6bc5d030778f700ab85ae737935e7e94e180dec9cc5cb0",
+    "state": "approved",
+    "review": "0c2ea9b69a5bab38868c79d816494da85cada1506dfbf07d1fc019dc51afe425",
+    "paragraphs": [
+      "La familia de Victor, a quien buscan, tiene un gran negocio financiero. Imagino que la recompensa será enorme."
+    ]
+  },
+  "mapShip_f0.036": {
+    "source": "d77bb635204920326bf10faa23be9f83572e4052fa1655fb95a728395bc1e049",
+    "state": "approved",
+    "review": "20b58fb6050bf09f73a48324c5c8c2f7c81db3c2a2c5afcaf1be4e1751fe7e94",
+    "paragraphs": [
+      "Con encargos de todo el mundo viajaremos por doquier; en este barco, todo es cuestión de un instante."
+    ]
+  },
+  "mapShip_f0.037": {
+    "source": "9d1d76af0e449aa5a07aa0c1db67b9550fa031d82f2cf2362499628f3bfbdc08",
+    "state": "approved",
+    "review": "9fb428c538187a5b4d6f0829b0ebcd6941332c4dd087c747c6e1d5315e0c2840",
+    "paragraphs": [
+      "Ya empezaron otra modificación. Tener subordinados tan leales que se dedican al barco me hace muy feliz."
+    ]
+  },
+  "mapShip_f0.038": {
+    "source": "ffca1412f2221bcbc73add913a6b7ab954c49fe75af99197d7ead28c087890b9",
+    "state": "approved",
+    "review": "a2a02f913f159170e14b08fb3c0882371f84687241a16caa0fc91c2783ed06bf",
+    "paragraphs": [
+      "La modificación terminó. ¡Ahora no hay lugar al que este barco no pueda ir!"
+    ]
+  },
+  "mapShip_f0.039": {
+    "source": "ea360492d269da0c3544983e412330e828bf01f974a54bf381537acef5d05389",
+    "state": "approved",
+    "review": "844655d6f7beb9584407e54f0112faa8c048e79133f3112d4413ae0f6846819e",
+    "paragraphs": [
+      "¿Ya subiste a la cubierta?"
+    ]
+  },
+  "mapShip_f0.040": {
+    "source": "017107b08beeab7e8eabf4e1755ec77757630c71e9abc28e3f9d4f06c23a7bc6",
+    "state": "approved",
+    "review": "5699b4f0d289c4d418920f37332f2a13c034dce34abe6789b037294d3b581891",
+    "paragraphs": [
+      "Kanonno estaba pálida como un papel... ¿Estará bien...?"
+    ]
+  },
+  "mapShip_f0.041": {
+    "source": "383e3dc9e375bd48000a23a3887bf434058624332712b546f962f1b60abae80f",
+    "state": "approved",
+    "review": "03e6c9c79c38c1d4b836f1a73c494e6f5ffd5c9d4a3a58d5bfaf71ee50b2e530",
+    "paragraphs": [
+      "Eso que apareció en el mar, como unas ruinas... ¿Eh? ¿Ruinas era la palabra? ¿Qué será en realidad?"
+    ]
+  },
+  "mapShip_f0.042": {
+    "source": "356c485f1c88ed9d0658d1c84b966836e3d837ea156b1afb6bcfde5195f9f6fb",
+    "state": "approved",
+    "review": "655babbcfc31f6e89177ef3d20f175e6861c4b233be852fceedaf4a4f6a48069",
+    "paragraphs": [
+      "Tienes una expresión algo melancólica. Bueno, eh... supongo que es por Kanonno."
+    ]
+  },
+  "mapShip_f0.043": {
+    "source": "ea1038daf728d2cd6a259e8bae6160bfa4b1a8345cbc0723c6a4abd707af0b74",
+    "state": "approved",
+    "review": "bc675dc6362f5b1a703b71a4add130b7f777efea8a46c4b38dc37dbb43f47767",
+    "paragraphs": [
+      "Ahora hasta podemos ir a trabajar al fondo del mar. Ji, ji, ji, seguro que los encargos aumentarán aún más."
+    ]
+  },
+  "mapShip_f0.044": {
+    "source": "17fa7b3562eaca4b32ffc439602d10b48f01b07b746f1483b12afcb05043ba73",
+    "state": "approved",
+    "review": "a074bdc228037efa517bba488405354feedbb235bcfcaef97a4a9269f56b0e87",
+    "paragraphs": [
+      "Tengo que escribir documentos para informar de esto a cada país, así que no podré acompañarles al fondo del mar."
+    ]
+  },
+  "mapShip_f0.045": {
+    "source": "7295f9622537ba37c33d5ded16d3e05653de74d202388ca357cdff4ec11403ee",
+    "state": "approved",
+    "review": "4701bb6287a8644ad2446f2efc07373df736197b6b1c7bd961f422a99729c31c",
+    "paragraphs": [
+      "¿Qué será del Árbol del Mundo? Pero por ahora no queda más que confiar en lo que dice el equipo de eruditos."
+    ]
+  },
+  "mapShip_f0.046": {
+    "source": "fca83080b92092a346f902fbf9f39d4514845c1332ca01a8d5db6f469721e7bd",
+    "state": "approved",
+    "review": "2b118df30f9ab3ea6c25678746acb01b181e5b38b573224baf8b3a372aacac4b",
+    "paragraphs": [
+      "Que tengamos que recurrir al poder de ese Janis Kahn... De verdad no entiendo cómo piensan los eruditos."
+    ]
+  },
+  "mapShip_f0.047": {
+    "source": "d0abe1d613cfc76a9039fdbca85c10778797e30f93a9522b76a7b8413ef59cdd",
+    "state": "approved",
+    "review": "0fc7781f465feee31cc81f7fe5611e5b814005f0d7da7dc4723da89c956a9ef0",
+    "paragraphs": [
+      "Falta solo un paso para que el Árbol del Mundo se recupere. Ya que estamos así, confiemos en el equipo de eruditos."
+    ]
+  },
+  "mapShip_f0.048": {
+    "source": "e8257b092e32f0fd844e9a667ed96458c4c0975438ef936cc107a6f617aafd87",
+    "state": "approved",
+    "review": "672ce736fc49dc681bf9c0fa091397cbb88f4eacef8c1e28d4ccf1b5f487543d",
+    "paragraphs": [
+      "¿Estás descansando bien? Aunque seas el Descender, trabajas para mí, así que cuida tu salud."
+    ]
+  },
+  "mapShip_f0.049": {
+    "source": "b496035d320728033d53d2483c7e1c46d6d95cac561078f52c087791ea0ff088",
+    "state": "approved",
+    "review": "a07c279459cbacdd7102c2b7e293cb2184a0d121c891dc707d4cefcaffe1565d",
+    "paragraphs": [
+      "Tu trabajo ha dado grandes resultados. Pero aún quedan problemas. No te confíes y sigue esforzándote."
+    ]
+  },
+  "mapShip_f0.050": {
+    "source": "d464661ff7a4614735c796fd7ba41ed26abe1be0a574ac63eb1cdb1d4de562a0",
+    "state": "approved",
+    "review": "db7280e1d9ab9c52a33dc8b2a0abaed79eb2c36cf73ab02994ba05a8aaee5a22",
+    "paragraphs": [
+      "¿De verdad será posible entrar en contacto con el mundo de los espíritus?"
+    ]
+  },
+  "mapShip_f0.051": {
+    "source": "e57d012fcceefde9be1eefe5d7c2fd98b1d4564664aee8080c253025a8933901",
+    "state": "approved",
+    "review": "2b5fbc1de6b9d1515a16c09ae0e1c3d602d5d95e3e1af27f8ecc77a41e3b69c6",
+    "paragraphs": [
+      "Ay... ¿Habré cometido alguna falta como capitana? ¿A dónde habrán ido las tres?"
+    ]
+  },
+  "mapShip_f0.052": {
+    "source": "2f766f4c02ff45f953e4486e71a84334bfbc8b45d737e251758325afab2d7957",
+    "state": "approved",
+    "review": "36eb49016b21a37e883c108329c0e3aa4c66a8541268b9e6ef8e2df487b075ef",
+    "paragraphs": [
+      "Si al menos pudiéramos traer de vuelta primero a Chloe..."
+    ]
+  },
+  "mapShip_f0.053": {
+    "source": "544a875c1d2260067786d4aa095fd61c2fe046a8315509047011996335b73717",
+    "state": "approved",
+    "review": "15baa9d40ffb6d5d79ce89b8dc245f0a47d2978144bf4a8810f37b565a366db8",
+    "paragraphs": [
+      "Me alegra que Chloe haya vuelto. Eh, ahora pienso que yo también debería haberme dado cuenta de algo."
+    ]
+  },
+  "mapShip_f0.054": {
+    "source": "bf00ee05d7f80eef88e65b04c196aa71416ae0f229f74d61a11bfc891c9a9f53",
+    "state": "approved",
+    "review": "1ec6273a4150679ee8ee84be66f1220b67846a73d9147c2d5f012343bc2e256a",
+    "paragraphs": [
+      "Quedan dos... ¿Dónde estarán Farah y Anise...?"
+    ]
+  },
+  "mapShip_f0.055": {
+    "source": "9cc06e033c9f7b5a31e4d88412c39f21ed876b23517dbe8312625f11af2820e6",
+    "state": "approved",
+    "review": "1f05093d0f02ac5933c8475ecef159fcbdb183cdbc20955b84dbfd5e479454d6",
+    "paragraphs": [
+      "¡Que alguien vaya a buscar a Farah, por favor!"
+    ]
+  },
+  "mapShip_f0.056": {
+    "source": "6a535a7bf74d8db6a60db1ce1f5ae7a593a52a9d52ed5b0abf7116540d04d313",
+    "state": "approved",
+    "review": "378fbf39c497b946fb6bdb541ff8156fde6cee67ebbf6be8764c6af255a2bf1b",
+    "paragraphs": [
+      "¿Estará bien Farah...?"
+    ]
+  },
+  "mapShip_f0.057": {
+    "source": "9b2d7e11e83480c8fcecb65688e0e6752cb560ab6551b88e46e76ee514dfeebc",
+    "state": "approved",
+    "review": "027ac45e07b8e9383fcdf8940b9124e10214f46064ce037dd19dd76e728421de",
+    "paragraphs": [
+      "Gracias por traer de vuelta a Farah... Solo queda Anise."
+    ]
+  },
+  "mapShip_f0.058": {
+    "source": "7a931c054d80165e077cd1b58ab30c13f9c707104f628f10b7fbb7cfa18667ac",
+    "state": "approved",
+    "review": "56c4377ed5c0d59052bed0d57ee974933d6ab9f7357a354842f6e163da8dfc28",
+    "paragraphs": [
+      "¿Cómo está Kanonno? Parece que consumió gran parte de su propio maná y está muy debilitada..."
+    ]
+  },
+  "mapShip_f0.059": {
+    "source": "7efcd0d01ff01dd5f61bd407777938a2747150b27c99e47f44ddae52b4698961",
+    "state": "approved",
+    "review": "de2d7ac978aa44671d6995ac946fffc609d3e107d04e2cbf655b6968a5b4f757",
+    "paragraphs": [
+      "Por fin sabemos dónde está Anise. Kanonno también hizo un gran esfuerzo."
+    ]
+  },
+  "mapShip_f0.060": {
+    "source": "f14332cbc9cb86c52ddf35a17fbd4953bb4bab16411a02fdf76be95b43857b39",
+    "state": "approved",
+    "review": "2e8af9792694b5ee9f5ced6967d365b0d61dc741cd3a32298fd16ffce889391b",
+    "paragraphs": [
+      "En fin, me alivia que todos hayan vuelto. Aunque todavía quedan problemas..."
+    ]
+  },
+  "mapShip_f0.061": {
+    "source": "e5aee5315e3e22b173460d0e038ed19b6b969f485180a598bac6a3c5dc59d4fa",
+    "state": "approved",
+    "review": "4115ce48be6e3fafa7dbd6385d626309332ab9d461150f100a4083f79e2d237c",
+    "paragraphs": [
+      "¿Y si Kanonno ya supiera que no le queda mucho tiempo...? Perdón, eso es solo una suposición mía."
+    ]
+  },
+  "mapShip_f0.062": {
+    "source": "6c94106bb76b203faad26acb43facc757711671f6fdf8faaaaa1572f328f0850",
+    "state": "approved",
+    "review": "6fd92520fccdcff8e45d6bf084c300ae0f09fd9b4ce7fde0a58491c94554bfc0",
+    "paragraphs": [
+      "Vamos rápido a la cubierta."
+    ]
+  },
+  "mapShip_f0.063": {
+    "source": "a093378f95038ffea9a496954e61a15f0b420bcf37d069e325ec8dc2d16662ba",
+    "state": "approved",
+    "review": "5334b8e87066fa5ea56ccd775e341d16e260ed26f13ace12eb5ab752164c1e4c",
+    "paragraphs": [
+      "Por fin este barco será lo que debía ser. Según el diario de mi antepasado, también podrá viajar al espacio..."
+    ]
+  },
+  "mapShip_f0.064": {
+    "source": "b8a49db5a904b848aeb63a3d0ad66006e845f0b442c0056cf02a729c70caed5c",
+    "state": "approved",
+    "review": "dbaf2fda70d65c6d704ec9543a84354fa2394026196331e103ce57c90fa3fc60",
+    "paragraphs": [
+      "Con esto ya podemos ir a ese Nido Negativo."
+    ]
+  },
+  "mapShip_f0.065": {
+    "source": "e6bc2e0c28f09010d2e56be5dead2c348ce92aa4e6980b9df07e31e45f3f5931",
+    "state": "approved",
+    "review": "86feb49e337c0da2570ea06453048714fa6935cb0a32d88113e680bec647e642",
+    "paragraphs": [
+      "¡Derrotar al Nido Negativo no será tu último encargo! ¡Que no se te olvide!"
+    ]
+  },
+  "mapShip_f0.066": {
+    "source": "8ed3e99502e4faa529d3ffd4f7004f8939cef7bb4b23438c99ae2ae875d2a8fe",
+    "state": "approved",
+    "review": "5a4c0dde8f564b8b99442a690ce8c3b0b36eb4fbf0716797263b1c5cebf1588b",
+    "paragraphs": [
+      "¡Vamos, ponte a trabajar! A estas alturas, ¡no hay nadie que no conozca a Ad Libitum!"
+    ]
+  },
+  "mapShip_f0.067": {
+    "source": "d0615a6cead6e90a0825cd058ba598b597b266ba867eb5188cd740d9019fd44a",
+    "state": "approved",
+    "review": "5cfe72ffe62b9328298136378c7b86218baf61f92256ff0f21f08e35c2eb954f",
+    "paragraphs": [
+      "¿Necesita algo de mí?"
+    ]
+  },
+  "mapShip_f0.068": {
+    "source": "3aaeb529863935f56717bd246ed09fa1987f84cbc8f9f34ea0273aa294378590",
+    "state": "approved",
+    "review": "96d16d2daec04cb77004e0b0c785279d3d574fc323a15491ba9bc2534022b855",
+    "paragraphs": [
+      "El laboratorio de Janis, el creador del ralva, está en la cueva de Amer."
+    ]
+  },
+  "mapShip_f0.069": {
+    "source": "7485a0b93756a8b2757d2e7d29992c08179f768a164535a5eb2584ef8cd9c2c0",
+    "state": "approved",
+    "review": "d963a571b1138d2ca9a28e893e7cb8c98fbc05c5fe9b8f80f37403af526a0a4a",
+    "paragraphs": [
+      "Buen trabajo."
+    ]
+  },
+  "mapShip_f0.070": {
+    "source": "d64349562ba3b8b989f297079a5d6c85cd5f1aed1eb304553a984d5d528ce310",
+    "state": "approved",
+    "review": "ee72e1a5da147c836034568fa30c49a7ffea271f7c374acf47aa188f7feaab05",
+    "paragraphs": [
+      "Recibir órdenes de nuestro maestro y reunir información en secreto. Esa es la principal labor de un ninja."
+    ]
+  },
+  "mapShip_f0.071": {
+    "source": "047a6a0ae917e58d5067d3d37b9acdc1aec68980f30b5e0fc24bea6e050b6fce",
+    "state": "approved",
+    "review": "44de6bf73ff669a1af56d5b39794f0d01cc58abbacf9fee3e4baa351ec94eb96",
+    "paragraphs": [
+      "...Cress me arrebató mi especialidad..."
+    ]
+  },
+  "mapShip_f0.072": {
+    "source": "587f143e2bf5430cf19242862cf665019aee43cc09a9b6dd7205d7fafd449be1",
+    "state": "approved",
+    "review": "e599c233ce4263ce4d1f71b4c75716507eb6e967fa4afff9c2b2aba47138ee1c",
+    "paragraphs": [
+      "...Me prepararé para el siguiente encargo..."
+    ]
+  },
+  "mapShip_f0.073": {
+    "source": "0d95519e3a5f7b2d45176414e6e9d54d3eea2535e2d4a0c45d1cef1b542cce07",
+    "state": "approved",
+    "review": "182300b41c80e07757b48028157ae4b03347ea4ca1662b03bd19650bce93a921",
+    "paragraphs": [
+      "...Aquí hay varias personas con cualidades de ninja... pero... no parecen adecuadas para el sigilo."
+    ]
+  },
+  "mapShip_f0.074": {
+    "source": "0eb5dbb47ffe8de22cd50fcf1019107a1e3adb1654a561ad154bdb8eac1a9b19",
+    "state": "approved",
+    "review": "75b96d56bf7cfdafaedd31d1db0957780bc3bfa00986b46c2e8d9524ff843eac",
+    "paragraphs": [
+      "¿Usted es el legendario Descender...? ...Entendido."
+    ]
+  },
+  "mapShip_f0.075": {
+    "source": "0cdff1e5b1a04cd5d09e7f33a75b7be60b8c2985d8d8f9095e77b6a1b6dfda45",
+    "state": "approved",
+    "review": "67828a01342d6491b60c1ae183aed1ab25e96a02594f4cedf409379e3d9aa6a8",
+    "paragraphs": [
+      "Gokumondou está en Awayuki, mi hogar, y desde hace mucho se usa para entrenar ninjas. ...Perdón, hablé de más..."
+    ]
+  },
+  "mapShip_f0.076": {
+    "source": "1744db3da301cd997abddda34294d92e403e7bfb3659949f7ce637b245795ea7",
+    "state": "approved",
+    "review": "f3a56cfc806be9861851b5599d80fba0e84814183ec94fea109019609bfcdcee",
+    "paragraphs": [
+      "¿Los juegos de palabras de Cress? Si quiere conocerlos a fondo, puedo investigarlos."
+    ]
+  },
+  "mapShip_f0.077": {
+    "source": "432a563b3a0ade97b3fa98436432a36868b6ad9e87d63a86ff0b50ee33f1a6ff",
+    "state": "approved",
+    "review": "a8594d5e2a4bf33fc5ce37a5db220c7ba2209db98f530adf028f2e1e74e79ead",
+    "paragraphs": [
+      "Parece que todos malinterpretan a los ninjas, pero como no puedo dar detalles, lo dejaré así."
+    ]
+  },
+  "mapShip_f0.078": {
+    "source": "e81ff48a95f19e29c307b3e8e47de88cb54233573e3833b68554073667c89aab",
+    "state": "approved",
+    "review": "17fb8d805d4e06cc27d65af1486b6647e437e535cad5a913ee5b4b6137ece113",
+    "paragraphs": [
+      "Me da cierta curiosidad saber con qué mecanismo hicieron salir del mar algo tan enorme."
+    ]
+  },
+  "mapShip_f0.079": {
+    "source": "6ca5de6bc739c96c9147abd68211c4bda8f769a9bb0a43ddca3304847a2068b6",
+    "state": "approved",
+    "review": "3325e0d2394478880882121ed4fc58dc37ee82c11fee330e5832058ce2f4e62d",
+    "paragraphs": [
+      "Un ninja debe ser despiadado. ...Según la misión, a veces hace falta valor para matar incluso a los propios padres."
+    ]
+  },
+  "mapShip_f0.080": {
+    "source": "f0e327f8c294c0555e7dc8a94d04d9a506f9f294f48821c2e2329b09dd98190a",
+    "state": "approved",
+    "review": "5e639c7635e7821ce48ccf5640acba06d00e04a09921a2dfb966acb189811ddd",
+    "paragraphs": [
+      "Tengo un encargo de investigación en el barco; nada de lo que hago rompe la armonía del gremio. No se preocupe."
+    ]
+  },
+  "mapShip_f0.081": {
+    "source": "d3213b2f17308f6dc20763b89f734e132fcc60cca2d0baa4e10d834809a097b0",
+    "state": "approved",
+    "review": "35416aaa3fca34714eff6cdba8ebedccd48242a9d4b0977e9547f556df311cab",
+    "paragraphs": [
+      "...Todos en el gremio son personas sobresalientes en lo suyo. ...Tendré más cuidado para que no me descubran..."
+    ]
+  },
+  "mapShip_f0.082": {
+    "source": "8c236028be1a34cf664731b8ccab065a792cabeb514e2984b65582ff4c61ccb8",
+    "state": "approved",
+    "review": "67ba4598f16431539cb427920b1d6e7598ccac81d494f29422e8c1c12ee69e30",
+    "paragraphs": [
+      "Un ninja debe dominar la pólvora además del combate; también importan la medicina, la aritmética y las letras."
+    ]
+  },
+  "mapShip_f0.083": {
+    "source": "bf442dea07ed4428d0964487249e54821e031717b54c2b17a917657c33dec8ef",
+    "state": "approved",
+    "review": "970a0beacc3928c9c826dd8356054830ba459660f37fa0dd433a4e1559022e62",
+    "paragraphs": [
+      "Esa flor... podría servir para distraer al enemigo... Creo que mi abuelo se alegraría de saberlo."
+    ]
+  },
+  "mapShip_f0.084": {
+    "source": "58f823aac5e3012484041bccb8d0cc959e28952f957270bb363d6c32d7a4efee",
+    "state": "approved",
+    "review": "cda3ba2d18c283ab0b1b08d9c789ef72393900e9a13089586964bcca6268b668",
+    "paragraphs": [
+      "...No entiendo bien los asuntos del amor y nunca he sentido algo así. ...Por eso me incomoda que me pregunten de eso..."
+    ]
+  },
+  "mapShip_f0.085": {
+    "source": "25a1f831321e12410326574b00b8408096d1986d3e3dcc93cacd786d25a0cef9",
+    "state": "approved",
+    "review": "47d2c562c5d420c53a12a89786fe802da62a1b30e6fffd6648532d49e486f90e",
+    "paragraphs": [
+      "Hay una infusión secreta para fortalecer el cuerpo, pero ni siquiera me han enseñado la receta... Perdón."
+    ]
+  },
+  "mapShip_f0.086": {
+    "source": "f3a6fa8f7043c760cecf681042d36eb4b786c4b600b6afadaf0cc3e96cd70956",
+    "state": "approved",
+    "review": "96c7192a0c95aa2a6199e724436c579b3dfac19854d06ffd90d6d8d243670eaf",
+    "paragraphs": [
+      "Como uso muchas herramientas, aprecio las ligeras y compactas. Quisiera pedir al doctor Janis que cree equipo ninja."
+    ]
+  },
+  "mapShip_f0.087": {
+    "source": "a8e9907bea9a027ae9993e68b27b33f9afe71da81c4d69dde3c17741ddb5d5c9",
+    "state": "approved",
+    "review": "85de2bae0838d8ca4629136b00fd35f179d25c15443742a51fde6acd0a3ecc20",
+    "paragraphs": [
+      "...Ya no queda pastel de durazno de Claire... ...Entiendo..."
+    ]
+  },
+  "mapShip_f0.088": {
+    "source": "7b792d653b42c0aa909a503f22bf18c39bb686443271d86a441d78fc392782ad",
+    "state": "approved",
+    "review": "6d4ad26278f55d47bebb50e977aada26e829f4f4234a9d177723b6a9e3dbd5b0",
+    "paragraphs": [
+      "Que malinterpreten a los ninjas nos conviene, pero las ideas erróneas sobre mi tierra me inquietan..."
+    ]
+  },
+  "mapShip_f0.089": {
+    "source": "1a9d4767d0dcce2bbea6cc151c29748848fc84f68d8048ecaa36644f40b6d56b",
+    "state": "approved",
+    "review": "9ab37ebdbbd1c633834729ae35221efb47b91ea39b5d7f07aa412a77e482d2c2",
+    "paragraphs": [
+      "En su rostro se ve determinación. Me parece bien. ...Las preocupaciones entorpecen la acción y el pensamiento."
+    ]
+  },
+  "mapShip_f0.090": {
+    "source": "d2034ca92c21cf2d25fc939afb67564547e2b31936813d0c4bc53d021b916e13",
+    "state": "approved",
+    "review": "f45219477df1a204ad416eca0b1687c8f4862562242785546654d30a9bf92529",
+    "paragraphs": [
+      "...Lamentablemente, no sé adónde fueron las tres... ...Lo siento mucho..."
+    ]
+  },
+  "mapShip_f0.091": {
+    "source": "895a60e1d7a904c4e6808b7d9ca70b8e4872b7b855a7e03721d8f5815e9a127f",
+    "state": "approved",
+    "review": "4123f656d8b58f2d549c627e4ad5df7d54fb7bbf0b945a7c175e10da719d5a27",
+    "paragraphs": [
+      "Confirmé el regreso de Chloe al barco. Aún faltan dos: Farah y Anise."
+    ]
+  },
+  "mapShip_f0.092": {
+    "source": "ce8edc668b075787b062ec0608d07a9457004218acc98ac65862b6a5081677a8",
+    "state": "approved",
+    "review": "e5dea8f4d9cdcca2dc5c6395dd26cc3eef063db25af38ac1e8b17d003cb53f65",
+    "paragraphs": [
+      "Cuanto más paz hay en el mundo, menos se necesitan seres como los ninjas. Si la paz es real, quizá así deba ser."
+    ]
+  },
+  "mapShip_f0.093": {
+    "source": "7f2574a83095c610c7d46bab549f02e0f75c979d6f474a8cbd6745aed41c12a4",
+    "state": "approved",
+    "review": "b6a2461cf747bc6e980e59ec816a65c8d16f3f9971fa8371f5e26ad85d3ecbb3",
+    "paragraphs": [
+      "Solo queda Anise. ...Yo también la estoy buscando, pero no encuentro pistas... Lo siento."
+    ]
+  },
+  "mapShip_f0.094": {
+    "source": "b00f9509983ac5803bbba6d06a316f8f9842000791d1801ead4517681ac4d3b2",
+    "state": "approved",
+    "review": "8955c9867f61f7a8e22e43c08c048b71d30972ed90da78c879aac2f7d4f04553",
+    "paragraphs": [
+      "No sabía que Gokumondou también conducía al mundo de los espíritus. ...Suzu aún tiene mucho que aprender..."
+    ]
+  },
+  "mapShip_f0.095": {
+    "source": "ae267e6d18c3a9e50b4f452364425c541e010f51b43e695bee738b4c4aa48c76",
+    "state": "approved",
+    "review": "d2f3ad02ae688aca7da60f3ea7fff40b86561f6f0dadda3b865273b3e4baed5a",
+    "paragraphs": [
+      "Confirmé el regreso de todos los desaparecidos. Creo que así quedan resueltos los problemas del gremio."
+    ]
+  },
+  "mapShip_f0.096": {
+    "source": "013af61c057ab6849283ea4d675459f4ff81d05a051c0776b1280c32f561eaf2",
+    "state": "approved",
+    "review": "1b57656e229110ac7baf3660c960560da38d59c3fdfa9a70ac06bc3bc4bdcf0a",
+    "paragraphs": [
+      "...Cuando se resuelvan todos los problemas, ¿qué hará cada uno...? ...Perdón, no me haga caso."
+    ]
+  },
+  "mapShip_f0.097": {
+    "source": "3a8041a36dc1f58a3e791350da6ca1a62075ae5c041a6b30c3439f691c1b7fe0",
+    "state": "approved",
+    "review": "d914c7c9fd56d58c4f0299182bc8cbfe714c3378341ce5f3f5a753fbe823688d",
+    "paragraphs": [
+      "Un ninja debe ser despiadado. Pero quiero luchar con el corazón junto a ustedes... ...Si caigo, no me arrepentiré."
+    ]
+  },
+  "mapShip_f0.098": {
+    "source": "26ef1aad55da393a3ba01ab4636d47383bd4ca0880cfd6577280ade2c1d5743a",
+    "state": "approved",
+    "review": "e5cb0b35cd6cd7d19d7e0d332d559be9e81cd10879916bb5f67cbd4184bf5a5e",
+    "paragraphs": [
+      "Un ninja debe ser despiadado. ...Pero me alegra de corazón que haya vuelto. ...Je, je... Ah, acabo de sonreír..."
+    ]
+  },
+  "mapShip_f1a.000": {
+    "source": "b729727438d350efbedb369f4abe0d156da08f4819be9f47b5ba16e22fc8ffbf",
+    "state": "approved",
+    "review": "01561d07975ec28d3c6e66904ce003a364a0b128029f56e8acc60288584173d0",
+    "paragraphs": [
+      "Qué alivio. La verdad es que estaba inquieta por cómo podría continuar mi investigación."
+    ]
+  },
+  "mapShip_f1a.001": {
+    "source": "6ff09f2d0b019d7aee67aeeaaa534e2afc0f925ab57489b3c8e8f2a7b3e93c68",
+    "state": "approved",
+    "review": "8a553e6eae546a99306d28a03c699649f1b826bf42b7074098a3e58879fe4de4",
+    "paragraphs": [
+      "Pronto llegarán nuestros compañeros. Creo que se quedarán aquí, así que cuida bien de ellos."
+    ]
+  },
+  "mapShip_f1a.002": {
+    "source": "c244f2f10a7a28d40bc280aa828a60accbca8289d76a8c9b2c1842d689d5183e",
+    "state": "approved",
+    "review": "3ae8e11a2128de3474f66f87c826f2db691849d6d363615861887c374fb52fec",
+    "paragraphs": [
+      "No es que rechace de plano la energía llamada ralva."
+    ]
+  },
+  "mapShip_f1a.003": {
+    "source": "4346ccff5fe510e53a14d3fedaebb33745337315bf6816af91ed502cdb238e60",
+    "state": "approved",
+    "review": "c718e52e808cced8bd1e05ef45f33eafa1bc6ae9af1edbd002749a38dc1fa1f7",
+    "paragraphs": [
+      "Solo que no podemos pasar por alto la verificación de su seguridad."
+    ]
+  },
+  "mapShip_f1a.004": {
+    "source": "de1a2926b6870634bc6433aa83cde63930b3162b34743bd8e5d7e561027747b0",
+    "state": "approved",
+    "review": "f2453b9c550c2d7c770a75928fb918b5d4dae3e8837e84ecb6781e912abdf285",
+    "paragraphs": [
+      "Hay notas sobre las funciones del barco por todas partes. Debo descifrarlas pronto y modificarlo según ellas."
+    ]
+  },
+  "mapShip_f1a.005": {
+    "source": "49b2e06e8c5eb9d13ae412fdd10e0babb4585dac5c373a3b70bb052f14da89e1",
+    "state": "approved",
+    "review": "556c5cc3b92552fa2a62d6fbc53ae44a973a16f425f2e7a6427e0670d30de593",
+    "paragraphs": [
+      "Nada, estoy muy a gusto, de verdad."
+    ]
+  },
+  "mapShip_f1a.006": {
+    "source": "bbd65125e1de1df29bb2c7475d5e42cde3fa8306a98f16d6805d395442a26ea0",
+    "state": "approved",
+    "review": "be8bacd862a4bb34ad335e8de5be8302ecbb8b10fcfb7976a985d1d8b5ed785d",
+    "paragraphs": [
+      "Bueno, como somos un gremio con el respaldo de nuestro país, nos espera mucho trabajo, ¿eh?"
+    ]
+  },
+  "mapShip_f1a.007": {
+    "source": "f7e0914bc326f4ce39005aef5597d0475b734daac18a70e9c582ddc7dcec94a5",
+    "state": "approved",
+    "review": "9a6a3c162c5f297f31201dfa7a50e90f2358ac35ea55c32e33385d2b62862238",
+    "paragraphs": [
+      "Según los textos, quien pilotaba el Van Eltia tenía piel morena y una gema Elara en la frente, como la capitana."
+    ]
+  },
+  "mapShip_f1a.008": {
+    "source": "99099614570e3696999a390fb5e41011adb68dd0719f7588d2545e2ef770c5a8",
+    "state": "approved",
+    "review": "ae6201f8939f1729758cfde6ed5cdf3850a668b4c79bab4d2e602bc5d1d81ad0",
+    "paragraphs": [
+      "¿Ralva, dice? No pienso ceder el mérito a nadie, así que investiguemos esto aquí sin avisar a mi país."
+    ]
+  },
+  "mapShip_f1a.009": {
+    "source": "fb0809d40eaa7dfac66e649d4c9af88703312707debdef735291313f93677c6d",
+    "state": "approved",
+    "review": "7957ff6decd2dbce897a0df35b15d74c0bc6c38583c7144be45faef3461ea6aa",
+    "paragraphs": [
+      "A ver si ese ralva puede reemplazar al maná. Seguro que Guy y Tear averiguarán algo."
+    ]
+  },
+  "mapShip_f1a.010": {
+    "source": "43e1fa7950d6fc6ee6a9ab34aa16dc4f0e851c6470fd9990863c087d340f1f25",
+    "state": "approved",
+    "review": "713e6fc7be16ee9ef466b1d14be4a43c2ba746c6adb21eb49a0d27909d2b98e8",
+    "paragraphs": [
+      "Bueno, los invitados de Nappage ya habrán terminado de deshacer el equipaje. ¿Vamos a la sala de invitados?"
+    ]
+  },
+  "mapShip_f1a.011": {
+    "source": "a74076ea226f410942fe96a213cfacf438fb2d115d42d054e7d5bcd952721d89",
+    "state": "approved",
+    "review": "0b6e5a0a58aaf35669fa948146ca8b9a8fc8b97617396c7addd4d81aca38ec03",
+    "paragraphs": [
+      "Puede que el ralva sea la energía alternativa que salve a un país... o todo lo contrario. Quizá llegue a destruir uno."
+    ]
+  },
+  "mapShip_f1a.012": {
+    "source": "dfa706800877f2b72df32272a551c9020456ac9fd3f8e8d7b2a506c55c84d730",
+    "state": "approved",
+    "review": "740b175c1d0ca97f8fd6e557ea464c9dcab80b8f049493ff5e19f8e9549e4441",
+    "paragraphs": [
+      "Ojalá averigüemos algo sobre el ralva. Primero, ¿vamos a la sala de invitados a oír el informe?"
+    ]
+  },
+  "mapShip_f1a.013": {
+    "source": "3eb7d418b8a9b654140acd31bd2fb93ccce0579427be966c3a95be6b58af079c",
+    "state": "approved",
+    "review": "9ea02fe1ee46f9f4121726fae2958d30d8af5cf94288b56dde2a651a7e186fbb",
+    "paragraphs": [
+      "Una leyenda es un relato que la gente se transmite, no un cuento de hadas. Dicen que este barco también cruzó la tierra."
+    ]
+  },
+  "mapShip_f1a.014": {
+    "source": "91a8a5d5816b8b2966a7b7dde2f31873373067a18f3baa50d72333b168761380",
+    "state": "approved",
+    "review": "6b57a4fb43d11a4bda62aaa4a9da53d5ed9c98ba42718aaf020de5fce08fbfc4",
+    "paragraphs": [
+      "Pero estoy algo aburrido. Ve con la capitana a ver si llegó algún encargo."
+    ]
+  },
+  "mapShip_f1a.015": {
+    "source": "7960159b45e81e2396fd6e21274c02690f764e9e405753f40b988ba5ebdfdf23",
+    "state": "approved",
+    "review": "3f4d6d5f1883fcd7e6a5b3a29a2dbe82f1f9cf358ba7822a098b3a8e9f195c26",
+    "paragraphs": [
+      "¿Qué fue ese ruido?"
+    ]
+  },
+  "mapShip_f1a.016": {
+    "source": "ab1ba7e337f755465f6f50067f1ac4177e3a4edab204a891ed90f295448eae72",
+    "state": "approved",
+    "review": "c8752b2250b740e40776779e98273520dfcb5b8d55a8a7c9ac0165cc95566ced",
+    "paragraphs": [
+      "¿Vas a rescatar a los de Grandmanier? Ve con la capitana en la sala de máquinas; elige \"Misión de historia\"."
+    ]
+  },
+  "mapShip_f1a.017": {
+    "source": "e0c5306f604efa5709c76a2d632ab1948d6a938cebffc1a20530cdc269f9f98a",
+    "state": "approved",
+    "review": "0ab3701a116b580e6e54b3b7babd418a9d74f12836e295a9629fa68677e2fc9f",
+    "paragraphs": [
+      "Me alegra que hayamos podido salvar a la gente de Grandmanier. ...Pero Rubia está demasiado entusiasmada..."
+    ]
+  },
+  "mapShip_f1a.018": {
+    "source": "621a445547ea95101e4c68d52c385c41b404bbcbcc2ee083e42067a11040ab4e",
+    "state": "approved",
+    "review": "a2987fbed4389f559f831a32bb912756103332201c6880934fe9f740d58c528b",
+    "paragraphs": [
+      "Empezando por Chat, la capitana: Farah, Reid y Keele. Ruca e Illia. Caius y yo."
+    ]
+  },
+  "mapShip_f1a.019": {
+    "source": "a92b73980cf28e76e0426fbd35b221fdd11c5fd0b7da978bcc5a7b41f85f52a9",
+    "state": "approved",
+    "review": "e90452f5bf4a017a8dcdeb47ee0187e9e4f123f6d91c8695170e1918612c67db",
+    "paragraphs": [
+      "Kanonno y Panille. Y luego tú. Estos once somos los miembros del gremio ahora."
+    ]
+  },
+  "mapShip_f1a.020": {
+    "source": "800bd481b12a649119f8dd778028b6ecfa9f0a5293449f81ca35bc91921bcb47",
+    "state": "approved",
+    "review": "39e5f5c61fea2c23f4250a4d5ae2e41abe98e7842a5925678d39ba339a954ff9",
+    "paragraphs": [
+      "¿Qué? ¡¿Qué fue ese ruido?!"
+    ]
+  },
+  "mapShip_f1a.021": {
+    "source": "ddc0efc3c369e3d39b4a00941077db02a68924e626db5c6df8c854c70b34ab80",
+    "state": "approved",
+    "review": "55687dc4ae2c5d8eb75a4eaec39811dd8d9229bfa46a8fd514b7f30c2f97de76",
+    "paragraphs": [
+      "¿Vas a ir al rescate sin nadie más?"
+    ]
+  },
+  "mapShip_f1a.022": {
+    "source": "028355637515b4048bc88a46b37d25f9047d601cc067c295b5f47b62e27be443",
+    "state": "approved",
+    "review": "d5759c44cc73b645eb63b02532af3b510f7457b7fbec8ffa3c4882db33e148f8",
+    "paragraphs": [
+      "Si tú quieres, no te detengo, pero si tienes dudas, usa \"Invitar al grupo\" para llevar a alguien contigo."
+    ]
+  },
+  "mapShip_f1a.023": {
+    "source": "8f717e71b42da8c433aa33f27fd5d8445dc4110a9c0e7a62e1fbab80336f8149",
+    "state": "approved",
+    "review": "e6593537123426ac69d287a4bbe00c49babcf8dfb661736ae407ea57b528eb66",
+    "paragraphs": [
+      "La gente de Grandmanier es toda encantadora♪ ¡Nada que ver con Caius!"
+    ]
+  },
+  "mapShip_f1a.024": {
+    "source": "308aa74ae67a502ee43a5e80422128a5aa56a7dcdabf649136ed86092c368c90",
+    "state": "approved",
+    "review": "12f25a07ca2d74efd60e0f48e98470bd293b00cab27f0a1e24d1aa9df7773974",
+    "paragraphs": [
+      "...Aunque, ¿para qué te digo esto, ○○...?"
+    ]
+  },
+  "mapShip_f1a.025": {
+    "source": "eb10cde28a8ab2980143bb47bf01400920f79e31a48bff0027ae33b45f89a226",
+    "state": "approved",
+    "review": "6406f2521fcf144dbad94891ce1637afb914d7d0bb22dbc63218a26a9ad4820e",
+    "paragraphs": [
+      "La chica que acaba de llegar, Anise, era muy linda, ¿verdad?"
+    ]
+  },
+  "mapShip_f1a.026": {
+    "source": "3caa53d528e638f217326f0673e719d3e4e32f5997048f376d8dea93e5b3d2b1",
+    "state": "approved",
+    "review": "dc3ba77c5643695de6e30c3d527bd8c118885a38574dac2bf7c66824ede001d0",
+    "paragraphs": [
+      "...Parece que esconde algo, pero bueno, como hermana mayor, la aceptaré con todo y secretos♪"
+    ]
+  },
+  "mapShip_f1a.027": {
+    "source": "538b0b32ab584b5877fb64f78c1cb930659d608eacc12621480507c54900fd37",
+    "state": "approved",
+    "review": "8dea98b61a4d6e8efbc2cc132f0ee174c892ed80e2f6be58b20c520d461aef85",
+    "paragraphs": [
+      "Ahora somos muchos más. ¿Podré llevarme bien con todos?"
+    ]
+  },
+  "mapShip_f1a.028": {
+    "source": "d30cc267cd40d1300219742c5c82d73010a9834f0f585435507f1f6f34bd32c4",
+    "state": "approved",
+    "review": "97288b9f945b16c4776a35c32db52baf50f0b0bf08f3813410c0548b09dda2d5",
+    "paragraphs": [
+      "Si solo discuto con Caius, ¿la gente se alejará de mí...? ...Tendré que cuidarme."
+    ]
+  },
+  "mapShip_f1a.029": {
+    "source": "ca7107666e2df82485d9f19a1ebc0668b1599e175339c2b281bab9e8c7c71605",
+    "state": "approved",
+    "review": "1cf17056a58bc57b416f95eadfc9e39b7964b00bb6741587208eb30c9617fc9e",
+    "paragraphs": [
+      "Ad Libitum es un gremio, ¿verdad...? O sea, no una banda de piratas ni nada de eso..."
+    ]
+  },
+  "mapShip_f1a.030": {
+    "source": "0c78a95be3edb009536cfe6ccf4ec93b1ca35bd84d5404847a7ee2ec831a78fa",
+    "state": "approved",
+    "review": "22ac86cf53bac007868c0e06d3b2451ae423970c91f9c97c4b2fb784f368f71e",
+    "paragraphs": [
+      "Nos infiltraremos en la cueva de Amer para conseguir información sobre el ralva. ¡Bien, vamos!"
+    ]
+  },
+  "mapShip_f1a.031": {
+    "source": "e50cf31f456545528c1e3ba948e8b241a64bdde3f649ba96765da5aa073fe71f",
+    "state": "approved",
+    "review": "b9b5dfe42097d23eb28e681c6b90fee627af5f84cb45b16cdddea64dcf86990b",
+    "paragraphs": [
+      "Por ahora, buen trabajo. ...Tratar con la gente de Nadi me dejó claro que son peores que los partidarios del ralva."
+    ]
+  },
+  "mapShip_f1a.032": {
+    "source": "10ea3df9228c3ab9b3f5731bb92d37284fd487502d62ad574fca34c7a90f0c75",
+    "state": "approved",
+    "review": "d4dddcc1fc1ec10716741485071d7d30f3b69cdc9384a4e0bbf2860439e5556d",
+    "paragraphs": [
+      "¿Qué estará tramando Janis? ...Últimamente no dejo de pensarlo."
+    ]
+  },
+  "mapShip_f1a.033": {
+    "source": "5ad23bc05a78898a9287d19b365894413bca447454814ba63d9855acfabc555a",
+    "state": "approved",
+    "review": "6d0482cadc127f8657bb13a98b7d92f72d7c225cd69c9f9d858bb2d0c873937b",
+    "paragraphs": [
+      "Ya volví. Sí, creo que valió la pena ir a buscar información. Nos adelantamos a Janis al menos medio paso."
+    ]
+  },
+  "mapShip_f1a.034": {
+    "source": "000d3274dc8a0cb6c9a07a31665e03ce60de317f16abbff71d42e019407314fb",
+    "state": "approved",
+    "review": "1019c63c56320fe69b8e522f7799d918dfe5e286694384d62ea6553d493d09a2",
+    "paragraphs": [
+      "...Si hubiera sabido antes... ...No, lamentarse no sirve de nada. Hay que pensar en lo que podemos hacer ahora."
+    ]
+  },
+  "mapShip_f1a.035": {
+    "source": "c9f2179ab0974352a5ace71302be4e00abe08a2bab09c6c50b17facac086fbfc",
+    "state": "approved",
+    "review": "1a699154d44c7f527aac414b699a1f0638865d7a72e412644335d6c5676ca190",
+    "paragraphs": [
+      "Ni las artes curativas de Mint podrán curarlo... No, ¡ánimo! Debe haber una forma de sanar el Árbol del Mundo."
+    ]
+  },
+  "mapShip_f1a.036": {
+    "source": "a651c8edfc6ad20a9327ed87beadef3174909006bc6d68ecc2af70038c9b99db",
+    "state": "approved",
+    "review": "b15d6b87fad9fb1e0741ef25d3bece656926c18f3d40f7a2e74a3524ab5cd926",
+    "paragraphs": [
+      "¡Hah, hah, hah! No puedo quedarme atrás de los recién llegados. ¡Hay que entrenar todos los días!"
+    ]
+  },
+  "mapShip_f1a.037": {
+    "source": "a756121af4d93a864c0334d99445221d42dcc9884509f11deb64e683202878d7",
+    "state": "approved",
+    "review": "3c272347361e8df85c5b4c52aca3ca90d222719fdc9457aafcbf23e0b974d277",
+    "paragraphs": [
+      "Todos en Ad Libitum son veteranos con gran habilidad. ¡Yo también debo esforzarme para no quedarme atrás!"
+    ]
+  },
+  "mapShip_f1a.038": {
+    "source": "c21d92bdc96b7fd4f4767919c378cf24bfccb07a1bfafea9ccf93060d43cab87",
+    "state": "approved",
+    "review": "211b4058e5ce35f2a0cae0642b9e71dd9ec7b769001d68579964528f1696a922",
+    "paragraphs": [
+      "Si entreno cuerpo y mente con la espada, no perderé ante la negatividad. Y los juegos de palabras mantienen la sonrisa."
+    ]
+  },
+  "mapShip_f1a.039": {
+    "source": "f85e145096008d1f58b45f283cd4fc0bcb514a93a4b2acd5192a4fc022d9c150",
+    "state": "approved",
+    "review": "d1611b180a01213b51a5ed9c97ae5a829f2ed82ef2a8ab5659ce1a80d7824e03",
+    "paragraphs": [
+      "...¿Cómo estará la aldea de Rosette...? No, es que las noticias de la guerra civil me hicieron recordarla..."
+    ]
+  },
+  "mapShip_f1a.040": {
+    "source": "51a6a90830c942b2f2fee7798fc91b4fa64e617603054a9b5619620979df73e6",
+    "state": "approved",
+    "review": "269cd447827301ae87859ebf0ea861f2b312f0814bd83ee7b158cc677e1830da",
+    "paragraphs": [
+      "...¿No hay nada que hacer? ¡Voy a invitar a alguien a practicar!"
+    ]
+  },
+  "mapShip_f1a.041": {
+    "source": "2d6e0e33ac45ff73aedf34852894809902bcb1abc4de41e56b049de7503393f5",
+    "state": "approved",
+    "review": "278a603a491a2407bf0ebdf8074a8156e3910b5e69230b0b38f1f7198694bef2",
+    "paragraphs": [
+      "Llegamos a aguas inexploradas. ¿Qué tal si subes a cubierta?... Digo, ¿qué tal si la cubres de...? ...Ja, ja, ja..."
+    ]
+  },
+  "mapShip_f1a.042": {
+    "source": "0d46caf64d5a4aa6b8c90ea793c480a4c0bfa10cc659070bd0f0778dca5ad4d4",
+    "state": "approved",
+    "review": "7ca3f9b19af261556292ccde45790049894e8ea5023fcdfb87950e52ce762c55",
+    "paragraphs": [
+      "¿Cómo puede salir algo así del mar...?"
+    ]
+  },
+  "mapShip_f1a.043": {
+    "source": "3caf5a3bc1aecdb1a03c4b9f3b4a2efaf579f5f0bae0d3f2fed25b62511adb2d",
+    "state": "approved",
+    "review": "84972f07861e6da8f6ecbd04c5ac8f4cabb835aa5c660579f6cec11f96d497cf",
+    "paragraphs": [
+      "Chester y yo nos hicimos cercanos tras la muerte de sus padres. ¿Cuántos años habrán pasado ya?"
+    ]
+  },
+  "mapShip_f1a.044": {
+    "source": "5f4e3f1a930996ecb93c119a2520d460574fe7d4efc636c597b2759d4373c88f",
+    "state": "approved",
+    "review": "1c4b2df10bd9c742d4e72bde9fc21a37f6c813f9552a0360111cdccb0576667e",
+    "paragraphs": [
+      "Últimamente sentía que alguien me observaba... Sí, seguro son imaginaciones mías."
+    ]
+  },
+  "mapShip_f1a.045": {
+    "source": "e9b9ca5ad9051354130fa93b1c7f089d1a54184d047a47c5e859f9225d0b95cb",
+    "state": "approved",
+    "review": "b91221e0cfb0813e9334f8c01477842c502d7b9b009126b03a458eefbfe46d30",
+    "paragraphs": [
+      "Creo que Chester y Arche se llevan bien. ¿¡M-Mint y yo!?... Mmm, nunca lo había pensado."
+    ]
+  },
+  "mapShip_f1a.046": {
+    "source": "1d39f6bf4669c045f16dd228115bcd251e5266f9e9e1fac9f2b17eb72ecc4253",
+    "state": "approved",
+    "review": "745eb18a8800b61c90f12134cd548df926f49833d3812044f96b9e6ff7393770",
+    "paragraphs": [
+      "El estilo Albane tiene muchas artes arcanas que ignoran el tamaño. ...Aun así, quisiera ser un poco más alto..."
+    ]
+  },
+  "mapShip_f1a.047": {
+    "source": "607058e9cfeda01f76be1bda71e9f1a28d2ff5b253938b49899827f96d9c0080",
+    "state": "approved",
+    "review": "3f94340fdbf036476fc78695e879f23cce70c42758b22f9ea57405f27790fafa",
+    "paragraphs": [
+      "Ruca es casi de mi tamaño, pero maneja una espada enorme. Lo admiro de verdad, aunque se orine en la cama."
+    ]
+  },
+  "mapShip_f1a.048": {
+    "source": "0d0a9c4dade419d5ec89808d131ce704ae39c4d36d6eb9490e4a2fb56d5e6996",
+    "state": "approved",
+    "review": "daac8effecda3467a85673e8d388b51f8453e7e4cc28a98b2a047f417988ff06",
+    "paragraphs": [
+      "Con este frío, unas termas calientan el cuerpo. Chester espió el baño de mujeres y Arche lo llamó el Gran Rey Pervertido."
+    ]
+  },
+  "mapShip_f1a.049": {
+    "source": "6a27bf72a4a205296e1a48b54a1605a76f08ae23f6e6a7a81686c3753fcd8e60",
+    "state": "approved",
+    "review": "33d468f9b42e38dfdbb2e45f301da94d13d0afaa68acc29a8102cb164ea143b0",
+    "paragraphs": [
+      "No es solo por sus artes curativas; creo que Mint sana a la gente con su calidez. ¿Seré el único que lo ve así?"
+    ]
+  },
+  "mapShip_f1a.050": {
+    "source": "c8e6a165b86b898bdc79e688d3b6353ccb559ebaad4d54d499aa22c10d769c2d",
+    "state": "approved",
+    "review": "cd41896700b67f677fcf2f5de11fc4c50b32f8766e3844a666b9bb1d2d55b519",
+    "paragraphs": [
+      "El Árbol del Mundo se recupera; por ahora es un alivio. Quedan muchos problemas, pero ¡seguro salvaremos el mundo!"
+    ]
+  },
+  "mapShip_f1a.051": {
+    "source": "39905bef854e8aab6ffc99841ee50e87a646ff3d2143b385e6cffad401b89fbc",
+    "state": "approved",
+    "review": "ac9253da23b691ee53da83c4290762656d2d09baaaff9e47570dfa88231a9e25",
+    "paragraphs": [
+      "Tienes buena cara. Sí, se ve que te has decidido. Tienes razón, ¡no es momento de dudar!"
+    ]
+  },
+  "mapShip_f1a.052": {
+    "source": "cd24a311e183689661eda63cc0455abe7bec4174026e2b8e8b706a8e4884e353",
+    "state": "approved",
+    "review": "4aa0325eaac83081cf285d652e4b551b70458ea4b950acdb4a10e9935dd92258",
+    "paragraphs": [
+      "¡¿Desaparecieron las tres?! ...Perdón, no me había dado cuenta de nada. ...Pero ¿adónde habrán ido?"
+    ]
+  },
+  "mapShip_f1a.053": {
+    "source": "2cd7c498e76eee35e437c31786f258b29d15bf32db94e322569aa6ab390b249f",
+    "state": "approved",
+    "review": "d32b153db92a0b07a89c1bb185e90bda2ba5500200cd4bc892fa0c30c5732f73",
+    "paragraphs": [
+      "Seguro que a las otras dos también las encontramos pronto. ¡Todo saldrá bien, confiemos en ellas!"
+    ]
+  },
+  "mapShip_f1a.054": {
+    "source": "da9c7e139be6a430988be2287a2c85c37463e5b016a11729a9fa5743fab3a364",
+    "state": "approved",
+    "review": "f74e1fda223dc0fe59ce184233cfc63cebf3a620b3dc3e2e959cf8daf1562c80",
+    "paragraphs": [
+      "Nadi ya no es enemigo, así que la gente del pueblo en Grandmanier ya no corre peligro. Ah, qué alivio."
+    ]
+  },
+  "mapShip_f1a.055": {
+    "source": "ce4da6fe2fa5b39b7007d21050f9109a81581738e1723141110a9b6080360bf4",
+    "state": "approved",
+    "review": "631ce64ca8b8121e7bae25c7f3efef806fd161a2b68a0cbb7bf5b4c1a9fe2622",
+    "paragraphs": [
+      "Solo queda Anise. Seguro estará bien. La encontraremos pronto, como a Chloe y Farah."
+    ]
+  },
+  "mapShip_f1a.056": {
+    "source": "11c204962850bc7fc3978edf60a044b821eb410ba9dd4fe18f21cc7c7fb558f8",
+    "state": "approved",
+    "review": "93cc186799775c0e82fc22e401e1f9f08a3302ca88c8cbe19bcaa70a59c0224d",
+    "paragraphs": [
+      "¡Ya nadie va a perder ante la negatividad! ¡Sí, todo saldrá bien!"
+    ]
+  },
+  "mapShip_f1a.057": {
+    "source": "0795e84db10d7b6c73b596ac9418c6201167d0cdabd2b15d0b2f0dcd4f62be5b",
+    "state": "approved",
+    "review": "cf0f58ade917b64f730c06843a7c232f168356f2e723c2cc5f3136680b9a236c",
+    "paragraphs": [
+      "Cuando todo acabe volveré a mi aldea, pero pasaré por aquí. ¡Derrotemos a ese tipo y volvamos a vernos aquí!"
+    ]
+  },
+  "mapShip_f1a.058": {
+    "source": "9b37d150a0809abba907c793bcae62b0674c314e06b23adea0d323b4d409bc63",
+    "state": "approved",
+    "review": "2b045009835199ab77510871a7dc5ffb3f97e7496a8d42b7a8b2df044d85af4e",
+    "paragraphs": [
+      "Por todos los de la aldea de Rosette que nos despidieron con una sonrisa, volveré a dar lo mejor de mí aquí."
+    ]
+  },
+  "mapShip_f1a.059": {
+    "source": "848c9d57dab8575282499a7e01d2835c319e2713b0c0c911a9e8756b73b0a6b7",
+    "state": "approved",
+    "review": "bf1a4ce644547619f440b0cc3036923ef8be8d6287467b76c7a5a77906603ca4",
+    "paragraphs": [
+      "Un gremio en un barco es hermoso... ...Pero de verdad no son piratas, ¿verdad...? ...Cress estaba preocupado..."
+    ]
+  },
+  "mapShip_f1a.060": {
+    "source": "3451ce08fea309a39169856420bd90c728c6000fc610bc93ce9af45eeca5d65f",
+    "state": "approved",
+    "review": "377df7b970481ac099b4ac81e055f959e82f2def1091fe3e9ea3d55aa691a7d0",
+    "paragraphs": [
+      "Cress y Chester ya formaban equipo en su gremio anterior. Son amigos de la infancia y se entienden como nadie."
+    ]
+  },
+  "mapShip_f1a.061": {
+    "source": "390b678801e9b5e691508878e0dcdc6c94dd81582252a6d1d258b34a1e4cf8a3",
+    "state": "approved",
+    "review": "57a951dbb2cbae8f4ee0e386988be843af715a406d0435b2d6eb4711afd9baaa",
+    "paragraphs": [
+      "¡Dañar al Árbol del Mundo es imperdonable! ...Pero ahora no tenemos motivos ni derecho para impedirlo..."
+    ]
+  },
+  "mapShip_f1a.062": {
+    "source": "ac6d6fbc7847c22f57ff4c1f6052ca3b5ec1558df454817c530f08c94b3e304a",
+    "state": "approved",
+    "review": "0bf2deec24980cf4c3784fc5f17e28a4a271bb0a4a33485bbb0d2a4aaa3fe3be",
+    "paragraphs": [
+      "¿Cress? Ahora mismo salió a reunir información. Esperemos con ilusión."
+    ]
+  },
+  "mapShip_f1a.063": {
+    "source": "f37731f68f3b94c221bf742632a647e5061f790e4660d7b480cb0cd8108c4baa",
+    "state": "approved",
+    "review": "2154554136815bc8076bcecf7edcbb8a12b046436d969f4374e3cff05ffdbde6",
+    "paragraphs": [
+      "El Árbol del Mundo nutre toda vida con maná... Aun si el ralva es inofensivo, el poder ganado dañándolo no tiene futuro..."
+    ]
+  },
+  "mapShip_f1a.064": {
+    "source": "6dba3ceed8338c3e48fe031a6e6b3e7659ad2165a4b64d8bd71ad5a9c4a7f2e9",
+    "state": "approved",
+    "review": "4a55ad9533a9bfcce8aa2aa5f69cef29f81f671a6a170cc6acea40e4787da51b",
+    "paragraphs": [
+      "Fui a ver cómo estaba Farah... ...¿Habrá algo que la esté preocupando...?"
+    ]
+  }
+}

@@ -1,0 +1,754 @@
+{
+  "boot.42f3a4": {
+    "source": "e7ba743b63617bc399038726b99f1aa44d2c90f402b90da371b2d7aa447ec4bf",
+    "state": "approved",
+    "review": "a12eed4c77b11772a9ddebe6fcbc6e6529f49e6ee218ed6653f3688919359c9d",
+    "paragraphs": [
+      "Elimina los datos de la Memory Stick[TM]."
+    ]
+  },
+  "boot.42f3e0": {
+    "source": "aab2958525396e6c31d961c1aef835cf10d1c4c5048c8f682bf2ed4a3bf7425f",
+    "state": "approved",
+    "review": "265d6c4bdeb1cfc2af4d651afc42e22558eeb77aa3f43df1c5960b390e67f8b7",
+    "paragraphs": [
+      "Importar mercenario"
+    ]
+  },
+  "boot.42f3fc": {
+    "source": "bf6e864b7890d06bab956476921f75592f7d10202fcbd7d4759bb97fa4f9df7d",
+    "state": "approved",
+    "review": "fd12fe0076b7da19aa4004af5eb5e1a95d39fc802a04c9f6bad54c1c7cd67beb",
+    "paragraphs": [
+      "Añade el mercenario bajado a la partida."
+    ]
+  },
+  "boot.42f438": {
+    "source": "4d77141c87ee26ae0788587fcc2a68d0b93876e3de47c2eb72715c75aa4b7053",
+    "state": "approved",
+    "review": "f1d5856849c8f585916da2c003a9ca0f8e6474bb7fe82e0504513afd7618a117",
+    "paragraphs": [
+      "Importar objetos"
+    ]
+  },
+  "boot.42f458": {
+    "source": "3135f5a550dad003eb5e529a028e6be65eb4835a17fb1a058643a8e4b6632be1",
+    "state": "approved",
+    "review": "9d4fe3766d4b2682dd9965bee8c1dab1140253aee46710eb69b2d994de04fa36",
+    "paragraphs": [
+      "Aplica los objetos descargados a la partida."
+    ]
+  },
+  "boot.42f498": {
+    "source": "b42d01d9e5cc3b7b1c3051a571d9e762616bdb08e16217efae9899f65127fc95",
+    "state": "approved",
+    "review": "85cd7b6a9f4e436a3e77023f6ed2d396698c1c7e3556de3ec84b746fc5d688ac",
+    "paragraphs": [
+      "Importar bonos de juego previo"
+    ]
+  },
+  "boot.42f4c0": {
+    "source": "2e70e846cff4d568680a994847451d60e91ddc2385d1fc8d766ea10d71438147",
+    "state": "approved",
+    "review": "0808fd0dea912be5ad5d27e98955e87e468ffc3640bdb1f035f2233960399789",
+    "paragraphs": [
+      "Aplica los bonos del juego anterior (Radiant Mythology) a la partida."
+    ]
+  },
+  "boot.42f514": {
+    "source": "374bb8bff7e088604a23dd7f976257bab3cc0d2cbbc94ecb591468d30d67cd04",
+    "state": "approved",
+    "review": "6f6228aa24a821ff5cc1cb478799c9f8150e6c0b26a0ab7498273525b6c6a7dd",
+    "paragraphs": [
+      "Exportar mercenario"
+    ]
+  },
+  "boot.42f534": {
+    "source": "2e9cfb5fc53644b6c403b9a385ecb92017f8261fa3a126cff0df2d446df56f43",
+    "state": "approved",
+    "review": "939f92d172466b03007e23bfa72ab5d4346866fcabaec2efd2eca14a3246bc6c",
+    "paragraphs": [
+      "Crea datos de mercenario para el sitio"
+    ]
+  },
+  "boot.42f568": {
+    "source": "29bdc6f75f71f82705cd9ae807979c82c767547e2f6eb0a114998917b43eee6f",
+    "state": "approved",
+    "review": "1631a7f3f768909b94adb71657c640451de4d662f121aa368097fb43c1675033",
+    "paragraphs": [
+      "Exportar datos de ID"
+    ]
+  },
+  "boot.42f588": {
+    "source": "8794740be5bbbf16ab523bbe5a40d4fcefe9d13a46b477b216275a0e62b1a5d2",
+    "state": "approved",
+    "review": "e9508bd5c0f40827848abd5cc59293573af1a41758414c4405118175fedafcc8",
+    "paragraphs": [
+      "Crea los datos de ID. Si ya existen, se sobrescribirán."
+    ]
+  },
+  "boot.42f5cc": {
+    "source": "169017b4f2b61a4e7e80971055f4f981b135cdaff9376a5c7c6659ff1240fed7",
+    "state": "approved",
+    "review": "63366c54c5a344d90cde7bd27f4c25dbcf9999daec7fba6a00e20f151df42e25",
+    "paragraphs": [
+      "Conexión normal"
+    ]
+  },
+  "boot.42f5d8": {
+    "source": "578f06b0cf68e50f061950b403cd0aa02253b5eb2ba5cc66fe68c1152b0b7201",
+    "state": "approved",
+    "review": "1dd0e03e57580b25d802704b13fb2cc25f5f85eda78db6696c28e6c630c00f26",
+    "paragraphs": [
+      "Carga los datos de la Memory Stick[TM] y se conecta a Internet por LAN inalámbrica."
+    ]
+  },
+  "boot.42f650": {
+    "source": "99097a88cd57f51e5c6c7e5080f91c557a8b5cedff977958c8768222351c2706",
+    "state": "approved",
+    "review": "2d4580cc6c5afa0f359cdd8219712624bac1222ec0caf20b4bdcd24cc2121806",
+    "paragraphs": [
+      "Primera conexión"
+    ]
+  },
+  "boot.42f65c": {
+    "source": "bb816a43e99efce9cd55d2a234e47b827b210858009d86244a90b1f3d52a42fa",
+    "state": "approved",
+    "review": "ba768b0bc66668ec602507dc451ffd84d0acc9234fcba1a05dfdabf05af7315a",
+    "paragraphs": [
+      "Crea los datos para acceder al sitio y se conecta a Internet por LAN inalámbrica."
+    ]
+  },
+  "boot.42f710": {
+    "source": "98626fed3f5635baad547c144d4907f390e868f71da19de7e13e426c6859a1da",
+    "state": "approved",
+    "review": "6dba0ed032ded3bbd53081ef219440cd1e2997c5b9179faa764c7b527395093a",
+    "paragraphs": [
+      "No se detectó la Memory Stick[TM]. Se necesita una Memory Stick[TM] con al menos %dKB de espacio libre."
+    ]
+  },
+  "boot.42f77c": {
+    "source": "1a635a89d6063a94c6e734953229dbb65c83170d0df06a6ded5ecee066c764c7",
+    "state": "approved",
+    "review": "101eb7214738c56ce097eff54ab506bdcccbbc95444404a38960c8b5ed21cbd5",
+    "paragraphs": [
+      "¿Parar importación?"
+    ]
+  },
+  "boot.42f7a4": {
+    "source": "8f370d6e1fa28604d7d22a97efcd8d8f4f9953749b9c7017561aac3037f4f764",
+    "state": "approved",
+    "review": "543ef390324a6a4ae080c2842e19bb2ac8a8f93b87893d3ec1b54b3273740c1c",
+    "paragraphs": [
+      "No se pudo cargar la partida previa. Importación cancelada."
+    ]
+  },
+  "boot.42f7e8": {
+    "source": "135db973d2d99321eb72acc2740a9c17d4797989b3ee9a33148df47ba97aa1d6",
+    "state": "approved",
+    "review": "61213612edbf92cb5fa7fb5fba43f67280c517c6392f7f71e6282a9297bf07a4",
+    "paragraphs": [
+      "No se cargó la partida."
+    ]
+  },
+  "boot.42f810": {
+    "source": "b715a1e8f6dc818fd009eb72a1f262f6a5f7bab4e24407a15f9e8b73b8aa0f55",
+    "state": "approved",
+    "review": "5abaf403cffeead64439438bab7047d7ff61028ba75d8b7a27a9241b22beff4c",
+    "paragraphs": [
+      "Esta partida guardada ya se importó."
+    ]
+  },
+  "boot.42f840": {
+    "source": "e840ded0fd9b309ee59f7759676650744c33adfc9706eb45824a2095cada9cd2",
+    "state": "approved",
+    "review": "9f819037992172afdd1dd77c46e9f9496c8bf7851b88fbf4dffdef846d8d4594",
+    "paragraphs": [
+      "Esta partida guardada tiene datos importados sin recoger. Antes de importar, recoge tus objetos de Panille."
+    ]
+  },
+  "boot.42f8bc": {
+    "source": "793e4305d37d4879da56132847fc6e12ce12b3e4b7f2a336a983235d51d2bdc5",
+    "state": "approved",
+    "review": "d3c1a241953ea028868a73e2cbb88d512dfed3d975a000f678f623eb1dc2fc0e",
+    "paragraphs": [
+      "Se añadieron los siguientes bonos: - Arma: \"Séptimo Verano\" - Título: \"Salvador de Terresia\" - Arena: \"¡Vivabatalle! Tales of\""
+    ]
+  },
+  "boot.42f93c": {
+    "source": "0c6278438e727cacc397d4295527ba40dc3326de81a8ebaf53382ef14844589b",
+    "state": "approved",
+    "review": "91cf7363d2d5073504f53816383709808fc7abf3a8cbc5d7eea2e8b7eccb3993",
+    "paragraphs": [
+      "Partida actualizada."
+    ]
+  },
+  "boot.42f95c": {
+    "source": "24fff9a3a6d94d037d91da1f6cf97654d1a3170cb701e588be336b71b0cee21e",
+    "state": "approved",
+    "review": "75701f25db56e35f901d39d5a7e306d503fbdf52bc43c78afb95df09f602a3b5",
+    "paragraphs": [
+      "No se importó."
+    ]
+  },
+  "boot.42f984": {
+    "source": "544376b74b821b94593b7e9bcef65d59c4a06bc6b655b2adf73f57c6100feb23",
+    "state": "approved",
+    "review": "aa8e3eec75aa5c9a292040e417796acc0274d428e7185b22c2a6d530fd8a0e21",
+    "paragraphs": [
+      "Cargando datos de ID"
+    ]
+  },
+  "boot.42f9a0": {
+    "source": "86c1af3cfcfc7156278c45d39e3a652319e1b0181a4d3fafb5a493d5e0c4e07b",
+    "state": "approved",
+    "review": "cf3d9666b73ee599704f84ede014402cb182f454a4d72dac20f2d1c86a629c5b",
+    "paragraphs": [
+      "Datos de ID cargados."
+    ]
+  },
+  "boot.42fa10": {
+    "source": "8e832ea6ed7ffa30a3512ac8ecbcc09e29272b04a89ad303f095f4dae1ef51d1",
+    "state": "approved",
+    "review": "b723c11e284a31d79fce41293b3da229f3f4f7c20048c798d88df02ac9a3112b",
+    "paragraphs": [
+      "¿Salir sin guardar?"
+    ]
+  },
+  "boot.42fa34": {
+    "source": "864c9a2c8a26671d30cb579b556270a1b2fccaee6f3395126322b9df4fd8f1b8",
+    "state": "approved",
+    "review": "a8f44daed4ca76144613db14ab3277f13f68fe6246c5a1979793025efdc7f165",
+    "paragraphs": [
+      "Ya hay datos en la Memory Stick[TM]. ¿Sobrescribirlos?"
+    ]
+  },
+  "boot.42fa78": {
+    "source": "2b86934705ecb077d6a1aa5d2f06d4572f751619926fd22d3f361817552eaf54",
+    "state": "approved",
+    "review": "4565d8396536ce370851b9a8bd06c99728160f319886a35827a580d842feff80",
+    "paragraphs": [
+      "Se interrumpió la creación de datos al entrar en modo de suspensión. ¿Volver a crearlos?"
+    ]
+  },
+  "boot.42fb14": {
+    "source": "d097161a6ef3b36e2c049f2916d57626eb625950fb165add4897c5e8c713bb81",
+    "state": "approved",
+    "review": "909778360b96747b55923170ca13aef673075539fc3ea98453162ee22b46bf50",
+    "paragraphs": [
+      "■Información"
+    ]
+  },
+  "boot.42fb44": {
+    "source": "ac795fb03b30bab051d373464af494371708bbbe3a90e7837007fc74d3bfb90f",
+    "state": "approved",
+    "review": "d7fecd9e0a77525c8c06ae09ca9b3ca2d1e6c70aa9c18fe5d1e11b8cd647d1f2",
+    "paragraphs": [
+      "Elige la partida base para los datos de ID."
+    ]
+  },
+  "boot.42fb80": {
+    "source": "69ea0b3a517dfc09645f667d5003d32fe890090e48d2970a9deac3fe8407bc9d",
+    "state": "approved",
+    "review": "b107c664e7be1f82cb7055b0cd1a52c544b548463d5466e1400639ed54589de0",
+    "paragraphs": [
+      "Datos ID"
+    ]
+  },
+  "boot.42fb8c": {
+    "source": "89d13b7c99ff73007e7bd7066506520c33490a521e561f38e3fd6b8555a96351",
+    "state": "approved",
+    "review": "f8cd0b669db1dee91680c24b5c6af1123ffd2c2c9b84e76f788a3cac94fd2974",
+    "paragraphs": [
+      "Datos de ID del sitio: Tales of the World: Radiant Mythology 2."
+    ]
+  },
+  "boot.42fbfc": {
+    "source": "d7a54c895b96c1485ff90537579a81f422a15edc969d160ecbf8504d2f9974bc",
+    "state": "approved",
+    "review": "ab2130aff91244570c45fab76eaf76dfd5a258b7d2df57f6c2276ac8bbbcfc0f",
+    "paragraphs": [
+      "Elige la partida base para el mercenario."
+    ]
+  },
+  "boot.42fc2c": {
+    "source": "9dbecbb6af05635bfee65a526834b7f619ad2bc5492806f3f72415a799900651",
+    "state": "approved",
+    "review": "d2dacdd138fbc68bd042caba1004627ea6b879fe5135a10e089c82bd3b5d33fa",
+    "paragraphs": [
+      "Creando datos de mercenario. □□□□"
+    ]
+  },
+  "boot.42fc98": {
+    "source": "e93d808ea26999f470f7650482187dd323e173c12c64dd933b5ef028cd664003",
+    "state": "approved",
+    "review": "1ad3e73afd1a6ebe3df33e45d0e8ed8b111ea48d9c10b2ad0f714099fe76d668",
+    "paragraphs": [
+      "Creando datos de mercenario. ■□□□"
+    ]
+  },
+  "boot.42fd60": {
+    "source": "443f9cb99eca7391277f385a718e1ed2a72529fc32cb767c7f08a1cdbb25974d",
+    "state": "approved",
+    "review": "536f6330be3af7ed865b599ab4315df1b1827d1300d35b9f8253150afa3f48ff",
+    "paragraphs": [
+      "Creando datos de mercenario. ■■□□"
+    ]
+  },
+  "boot.42fdc4": {
+    "source": "b6a3c9d45c0f00ee62fd9e998fe7427eb2ea979e5e33ebbfbb9a068b65ea4ae8",
+    "state": "approved",
+    "review": "514ea76e23462996110d4d7cc5249c66ea624fed00aca349ae5af9b6f9d4b441",
+    "paragraphs": [
+      "Creando datos de mercenario. ■■■□"
+    ]
+  },
+  "boot.42fde8": {
+    "source": "c8199e47a6a629f42c923ff3611df1b0f15ae8e37bc34d474f94b4dc58e77716",
+    "state": "approved",
+    "review": "8348f305ce8788d22e628cec012ab2b8bd84e244639ed6c3d1525546d71082d2",
+    "paragraphs": [
+      "Creando datos de mercenario. ■■■■"
+    ]
+  },
+  "boot.42fe0c": {
+    "source": "6e7c45d5e83e890c3951ac6d8ff3cae2b9b4fcbca4f04e62c02202b4ee98ea23",
+    "state": "approved",
+    "review": "da6f8f2d6577f3a0d8926eda32cef64540dc3fca031936f6a6a28d0c8067ca8a",
+    "paragraphs": [
+      "Creando %s. 3"
+    ]
+  },
+  "boot.42fe20": {
+    "source": "926fdbd5efc883a80ade0e37e27e7432fef00fe826df07c8dfedf7a795f71815",
+    "state": "approved",
+    "review": "d5fec1675f56cf01894a4c24fe9a960dca4992a5e0fce9c37cd1ba6e0fe770a6",
+    "paragraphs": [
+      "Creando %s. 4"
+    ]
+  },
+  "boot.42fe34": {
+    "source": "090bf410b890a322fb438665cc0bb51e3f239eb5bb638e98fd1ccb61ce9753e7",
+    "state": "approved",
+    "review": "e063d89989a85b831c5a4ec5beaf40fe55de09fe0009078a99790d07a52c3ec6",
+    "paragraphs": [
+      "Datos para el sitio: Tales of the World: Radiant Mythology 2."
+    ]
+  },
+  "boot.42fe88": {
+    "source": "7315c6e4eb9b01c682aa442a06ec2783de64c36548a4df632fd56b2c074b16fc",
+    "state": "approved",
+    "review": "6eb4421f2f96dde0ad3e5f31d69b98692da05735c1a532e8fe42b99407f0c34d",
+    "paragraphs": [
+      "Datos del sitio"
+    ]
+  },
+  "boot.42fe9c": {
+    "source": "0befb99029300b416d426ddb4eff0a69b56748c0667c00e3e2a8ba91b7e4ac8c",
+    "state": "approved",
+    "review": "1d6eee51b74aa382db090f3c2daa2cbe608557be90c2ba5ede48ebd053a8de3f",
+    "paragraphs": [
+      "Mercenario exportado."
+    ]
+  },
+  "boot.42fec0": {
+    "source": "90f199addb276b9fed6a24586bb39a713e0d6744e7a3a2b8769450a7fa3a4f96",
+    "state": "approved",
+    "review": "cf63fd6911ce35bd99392528465b0400e8ee792cf7a361a49e51862023224c4b",
+    "paragraphs": [
+      "No se creó el mercenario."
+    ]
+  },
+  "boot.42fee4": {
+    "source": "db686e1bebf713d21cf61dae397c6f19ea63f3e2c2114350fa60b53d1bcd920c",
+    "state": "approved",
+    "review": "e6d84fc0ff9f40ceb6daf44be138d1496c2cef0c061b4d280ec7972e7d30b76d",
+    "paragraphs": [
+      "Datos de ID no cargados."
+    ]
+  },
+  "boot.42ff08": {
+    "source": "e102c9ec6f54125995e7aecde5e816346648ad797fd6b96f2f01d53684f54bda",
+    "state": "approved",
+    "review": "324efc67d05c05bd957a21e4adf20910c038f78ea8562a19cd60852e96e32025",
+    "paragraphs": [
+      "Si no hay datos de ID, créalos primero."
+    ]
+  },
+  "boot.42ff48": {
+    "source": "62485f0ad3140f1701ccf809867db43e64b8cf59d7afe53197778344af360100",
+    "state": "approved",
+    "review": "a7ce73c8093a45da06515f321073053ea51708ecef873532a8e369cabe6f5bd0",
+    "paragraphs": [
+      "Ya hay datos. Si los sobrescribes, podrías perder el acceso a tu cuenta registrada."
+    ]
+  },
+  "boot.42ffa8": {
+    "source": "631749457760269ad717c8f714ca05a202d50bb37b4b7ac1cd0520339eb12d8f",
+    "state": "approved",
+    "review": "4d1b68926d914e15ca53fa5dd8112e42aef7eebb465aff7b90f5c94a77ee803c",
+    "paragraphs": [
+      "¿Sustituir?"
+    ]
+  },
+  "boot.42ffbc": {
+    "source": "c22b264c63fa33ae8942e6581091f737cbe5b03845453b2e38259dbc3ee467b7",
+    "state": "approved",
+    "review": "ffe673554e8af0065dd197d272e902375d8206507b0523a2ee5474fde47b22c5",
+    "paragraphs": [
+      "\"Primera conexión\" se realiza en este orden: crear datos de ID → crear datos de mercenario → crear carpeta de importación."
+    ]
+  },
+  "boot.43001c": {
+    "source": "a664edec120fa1774625888d5d22b16f523308a8f09745a233ed3c6d28ea2560",
+    "state": "approved",
+    "review": "a1845f7a58ef4907ce0af40b9483176eb906b449257f5cfa22a57f3610aa05af",
+    "paragraphs": [
+      "Creando datos ID."
+    ]
+  },
+  "boot.430038": {
+    "source": "361baa8aa2a5aa34806ca0c2f1668509c15baa7e403b9060f43a2311ef924eea",
+    "state": "approved",
+    "review": "27dc92760589891ecb25a9d0a686e5fd36d931cb3ea56e9c5b68b205e515420c",
+    "paragraphs": [
+      "¿Usar datos de ID actuales?"
+    ]
+  },
+  "boot.430060": {
+    "source": "b8a9c93df2cae47d84b4807090d4c5372cdda38f2553d797fa496eae4d779f96",
+    "state": "approved",
+    "review": "bdc7af926324696d4ce74e82952fd4618f07d490b3d26af7b09dd95b3ef2da42",
+    "paragraphs": [
+      "¿Cortar enlace?"
+    ]
+  },
+  "boot.430078": {
+    "source": "e78ad6af81f061877cf964087823bd78f2b23da75d5f7214399b4a1c56a280c0",
+    "state": "approved",
+    "review": "b115ced7680d031784e9dbd5443f4427142e20ad4b42af13d9898b6b367197f7",
+    "paragraphs": [
+      "No se pudo crear el ID."
+    ]
+  },
+  "boot.43009c": {
+    "source": "1e2f938aaf9419175d737770b5eeacb99502683172bf1ad551f88a226c7e1dc1",
+    "state": "approved",
+    "review": "7f0c27d5d376039f01062f5eefa10596db3b61b200643c9c81471b496a8904c0",
+    "paragraphs": [
+      "Creando mercenario"
+    ]
+  },
+  "boot.4300b8": {
+    "source": "24d48cd226d4106acb291c4d126e69eabe3ddf8097ebf97d0f391184f4894874",
+    "state": "approved",
+    "review": "e8e64c9295d6e46ec525f5aaa650eeb89ea9bfb6dec86c93583ad6b0ff2372c4",
+    "paragraphs": [
+      "Se conectará a Internet por LAN inalámbrica."
+    ]
+  },
+  "boot.4300f8": {
+    "source": "48407e71dbd1c31daa3efe928c467c3290b97e72eb27717c33f177fd1b47c61e",
+    "state": "approved",
+    "review": "4f9d69570d82edca55832f11bbe3dce256cadd41cfbf726443315bf847c8921b",
+    "paragraphs": [
+      "Conexión cancelada"
+    ]
+  },
+  "boot.430150": {
+    "source": "0b5dcfc7da0710eec4e8cb778404f09528730d2c6accb87bc36a4efe10630f01",
+    "state": "approved",
+    "review": "958e2dfcd6ec17eecb9bc1dfb2c4bd99c12b3dcc4a80ad735e1dd237fa9fc66c",
+    "paragraphs": [
+      "No se cargaron los objetos. Importación cancelada."
+    ]
+  },
+  "boot.430194": {
+    "source": "4062a564e7953a46f039823ac4f59a554fcfc131902bf2baf42b84e1c73b456d",
+    "state": "approved",
+    "review": "44fcf529edeb94266ea0eba4a7b457be09e479d5415eda3c6c667dc4a6f1e71d",
+    "paragraphs": [
+      "Datos de objetos cargados. Elige la partida guardada en la que se importarán."
+    ]
+  },
+  "boot.4301e8": {
+    "source": "158883514ee0ca5b375577fa0dac2d38284454fb573e2abac37e83d22f2b48c6",
+    "state": "approved",
+    "review": "618a240a1fd9dd1d6bd472a84394c3d50415c733de32e930ed78507ea6a44011",
+    "paragraphs": [
+      "Importando datos de objetos..."
+    ]
+  },
+  "boot.430210": {
+    "source": "4dd6493d727e8c6888e7db3fb3099d628a6ac855a4f6a34eedb4472a0821d4cd",
+    "state": "approved",
+    "review": "dc4dae407a44d29c186629fbc84bf1feb35111213874691b8dfc62a121f0d24c",
+    "paragraphs": [
+      "Fallo al cargar datos de objetos."
+    ]
+  },
+  "boot.43023c": {
+    "source": "de094d90038ac30f9ea5be0d35e2b1ce7ff1263e1ff9b645410f6e449c2f0190",
+    "state": "approved",
+    "review": "b3cdb70a54a2a8cc4a47d2e7ff870c12a8a2e93aa6547b41cde1582c4f43c328",
+    "paragraphs": [
+      "Los datos están dañados."
+    ]
+  },
+  "boot.430298": {
+    "source": "9d176891bca6bd695eab5b694ee99dc7f039d31f20f058384b2546530fa942da",
+    "state": "approved",
+    "review": "77c0dc24364c90291657b6759e4f0831033de09411e1a0db64769bab739430ea",
+    "paragraphs": [
+      "Problema con los objetos. No se pueden importar."
+    ]
+  },
+  "boot.4302dc": {
+    "source": "50010c0a89d528641fd64b65e2fd9d75fa2e9a6ee25cebdad0cf7ea0e0ba16f9",
+    "state": "approved",
+    "review": "0f6de8f97b9c615b8a769e31dc1758665768cf431761d61983c97ef06a46febd",
+    "paragraphs": [
+      "Esto ya se importó."
+    ]
+  },
+  "boot.430304": {
+    "source": "b50331dade9cf656b5bbd8e0f168e1e9f043a1a58d85ac249d09ff8102cd8e0a",
+    "state": "approved",
+    "review": "099fe8f8a947149dbaa46add69f34e5c6e459db415367d7a7857a47bc3a70aee",
+    "paragraphs": [
+      "Los datos descargados y la partida no coinciden."
+    ]
+  },
+  "boot.43034c": {
+    "source": "2cd72332ac63562f2b386d9fca5b657cb1ac4c49b6095389ccef40c226ffe81b",
+    "state": "approved",
+    "review": "f1eef612514ca1755c7ac3552e9961a926fd050ee723e7e15d2377d69d9796cc",
+    "paragraphs": [
+      "No se cargó el mercenario. Importación cancelada."
+    ]
+  },
+  "boot.43038c": {
+    "source": "94228d478cae7622f507c200a3bf93f3253f0205ff49c083718af5f2b2fb09e0",
+    "state": "approved",
+    "review": "4f9cab3615d97a5e56f1546eec2dde6eaba199703e0aa8e174f6f00fa48a35eb",
+    "paragraphs": [
+      "Mercenario no cargado. Importación cancelada."
+    ]
+  },
+  "boot.4303c4": {
+    "source": "cb7ee7dc3e22ea151718a408d684b3ec0cdc1a5d4ba49c133557a96fa70d320b",
+    "state": "approved",
+    "review": "d45b671cc9bb750c81ece72272d6677a4744d972ebaeba505cdfd9837d88f219",
+    "paragraphs": [
+      "Mercenario cargado."
+    ]
+  },
+  "boot.4303e4": {
+    "source": "e5339791501af4199f95ae409bbdd23b83f929945518947c59450e54385ccddf",
+    "state": "approved",
+    "review": "c6a256293563f556652e24ef1358072e5ee6cfd04570b3e4abaee8d5d12f975e",
+    "paragraphs": [
+      "Un mercenario nuevo sustituye al anterior de la partida."
+    ]
+  },
+  "boot.43045c": {
+    "source": "9fd1a96f7abc4edac2f39ab88423cd62b3ea3cbf3a8be5cdc7f2841c0b6134a6",
+    "state": "approved",
+    "review": "0be59dbd4d6b9f4f833f7153ebdb19fe522b861cd7dff99aaa10503ce4a6a023",
+    "paragraphs": [
+      "Elige la partida para importar."
+    ]
+  },
+  "boot.43048c": {
+    "source": "c9c656400fec3b8b3c7f93f5d0b55d9a0b048c8400e7c005633fb29d6d214386",
+    "state": "approved",
+    "review": "38c31b262af4b3759f7d85d552547f037cfd217be5fded8f42a7aaebb72cad64",
+    "paragraphs": [
+      "No se cargó el mercenario."
+    ]
+  },
+  "boot.4304b4": {
+    "source": "e2b20cc6e87ecfee64eeb2b7cfb890bc93ba908411ef17e241ea61d76688a64e",
+    "state": "approved",
+    "review": "6567b61eac0dabe48a8d1e52c54acf0e341b7d2a1dfffd834ad1deb0edad840b",
+    "paragraphs": [
+      "Mercenario dañado."
+    ]
+  },
+  "boot.4304d4": {
+    "source": "4a7ef77e08708cb9a990ea70c48835164580546a49645e4c91268f46ed65de23",
+    "state": "approved",
+    "review": "4b0c5bed45466d62d34aa65d60137a4435b55b5258ab961a325560cad5d7b592",
+    "paragraphs": [
+      "Mercenario defectuoso. No se puede importar."
+    ]
+  },
+  "boot.430514": {
+    "source": "39a38a2678ae4c7938712c733eea4d7dd99df4ab50ee03f799f572b052b7049b",
+    "state": "approved",
+    "review": "9b9e8a61e891b2f11d756def091505cf55aff6e6fbb657dd93e4322d0ab349cd",
+    "paragraphs": [
+      "Error al importar los datos."
+    ]
+  },
+  "boot.430544": {
+    "source": "92db701ee6faf28b7575a4655692dc78e725c2176357a6710a6b01a9cab87536",
+    "state": "approved",
+    "review": "b0c4440fa3470f07f9c204fbed743f48601774f9cc225bc07e18777956615cee",
+    "paragraphs": [
+      "Los datos descargados y la partida no coinciden."
+    ]
+  },
+  "boot.430580": {
+    "source": "f2463a28328f938066bd98dbcc3d18913248e1e28d01efc98ac819e7cff410ea",
+    "state": "approved",
+    "review": "94c18a8790b3cd2a651673534541b853f6f9a5c9691eccb40e72c02aebdb5ac4",
+    "paragraphs": [
+      "Activa el interruptor WLAN."
+    ]
+  },
+  "boot.4305a8": {
+    "source": "6ca96b6dada3ad65e21e6e4ad6a86e74cea5d89a40b383242a56a2833b248ff9",
+    "state": "approved",
+    "review": "c9da34074d68972e43c0038052f6ba99a36cc812a91ed8126e06dbad39b248ca",
+    "paragraphs": [
+      "Sí"
+    ]
+  },
+  "boot.4305b0": {
+    "source": "c42cfa4a45a5384f3feda7bd62ff6d7215a746dd8a6218e1daaa8c12236fc363",
+    "state": "approved",
+    "review": "87df295fce61fcc9f4d18e122fd7efd6ebed4d37634d39344eb8c90b6c1db7e2",
+    "paragraphs": [
+      "No"
+    ]
+  },
+  "boot.4305f4": {
+    "source": "b16e9f09bc79a9e23a0735c938ae8ae327cf1ce4314b93cdd5e445fd4ae608c2",
+    "state": "approved",
+    "review": "15f130e1d8daa74d7ca53bc74fc00beb40aa127898e426e3ee4d2f276fc9fe35",
+    "paragraphs": [
+      "Datos no guardados."
+    ]
+  },
+  "boot.430734": {
+    "source": "b369ef03cc54b46ccfa39b1890d74b94779df42929f84afb765f30a7e534aa3e",
+    "state": "approved",
+    "review": "f10ac1ed389644f9d30f5a4903052f4948701fdda99cee49395c2e41c641e5fe",
+    "paragraphs": [
+      "[Bonos de finalización] Al reanudar el juego desde una partida creada después de terminar la historia, se añaden los siguientes bonos."
+    ]
+  },
+  "boot.430794": {
+    "source": "36dc83dd89396bf49ee1048147901141061151a7627b10a677e23b7a6900c5d7",
+    "state": "approved",
+    "review": "ed7c82ee0eb631382e867a6b1950cc9a684061219e6244eee6d1fb7909871393",
+    "paragraphs": [
+      "- Se transfieren niveles, experiencia y estadísticas de cada clase. - Se transfieren equipo, Gald y objetos."
+    ]
+  },
+  "boot.4307ec": {
+    "source": "49b2fde23e15beb131e3712c69c503d3fbc9d29175cedc3ea387ce2fba38852d",
+    "state": "approved",
+    "review": "ad8d355ddbaa436ad57a0c89fbada04ebde4f2bff117e4058e1b20db74941fd8",
+    "paragraphs": [
+      "- Se heredan niveles, experiencia y estadísticas de clase. - Título \"Salvador de Granide\". - Se heredan equipo, Gald y objetos. - Se abren \"Difícil\" y \"Manía\". - Se abre la Cueva del Árbol del Mundo (mazmorra). - Al crear el personaje se ajustan con detalle tono de piel, cabello y ojos. * Al iniciar una nueva partida+."
+    ]
+  },
+  "boot.430908": {
+    "source": "edf740cdb9e3c91a9af4cd94f6bdaccf532897e94396042599bf22741b21a3e0",
+    "state": "approved",
+    "review": "a4cfd29d54ced3d6d22c65230825aa447df46a951b46907d3de22be2f524b90e",
+    "paragraphs": [
+      "Elección de [Nueva partida+] o [Continuar]. Si reanudas desde una partida de [Nueva partida+], repites las misiones de la historia desde el principio. Si reanudas desde una partida de [Continuar], empiezas en la misión de historia [Derrota al Nido Negativo]. Además, la misión [Victoria Dorada] puede avanzar."
+    ]
+  },
+  "boot.430a44": {
+    "source": "a0e0cd310991c74e4d2a6360771c478d9c244cb65180a162c4e9d88924c1d990",
+    "state": "approved",
+    "review": "2c30a0ec04f6f6144e363885289e46a6bbfba86d92f9febb19e6f9584c9bb35a",
+    "paragraphs": [
+      "Crear partida [Nueva partida+]"
+    ]
+  },
+  "boot.430a70": {
+    "source": "38a2b227433f838165cc73d3fada950bb0b068fa7f1040475aae6b845057f8fb",
+    "state": "approved",
+    "review": "1452d19cdb0eeb30fbd941295124f2a2bca465326e835f7f4159a94f284e43a6",
+    "paragraphs": [
+      "Crear partida [Continuar]"
+    ]
+  },
+  "boot.430a9c": {
+    "source": "13397590ecbe47a6f839df2c65e8e18e8b8acbf7170d387c43b369fe1bd3a57e",
+    "state": "approved",
+    "review": "42fa9aa5506928353bec4f4c19a405a05af09738bea1ad440c06bba2d095fc15",
+    "paragraphs": [
+      "        No crear partida"
+    ]
+  },
+  "boot.430ac0": {
+    "source": "1256b6b326d697cbf79b4a670629d165a5c9ae8aa6ad6bd64f1fbf2ddb54aa27",
+    "state": "approved",
+    "review": "c8970a97a1754e3064ce47d7c96329470861526961ad4a7da09a9b567427fb58",
+    "paragraphs": [
+      "        Borrar datos"
+    ]
+  },
+  "boot.430ae0": {
+    "source": "d681b0b7c66d62e1eb38b6c1d6484bb76867a00b92b765d516ad896513b2da50",
+    "state": "approved",
+    "review": "2d06f3ce359b91e38e770f0b98f8d87c18c563825a9ab32b44f3f85cba661552",
+    "paragraphs": [
+      "Si no creas datos de guardado, no se transferirán los datos ni se añadirán los bonos de finalización. ¿De acuerdo?"
+    ]
+  },
+  "boot.430b44": {
+    "source": "115c08b122ac61a5ab04c21c0a9cbc117ec56ba065edf14214e7c1a91100e3cf",
+    "state": "approved",
+    "review": "e63100e20fb0f3583fa055d83b425878951977c91ee40afcf61ea9b4773301a7",
+    "paragraphs": [
+      "Crear partida"
+    ]
+  },
+  "boot.430b5c": {
+    "source": "e6559b022a9f9186e02dc1b457c5284a749289a8119c95296be0142f434e4ba8",
+    "state": "approved",
+    "review": "371b8b484c1fc17ef6683921a2ffe0234003fc36c5fd66a325b5b5d7323eaa77",
+    "paragraphs": [
+      "No crear partida"
+    ]
+  },
+  "boot.430b78": {
+    "source": "e0da71801f295da31874a1e42e4b97c19c6936a3ee7badd596ea101dc7953613",
+    "state": "approved",
+    "review": "4d1bb9b1193a2e33ec77f4e280486f4c6a96731fe4a35231f7d82775933580cf",
+    "paragraphs": [
+      "Sí"
+    ]
+  },
+  "boot.430b80": {
+    "source": "76ddc3dad1a8e12be5e4878684a52342897eee14a101e62cbf681e7a438eb482",
+    "state": "approved",
+    "review": "ee2064a14e28135a90fce8045b93cf05d9c706bfaca058a25f4e478c9f974979",
+    "paragraphs": [
+      "No"
+    ]
+  },
+  "boot.430b88": {
+    "source": "2126f74a9b253f12b18550ca75e14343704b456e251779087b6574cdd3e1c09c",
+    "state": "approved",
+    "review": "65f91836b2b5518dce204572a5f70dd7a8713c44d7745f05decc9bd2c29d2e89",
+    "paragraphs": [
+      "No hay suficiente espacio libre en la Memory Stick[TM]. Para guardar los datos de finalización de Tales of the World: Radiant Mythology 2, se necesita al menos %dKB más de espacio libre. ¿Eliminar los datos de guardado existentes?"
+    ]
+  },
+  "boot.430c5c": {
+    "source": "d0497afd86ad11e55c9f857f6f57fa25683761ba0455a883134023ecb4877751",
+    "state": "approved",
+    "review": "8edd8a947a0ca61f7883258d44d89253a0f596d5c3ae2b8bd1ff4e4aa60e93d3",
+    "paragraphs": [
+      "No se detectó la Memory Stick[TM]. Para guardar los datos de finalización de Tales of the World: Radiant Mythology 2, se necesita una Memory Stick[TM] con al menos %dKB de espacio libre."
+    ]
+  }
+}

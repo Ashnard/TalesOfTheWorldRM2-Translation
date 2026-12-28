@@ -1,728 +1,832 @@
 {
   "ev0404.000": {
     "source": "2862f31fecc7e9f9097c9371735d489f3bba5fee9bc0259c78191a9534a6a9b1",
-    "state": "draft",
+    "state": "approved",
+    "review": "e7a26f36bf60e31b05a4f29631525b7f1b95f0ee7be5a4453da8c0fcdabf2c3d",
     "paragraphs": [
       "Los estaba esperando. A juzgar por sus caras, parece que pasó algo."
     ]
   },
   "ev0404.001": {
     "source": "326efcc68b492464bc580f0af7c5f3319c31d9b20524bd0a98d53bdac6a2fb9b",
-    "state": "draft",
+    "state": "approved",
+    "review": "260a5a4ec834b414576692529da8008ac40553620d1d170dc208b9ac83f53af0",
     "paragraphs": [
       "Escucharé su informe en el laboratorio. Me adelanto."
     ]
   },
   "ev0404.002": {
     "source": "c28746b784075d78ab688c1b0d8012c8104d5e5ab09c8d19a5abf8b93b6b6e3c",
-    "state": "draft",
+    "state": "approved",
+    "review": "7a73cb3ab243a91a64615d7f4c5b09474de66c49a96a5bbde77570b2cbffc820",
     "paragraphs": [
-      "Buen trabajo tú también, ○○."
+      "Buen trabajo a ti también, ○○."
     ]
   },
   "ev0405.000": {
     "source": "0770be75a21bb06be02e7f34b87d727fe9e16f7e04703c35575f59c1f9692f1d",
-    "state": "draft",
+    "state": "approved",
+    "review": "f2e4c91ad10491b195dfcf2e4e8481e1d57dd43648aee828b0af33de52f01ecf",
     "paragraphs": [
       "...Ya veo. Muchas gracias por estos datos tan valiosos."
     ]
   },
   "ev0405.001": {
     "source": "4b9c814c871ff6bb02f948b00666b6be3b58d503debb9ccfc19b3da2d22c0464",
-    "state": "draft",
+    "state": "approved",
+    "review": "507f3d3fd265c287eec78a7d87f4c23767b2894add90b144c179e9bc99166d51",
     "paragraphs": [
       "Si esto llegara a usarse con fines militares..."
     ]
   },
   "ev0405.002": {
     "source": "6577698afddfd9570f5261d0e31aecfef10376a5b81ead79d26eaa8cfd88134e",
-    "state": "draft",
+    "state": "approved",
+    "review": "bf48257bef8e52c72be6e8f2aa3001e8720d49a5b00dd510db732402f1bf9347",
     "paragraphs": [
       "Sin duda ya se están investigando sus posibles aplicaciones militares."
     ]
   },
   "ev0405.003": {
     "source": "583f30c05580f289471582040c76e340e0d97fc8c3786523e4f527a8ce88acc9",
-    "state": "draft",
+    "state": "approved",
+    "review": "5cd18aa7ecbdb6de34aaa013efc0b028958e1f7a0f544d3931477ed6836a9332",
     "paragraphs": [
       "A estas alturas, seguro que en cada país ya se reúnen para asignarle un presupuesto."
     ]
   },
   "ev0405.004": {
     "source": "60a22545dc60ca26da23ea8f95537908bafb366c8a157bb9ad7898af7c969f59",
-    "state": "draft",
+    "state": "approved",
+    "review": "9a8b1063ef98b36f309f5db7aa36567b434dbcc01390f0212f67c8a2b3d7130a",
     "paragraphs": [
       "Tenemos que averiguar cuanto antes... qué es en realidad el ralva."
     ]
   },
   "ev0405_1.000": {
     "source": "8ff18ff29cecc535ccc915d4590a6434f714d6d1435a3fb3c4084b68ca6277b8",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6b1dcbd0c1be0e7a879d5739e41db777ed60a9c2c1ed4d70a7f5e495e743f38",
     "paragraphs": [
       "Compré el periódico. Miren este artículo. Parece que Nadi está cada vez más activo."
     ]
   },
   "ev0405_1.001": {
     "source": "54b1816f1c12035f769745f8a63d8b3003f6e80c6c56da072d70b6b2017f7e65",
-    "state": "draft",
+    "state": "approved",
+    "review": "92d43e4811c3908e3445211539ee2e51558d613b55ed30c1c8c3bef4f1a313e8",
     "paragraphs": [
       "A ver, ¿qué dice...?"
     ]
   },
   "ev0405_1.002": {
     "source": "89e81b129c1d83aa892d165b3a3c137da4894f4dee7294bfac9940d0f7390acf",
-    "state": "draft",
+    "state": "approved",
+    "review": "00a4393dbd64e5baacab634b93aa4f0803316ed0ba4d81576c274e09f32ae840",
     "paragraphs": [
-      "\"El maná es el pilar del mundo. Debemos dar marcha atrás y vivir en armonía con sus dones\"."
+      "\"El maná es el pilar del mundo. Hay que hacer retroceder la civilización y vivir en armonía con él\"."
     ]
   },
   "ev0405_1.003": {
     "source": "b37298f4e127a9a92a9e75bbb4676638694b2b87abf2ea2e8d743130f9254351",
-    "state": "draft",
+    "state": "approved",
+    "review": "9500605afcf7d6dc29d391d19bc647b4bfa803669df8b97dc2824bfaba9e191a",
     "paragraphs": [
       "¿Eso proclama Nadi en los países desarrollados? Vaya, qué poca discreción."
     ]
   },
   "ev0405_1.004": {
     "source": "e0c8558865322d591428855bda7ff1bd6a7005e880c149784329e4d7aa80f51b",
-    "state": "draft",
+    "state": "approved",
+    "review": "3cece676a12b0bfb2f9daf9983ca680db5fc5df3710be496f42c509b3174bee0",
     "paragraphs": [
       "Están fascinados consigo mismos. Cuanto mayor es el rival, más grandes se creen."
     ]
   },
   "ev0405_1.005": {
     "source": "b01f1dbf33ebe760037c4ea215f866e5b596b8aa70abbb1a8d5fcfdd122e3542",
-    "state": "draft",
+    "state": "approved",
+    "review": "c34a51f9d5dd80d3c02c2a19e9171516ce856dda1f60850ee65d8c5258eeda35",
     "paragraphs": [
       "Tras la demostración, más gente dejará el maná. Es ahora o nunca para Nadi."
     ]
   },
   "ev0405_1.006": {
     "source": "1514d2088dd05f67c5deebbfe6c5014c5152f97e819e4ddc32c2c089748e9b08",
-    "state": "draft",
+    "state": "approved",
+    "review": "1f7144f758efa8e48918b39b7be7101941c49314983ba0e11c985356ca657c73",
     "paragraphs": [
       "No los entiendo. Si criticaban el consumo excesivo de maná, deberían apoyar el ralva..."
     ]
   },
   "ev0405_1.007": {
     "source": "9d149238ffb9475e70f8b30fb936ea7309ea77a5eeebeb9b0127ce2911524e9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "5e606f4a17ef9610f0c5a4c27ba807f8920987c0a6459d42f8ec5409958504f3",
     "paragraphs": [
       "Solo buscan llamar la atención. Seguro rechazan todo lo que no sea maná por \"antinatural\"."
     ]
   },
   "ev0405_1.008": {
     "source": "824d2aa53bd2787846284f64c69447c59b5f6ec6bc6ac6a9539daf128ef39fa5",
-    "state": "draft",
+    "state": "approved",
+    "review": "a1f7b087ef2d10471bcf15d648ce910340f7249462be37663dc76a70710ad360",
     "paragraphs": [
       "Es que, para ellos, el maná está por encima de todo..."
     ]
   },
   "ev0405_2.000": {
     "source": "e37ce913e00276dca87fdf7578c7bfc4262a0605225e3e4f06d44d6c52db32f5",
-    "state": "draft",
+    "state": "approved",
+    "review": "dbb7a247b2640bad5107a330e71ca3ae1b8f2b2e54dfcba85aef75757c3b6d49",
     "paragraphs": [
       "Últimamente no dejan de salir noticias de atentados de Nadi en el periódico."
     ]
   },
   "ev0405_2.001": {
     "source": "0a35bda10147286d34fc8e21909df42a4247d116c5bc15e30ed7a55f07de1d17",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6fd0016bf005622f0e24ec6ceec1f556664ce8213e9030fafafe8a9397b930c",
     "paragraphs": [
       "Atacan a países que gastan mucho maná y a regiones que usan ralva... ¿Qué podemos hacer?"
     ]
   },
   "ev0405_2.002": {
     "source": "8a6626f4b6da9daea3d97072e3c17f1383459f36e03b903b0e8ed2a7083ef0a4",
-    "state": "draft",
+    "state": "approved",
+    "review": "de7c523dd0b2364b0fd207b4c7fc5fac7940a91ed1a00804abb2e9dd38589d54",
     "paragraphs": [
       "La civilización necesita energía. Para mantener el bienestar es inevitable gastar más maná."
     ]
   },
   "ev0405_2.003": {
     "source": "84bd27c78897a048e504d478e6d691b6a53b525e911ac42f9c32c4f85af9acbc",
-    "state": "draft",
+    "state": "approved",
+    "review": "4242afa807d008e8abc444813cb06f1aefe43778a04e66d2a283327a35612a2d",
     "paragraphs": [
-      "Claro que Grandmanier también debería pensarlo dos veces antes de derrochar recursos limitados."
+      "Claro que Grandmanier también debería reflexionar sobre su derroche de recursos limitados."
     ]
   },
   "ev0405_2.004": {
     "source": "973089d70dca3005a4fd4848351e5d4f9550a744222484ef9f7e49eef111712e",
-    "state": "draft",
+    "state": "approved",
+    "review": "606c30ef4363b4a27e9636c99c410541db00c67d9589f37c951266419160bc58",
     "paragraphs": [
       "Pero hacer retroceder a la civilización, como propone Nadi, es poco realista."
     ]
   },
   "ev0405_2.005": {
     "source": "ec9f19b47428f4324705fa7548513873fc2e901734fdd4d9a883d7f0449a946a",
-    "state": "draft",
+    "state": "approved",
+    "review": "59c6e3286f5fc118ce31cc167a597c6ad846eb3b183e75b9ca595b1a2ce87391",
     "paragraphs": [
       "Exacto. Hacer retroceder a la civilización es absurdo."
     ]
   },
   "ev0405_2.006": {
     "source": "54a1f47e75c28996e4b1d9d07ac80f4f8ad40bb0f3028d1ebee992a131312541",
-    "state": "draft",
+    "state": "approved",
+    "review": "4907aedd71819574369ded410d2f661ddc86d6af2b1a6383d6807aebf2e2fb0a",
     "paragraphs": [
       "Hay decenas de miles de científicos y técnicos que impulsan el progreso. ¿Los dejarán en la calle?"
     ]
   },
   "ev0405_2.007": {
     "source": "eb5bb0f4c17db26d11288e3ae62dd23086d2f01e0af599af3071d6a293b0b1cd",
-    "state": "draft",
+    "state": "approved",
+    "review": "89f99e2fd5acc1fb7ce541f1c29327ec5c59fe8f5c6c5a173eb936b33c4baf5d",
     "paragraphs": [
       "En principio, no parece que haya problema en sustituir el maná por el ralva."
     ]
   },
   "ev0405_2.008": {
     "source": "8adc6927c84ba5f59c0486a1d02f3af5410c0108f0154e2229710855bf1ffcde",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa56df503d0671116f8b5cedb3887bed5702b16cc9afed21391123617a3256fb",
     "paragraphs": [
-      "Aunque primero debemos comprobar que haya suficiente ralva y, sobre todo, que sea seguro."
+      "Aunque primero debemos comprobar que el suministro sea estable y, sobre todo, que sea seguro."
     ]
   },
   "ev0405_2.009": {
     "source": "631962ecbba0829f4322a84a278b3fe04f1c48e0c3a7351bf4b939f6a7f72fa7",
-    "state": "draft",
+    "state": "approved",
+    "review": "b1682f57a917bf1c1250e46349a534db0c5fde18bce8a67b4d345f9bcfd61de0",
     "paragraphs": [
       "El ralva tiene un poder tremendo, ¿no? Tan solo pensar en una explosión accidental..."
     ]
   },
   "ev0405_2.010": {
     "source": "d9e0cb72252298b8468932c887d6f9bb4a05306a36782363917e433c5d5a0ccd",
-    "state": "draft",
+    "state": "approved",
+    "review": "407116cf47dd268b618ba9b065b8c8905f2222a937a6cef8a7b6e533e2597338",
     "paragraphs": [
       "...Sí. Es posible que algún día ocurra lo peor."
     ]
   },
   "ev0406.000": {
     "source": "d058509660a4907288020b09f1e6b2153f73b13e5f278bb1b178d659cce5a2e9",
-    "state": "draft",
+    "state": "approved",
+    "review": "e6765eae39a1f9d6a2789fad961d7a7a6581351e4f1b16f8b2810e636424548c",
     "paragraphs": [
       "¿Es este el gremio Ad Libitum?"
     ]
   },
   "ev0406.001": {
     "source": "3e7912b120a672f3fa14e7170c685d96dc7b9a022ab5e3f39b193d43871c11e1",
-    "state": "draft",
+    "state": "approved",
+    "review": "c6671c20e3d42bade7033ef4d68cde465db6844a9d1a6dd3b3f7f062b73b7dfd",
     "paragraphs": [
-      "Nunca te había visto. ¿Qué se te ofrece?"
+      "Nunca te había visto. ¿Qué quieres?"
     ]
   },
   "ev0406.002": {
     "source": "570cdd2fbbddfb9cf41516796da9314c35be6f068c2bb46012a570d93ef51b5a",
-    "state": "draft",
+    "state": "approved",
+    "review": "755403b9d908def37e96f1e98a563af0f54cb59bef99a709c9fd7b937f055f24",
     "paragraphs": [
       "Soy un marino civil contratado por la armada del Imperio de Grandmanier."
     ]
   },
   "ev0406.003": {
     "source": "5f4e53a4beb4ffcc6059050ae0a81b5cc127ddd8236369e3c5ebb1840d62abfb",
-    "state": "draft",
+    "state": "approved",
+    "review": "1fda53c4d8106a9840f945071b3820646f85147ae6220fa0b59fa1a13904c3fa",
     "paragraphs": [
       "Me enviaron a este gremio porque necesitan un especialista en operaciones marítimas."
     ]
   },
   "ev0406.004": {
     "source": "fe313d150ca10fb105521e17cefceb39c8ec88d5340fe77fae0ca5444ca6987d",
-    "state": "draft",
+    "state": "approved",
+    "review": "9e620bf7d8b57480881e925a214d574ac91cbafdf85caacbcfff17c4c74b4ad0",
     "paragraphs": [
       "Ya veo. Entonces de ahora en adelante seremos compañeros de trabajo."
     ]
   },
   "ev0406.005": {
     "source": "9c389a55211a594a036e6c0c6de50a78feec89de90b29f12eb4c3dd68f3c694a",
-    "state": "draft",
+    "state": "approved",
+    "review": "6b2cd63ed6af97c127847b50f18537a2c54fe76fb19e60cd702020b0b0556b7f",
     "paragraphs": [
       "La capitana está en la sala de máquinas. Ve a presentarte."
     ]
   },
   "ev0406_1.000": {
     "source": "3b0f90b325d75f3f0717249ba628d03d0ff40d87ffb4d61f36e1ade8c6a1364e",
-    "state": "draft",
+    "state": "approved",
+    "review": "250531d61224ad2edef354bd124463698b7a7a0a8f07653d6cdf1a01440ffd05",
     "paragraphs": [
       "Entiendo. Bien, espero que des lo mejor de ti como miembro de Ad Libitum."
     ]
   },
   "ev0406_1.001": {
     "source": "2ffa42e159606b336a432385456a874f653ff3f7baadab14ec14eaa685ed1fd3",
-    "state": "draft",
+    "state": "approved",
+    "review": "b4ce12261eed7e1e383561a20d49ee4a5c04cd7b540d7ff1a4b0ba16df552e00",
     "paragraphs": [
       "¿Te sientes bien? Estás pálida..."
     ]
   },
   "ev0406_1.002": {
     "source": "18148ddd52a2d3740eaecd8ddd368c8b4b16ee1f529c509eab50c47b546f517f",
-    "state": "draft",
+    "state": "approved",
+    "review": "ba4975c9fa9f16e0ba3c81cd423113aa65cb4663ec7486f717dfb795f59d8516",
     "paragraphs": [
       "???"
     ]
   },
   "ev0406_1.003": {
     "source": "34245011cb13cc3daffa01be3cd9e3abdc2bc4f46f6ac023e38655fe6542082b",
-    "state": "draft",
+    "state": "approved",
+    "review": "b6e84a8e1a00ecc647b4b486d00007eed03cd066d8d4defe9e20b71eef091c45",
     "paragraphs": [
       "E-Estoy bien..."
     ]
   },
   "ev0406_1.004": {
     "source": "0785308b72b6a294335f165d4d5e8f259f50553b0d00e39a9bd04098bed1436a",
-    "state": "draft",
+    "state": "approved",
+    "review": "747b480977835b49ae1bbbbbab1bf510f76c3ecc242eb1282d3dd3d164c8102c",
     "paragraphs": [
       "Esa voz..."
     ]
   },
   "ev0406_1.005": {
     "source": "3136ffaee690250537def225b48fdc603e4ec924e0e38f7f975413956577a498",
-    "state": "draft",
+    "state": "approved",
+    "review": "135d23b6e956968ce1e6b4e96c3ad7f24e34cc6f3e6e0acc7df35ca401ff351c",
     "paragraphs": [
       "Panille, ¿qué pasó?"
     ]
   },
   "ev0406_1.006": {
     "source": "b771a3392b2f356bb8ea5aaa662606939fdf222b3309ec279337b6b0e839e31a",
-    "state": "draft",
+    "state": "approved",
+    "review": "47142276c7514c3223b0c2add2b71955850a15b4a6575643f59e96ea0d6b2b41",
     "paragraphs": [
       "Parece que esta señorita empezó a sentirse mal en cuanto subió al barco..."
     ]
   },
   "ev0406_1.007": {
     "source": "2eb378d9a6b337bd5abd457f1d0fd38ab87086466ef56e08e1ac16dd84a9d1db",
-    "state": "draft",
+    "state": "approved",
+    "review": "8b9c1dd22d9d3b6245fbe602860ac25f5a2eaa6eadfbbccd36045bcf40ce662f",
     "paragraphs": [
       "Chloe..."
     ]
   },
   "ev0406_1.008": {
     "source": "07edafe6a3d0f5cc6dee02f1c34a7981183f0419148afe6d25e842496632aa44",
-    "state": "draft",
+    "state": "approved",
+    "review": "7424bcd442053b790ad8ffc7873559401d66bac86041ab0e02cd37948403849f",
     "paragraphs": [
       "¡Pero si eres tú, Coolidge!"
     ]
   },
   "ev0406_1.009": {
     "source": "cd5e3f58ec24276e0b8e75737820af81e3d5f18dd093d4f8641b289578ee73eb",
-    "state": "draft",
+    "state": "approved",
+    "review": "5abf564e26e09ecda36a636c9df2b3e21c56e341075ab3bb454ca705a7f651eb",
     "paragraphs": [
       "¿Se conocen?"
     ]
   },
   "ev0406_1.010": {
     "source": "aab6dd6b03dd1c87143cfbb1fd655e2861462f3d804123a2eb60a096b98eed9a",
-    "state": "draft",
+    "state": "approved",
+    "review": "6255fedccea75531010d2ff8ed24878e52e316a880e1b9b2abee34e7c0f797bd",
     "paragraphs": [
       "...Algo así."
     ]
   },
   "ev0406_1.011": {
     "source": "610dc6aaae0b7b2d90ca0659c9b64f398fcb785330aef14cd98e305eb831163e",
-    "state": "draft",
+    "state": "approved",
+    "review": "0b85e653957c48fc4d3a827126b705ce69303ab6ed87f85cb52ce3ddee7f990d",
     "paragraphs": [
       "Y dime, Chloe, ¿qué te trae por aquí?"
     ]
   },
   "ev0406_1.012": {
     "source": "d647321a7756c127555891444e6dd3c4dd8b1bef3951cf6d60435dbc5c4e0ae8",
-    "state": "draft",
+    "state": "approved",
+    "review": "bb8f7aa70ad5f101ba8f1246b6981150c48e966dacf558fa686872b7b2b190a3",
     "paragraphs": [
-      "En mi antiguo gremio me pidieron que me trasladara a este..."
+      "En mi antiguo gremio me pidieron que me trasladara aquí..."
     ]
   },
   "ev0406_1.013": {
     "source": "cb5b77a067b552c389cb038c95b8fa77ba1ffb85fb3eec6582f62a04d4a95792",
-    "state": "draft",
+    "state": "approved",
+    "review": "52f92a8c5abc85bd87e8b41f74bcfd42317f8d9ea4688d20f3bc02c9a100cabb",
     "paragraphs": [
       "P-Perdón por el alboroto. Es que... estaba nerviosa..."
     ]
   },
   "ev0406_1.014": {
     "source": "9200c487ac87875e3f2df77504965beef3616ba6b3063d53e834ab55130738fd",
-    "state": "draft",
+    "state": "approved",
+    "review": "28fcaf86183ae8c14f4876d4d6abafa0e2d2ccad5f5b16127219c9dc445f15d8",
     "paragraphs": [
       "No hay por qué ponerse nerviosa. Aquí todos son muy amables."
     ]
   },
   "ev0406_1.015": {
     "source": "b909f27bf644875f25d8ed6bcaea35f2a21c83c653f8833bed8305a3ef8b533c",
-    "state": "draft",
+    "state": "approved",
+    "review": "3a33c7aada9f7f276d0497129140b6cf818b34cabeedb14c4f82bb79a2153f4c",
     "paragraphs": [
       "N-No, no es por eso..."
     ]
   },
   "ev0406_1.016": {
     "source": "33073f5cfb89bb0c9949d292d24eb151ae6982cad50e31bd3905eb6861122a3e",
-    "state": "draft",
+    "state": "approved",
+    "review": "d9bc08362e681bcfb5097eb71708ac7c5ec61a0de6914c14ef8a516c9eccd754",
     "paragraphs": [
       "Ah, es porque estamos en el mar..."
     ]
   },
   "ev0406_1.017": {
     "source": "d8393b643fea4dcfa10fdb1d0882792649f241851c0d1f8686d33ea476cb5b26",
-    "state": "draft",
+    "state": "approved",
+    "review": "57dba2bfb958c0eb820f3a55a6d7a6680723c0962077cd7812db74a4b3f6f183",
     "paragraphs": [
       "Bueno, vengan los dos. Los llevaré a sus camarotes y enseguida les preparo chocolate caliente."
     ]
   },
   "ev0406_1.018": {
     "source": "a93d2ef3ffaaecff1bd4459526d1901ab8ec877d9c389d9c4c87af24e6100863",
-    "state": "draft",
+    "state": "approved",
+    "review": "41a01a8fa1d7253e523bfbf349062d8d3d152d1d740b967a3760930914d69051",
     "paragraphs": [
       "Senel se unió al gremio."
     ]
   },
   "ev0406_1.019": {
     "source": "d6e3e8c1a2284573146aa989e86fe34095629ab499bf7d7d33d16ce326f3dbe7",
-    "state": "draft",
+    "state": "approved",
+    "review": "bddcedb819be650a4f041bd1ee38294667a415074bbc8c51004484090b5c3ceb",
     "paragraphs": [
       "Chloe se unió al gremio."
     ]
   },
   "ev0407.000": {
     "source": "ed8bab550fe2f7cec66b526beaa5245fecdcbe261ed5cd9fdd235fabb7124092",
-    "state": "draft",
+    "state": "approved",
+    "review": "68c8bfc3d2761a81af120e03f5e16a815899bb64b2bb844e5b07dcc962524a05",
     "paragraphs": [
       "Creo que tú y yo... no nos conocemos. Soy Senel Coolidge."
     ]
   },
   "ev0407.001": {
     "source": "265f2306b129b8a8e57c53225b902b63ec91f0b5f6b1978172ab6dd92627b1d7",
-    "state": "draft",
+    "state": "approved",
+    "review": "10a91943bd96e0dd9ecf2af316879c6084eaccbe043769a7ddf9fffb528696b5",
     "paragraphs": [
       "Soy Chloe Valens, heredera del ilustre nombre de la casa Valens. Es un honor conocerte."
     ]
   },
   "ev0407.002": {
     "source": "dae43cd5cca844bd13a6db8939eeca97ff6f1ce60ad82a1c873b4bff283fc503",
-    "state": "draft",
+    "state": "approved",
+    "review": "21e1e4b6ab17e086eb275c4eb575b5047acbed628f4e4ce9bfcbf5c11852abc5",
     "paragraphs": [
       "¿Eres de la nobleza?"
     ]
   },
   "ev0407.003": {
     "source": "4cc49b14a73c1f13735dd414dc4512439764996b555b4e88c34d94963d96d78a",
-    "state": "draft",
+    "state": "approved",
+    "review": "1970424d7308838ae9306868ddbd9661d1fa28a859ab8fa1cbe7c3ff86ab5dad",
     "paragraphs": [
       "¿Ya se conocían?"
     ]
   },
   "ev0407.004": {
     "source": "235c52bf5cc5b1909316584e6fdb296923378f1deff782e4465df84f91f6fa0c",
-    "state": "draft",
+    "state": "approved",
+    "review": "d995aeb6baf45dea487ab355537042a2b8c7b60aad2f584abe649b71cfa2180a",
     "paragraphs": [
       "No, no soy de la nobleza... En fin, es un placer."
     ]
   },
   "ev0407.005": {
     "source": "3ce1e826f8175c4f300883a5731d3a932e5e7896f3e133f8be7bc7e925637b45",
-    "state": "draft",
+    "state": "approved",
+    "review": "b85eb3f1a5d7efbf7e4d9e284bffd23eec7e3a91429af7367af38697cc24b316",
     "paragraphs": [
       "...Bueno, espero que te lleves bien con ella."
     ]
   },
   "ev0407.006": {
     "source": "829b0209f7dd0cb9fe3ade05697d6affd824d8f59bdf6f2cc63898b476bf3950",
-    "state": "draft",
+    "state": "approved",
+    "review": "bd4b6d2cef76e420de0e84c91a613965478b13a592762b3e988bb626eefdb875",
     "paragraphs": [
       "Sí, algo así."
     ]
   },
   "ev0407.007": {
     "source": "7cd4caa3553e769e1d736e775a83beea2dc1fa5d1192caf9c2787b9b8d93c672",
-    "state": "draft",
+    "state": "approved",
+    "review": "018a2c073f0cff5df48ca96f02697a95698cb50e4786c475499ffff819e4be75",
     "paragraphs": [
       "¡¿Por qué lo dices como si te molestara?!"
     ]
   },
   "ev0407.008": {
     "source": "6835019e3769e01d220a783626373b086fcb1b36229c9e9299cd7d6ffeac2155",
-    "state": "draft",
+    "state": "approved",
+    "review": "fa75fc155673e77ed02bdd9aca9485abfd729a606fd7c06be4d55684866b7aa7",
     "paragraphs": [
       "..."
     ]
   },
   "ev0407_1.000": {
     "source": "4b8cd032a9ba4f8063831e0fd926192a645113f37e35f936683052d10ca467e0",
-    "state": "draft",
+    "state": "approved",
+    "review": "fb70d5750de57b00fb4b29e7e8627de6229e04768a0f078067d9681f42335260",
     "paragraphs": [
       "Dijiste que tu gremio te pidió el traslado... En realidad volviste a pasarte de la raya, ¿no?"
     ]
   },
   "ev0407_1.001": {
     "source": "35affa00a5978ae1123fb8478f5774b51a0c278b982eefdf643a3cd4db7c532a",
-    "state": "draft",
+    "state": "approved",
+    "review": "c10d8082de031b3df9f97018b6f41bfc8f4c7823b068c9b07c9f827a0fd9ba75",
     "paragraphs": [
       "Digamos que vigilabas un casino y, en vez de parar una pelea, les diste una paliza a todos..."
     ]
   },
   "ev0407_1.002": {
     "source": "1f0c929736cd4fa7353296af51c8043ad22046f5fcae25884556142ece527e78",
-    "state": "draft",
+    "state": "approved",
+    "review": "7eee213db087f47c321f61d14337e100bf87e640bbc2d5c98ec83e5c72ceaae6",
     "paragraphs": [
       "¡¿Cómo lo sabes?!"
     ]
   },
   "ev0407_1.003": {
     "source": "2a534e955773cd5818a14eb4cdc8abf8fa3f63b45c5fd63c17bb47fd6db65764",
-    "state": "draft",
+    "state": "approved",
+    "review": "5191b69e4349a3268aac0d3662507681d585011c8b602d554c855f6764fa951c",
     "paragraphs": [
       "No lo sabía. Solo imaginé que habría sido algo así..."
     ]
   },
   "ev0408.000": {
     "source": "d00f994eb371a2af9cd3dcd5d429eee1d10b8809c214116fb43cfd8b0cf46989",
-    "state": "draft",
+    "state": "approved",
+    "review": "4c942d119b580987ba2f3b2296e371c25208efc1bcdbdb3943a706cb9b39366d",
     "paragraphs": [
       "Como esperábamos, el uso del ralva se extiende rápidamente tras la demostración."
     ]
   },
   "ev0408.001": {
     "source": "479a12e19712f7b8a76d904d8a6afeb4c96a8181a6e912ee18ce2ba9df331773",
-    "state": "draft",
+    "state": "approved",
+    "review": "2c28a5553e52516755e26c71a0336061dcab8bfbf7a7531763e4ba51a8f2b555",
     "paragraphs": [
       "Según nuestros datos, se usa sobre todo en regiones pobres, sin industria y con suelos áridos."
     ]
   },
   "ev0408.002": {
     "source": "9ecd40a0a67fd3373f2e1323cb092f9ed798286669bc6413c38e4a14c1829ef7",
-    "state": "draft",
+    "state": "approved",
+    "review": "0e36ff3ecc9e8a205751684db7d75683c367192efadc80d0368add747723781f",
     "paragraphs": [
       "Por eso, es poco probable que lo usen para investigar aplicaciones militares."
     ]
   },
   "ev0408.003": {
     "source": "bd140a67a3720206313d63151bc40cfaa0d1f8dbb2dbf4b4cf2c47f6542f615d",
-    "state": "draft",
+    "state": "approved",
+    "review": "9111553be0b582a8a362695ad0c7357a14a5077c0dafa2520c40934d7cf987f0",
     "paragraphs": [
-      "Mmm. Eso le conviene a Grandmanier."
+      "Mmm. Eso le conviene a Grandmanier, aunque..."
     ]
   },
   "ev0408.004": {
     "source": "7ab87f025b98267b37bdc732cfb4089f80a38574b3b570623b0173eb0e64185f",
-    "state": "draft",
+    "state": "approved",
+    "review": "15b4806991ca7f1471f2a61dc86dad003d49b820a9a2a9529271e71c24ea2308",
     "paragraphs": [
-      "Pero ¿por qué no se extiende su uso en las grandes potencias? Dudo que les baste con el maná."
+      "Pero ¿por qué no se extiende en los países grandes...? Cuesta creer que sea porque el maná les basta."
     ]
   },
   "ev0408.005": {
     "source": "6efbf9cc6fb584b8bf3b4f7f82b27f4df0f07c76a0bc3d6d3fcacefa68a133fe",
-    "state": "draft",
+    "state": "approved",
+    "review": "7dae23ed79050ca82786110da05c06f687a1921beb2a6e5161e9f337655aa35f",
     "paragraphs": [
       "En fin, buen trabajo con la investigación."
     ]
   },
   "ev0408.006": {
     "source": "075b8cd3ab15ac86aa49accbafa8355a22dd5d5d80a5de73ee60a7f114b0f4c8",
-    "state": "draft",
+    "state": "approved",
+    "review": "71dd30f6d97716e029fa41155d179ebeae4d0b7945c9f3aa008076679ed93444",
     "paragraphs": [
       "Con permiso, tengo que tramitar la acogida de refugiados en nuestro país."
     ]
   },
   "ev0408.007": {
     "source": "72d7ef1da2a3e5c518626ff2083c4c0858144b8b9453a1068234c0d0f3991e32",
-    "state": "draft",
+    "state": "approved",
+    "review": "4fa8ce82f311bc94c9d971e87ebb66930bd05da5dd8e901abe4c04c323ec9477",
     "paragraphs": [
       "¿Refugiados?"
     ]
   },
   "ev0408.008": {
     "source": "732db9552173167685de5f0d19a4c961301d984aae9a7b30f976e2fddc0462b2",
-    "state": "draft",
+    "state": "approved",
+    "review": "816ff5105b067c4094d3b0a1097594fe24fd5b4acdcc77d9d75ba5a9a2f3deff",
     "paragraphs": [
-      "Nos llegó una solicitud de asilo de la aldea de Rosette."
+      "Recibimos una solicitud de la aldea de Rosette para acoger refugiados."
     ]
   },
   "ev0408.009": {
     "source": "385d41a6bdbfde63fe105243378d8331998d65bcae79e1b77888c43c52c115bc",
-    "state": "draft",
+    "state": "approved",
+    "review": "62bfd32966a8075395701570ca003a44820212e72142085c422af7df07efb4ff",
     "paragraphs": [
       "Sus representantes están en la sala de máquinas. Pase a saludarlos, por favor."
     ]
   },
   "ev0408.010": {
     "source": "eb2aeb9ce66c75402af1b42a07aadd5da1833503aa229b009836062916b9274e",
-    "state": "draft",
+    "state": "approved",
+    "review": "452530d84cd45a305758cef1ad5993a7d3a281c756c150db388df1aa76ad4fbb",
     "paragraphs": [
       "Sí, señor."
     ]
   },
   "ev0408_1.000": {
     "source": "5fc036653880db27425ee9544d8b17b54ab19f91d0a8ffaa5701626e4aff805a",
-    "state": "draft",
+    "state": "approved",
+    "review": "7375d4b2ab94162ba52e52c04dee0cd14927bf2ab567023ff39a3c91ab52eb22",
     "paragraphs": [
       "En Rosette éramos pobres. Vivíamos en paz y compartíamos agradecidos el poco maná."
     ]
   },
   "ev0408_1.001": {
     "source": "06de12e8699288e8a355534f7b738d76a2eba272a198306fac1e7a57c35bbd57",
-    "state": "draft",
+    "state": "approved",
+    "review": "97c5d0553393ff9eaf320d44c7998c3088531f2f72a30966126c3b94120c65f0",
     "paragraphs": [
       "Pero todo cambió hace poco, cuando llegó a la aldea una fuente de energía llamada ralva."
     ]
   },
   "ev0408_1.002": {
     "source": "8cb19f20657c35ff40ba0a46eb1042aef4ef4a7c647ebf4ee52d2fdd94fd2d5a",
-    "state": "draft",
+    "state": "approved",
+    "review": "0c57ef8e4699e971273a826c5542844bc591f64e8aca2a8bae8f8e2cd60b6391",
     "paragraphs": [
       "¿También en Rosette surgieron partidarios del ralva?"
     ]
   },
   "ev0408_1.003": {
     "source": "62f41805096cadb7e90ff528dbef13817822164dc9772350542a133fb611da2e",
-    "state": "draft",
+    "state": "approved",
+    "review": "90a74b80b4fd9fac280bb5d276b63069678f8c17ae4e4a83d528df66d14a30ac",
     "paragraphs": [
       "Sí. Decían que así prosperaríamos más que repartiendo el poco maná que había..."
     ]
   },
   "ev0408_1.004": {
     "source": "668eee96c86a18f2d1dfca67c157b206f9a7cf9c758252d38ebdd4771e7acdcc",
-    "state": "draft",
+    "state": "approved",
+    "review": "3f759f3246b533bdcec22f570ece302397f9a80fb449ac918d6683c21f710e8f",
     "paragraphs": [
-      "Destruyeron el depósito de maná y criticaron duramente a quienes querían seguir usándolo."
+      "Destruyeron el depósito de maná y condenaron a quienes querían mantener su vida basada en él."
     ]
   },
   "ev0408_1.005": {
     "source": "7252cf676cf776c9976ae90ab335bc7918cbeb0246d1295488b15f1fcbda214a",
-    "state": "draft",
+    "state": "approved",
+    "review": "0e9df0b95a9b73e18a1701c606e2274630b76a3d7027a0eb477a187727918f31",
     "paragraphs": [
       "Al final, los partidarios del ralva nos exigieron que nos fuéramos..."
     ]
   },
   "ev0408_1.006": {
     "source": "d411787f85c411ae14d9e82550ffd287e142db46766020cd910849fab794797f",
-    "state": "draft",
+    "state": "approved",
+    "review": "28900b74b8d3c925fe17007058020a595de5fd76518548fa380ac249a3a046d1",
     "paragraphs": [
-      "Los vecinos no querían pelear. Al no soportar más la presión, decidieron dejar la aldea."
+      "Los vecinos no querían pelear. No aguantaron la presión unilateral de los partidarios del ralva y partieron."
     ]
   },
   "ev0408_1.007": {
     "source": "8253703c177fec21a19b35a679a51a75ff2e4e0edee340e3ea48b8ff563368a6",
-    "state": "draft",
+    "state": "approved",
+    "review": "c39b81b6142723259671b39a638cb66f25104d810b621f7e64bb7a5deea79c4c",
     "paragraphs": [
       "Y quieren que llevemos a los aldeanos a un lugar seguro en este barco, ¿verdad?"
     ]
   },
   "ev0408_1.008": {
     "source": "e621820d21212ab668601088995fc7825a959c7bb94535c4330b101a8743bed2",
-    "state": "draft",
+    "state": "approved",
+    "review": "d7f32473f8eb4fed070a506690e6f46f5b83b0863cc714433ecbf5cf6b67529e",
     "paragraphs": [
       "¡Claro que sí! Será un placer."
     ]
   },
   "ev0408_1.009": {
     "source": "918fdb108578998d3cb9fd40d3ca2cda1cf41338810eaf16cb35cdca3e0b55cb",
-    "state": "draft",
+    "state": "approved",
+    "review": "6f20743ccb09213de6719ff6397f652adf81061fc598399cbf487d6a571642b6",
     "paragraphs": [
       "Gracias por ayudar a nuestra gente. Ad Libitum hace honor a su fama."
     ]
   },
   "ev0408_1.010": {
     "source": "9426a24a63df0f8024d2eecdef38fe05d59378624757e24d8c1b3feb3486818e",
-    "state": "draft",
+    "state": "approved",
+    "review": "ff725a28a7e557503e93291fca7e85a5331c46bca5c41a87514f78679abb1308",
     "paragraphs": [
       "Por favor, solo hicimos lo que debíamos."
     ]
   },
   "ev0408_1.011": {
     "source": "5b3de577f3be416f18dbb6c1d74cd1d1b22700f2a8a3ab918249fc82a0eab3d2",
-    "state": "draft",
+    "state": "approved",
+    "review": "368000a2789bc6f3f6d36d0ae274afa9d44467a9f699b7d594c1dc381a3a303e",
     "paragraphs": [
       "Jade ya está haciendo los trámites para que Grandmanier acoja a la gente de Rosette."
     ]
   },
   "ev0408_1.012": {
     "source": "387ff1da52bfbfab9d8312cd72ae915b566ce2bbb0a5ffae6f93e6f3b875c8f7",
-    "state": "draft",
+    "state": "approved",
+    "review": "e5fd1394677003d4b450433725dcf4fcebb27b72d14476e179090fc4f7e0e207",
     "paragraphs": [
       "Como refugiados, entrarán sin problemas. El derecho internacional obliga al país a recibirlos."
     ]
   },
   "ev0408_1.013": {
     "source": "3d69d0ce14e9075ed14343c5c669bc5f137e1ebec7a6bed7aa3e781a57a15017",
-    "state": "draft",
+    "state": "approved",
+    "review": "32b82e6cd970fa383f57ba0e61dccffae4ebdcd2c5ec87b61166857b7db64bda",
     "paragraphs": [
       "¿De veras? ¡No podríamos pedir más! Seguro que todos se sentirán aliviados."
     ]
   },
   "ev0408_1.014": {
     "source": "66a9923a8f4fc83650b2b0ee01b1201834d080ad38161f9263b74e8344cf3ffd",
-    "state": "draft",
+    "state": "approved",
+    "review": "6266da075d110240290fc6ef58c5fb3bb06066fe52a9fa5a54ea420b3f056f88",
     "paragraphs": [
       "Se lo agradecemos de corazón. ¿Cómo podremos corresponderles...?"
     ]
   },
   "ev0408_1.015": {
     "source": "8117e75acef19d2bd644d5a46bbcc6d2e2f74df7384787051c0fabbe970999e5",
-    "state": "draft",
+    "state": "approved",
+    "review": "5739c3233215c93fe459a4813e225cdb8ed6dba7022ac28c97a16c6527f93517",
     "paragraphs": [
       "¡Ya sé! Déjanos trabajar aquí. En Rosette pertenecíamos a un gremio."
     ]
   },
   "ev0408_1.016": {
     "source": "1ee342fe1a8605debeefbdf17cce8b61894cb9f0f25078b1df2513e0382d101a",
-    "state": "draft",
+    "state": "approved",
+    "review": "fd699bab36c771ac3e5d9107ca4084078578b0ec86dfcb198da8a14d9b023cec",
     "paragraphs": [
       "Sí, me parece una excelente idea."
     ]
   },
   "ev0408_1.017": {
     "source": "d64ddbe44bd304c4d311ec291c31d0e590aabad3e69a5861e693f5d4a7a81935",
-    "state": "draft",
+    "state": "approved",
+    "review": "feb68e2e2d4d875f5f2d09116a105e240a2682e3fa3711d643c3304bd3ae956f",
     "paragraphs": [
       "¡Más gente bajo mis órdenes! ¡Estoy un paso más cerca de ser la mejor pirata del mundo!"
     ]
   },
   "ev0408_1.018": {
     "source": "9c12c6843a4c52e8dd1d9734168f47ad69fd879b50a20b7b0f998e2a09be24c9",
-    "state": "draft",
+    "state": "approved",
+    "review": "50f271e9a31415f715a430f5e3c564263e48eb02a5effe9f014d4e72894889ff",
     "paragraphs": [
       "¡¿P-Pirata?!"
     ]
   },
   "ev0408_1.019": {
     "source": "1663dba40f63acdcc451e9e89041b65278522df961c786bedc152360ccda5308",
-    "state": "draft",
+    "state": "approved",
+    "review": "416e1c5f1f21fd6923860110029e9f142e5d212eebd72d5db50da9049c82f910",
     "paragraphs": [
       "Bueno, bueno. No se preocupen por eso."
     ]
   },
   "ev0408_1.020": {
     "source": "33330599599d705faa5d6a92d3451a3d175099ccb99c334460e5f612dffab351",
-    "state": "draft",
+    "state": "approved",
+    "review": "2ecfdf3537d68a3a73080a0d720bdeefcfd3f1ac74f5f3628e68df717bb38ef3",
     "paragraphs": [
       "Bien, eso es todo por ahora. ¡Espero que den lo mejor de sí como miembros de Ad Libitum!"
     ]
   },
   "ev0408_1.021": {
     "source": "cae2f2d743269e44053d07230ba86f5f9064dffd279f077f6de19f13d74bbf95",
-    "state": "draft",
+    "state": "approved",
+    "review": "b53e6207edb61002d413d9fcfc0882e399214dc672dfdedadbab6b211b43fec9",
     "paragraphs": [
       "Cress se unió al gremio."
     ]
   },
   "ev0408_1.022": {
     "source": "5578ac6bd043e0b766e7eebcb7c79b56077be46e6f58621395a1ec1fdc1f0d18",
-    "state": "draft",
+    "state": "approved",
+    "review": "ec326534472f002645b20a94b5d738f62dea773c85126ffed0f73385bcbb6b42",
     "paragraphs": [
       "Chester se unió al gremio."
     ]
   },
   "ev0408_1.023": {
     "source": "7ec9a2da0edb2e0f634219ca331e30186c3a9c9d7f09137e14444d00b8666445",
-    "state": "draft",
+    "state": "approved",
+    "review": "11a5049dc6d1cff5129f8de00bfdd43bd32d13a2b9a6f07df8f46c91b51b0c68",
     "paragraphs": [
       "Mint se unió al gremio."
     ]
   },
   "ev0408_1.024": {
     "source": "b75f671f061ef5b0fa7ae2b281a920777430ad3bd488bb84f20ed3cebae7724c",
-    "state": "draft",
+    "state": "approved",
+    "review": "da550b65ca8efd6ef45c882c3dfdc9a4c946a2df3866606385542aedd4bc3f37",
     "paragraphs": [
       "Arche se unió al gremio."
     ]
   },
   "ev0408_1.025": {
     "source": "485b1bf68eed9bcc2b8a1bf581d38486a6c359916755116fc2f7ee2400f2d3e4",
-    "state": "draft",
+    "state": "approved",
+    "review": "3bdfdd0488608bb17d526a2ed6fc5972c5f5c906bab3f0c99099b6e208b2f865",
     "paragraphs": [
       "Suzu se unió al gremio."
     ]

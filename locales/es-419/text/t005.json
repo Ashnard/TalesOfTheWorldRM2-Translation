@@ -1,0 +1,1202 @@
+{
+  "mapCaveAmer_0.000": {
+    "source": "cd747c4ca6bd2dbac33bf1d3fcb4dca2d4718500c9ef670a2389f642a2a7190a",
+    "state": "approved",
+    "review": "3ad16212a39b37582b3127da82084256e7418af60c43388d0f6976a047c26c1f",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapCaveAmer_1.000": {
+    "source": "e6c613fed0633e5d89ce876d519db0e117c76389ff34d4f881f11cd9dc2721a1",
+    "state": "approved",
+    "review": "91b4c2e0a5a3ede15b5722325823cc369aeb5a3c165f059e11e90e064833f653",
+    "paragraphs": [
+      "Nivel 2: Pasillo este"
+    ]
+  },
+  "mapCaveAmer_2.000": {
+    "source": "8b34c4fa41cd08a7978c503f99573056f36a431146bf064d84e467752a7cd196",
+    "state": "approved",
+    "review": "6afec5a5f6ded2d6fc3c01083476f5aa27d19e0f140f750f67da4ef496f56810",
+    "paragraphs": [
+      "Nivel 2: Extremo este"
+    ]
+  },
+  "mapCaveAmer_3.000": {
+    "source": "94f55d313f5223eb89cd01306352053971deb49d6ddb4f375dcc5f1445f3bd1d",
+    "state": "approved",
+    "review": "cff0f8e9324d6b1c097a704aa825d82d10fad121b578694b8ca4cff99b7e4f3d",
+    "paragraphs": [
+      "Nivel 3: Pasillo oeste"
+    ]
+  },
+  "mapCaveAmer_4.000": {
+    "source": "5763781d77d395bdf9d1913cf930c401b9673dbb0fc7ad97c9ff6b2ec33ffc57",
+    "state": "approved",
+    "review": "9002e20be1917c72043ea1e0ff0c5a8b219d555c42e168ee582e77a279736675",
+    "paragraphs": [
+      "Nivel 3: Extremo oeste"
+    ]
+  },
+  "mapChurrosRuins_0.000": {
+    "source": "62583b1bba7bcfc932b7c97ce55cf2d4b1a7a47457c47fa9f4abab23caac9b5c",
+    "state": "approved",
+    "review": "413bc5c9402d6597e4e3287fd2fac15893d13d56c544c981b22e087eae1f3381",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapChurrosRuins_1.000": {
+    "source": "a8e3e454efcad3d261a186fc4397748eab86d87644840497a6f1b14199c391a3",
+    "state": "approved",
+    "review": "da51e2e5dff7767ecd79f3f9ef630aee65adae6db37142f2d71a99914987aec8",
+    "paragraphs": [
+      "Nivel 2: Ruta lunar"
+    ]
+  },
+  "mapChurrosRuins_10.000": {
+    "source": "39d69432f9b05433af97f3a54cd65bf8c28fd020a210be4e65425b3f9333377b",
+    "state": "approved",
+    "review": "5b9664a5f1eae2232d2a659e1c106d88eddf3b3a30d9f7d1f123ec66b7b31ae9",
+    "paragraphs": [
+      "Nivel 6: Ruta submarina"
+    ]
+  },
+  "mapChurrosRuins_11.000": {
+    "source": "c83344359ee2242260b101d41811320dd40c5426f3df0f5e56d48256b96b6d31",
+    "state": "approved",
+    "review": "7ecd2dec645bc2c12439b9b4b9a4f87f71e8bddba3a6b664fa06702cd86fb4c0",
+    "paragraphs": [
+      "Nivel 6: Salida de escape"
+    ]
+  },
+  "mapChurrosRuins_12.000": {
+    "source": "f085f1789018fca71a8b1a11485a5c1e89d952d471df6574c5ce1cd809264979",
+    "state": "approved",
+    "review": "1917c19971135e5f29cfdb347c322c377cd40566ce8c1c0ac6fd8857fb7ff879",
+    "paragraphs": [
+      "Nivel 7: Lo más profundo"
+    ]
+  },
+  "mapChurrosRuins_2.000": {
+    "source": "cf11c7d05e6e9ae8d33de91bd2d30b3f341c863f089c261b31adada347b06af0",
+    "state": "approved",
+    "review": "8223c5bcb1edc6c38add5bb976f01ca590d95ef676f64428eafbfd5ca25949c0",
+    "paragraphs": [
+      "Nivel 2: Ruta submarina"
+    ]
+  },
+  "mapChurrosRuins_3.000": {
+    "source": "e104b610c79886631f7566a5362c4abd526389ea29c9f6af7c03a7afea70b990",
+    "state": "approved",
+    "review": "63747d7e6400deaf887883feba430e7ca34ae457d8a4b667e37fc646a2ab894b",
+    "paragraphs": [
+      "Nivel 3: Ruta lunar"
+    ]
+  },
+  "mapChurrosRuins_4.000": {
+    "source": "3042ad7f27faa2db907d9ff891e20091bb6c5df359fc10dce8e1a913acedba0c",
+    "state": "approved",
+    "review": "cdd2aad4f948d8a9c7d5ddfd3210498472edd1b4eb31ccda9de057b1d2ce8a1d",
+    "paragraphs": [
+      "Nivel 3: Ruta submarina"
+    ]
+  },
+  "mapChurrosRuins_5.000": {
+    "source": "0b9b4d2466f496dc237823678619a13ac6f5bc29071e32ff3627077878c68738",
+    "state": "approved",
+    "review": "688066777667aea6e24a6ee982ceebbf203a3524096bfc09deb078dfcb72db9a",
+    "paragraphs": [
+      "Nivel 4: Ruta lunar"
+    ]
+  },
+  "mapChurrosRuins_6.000": {
+    "source": "38b50fa6c65e67d96a2bf05ae6059d138595afac62de5d7fcd0248eaa1e17161",
+    "state": "approved",
+    "review": "723b0664750e6035bae18015b4b3cbc087ec1eba17b2de2dc8c6826c5f46e36b",
+    "paragraphs": [
+      "Nivel 4: Ruta submarina"
+    ]
+  },
+  "mapChurrosRuins_7.000": {
+    "source": "53223cc5cc09001aed58f5d7a5585ce939323e6a948e003b40e67606b232cb6a",
+    "state": "approved",
+    "review": "2aff715d7af4f67b3d95c19c36458f269f131aa89edc0b5d9b58ac8001964c5a",
+    "paragraphs": [
+      "Nivel 5: Ruta lunar"
+    ]
+  },
+  "mapChurrosRuins_8.000": {
+    "source": "a1ef43abd4fdbff306044f5c28c75236ad099ec6e3b5b8f9829a9d34a6633999",
+    "state": "approved",
+    "review": "0ae67a36411db867cca968af833a6bbb301324de80d9fb4f43391c3dcc9309ba",
+    "paragraphs": [
+      "Nivel 5: Ruta submarina"
+    ]
+  },
+  "mapChurrosRuins_9.000": {
+    "source": "684cf2f82c86442de1d5bead90932ab6d7882dc44a38c6c3d14687b8a0e6e090",
+    "state": "approved",
+    "review": "984c6a6952579e111f4b94a98b5aa23d07c454d558f3c5e91d0fb554f66fd119",
+    "paragraphs": [
+      "Nivel 6: Sala lunar"
+    ]
+  },
+  "mapCoralWoods_0.000": {
+    "source": "5e9b66bb7193cf23c77653189b3f17001ecf8ea7c38258ac6baa2066173be2e8",
+    "state": "approved",
+    "review": "ca4214ea7670bcd120d1b90a3520a90e8ce569fd37f56925500a052cb68753a0",
+    "paragraphs": [
+      "Nivel 1: Arrecife tentador"
+    ]
+  },
+  "mapCoralWoods_1.000": {
+    "source": "e319db7ff18c6eb5645cf29719218dfb9c312060e2e647118a756afe9810e7e1",
+    "state": "approved",
+    "review": "2ac1aab2f6af6254811d173d608a0265ea0e0cbb650d8f97d52807616de99b05",
+    "paragraphs": [
+      "Nivel 1: Territorio de monstruos"
+    ]
+  },
+  "mapCoralWoods_2.000": {
+    "source": "335a7391d369c4b932591297883d91596de1edfd0e9e53a003a4f6b1afa8768c",
+    "state": "approved",
+    "review": "4c0d669ace38a3ece92e43b8c618a10322d07e412c2ab6bfbb7c58a8f55927ac",
+    "paragraphs": [
+      "Nivel 2: Arrecife medio"
+    ]
+  },
+  "mapCoralWoods_3.000": {
+    "source": "236eae04240ef124e6823d6ce17ab5e266e0c5a93e2693866be015004a81953f",
+    "state": "approved",
+    "review": "49613e14ba2c50289dfa707d86c8d53b9340c37483a9d7515f92cf204ec9e676",
+    "paragraphs": [
+      "Nivel 2: Arrecife sellado"
+    ]
+  },
+  "mapCoralWoods_4.000": {
+    "source": "93886e05ded94bd691c35c4eaa300c20fb4e8512d94f28bfa0ad5cb16ebdb32e",
+    "state": "approved",
+    "review": "672e2fd28a70dac1645db7c66148a1a865485feaaed847cbe731c5c3430ab976",
+    "paragraphs": [
+      "Nivel 2: Sala azul"
+    ]
+  },
+  "mapCoralWoods_5.000": {
+    "source": "0c98ec18c420d9504f551de698211656910ce79dd23fa4f7580801beed7159ed",
+    "state": "approved",
+    "review": "657c8cce623481f21494c0d2b9828b9706962af802c6b633f9251d75edecbef1",
+    "paragraphs": [
+      "Nivel 3: Arrecife del rencor"
+    ]
+  },
+  "mapCoralWoods_6.000": {
+    "source": "470e7c1cdd05cc3f7a26c540983fd1bd9de66d3b988d42dbc57506986ff84a90",
+    "state": "approved",
+    "review": "74a7e7bcef587875831e3a02cc0102636b2b4939a3738fd8d99f248cefec6719",
+    "paragraphs": [
+      "Nivel 3: Colonia de musgo triluz"
+    ]
+  },
+  "mapCoralWoods_7.000": {
+    "source": "f6521d3527369bfcecf2c67b777ecd34fff8bbb53f7015ccce0c9cb2b28137b7",
+    "state": "approved",
+    "review": "3042d1b781fcffc9a5df06ee30a910efe3a8794a478332f6d4d68ae59f0677e2",
+    "paragraphs": [
+      "Nivel 4: Arrecife ensangrentado"
+    ]
+  },
+  "mapCoralWoods_8.000": {
+    "source": "41171e76c6587aaecd072c46d1cc893761989135fb99ce9ed5d3a1bd3ff93021",
+    "state": "approved",
+    "review": "45df35519764da29055a68b913d06a01c7157de847272b979423d3b3016be396",
+    "paragraphs": [
+      "Nivel 4: Última sala"
+    ]
+  },
+  "mapDenMycetozoan_0.000": {
+    "source": "4c11a6b52e789f1890ec8be9c10dad771f7eba146a002e13478520df84cf8119",
+    "state": "approved",
+    "review": "9a31cc71374d06ccacd40624975c790119632f088924ecdca5e894b39dcc3eaf",
+    "paragraphs": [
+      "Nivel 1: Pasillo de mixomicetos"
+    ]
+  },
+  "mapDenMycetozoan_1.000": {
+    "source": "69cf0deb7175811115e920c0dfb19afe0e5f3b969dce6c5c38a8ba783ace1c15",
+    "state": "approved",
+    "review": "9a2cca164b5e3048e0005e202de2268a7fb6e0e1e343fbb87da7620ccc8cc309",
+    "paragraphs": [
+      "Nivel 1: Pasaje sellado"
+    ]
+  },
+  "mapDenMycetozoan_2.000": {
+    "source": "e319c23eea97564bbbe19594fc633675421a1f362c0c9c4d26e5a5ec97e8e4d7",
+    "state": "approved",
+    "review": "81e92e9843b7b83a72b07335fcfa3eacc065d6ec1628b030bdabdffdb82f63c4",
+    "paragraphs": [
+      "Nivel 2: Mixomicetos del norte"
+    ]
+  },
+  "mapDenMycetozoan_3.000": {
+    "source": "5770eab4947b854c2cf12c824e61ee1b15db58536e09e02c4e65bb4889de8b49",
+    "state": "approved",
+    "review": "8bee033883da4984a8720068d7bc7b35f8e27ccccc150722c0ed0b9905f4f88d",
+    "paragraphs": [
+      "Nivel 2: Punto de reunión 1"
+    ]
+  },
+  "mapDenMycetozoan_4.000": {
+    "source": "463443125305855fcd60b46819611d3d103b9ecf804ed4ae0eee2013b3d1f77c",
+    "state": "approved",
+    "review": "2aa23e048fd913d66b25abb5f091128a1878a9f25e7d7a24627aced965a514e8",
+    "paragraphs": [
+      "Nivel 2: Punto de reunión 2"
+    ]
+  },
+  "mapDenMycetozoan_5.000": {
+    "source": "cb8dd42210498d18c3305f731f7c94dd25f50cb17130a5ec91bff89b1da436a5",
+    "state": "approved",
+    "review": "1858252e01423e8e355528dcdc0a78c82249a1eaacc79f5fc7b18643d8f09aa3",
+    "paragraphs": [
+      "Nivel 2: Puerta de mixomicetos"
+    ]
+  },
+  "mapDenMycetozoan_6.000": {
+    "source": "1900b5f7a4a2f5d7680d57a2cec479086772936c7f5adce74e8f97d02d1b564c",
+    "state": "approved",
+    "review": "dd2a8d54ecfca8a8dfbf05b5ac2310171a31c204c45c30e688b2b2c7b862a6ea",
+    "paragraphs": [
+      "Nivel 3: Mixomicetos del este"
+    ]
+  },
+  "mapDenMycetozoan_7.000": {
+    "source": "897bcd1d5118f05497dae57c0e7d2110a9fb2baa00a7f5d36c8a0b532c7abf75",
+    "state": "approved",
+    "review": "76d0670c76d8de6854d5a757621fbfd0fd5dce21395a56a78c9fe03f6909b061",
+    "paragraphs": [
+      "Nivel 3: Senda de mixomicetos"
+    ]
+  },
+  "mapDenMycetozoan_8.000": {
+    "source": "55c76e661c9c27bdfeeaa101b4deca5a32111497b991742e4e6e3a511ecfcc5a",
+    "state": "approved",
+    "review": "84902a1b3013f7e191f202350f8054dac8e05238f27e555b2f477bc0c831c84f",
+    "paragraphs": [
+      "Nivel 3: Fondo de mixomicetos"
+    ]
+  },
+  "mapDenMycetozoan_9.000": {
+    "source": "d90a53aea211da6ac276cf491cb46bf276fd3b36934adfc063dca0d0b7757247",
+    "state": "approved",
+    "review": "3b6128c1df7c96509152b475cabe851f6270ef7131be2e63f917dc11c181806a",
+    "paragraphs": [
+      "Nivel 3: Raíces del Árbol"
+    ]
+  },
+  "mapGaletteForest_0.000": {
+    "source": "dacab898940df10fd648d702b566932f1ed1a797956b3968ca8aca66abf0ffc1",
+    "state": "approved",
+    "review": "00c9502560d3d8d15e8b237a92d0d724bc8424fe56bbaec2e7662d34b17fc414",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapGaletteForest_1.000": {
+    "source": "ede71843c8c8acacd51bd4ce2d960c15440e07e4df64d870edab62522c8db999",
+    "state": "approved",
+    "review": "d2f5606fd8ccc49c9df27a9915bb68a1c918a98fabd3ad7acd6e76def47f9335",
+    "paragraphs": [
+      "Nivel 1: Distrito oeste"
+    ]
+  },
+  "mapGaletteForest_2.000": {
+    "source": "7cbcfb6b7eef4d1905da22169b3c06218c2955bc7713242fe61a2891ec257005",
+    "state": "approved",
+    "review": "4f7b657526e8ba534047938b404db5105904c93917ade45b35728c36924e2135",
+    "paragraphs": [
+      "Nivel 1: Cascada helada"
+    ]
+  },
+  "mapGaletteForest_3.000": {
+    "source": "5c10c67691c56aede05b07b639f2734cb227ca3935136ca96f2759c3c3004ac6",
+    "state": "approved",
+    "review": "1a5271015896d42a053f4d61eaa5b59fed465ff16b1279fae19433277c82c9f8",
+    "paragraphs": [
+      "Nivel 2: Distrito este"
+    ]
+  },
+  "mapGaletteForest_4.000": {
+    "source": "28776e0befae3f0b8641997648151005bfdf583de9125dae2fa4f5ac569bc3fd",
+    "state": "approved",
+    "review": "3e822aa76f3d581088f2e630f26ae65770605c12b7b8f7528e7c56fddbe8a6c5",
+    "paragraphs": [
+      "Nivel 2: Distrito norte"
+    ]
+  },
+  "mapGaletteForest_5.000": {
+    "source": "a5709aeeba54b634a27504c65ea2a76fcc49ad6ac3aa3fb2b710715ad5285729",
+    "state": "approved",
+    "review": "37f85d69b5123e4cf8d880d4d63e051a194845ee2b6a699eb78463c56f75f134",
+    "paragraphs": [
+      "Nivel 2: Zona de purificación"
+    ]
+  },
+  "mapGokumondou_0.000": {
+    "source": "188f4a45393993f11ed1daae25b8decb97225d790b40f40d39c8b15f7de6c27d",
+    "state": "approved",
+    "review": "ed768a4f8c85c5c1bd8ee16abb1b8acd0fd009952a1566869165058adc438722",
+    "paragraphs": [
+      "Nivel 1: Orilla cercana"
+    ]
+  },
+  "mapGokumondou_1.000": {
+    "source": "79aa0353523bebf9cfb6a0096f22ca2be49b06a5400db2817d1a175ffcc14c6e",
+    "state": "approved",
+    "review": "ae3f31315598e06959b9923791cc584b500f10a37f79b706432500c318b1946f",
+    "paragraphs": [
+      "Nivel 1: Ribera de los muertos"
+    ]
+  },
+  "mapGokumondou_2.000": {
+    "source": "82150d8f205366a4feda7bc3791d360604a95f3a83a451ddaa318e003883b006",
+    "state": "approved",
+    "review": "0a961284a71a2718c6855b0e8a2941e4f053e900ee2f810dee906eb3131ab957",
+    "paragraphs": [
+      "Nivel 1: Río de los muertos"
+    ]
+  },
+  "mapGokumondou_3.000": {
+    "source": "ba0a2212371cf4e53c4e1d57cba75d563f7a06a299d7142d4263395f2900361c",
+    "state": "approved",
+    "review": "d1f069ad1378dc25227b1ba5127534489ef13f0ab4657e1d088f19a83964a60a",
+    "paragraphs": [
+      "Nivel 2: Orilla lejana"
+    ]
+  },
+  "mapGokumondou_4.000": {
+    "source": "f0286a7ed85014807a9ef60c9ee90474e409b470e7357b853c59296ac00b1761",
+    "state": "approved",
+    "review": "642feb8249578f784eb66df4b8ad452a640944aa98105c0f118f0b7169eb8076",
+    "paragraphs": [
+      "Nivel 2: Puerta del inframundo"
+    ]
+  },
+  "mapMaandaziCity_0.000": {
+    "source": "c65f3489d2f3e6de45f3df7546be5f9ca21c925fedad4b0cd7f6bc4aa6acacf3",
+    "state": "approved",
+    "review": "e83ea0492df189a75bba236654535a9ec87f3ddfe82354873c3d9931a104f8ee",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapMaandaziCity_1.000": {
+    "source": "51ea463cf807f1c3f20b74e03a740eb6370cd1cf0d9487f61f6810580b360604",
+    "state": "approved",
+    "review": "e95944d39d2b636f481d5b3504b1f77f45aa2009578ad3e26e9a287bbc71c4b2",
+    "paragraphs": [
+      "Nivel 1: Distrito central"
+    ]
+  },
+  "mapMaandaziCity_2.000": {
+    "source": "4522dd9eee6a92ea86a4c361062da3f2241b5428d42a1dccc900ce7d3eeccb34",
+    "state": "approved",
+    "review": "06b630a94745cf9c53de61004b38caf83d37d701d919ad5b9afe17245725d38a",
+    "paragraphs": [
+      "Nivel 2: Distrito oeste"
+    ]
+  },
+  "mapMaandaziCity_3.000": {
+    "source": "77c4df0a0da13f9f3fc64115ad34da10c3b860d1a2c835c4ee386bb90f09bc62",
+    "state": "approved",
+    "review": "42d4e4e2a76e88e2ad6517f57a102c6827e93f372a985147a69b459f57ecb21e",
+    "paragraphs": [
+      "Nivel 2: Distrito este"
+    ]
+  },
+  "mapMaandaziCity_4.000": {
+    "source": "dcf234c6086834454a09a8b2f112a7cd28ba7b288a3182c5fee08503efce07f8",
+    "state": "approved",
+    "review": "86f125b8431f16a563e32164eb1b244f46914e53a7783e73ba9020fc9f7ac307",
+    "paragraphs": [
+      "Nivel 2: Distrito norte"
+    ]
+  },
+  "mapMaandaziCity_5.000": {
+    "source": "b37860b37a36301772fb10303848135abe2f141de1ad7c43e8b8fbb18cb8f819",
+    "state": "approved",
+    "review": "848984553b7f6cd1297a298fdd645ed7e47ae314641c2a13673111e3c1677f42",
+    "paragraphs": [
+      "Nivel 2: Sala del Árbol"
+    ]
+  },
+  "mapMaandaziCity_6.000": {
+    "source": "064d5a3560956997524b98cdff7246578d256ffc93e0442cbeee8e8ca8ab81a6",
+    "state": "approved",
+    "review": "06a30bd2d26e155bf192926ef1a56ffa5956169fde7929c1377f32a315bc8780",
+    "paragraphs": [
+      "Nivel 2: Sala oeste"
+    ]
+  },
+  "mapMaandaziCity_7.000": {
+    "source": "256fb89299e12bfabb629015d86486cea89d78eadd51cc8243eb5f4b5f921a5f",
+    "state": "approved",
+    "review": "634a44420795dbe37bdfb832102f5cb775f6c8e6d17517a7c3af7cab0fa7adf1",
+    "paragraphs": [
+      "Nivel 2: Sala este"
+    ]
+  },
+  "mapMezcalMountain_0.000": {
+    "source": "0564b30c2315ee29d4873716ae4c3ce35f0f99f579ec68c81ee6af2655cd1781",
+    "state": "approved",
+    "review": "da74e4248965d17ac8a82988ba81656e47175f17a563284958690cf7505ddcd8",
+    "paragraphs": [
+      "Nivel 1: Primera estación"
+    ]
+  },
+  "mapMezcalMountain_1.000": {
+    "source": "d438fc9c234d3814d6deb69df63e64f216b2952ce951980189607779d4df2fb7",
+    "state": "approved",
+    "review": "475376d53a8789890d385627194f7743f0c12c2b0857d1482b3c8602c27d3b49",
+    "paragraphs": [
+      "Nivel 2: Tercera estación"
+    ]
+  },
+  "mapMezcalMountain_2.000": {
+    "source": "330e1b17ff0b6c00c725d4b71002fc0a8d940f89c508dc74cb70f664811c5e78",
+    "state": "approved",
+    "review": "732cdc240b4363fb80aa4898a0d23f5e981195f931e5eae9add2e3fc4fc30114",
+    "paragraphs": [
+      "Nivel 3: Media ladera"
+    ]
+  },
+  "mapMezcalMountain_3.000": {
+    "source": "7bec7bac0a5e94102984f6a988b00103fbe4d5699daee882484ea8c17010c1be",
+    "state": "approved",
+    "review": "13f8cc2e66fe7b3d9c10cb5dbd13158ef3ed5cab43f9f2151b4082e01a4a4127",
+    "paragraphs": [
+      "Nivel 3: Quinta estación"
+    ]
+  },
+  "mapMezcalMountain_4.000": {
+    "source": "3aa7086db9a957dafa52699f43ed99bbd292b761e84ac0294649618a81652bea",
+    "state": "approved",
+    "review": "eddb96551f67fec5ab67259a31b0df5b44a0da219c4ac36b457be4b32839b337",
+    "paragraphs": [
+      "Nivel 4: Séptima estación"
+    ]
+  },
+  "mapMezcalMountain_5.000": {
+    "source": "f3323042b5fdcc5ce110ceab91efb89716f112a222180205b946a6f1273a8eb0",
+    "state": "approved",
+    "review": "6e43a60da5bfd3c75d7ddd0ba181d752a03c734d3e32d51b7c3a778f5d10f186",
+    "paragraphs": [
+      "Nivel 5: Novena estación"
+    ]
+  },
+  "mapMezcalMountain_6.000": {
+    "source": "9f7a2f9b89896df77869e4a6749a93969a14b6609a7b4ff8860ca1cdd650ee99",
+    "state": "approved",
+    "review": "d34540c78b594883deffd5d7654d92197ae04a5eb223834c1bb7cea0ca0b1ace",
+    "paragraphs": [
+      "Nivel 6: Cima"
+    ]
+  },
+  "mapMezcalMountain_7.000": {
+    "source": "f5cf6c789758947fadeb3202834a85d0c21a0f4437555c357d5de47300ba6a02",
+    "state": "approved",
+    "review": "80cf0b7b8b3f6397b2708206fe95d0ff1cc49325fb49ef29c9c8af6a13a35d2a",
+    "paragraphs": [
+      "Nivel 3: Roca silbante"
+    ]
+  },
+  "mapMezcalMountain_8.000": {
+    "source": "d35f220cb986f9a4f54f80f0bd0abae87271dd7c30a1755eb840d4716321458f",
+    "state": "approved",
+    "review": "5b3ee5c4d4cf09146138e31ddce5be8eeaea81834aba65ee9807c1a52b8f5011",
+    "paragraphs": [
+      "Nivel 2: Callejón sin salida"
+    ]
+  },
+  "mapMoscobeDesert_0.000": {
+    "source": "65c8435ac14806b95c146348e63dd43ffe0ae96eda75562e39ae77cfac17cc81",
+    "state": "approved",
+    "review": "715ffddf7b726eede80b77b1eb2e2fed772e850591b0009dc30606621bc31477",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapMoscobeDesert_1.000": {
+    "source": "157fe09b243457d8d9926e40858f695bf2fd836518969f7dc0feded944282ba4",
+    "state": "approved",
+    "review": "2f14892fbcfddb6caf9119b2de164f98246ef6d3b3e6184e3614f5c461abb2b1",
+    "paragraphs": [
+      "Nivel 1: Pasillo intermedio"
+    ]
+  },
+  "mapMoscobeDesert_2.000": {
+    "source": "39432c95231dfb9e134c9032c8eadcea790c50d3ba154236086e205913ea2076",
+    "state": "approved",
+    "review": "ed0a713472cc7156a1a8bdd4cffc757c9e2f5d47ed1464e42a6d4eb3bafaf5d2",
+    "paragraphs": [
+      "Nivel 1: Último pasaje"
+    ]
+  },
+  "mapMoscobeDesert_3.000": {
+    "source": "9167437c44555d01d663b83d336712684e6d1e45765d6fb3df0e3e84beb02b86",
+    "state": "approved",
+    "review": "8a223cec18191261f35058f347897ccae81ac4d158e8ce0186b118defda630fa",
+    "paragraphs": [
+      "Nivel 1: Callejón sin salida"
+    ]
+  },
+  "mapMoscobeDesert_4.000": {
+    "source": "e7d38d2e6bc15e4f45bcc36e95cb70eb524e054e4dfbebab87f34529dd0131cc",
+    "state": "approved",
+    "review": "84c6fda0b8461d50b3f4307ef9bccbc6267427019a0a79e75eef6a6cd3ae3820",
+    "paragraphs": [
+      "Nivel 2: Entrada al interior"
+    ]
+  },
+  "mapMoscobeDesert_5.000": {
+    "source": "c492e313dbc514811d9dbd62f7819e128e20be140180c9bd54432dbea1e02ce2",
+    "state": "approved",
+    "review": "b6821e6a8b704a2136b7b0d455573fef6f31b51177189cdcb8f61ac2c866fcd3",
+    "paragraphs": [
+      "Nivel 2: Pasillo interior medio"
+    ]
+  },
+  "mapMoscobeDesert_6.000": {
+    "source": "133def3514fa9af5a81eda920a7e4385cd5448953bb0d52d4eff96933b06823c",
+    "state": "approved",
+    "review": "1f9ef0f011244d17664b2dc98122041d13429feeb6efae60ab640f5703cc0fd3",
+    "paragraphs": [
+      "Nivel 2: Último pasaje interior"
+    ]
+  },
+  "mapMoscobeDesert_7.000": {
+    "source": "af84f2d322a42eaecdc52922298f9bee559acaa9140e4249b269e0cab088b214",
+    "state": "approved",
+    "review": "2d0d06cabd99814edcde3882b0b7b8c23f435b376980233dfcf9732adfff9118",
+    "paragraphs": [
+      "Nivel 2: Puerta del Sol"
+    ]
+  },
+  "mapNegativeNest_0.000": {
+    "source": "63e3a1ee24c044966988889d549224d0cfc36d82054415f2f50c04ab64522f9b",
+    "state": "approved",
+    "review": "00c2bffedb3118eb20b2a68eca5c7c5a0a7562cf7e30d0e6a2fde3b49e8046f8",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapNegativeNest_1.000": {
+    "source": "0d8872d9f59d2013db13e35f325b9cfffb76e72c2d81c49e06bc0f3d927c2ffd",
+    "state": "approved",
+    "review": "887befb31f8339e86a88eac64e3d0fd2d66fa8a8b9c8d6bfb4b85ee49a1c60c6",
+    "paragraphs": [
+      "Nivel 2: Zona central"
+    ]
+  },
+  "mapNegativeNest_2.000": {
+    "source": "25d5263568ec0d3ebad7246120d08e2fedaf2c0d21e56d23fd4bcce993ed8af1",
+    "state": "approved",
+    "review": "7301413183e7d31e378074a3f85691277a10113c5126e0d3d3adaeca2a4c5dae",
+    "paragraphs": [
+      "Nivel 2: Sala de la soberbia"
+    ]
+  },
+  "mapNegativeNest_3.000": {
+    "source": "028283244ba2ac010464003adafd45462aac06ba4c77f3156447f9e904124c52",
+    "state": "approved",
+    "review": "7d59f0589c23f662da1c3222ada4945e31d8eb5c05de8752f29f7e0da17f23b4",
+    "paragraphs": [
+      "Nivel 2: Sala de la ira"
+    ]
+  },
+  "mapNegativeNest_4.000": {
+    "source": "15abc9bf08aab1733efaf2a6bc3e0819ef6f8b1518191cc13314fea78db86874",
+    "state": "approved",
+    "review": "77970ed9525aa0800e3ac6c59d9e6c64ee3becf17a9e268553e60de186622b2c",
+    "paragraphs": [
+      "Nivel 2: Sala de la gula"
+    ]
+  },
+  "mapNegativeNest_5.000": {
+    "source": "93fe11d8273080b0fa5a1dc4be4e3ce96bc219f9204b7efbba499bbea9584516",
+    "state": "approved",
+    "review": "1b7b4462ee165c693a3f763918b0cf34938905a2df2da203afdd007f41c4ea9a",
+    "paragraphs": [
+      "Nivel 2: Sala de la lujuria"
+    ]
+  },
+  "mapNegativeNest_6.000": {
+    "source": "4dce9b248ae069ecd3824339f56ecd5e2ff17234299f1ba3451273340fd2b14c",
+    "state": "approved",
+    "review": "a0258dee06a2510763f41adc6c80c025aa27c6829ba90f65504dca82c037be7b",
+    "paragraphs": [
+      "Nivel 3: Sala de la vanidad"
+    ]
+  },
+  "mapNiataMonad_0.000": {
+    "source": "e116d9621eba75790ead33e1e2e7966586c8dcd147a408e4777abc440fa2ed98",
+    "state": "approved",
+    "review": "04927beaf8790b3a69b88f0d445edb7bbefd6769ecc9cf84bb875a91b38245d2",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapNiataMonad_1.000": {
+    "source": "2e8e860d6b9db52fe5d6e3c48a448f079d7f5fda263d1dc8b0a4f9ab358f9c9f",
+    "state": "approved",
+    "review": "99362a852eaf9ed4f21eea82d86732e0db6808b084d7407f5bfdae19425646cb",
+    "paragraphs": [
+      "Nivel 2: Zona central"
+    ]
+  },
+  "mapNiataMonad_2.000": {
+    "source": "9f2a325f582436377c614ad2ea50dbe6a8229e1d2e45c226f306bb50d1a82ded",
+    "state": "approved",
+    "review": "8e7bebd7355ca672ba136c9b8b6c7906c0e73f2648e0dd475f323673764501a8",
+    "paragraphs": [
+      "Nivel 2: Plantilla Monad"
+    ]
+  },
+  "mapNiataMonad_3.000": {
+    "source": "d97146a7a4a9b5920d94e3516471bf29ed3abd66975e9dd22385b130d6d1a472",
+    "state": "approved",
+    "review": "a5ab01420fd1a4b36a299cf1323dac9859f18d1c714648c12974e5787db69f10",
+    "paragraphs": [
+      "Nivel 3: Zona derecha"
+    ]
+  },
+  "mapNiataMonad_4.000": {
+    "source": "33cf710d0f1066c2c973e088ce698b758a1e373bf8e0b8e2bd8d07a8bd2f403d",
+    "state": "approved",
+    "review": "966a655c925473c08c1341b15ed06b634b9630ad903f9fd9833fd8b2c6d5cef5",
+    "paragraphs": [
+      "Nivel 3: Zona izquierda"
+    ]
+  },
+  "mapPerryMine_0.000": {
+    "source": "fcb60923e81acd83501fbe0ffcfc313e48ce70a29e8ff448f7b8f687646e9fbf",
+    "state": "approved",
+    "review": "40712f1820447f2cad163d4852f93aab59bfac3708e092cefc71a662d65de83c",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "mapPerryMine_1.000": {
+    "source": "763bf4bfe4fb147ae10038912746e6908df9545f83b4af2488b87f7a2759d404",
+    "state": "approved",
+    "review": "de3804b6b034bb15444e12cdffe159ad0363581942cb966ce959c21a2c37d2b7",
+    "paragraphs": [
+      "Nivel 1: Pasillo este de enlace"
+    ]
+  },
+  "mapPerryMine_2.000": {
+    "source": "2b803bfbfebb7733b62cec2904bc9533b3edaed749f0ddd685a8cee84445f0c9",
+    "state": "approved",
+    "review": "f79de7b7dc972fff1d5d77a36501e190a9d4c69324104fefc9f3167349c67efd",
+    "paragraphs": [
+      "Nivel 2: Galería norte"
+    ]
+  },
+  "mapPerryMine_3.000": {
+    "source": "c08533ee6f070380cc74e5a27998421c7ba20f58908cff831d21a26aabd1379e",
+    "state": "approved",
+    "review": "0c7e97739cb43cc17ba95ce27317597d0e16e033c09f406adba82806adf5514a",
+    "paragraphs": [
+      "Nivel 2: Cantera"
+    ]
+  },
+  "mapPerryMine_4.000": {
+    "source": "aba53a0f93f6adef978f4dd7ae9f235692b8e9045f9800e6c006f955b71f0bf9",
+    "state": "approved",
+    "review": "0b3e8ab54b9121993be896aaad4e0e5b8ee1c353a2946d82daa5857d327d7c67",
+    "paragraphs": [
+      "Nivel 2: Zona de pruebas"
+    ]
+  },
+  "mapPerryMine_5.000": {
+    "source": "d232122615e3c6bb2e4868292e95f354169a6ed1f1a05ea372c339767cd0fcb7",
+    "state": "approved",
+    "review": "a3147d1900b7e204b560bf0646c0a72e16e1f1490c9e6b04ca30042db6ec5243",
+    "paragraphs": [
+      "Nivel 3: Galería este"
+    ]
+  },
+  "mapPerryMine_6.000": {
+    "source": "42d6e64e1959b43414b9d1df64dbe73ed3cdc71a47ad6989612259b34d0fef75",
+    "state": "approved",
+    "review": "295573816ee566f5fe161ae2ba0c74e4ac6bcf96bf88ef3ec5a9d5d279ab817d",
+    "paragraphs": [
+      "Nivel 3: Callejón sin salida"
+    ]
+  },
+  "mapPerryMine_7.000": {
+    "source": "64bc75c53944c076f54a47d74cd2e65e57a4d7a9f27277673c18add181fad542",
+    "state": "approved",
+    "review": "c336acfc9a29dfdd420534de9bfcc6ff2817ca61652139b08db9f0d6415e6a5c",
+    "paragraphs": [
+      "Nivel 3: Laboratorio de Janis"
+    ]
+  },
+  "mapRaisinVolcano_0.000": {
+    "source": "79f5aefba98af5bd9cee9ff2fb4ac86348a207c63f3b2c13b480135583dc7bcd",
+    "state": "approved",
+    "review": "47a2d6d1360a4df0012b47f21b0e8ef28dac314de2291ee3bd569244c6c6fcae",
+    "paragraphs": [
+      "Nivel 1: Primera estación"
+    ]
+  },
+  "mapRaisinVolcano_1.000": {
+    "source": "54cd9c6b0b9e2513333244bb3a3605428cb11a67c8bf5f9d1f91dd2faed15d0d",
+    "state": "approved",
+    "review": "aca99447e6719791b422e4ecdb2be36e6776e1d987e0b427f2f124409109cb10",
+    "paragraphs": [
+      "Nivel 2: Tercera estación"
+    ]
+  },
+  "mapRaisinVolcano_2.000": {
+    "source": "a6b19ed91743a59bcb7d2f5217dcc7e7d2ba20bad44ee0c38795d1ec6cf8a50e",
+    "state": "approved",
+    "review": "d72e878c70c6ccd78090e87a8284781f6ffd33ae3f33fbd3631e8fcf2e6d1171",
+    "paragraphs": [
+      "Nivel 3: Quinta estación"
+    ]
+  },
+  "mapRaisinVolcano_3.000": {
+    "source": "ef0da1b404610026389d6a6e721c95a86d02f97abb369ae128e9c4df3ad63f73",
+    "state": "approved",
+    "review": "0fa1e3481a5133586e95b39f63ab9a915d2a6b31e50dcba955a73f9e7d7496c4",
+    "paragraphs": [
+      "Nivel 4: Octava estación"
+    ]
+  },
+  "mapRaisinVolcano_4.000": {
+    "source": "2cd9e9f9d23e018cb444641edb1f7d7c97adeadd873e844025e9e9daa0f2ae95",
+    "state": "approved",
+    "review": "adacf6f6b39b42387b0e7b6d21890415bcae67234e8f04cd2639c78a84d12851",
+    "paragraphs": [
+      "Nivel 5: Cima"
+    ]
+  },
+  "mapShip_f2.000": {
+    "source": "e96ebd70da069cb61187fbc1d6ce28f602f68415b8d17e61ac4d2bc2ea1b4163",
+    "state": "approved",
+    "review": "823f2c8ed34c23657d47fccb539b4812985f8a83cda3ac7620daea6363f9f3b0",
+    "paragraphs": [
+      "Timón"
+    ]
+  },
+  "mapShip_r1.000": {
+    "source": "9991c5af04d8067af246469a84b1cc04334096d1c8fc52957ab57c209a6fdbd1",
+    "state": "approved",
+    "review": "4a01cc4bcf046c56dfbfff3c0b282f5f24e343cee2468613473e4162065a7974",
+    "paragraphs": [
+      "Tienda de armas y armaduras"
+    ]
+  },
+  "mapShip_r1.001": {
+    "source": "0a2a1e1a2bd2f177587a6df2f7b842c1d2ed4098fc273cc57c6b9a940c67b03d",
+    "state": "approved",
+    "review": "18878202ed2e30a17c7a855a231c4281d50111b4614e1e8a9d2bf343be56695c",
+    "paragraphs": [
+      "Tienda de objetos"
+    ]
+  },
+  "mapShip_r1.002": {
+    "source": "0e8dcfd8710d081ab1ef896fb40b1bbaa760b5766121eb12e300da12a0ac288f",
+    "state": "approved",
+    "review": "8fa35db52eb326d5e01d3e2fe2043de11e05db3ed5a2710570f76f317a899ecd",
+    "paragraphs": [
+      "Tienda de grado"
+    ]
+  },
+  "npc_mapCaveAmer_0.000": {
+    "source": "c2a43ae9c7a686716b26ae6f93f96099b3d9c9f1328441d26d2f553b7a77031b",
+    "state": "approved",
+    "review": "ff6523f326445a1ca7ad1712e2a9f1df13909844f08e567e3c7f97322299d0ab",
+    "paragraphs": [
+      "Nivel 1: Entrada"
+    ]
+  },
+  "npc_mapCaveAmer_2.000": {
+    "source": "976e61ad9efecb0d1833ec8589417d869e1afa90cc700dbba65cdf4771b794a5",
+    "state": "approved",
+    "review": "2e557d2bc5b248333159b700f744b7742e60773faec30d249229b715d15c564e",
+    "paragraphs": [
+      "Nivel 2: Extremo este"
+    ]
+  },
+  "npc_mapCaveAmer_4.000": {
+    "source": "e29ee47c00d147cd5eb7f0f11a99817be04629aa07bca939bf3cbc2b4a6bbbe2",
+    "state": "approved",
+    "review": "f7c08b4cd61c612e2a41f14d52521dc63b96c1d8290582b289e08c80a65ad606",
+    "paragraphs": [
+      "Nivel 3: Extremo oeste"
+    ]
+  },
+  "npc_mapChurrosRuins_9.000": {
+    "source": "98ab46e4c27b415fc1f3c7f7b31d387fa1d722c87386b521c9c67c53dac41308",
+    "state": "approved",
+    "review": "ab8ae38da7b4a4e66dd5cdc580d0b1fc97ef70bc2729feb84ca3e9fe273761ed",
+    "paragraphs": [
+      "Nivel 6: Sala lunar"
+    ]
+  },
+  "npc_mapCoralWoods_0.000": {
+    "source": "f8da367536ce8700295514ad09b7c85e384bfc9aff966e97a3c4b2e66a794269",
+    "state": "approved",
+    "review": "d9b104deef9343d57db241c0666436ea8e7cc203e35198a4a1cd259712178320",
+    "paragraphs": [
+      "Nivel 1: Arrecife tentador"
+    ]
+  },
+  "npc_mapCoralWoods_0.001": {
+    "source": "fcc17b82112754555505bb49e91aa54ffef2858ff26cfa28f1e91bcb1127e567",
+    "state": "approved",
+    "review": "b631029b0fb44fa2536e97d53d6a19ebda11d761d0ce82064d3760329e510d9d",
+    "paragraphs": [
+      "Palanca de control"
+    ]
+  },
+  "npc_mapCoralWoods_1.000": {
+    "source": "41e366237442fe626809b5634875d08956516eb2dc8c7d64c56163a2b29ac2fe",
+    "state": "approved",
+    "review": "b183721d66ea7e5e8449356b8aa7526330be5b5d2e1c8f76b47fdf8952c0a087",
+    "paragraphs": [
+      "Nivel 1: Territorio de monstruos"
+    ]
+  },
+  "npc_mapCoralWoods_3.000": {
+    "source": "271eba39ff1b914abc73e673951f82f1f23642683fbdb3e2f087f61f0223a84e",
+    "state": "approved",
+    "review": "4b418b83dc69eee50a0d325490fafa6dceef5c7be18594c10d257be220099bb7",
+    "paragraphs": [
+      "Nivel 2: Arrecife sellado"
+    ]
+  },
+  "npc_mapCoralWoods_5.000": {
+    "source": "ae0112ee6a8e5d3ece1559f4de26537b3226deca6c3bb764fe9f6b111c3f5167",
+    "state": "approved",
+    "review": "2fb627c4b760b2a1c270ae98bbc2b8a758df94717d1a97646bbbc8b977f9b240",
+    "paragraphs": [
+      "Nivel 3: Arrecife del rencor"
+    ]
+  },
+  "npc_mapCoralWoods_6.000": {
+    "source": "bbec4969316f372adffb0fe4bff5843b5d53e6ebd7e6292bdc98752cce8ee0db",
+    "state": "approved",
+    "review": "ded03ddea67699f582a07e005d956254dbc11662ebb8a08efa35c6ec88677c61",
+    "paragraphs": [
+      "Nivel 3: Colonia de musgo triluz"
+    ]
+  },
+  "npc_mapCoralWoods_7.000": {
+    "source": "25b48418cc926ed819335503c0885c69e5fdebd6450d671b99cd10290c5c24fa",
+    "state": "approved",
+    "review": "b61998aa4fea90ca67a19d4c2d4f3a44390d9f6df275c4252eb0259775ca7f68",
+    "paragraphs": [
+      "Nivel 4: Arrecife ensangrentado"
+    ]
+  },
+  "npc_mapCoralWoods_8.000": {
+    "source": "9b39f3c870fa3ca21ae98f203ce15b1cb988c4835737d6f8c2e63c0491cfc135",
+    "state": "approved",
+    "review": "82754fb3aaf7981c0a17f383c3ca69abcac1b91f1759c6d104fec7b9e67e3100",
+    "paragraphs": [
+      "Nivel 4: Última sala"
+    ]
+  },
+  "npc_mapDenMycetozoan_1.000": {
+    "source": "d46386aaf916e53f88974ee56be20c5c7f0f910e643f36c95a279ce3cf52b8a5",
+    "state": "approved",
+    "review": "02eedc0b91f5e6ce95bf8dfb72f9e47ce14e89cb672fa355309e284ac670c843",
+    "paragraphs": [
+      "Nivel 1: Pasaje sellado"
+    ]
+  },
+  "npc_mapDenMycetozoan_5.000": {
+    "source": "cc7ab6350a8ff24dbd887594f5dd279052c3b2db4a9f75e9276d4ec5d982f406",
+    "state": "approved",
+    "review": "2581f59d444e09c600ae1dce8b970491c15c5d7f1600e101711eddb0ec8ef38a",
+    "paragraphs": [
+      "Nivel 2: Punto de reunión 3"
+    ]
+  },
+  "npc_mapDenMycetozoan_7.000": {
+    "source": "c02fd5ee07f22ebd8a72d3f4ba6323dffeb29714cfbcd9735aafc690d214d513",
+    "state": "approved",
+    "review": "ca320e796f0d3d48d18e1cadf29ce5831840184c5ae7fe64d7bbd44ee05e2d51",
+    "paragraphs": [
+      "Nivel 3: Senda de mixomicetos"
+    ]
+  },
+  "npc_mapDenMycetozoan_9.000": {
+    "source": "56bafa033d8675c6584930e4f95a588e545806fe279f8b07902b57f3c9164c2a",
+    "state": "approved",
+    "review": "f484a43cd491ff2cb788e1a053ef95afd5eedad0e1e7273f24675a067995552b",
+    "paragraphs": [
+      "Nivel 3: Raíces del Árbol"
+    ]
+  },
+  "npc_mapGaletteForest_1.000": {
+    "source": "45320594b592ec71d4c9378ecd702a830cae47851bb7ead9b4864c11aa6ade66",
+    "state": "approved",
+    "review": "8149eebf2bc4421978b6d4149706521629f4c175ee7be23e7c7bb18e28d423e3",
+    "paragraphs": [
+      "Nivel 1: Distrito oeste"
+    ]
+  },
+  "npc_mapGaletteForest_2.000": {
+    "source": "8d52a53b9896b2646a7f1006000526bb80de45a0b6562a74a252db85fdc569e4",
+    "state": "approved",
+    "review": "a8556d21e6f827f074493f10209054b0030abdddeefa8e2795d6993d1fbf98e3",
+    "paragraphs": [
+      "Nivel 1: Cascada helada"
+    ]
+  },
+  "npc_mapGaletteForest_5.000": {
+    "source": "24a0e86643a7669afdcec3800519cd73c3e2318a6e1423b71cccd8e89f9fdcb3",
+    "state": "approved",
+    "review": "18d0546c0940e585beaa3978cfa05340762ac5c0260b046c79068c9f61838815",
+    "paragraphs": [
+      "Nivel 2: Zona de purificación"
+    ]
+  },
+  "npc_mapGokumondou_2.000": {
+    "source": "9d1c399a70a8403a72d1bbc921378fadcb1cd90543749dba9c76026eabac2dba",
+    "state": "approved",
+    "review": "8a37bf2eac9d75613e9ae26ba465f01064e73847c043bc4c3517b86ade3cfa40",
+    "paragraphs": [
+      "Nivel 1: Río de los muertos"
+    ]
+  },
+  "npc_mapGokumondou_4.000": {
+    "source": "424e5930e040f61dcfcc3c3094df37cb92b09c06102087e2ac024b4539b20d11",
+    "state": "approved",
+    "review": "61f8c53c559878da273d375eaeb8da2770063e6943c431a53d10bf936aa25b58",
+    "paragraphs": [
+      "Nivel 2: Puerta del inframundo"
+    ]
+  },
+  "npc_mapMezcalMountain_2.000": {
+    "source": "fd15b56e4c6a67344e14f4e576ad7205950d033f1acb4372f6e89c76bc4a5525",
+    "state": "approved",
+    "review": "bcbf3afda72cddc619403cb54c0531be926288504e9f4d4b40de8e8d1f405b74",
+    "paragraphs": [
+      "Nivel 3: Media ladera"
+    ]
+  },
+  "npc_mapMezcalMountain_6.000": {
+    "source": "7a0748806ec1efc5d89562c0585845cdaed6e45b469cd05cb8a8240b4ab2d525",
+    "state": "approved",
+    "review": "edb1fa7bf5caffc72eacb93fc8b89af48017eecaac9adbd7082f55ca5725ee06",
+    "paragraphs": [
+      "Nivel 6: Cima"
+    ]
+  },
+  "npc_mapMezcalMountain_7.000": {
+    "source": "a3413e4d83f19e759c2a78d2421e4f2c130338456b37a45894b8ca723ae557ae",
+    "state": "approved",
+    "review": "28a8879d635c780cfece45e11e955db212e68fa8bc12dc3171566397466f22c5",
+    "paragraphs": [
+      "Nivel 3: Roca silbante"
+    ]
+  },
+  "npc_mapMoscobeDesert_2.000": {
+    "source": "be0db3314976e8170db024c087ebad15cd26f48a6ac11d59b13725dd5841a4d7",
+    "state": "approved",
+    "review": "a9bad6d32b70417c6f254fb8da7157c05f216dddcae44f3d848af1ff64e247ed",
+    "paragraphs": [
+      "Nivel 1: Último pasaje"
+    ]
+  },
+  "npc_mapMoscobeDesert_7.000": {
+    "source": "3da44597495d203f6c61be2ce3be4325176f1536e2315646975032d8dbc9180f",
+    "state": "approved",
+    "review": "1506a42fd50c685c0dcfa775bd55d503554d6a36843442e22142c2c34b44bfcc",
+    "paragraphs": [
+      "Nivel 2: Puerta del Sol"
+    ]
+  },
+  "npc_mapNegativeNest_1.000": {
+    "source": "a14b7b70fcc1e4ebf8eba5dd3d3d765f1619c1d23a168889a3ec46a7aba4c05c",
+    "state": "approved",
+    "review": "1756c1123ef80c8b99eebcebbf0f521999841549f2d1bfbb343fcb8ff71d00a6",
+    "paragraphs": [
+      "Nivel 2: Zona central"
+    ]
+  },
+  "npc_mapNegativeNest_2.000": {
+    "source": "6650f4a9ddd70ed723f1547c9255d41e029a67261b6c30f8a6e0dfac05886fe5",
+    "state": "approved",
+    "review": "6b6ba384352386adaff77e14cdab268daf5bb811508f27e0e84de2505d530825",
+    "paragraphs": [
+      "Nivel 2: Sala de la soberbia"
+    ]
+  },
+  "npc_mapNegativeNest_3.000": {
+    "source": "9954478cda71f421d10ab53b74d274fe9d8044f6e4afeb0e53112b550f68dd06",
+    "state": "approved",
+    "review": "fd174ee8998e9360f2d070b8696c6ba44ea4e22bf01a93de5dd3afac4f303018",
+    "paragraphs": [
+      "Nivel 2: Sala de la ira"
+    ]
+  },
+  "npc_mapNegativeNest_4.000": {
+    "source": "dd22a2e598135f90dfd0c2fbb58d28b07a3c1865aac67548455d0d6104252145",
+    "state": "approved",
+    "review": "5b5abb575396d78f32bcc4ee00d7ccc68a6677adc4bed53fe43707a87b8c2855",
+    "paragraphs": [
+      "Nivel 2: Sala de la gula"
+    ]
+  },
+  "npc_mapNegativeNest_5.000": {
+    "source": "b79cbe7f318a3c226e641d60942e816c29ff2debb46e13f0bd5b9b66ca9aec8d",
+    "state": "approved",
+    "review": "5426ad1dfaea7557c1e5a7afaa776d2f37786c9ab17fd5172fc100a48b5524ef",
+    "paragraphs": [
+      "Nivel 2: Sala de la lujuria"
+    ]
+  },
+  "npc_mapNegativeNest_6.000": {
+    "source": "ec0a595e59b995cca6fa309fd5d5f0e1108c6fcca8b3156a98885223b8656a50",
+    "state": "approved",
+    "review": "c469cf88f0c3127b1d007e507c864ab02a90f8ce8e6cf995bf4e102500ea8393",
+    "paragraphs": [
+      "Nivel 3: Sala de la vanidad"
+    ]
+  },
+  "npc_mapNiataMonad_1.000": {
+    "source": "64986b7d44a2eaecde48a2b50827c56fd7f50bb0d5ecc5640a6f2a211e80c6a9",
+    "state": "approved",
+    "review": "4787e6aaf00290d14971eec4c60ceb0f4566c2f9e5f1cc751064488dc7fe41cd",
+    "paragraphs": [
+      "Nivel 2: Zona central"
+    ]
+  },
+  "npc_mapNiataMonad_2.000": {
+    "source": "9b3524d5e6a59346e302ee41bc1c1bdea37c35deaa74796f0ad53b9eea315483",
+    "state": "approved",
+    "review": "9b220c2504832c0e20acde0335f47ac33e4e971e2717d9eaf6b060918548a5a2",
+    "paragraphs": [
+      "Nivel 2: Plantilla Monad"
+    ]
+  },
+  "npc_mapNiataMonad_3.000": {
+    "source": "76922c88cff23e1af95d7781ed2f0481646a24666ee4c7d4476527d7286718aa",
+    "state": "approved",
+    "review": "98c1f74870b1975ce0c72696f5d15f9867365b666a8bffc6ae841d3e96a1ca08",
+    "paragraphs": [
+      "Nivel 3: Zona derecha"
+    ]
+  },
+  "npc_mapNiataMonad_4.000": {
+    "source": "4ffc599c189aa7b17311d4202e7f62d819ea755f9a50d514cac51297974882fd",
+    "state": "approved",
+    "review": "b01bd417f0981adb94cd4c48158250a53a32dd5cc6de4409f6d4d8b7455f7898",
+    "paragraphs": [
+      "Nivel 3: Zona izquierda"
+    ]
+  },
+  "npc_mapPerryMine_1.000": {
+    "source": "50b16e495308c1de99577d884fd9011fc1d6a5c20c068786f90e3316330d2bf1",
+    "state": "approved",
+    "review": "b79ae91c2320085772f00f17948dd2957f776d646ba0a241c9e6c1eb910e26fb",
+    "paragraphs": [
+      "Nivel 1: Pasillo este de enlace"
+    ]
+  },
+  "npc_mapPerryMine_3.000": {
+    "source": "0a07e854893373a9105030d82024f055d6066a77d641891c4dc598c5498c61cf",
+    "state": "approved",
+    "review": "ae82f740d99f71ec07ffa4a4afc543050aba5e3b5b2b954ff2a3ad290d93d83a",
+    "paragraphs": [
+      "Nivel 2: Cantera"
+    ]
+  },
+  "npc_mapPerryMine_4.000": {
+    "source": "7ae58ebfc235e6373234282b420c7531d14b5174079ade0ea8ac7585d002d28d",
+    "state": "approved",
+    "review": "927eafa1e24d5c996780470c5e31c631d08e0abe205b07a6c8b3f813c2e7ef1c",
+    "paragraphs": [
+      "Nivel 2: Pozo abierto"
+    ]
+  },
+  "npc_mapPerryMine_7.000": {
+    "source": "e755ffbe222e1ee9d54998efa418cb35f875ff1b874c892f25e920a35a9d39af",
+    "state": "approved",
+    "review": "86152ca3170fd778082013480a682aca97e3eaaf62463b6e50d7441f2727f6c0",
+    "paragraphs": [
+      "Nivel 3: Laboratorio de Janis"
+    ]
+  },
+  "npc_mapRaisinVolcano_1.000": {
+    "source": "d05dc552007eead18352a37d3597e8a7b5c08915ab978e47af369a4fd4a3c5ea",
+    "state": "approved",
+    "review": "fbb5e7a71b7b1bdcee0c5f9c6e5b356f57a77d9eea44204e10d2b0322cc4e5a8",
+    "paragraphs": [
+      "Nivel 2: Tercera estación"
+    ]
+  },
+  "npc_mapRaisinVolcano_4.000": {
+    "source": "0a2cd7c928198b57d51884e4d79f6e34716ee7c76425884689efb3fff96d5fcd",
+    "state": "approved",
+    "review": "fa1730d8b15546ce62dffb02924318d0d8e9d91eb1b10aff03f7ed951450b97c",
+    "paragraphs": [
+      "Nivel 5: Cima"
+    ]
+  },
+  "npc_mapShip_f2.000": {
+    "source": "e4d5546f17077ab2588580b254c3467dc0b5f3a8e2cc30cc847979eb8903bd37",
+    "state": "approved",
+    "review": "015a6959fb8a59d4d0b1834ebdd0d5af386e828dd40ce020d0ee33eff4e2e59d",
+    "paragraphs": [
+      "Timón"
+    ]
+  },
+  "npc_mapShip_r1.000": {
+    "source": "a50387c9903fb2b5b0d5df77e6c90f884b42b5f5716cbcd18ecd9e5da4ce5cd1",
+    "state": "approved",
+    "review": "3dd3565a4f28ecabf96499a1b5400bf54eee6c54f8a07cbae429bd87845fcc66",
+    "paragraphs": [
+      "Tienda de armas y armaduras"
+    ]
+  },
+  "npc_mapShip_r1.001": {
+    "source": "75501e6624cb2b236eb62802f67d524295ae2ec4aa7262f4a9a383f5f0d3ab7d",
+    "state": "approved",
+    "review": "012d7c0705cedd8abfdc96a77d88f263c0fc80bdb7f1abe06802b6708463ae8a",
+    "paragraphs": [
+      "Tienda de objetos"
+    ]
+  },
+  "npc_mapShip_r1.002": {
+    "source": "3c911df4f57d4151ea4ef2fe63cd29de2f30d8821098068fa24f277adc1ae52e",
+    "state": "approved",
+    "review": "bafad5a99db0f46ba8f907294660041cdc1a0098e7aaa1dea5ca24f6163dce11",
+    "paragraphs": [
+      "Tienda de grado"
+    ]
+  },
+  "boot.411f68": {
+    "source": "e0ae1ad7e9840df2abc5dc7c6b68facc6fe34dc8711ca9d90f80bcfbefd1fb9b",
+    "state": "approved",
+    "review": "d29a74371d0e05cc57f56860938663c1e0f7203314cdf08f59358a02033916d7",
+    "paragraphs": [
+      "Bosque de Coral"
+    ]
+  },
+  "boot.411f74": {
+    "source": "58fb83f9eafa6a59349d881c53ce976d8c9ff2f08ab34562ea4cbe9920b8d2f6",
+    "state": "approved",
+    "review": "2f8bda4dfcf32eee9bfbcb3d890535367de135f985d5833fa482850a48dbb123",
+    "paragraphs": [
+      "Cueva de Amer"
+    ]
+  }
+}

@@ -1,0 +1,1282 @@
+{
+  "boot.423bc4": {
+    "source": "274a394aa224b9da88973c7a4b18c04e305c85e8ad64e143e18daf432ff4eada",
+    "state": "approved",
+    "review": "10b6c19889cac2379be4b3954557be950a31cd108c75e65770c138fe966f82bd",
+    "paragraphs": [
+      "Lo que puedo hacer"
+    ]
+  },
+  "boot.423bd0": {
+    "source": "74805f116130f1462b7b88fedb04d47c14e414027762383af597de6771b31eff",
+    "state": "approved",
+    "review": "9c7d56b7c5a6c0a8bfe5ad18fa2f4327af2cbf42ff78c63a93b4ae2e16f99d30",
+    "paragraphs": [
+      "Lo que quiero hacer"
+    ]
+  },
+  "boot.423be0": {
+    "source": "023d8b0306efd5c239eacd7832134e8060d4e849d2cd1700852acd3a15ad9ed5",
+    "state": "approved",
+    "review": "6fe2fa72ab750eea363c5ddce5180a76578cd095649a2b1c04073ea1a92f16df",
+    "paragraphs": [
+      "Secreto, secreto"
+    ]
+  },
+  "boot.423bf0": {
+    "source": "cca451d62f8e15af60258415b0bf01841119a8954dfab78934d1339f751217be",
+    "state": "approved",
+    "review": "ca577ae0214ca38eec0342e23349307cf3b6d82ed6386c691210c9b797c99f81",
+    "paragraphs": [
+      "Es un secreto"
+    ]
+  },
+  "boot.423bfc": {
+    "source": "7da537192ecbbac1aaf4ad24195cbd4ac2735b37622dde2105903db5af665686",
+    "state": "approved",
+    "review": "9cf55ed4859b6a6dbe710133ceefd2b90e1e3796f8ca4dace02f97dd3a7dab0a",
+    "paragraphs": [
+      "Aún es un secreto"
+    ]
+  },
+  "boot.423c08": {
+    "source": "89d3084ff59f981c95dd967c992bc8477e6cd43749d21495bb442d76e4653690",
+    "state": "approved",
+    "review": "84605ef4a12e6c7341f99e35637fc8f3fb94e782747df0903d4cec963f05b2f8",
+    "paragraphs": [
+      "Cuarzo de rutilo"
+    ]
+  },
+  "boot.423c18": {
+    "source": "3913b06d4ddb7d01294bb4e3b985d0efb3ee9100b862a95227f1a385b07d7244",
+    "state": "approved",
+    "review": "6c687e38716865dd3224a0230e8ea1d960fe412592d19901b32cf0ea80417acb",
+    "paragraphs": [
+      "El sueño de Rutee"
+    ]
+  },
+  "boot.423c28": {
+    "source": "05a05c8cf39bc3cd4cc10ef205260e423752918583a78db0f732140d50b8ff7a",
+    "state": "approved",
+    "review": "3a0175dfa08088c870be48e52266bb0b69ceed5dfab9be4a9d2f99d68ac52e99",
+    "paragraphs": [
+      "La profesora Philia"
+    ]
+  },
+  "boot.423c38": {
+    "source": "5e5295be04c467c40bce7b0327d60aa930da271708c02c93096f453f9269f29a",
+    "state": "approved",
+    "review": "55c15b0fa776d814ed79085ddb9fffd3fb878a554f3d27dfb9ebdac8786c146f",
+    "paragraphs": [
+      "Aun así, yo..."
+    ]
+  },
+  "boot.423c48": {
+    "source": "ddf7574aa7bf89518446bd91c24f353f730908534e6182ebd8288a201ae536ca",
+    "state": "approved",
+    "review": "f0be45343a19400a04c3dc461cd2f319422541a1576bc03505a618246df4aea8",
+    "paragraphs": [
+      "Preparar el estómago"
+    ]
+  },
+  "boot.423c54": {
+    "source": "c1bf7c35ca11b3b5409492993e1a92843272902f4e3f9084a63146aacb4ff4d7",
+    "state": "approved",
+    "review": "d9da91d573f2b7b735b5244f983e86b96762c1f403b217dc989b50f7b16b2ddb",
+    "paragraphs": [
+      "Un buen hijo"
+    ]
+  },
+  "boot.423c5c": {
+    "source": "8a81656d89fd99dde1fd1f646688b62ed858642892819ac3ae7c00eb7e4787b9",
+    "state": "approved",
+    "review": "4d500a87fec754c2bd2121d94a43e1a312268926f0368f43a740be951be3e406",
+    "paragraphs": [
+      "¡Espera!"
+    ]
+  },
+  "boot.423c68": {
+    "source": "dd238ef8ae5ecf024b0528203d66b28db0e268080fd96a5ebbc72fae3eb1ce9a",
+    "state": "approved",
+    "review": "07a9ca1bb599fbce98e931828affd2ffffea4bbe4f461e9608edfa93d14250cd",
+    "paragraphs": [
+      "Divertido a su manera"
+    ]
+  },
+  "boot.423c7c": {
+    "source": "09dd97a8a873701a75f831f24089b2dc95751df56d70ad7bcdcb3e7a97a35616",
+    "state": "approved",
+    "review": "d53f8e690071229a812581dec3b887d09454d4d46b2ed4b6a7fec19764fe5414",
+    "paragraphs": [
+      "Madre ejemplar"
+    ]
+  },
+  "boot.423c84": {
+    "source": "17187426dc5ba71ba3110985a4d0c3c43c9b028043acbe8c03aa0279f877a27a",
+    "state": "approved",
+    "review": "fba20c0221c0205c312548916401a8550aa5e9ecaa803255543736a494e4a6b2",
+    "paragraphs": [
+      "Sabor casero"
+    ]
+  },
+  "boot.423c8c": {
+    "source": "13da1413a63e19c315c9385fa2bee1731a7e3b43eb9598b23e1bc32aaaa65e83",
+    "state": "approved",
+    "review": "06f9e657a09d914dac8d5ef5d62f9e626f526d58d469d80f3771ae6754ccb272",
+    "paragraphs": [
+      "Lo malo de los barcos"
+    ]
+  },
+  "boot.423c9c": {
+    "source": "15608f5a1ff6b911afb2a77ba5497bc6529b42e99c8718e760dad1c300089c2d",
+    "state": "approved",
+    "review": "ee5b4aacefcd44cfda5463edbd139e788b3194f8b3050ff3619a719b58774e95",
+    "paragraphs": [
+      "Burlas de ida y vuelta"
+    ]
+  },
+  "boot.423cac": {
+    "source": "445c2fbd9c2d4ff9e4a161a45573cd290adeb372bb82e6e633e4f56e8727cf19",
+    "state": "approved",
+    "review": "f21b00ff358c023edf9b5a11b3be4578a69d13bfe5eeff9684b07e23e2e2b3df",
+    "paragraphs": [
+      "Todos tienen algo"
+    ]
+  },
+  "boot.423cbc": {
+    "source": "9fa7ffc9e55dbff9b8182828a82e82df529f8654ce13ecd62d5d373717e7726c",
+    "state": "approved",
+    "review": "e19cc694e4537bea22da4d785cf5ef7d908c2e0d3e2342012153fd0741743436",
+    "paragraphs": [
+      "A tu manera"
+    ]
+  },
+  "boot.423cd0": {
+    "source": "1dc66854142aed2ee22668c355fddaa63e114618983f61c1dc00b39e21bcc881",
+    "state": "approved",
+    "review": "924c56acc2ffd74a283a37f2cc6e35038a2ff7844834e4f4298f2044a31d0066",
+    "paragraphs": [
+      "Mimar al barco"
+    ]
+  },
+  "boot.423ce0": {
+    "source": "97cd62d3a81875bc2b256362f7fd717526e515188e335f238b5a7ec784c42bfb",
+    "state": "approved",
+    "review": "eda7f1a66285359fd8aade87aa747477c782247ecb0e4e229fcbb58dcc1ef708",
+    "paragraphs": [
+      "Desahogo del corazón"
+    ]
+  },
+  "boot.423cec": {
+    "source": "b7c547adaad42ed32159554f83b9e354c6cf7133f2541a98bc22150fdbc1afaf",
+    "state": "approved",
+    "review": "afff67a9295db925ff852e6b3201af35873f9d02361dc07f605ff8066457536d",
+    "paragraphs": [
+      "La leyenda de Galette"
+    ]
+  },
+  "boot.423cfc": {
+    "source": "b7fae7f5a2aa57a3d2579c65dceeb6cc573023b9d597eb2048e3c7154537a07b",
+    "state": "approved",
+    "review": "4da463e3254d054d571136b54a7455def8976a37fa8dc7442e06bbdee9875f78",
+    "paragraphs": [
+      "Kanonno se emociona"
+    ]
+  },
+  "boot.423d10": {
+    "source": "31e9191816804d325dbcfd5c087e76ccf36d91d1409c1ecff56bda6e1147af3c",
+    "state": "approved",
+    "review": "952562867395555c2a46448dcd71ee3088f37c37aa8ac76c79dff3b3fba095be",
+    "paragraphs": [
+      "Tecnología Maandazi"
+    ]
+  },
+  "boot.423d2c": {
+    "source": "410dfc42ce7af7066ea64390cdfa4d5a6f79a85585e8d40aee1f7076a553ead4",
+    "state": "approved",
+    "review": "5e28ddc10f0d60f83d31aa02a59844c260ce44e8c36b498230083fa308deb92e",
+    "paragraphs": [
+      "¿Cómo es ese mundo?"
+    ]
+  },
+  "boot.423d40": {
+    "source": "26ab0756a14541ae9d32c24f4daf5e275fb74441893d5e6d993bd527dc8ce82d",
+    "state": "approved",
+    "review": "a7903abf9145dc84d26637fd2c0f5c2fcf7f14dd28402fd3ac1e897fd79e994c",
+    "paragraphs": [
+      "La guía de Philia"
+    ]
+  },
+  "boot.423d54": {
+    "source": "07e5542f4ee12c619f94644f7e06f39c1b1bf27fad646f524f0118c4e6b36e82",
+    "state": "approved",
+    "review": "fceba27f53511d79c9c43c5266fa6d49a1c47164aededd0cb415b0b7acdf7ea4",
+    "paragraphs": [
+      "Curiosidad de Harold"
+    ]
+  },
+  "boot.423d68": {
+    "source": "121c21f2f85c54cf9ea852a844aa5a27ac4ff269fd7b395f5f842863557ff0e2",
+    "state": "approved",
+    "review": "27b610218571afa680614fcdb151513f24df54c06969ba8783946a717dd0b1c0",
+    "paragraphs": [
+      "El mensaje se deforma"
+    ]
+  },
+  "boot.423d74": {
+    "source": "ba7933e2f98bbfc9ce5da0243e52bdd767c88663365be6be959325983707ab5e",
+    "state": "approved",
+    "review": "0a262d48905163045276616ff3e642035af4cf3b882c05a7a7ef7e0d8a4b1b1b",
+    "paragraphs": [
+      "Costumbre aterradora"
+    ]
+  },
+  "boot.423d80": {
+    "source": "d57fbf4b6cbed03859975ce22ef99ba931815271c3f622268330928937ea4cfa",
+    "state": "approved",
+    "review": "6250fdc20dba044f09889cc5ceba58b629454892f669c1ea885cb954d40e6d3c",
+    "paragraphs": [
+      "Saber es libertad"
+    ]
+  },
+  "boot.423d90": {
+    "source": "cb835d99f40866c995b31fbda8b4c3cef069457944307a65fd948767d79a6657",
+    "state": "approved",
+    "review": "3583c2c9ddade3a5de761e15f62a8a68bf37263b9a456e58401e2a4496355cc4",
+    "paragraphs": [
+      "Aprender toda la vida"
+    ]
+  },
+  "boot.423d9c": {
+    "source": "e9019778e4d396415b0bf8fd180425227b6ef7343191c9b6fdcfadb5bbae998f",
+    "state": "approved",
+    "review": "b816bee350cb4adbc626c690bbf211c1894b95a68a223333ebf1d2abcce6a61a",
+    "paragraphs": [
+      "Nanaly se preocupa"
+    ]
+  },
+  "boot.423dac": {
+    "source": "695c8fec9690e92991f5128384aa5640a7292f5867ceb91eceb39cdf878437af",
+    "state": "approved",
+    "review": "473f61f353df56f341293ae190f78ddc396f0b3e30974b40a1ae1407b458cf39",
+    "paragraphs": [
+      "Como siempre"
+    ]
+  },
+  "boot.423dbc": {
+    "source": "8cd7c5212da2cc0873b8002fcbf8b8947f7d11aa0ef32818976cb89e0ceb2d57",
+    "state": "approved",
+    "review": "a0deaeea1b324cd0eef065783f8805852fb352b453e2e5596d630af74c7246b1",
+    "paragraphs": [
+      "Olor a muerte"
+    ]
+  },
+  "boot.423dc8": {
+    "source": "5af5237df2938a4c52fb88d50b5eabffb9edb12d15e6dac54d6ea058e5f0e16a",
+    "state": "approved",
+    "review": "e4f44433d6e259d819bb7c20dd9251ed5c4926d07e3a8175ba13519d4f157637",
+    "paragraphs": [
+      "Fantasías desbocadas"
+    ]
+  },
+  "boot.423ddc": {
+    "source": "858e3823f4271ac9358fcb72cd44ad2a89da36d0ef98d51e1aa2c0cdb308974b",
+    "state": "approved",
+    "review": "bf2c7adae7327229b50fc2393bb4c05afef4d96013a3aba5ad29e8b5bda0195e",
+    "paragraphs": [
+      "Ganas no faltan"
+    ]
+  },
+  "boot.423dec": {
+    "source": "dab0d0b62f796f27ea6c52cc511e847447bfc2a24f488d4c0e661a1c712d19ab",
+    "state": "approved",
+    "review": "5b7a110e64d6a49068415643406ff3b6e0148c6217aa6fdd0a414e2be0b3a602",
+    "paragraphs": [
+      "¿Encargo de quién?"
+    ]
+  },
+  "boot.423df8": {
+    "source": "3002ac72f82760882be88597944fe1269f9000c4625d5191bb3b588c6dd3934f",
+    "state": "approved",
+    "review": "9a46a2b66eef7e043e06b84b104c480e4bbbda7b2f610515acf07d318a777e43",
+    "paragraphs": [
+      "Ir más allá"
+    ]
+  },
+  "boot.423e08": {
+    "source": "fe2804aac1c652f7fb7c9ee4304def180a74d5abfdb61d9f6d7959e7e8a8c124",
+    "state": "approved",
+    "review": "549b12755ee3d7b48d5cea8a22fff72240fb951e035eb07755f1cfc8ea2d4d40",
+    "paragraphs": [
+      "Efecto de los nervios"
+    ]
+  },
+  "boot.423e14": {
+    "source": "af1acb799e078c3cf92bd5a15259f50dc423a8205599ea56d875f9d747e353ef",
+    "state": "approved",
+    "review": "651ce7b1ba54154fbfa04bedcd9b28db3b1972d3f65c66200fc04e1368394689",
+    "paragraphs": [
+      "Vacaciones de Jade"
+    ]
+  },
+  "boot.423e34": {
+    "source": "d6fd968817126e325d1dd3f07bbcbdb17204527b535279119b76a185581bd9f8",
+    "state": "approved",
+    "review": "3c6a1cb56c825be43256e46189eba65d12c05ea41f8c0a211dc09b56a92ed583",
+    "paragraphs": [
+      "Seguro de su voz"
+    ]
+  },
+  "boot.423e44": {
+    "source": "920b5e0187fb728380bc64216c73d41640e3b23d5f3946c60cd0fe25a3321e3f",
+    "state": "approved",
+    "review": "a2eaa211da63173014b7cc178295ca9cd6f544d0162a624d8c8929ccec67383e",
+    "paragraphs": [
+      "Los caprichos de Yuri"
+    ]
+  },
+  "boot.423e58": {
+    "source": "00b7fe947a040787ff9a5c7a0a6719b9f4768002b68b39c94de41f0cc2b6b6f0",
+    "state": "approved",
+    "review": "a026f2950b1dd5600198edb55f518a2c6190b9c473a036fc154d54f73b249800",
+    "paragraphs": [
+      "Alma del dios demonio"
+    ]
+  },
+  "boot.423e64": {
+    "source": "2dee68c4baff931febda23ea52cdd823eb797a1bf61911ade3a3c63f4f7f85ff",
+    "state": "approved",
+    "review": "97fa65beeb3976e902cc713e2bef6b4db73500239d3d28da5515433074802f97",
+    "paragraphs": [
+      "Número de rencores"
+    ]
+  },
+  "boot.423e70": {
+    "source": "495c47e450847317a8a227e07f851dc46a9eb073ba1f4eee7b3cd68d060592b7",
+    "state": "approved",
+    "review": "876e98626cd665858911d6a6befbcfb2b4e439e1ebffdcc99e1cab4ca2cbae07",
+    "paragraphs": [
+      "Sobre armas y equipo"
+    ]
+  },
+  "boot.423e84": {
+    "source": "4d4b5fa9b3c5ca9ec2b5fb6ae6a5a05f6c8041543312285b6db50e9a2f3d3c2f",
+    "state": "approved",
+    "review": "5cce67e07040c857a1ce432bf82fb3ed7002eb59b12c3b039be9770f168fc727",
+    "paragraphs": [
+      "Sobre los objetos"
+    ]
+  },
+  "boot.423e94": {
+    "source": "90a7f3432adb679ed635575069833e92c7138240ddb28e0a07881ec4afc75210",
+    "state": "approved",
+    "review": "a646ef4062d7ea75f0bf4c925b432b706f77d06d2e37d1e669a297ccff6303eb",
+    "paragraphs": [
+      "La tienda de grado"
+    ]
+  },
+  "boot.423eb0": {
+    "source": "6cf8b7484daabddc689cd4b721ff359f7ee7707fba471ba080da42811cd0bb09",
+    "state": "approved",
+    "review": "b9f180c2cf5987e7632a7232094dd2ca6e428f3e079d83dfb0e1fa3ce3a94688",
+    "paragraphs": [
+      "¿Y si no hay hoces?"
+    ]
+  },
+  "boot.423ec8": {
+    "source": "9dd4d2ff7fb6307f7701f6efc8441c297bc1bdc9bb76024475f72044f1e5a5da",
+    "state": "approved",
+    "review": "923950ef0dcf6fc0e84a0a51fe18762e7fff834415038f92a58e12be6615b61d",
+    "paragraphs": [
+      "Saluda a todos"
+    ]
+  },
+  "boot.423ed8": {
+    "source": "99cf03a1a73ccdc29b518289016c87d6898fcddd9e2e7dfcc23c8ebe4c85499e",
+    "state": "approved",
+    "review": "6b75c8e83cc586449bc949040367d1634781f375a207e3b406de7287d359a7ff",
+    "paragraphs": [
+      "A la sala de máquinas"
+    ]
+  },
+  "boot.423ee8": {
+    "source": "0fb9e7b42d6c89b2344cf60850a8d6fb9b8aff992fdcfb27ef83933b1eb28646",
+    "state": "approved",
+    "review": "9e9544febc693df4cf2035678dde836a63e8a7918595e60da7da076139a33640",
+    "paragraphs": [
+      "Cómo revisar misiones"
+    ]
+  },
+  "boot.423f00": {
+    "source": "82d74222214e1c4b09d45a84090df5c5d37814fac835c72638057ee638939600",
+    "state": "approved",
+    "review": "e9213c279949da42cc0271cdc7948ab59ec8be0fba0a8603d6fbc13ae560164d",
+    "paragraphs": [
+      "Vamos a la tienda"
+    ]
+  },
+  "boot.423f14": {
+    "source": "d8985be427133f6e6655b7823849e366f063445506e0b0e681bc8faa88d21675",
+    "state": "approved",
+    "review": "efd9297b01611e51659fc590aa59c99935d3708aa7ae6ab394137aa650affc53",
+    "paragraphs": [
+      "Al mapa del mundo"
+    ]
+  },
+  "boot.423f30": {
+    "source": "0822f23d3ad52b118dc1a9e21a514aa9000cd0ab3a7e9b8ec62ba13d53cd17b9",
+    "state": "approved",
+    "review": "98682b772324d4d394e7aab6d5fc8a8ee50ff5e435d014cb6d121d28de756c7c",
+    "paragraphs": [
+      "Cuidado por la espalda"
+    ]
+  },
+  "boot.423f44": {
+    "source": "b639662f1f1b0a66671a7e7b3cac2274f99fcda481dd805dc0b492b55b9f2eab",
+    "state": "approved",
+    "review": "167a9dc1a62d35dcfd0a9277e47dacd832bc3b0cf43b82b2f19e25e8e67974c2",
+    "paragraphs": [
+      "Informa a Chat"
+    ]
+  },
+  "boot.423f5c": {
+    "source": "dea5bf39625cf7a5530139d42753c2e6da2fd0610b5c09f3f15cf32022e6a076",
+    "state": "approved",
+    "review": "ab9eebe7f705bdb1743fda2d9b43ad5255454098e0ce3af23d63b32574234c73",
+    "paragraphs": [
+      "Recolección: ¿trucos?"
+    ]
+  },
+  "boot.423f74": {
+    "source": "f2f5bc7cd64d4543c2ee91be860798cff37de941fc7aa56a7dad6d2f480ba897",
+    "state": "approved",
+    "review": "7077d301c06fbe39ef213e5c9c1424bee175054a1bf047e9b89b59695ea05508",
+    "paragraphs": [
+      "¿Trucos de creación?"
+    ]
+  },
+  "boot.423f8c": {
+    "source": "b05d1238f24acfcb0b505db6f210ab3ebb34eae808d6b8ef2249eb830c87a76a",
+    "state": "approved",
+    "review": "315711b494947d001a93d5456717f36bdfe3be966b43eb5796dcee460228c343",
+    "paragraphs": [
+      "A la tienda de grado"
+    ]
+  },
+  "boot.423fa8": {
+    "source": "610eaf102ff03aa1bad8df2f6ed975fba541a061c0a0e3e8de6f989b5f20a281",
+    "state": "approved",
+    "review": "acd7ed98d3753c833a004da0626ba629901cbd9b4bf2700c1cdafb0aec544fff",
+    "paragraphs": [
+      "Vamos al comedor"
+    ]
+  },
+  "boot.423fb8": {
+    "source": "ce007d7894d52aeb33fffd6755149793ed679aef1ae36f3091378854f788782f",
+    "state": "approved",
+    "review": "65ee81ca6c5333bce5e77f8634236da3c1528161b4d7c6d86f30306355375304",
+    "paragraphs": [
+      "Destino del Descender"
+    ]
+  },
+  "boot.423fcc": {
+    "source": "2f6d9d09fd3c0f2d7d836459db6d9831a5b1bca95f497abfa421e8ab217e9f45",
+    "state": "approved",
+    "review": "16b51b7d9ce8020d0948897e77ad629af43600da395b94a09233379a428fd082",
+    "paragraphs": [
+      "El sueño de Niata"
+    ]
+  },
+  "boot.423fd8": {
+    "source": "a8421c1028cfb4e370171b17ded205788653f71f73348390170a738f170b2a6f",
+    "state": "approved",
+    "review": "355254535635b4c146accaf29d968bd024dee6803fba54f7c28114d9943d938c",
+    "paragraphs": [
+      "El Árbol del Mundo"
+    ]
+  },
+  "boot.423fe8": {
+    "source": "29fbafa78b56e0b5c733dcd41073f4b414d947a6eb1d68f5ee968c45fdeaa66c",
+    "state": "approved",
+    "review": "4daf22a096f7cc60420e558329b1e987382efe14d6cd3245279ea71406a5ea49",
+    "paragraphs": [
+      "Falta de confianza"
+    ]
+  },
+  "boot.423ff4": {
+    "source": "13d446a3c9816783f4828283ef0a25f8748ebe1e3babc80eb6e8c2e191928d58",
+    "state": "approved",
+    "review": "096e4754f2e40c69aef917b02c2c9825ea43dbe4e871ce24855d655a89dbb07b",
+    "paragraphs": [
+      "Lo que es la nada"
+    ]
+  },
+  "boot.424008": {
+    "source": "a0393af1bfb79363440cbee3e36545853f3191ae472785c1bf2080fbcd87b526",
+    "state": "approved",
+    "review": "3ee4cac32c5060471ef9fd1b5216e4389363ad268e77e253b226acee88d0fe2e",
+    "paragraphs": [
+      "Dime, Niata"
+    ]
+  },
+  "boot.424018": {
+    "source": "65208dc89d6f8ac52239139760cfaf3e1a71b6c8d820bc4f0412da6854452f0e",
+    "state": "approved",
+    "review": "5c9e0119d0d66732e8d87dc455e13c5e819fbdfeab99a670387142416f3426a3",
+    "paragraphs": [
+      "Qué poco soñador..."
+    ]
+  },
+  "boot.424024": {
+    "source": "10fbe4fe5d50a1444d3a7c633a233d013267c521bdafdef41fe460dbd2b5d16b",
+    "state": "approved",
+    "review": "0c8bbab46a84a25af4a06721cf08cbddf9e72ab4694bc0f2651c178cb0704cff",
+    "paragraphs": [
+      "Tal para cual"
+    ]
+  },
+  "boot.42402c": {
+    "source": "28a36fc3f9c45e886155d87c76b66db1ad71598c56dd12dd82e2ff2383dd1862",
+    "state": "approved",
+    "review": "0b179298fc0dd1fae4e15b2ffc647163af0768be87516f71ce4610e12823d821",
+    "paragraphs": [
+      "Ocurrencia de Harold"
+    ]
+  },
+  "boot.42403c": {
+    "source": "777412fdff123a5f637550bc4f8c49fbaf9921c8b70d179353a0c0737a189df9",
+    "state": "approved",
+    "review": "3e596dcc4cd2f7ea5da5d5711288bb71ac8ffd0d078e03eb140335bae4ee1236",
+    "paragraphs": [
+      "Cero credibilidad"
+    ]
+  },
+  "boot.424048": {
+    "source": "f28b379010490efb477a746029a793f346054d54934aa3878bafecc2116ef42b",
+    "state": "approved",
+    "review": "fe87e8af7773c035caa43a2928b1908d9235d24e3d450c1d44ba68a3b0668665",
+    "paragraphs": [
+      "Larga y corta vida"
+    ]
+  },
+  "boot.424054": {
+    "source": "459bc10c2d8cfd2ccfa14e0953f547605ad40169cd34ab961cca77cab1e07e00",
+    "state": "approved",
+    "review": "b786c59267fc260ba757ee3f8012e93ec5a3e0367926b9553c2fc048bd74ef9b",
+    "paragraphs": [
+      "Flores de cerezo"
+    ]
+  },
+  "boot.424058": {
+    "source": "1f17eee91a4c365c86384b89b0757028d88cdb88624c5580b320d754a47ee8b0",
+    "state": "approved",
+    "review": "b64c9ba1e729d9f81d452d3208eab38349cfdc9f604b14fa54886c205f9ec45b",
+    "paragraphs": [
+      "¿Y Niata Monad...?"
+    ]
+  },
+  "boot.424070": {
+    "source": "3e65347e5ae4082dff87a8beff972bb9433f6e706aa46a4044917d447bb666ed",
+    "state": "approved",
+    "review": "5cf54ba6102e9c68fb2da8bb9018d2adaae949de4e4916845c812c6370416e34",
+    "paragraphs": [
+      "El cambio"
+    ]
+  },
+  "boot.42407c": {
+    "source": "ff29f348832d15e457efcca2ca98baa85424f7ef60e9e1182f30d38226945571",
+    "state": "approved",
+    "review": "8982ba5d57283ffd46efb7a6efa05d57f0861a1a572db11003dbbae14cdd2cd1",
+    "paragraphs": [
+      "La tribu Natsunut"
+    ]
+  },
+  "boot.42408c": {
+    "source": "a4734d26e604f39c29c1d30d59bf1d16859c512f217cf9dd0f7beed78130af26",
+    "state": "approved",
+    "review": "4a165113c2e551457d88cbdf8efb042c0b410187f93358d751345be38844e8ec",
+    "paragraphs": [
+      "Tema delicado"
+    ]
+  },
+  "boot.4240a4": {
+    "source": "5eaa21d6d8d0c1fb285353907fd0a1cefafe4f79e34706336c86099354d44dc4",
+    "state": "approved",
+    "review": "083caa14c18c18f3f562cf818b15756fb43b01117340d764e2b1adcf9c75df6f",
+    "paragraphs": [
+      "Longevidad Natsunut"
+    ]
+  },
+  "boot.4240b8": {
+    "source": "e5f122c9da0ab28cef314949227f2a4833b79fd0dfa3113ce490785f7dcfb38c",
+    "state": "approved",
+    "review": "6584b81fd4103c9190172c75eab58ccd25a52331d1608e9b65360af81aebb792",
+    "paragraphs": [
+      "La mirada de Janis"
+    ]
+  },
+  "boot.4240c8": {
+    "source": "95481249c52c4d60c74397a199167fdaee76194c4b1163ecc6deb2e4f7f54127",
+    "state": "approved",
+    "review": "c9c81ce9ab5ab47bcfb94acb527b32a6d8daa01ff284bc94d4b7f9dfc4987744",
+    "paragraphs": [
+      "Panille, la manitas"
+    ]
+  },
+  "boot.4240e0": {
+    "source": "b4dd0b1b4d93bd79f03fa60666df35225629b3994b47c1e6c2754929dc2da228",
+    "state": "approved",
+    "review": "d54447f7226b6b3e6ebf9197843cdd922170bf4767f3489ad7d3ea488d6aaed3",
+    "paragraphs": [
+      "¡Novelas románticas!"
+    ]
+  },
+  "boot.4240f4": {
+    "source": "2af153a924f93f9f6ce48adf39166c4b612db33f69af1133b95163d9d58025c8",
+    "state": "approved",
+    "review": "414984fb3711bccb2d642bb7b17e870183bce5b0b07c83bb5a79c72da98057e7",
+    "paragraphs": [
+      "El suspiro de Panille"
+    ]
+  },
+  "boot.424104": {
+    "source": "412bec79de501ea94f1ede6bc8581d7d8924b963cab75104c17ffa84a0d52a28",
+    "state": "approved",
+    "review": "247a7dd9267e044c116aa8ed9bc338f766cd143515f3b139e2f58503f8d9aa39",
+    "paragraphs": [
+      "El suspiro de Panille II"
+    ]
+  },
+  "boot.424118": {
+    "source": "d209a954eebc7bed9af59aaab52704a9ba6c1e5f88a9adeef77e06cbdca1544c",
+    "state": "approved",
+    "review": "2162ba55518f71f1ccf411e8c572c8c2b657a97e36d4772f62d42910a2287da1",
+    "paragraphs": [
+      "Cualquiera lo ve"
+    ]
+  },
+  "boot.424128": {
+    "source": "c48a07fd47072eeb8156911cd4a10d5de968cbd003fe35c67207d7d691dabab0",
+    "state": "approved",
+    "review": "5e7e8a9a2f35cdda7ce9a960170d13cd6376e5b2aed6b968bbf9927ebbae4c35",
+    "paragraphs": [
+      "Bello embajador"
+    ]
+  },
+  "boot.424144": {
+    "source": "a96fe7c024adfdc9dd594b3888790046348ad321762e9b60ee6755e132e89ab0",
+    "state": "approved",
+    "review": "68febb9fcfcd3a05a88b44e1cefa760c69a211c7d07e36b649fbc915c4751816",
+    "paragraphs": [
+      "Hay que esforzarse"
+    ]
+  },
+  "boot.424154": {
+    "source": "0497000d11307a80134c6904c0ca61a42dd7e84a3b0cfd663f69d9de77fffd57",
+    "state": "approved",
+    "review": "2d03ec0ec6e5ede73825a152c6999750d865a5a70e2e970ccd949665a8fd6717",
+    "paragraphs": [
+      "Identidad oculta"
+    ]
+  },
+  "boot.424164": {
+    "source": "0f4db704eb8d177d90d28f4734b72a1b05992c173c0cebd3675daabc0a3522ec",
+    "state": "approved",
+    "review": "1f647bd3188fc1a5d705db9adf6b9f790186325e847bc058fc21c9eb418ff152",
+    "paragraphs": [
+      "Hábil con secretos"
+    ]
+  },
+  "boot.424170": {
+    "source": "55b0ce8cc533b0517f47292108c75009bfd8a2ceee374a82cb2836392324d2b7",
+    "state": "approved",
+    "review": "dc229fb6f8801e018bad4a191215e68c23201ccaea173d76fbfd12df0366e83b",
+    "paragraphs": [
+      "Mi primera ayudita"
+    ]
+  },
+  "boot.424188": {
+    "source": "38f834a80e1ff82d5a6bacb78db5b7a087b72bb40e8c4bf8a5012c6ef6bd7426",
+    "state": "approved",
+    "review": "d85d1899924327e98c2a70a6ab5bb97dda590729cea7960333562c19319a4882",
+    "paragraphs": [
+      "Estelle, la excusa"
+    ]
+  },
+  "boot.4241a0": {
+    "source": "47a653bc2488f8aeb58b600f31f0de727e466627d0e921211fa506753ae6450f",
+    "state": "approved",
+    "review": "31cac5e55e1604644f7c17748af6b2f081eb0ab31fcf82ce82cc74f8afa506d8",
+    "paragraphs": [
+      "Se pasó de lectura"
+    ]
+  },
+  "boot.4241b8": {
+    "source": "80d778021a18a3e6f8cd47730f242dcc544c65b6fdc12457321722029552cf80",
+    "state": "approved",
+    "review": "e933ccd7a07bba0f9b393788242364d6920fb2868d0c89ae97afe44e495ea729",
+    "paragraphs": [
+      "Decisión de la dama"
+    ]
+  },
+  "boot.4241c8": {
+    "source": "324975b8f6c2f126701f563fe9f04e04cfc500f4aef811b07b34f59ba6a4dfdb",
+    "state": "approved",
+    "review": "ede3e4ec325033e5f37f421c198d0984627e525bc4414a025b92defb6f6c44ba",
+    "paragraphs": [
+      "¿Podrás sobrevivir?"
+    ]
+  },
+  "boot.4241dc": {
+    "source": "47772da1dc6b93aafd42d625a20db1f11d9500ffce5eb0625b3d0f6351de998d",
+    "state": "approved",
+    "review": "4341aa0e8307f82a95d183836f1860d439288863c3d49a37d770d319932c7069",
+    "paragraphs": [
+      "En primera fila"
+    ]
+  },
+  "boot.4241e8": {
+    "source": "6d632a176d8a8abc9cd1c533fc8ef690b5eae90ad028b7dc64ec7354e14a23a5",
+    "state": "approved",
+    "review": "11078f7bb543060a336de2b1a568e2295a4f6b6c1b8c1d9c377c1cf90ffa89ba",
+    "paragraphs": [
+      "Ocultos entre piratas"
+    ]
+  },
+  "boot.4241f8": {
+    "source": "25c529de682ab3942d0bb7b57a6e3c86611ae6fa71852d3dd3e02a564d9285d6",
+    "state": "approved",
+    "review": "fa62332c9903c40cfd8cf318f5b9057b897c8ad844ab4e427a005df0d391141c",
+    "paragraphs": [
+      "¿Gremio equivocado?"
+    ]
+  },
+  "boot.424208": {
+    "source": "3eeba0260fca480eea1ad5acd04d321aca35c885eecfd44acb43a956abacd05b",
+    "state": "approved",
+    "review": "f6d700b7a628c3c981df564de14183c81ad9da0f87c370c09208187bb3279b1b",
+    "paragraphs": [
+      "No soy tan amable"
+    ]
+  },
+  "boot.42421c": {
+    "source": "d39ecf52fc7d7e6d6d7b0380e8a0fc828793bf913f9a72d51cbdeb254adc984b",
+    "state": "approved",
+    "review": "f473fecc94168a4182dd534f646df36b8b5672c8978ec1c6c6505b8aab5d2d18",
+    "paragraphs": [
+      "Charla de mascotas"
+    ]
+  },
+  "boot.424228": {
+    "source": "8ecf05d297cd236ea9ae6ab570eef1e9a64d51a0a08deaff28daba676173a1d8",
+    "state": "approved",
+    "review": "b71854b01c8cc2e46664cf01c52d8e3be0ae27410aec4ebb2f22901eb77ca8d0",
+    "paragraphs": [
+      "Enfrentar al mundo"
+    ]
+  },
+  "boot.42423c": {
+    "source": "4e3df9ac8cd00e3c2916c7ec0cfa5988e9afba880d0ba67ca298f016c8f39d6c",
+    "state": "approved",
+    "review": "cfac7a70bc9725baeabbd4bb90d361ed4b82cc0f4b0d9bf63a67431014f639ca",
+    "paragraphs": [
+      "Princesa y excaballero"
+    ]
+  },
+  "boot.424250": {
+    "source": "990125d2baf79a8420a06a0e313719ca9e5fabf363bbda7f2c4ea32d93af0343",
+    "state": "approved",
+    "review": "4a7bdebc956758ade0e3c10e669fc8529051d14ee22572ae4ed88e8efb2a47b1",
+    "paragraphs": [
+      "Lo que dice su espada"
+    ]
+  },
+  "boot.424264": {
+    "source": "8cfd1599b29bef82d5068f14813d791c92dc0436831f8926e6e97a34281cbb30",
+    "state": "approved",
+    "review": "045b29b46a29eb0061d7a6bf0a69200181b280dbe4b6ea1a2e00a5c956ea0301",
+    "paragraphs": [
+      "El pesar del caballero"
+    ]
+  },
+  "boot.424270": {
+    "source": "f1ae5d2b781ab7d3818b6a250b0897086df37fe5a47c745e70d05f9fe7b0b423",
+    "state": "approved",
+    "review": "1a9fa01d7c673551c6bbcdb9959620c9f4688a6464c569d1386c504c852325ee",
+    "paragraphs": [
+      "Panille cocina como mamá"
+    ]
+  },
+  "boot.424294": {
+    "source": "e01f9b7fbd87e78ca7b4cc7943bd34a1108a779881e33a3da1ff110de9202349",
+    "state": "approved",
+    "review": "2ab96e84a8ff992c67064e27949f368bb031a48cff266f88c06cc2a89082c59a",
+    "paragraphs": [
+      "Raro"
+    ]
+  },
+  "boot.42429c": {
+    "source": "0bc5e29eeb674db978bbb4fdc2a4264bdcb5ca3a220b3b7cc632ead9d556d6d7",
+    "state": "approved",
+    "review": "5e9d606a43d90ae5442fbb10f2a1c2f9d7cb05c5a2c58a775bc59a57d3541d31",
+    "paragraphs": [
+      "¡Un gran abrazo!"
+    ]
+  },
+  "boot.4242a8": {
+    "source": "bccdc617380173db97558f19594a6602454f841f953f7f1c8e462f5aa9e64cb0",
+    "state": "approved",
+    "review": "4a769319882fa711cfd8eb7eff3a8f0c0b995cd4c90e4dd20b5b78a2543ab658",
+    "paragraphs": [
+      "Tu propio Descender"
+    ]
+  },
+  "boot.4242c0": {
+    "source": "7ec04370e3128d15c4cf7a98eaeec5c0a16c72e3d1516d1c2479ad0e8e6c57bf",
+    "state": "approved",
+    "review": "9da094aaba66014cd24ed3124913a6000b7503e750322aa6e911b573476bbb02",
+    "paragraphs": [
+      "Vivir el presente"
+    ]
+  },
+  "boot.4242d4": {
+    "source": "c05f00958bc20f95c6676529989effa33d549f03b304e900d7be0044ae4372a9",
+    "state": "approved",
+    "review": "9faf33b63bb7f4d9ea38f82cecba9d4ec52d1272934580ec20632ae9ef077c64",
+    "paragraphs": [
+      "Gracias, perdón, amor"
+    ]
+  },
+  "boot.4242f4": {
+    "source": "6507ea0e74be42bb4b86a7e2755a34ccd9f59a0c142a291e6d53b449a88fdaf1",
+    "state": "approved",
+    "review": "fa14714e52a04f8c1b2e3763e80bd3c365921f9444173f3d6de48b8fedaf6eaf",
+    "paragraphs": [
+      "El estilo del rebelde"
+    ]
+  },
+  "boot.424304": {
+    "source": "1d44f572e32e95d43c84d20fc238a8e2eb79897465358cd191e3db18aa24a342",
+    "state": "approved",
+    "review": "d4c73278a5f4624a8c87a690f46b6a21be16552122f9f5021664ed2bd78c7ffa",
+    "paragraphs": [
+      "Vida de caballero"
+    ]
+  },
+  "boot.424314": {
+    "source": "5ec6269786debc18de20f708421cf8cb8667c69b77f415361ca5c8932b32626f",
+    "state": "approved",
+    "review": "8ce0edde5e8390bd326a8d4c5a17ce6f0aba58c88e39e6be3ec5690cd1c04b44",
+    "paragraphs": [
+      "Por qué vino Spada"
+    ]
+  },
+  "boot.42432c": {
+    "source": "97611bcaef053e1b36331333a422a59e22c25a15a159d2c7c6d929407d06b137",
+    "state": "approved",
+    "review": "c7063704a2634371fa1fbb33d8ef8de0301b5c075f8a2527b86f1e2860ecad70",
+    "paragraphs": [
+      "Ruca en su elemento"
+    ]
+  },
+  "boot.42433c": {
+    "source": "295d9abc5572ecd503f196bde95ee7e94e9ae8f8e80713811d726dfef23567d8",
+    "state": "approved",
+    "review": "58032d2891a55de81ce3c3ba46e4ba2df5a72403e3d830a0dea4645ce0a502cd",
+    "paragraphs": [
+      "Una pareja sincera"
+    ]
+  },
+  "boot.424348": {
+    "source": "4c743636a9d976193544afee2a44730fdfe83707238fabcb347d941d51a4780c",
+    "state": "approved",
+    "review": "ef53e0c0362e344ccfd8fae8be6293c304141b85a710dee735e3860a9e87ff01",
+    "paragraphs": [
+      "Juramentos y reglas"
+    ]
+  },
+  "boot.42435c": {
+    "source": "da511971763f0571b7dc923a4ee8ae1c740b873e9949101161f10c6bd04351b0",
+    "state": "approved",
+    "review": "2820827fdfbd4641f44f9efccc1e2c400cfaf19677cad53bc6267f9be40b2c93",
+    "paragraphs": [
+      "Los malhablados"
+    ]
+  },
+  "boot.42436c": {
+    "source": "f6dbc2bacc844bc550642cf6a30035d63847dc0f5d9d0e959c72cf407467c035",
+    "state": "approved",
+    "review": "c0fc0bd9806aab23b14a11fbb00e652e1e05ce6ca50c4a6383a95dc8d4057411",
+    "paragraphs": [
+      "Sueño de dos espadas"
+    ]
+  },
+  "boot.42437c": {
+    "source": "961eb803c5eb8385f1a163d445ed4acf40d1ddac104a7ac3c26f00b47f12558d",
+    "state": "approved",
+    "review": "f84cdc94e403ee2f0a467415407241105359f91acd893565c629f6cd49360564",
+    "paragraphs": [
+      "Algo de conciencia"
+    ]
+  },
+  "boot.424388": {
+    "source": "64fb917fbf4f7a7bd71e635939190544c403db99c7b15774dc1e22e3831139b5",
+    "state": "approved",
+    "review": "8f571e9c1fe81e269b0bc2e442ec3aed1364486dbc1f7e086693b66d3beea3f3",
+    "paragraphs": [
+      "Perlas a los cerdos"
+    ]
+  },
+  "boot.424394": {
+    "source": "0fe9ab97edd329ac26e02d0b64ac2b0313ebf2fe9b587ba3f83daf83f7d60d37",
+    "state": "approved",
+    "review": "15bf704b3271b8a2882a577ecc591aaf3c7b82b2e75ff9118700232f017aa13b",
+    "paragraphs": [
+      "Los sobrantes"
+    ]
+  },
+  "boot.4243a0": {
+    "source": "c21ea52d53075d46c05c16227b81a26cfac663593bc204d2c26f01dc3aaa3b3b",
+    "state": "approved",
+    "review": "39ffed10004b3878c74e909c4a281a127a83694607b53b224dccfa6f157ff597",
+    "paragraphs": [
+      "Tipo difícil de tratar"
+    ]
+  },
+  "boot.4243b0": {
+    "source": "90b72a370c3475d23e3f2c6d9bbf6a340748f95520272ccd04b1326e8a3bfd69",
+    "state": "approved",
+    "review": "0ff02d7004573f5c44cee88f5728b96d0e78cc5181afb2a7e0bb4fd0133838ae",
+    "paragraphs": [
+      "Lo que espera Illia"
+    ]
+  },
+  "boot.4243c0": {
+    "source": "a67dc0176519b72ac96ef3e13b1c04c7922a5e7fd163c38678f6e25379f43bb6",
+    "state": "approved",
+    "review": "346e6c8198c6cfe805e3e47bf28ab631076bbf3ab07c461ee69bec094ff79b59",
+    "paragraphs": [
+      "¿Por qué...?"
+    ]
+  },
+  "boot.4243cc": {
+    "source": "0febe8c3c856141ba1891cf8f60bc48d9c3c994f0c9ebc68f6a3607422a158d8",
+    "state": "approved",
+    "review": "39c9fd4d5ae008aec3cbe5000ff934d2d04d155dc146f2e31e3b59b5aba210ac",
+    "paragraphs": [
+      "¿No es gran cosa?"
+    ]
+  },
+  "boot.4243e0": {
+    "source": "0826807074efba6d31664dec18eabe8f955a7be1bc9e00c9efcf54d44adda00a",
+    "state": "approved",
+    "review": "d3a3de7b0c471b7e0d3dc8c3cbfba067c8f0799f04a09e0d68b9b72744ffe548",
+    "paragraphs": [
+      "Cuitas de una doncella"
+    ]
+  },
+  "boot.4243f0": {
+    "source": "a34ddcf71c2acb840edafdddca3880ec8d6b14a699804e6d3e416d3326504a44",
+    "state": "approved",
+    "review": "edbc531c6cc85bc367b04002e82e62fd7105d4205a21e5d93d7ee0a5e74d1ba8",
+    "paragraphs": [
+      "¡No lo pienses tanto!"
+    ]
+  },
+  "boot.424400": {
+    "source": "1bf8aec9b044cdc59e5b8d42ac5d8ebc6458723ec5cda266ed629fc0f6be2b1d",
+    "state": "approved",
+    "review": "e7cb257efffdb256b6611c74ea777590f1f06424f0b22637799fd8808933accf",
+    "paragraphs": [
+      "Flechas vs. balas"
+    ]
+  },
+  "boot.42440c": {
+    "source": "dad9aee6dc9b96359d675cd81c4f08a2279b628a4c9b63f74a040aa1a41aee7c",
+    "state": "approved",
+    "review": "8a21d7f9be8b6b3a1da02289e29a92da860bd29894485fcff0a497ef7dc56c47",
+    "paragraphs": [
+      "La pareja ideal"
+    ]
+  },
+  "boot.424418": {
+    "source": "55b45cf867eea5396e255b766319b08908225a74b42ab210288592205cd020fe",
+    "state": "approved",
+    "review": "a1e68ae316ff2deb48f5b1a7af482a00add8e082238a28c8c2c4df09b01447ff",
+    "paragraphs": [
+      "Ruca, el buenazo"
+    ]
+  },
+  "boot.424428": {
+    "source": "b73ce0c3fe92ffb93f21bd0c42132d1edc8a32052e2850a7b2eca4467458168e",
+    "state": "approved",
+    "review": "d8602920078334b306de1ec15e2d68d1f57c666cf5c573e9f9f74133b9d23139",
+    "paragraphs": [
+      "No soy como él (Reid)"
+    ]
+  },
+  "boot.424448": {
+    "source": "f3f00cd9f72db330306634ac7df28e4b136854225ae9531edc9078dbdab3214e",
+    "state": "approved",
+    "review": "9cd49fee94b0daa4be06dbc020ccbe934dd0fd0adbea9e11ec98596a5139f95d",
+    "paragraphs": [
+      "Letras y espada"
+    ]
+  },
+  "boot.424454": {
+    "source": "f39953739313862300f01860221c3fce99393bb0223d638c0786838de2a038fd",
+    "state": "approved",
+    "review": "4cae0a558bba0c78f67a68885c9a29ffa3df062f9bc6ecf15b66116f066b0db8",
+    "paragraphs": [
+      "Cuidado al estornudar"
+    ]
+  },
+  "boot.42446c": {
+    "source": "af6d978bad94c58476334dc1ce693a154f9f7baea3f77409cf7b282b8bd51cf8",
+    "state": "approved",
+    "review": "de0b5c8538a14846d2235a83b23ee7f112cbec30471f05a8a1170fe14bccc25f",
+    "paragraphs": [
+      "En convalecencia"
+    ]
+  },
+  "boot.424478": {
+    "source": "dd9146c921e80b109e44e5cd9323d76da7fdb69c85230132bb8c796e4a1b547b",
+    "state": "approved",
+    "review": "5de500d6fadc23ddbd0bda8dc6e6a986cc55841480185d6d00aed9fcfac4ffc4",
+    "paragraphs": [
+      "Algo no cuadra"
+    ]
+  },
+  "boot.424488": {
+    "source": "e45c438ba59e080a2128db09102cf1fb48579fba06a97657245707fabfce1002",
+    "state": "approved",
+    "review": "99c42996b12576f791226048731e1caf56b21c0796c749345f9a38a7b37f1eaf",
+    "paragraphs": [
+      "Los dos son verdes"
+    ]
+  },
+  "boot.424498": {
+    "source": "a4b89acc71c994a9ab1e37d98091ff7a3dc11d5782c15eb9e0204045f1bf8387",
+    "state": "approved",
+    "review": "336996f548ef10d30c2ab288e30067d5aebf350cb04bd18a7dc9cd1633986b97",
+    "paragraphs": [
+      "Las dudas de Ruca"
+    ]
+  },
+  "boot.4244a4": {
+    "source": "c50be2d6402439468d6028bd6b9e0942d321ebf651348799032824c8ba3937df",
+    "state": "approved",
+    "review": "2a2f663a753a183b5585e79249c8e66b75aa060640603a83d151d534cf2c8895",
+    "paragraphs": [
+      "Trato con los demás"
+    ]
+  },
+  "boot.4244b8": {
+    "source": "cbf9df1032d987930704ca65ba81290c14e7ee5489047f1861e099b5cfbf95a8",
+    "state": "approved",
+    "review": "27dfda89c8124c0d1dc82d28e7655e687fad0e665be80dafd3afad0512e7af94",
+    "paragraphs": [
+      "El inicio del saber"
+    ]
+  },
+  "boot.4244c4": {
+    "source": "1e9bd2c19742030364150dc2613fde74b5b96b2a7663b6f7f83413f048fef6a7",
+    "state": "approved",
+    "review": "5d82a211463aa68edc4a30c20c85ad5cd39df2d2df3e21f035f8be3b6175d14e",
+    "paragraphs": [
+      "Una familia peculiar"
+    ]
+  },
+  "boot.4244d4": {
+    "source": "74379cf2853f82ae4d3cf6b595801b255f7f4e760051d2f7f769fafbe0c72385",
+    "state": "approved",
+    "review": "f50f6ca1b8283f33a4d0337b775435fc61fe83b758edbdbdeeb24d7ab30a1a98",
+    "paragraphs": [
+      "¿Cómo es la escuela?"
+    ]
+  },
+  "boot.4244e0": {
+    "source": "d9a945293e22c15287bc025202a820c4549a26829f01ca4f3fe329d71840d445",
+    "state": "approved",
+    "review": "a3d906427cd9e3a4da7fa1d862b21c7f824f1849817571e3f380f126351e2f9d",
+    "paragraphs": [
+      "Torpeza sentimental"
+    ]
+  },
+  "boot.4244ec": {
+    "source": "b6f6883bc2b71ec614dd163daa2ac5baf2a32435ce638d8a3ac3a82f5d4d56ef",
+    "state": "approved",
+    "review": "84879802a5b7cd36079844c6e2f5560e5d6db74cf16124e741f10ae2b3264e34",
+    "paragraphs": [
+      "Lo ajeno es más verde"
+    ]
+  },
+  "boot.424500": {
+    "source": "6db65f3776d66cfbb9ab818ee7ad2f9fdd3a193586e5b472742d1e69efdf3b48",
+    "state": "approved",
+    "review": "c469a0cbc851d6de27b5bb540d1eb8b0554aaa14a5b96aae8a21ac4d7371a61a",
+    "paragraphs": [
+      "De gorra"
+    ]
+  },
+  "boot.424508": {
+    "source": "060689b07e70521582334359f7e301db3312bafae3b579931ebfb59b4416a80e",
+    "state": "approved",
+    "review": "1c11cf6f4ae5344d598d8f5549b2579648d5dbcbb1d920296adf9d256874fc1f",
+    "paragraphs": [
+      "Rubia, la fría"
+    ]
+  },
+  "boot.424518": {
+    "source": "ebe75ec0dad8e113e250be2b8bc47624c4c9552c3b48cddb05b34c1064e849d1",
+    "state": "approved",
+    "review": "5c939fefaba88c24080bd4da84a515cc65e1eeb964d40023518b3f64af7d6559",
+    "paragraphs": [
+      "Me fascina"
+    ]
+  },
+  "boot.424528": {
+    "source": "d4565b1b6e1e5ce3e44412c6561488ed48e04f6908d5d0865309539b204ec084",
+    "state": "approved",
+    "review": "2e97c3b6bb9dad8b95026f2ad3f3749b1808a5190f6742cc8604f3e51f0b4c6e",
+    "paragraphs": [
+      "¡Quiero ser la mayor!"
+    ]
+  },
+  "boot.42453c": {
+    "source": "51a27eb7556cd1a98eadcdeba8eafbf5e629a7f1d127989a57915c87a4030a2e",
+    "state": "approved",
+    "review": "b36458a55d4c4fe7ef8a0cd9e06e0b5ce7a5a175ab8427a8f16f2c453d1eaafa",
+    "paragraphs": [
+      "Ambos importan"
+    ]
+  },
+  "boot.42454c": {
+    "source": "95b99dfc6dea07a1ea722ebe1e419944b105d421ab351463214b3203e1f6caee",
+    "state": "approved",
+    "review": "4de35985f8e392bee7ec6cd51b42b9aa3eb274cf04584230d989cd2f8f9de235",
+    "paragraphs": [
+      "Amigo de la infancia"
+    ]
+  },
+  "boot.42455c": {
+    "source": "d9b2363e013cb21fa09e73ad9a162cf4c6bd3eeb52eb3b909fa789f119b4080a",
+    "state": "approved",
+    "review": "8ed8242412e29ae595674d8514c83f43c588e2312ff0a4e9d5416eae440b7d0f",
+    "paragraphs": [
+      "Ser amable importa"
+    ]
+  },
+  "boot.424568": {
+    "source": "3170496fa0010d7a71bfff5af9abc0c597be1320fcbce8ed9859871e60dd1e2b",
+    "state": "approved",
+    "review": "aed667605ceab71dea2b25ad13bb5164bbcc53f1f06bf7ca6ef7e6ea4b976ace",
+    "paragraphs": [
+      "Dos chicas charlando"
+    ]
+  },
+  "boot.42457c": {
+    "source": "65c36dfe2c1f85542ceb5e0abaa386ab4032ae3395cd06e26a1fad625b6a566e",
+    "state": "approved",
+    "review": "67815f0ef905209ae4fda09f6347d1dbcb57b4b770abefe2f38ab40810d16348",
+    "paragraphs": [
+      "(Sin uso)"
+    ]
+  },
+  "boot.424588": {
+    "source": "0bf952afde9ecb58f917891a777e359c49f6249f5f6120f8124094dfce6f1e1b",
+    "state": "approved",
+    "review": "a03b77503400bf63f49c97f982a88cefd8d453b92c9fbf51b07973a356af9b21",
+    "paragraphs": [
+      "Preocupaciones"
+    ]
+  },
+  "boot.424590": {
+    "source": "3f1ab1fdc019ee6357a084a12f81a263ecd3cb6cc1a7ff46d8025bbc17c01df5",
+    "state": "approved",
+    "review": "b7e19fda6c84757312dc8c94e1c5ba6de3d8af28bb920e15921664c6ce4d0506",
+    "paragraphs": [
+      "Chat, boquiabierta"
+    ]
+  },
+  "boot.4245a0": {
+    "source": "4ac66eeec60d02769cf3995720400c0a24a78e916d39e6a0ac13fe5535292700",
+    "state": "approved",
+    "review": "1391b30a99b04d7321b1605d34a201eca35a7d9fa215b8ac86b8912486b8db3e",
+    "paragraphs": [
+      "Almohadillas..."
+    ]
+  },
+  "boot.4245b0": {
+    "source": "1f436fd0af6b370a0fa04c1a07b3485ab58b228e4e17997a679670b00f9d67f5",
+    "state": "approved",
+    "review": "9c0ce2f7760a09e216336bf25551f2aa3cad0b1cb2790cb42aa1745cc413253c",
+    "paragraphs": [
+      "Espadachín a mi modo"
+    ]
+  },
+  "boot.4245bc": {
+    "source": "d89f2cc6c2072a4bb1848b589f0273d61fddadce70725bc38f1e14c2a7db52f8",
+    "state": "approved",
+    "review": "9eac4cbbbdc2b912217e0deb7b97e0057992906941c1ed33601af86b50a1c832",
+    "paragraphs": [
+      "Aprende de los errores"
+    ]
+  },
+  "boot.4245d8": {
+    "source": "3c11f4ebf7cb4a7f085ac8284483d3ac12e6c68cc7dc53e5522adb427ae7b8ea",
+    "state": "approved",
+    "review": "8f6a10f362bf32414954d4b3d0d9d52983ceff19cedef79379b4974ed262755f",
+    "paragraphs": [
+      "Los desaparecidos"
+    ]
+  },
+  "boot.4245e4": {
+    "source": "2a2e9dbaeed4329351544182e2215cf18023547c3fb17b14152be67ae66569cd",
+    "state": "approved",
+    "review": "6a365e96fb6274febeea1249595abb92dbc92767762dd46a3195e47100ace838",
+    "paragraphs": [
+      "Determinación"
+    ]
+  },
+  "boot.4245ec": {
+    "source": "cadb77e9e427e2daf5cbd50fe824f08f684c09b4e93bc80583c2874e6d1fdeb8",
+    "state": "approved",
+    "review": "9abdd14a0bc0ab3314eb3a309477334c7ff922b22d4c93d83c0a8bc13453bbda",
+    "paragraphs": [
+      "Si eres hombre, dilo"
+    ]
+  },
+  "boot.4245fc": {
+    "source": "dd88ebca6791c4c5ff05a5b8b9ccc10f2db100a0770e286d5fe2bcd1bf1ad2f2",
+    "state": "approved",
+    "review": "bdb0d18b371b037f09159bfbf84b84837d92fe5403b42700ce1bbc82f756a79d",
+    "paragraphs": [
+      "Instinto animal"
+    ]
+  },
+  "boot.424608": {
+    "source": "313ceb0e3a3d6adecc13fdeb801f41dfd1cdaf23154923cbc90bc94a51eb5aef",
+    "state": "approved",
+    "review": "8570bd2c43198ac39ff472100a03ff58b341e510f70b01232e805a6ed4724ead",
+    "paragraphs": [
+      "¿Debí decirlo?"
+    ]
+  },
+  "boot.424618": {
+    "source": "b168e71fc0f3a43e90601f78dee53683a14d3d235cc88a98b944ba4b0729212f",
+    "state": "approved",
+    "review": "92a3ea4896e48c441cb8de4dbaae1fe5af9a9ed39ed216f62b80541f7e7baa48",
+    "paragraphs": [
+      "Un desplante"
+    ]
+  },
+  "boot.42462c": {
+    "source": "7fa6d29167e86d098fcddfdec96f9ab955de3c2d76516528f74076bf3d43b811",
+    "state": "approved",
+    "review": "616006296c7b2ec7f8b689bbbc4c6d79a5a12032fe211f53a71c05f8f7783c32",
+    "paragraphs": [
+      "Cortar con el pasado"
+    ]
+  }
+}

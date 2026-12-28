@@ -1,0 +1,1202 @@
+{
+  "boot.416df8": {
+    "source": "fddf09d695f0a14d719e8c0b9746361d8b097c852a78c7e4cbc1432213234ac2",
+    "state": "approved",
+    "review": "2f27c293e7fb336e893064d023e5f3436c979a8d2bbe9a35ff74fd81831eeeea",
+    "paragraphs": [
+      "Hechizo: comprime y libera el poder de la tierra."
+    ]
+  },
+  "boot.416e34": {
+    "source": "9cdfea921ed2d83e590c1c530d1220dff9c41cf302b3f17f818c8e6370be3106",
+    "state": "approved",
+    "review": "6496aa3b8c32c6a4575603768581a03ae3b0cf74fdb6c7867389bcbef3a6cf1f",
+    "paragraphs": [
+      "Hechizo: onda maldita de una hoja oscura."
+    ]
+  },
+  "boot.416e6c": {
+    "source": "b25614926df60663bdff35dd847d2fc69789e41e076445dbf5f1609875401ee0",
+    "state": "approved",
+    "review": "e4ed2b856f19728227d68694b4fd0e1de9bb580f74ab814b192b31fe0419a0c1",
+    "paragraphs": [
+      "Hechizo de fuego: dispara una bola que estalla."
+    ]
+  },
+  "boot.416ea8": {
+    "source": "2286e8ac9a2addb10994b2baed3c9ad0d6dead37d98974c138d60eeded75c1fc",
+    "state": "approved",
+    "review": "958a26f6c4adc3786ea475be42892cf5e4a5f1d8b5dffa7cc0bcd09637f9279a",
+    "paragraphs": [
+      "Hechizo de viento: filos de vacío en cadena."
+    ]
+  },
+  "boot.416edc": {
+    "source": "89fd4d393a249292981f3f5b4b3cce39998b22f3ed6d93e2796a4178a8110f8b",
+    "state": "approved",
+    "review": "fe6dd5fb41f6de5dcd58b37798719d3149cf67a4b70827b6834d1430cbe0bc70",
+    "paragraphs": [
+      "Hechizo oscuro: fuerzas rasgan ambos lados."
+    ]
+  },
+  "boot.416f14": {
+    "source": "b3d97958112b7c494f3628dea710a51b1205c16413514b9c55ee665ed34c5669",
+    "state": "approved",
+    "review": "ae68f27e12d80764af249a5950a9df97c357a38dafdba24091be9f804ce0d07a",
+    "paragraphs": [
+      "Hechizo de viento: garras de vacío desgarran."
+    ]
+  },
+  "boot.416f50": {
+    "source": "7eb26029949ae5591b7b088de829f427448abc4087060348c1b36f178063ee21",
+    "state": "approved",
+    "review": "fdcb3058313c1429a3a56fe588c4b0e7ad63b6393641d342d4ac25a83a2a1f95",
+    "paragraphs": [
+      "Hechizo de fuego: ráfaga de disparos ardientes."
+    ]
+  },
+  "boot.416f8c": {
+    "source": "e229b121ca9ca353ae361ed7baa9b56908874f0d6b6086fc5d8e021b4c0942cc",
+    "state": "approved",
+    "review": "721190a183f17b238c96faa56e427f3c26c7ee887aa5254412cd870f31e80e9d",
+    "paragraphs": [
+      "Hechizo de viento: una ráfaga golpea al rival."
+    ]
+  },
+  "boot.416fb8": {
+    "source": "4076bff86c471ae11d5dc7eda47a27961a3bc0198f842bedfe848aeea092b28e",
+    "state": "approved",
+    "review": "a4e071fc86fcb13f11421ecb603cf94d706f2d0ca6720932060ba05dcc309ea6",
+    "paragraphs": [
+      "Hechizo de fuego: disparos ardientes con vida."
+    ]
+  },
+  "boot.416ffc": {
+    "source": "5ba350463de653830f9c11d35b6b51ff0ca7ce7cc87bd6e37c1b81a8351e3c16",
+    "state": "approved",
+    "review": "370951a5720e9a04e8adf50df5e6f32ecba3a5c76b0a51d7fefc5685ffebb4b7",
+    "paragraphs": [
+      "Hechizo oscuro: rugido de desesperación rasga."
+    ]
+  },
+  "boot.417030": {
+    "source": "fcb155ff3eeb40288a44dbde7c4430415d24da54c542cb3495109ff4655dca2e",
+    "state": "approved",
+    "review": "1ea118d89df4f2b069f6a88ed64741d28d5cdc70b292c412dfed203a396b6ebd",
+    "paragraphs": [
+      "Hechizo: crea filos de viento sobre el usuario."
+    ]
+  },
+  "boot.417068": {
+    "source": "639fca1daabb64d6739e75377b89f8387cf7cd27b35142d86c18d0ff812809f6",
+    "state": "approved",
+    "review": "79a79e903ba42549d3f18d6e047954fdb56d065130f6e924058a715844f47666",
+    "paragraphs": [
+      "Hechizo: filos de viento al rival varias veces."
+    ]
+  },
+  "boot.4170a0": {
+    "source": "4ce29f254f4c4a14d4f195084ccb9c05519810d304b644f0afb3a575e28925cd",
+    "state": "approved",
+    "review": "a92b642b2eb922652fbe5bdcdb78549726dd84b54ff1bd8016d7b6168d366937",
+    "paragraphs": [
+      "Hechizo: espadas de siete colores llenas de luz."
+    ]
+  },
+  "boot.4170dc": {
+    "source": "6cbfd97e45a17d7ce43028ab71bbdb209ac95857365c5d6b38f39a8f38bf7eff",
+    "state": "approved",
+    "review": "0d0252a5793e75aec7afb15957431c315a7c194a9b88e1fd43a21c7d05c72b09",
+    "paragraphs": [
+      "Hechizo: arrastra al rival a un abismo oscuro."
+    ]
+  },
+  "boot.417110": {
+    "source": "749ffee439ca1237dff5a3611ef73547694a14dece497d40ae6552cc629df772",
+    "state": "approved",
+    "review": "533a8fa164a50cc5f88e157720b51aae733aeb4da8753181f776108b12adef03",
+    "paragraphs": [
+      "Hechizo: rayo contra los enemigos del frente."
+    ]
+  },
+  "boot.417140": {
+    "source": "21804fd12a59a6bc1a24016123d13257dea35f0196d4c7bb6956ee840198e2f1",
+    "state": "approved",
+    "review": "902d0e7723d190a367f26d13e74184e6c7269efaeeba2d711bcc0ac6099bd1a4",
+    "paragraphs": [
+      "Hechizo: ráfaga oscura contra el enemigo."
+    ]
+  },
+  "boot.417194": {
+    "source": "c77af0024eec30f8680ca6f08ac3b23a813bbfacce1e3ef715ec4f1bb22293ff",
+    "state": "approved",
+    "review": "673b78e4f8602771c9fe07cbe9d9a3181004f76affa8d116109e226ed3a5a28d",
+    "paragraphs": [
+      "Hechizo: lluvia de incontables espadas de luz."
+    ]
+  },
+  "boot.4171fc": {
+    "source": "2eff1af81db3ce0027daa853137f1e7db2ec9b1753c863f0261dba0f8d6740eb",
+    "state": "approved",
+    "review": "179650352c0f204257c59818886f607d57cfecc1968ea687b77e3e9e30e5154f",
+    "paragraphs": [
+      "Hechizo: drena HP enemigo del área y te cura."
+    ]
+  },
+  "boot.41723c": {
+    "source": "5b191bccdeeb841c6304d0a56b19dd15c7b5668f5e620d0d8e3b69040b31e838",
+    "state": "approved",
+    "review": "032c4e5d4e562bb85c6ddb7535246b038ea5eab7a9bab3b2ce42345a39a58961",
+    "paragraphs": [
+      "Hechizo: revive aliados caídos dentro del área."
+    ]
+  },
+  "boot.41727c": {
+    "source": "5d656191c90da69e3dd0f58c5535c0d274d86f21938607de147b5fd817dbb75c",
+    "state": "approved",
+    "review": "b67b64151bd1c9ab0821dd4e71d7ba46d65b176f8780962146e73146bc5dabd4",
+    "paragraphs": [
+      "Ataque físico enemigo -10％ por un tiempo."
+    ]
+  },
+  "boot.4172bc": {
+    "source": "6060f4c6faf6362b499db5f4311900a265e5c36ee662f04098a6b53df2d606e2",
+    "state": "approved",
+    "review": "2e3d0df89f2e319397712b0cbc225f05e5288575963fe14cc89105d6ffd702d7",
+    "paragraphs": [
+      "Aumenta 8％ la barra de Sobrelímite."
+    ]
+  },
+  "boot.4172f8": {
+    "source": "13053ceb79be77acac5b6bf96865855ec6e3bd6759b9c19b5ad6c60665cf9d1d",
+    "state": "approved",
+    "review": "eca5ded2f72b051f79cb8764093ab105f74d66d742f39ed845d7c258f29a18da",
+    "paragraphs": [
+      "Defensa física enemiga -10％ por un tiempo."
+    ]
+  },
+  "boot.417338": {
+    "source": "da3a0336d248615898b1e272c3f0b7eeecdb47b311ecef19e26167cdd77236cc",
+    "state": "approved",
+    "review": "391123612d0055794198a15eb9a86335190826b668c62764d5c627132e7a6d28",
+    "paragraphs": [
+      "Permite romper la guardia enemiga un tiempo."
+    ]
+  },
+  "boot.417384": {
+    "source": "46d772fde731a6700d74c93d96a32abce27ed9a4f5d2b25a80aec8c0954ad692",
+    "state": "approved",
+    "review": "668769e8dd9a01e9438a29ccdbdab20ba05ec5742646f4fa85523d0faff311c0",
+    "paragraphs": [
+      "Defensa mágica enemiga -10％ por un tiempo."
+    ]
+  },
+  "boot.4173c4": {
+    "source": "6fb7e193595d1d343ff0c79a1df36deb0424688ecbab4588446d81aa94a29b37",
+    "state": "approved",
+    "review": "fad1594d84ced78a26e28ea609d2e560784473552931b6e7aec78e7f9b5cbd5d",
+    "paragraphs": [
+      "Ataque mágico enemigo -10％ por un tiempo."
+    ]
+  },
+  "boot.417404": {
+    "source": "cc11f5d955276605358d62735feef5464792ee89d484629eeb82a496de71fd0d",
+    "state": "approved",
+    "review": "5cef45557344dd6e64ead1061ca8f66062060e87a529b3d47742c75c6e2bc772",
+    "paragraphs": [
+      "Recupera 50％ del HP de todo el grupo."
+    ]
+  },
+  "boot.417438": {
+    "source": "c0511b21c70f454186a4ceccf5d00b2d2f60093277d5635464646238553474f1",
+    "state": "approved",
+    "review": "288123c322e4ed2d1ad2a47a000f71e7d0f2e0c96d37372674740954270dabee",
+    "paragraphs": [
+      "Ataque físico + y cura estados alterados."
+    ]
+  },
+  "boot.417480": {
+    "source": "be95fa3ac001502b1389938171eb3de00b850174e89e00957948e86b2fa62d93",
+    "state": "approved",
+    "review": "afec54089f9c06344d4ad6868ca191b66534836d8b4648d25e9da38c3489363a",
+    "paragraphs": [
+      "Ataque mágico + y anula cambios de estado."
+    ]
+  },
+  "boot.4174c8": {
+    "source": "bd57a1712b679cf8f1e11ac385a8ad5da385636f9a5b2295b94f8a4c0fe1dbf4",
+    "state": "approved",
+    "review": "1e90994d3f14d978dadf7f743e10a71bf09e9ad5c44e9fb2982b80bb83b1cb79",
+    "paragraphs": [
+      "Defensa física + y anula cambios de estado."
+    ]
+  },
+  "boot.417510": {
+    "source": "4a7a4526d8ce101d5231e41b5fd39198aea40315851f93c9260233558b9dab72",
+    "state": "approved",
+    "review": "8bb97fac22d0b600fe3f917cf6066d5cc44646bf4954cb92a7e90668c7830764",
+    "paragraphs": [
+      "Defensa mágica + y anula cambios de estado."
+    ]
+  },
+  "boot.417558": {
+    "source": "3adf7d49f63a22967cf3841cc9651cb54d04fc5503a6be2d84cc3941125ab986",
+    "state": "approved",
+    "review": "8d93276b382824938ad7df34ffd523140f37d1a9304eb778ef507e8a7af05f77",
+    "paragraphs": [
+      "Recupera HP poco a poco y cura estados."
+    ]
+  },
+  "boot.417598": {
+    "source": "ac3d20ccdcd667eb13861e9294aa44020ef9e352731046c1e67bebcb4fb50769",
+    "state": "approved",
+    "review": "a9accd460ba635408a75798cc9f47fbf348b9a6e9906b882cf0cf915105be1a9",
+    "paragraphs": [
+      "Hechizo: da algo de TP en área y cura estados."
+    ]
+  },
+  "boot.4175dc": {
+    "source": "d8f92bbd1eafec0049e0a140fd61d365dfc398c769904860deec8b06c8b02a39",
+    "state": "approved",
+    "review": "cb7598f316ac8159d19da25e88e7f15854744abb78b655e68639a38503b0e46a",
+    "paragraphs": [
+      "Sin definir"
+    ]
+  },
+  "boot.4175f8": {
+    "source": "8157d88c6fd2dcdc499adbe9bf5b8c68deaaf3c4b233ec6773d9edad26cda3f1",
+    "state": "approved",
+    "review": "952444d8554fa17672ab9e7cf0ba4606c2b13ceb77b5066d8b831e33d6d5e22a",
+    "paragraphs": [
+      "Hechizo: dispara muchas lanzas de hielo."
+    ]
+  },
+  "boot.417634": {
+    "source": "b21586666a224911aa72ab9b7be7ab181a7c9ff51fb5e907b2f4a38a96fe31a0",
+    "state": "approved",
+    "review": "1ebb323fb5075f6447730f37cf9784d3ee5a945f36e7dbdda3aab02f3c055bb0",
+    "paragraphs": [
+      "Hechizo: recupera algo de HP a un aliado."
+    ]
+  },
+  "boot.417670": {
+    "source": "d14964ad630e2aaf06038fac353e96f9838160939eab5033759ccd0b75f82d7a",
+    "state": "approved",
+    "review": "25130c8cdd34a24293185a142a35363bce4dcce8f569376c74a25fe62b25e164",
+    "paragraphs": [
+      "Hechizo: bloquea casi cualquier ataque o magia."
+    ]
+  },
+  "boot.4176ac": {
+    "source": "1b6d92f694f8c8fe76e7c68b3781944c45f332a6e34a397c385a7feb3f2ed5fb",
+    "state": "approved",
+    "review": "c84eec7c2d14dfcf1c2ef03c167fb1d8791bba72130b3dd87b73191977d70d0d",
+    "paragraphs": [
+      "De prueba"
+    ]
+  },
+  "boot.417740": {
+    "source": "5a68532cad0e4eb9a26037a2d56e1653c6594e43f3edcd6f79498a4badcfbeab",
+    "state": "approved",
+    "review": "f81bb6dd60a3f76d628d72b3a975ec0702b2adb35a46ea0753066d5054064c48",
+    "paragraphs": [
+      "Arte base: lanza un corte volador al enemigo."
+    ]
+  },
+  "boot.417770": {
+    "source": "c48363d4d4b7a61ea6620827cf605cf963be7691d2ab090541b3935f42e71949",
+    "state": "approved",
+    "review": "a3a6438679f9a6174b6b8481ba9d57c4f8b14e372fb8fb91ba333887a9ceb575",
+    "paragraphs": [
+      "Arte maestro: lanza dos cortes seguidos."
+    ]
+  },
+  "boot.417798": {
+    "source": "dde426053fb28def0b98eb8fbbdc0706ed134fdb829275d2d0785a2bf3c7324b",
+    "state": "approved",
+    "review": "33806d9d42201ebbc1ad2ee352cd0f5382735bb03e0993a0de8081de090c7d94",
+    "paragraphs": [
+      "Arte arcano: cortes en cadena y gran final."
+    ]
+  },
+  "boot.4177d8": {
+    "source": "59cabfec5b542f284579d025ec8bff27ebf45fd6595b03fc11fae4c44125676e",
+    "state": "approved",
+    "review": "0fead62cd50e7d2892e305e929c26c8861ee79661e3d8de1ed03e5acd0256d08",
+    "paragraphs": [
+      "Arte base: tajo ascendente y descendente."
+    ]
+  },
+  "boot.417814": {
+    "source": "288e293459e61a6b98db4399646be7355cc376bcf49b8e67360569081bc12405",
+    "state": "approved",
+    "review": "c6c81c42084a021d0fe24d7bbeafa0556056c8daad47fb53be0019557eb614fe",
+    "paragraphs": [
+      "Arte maestro: tajo que sube y cortes seguidos."
+    ]
+  },
+  "boot.417844": {
+    "source": "966b190fb1f567155f26fda7383ec040bb7b5a1fcecdb73256def7e4688a896b",
+    "state": "approved",
+    "review": "af7a43b9a0c4654536f7c7778626de9867cfdf6c661e4bb8ae7b1bda6faa2be5",
+    "paragraphs": [
+      "Arte base: estocada fuerte que lanza al rival."
+    ]
+  },
+  "boot.417870": {
+    "source": "664f1fde8f69dcf8cf59a6104e16e23bd0f1522d18deaeaed21eb89720d7fc20",
+    "state": "approved",
+    "review": "2d3b7283a434eb72d8352574363771ac8c785e553db6b57de3430d8f0baf70fd",
+    "paragraphs": [
+      "Arte maestro: estocada cuyo aire ataca al rival."
+    ]
+  },
+  "boot.4178a8": {
+    "source": "1a51d19d090c968d07ae21e73293f89271282ec75eeccddf2bfa56a37c4fd8b1",
+    "state": "approved",
+    "review": "c84cfb95fa1a1acda521130004f84b09d5e83d4d6be04842d3bf9f3cb660c4c7",
+    "paragraphs": [
+      "Arte base: serie de estocadas seguidas."
+    ]
+  },
+  "boot.4178cc": {
+    "source": "d1549d3038d75ce98fa182725ea1eea18c7a94127ca68be9b50a5a3ec02d8b73",
+    "state": "approved",
+    "review": "422dc62b9e8bfc55ab9f14aba9a34b6e7f5dddb258b246b96ae883af218d59d6",
+    "paragraphs": [
+      "Arte maestro: estocadas sin fin y tajo que sube."
+    ]
+  },
+  "boot.417908": {
+    "source": "2ee17cc25c1bfe29e489f227aca64106d8328487661ebfd7b08ffe89a37c6100",
+    "state": "approved",
+    "review": "67895210a468ac1a83e162198ec89618932da60e3bbd4d4fc9b205d7b6b9f133",
+    "paragraphs": [
+      "Arte arcano: estocadas y remate en el aire."
+    ]
+  },
+  "boot.417940": {
+    "source": "26544a5f404d0c831a6842a62573e1620a06a04e5b9243223e4e614a9c4af12b",
+    "state": "approved",
+    "review": "3309d6c73d75625c61f627f04b91ad7f143f666551e623f04ab214d8a2362aed",
+    "paragraphs": [
+      "Arte base: ataca con un corte giratorio."
+    ]
+  },
+  "boot.417968": {
+    "source": "1999fd53c9b7a1d6fe4e7a43f383f553aadedee8e57e2319e456579a97a25eae",
+    "state": "approved",
+    "review": "3a40af8468341b808387e9ec69abf952558c9ef446f1240ba2cab3f4b0f061f2",
+    "paragraphs": [
+      "Arte maestro: giro aéreo con filos de vacío."
+    ]
+  },
+  "boot.4179a8": {
+    "source": "0cc15706096c4de53e14b309f89854b4c4f749a89a851c9640e7dc7f68521f01",
+    "state": "approved",
+    "review": "b10d31e336b5788d355a357c1a3b001a85a1ab5ad8f46e5ea3c9c745cc97fe2d",
+    "paragraphs": [
+      "Arte maestro: golpe de aura que lanza al rival."
+    ]
+  },
+  "boot.4179d8": {
+    "source": "1244ee4720be02390e336806554eaf39078378a4b63ba5023be924d208db5e6a",
+    "state": "approved",
+    "review": "855d8b9f4433086fe55a06e15ca6bdf9bf84e4ff2b00914bd6bb9552b90bc587",
+    "paragraphs": [
+      "Arte arcano: giro y estallido de energía."
+    ]
+  },
+  "boot.417a14": {
+    "source": "9323bdc84cec9910a16b8e37a406d9b4598af8ef0c7bb71dbb9d69518af5fb53",
+    "state": "approved",
+    "review": "7c32f725520cb4a705cc41be94e87eb2345bc519c080ae736144395cc95d9daf",
+    "paragraphs": [
+      "Arte arcano: salto y picada sobre el enemigo."
+    ]
+  },
+  "boot.417a50": {
+    "source": "983aa495aa5c28e63c36a690443d9eda278f914562044ff234d15c3e70f06034",
+    "state": "approved",
+    "review": "b9028268b08f5c80723555a40db6bb8affcf6792bd209cf7ffe8d04f632bb9db",
+    "paragraphs": [
+      "Combina Espada demoníaca y Espada veloz."
+    ]
+  },
+  "boot.417a7c": {
+    "source": "4f4e7a6005e288bb7282d0320725b422a1c370d327184a7d79ddc8446d3e193e",
+    "state": "approved",
+    "review": "515781478c228ba5c3c66c2e6bcf977052988bd6644f52ec83e58d80fc43945e",
+    "paragraphs": [
+      "Combina Espada demoníaca y Colmillo de tigre."
+    ]
+  },
+  "boot.417aac": {
+    "source": "4f4a13f1f6e9dfdb5f6529cc54e985330d453d6cc1c8e02ce4060e463ce5b8c7",
+    "state": "approved",
+    "review": "8cdb222418998d70cf89ea3b6648674bfaa3a8697b63cd6d4fb1512c38386a7c",
+    "paragraphs": [
+      "Combina Espada veloz y Tajo rompecielos."
+    ]
+  },
+  "boot.417ad8": {
+    "source": "a7458624a7c8fcd8506d60c1e40408a78af80622da8d87a5edb9c3557596e563",
+    "state": "approved",
+    "review": "e88e8d8bac1ac70db876e41f144744956e32def86e267fa06b8341636af37689",
+    "paragraphs": [
+      "Combina Tajo rompecielos y Rugido de león."
+    ]
+  },
+  "boot.417b08": {
+    "source": "644eb6458ce10e98bdd87a4fc9810558482e2004463dfccf1952af60de3eedbf",
+    "state": "approved",
+    "review": "4e19bf9d0a3d3964104df065f25812435fb161bad86564beda2674d143763af8",
+    "paragraphs": [
+      "Combina Lluvia de arena y Colmillo de tigre."
+    ]
+  },
+  "boot.417b38": {
+    "source": "8c3bbfaf084443851ef5d391653c4e3afe4c5fe7330ff3bfa970713e5f928cd3",
+    "state": "approved",
+    "review": "2c761dbcb954fa4a543b687891bb6d8339778cdda3eafb67b59480725c00b306",
+    "paragraphs": [
+      "Combina Rugido de león y Lluvia de arena."
+    ]
+  },
+  "boot.417b68": {
+    "source": "abb9fd3f3d72d03559ecd32ebeaf8445d35308039831c9be446083628958bdf2",
+    "state": "approved",
+    "review": "f6bbb934ef8ff5a0850969bf1faa17c957c8bbf4528f4b0b94da9bdf50dd6d32",
+    "paragraphs": [
+      "Combina Lluvia de arena y Tajo rompecielos."
+    ]
+  },
+  "boot.417b90": {
+    "source": "52b5dd219d77977315832add10b6f956e737bb38061860f1a9f56703f475c94a",
+    "state": "approved",
+    "review": "0028011c0a903f144047a8945f953dd33b5fcaaef6d283f4b23a7adfd3459569",
+    "paragraphs": [
+      "Arte arcano: bloquea casi todo, incluso magia."
+    ]
+  },
+  "boot.417bd8": {
+    "source": "5287591ef0c5e81eb8b4848da67aa1bdd478e70fddc7a3007a753c91065bafd3",
+    "state": "approved",
+    "review": "c3cf8a35bc6e42a62fb3e6a561c1097a15ec7874881d011ea64a1bcf073e4b46",
+    "paragraphs": [
+      "Arte base: serie de patadas giratorias."
+    ]
+  },
+  "boot.417c08": {
+    "source": "1b742360a7b1cfac993848888d19c267353a16ffd6f2b6028de5606019443197",
+    "state": "approved",
+    "review": "88dbce5ed3cc849e26642a8775bb1e022be2be80c52affce5956c11f0ce51bc7",
+    "paragraphs": [
+      "Arte maestro: giro con tornado y tajo que sube."
+    ]
+  },
+  "boot.417c48": {
+    "source": "7d130e9f5b506b2f0faab324fc963ce99086e13371fdacd883c71f382bea7a24",
+    "state": "approved",
+    "review": "1ba98cec84e329ec5d7acdf5d8bfe0faa343596df12f7dcf865efd04f6c1ab56",
+    "paragraphs": [
+      "Arte arcano: cuatro tajos avanzando."
+    ]
+  },
+  "boot.417c80": {
+    "source": "4fca5c794649f21c59d4aee36ec1c88b1750c7a2239f0b0987d7ca7802814899",
+    "state": "approved",
+    "review": "ce3816bc746c91517d191fa9ca253a2e22f333bc4f2e20eb424482b56d3ce1e3",
+    "paragraphs": [
+      "Arte maestro: la espada eleva al rival y remata."
+    ]
+  },
+  "boot.417cbc": {
+    "source": "1cef31474b44f34728e23e784b83967ceef250a2f862f8dea061645f82480134",
+    "state": "approved",
+    "review": "21480a8242c25132ff99795fe590a5f7782b040c1f74fce74c7d231d2bc81c35",
+    "paragraphs": [
+      "Arte arcano: energía en llamas golpea al rival."
+    ]
+  },
+  "boot.417cf4": {
+    "source": "0b56c53e4ac7339ab2c4aa912b2ccd0b949ef0066a5d7d58c0d8047d1dc93a02",
+    "state": "approved",
+    "review": "c425ac969e77ddc77d313cd7f028c7ae000d415380a89b53a43ab8f9eebc4b97",
+    "paragraphs": [
+      "Arte arcano: picada en llamas hacia el frente."
+    ]
+  },
+  "boot.417d28": {
+    "source": "7e849e46f0993bb770a0a1e8c072abb2f7ab2f01c23fc34cf6b38e317c47074b",
+    "state": "approved",
+    "review": "044df85b0e4ea675b874646b4666d0d9930284c217a00c16a5b35537551bfa8d",
+    "paragraphs": [
+      "Arte maestro: patada giratoria aérea en llamas."
+    ]
+  },
+  "boot.417d5c": {
+    "source": "62405fd53c718f6deb63d09390769428b66ff05eb0a6bd102db2aca6f0c7535d",
+    "state": "approved",
+    "review": "f748c49b745b52cda8bb8b1367d7b9f30589e13690294f70709eaac182ab3b3f",
+    "paragraphs": [
+      "Arte arcano: giro de calor envuelve al rival."
+    ]
+  },
+  "boot.417d8c": {
+    "source": "67d33496221b4f643ffb35564285ec12d93f8200ee263839db30952e05643add",
+    "state": "approved",
+    "review": "0d61f5cde55e6fe1892f57da34857a3525b3679d9ecb4a4f2c36a4202bf7dc25",
+    "paragraphs": [
+      "Arte maestro: acumula fuego de cristal y barre."
+    ]
+  },
+  "boot.417dcc": {
+    "source": "c2a5a9f1c6881071a188d1fcc78a9fad93cd74a292b1a30f183e8172d32a0f20",
+    "state": "approved",
+    "review": "784b80f86e991d31f03f9dae420ad6aa107db7e6d61a5d79a4d4795a0d2f07d2",
+    "paragraphs": [
+      "Arte arcano: aura explosiva quema el área."
+    ]
+  },
+  "boot.417e00": {
+    "source": "8db6f767a7f88939229ec495973e344fb3c29ea70e6acb93adc18c00b144f9a8",
+    "state": "approved",
+    "review": "c0c8afcf203f2116d2b17b3ac9ec34db5b6ca53d2f7f3019f91ff5502c1594bf",
+    "paragraphs": [
+      "Arte arcano: danza salvaje de fuego infernal."
+    ]
+  },
+  "boot.417e20": {
+    "source": "97be4e4a7357cbbcca7c5c21864117e4fa9c0bff4ac88d73cf76cbc4d5b66559",
+    "state": "approved",
+    "review": "2a78ff7a7753dc806c59be3596fcc5a8597c30a5a0dc2518f60dde6efb084d83",
+    "paragraphs": [
+      "Fénix carmesí que surca los cielos."
+    ]
+  },
+  "boot.417e40": {
+    "source": "b579b3e3eb12cc86394d72ea3c72b783782716c382b201d2d7dcd453f14326eb",
+    "state": "approved",
+    "review": "89a7bad96a58b9ad95683f362b9628cc38c760e597922084e6e65bc82db81b30",
+    "paragraphs": [
+      "Arte base: espadazo explosivo con gran onda."
+    ]
+  },
+  "boot.417e74": {
+    "source": "535496219bb99c882482697693c4fdf95a21f2a43856f8188d48712248d5cbe0",
+    "state": "approved",
+    "review": "c0b2e2da3818c2f79843a6489808f65ecaad4ebeb647c858c9ad6d99f0da2ede",
+    "paragraphs": [
+      "Arte maestro: golpe de fuego que llega al cielo."
+    ]
+  },
+  "boot.417ea0": {
+    "source": "eb21c9a0b66bdda679c8dc5c29a68c963f9cdc1e69ae9717cf92a49a055605bd",
+    "state": "approved",
+    "review": "0a9d97214c972c4ec6d213759dc20e445e02aee84f4edf0b385622fa5e3c1d42",
+    "paragraphs": [
+      "Arte base: tajo que dispara una onda de vacío."
+    ]
+  },
+  "boot.417ed8": {
+    "source": "3ffb84c8c677ce51f0b2e3f8863bd6efdcb35b01f86304f02152121a7c556760",
+    "state": "approved",
+    "review": "8cda8c295dbaaf880984d8be0329bf4561a3f0bf1549637924514c1a1b0e1c32",
+    "paragraphs": [
+      "Arte arcano: estocadas de luz perforan al rival."
+    ]
+  },
+  "boot.417f04": {
+    "source": "f98aa66e22bb15f7086e979cdc35e1e7958d7b7211627b0d078264d9acd62ca0",
+    "state": "approved",
+    "review": "bd2436e6b92b0352e6d2cce90d5decb2e5a4a262fd4fb0d654e3da2a699596fc",
+    "paragraphs": [
+      "Arte arcano: reúne y libera fuego de cristal."
+    ]
+  },
+  "boot.417f34": {
+    "source": "7b5dadc32772c7224b449f911e00b55c745704583a7dda1725cc9f39992b27b2",
+    "state": "approved",
+    "review": "9db10a102cfe05769eddf625bddf0a0d4bb7ba39d2dcf9cdfec3f397ad202533",
+    "paragraphs": [
+      "Arte maestro: estocada que lanza al enemigo."
+    ]
+  },
+  "boot.417f64": {
+    "source": "78e49d0700728e5c589d05662a86e1140155526031b3f726696b0962283fc9f6",
+    "state": "approved",
+    "review": "55715d31cfdd0769687aedf717040262e690c6ef0e51d8a2aabbb993bd3db115",
+    "paragraphs": [
+      "Combina Lluvia de arena y Espada demoníaca."
+    ]
+  },
+  "boot.417f90": {
+    "source": "9817ca603142efdfd55512c5678c2eff5b49d6bb736d96e72b480ff0aa552a9f",
+    "state": "approved",
+    "review": "9ae5f6accd3f314f7e4736ebfa43dbe1f089a13a5ab79506203a0ce81cdfa1ed",
+    "paragraphs": [
+      "Arte arcano: cadena de ocho tajos alternos."
+    ]
+  },
+  "boot.417fd0": {
+    "source": "5d21fc63a16093372a76929a39d31ed8fb670bd4d8a38fa8e7f0dee3d115f498",
+    "state": "approved",
+    "review": "ecc8b128114bb47f4aeda15677b5b0b2effe2e5c306b3949776fe9a97bf15286",
+    "paragraphs": [
+      "Combina Lanza de luz y Colmillos de tigre."
+    ]
+  },
+  "boot.418000": {
+    "source": "8c2ee400e8ca3a85df18ad9273c4bab0fe436afd45d39fd307cb61f2862a9a1c",
+    "state": "approved",
+    "review": "537f15528c6aad8f895d791d94fa98f4e85793fd53549842e28753f791c3ab87",
+    "paragraphs": [
+      "Arte arcano: eleva con el filo y gira para lanzar."
+    ]
+  },
+  "boot.418044": {
+    "source": "addea0d8e3c690349aeab6bcef6ec47b3abb8c6d3b1de4bcff73074ffe5604c2",
+    "state": "approved",
+    "review": "d3f651f587f1ccd4d4ab107ee3e751401ea5d9daea2cca820f8e96ce3b84263f",
+    "paragraphs": [
+      "Arte base: lanza un puñetazo al enemigo."
+    ]
+  },
+  "boot.41806c": {
+    "source": "3a379e9f08f4929472724d3997494c9d02936a8328810234989a01174faa8e57",
+    "state": "approved",
+    "review": "ff872263e356aab62a635bd782b463d865244757ac88a887c6559452f8d27215",
+    "paragraphs": [
+      "Arte base: dos tajos, abajo y arriba."
+    ]
+  },
+  "boot.4180a8": {
+    "source": "d6fc4c3fd2729f171d0d2060768096092c1009a1405543316fcae08e026622ec",
+    "state": "approved",
+    "review": "25d107307d2533abf076475f669b5255265810ba579c26992ed7192261fb5553",
+    "paragraphs": [
+      "Arte base: palma que estalla y lanza al rival."
+    ]
+  },
+  "boot.4180e0": {
+    "source": "8cba7d1e05e3b87dfbb8366df1163680f03c3e269485801574ed47e0d2a39080",
+    "state": "approved",
+    "review": "989ecad2809b1c4516b8c08e833eca1d94350206efcf5a4bc2ac970f89afef0a",
+    "paragraphs": [
+      "Arte base: estocada y puñetazo ascendente."
+    ]
+  },
+  "boot.41811c": {
+    "source": "12d188c65ab21086b5938c2ada8ffbf35b91c67d4920e7d5083f4e93127d359e",
+    "state": "approved",
+    "review": "52fdc8c1fd40d4fb4e52dde1b4d0bec24564ef4ff0d06b527790748614e91815",
+    "paragraphs": [
+      "Arte base: sube el ataque por un tiempo."
+    ]
+  },
+  "boot.418144": {
+    "source": "240bdc049a5faa79e5f9e9630b8b280b7ffac45ecb45f222124201663df812e7",
+    "state": "approved",
+    "review": "c63a10fb5971ecce952c9cc4f9482b67f68b4731373f2a005339e51296bcc2af",
+    "paragraphs": [
+      "Arte base: golpea girando el arma con impulso."
+    ]
+  },
+  "boot.41817c": {
+    "source": "a3152599fe027738cc6ef97aeb9dbe9db07807bfc8fd17d76f56a8aeec730440",
+    "state": "approved",
+    "review": "db3fe73c2e33bdf1468eb5d0fdf22447b6f6eb40057993ae9394e555ad57e5ab",
+    "paragraphs": [
+      "Arte maestro: giros de arma que lanzan al rival."
+    ]
+  },
+  "boot.4181b8": {
+    "source": "03550fa5c3b6b18b41a66511c811e0a426c566fdaa5c3f21d41e4b912e866bc3",
+    "state": "approved",
+    "review": "153b65daafd1d47726f6551db829c487047da135c0e85ac68766d72ac1c67817",
+    "paragraphs": [
+      "Arte base: patada que cae desde lo alto."
+    ]
+  },
+  "boot.4181e8": {
+    "source": "c5f844fc815b00acabb950934da9618fc3956572c79bfd3bee5d2e7ebbc4bf83",
+    "state": "approved",
+    "review": "b60ca8e21b1b2287497501f42ce6a69795f09374018ddb23bcc74c39e408d3a0",
+    "paragraphs": [
+      "Tras Patada demoledora, tajo ascendente."
+    ]
+  },
+  "boot.418214": {
+    "source": "3fe3f11d8a55eaed449ffff38331d5d957bb0d8f7fb1bdf126c4b58ad49eab4b",
+    "state": "approved",
+    "review": "27ef21d1db8ea53d93c40fc485d18a6b039e4a2148852d6d20a97e672b3410a7",
+    "paragraphs": [
+      "Une Patada demoledora y Embestida perforante."
+    ]
+  },
+  "boot.418240": {
+    "source": "53e6430011b33abf303fe1c29725cc040ee66b344d575ffa4c44e14531684ecb",
+    "state": "approved",
+    "review": "f06b2c175b1c61b1325a6e415b15a7a9829dd16e8ff7a2e6f66774ea1e929656",
+    "paragraphs": [
+      "Combina Patada demoledora y Palma furiosa."
+    ]
+  },
+  "boot.41826c": {
+    "source": "3240c8be108eda6c7a695851d1011691cd609f2228b86fe88b4785e0b6999250",
+    "state": "approved",
+    "review": "97845906de3a92765d71991a992f4ace9c1dc419aafa1460a06a4b80bb34094e",
+    "paragraphs": [
+      "Combina Embestida perforante y Palma furiosa."
+    ]
+  },
+  "boot.418298": {
+    "source": "d9606e26722cfa9a9cd3efbbddbedfa83c6f06a899756a254965e032db77ebb0",
+    "state": "approved",
+    "review": "07217779cbd9893e772ed6cc5ddd7b7bdca753cd4d5cf8af20a04ab799ec8ee5",
+    "paragraphs": [
+      "Combina Doble colmillo y Patada demoledora."
+    ]
+  },
+  "boot.4182c4": {
+    "source": "af21e547452d027b15d5138039856d2d7d1aed0b566e6f486024567c39204cc1",
+    "state": "approved",
+    "review": "c6f4c83736576267bd6644d8fc65c8e7d044626f54602fdffc19608f56b18ee2",
+    "paragraphs": [
+      "Combina Doble colmillo y Embestida perforante."
+    ]
+  },
+  "boot.4182f0": {
+    "source": "987114d2855024c072ca27df85b78b37869019395f0d4a82b5a78f49575a6b39",
+    "state": "approved",
+    "review": "76b14fe1a3fa6d9a14fc96183b2b692ae19f621f1da13d0b311635bbb7efcbe0",
+    "paragraphs": [
+      "Combina Doble colmillo y Palma furiosa."
+    ]
+  },
+  "boot.41831c": {
+    "source": "2b62ba930f151eec60eddf25dba870610b75e19fcde9b67b3d1ae8383dea3dd6",
+    "state": "approved",
+    "review": "4327847d31a5d1db2672b0e09a66fa380b5539a37d97b04ae5d7a791b33c6e61",
+    "paragraphs": [
+      "Arte arcano: rasga el aire y lanza al enemigo."
+    ]
+  },
+  "boot.41834c": {
+    "source": "e4789c57879ad7cea4b20e800230c58697471ffcac6ad6e570f262a9b51ed4c3",
+    "state": "approved",
+    "review": "471d46b2172bb9f286979a046860d226c5442d8fe24ad6dc65be21122d158354",
+    "paragraphs": [
+      "Arte base: se mueve y ataca al instante."
+    ]
+  },
+  "boot.418370": {
+    "source": "903de6170aa05b83acc06c5b261e6f8d791d13f9c6a57a2914e766165196cee4",
+    "state": "approved",
+    "review": "8fdefad49d35b641038ea38d9d508fadfb539be17b590eb308c87aab8f7ec85b",
+    "paragraphs": [
+      "Arte base: estocada que derriba al enemigo."
+    ]
+  },
+  "boot.4183a4": {
+    "source": "32a18a8bd811b7d08ea00be8a2422ccbc8db63ea7017578302c7728329ae9764",
+    "state": "approved",
+    "review": "6be8a0531a4e9330e972e1eed767960b4f70543e970794384a69f8318daa2355",
+    "paragraphs": [
+      "Arte base: puñetazo que lanza al enemigo."
+    ]
+  },
+  "boot.4183d4": {
+    "source": "6b6b73957ed0024d92b4b6e868219ddac07a1b1c30c161c8a97a8e09886fc1e5",
+    "state": "approved",
+    "review": "db8d43d8868fd1b7e1d694eb4a226d3547bee07a895cc3b5dc6b4bdbf6e70b46",
+    "paragraphs": [
+      "Arte base: ataca desde arriba y se aleja."
+    ]
+  },
+  "boot.418404": {
+    "source": "9a5bcc2b237d172af8870f3d5ae2e16e7598b5f9d2786c7146e5fe352011520e",
+    "state": "approved",
+    "review": "1e50b6b6a481d3a16295fa21a41d84d2983556d661a5e8f457138b2903ec8745",
+    "paragraphs": [
+      "Arte base: serie de patadas rápidas."
+    ]
+  },
+  "boot.418434": {
+    "source": "8ba31d95f81765ede30e1b8061845dad2f34267837de8dc517aff67132dfdc96",
+    "state": "approved",
+    "review": "4bac10db25402449510a6be04310ae370be7ae2fd50d1ef036f7b6b5f5490b8d",
+    "paragraphs": [
+      "Arte base: patada hacia atrás atrapa al rival."
+    ]
+  },
+  "boot.418464": {
+    "source": "45a16e059b56ff738c2691f1985eaab3420736cca49b788c81effb53b0e0153d",
+    "state": "approved",
+    "review": "f2158fb3fda54a6648fb5e73e48291efd73cc34edcc32fc9084411164e4e78d3",
+    "paragraphs": [
+      "Arte maestro: lanza dos puñetazos seguidos."
+    ]
+  },
+  "boot.418488": {
+    "source": "c2c3c142e1be604b73e0581e79a9521d040a71a5f5d859b640d5c6c7349abfce",
+    "state": "approved",
+    "review": "f6cf73d38d7faf9dba0e2ea9f6186beb4afd380975ecc9028c74a1096cab83c7",
+    "paragraphs": [
+      "Arte base: se acerca y lanza al rival muy alto."
+    ]
+  },
+  "boot.4184b8": {
+    "source": "9244c5f999093b1df0504bdb4e13cd2a0301c1f0c477a0343a1403c538153259",
+    "state": "approved",
+    "review": "673fbc2de5c743fe149db2156d67ad1535a8eb223a6f45fa0919f277c194ef3d",
+    "paragraphs": [
+      "Arte maestro: se acerca y encadena golpes."
+    ]
+  },
+  "boot.4184ec": {
+    "source": "203fc479312a6f8c8c31a195d9d50e687c8b659279ec9113525e08fba759176a",
+    "state": "approved",
+    "review": "74503747e85459028d0285d0550e703ec73b343e278da8f3bd8375ae01ee80ee",
+    "paragraphs": [
+      "Arte arcano: patadas seguidas y derribo final."
+    ]
+  },
+  "boot.418528": {
+    "source": "9efe17e6f4ea42e656e82832627f8fae820034261bc5e6b81c8c8b94c29ab386",
+    "state": "approved",
+    "review": "a006355fa3a311ff8ebbfd5468de1508284c553854d1fe33476f2aa079c96807",
+    "paragraphs": [
+      "Arte maestro: lanza a un caído ligero o menor."
+    ]
+  },
+  "boot.41855c": {
+    "source": "bfd2b29f9f22a240851012d6f7d26b882c629074702280ca139aac5d154e42e0",
+    "state": "approved",
+    "review": "6fc19853e3a5df19a60e4bbf50b2ee7ed3524c1e586443786ea4246d2490752d",
+    "paragraphs": [
+      "Arte maestro: lanza a un caído medio o menor."
+    ]
+  },
+  "boot.418590": {
+    "source": "a454f3c98720810c3a1be318a1e03baad095c07efa4d994401f483a0ebbbe97f",
+    "state": "approved",
+    "review": "f40fead8d5f6470642a3b712eac05baf52718d6ea1cb89a137d6bfe2f105d7bd",
+    "paragraphs": [
+      "Arte maestro: lanza a un caído pesado o menor."
+    ]
+  },
+  "boot.4185c4": {
+    "source": "aa91124c352ea37c44b05f10600c0f835fcc04a78e5e8723a37ea82e08674e75",
+    "state": "approved",
+    "review": "6cdfa1aa3b19d256af990c951cc5262a64daf431c553859225f1800de761e0d4",
+    "paragraphs": [
+      "Arte base: lanza a cualquier enemigo caído."
+    ]
+  },
+  "boot.4185f4": {
+    "source": "9e513ca89d7eb470d5ff4ee4164d3b4d0c7d621bd691e5b8eec3327945f853de",
+    "state": "approved",
+    "review": "79de50f5a45119849d916329175e55b203a4b71015e5379939b477ce65bcce52",
+    "paragraphs": [
+      "Une Puño demoníaco y Puño dragón fantasma."
+    ]
+  },
+  "boot.41861c": {
+    "source": "f505999f671b691122f38fa9ccec0ff74504b8a6db90ed8edf52013942deddde",
+    "state": "approved",
+    "review": "8ec520ea90bc337b2bd7c827bf9262390bde36a6d5fcd5405b39c6fc5f966943",
+    "paragraphs": [
+      "Arte maestro: golpe de alma que derriba al rival."
+    ]
+  },
+  "boot.41864c": {
+    "source": "6037b9de227635d73a74ca2671d1c375b4f2b60670e789949160fe7ec1d7e6b4",
+    "state": "approved",
+    "review": "02d7d85631051b976eca137c1b4444c953025bd26e6ecb625a41c87ff0aad8c8",
+    "paragraphs": [
+      "Arte maestro: estocada que para y alza al rival."
+    ]
+  },
+  "boot.41868c": {
+    "source": "ee08a98d91acfeee6289cbca13f2a1f25e87e1b4bce15605fc79c566b342b611",
+    "state": "approved",
+    "review": "485ae4704169fe2c0647c54c170627510b851a10ea31bc8af35dc70bdef1a36d",
+    "paragraphs": [
+      "Patadas de golondrina + Puño dragón fantasma."
+    ]
+  },
+  "boot.4186bc": {
+    "source": "d6a8a30ff7d92b54e77e1465132f1efc89c25acdf21c90d79666721286748532",
+    "state": "approved",
+    "review": "9851fec8a25eba8e8868fc9d8944723540b87f5187c64a753e68a958d8225bc7",
+    "paragraphs": [
+      "Combina Triple patada y Patadas de golondrina."
+    ]
+  },
+  "boot.4186f0": {
+    "source": "f20d0d523e84a5a24113afc80eb1e5a9abf02214eebf1da5af1012c605ef4981",
+    "state": "approved",
+    "review": "6f91ab96f50cb63b17dbcca4e5a60bab169550f7693d8550cf22e74a5e17105d",
+    "paragraphs": [
+      "Une Danza del torbellino y Géiser de dragón."
+    ]
+  },
+  "boot.418724": {
+    "source": "e42cef9aa1a7dcccc14a3d0e31810f1a8f36478368d6e57d8399683680ca15e5",
+    "state": "approved",
+    "review": "d251d8f22d24a42c190d2378c5a56bcfdb66acfc3fba9f742b6e0dea44d44bc2",
+    "paragraphs": [
+      "Arte arcano: gran onda de choque que perfora."
+    ]
+  },
+  "boot.418750": {
+    "source": "d4027483f35149118eed48d49f07b1697fc7ec2221016ae43e04bfca082761f6",
+    "state": "approved",
+    "review": "2641a57194568b7b3646699493db8f8147d73634da72bf2e8dcd8c7604b72800",
+    "paragraphs": [
+      "Ráfaga del dragón + Puño dragón explosivo."
+    ]
+  },
+  "boot.418780": {
+    "source": "8595c54c9cae2fc0ab2040b301b7904994662ddfaae3e279c621dd5e2b4c763d",
+    "state": "approved",
+    "review": "0fea75c4ce60f1b5c22eed1fda2f0e838a06fcb148069cc89039470479dec1b8",
+    "paragraphs": [
+      "Arte arcano: estocada y aura de león que lanza."
+    ]
+  },
+  "boot.4187b8": {
+    "source": "031bbe28456ce75c2b4d5a9be77d6fd75de5ab3311c9f363d08a46e1b23641d5",
+    "state": "approved",
+    "review": "37b761fd0f92d4451c454ccec5f86b7da3e70735809b57687804e976c3c40a11",
+    "paragraphs": [
+      "Une Danza del torbellino y Patada explosiva."
+    ]
+  },
+  "boot.4187e8": {
+    "source": "2471a664b8d893cd17777f9febbdcf6b06cc13cd48263aade32b375903683a04",
+    "state": "approved",
+    "review": "3c866c7318d551496021d2f83af599afcd3e47d8253be5b91bdcbc4a5cd9f7d0",
+    "paragraphs": [
+      "Arte arcano: alza, baja en llamas y derriba."
+    ]
+  },
+  "boot.418828": {
+    "source": "6106407090f305b39569f588ee7e9784e67fbd6a0323bc621116feafffb75251",
+    "state": "approved",
+    "review": "bc17cd9dc1a64f08ec88159b64871035dbffcb54d74368f94742eb8477343a0b",
+    "paragraphs": [
+      "Arte maestro: gran onda de choque al frente."
+    ]
+  },
+  "boot.41885c": {
+    "source": "9ac78a3371392c12e46ead24ac94915a03a9502ad654a11b0fef70c78902ced0",
+    "state": "approved",
+    "review": "a89914b8aa68ff2129b1d494c0782137f6951ffea2048b4b69e8bb0a2cf9e58e",
+    "paragraphs": [
+      "Arte arcano: giro que sube y estocada final."
+    ]
+  },
+  "boot.418898": {
+    "source": "4e78bd81bbbd2a90f9fd3074bad97690aa357f9229f28d033ea2de8c5ab61bd8",
+    "state": "approved",
+    "review": "ff12bfcb5743144df455967c46c9b4340f4ac87d07942e1bb882bd5a2f55f23e",
+    "paragraphs": [
+      "Arte maestro: estocada con descarga eléctrica."
+    ]
+  },
+  "boot.4188c8": {
+    "source": "8de82cecc42f2c9550b7b6f5e06568b697b954e232adcf475a426c13ae2b97af",
+    "state": "approved",
+    "review": "4668e9f21f95ef82ec1e8e2985ac1b0c85e19a5dc1edd18d754328127b4e5720",
+    "paragraphs": [
+      "Arte arcano: estocada de viento y un rayo."
+    ]
+  },
+  "boot.4188fc": {
+    "source": "51a9678947c9f5a5f9727075c16f024445e7902e22cb1e591d311bd8f344d296",
+    "state": "approved",
+    "review": "ebda098df2124f812572bfcd00dbaa32c039626a30db8be58b57aa2d32fa5f7d",
+    "paragraphs": [
+      "Combina Espada demoníaca y Lanza de luz."
+    ]
+  },
+  "boot.41892c": {
+    "source": "951cf6492e989f7109b0c2751b7d006ee85fd84ed4130c56ed33af0d0a37acf3",
+    "state": "approved",
+    "review": "a9223a13fa953365b3c32fa2e7697f0f3e9790129603c88656f3af854aa77010",
+    "paragraphs": [
+      "Arte arcano: orbes de luz se alzan y golpean."
+    ]
+  },
+  "boot.418964": {
+    "source": "112c649b888123318d4780b52dda81964f245433fa958dc8688846a3bb91698a",
+    "state": "approved",
+    "review": "c7acdede70cb24bc92d3bbcf81d9a1daab666984aacd41b43487826f8ed5d976",
+    "paragraphs": [
+      "Arte base: consigue Gald de alguna forma."
+    ]
+  },
+  "boot.41899c": {
+    "source": "96c85fc100d30038ddb6d24bf6f09c88028319795c46e9355e270eda5bbc8782",
+    "state": "approved",
+    "review": "c1ad08695a1be94aef4271e37451a0396a1c9832a247a44b00bbd813691927de",
+    "paragraphs": [
+      "Arte base: tajo que sube y estocada en el aire."
+    ]
+  },
+  "boot.4189d4": {
+    "source": "bd224b2642fdd0eaf40087daec7b5c9a2993539e086f890320d8a1ad3657beeb",
+    "state": "approved",
+    "review": "dbaff80048dc731262089e56fbd4e6381ffdbe7df6b390f06bf1a3b1207b4968",
+    "paragraphs": [
+      "Arte arcano: estocada veloz y corte en el aire."
+    ]
+  },
+  "boot.418a1c": {
+    "source": "40280a6e70ca6db973ad8e1e0c5148e4d685803f75a9a712a9aaccc089ec5941",
+    "state": "approved",
+    "review": "fcf0df55bffa61d94dc11b06226e7042d355fc7f491e1911ede0081fd00da332",
+    "paragraphs": [
+      "Arte base: puede robar un objeto al enemigo."
+    ]
+  },
+  "boot.418a5c": {
+    "source": "c2067ac2537bcceecc81649e54c34bcf0f9836e2d7d54ecf8d93785c96e32efa",
+    "state": "approved",
+    "review": "bab78f6effb2e2296bf207c8e66963574d78668bf70a3fc07ec38ad9748bb3ae",
+    "paragraphs": [
+      "Arte arcano: teletransporte al aire con brillo."
+    ]
+  },
+  "boot.418a94": {
+    "source": "a9b60b45a1fe23108721536a329122371db5bc6207b873af0726ee30feefd92e",
+    "state": "approved",
+    "review": "b46afaa589185b98b2a04454441eaf4d4464f63d7c1e1fa65234704eaca8b491",
+    "paragraphs": [
+      "Danza de espada: tajos pintan una rosa carmesí."
+    ]
+  },
+  "boot.418ac8": {
+    "source": "6242584700624dcf827d3faf0d0985b1677e51959d2d1a815ab9b68e3ecc4d3b",
+    "state": "approved",
+    "review": "7ccfe006d5c7419ff42f7774d2146bd9c9747005fb21b89c1348c015175f9878",
+    "paragraphs": [
+      "Arte base: barrido que crea una onda de vacío."
+    ]
+  },
+  "boot.418af8": {
+    "source": "eaa185f41a88ec3efba88491bf1fed9a3d50abde1aa487b7069d4b9791e04fa9",
+    "state": "approved",
+    "review": "355c31bb9832674d93640bdb62c93713841329edb9071da4946f7f841423d365",
+    "paragraphs": [
+      "Arte base: estocada con el mayor alcance."
+    ]
+  },
+  "boot.418b24": {
+    "source": "2860f9db223b56e68a8f61e1e08e16a1b7166b7d0d919e439fec75bf48f73b01",
+    "state": "approved",
+    "review": "b78e159f3f7a20382137739a0170eb2b29790a7f2ea0ef90f47e5d450064c3f8",
+    "paragraphs": [
+      "Arte base: crea acero y golpea a ambos lados."
+    ]
+  },
+  "boot.418b5c": {
+    "source": "4f12e0dca982e36147b99b400092adcf015def39fb7561142fd68db3f8baa0ce",
+    "state": "approved",
+    "review": "f881faeeb47867f71d7d521873f17da8c95b4a3fae7e68ae745a5dc149070d34",
+    "paragraphs": [
+      "Arte base: embiste girando la lanza a los lados."
+    ]
+  },
+  "boot.418b8c": {
+    "source": "b1374850cec47d50c261755d8807022a86844698973d6dcffd6f4132f789017b",
+    "state": "approved",
+    "review": "ada2a9b567c43a1212cf064133257f95e355652f007b67ab350c0f415b19ac32",
+    "paragraphs": [
+      "Arte base: barre hacia arriba y añade un rayo."
+    ]
+  },
+  "boot.418bb8": {
+    "source": "9d7cd835170e9a2b8aa38c16d6e9c416df2a7ceb0115c09e27c9f32ae760501d",
+    "state": "approved",
+    "review": "8109d592fe185704a5c9b4578e6953271643d48397235e7e5694908c4970eb6d",
+    "paragraphs": [
+      "Arte base: alza, golpea en el aire y derriba."
+    ]
+  },
+  "boot.418bf8": {
+    "source": "4774c3914b3c2bc460d2d0eaaf05b3d4d30d1c7ed042203dc22d27cb6c01cb3a",
+    "state": "approved",
+    "review": "58bea1108740b29843cfe9bb06642990b034abbaf3972c041393d41554078982",
+    "paragraphs": [
+      "Arte arcano: giro de vendaval cortante."
+    ]
+  },
+  "boot.418c2c": {
+    "source": "b3df5b4e8c3cc0a1c7f470c0b0a3a238d1df36ad34f4fec6d9e6b9b0dfd9cddc",
+    "state": "approved",
+    "review": "3e74b156a09d2169dda394c5fd9847f7fd19e82de111b495ebb7c6a91882aff5",
+    "paragraphs": [
+      "Arte arcano: clava la lanza y crea un torbellino."
+    ]
+  },
+  "boot.418c64": {
+    "source": "1b0fc74cff2efead2530565b57652df48dadf4af1d5203ce820b1a0190ae6f3b",
+    "state": "approved",
+    "review": "8384d24b93dd82776fa5ae91c91da2eeb29add9e922c650b9204316a7c4a0e50",
+    "paragraphs": [
+      "Arte arcano: ondas de vacío en cruz."
+    ]
+  },
+  "boot.418ca0": {
+    "source": "c3b0efe50c5f47fafcd799c5dc95488236b37ac879ea0226cb48437212d4f8c5",
+    "state": "approved",
+    "review": "23947057ba9fbab7d65ad8d37858e64e81e880a82e0751cb343f7f59bd4c43bd",
+    "paragraphs": [
+      "Arte arcano: corte, barrido y rayos alrededor."
+    ]
+  },
+  "boot.418ce0": {
+    "source": "59ee24dcbb7e581dc1e7c224d62504f8224992a78c0e2deeb285e20db92e4a91",
+    "state": "approved",
+    "review": "db48eb555b51baf04224f8c1fa3515fff44c38fd094e27169051e3cd08cd0ac3",
+    "paragraphs": [
+      "Arte arcano: Lanza devastadora alza tornado."
+    ]
+  },
+  "boot.418d18": {
+    "source": "150bc290ccff09b3622893cbbe7988c61ba105ab418b68f945157b0f163356cc",
+    "state": "approved",
+    "review": "b53efc1bf6a0c580118a3211a111b20069d248bf9bd590f25b9738816067ffec",
+    "paragraphs": [
+      "Tras Lanza atronadora, ondas adelante y atrás."
+    ]
+  },
+  "boot.418d4c": {
+    "source": "f20f78c2167443253d6601434aad414200086f51037fb4c5603e580523bcadcd",
+    "state": "approved",
+    "review": "a5fe7d48472795bf2fcf261d8b45226b6025fe32da6385bdcc7930fdd1c7c519",
+    "paragraphs": [
+      "Arte arcano: lanza a uno y pincha al de atrás."
+    ]
+  },
+  "boot.418d88": {
+    "source": "76c102013425718fb43b475aaad38d5e4bf07c34f86eae24b08b670a0fb2b4e7",
+    "state": "approved",
+    "review": "63a796d69ca89335e49ad0938f67de570d5e81494319fc6f7ed4e8466065a426",
+    "paragraphs": [
+      "Arte arcano: estocada y lluvia de rayos."
+    ]
+  },
+  "boot.418dc0": {
+    "source": "f2204398683b7c8a3dd767cd0fea0cd408bc27edd1b1c1b6f7699006e951a40a",
+    "state": "approved",
+    "review": "ab5a9ef009dbab88c23cb04a651b9d0022a36d42235de090d16a7464152249f1",
+    "paragraphs": [
+      "Arte arcano: eleva, pincha y golpea hacia abajo."
+    ]
+  }
+}

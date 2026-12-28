@@ -1,0 +1,458 @@
+{
+  "boot.41e700": {
+    "source": "0196686a9f543ed43b5dee74914ff4795f17d237e981b6b6a96e5a1afa8a53a9",
+    "state": "approved",
+    "review": "703c27c28b8dac7e21e831d017c5d07795d940f7471a50b487fe16b245ddf15e",
+    "paragraphs": [
+      "Combate libre"
+    ]
+  },
+  "boot.41e70c": {
+    "source": "113ab38f9cc3139d5a69fdb0c9f4e0225a2167cd920b9e8d816da9b40a60c564",
+    "state": "approved",
+    "review": "18e28f2b99bb55fbd0baaa3c8a3371f2ed9384cd30dede5da931b7aa33f402cb",
+    "paragraphs": [
+      "A toda potencia"
+    ]
+  },
+  "boot.41e718": {
+    "source": "34832739e612692cd6d8c584333ad5127d694e19cbab01898e098e021f02e922",
+    "state": "approved",
+    "review": "0439a58eec853cccfc8cdaf6f386721bf01aeafba7195539ff3b185fc5645c5e",
+    "paragraphs": [
+      "Cuerpo a cuerpo"
+    ]
+  },
+  "boot.41e724": {
+    "source": "d8d4047acf1d43cda3e661829eed9172786867f5353ff795c9f5fd7d6d64960a",
+    "state": "approved",
+    "review": "e0d8b496bbc7667e70fee4b1199febb3df7e4c7ce5048db054566b037d864fce",
+    "paragraphs": [
+      "A distancia"
+    ]
+  },
+  "boot.41e730": {
+    "source": "9b2ca1222b3aef50354a59cbe03b2f205f0f2b92f87583e567e0d1f9396b97c3",
+    "state": "approved",
+    "review": "e98595e6424c2b8cd1a430f1abed51061397eb4f3c400d8c5c2014e16bea3b0e",
+    "paragraphs": [
+      "Apoyo"
+    ]
+  },
+  "boot.41e73c": {
+    "source": "f5c3b04ee028b661129e3e66f472e9e8a99fe36d9c4b7b357e844afebe6e3f87",
+    "state": "approved",
+    "review": "eb9880bdcfd6e033d993d3da857b1f3a5c6e3f50aa457b17e596b9fbcb01e058",
+    "paragraphs": [
+      "Defensivo"
+    ]
+  },
+  "boot.41e748": {
+    "source": "f23059e28cb205f87c9495dd8756a93b3d309b8ca827212206cc0c1263510bc9",
+    "state": "approved",
+    "review": "d32cea89b86a6f7d4e21578a3f6567e2ea25ec5b8d555defd65ba9d5aba48da5",
+    "paragraphs": [
+      "Económico"
+    ]
+  },
+  "boot.41e754": {
+    "source": "94b020b3d6ffd5da8081ba4ffde2f373539cd419823ea79f23d65efa2e645db8",
+    "state": "approved",
+    "review": "f9eb07cb3eb29664ba6da7320d371b5aca19e0e66ee22addea191f52ed16a5d3",
+    "paragraphs": [
+      "Ninguna"
+    ]
+  },
+  "boot.41e75c": {
+    "source": "180825b0402bcd5931a1f9e87b699da3822e966ae878a9b11ab4b2f516b535be",
+    "state": "approved",
+    "review": "35d5d145939a8ec2729c9dc793ef337bb72a5b49ff5369d5fc0ba24b0ddf49ef",
+    "paragraphs": [
+      "Céntrate en atacar"
+    ]
+  },
+  "boot.41e76c": {
+    "source": "c653fc359feae44ae6d6a2bb3be88e555b3571ed76f650d8ea637aede8e17071",
+    "state": "approved",
+    "review": "4554c1eff1ff52df044f0a97351802114115a700a515dc35bfe022fab2a2549e",
+    "paragraphs": [
+      "Usa magia a lo grande"
+    ]
+  },
+  "boot.41e77c": {
+    "source": "bfbd9e969443f44ef845148ebd097ca166919c4a0893c76b95bf89fee4662252",
+    "state": "approved",
+    "review": "f0061613335270d1929393ea615d48c6ccdb966878bcbcc2491552ac6c0ca414",
+    "paragraphs": [
+      "Combate con magia"
+    ]
+  },
+  "boot.41e78c": {
+    "source": "1c32cd19754026f8b5ead1cdc506afa0e8d5b0dd8b8f6b4cab3f80cd1f9cf089",
+    "state": "approved",
+    "review": "89e13f405caa9653a89451c59a490d9c80eb08c19e887a0e354cbaa73a936615",
+    "paragraphs": [
+      "Usa magia débil"
+    ]
+  },
+  "boot.41e79c": {
+    "source": "7fd9b0ba697eb2dd352fd799e25554ec8aeb254ef5d103fb5b5dd47e338dd895",
+    "state": "approved",
+    "review": "9e436b62f3881217b5f0758e8703975d604904447eb70e6ac925c3379d834dad",
+    "paragraphs": [
+      "Ataca la retaguardia"
+    ]
+  },
+  "boot.41e7ac": {
+    "source": "214ccbae2c151aebf5270f684172c4e88f74b527b675a536945ea5487b5d4fab",
+    "state": "approved",
+    "review": "0d94629a2f3f22b8dcf5cb817bb8eeeb4381254ef14b27837609ba910629010c",
+    "paragraphs": [
+      "Usa mucho arte místico"
+    ]
+  },
+  "boot.41e7c0": {
+    "source": "251f8ad912f10dc704a37187a8bae96745271ed42790b2b9e48ffd961c333ff2",
+    "state": "approved",
+    "review": "5627fa0ef11c05a8e73ad3e885211a2e621969e79cc3fbfd732ad0a0ad36fbfa",
+    "paragraphs": [
+      "Ahorra artes místicas"
+    ]
+  },
+  "boot.41e7d4": {
+    "source": "6e56bac4cf1ded34ab3fbaf4761c25c8ee58b9230663b196d72539ecccb1cde6",
+    "state": "approved",
+    "review": "c4752fef093018a6faebde4723079ebc638894d0140c129ad1e83bbd293e534b",
+    "paragraphs": [
+      "Interrumpe el canto"
+    ]
+  },
+  "boot.41e7e4": {
+    "source": "573b88203be13db70c5321c5e6a56eba91d251dc00b89a917db9bc621d88b2a3",
+    "state": "approved",
+    "review": "640083702e6ff0c10cd3aa2bdd9e96f6930aebed844164fdd67ac9904ab0a517",
+    "paragraphs": [
+      "Al mismo enemigo"
+    ]
+  },
+  "boot.41e7f4": {
+    "source": "b68bcd257e6f629e8414dafcc5c9b171628b27d653d6022f22444c6cc8809eb1",
+    "state": "approved",
+    "review": "ee96bbb78b985666dba59829995e6f79a1c1816bdba39c4283ab5fffadb60750",
+    "paragraphs": [
+      "Ataca a otro enemigo"
+    ]
+  },
+  "boot.41e804": {
+    "source": "02d20583571b83f87e32d22f52474682c2dd40f3595b201ecbfd880a019513c9",
+    "state": "approved",
+    "review": "31a33889fdb0677bd073c9ae09d934d5d98a14cb9a64874e54630e24c2300398",
+    "paragraphs": [
+      "Refuerza la defensa"
+    ]
+  },
+  "boot.41e814": {
+    "source": "6d6409474e26f8f172eab4a86e02d31d568251518724079c60218b134f4d8577",
+    "state": "approved",
+    "review": "9209746e2f85b2cc88f655e55b06b2ceadb4ed9ef146bcbaa2ca0372ac1985bc",
+    "paragraphs": [
+      "Prioriza esquivar"
+    ]
+  },
+  "boot.41e824": {
+    "source": "7774199a829872878f0416b7fe563ac0ba40a8ba020e2f46d208c67d3854ae44",
+    "state": "approved",
+    "review": "1829120ec788b129a474ed4cddf8c3f421ac3bcf59b21a90e43ed4a2f2b75e00",
+    "paragraphs": [
+      "Actúa con cautela"
+    ]
+  },
+  "boot.41e834": {
+    "source": "dc7886abba90b69ff2b6ad386cbb8d56e90d4e2ce345a6151c3520cc3cb2a4c2",
+    "state": "approved",
+    "review": "c0ffd3950747371481665c09fef804ed62431a1a1589d35ec30a98d6775d89f7",
+    "paragraphs": [
+      "Espera si estás débil"
+    ]
+  },
+  "boot.41e848": {
+    "source": "0132294072c7dc37d22b668cdf1ed00beff449d7d1aa225a70b674a59b4fcc4a",
+    "state": "approved",
+    "review": "b9916f324520b41313f82fdbf2bf0e29a6df84e8c642465d305579376aa8fdf9",
+    "paragraphs": [
+      "Aléjate del enemigo"
+    ]
+  },
+  "boot.41e858": {
+    "source": "40e0dd62d54d2f729e1bff51b7e69512c6d5ed20dc873ee6c48157ea2e19c252",
+    "state": "approved",
+    "review": "39a8ad42303c19f4583808ae246b3e12dbdfc148408d9f443665451927a82125",
+    "paragraphs": [
+      "Recupera poco HP"
+    ]
+  },
+  "boot.41e868": {
+    "source": "602a8ae96372ac71abee9a541c3c38b9a15a4fc9616f35828f0ba64b78b9feca",
+    "state": "approved",
+    "review": "fc37cafe691dd62777fcfa1af0a9574ea9766af9ff84197ef45361d44763b724",
+    "paragraphs": [
+      "Revive a los aliados"
+    ]
+  },
+  "boot.41e878": {
+    "source": "0489f2e95e90cc8c3f5ff021e63137ee5397231e565e20536f9c8351b67cd0d9",
+    "state": "approved",
+    "review": "d5e87db49e993356c663e93f20cc30063d98f530d5ec3467ff0ff42a5fb563a0",
+    "paragraphs": [
+      "Recupera algo de HP"
+    ]
+  },
+  "boot.41e888": {
+    "source": "69b0dca2991494b0de4ec5a223e84734499d8eebc46b99a7309fd69fab72adc9",
+    "state": "approved",
+    "review": "36987674484a472a4e1800ea02125b9abbb8f601991a94e305399baa3bc4ffa1",
+    "paragraphs": [
+      "Recupera mucho HP"
+    ]
+  },
+  "boot.41e898": {
+    "source": "f8030e822d155473c503d6b6842e7960b5911c8f6f0c1042db43cbb4a5327b03",
+    "state": "approved",
+    "review": "b00dddb8c1ad01f3d2b116712169000ce5a4892b312f061740dc9d75593a6718",
+    "paragraphs": [
+      "Prioriza curar estados"
+    ]
+  },
+  "boot.41e8ac": {
+    "source": "77483889abe49374047e467aa9dad0b62e472b455e4c85bd832427bef02deeac",
+    "state": "approved",
+    "review": "199ba49d78ab4f3c7839c12677f702b43ef11d2bbc6f087688b8334ceeb03df1",
+    "paragraphs": [
+      "Cura tu propio HP"
+    ]
+  },
+  "boot.41e8bc": {
+    "source": "dadf94e22faf426aa93e6b2f7561a8efad1750d48d5462a6f85df4b1dbb0c0f2",
+    "state": "approved",
+    "review": "8886ac920dabb8156a4f6c2e7e182b6f7c870db5aa3be52d6a0109c004279cec",
+    "paragraphs": [
+      "Usa gel de manzana"
+    ]
+  },
+  "boot.41e8d0": {
+    "source": "dbb64814d0c319446270f28181fd4cd17ea7f3b7b0f0d6a5e5458513c416b777",
+    "state": "approved",
+    "review": "ceb29f489eda801f8336074a5e758bc6b06315e643aba3e7caf9c3fab88426fa",
+    "paragraphs": [
+      "Usa gel de naranja"
+    ]
+  },
+  "boot.41e8e4": {
+    "source": "3e902fbf4054db30fdbf6120225057e03a298854080bc886560aa77fa73d29c7",
+    "state": "approved",
+    "review": "5eb7ad538f6215557a9cbfdf9d659e81cebd433613c12c25b3c83f33fe9c29a5",
+    "paragraphs": [
+      "Usa gel de limón"
+    ]
+  },
+  "boot.41e8f4": {
+    "source": "d7663e333a84dc41ff64caef5abee44c9842c025cec14acc43f1c0a7374e6e38",
+    "state": "approved",
+    "review": "000dfc619d257298da5a22e243ecd6200ae08b53c15afabd3e1442530cf82eba",
+    "paragraphs": [
+      "Usa frasco vital"
+    ]
+  },
+  "boot.41e908": {
+    "source": "abd473f55c071af060c2dfb8ac0854dbac295b6d342cb08d2dbda8d226984575",
+    "state": "approved",
+    "review": "cde0987635092f9834c52365ac7966068c29aa7adb666192ffbe32a26e38dc27",
+    "paragraphs": [
+      "Analiza enemigos"
+    ]
+  },
+  "boot.41e918": {
+    "source": "1594d1e48458a09355fafe4069ca3caec2a70c58a55c11782ce9e57ac3a6ab3d",
+    "state": "approved",
+    "review": "4b354447b1457007b04d6bd4d8f35be9b1d01a6f144fba2efcbeafc18eaf62ff",
+    "paragraphs": [
+      "Usa objetos curativos"
+    ]
+  },
+  "boot.41e92c": {
+    "source": "5756f419e008a7d979ae4950a1a6a2742e5db9cc3c9c836453c109c87f9d334c",
+    "state": "approved",
+    "review": "5b555dc362461db4033ba3028db689b8e75069e9495b13589b38c61a22b02f1b",
+    "paragraphs": [
+      "Usa gel de piña"
+    ]
+  },
+  "boot.41e93c": {
+    "source": "be831bf19591425421f30190cf92c067c48f943efdee6047560361c5172445dd",
+    "state": "approved",
+    "review": "e6dfd93e7a4616009eb02c73af876f5f9d0795927c4b929653659e218b74db3a",
+    "paragraphs": [
+      "Usa gel mixto"
+    ]
+  },
+  "boot.41e950": {
+    "source": "49546e36197d0212b403788c22be115477b75626c8c66e1da09177ffc9f8277b",
+    "state": "approved",
+    "review": "6e14a7c226ebc474c2cf03f2f06f9eba689cfa9d18b9dfbce2f4b22269381725",
+    "paragraphs": [
+      "Usa gel milagroso"
+    ]
+  },
+  "boot.41e964": {
+    "source": "5f8385d520bc2ad5c725bc07baf79bd2c7c059e026dfdef85164fedd6016ec68",
+    "state": "approved",
+    "review": "3b1c8c179f51120b96eda1c465d4461671676dbca3cab03a35852c5b5513acec",
+    "paragraphs": [
+      "Frasco: petrificación"
+    ]
+  },
+  "boot.41e978": {
+    "source": "6e2f7d815cb2b51f43bcbf429518cfc92d7a56e4cf64f7c2fbcc3c2cacdaa673",
+    "state": "approved",
+    "review": "eaff662e213bd34177fa66c07dc7bd7573b6bf80aa5a5a4e32738b0e524a19fc",
+    "paragraphs": [
+      "Frasco: veneno"
+    ]
+  },
+  "boot.41e988": {
+    "source": "29482a58a33a207f6e7533bd94c4b93f60ad8bd1f882d42571e40807485ed6fe",
+    "state": "approved",
+    "review": "0d9dadb0b31cc29fe7907409b9c7ffe0f496484a4999ad19f1451087228c2c7d",
+    "paragraphs": [
+      "Frasco: parálisis"
+    ]
+  },
+  "boot.41e99c": {
+    "source": "08abb2adebcf66dde13d7fcc5ef4960e6bde15f1b1dcd9eed18ba438c04080c0",
+    "state": "approved",
+    "review": "efece8cb369e7d45f2363c510e103cbb7a7f10a44ccb1411a8e82ccc1a4161e9",
+    "paragraphs": [
+      "Frasco: sello"
+    ]
+  },
+  "boot.41e9b0": {
+    "source": "cdf31290040abdc833aecadd37dc2d7b33575f9ccf4aae0dd52a19322e6c0a4e",
+    "state": "approved",
+    "review": "58b33aff865f65347279371ce6ea4b67a8c2fb43986846b1c2ce258ff4d1edf9",
+    "paragraphs": [
+      "Frasco: debilidad"
+    ]
+  },
+  "boot.41e9c4": {
+    "source": "703f15dd58f308a994a2a1a86ceb93a870490b51372fc90d13e1b64310f8a4e0",
+    "state": "approved",
+    "review": "613ed8921b2cef16e4c667a3249076cb38e860b187a15b26f23aaac8b75679d4",
+    "paragraphs": [
+      "Frasco: defensa baja"
+    ]
+  },
+  "boot.41e9dc": {
+    "source": "7807ed838f3aacb5d0c0028376746685cc8969fd23fdd2155bd19796f030caeb",
+    "state": "approved",
+    "review": "a349c523aa228c407196c29274203055f3d94f65028c61ca30107cff40aa2edb",
+    "paragraphs": [
+      "Frasco: defensa mágica"
+    ]
+  },
+  "boot.41e9f8": {
+    "source": "9247b2310496b76be6bdb6ba2d498bfc6a907151a8d32bbe67a00179a9bc8e1a",
+    "state": "approved",
+    "review": "f32b46aa6d42c24fb2636242a74e730e6ec4f32730569a91f08f3d9abf94db11",
+    "paragraphs": [
+      "Frasco: ataque bajo"
+    ]
+  },
+  "boot.41ea10": {
+    "source": "013509ffb768b7def3fafed620621aaa38cba8301170c00bf038eda29486cccd",
+    "state": "approved",
+    "review": "f6f527eabc10d8758a50fb2579494d3ffcaa9a6e0fbe65e9f0efeabe57cb257b",
+    "paragraphs": [
+      "Frasco: ataque mágico"
+    ]
+  },
+  "boot.41ea2c": {
+    "source": "48724810c53a9f09fe7896f3a29539583179b07837223e79819b2f83fab96e6d",
+    "state": "approved",
+    "review": "dccb87f5cc0c06a5402a79b8619bc2850f1f8c739f77591203e4566a0107890d",
+    "paragraphs": [
+      "Frasco: curar estados"
+    ]
+  },
+  "boot.41ea40": {
+    "source": "522782f991a36dbbe5732c7c97aba79e41b3f55ba8cc83b307ab4f52aeac12c2",
+    "state": "approved",
+    "review": "ae6f01f85bd093a90b451bd33aa334cffe15c19dd0f712416824a4d77a3da427",
+    "paragraphs": [
+      "Medicina: HP del grupo"
+    ]
+  },
+  "boot.41ea50": {
+    "source": "5b7d031fd307136f28e6062ebf477b186f86bb0103675ee3e329b58ef758ec1e",
+    "state": "approved",
+    "review": "8bd22b19afca8061b175a9f75a8a42fe536bea409abb398eb21771322dc2a5c7",
+    "paragraphs": [
+      "Medicina: TP del grupo"
+    ]
+  },
+  "boot.41ea60": {
+    "source": "e7d4af8d7f855e2282c4f41b9f12c717cb35d6a1e8cd9d4a854000746b131b52",
+    "state": "approved",
+    "review": "fdcb71c4c13062f971f82d883c852323d9b57e7bfe15decdd91be01fc393199e",
+    "paragraphs": [
+      "Roba objetos"
+    ]
+  },
+  "boot.41ea70": {
+    "source": "fc7c1f253dac93eac21fe6e023f83a53da4c66cc940c79bbc99bbfe790126f1b",
+    "state": "approved",
+    "review": "7148aed89062df4ae645167bd9eeb0bb4f659036c201959bf816833f61b2338b",
+    "paragraphs": [
+      "Espera"
+    ]
+  },
+  "boot.41ea7c": {
+    "source": "27ac0be19025f3b3fafa19415c91f38e5936ee741c8e70baa2100b45a37d7af5",
+    "state": "approved",
+    "review": "49e81f589c32b6024ff4ef414a4b0c0efa72c65d67ccf2d6fbda8676e449047a",
+    "paragraphs": [
+      "Roba dinero"
+    ]
+  },
+  "boot.41ea88": {
+    "source": "92af798f3b709b5fceda3df4d289fc0594f4d46689da3d850c9784e99d2897ed",
+    "state": "approved",
+    "review": "c31ad23a3e4f793d44a8d5ff8fb0d477852e2526b24ca3bf18aef0e90b1ddb3c",
+    "paragraphs": [
+      "Prueba"
+    ]
+  },
+  "boot.41f3c4": {
+    "source": "ad901102bf49f4c4c5d8e7cf2a2ec55e6a0b8de6d54f2eead248e8fba257b834",
+    "state": "approved",
+    "review": "871baa2e153c58b98787fc219be0262cfcfa43fdca75cf38552b383170df4f91",
+    "paragraphs": [
+      "Al terminar el encargo, informa a %s, por favor."
+    ]
+  },
+  "boot.41f3ec": {
+    "source": "900db81a1ea8bf155c508086a53cc440ec441d4932cda26b6f315f879865f73b",
+    "state": "approved",
+    "review": "6dd2dd05f5f1428650d183393c825700ef3536f78dbf5fab4beda9493876e62a",
+    "paragraphs": [
+      "El encargo queda completo. Buen trabajo."
+    ]
+  },
+  "boot.41f414": {
+    "source": "f886862ca44d08f7ef8556b1f23100147b4ac1bb3685f74cde25730547941253",
+    "state": "approved",
+    "review": "af13294164ed3aa7e530d8a7417e815d7670a311cba074ba1eddacc1d14a6a25",
+    "paragraphs": [
+      "¿Así que me entregarás %s?"
+    ]
+  }
+}

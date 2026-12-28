@@ -1,0 +1,228 @@
+{
+  "guide.099b": {
+    "source": "e22de75bf217c1ded05249fe5b219b49b7c57bee29ae41e6a33dd039f163efc2",
+    "state": "approved",
+    "review": "1d5537625f6ba93920b9b2bc5166c7e2112fc2c6691dbe13a24ac0bdf853a9f8",
+    "paragraphs": [
+      "En las mazmorras, puedes salir al exterior desde cualquier lugar pulsando el botón START.",
+      "Es útil cuando te pierdes o quieres regresar. Sin embargo, si sales, tendrás que ir de nuevo al destino desde el principio."
+    ]
+  },
+  "guide.100b": {
+    "source": "e3afb17680f569597ccca3fa628556d2229e84d5df28309e37781c965ea2a1e9",
+    "state": "approved",
+    "review": "78a7cf38e0f604675b1b161e7bda48c617aa5c94b966d3267dc0442697bf0bdd",
+    "paragraphs": [
+      "En las mazmorras, solo puedes guardar en los puntos de guardado.",
+      "Si guardas, podrás reanudar desde ese punto aunque tu grupo quede derrotado por completo. Cuando encuentres un punto de guardado, conviene que guardes con frecuencia."
+    ]
+  },
+  "guide.102b": {
+    "source": "13e999f25c57d5a250e15d7c64b1896ea3284f5143e043e3b871c9fe8adbad3a",
+    "state": "approved",
+    "review": "025351a4643d52903b9fa01d40ce20213bef507cbaf0ea96b12cd9361b4997ad",
+    "paragraphs": [
+      "En las mazmorras, al tocar a un enemigo entras en combate.",
+      "Afrontar los combates es importante, pero cuando quieras evitar el desgaste también es importante saber esquivar a los enemigos."
+    ]
+  },
+  "guide.103b": {
+    "source": "a3c8f4f32c94f6ca5c930f1ba4554521711a50244331b57979b64772e6936773",
+    "state": "approved",
+    "review": "d00322a1ed56c805b44ab50fbda30bd9822b4f97a507a0b4d31b9536c0575b41",
+    "paragraphs": [
+      "Si un enemigo te toca por la espalda, quedas en estado de ataque por la espalda.",
+      "El combate comienza de espaldas al enemigo y no podrás huir.",
+      "Cuidado con los ataques por la espalda de enemigos poderosos o cuando estés sin fuerzas."
+    ]
+  },
+  "guide.106b": {
+    "source": "4f01dd50fdd9d37297872c25694ea9bd0035b0d7b4f744218d3cb20bd61fc81f",
+    "state": "approved",
+    "review": "34318d9cd1b3504f1bf834c6b824b4a786595aab658bb627546f20dea39303c9",
+    "paragraphs": [
+      "El movimiento normal se realiza con los botones de dirección.",
+      "En el movimiento normal, puedes avanzar y retroceder con izquierda y derecha sobre la línea que te une con el enemigo al que apuntas."
+    ]
+  },
+  "guide.107b": {
+    "source": "b506710d785dd2d8ea0a5951fc4653be47ff8bee273262aadabf16633307b8b7",
+    "state": "approved",
+    "review": "d0de42a98fa4d12e8579c32475170d6cbfd4d3d0e42ed659be1b46086a039c63",
+    "paragraphs": [
+      "Con la palanca analógica puedes correr libremente.",
+      "En el movimiento normal solo puedes moverte por la línea del enemigo al que apuntas; al correr libremente, en cambio, puedes moverte por todo el campo de batalla.",
+      "Aprovéchalo para esquivar ataques de gran alcance o atacar por el costado a enemigos lentos."
+    ]
+  },
+  "guide.108b": {
+    "source": "9be5cd0c365d6b0925103f0e786a851b8481038ec98a5d3bbb2d331739fdefba",
+    "state": "approved",
+    "review": "ecf1685081779708a1e2d695b427ae5b99b901a2ae1095b3dfd25198358c1dc5",
+    "paragraphs": [
+      "Al tocar a un enemigo, pasas al campo de batalla.",
+      "Dentro del campo de batalla, lucharás en un espacio limitado.",
+      "En los bordes del campo se muestra con una línea el límite de movimiento, así que busca una buena posición para que no te acorralen y lleva el combate a tu favor."
+    ]
+  },
+  "guide.109b": {
+    "source": "62a0cf54fccf0413387e1041f3d3247f2f4d5e2067d007b9bb51304918da20ae",
+    "state": "approved",
+    "review": "7694a3a24672daac4d785a23140d655ceedaad7cde8c52de20e1a69c3f7c482f",
+    "paragraphs": [
+      "Los ataques se dirigen al enemigo que tienes como objetivo. Puedes cambiar de objetivo pulsando el botón R.",
+      "Si mantienes pulsado el botón R y usas los botones de dirección, también puedes seleccionar al enemigo que quieras.",
+      "Elige al enemigo adecuado según la situación y lleva el combate a tu favor."
+    ]
+  },
+  "guide.110b": {
+    "source": "1dd5ab3de37a844ad6c891d4dea69687e4705261b06411057c587f12d694f412",
+    "state": "approved",
+    "review": "e182a3f7893c534cbaeaf3531c0a4326a1ca86105ecf44ce035bb9ee7c49b6c3",
+    "paragraphs": [
+      "Con el botón L puedes cambiar al instante de grupo de artes.",
+      "Se pueden registrar hasta tres grupos. Si cambias según la situación, podrás usar más artes y magia.",
+      "Personaliza los grupos según tu clase o personaje para llevar el combate a tu favor."
+    ]
+  },
+  "guide.111b": {
+    "source": "f0a853a6817c8505d06d4b8765490001579bff13ba5d37b10d715fa1b4597a7b",
+    "state": "approved",
+    "review": "6a7b734624e3f63c4bd33b1920eede6c6c4d7ee54ba84f32af9ef6320bd89eb2",
+    "paragraphs": [
+      "Durante el combate, puedes cambiar al personaje que controlas pulsando el botón START con el menú abierto."
+    ]
+  },
+  "guide.112b": {
+    "source": "e7a284b275e84180ee2e1d6495fceb83a4c604ffe6c2d45eb9b38cf105b5e4f4",
+    "state": "approved",
+    "review": "02f5172d7eaab35480e20590fb305eb6fdf7913c7f7ab85131d90e2317220b18",
+    "paragraphs": [
+      "Durante el combate, puedes cambiar entre \"Automático\", \"Manual\" y \"Semiautomático\" con el botón SELECT."
+    ]
+  },
+  "guide.114b": {
+    "source": "0bcd5d98beb504339cc89cd77586919c7cb8bbb068637844a6ad30c83e7a58aa",
+    "state": "approved",
+    "review": "523c2c562db72ad694f1469c09a578c9209e11895098b946a416467960751af5",
+    "paragraphs": [
+      "Desde la pantalla de asignación de artes también puedes usar tus artes y magia.",
+      "Selecciona el arte o la magia que quieras usar y pulsa el botón Triángulo para ejecutarlo."
+    ]
+  },
+  "guide.115b": {
+    "source": "61e6b934507f44f9703d8484ac94c67ff7b2f7183314f6dc2930d4ea6b2040d9",
+    "state": "approved",
+    "review": "4609c1f69779beadd9e05e2264a457d3050700e2a581d4dc8efe1a31bdca9378",
+    "paragraphs": [
+      "Al asignar artes y magia a los botones de dirección, podrás ejecutarlos con los botones de dirección y el botón X.",
+      "Se pueden configurar hasta cuatro combinaciones: arriba, abajo, izquierda/derecha y neutro."
+    ]
+  },
+  "guide.116b": {
+    "source": "f7bac9ecda8be537d3d3936da0b86c346452e074b17f3dc73b54ed6b0b636a40",
+    "state": "approved",
+    "review": "8b248886099016e310828870f66d3fb7f05aacc0728e2bded045ca401426136e",
+    "paragraphs": [
+      "Puedes usar los objetos disponibles durante el combate.",
+      "Se muestran los objetos que puedes usar en ese momento, así que utilízalos según lo necesites."
+    ]
+  },
+  "guide.117b": {
+    "source": "d97995db7727a22d0c1ba8e175f564e8a2a59e0dcfda0c3fb427f1ef1e29621a",
+    "state": "approved",
+    "review": "8bc1a35ae0b21732f46cbf2d834b42b1a01ff011a7ab0cc09d757d9733015350",
+    "paragraphs": [
+      "Elige \"Huir\" para escapar de los enemigos. Aparece un medidor; cuando llega a \"0\", tienes éxito.",
+      "En momentos de peligro también es importante huir. Cuanto más fuerte sea el enemigo, más tarda la huida; usa Correr libremente para ganar tiempo.",
+      "Elige \"Huir\" de nuevo durante la huida para cancelarla."
+    ]
+  },
+  "guide.119b": {
+    "source": "fb48a9b4c111c8eadd4e0c1deb75f388312a39a4031f2ec6a2e56c9e7bdc26c9",
+    "state": "approved",
+    "review": "f1f0ac584ee17eede1dec413b06bb999b6d06744f05ea0b01f40399bb5fb2310",
+    "paragraphs": [
+      "Puedes realizar un ataque normal combinando los botones de dirección con el botón Círculo.",
+      "El ataque normal no consume TP, así que úsalo con frecuencia."
+    ]
+  },
+  "guide.121b": {
+    "source": "4b16ae501b5231802480532b930a50898ff0c54ea0e06498e8d616a6c41b8e06",
+    "state": "approved",
+    "review": "22fe84be99553a557959cf1ac74fbb7c598df082f2cab2aaabb64715cd2087d1",
+    "paragraphs": [
+      "Si asignas artes, puedes usarlas con el botón X. Al asignar un arte a cada botón de dirección, podrás usar hasta cuatro artes combinando los botones de dirección con el botón X.",
+      "Sin embargo, las artes consumen TP, así que ten en cuenta que no podrás usar un arte si no tienes el TP necesario."
+    ]
+  },
+  "guide.122b": {
+    "source": "8d5c5fd44f2c1058e2d72320b23f62abf75926c8dc3f04764ba0397b059a0cde",
+    "state": "approved",
+    "review": "d0f293f5718a397f31179f3fb5731eeadb26c32b88874faed6da5db36bfd075c",
+    "paragraphs": [
+      "Asigna hechizos a los botones de dirección para usar hasta cuatro con el botón X.",
+      "Los hechizos tardan en lanzarse y, si te atacan mientras tanto, se interrumpen; ten cuidado.",
+      "Mantén pulsado el botón X para retrasar el hechizo y suéltalo en el momento adecuado según la situación."
+    ]
+  },
+  "guide.124b": {
+    "source": "0efe9c0c336442246f236dc60a5c0b5b80d5cb3975c87d58c4b5c8b14c6e4d49",
+    "state": "approved",
+    "review": "97c4919e6cacded01f5ed0f5233d373de09b599d936cc22bfb721a6052461864",
+    "paragraphs": [
+      "El Luchador y algunos personajes pueden usar artes de \"lanzamiento\".",
+      "Solo se puede lanzar cuando el enemigo está derribado y te sitúas a sus pies o en una posición específica.",
+      "Si aciertas, es un ataque de seguimiento muy poderoso, pero usa esta técnica solo cuando veas la oportunidad adecuada."
+    ]
+  },
+  "guide.125b": {
+    "source": "1c3c571d85dfbe24cc14509644803394f86e1a6a345e92c1c284d696f8487b27",
+    "state": "approved",
+    "review": "a345c9ab08bd36c5c404591ac7937c959519ad1e25da8cc426f1a06f2fc33259",
+    "paragraphs": [
+      "El Ladrón y algunos personajes pueden robar objetos a los enemigos con artes como \"Buscador de objetos\".",
+      "Al derrotar enemigos a veces obtienes objetos, pero robándoles también puedes conseguir objetos distintos, así que hazlo con frecuencia."
+    ]
+  },
+  "guide.126b": {
+    "source": "eb634931fdf9fcb99a3a2a3cd74d0739a512d7896f85c596d431d1bbe81c78fd",
+    "state": "approved",
+    "review": "6d43ebbae171a0fbc3de20763675ff9beb912df9ca2ad1f48fce746bbdf16e0c",
+    "paragraphs": [
+      "Al examinar a un enemigo con \"Ojo inspector\" u otras artes, se muestran sus debilidades y su HP.",
+      "Una vez que examinas a un enemigo, su HP se muestra siempre con una barra.",
+      "Además, en el \"Bestiario\" podrás ver información más detallada."
+    ]
+  },
+  "guide.128b": {
+    "source": "9a2f96f19d0c18e31de52d1c112615ed82bf76914bd0d052c08c94fa29639390",
+    "state": "approved",
+    "review": "c2cf1844eb12145dc209e927401eb5aba48ff34a25c0b208277581cb66756099",
+    "paragraphs": [
+      "Puedes ponerte en guardia con el botón Cuadrado.",
+      "Si haces la guardia ante un ataque enemigo, reduces el daño. Sin embargo, los ataques mágicos no se pueden bloquear con la guardia.",
+      "No solo importa atacar: observar los movimientos del rival y saber cuándo hacer la guardia también es un factor importante."
+    ]
+  },
+  "guide.129b": {
+    "source": "e8457befd58e4473a2a4994940122bf352fbe09291ed7a0fb468ed771c89d806",
+    "state": "approved",
+    "review": "a9465aa7ab5002a3ef11d7779bd24657df8716c5897095adbdabeb004fa8f714",
+    "paragraphs": [
+      "Activa la guardia mágica con el botón Cuadrado y la dirección hacia abajo; reduce el daño de los ataques mágicos.",
+      "Hazla a tiempo, en sintonía con la magia del rival.",
+      "Algunos hechizos no se pueden esquivar ni con Correr libremente; procura dominar el momento adecuado para enfrentarlos."
+    ]
+  },
+  "guide.130b": {
+    "source": "6453bff0ce86e99d6cb4dacf150570dfa37e9d8fdbe5bdc9afd8701fb9936c9e",
+    "state": "approved",
+    "review": "b59cc3e4ae100679e60c2d3a1258983856d3c96f4d4dad8171597a5140036915",
+    "paragraphs": [
+      "La guardia crítica se activa pulsando el botón Cuadrado y la dirección hacia el enemigo.",
+      "La guardia crítica rechaza al oponente y reduce más daño que la guardia normal.",
+      "El momento es difícil de acertar, pero si dominas su uso podrás llevar el combate de forma más ventajosa. Úsala activamente."
+    ]
+  }
+}

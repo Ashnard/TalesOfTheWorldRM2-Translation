@@ -1,0 +1,2402 @@
+{
+  "boot.40f030": {
+    "source": "8a3c6fd407aec5e8cd87a160e6e8ab932e0ba1f500a123c966d75819db153058",
+    "state": "approved",
+    "review": "d631d1ea3e2ce079c19ea9a1fe0c1fe129b09e46f54a6b0b88f9593940e04f64",
+    "paragraphs": [
+      "Llave de oro"
+    ]
+  },
+  "boot.40f038": {
+    "source": "00d709a755ff60afae28e8e4cc469f10f156f63412277d8f2de4178325f63946",
+    "state": "approved",
+    "review": "e9f6fdec52d779caa7b38db828c4d18a151f3fef6fbeb660683dcbc5a080cb09",
+    "paragraphs": [
+      "Llave de oro"
+    ]
+  },
+  "boot.40f074": {
+    "source": "c04b3110d5447a721691ef87c8ff8bbc3fd983ae44fc3ff257eafa8ef543e3fe",
+    "state": "approved",
+    "review": "98ef0d1cfb8a3bd7af979c71c11fcac376c569fdbe0bb9cc787a199dc2a3ec5e",
+    "paragraphs": [
+      "Pico de cobre"
+    ]
+  },
+  "boot.40f0ac": {
+    "source": "5751ca426f8bc3d73af2c81483ee5e682705e796227ed5e1f7d1b2cd507a2f30",
+    "state": "approved",
+    "review": "2c396844eb18eeb911943430ece7d2f02875a9591c3e854ea641ff6d520d42d0",
+    "paragraphs": [
+      "Pico de plata"
+    ]
+  },
+  "boot.40f0f4": {
+    "source": "0611dfea21b91233eb46c53cfdb7f15e27a90f5011659e067ac8fb7ed4f0933f",
+    "state": "approved",
+    "review": "1b7ce6374579321346b7e93ab4f7f6cb26ab4dd7a7eaef094ab443227fba3a99",
+    "paragraphs": [
+      "Pico de oro"
+    ]
+  },
+  "boot.40f13c": {
+    "source": "83a8b2d8d99f5578f41d7a0b49cc9f6f956eefc2ab2fdc1342616ec30234e35e",
+    "state": "approved",
+    "review": "694be73af43fff85491a7393b945c12c83949c4ad9974c28fcbf8620d168469e",
+    "paragraphs": [
+      "Hoz de cobre"
+    ]
+  },
+  "boot.40f148": {
+    "source": "450a5051390ee2e592890314be8685bbb9357d9dad8b36f99ef2f47bef13f070",
+    "state": "approved",
+    "review": "50acd01e7d558f4d4ee293577bee5906d6479fd527237ce3bfc9a81211745dd0",
+    "paragraphs": [
+      "Hoz de cobre"
+    ]
+  },
+  "boot.40f178": {
+    "source": "a28f3f47ae22c56894c2b55bd668f58d5186f0494a9d9afcd1c5e746d4d24ef9",
+    "state": "approved",
+    "review": "a956b73790104108345e8f0e2a8f16210dbd8d817096c33d9c135bae28490efb",
+    "paragraphs": [
+      "Hoz de plata"
+    ]
+  },
+  "boot.40f184": {
+    "source": "877f6337d7b98e95e581ac8636566f9556bb4b5762fd18e31920a97e075151d3",
+    "state": "approved",
+    "review": "724bc332277da79ec0370c9829ae07e674af213c36c7b0a90259584b835272da",
+    "paragraphs": [
+      "Hoz de plata"
+    ]
+  },
+  "boot.40f1c4": {
+    "source": "6c4b36d5aaad390358f626c7e39ac0de78c3a2fc772b957f8e25476ae181bdc5",
+    "state": "approved",
+    "review": "a7e68935e57af20efaa98498640c732dad3688b37afd92e5984ca9af8dd7b3b0",
+    "paragraphs": [
+      "Hoz de oro"
+    ]
+  },
+  "boot.40f1d0": {
+    "source": "045eb53a938b9a8c879464df906dfc67f920268d57b98ac6866965fbd25099fc",
+    "state": "approved",
+    "review": "f30019895682a383787fdc36c172346e3f209f98b53c33b27f332da31a276883",
+    "paragraphs": [
+      "Hoz de oro"
+    ]
+  },
+  "boot.40f210": {
+    "source": "eb0a30fff4f645b0474d65d837a2d97cb9fe4af5de4da993132a86937fd3ad05",
+    "state": "approved",
+    "review": "ed60491f01a5d201e8286a72a20990662542835679bcf5e6af986d9e24d1fb01",
+    "paragraphs": [
+      "Pasador de concha"
+    ]
+  },
+  "boot.40f220": {
+    "source": "97ffde91a4cc37471ec7a292fef745e12deec707261cc247aed60f75f21c72bb",
+    "state": "approved",
+    "review": "fb6d1b07ba0b9c41462a8ed25adfff0e5a27a983ba8c53e66e334532a6cc6ff6",
+    "paragraphs": [
+      "Pasador de concha"
+    ]
+  },
+  "boot.40f25c": {
+    "source": "c43668e214b940f0a25cce7c36c2cab57a5928c65458e156c4da51e40c0c8bb3",
+    "state": "approved",
+    "review": "d8b92ba50addb0fe7b89dc47841db46c7ea4ccd089e921785faf3a96c0955abb",
+    "paragraphs": [
+      "Lámpara rosa de arena"
+    ]
+  },
+  "boot.40f274": {
+    "source": "73496d037ab03b03abca0f0c8817988bf3de07b84676b6324d77fc1820d22966",
+    "state": "approved",
+    "review": "1fb62a29e8fa3f48861be4bf5bd70bdf33faaabf23227f22ca17856117b30c41",
+    "paragraphs": [
+      "Lámpara rosa de arena"
+    ]
+  },
+  "boot.40f2b8": {
+    "source": "984e40c772a4c688f4ff9dc875a3ec4c4feb8f85e292bb7e0bb6898320da6085",
+    "state": "approved",
+    "review": "ef4e1d0f64fb3bc9536369aee24179797b61b7f63d23a4e0e0cc078dda82931c",
+    "paragraphs": [
+      "Gel simple"
+    ]
+  },
+  "boot.40f2c4": {
+    "source": "c373d632cde9754e5ed01b28144741b4f12a358f8336f4cb93258aee1f8c14af",
+    "state": "approved",
+    "review": "22356a3e35c887a66f1024fbe169153352dc4aa2777aee579252bd4dde3fb0f3",
+    "paragraphs": [
+      "Gel simple"
+    ]
+  },
+  "boot.40f2e8": {
+    "source": "c73706d33a1ab68a09ea90188c44b2d08dd70ba0fbe1757b63422dbf9c171d19",
+    "state": "approved",
+    "review": "7c4deca3b03a297b89ece1767d40bf681f30c6a75b79b4bf7f051b1f4c396156",
+    "paragraphs": [
+      "Basura"
+    ]
+  },
+  "boot.40f2fc": {
+    "source": "5925da003a9bc3e94bf37cf0bdb08a313c9fe984c56b1262df5e7a0d068ebb24",
+    "state": "approved",
+    "review": "46b879ac2b19c13c02827fd56113fa37238ce045ddfb2d352aa86b59166089e5",
+    "paragraphs": [
+      "Queso curado"
+    ]
+  },
+  "boot.40f320": {
+    "source": "9573489f28fc1c40b36661b6042287472b39a0f56e53cc8fe9b4a31756f39720",
+    "state": "approved",
+    "review": "e432e7ffc57e50dd688a594c4cb2475cacf2346960ee018c332eb6b1be44d4b3",
+    "paragraphs": [
+      "Almohadilla de estatua"
+    ]
+  },
+  "boot.40f32c": {
+    "source": "32c7fddfe023c64ffdf2f1e7b6a041d3454d7a1df70e347e9316a599619209b4",
+    "state": "approved",
+    "review": "4974fe0cfaee06941088b591cc74afc5707fb0486a01b621bd157bced0d3ae82",
+    "paragraphs": [
+      "Almohadilla de estatua"
+    ]
+  },
+  "boot.40f374": {
+    "source": "1fcf95b8cc568abc1b89e37b1310838d024917eca026451572b89812641b318a",
+    "state": "approved",
+    "review": "123caea11d0d45a36caaf325cb795452bde1b0c5fa4231bf9632810ea2420334",
+    "paragraphs": [
+      "Filete de Wonto"
+    ]
+  },
+  "boot.40f388": {
+    "source": "6fea2cb3fee02e482f6595cf5c65a99f0301c41ca2b0679b3fc3f7592e55bc28",
+    "state": "approved",
+    "review": "e54184f8f661163911db84ca87267c907764918e03bf116a497683b11d281bb8",
+    "paragraphs": [
+      "Filete de Wonto"
+    ]
+  },
+  "boot.40f3b4": {
+    "source": "030e009110a3d0ebac9a4783f9007cf76f9f593c2002e31016bc41c070eefaa2",
+    "state": "approved",
+    "review": "115decdc10fe1f48371461b467a53f0f76aa070e8b0be0e1e65b74a04e5361ca",
+    "paragraphs": [
+      "Pollo insípido"
+    ]
+  },
+  "boot.40f3c0": {
+    "source": "69fe706e53ed7f350474cbe2e45be0509277e61b5aa42646ee0c5f5b5a165d00",
+    "state": "approved",
+    "review": "4957303b4658d8ac786ad33bd1b1bd55857a74dfcc755b0842022400ee8e1060",
+    "paragraphs": [
+      "Pollo insípido"
+    ]
+  },
+  "boot.40f404": {
+    "source": "e6e1ae4efd2e53b4fdac478177920fa0170f3a3870e333ba403a348f3efdba78",
+    "state": "approved",
+    "review": "707a012a04737dfc5daff05381679a71e8bac54d459ffed530656f9a811058e8",
+    "paragraphs": [
+      "Colmillo de lobo"
+    ]
+  },
+  "boot.40f410": {
+    "source": "a86fa805d417228580322209c9e2879df3af6703c531e81d02e7e5406e1c5728",
+    "state": "approved",
+    "review": "97182aa59b1c2b3b17f4b10783b925494ebee72f363342af55a0c6bfa68ebfec",
+    "paragraphs": [
+      "Colmillo de lobo"
+    ]
+  },
+  "boot.40f438": {
+    "source": "17d47dedcdb74b5c27eae4b0f853af0b6e698aa02bef7d40c63006b47287248d",
+    "state": "approved",
+    "review": "7759c1469685dc8bde4532f872e053471690d04da07c0a10f596ad87fc5002b9",
+    "paragraphs": [
+      "Colmillo de Elenossus"
+    ]
+  },
+  "boot.40f44c": {
+    "source": "6143fc3025b31d0ea57b8526312d084a6288b934a3066b8269d748a244137071",
+    "state": "approved",
+    "review": "a117585ac8dd37cefece663fa59eda33c72a776d6fd68a5af1ce19fa05913572",
+    "paragraphs": [
+      "Colmillo de Elenossus"
+    ]
+  },
+  "boot.40f480": {
+    "source": "8ac7aa2f595351dc5b12c1213a33de6edff5b6928bb70ff181682c951bcadd02",
+    "state": "approved",
+    "review": "ec1a9f79068ab0eb3dcae00f4f152ec02913f0f8e5dfcb02c6b285a42fe3d49b",
+    "paragraphs": [
+      "Gelatina de Otaota"
+    ]
+  },
+  "boot.40f4ac": {
+    "source": "bf9ba73d29c0e981e06b3c22a82e935a1c2f772892d6a61a14573223c37172cc",
+    "state": "approved",
+    "review": "d4835946d0d33ac71f89f49b1ca07e4f2fabba3bcb5a11d09c665b984b0b0aaf",
+    "paragraphs": [
+      "Pico de hacha"
+    ]
+  },
+  "boot.40f4bc": {
+    "source": "4bfafaacb010e06ab8398465e982f5fbb6fe22fc4f8ed43405c556162d12131f",
+    "state": "approved",
+    "review": "c9da1ec3a4bcc0120b53377728690e1ddb317c866e49607b29e37dcd50a3c29f",
+    "paragraphs": [
+      "Pico de hacha"
+    ]
+  },
+  "boot.40f4e4": {
+    "source": "885664d96556bcea8bc0242bd98e3520a1b9fa4fef8955cd83b3b914de1ae113",
+    "state": "approved",
+    "review": "24770eed40bae258cf819f73fc5c12afa6344ffc7dd97b07fba7d9ffb85aedef",
+    "paragraphs": [
+      "Pinzas de cangrejo"
+    ]
+  },
+  "boot.40f4f8": {
+    "source": "fa9c16455d1c484e4b942526b9198ec97503a528094db2bb5289ae9431e913ac",
+    "state": "approved",
+    "review": "2345c38f8cc2bbfd226864df83ea947d93a141b983d5dfde34db58e1742f2537",
+    "paragraphs": [
+      "Pinzas de cangrejo"
+    ]
+  },
+  "boot.40f52c": {
+    "source": "8b056ffb1c7f7c8ff4f3504d52c57fedace53b137ccf5000985de34dca22e50e",
+    "state": "approved",
+    "review": "12cdb4bf4e397cf6a2687d07f96c0d3f0d6543d8807c18dcb15d3c289ac4a64c",
+    "paragraphs": [
+      "Pollo extra picante"
+    ]
+  },
+  "boot.40f538": {
+    "source": "0e8fe292148fe1f5b2d068d492e745fbef13f8c24a9ae030dc28f7093ba31421",
+    "state": "approved",
+    "review": "17978fed9874b544ae5b23954cdb4e6b9f574d897f57cb74d3e0bbb001b52022",
+    "paragraphs": [
+      "Pollo extra picante"
+    ]
+  },
+  "boot.40f578": {
+    "source": "bacebdd728bada3b68a3fce5d729b70c9e0e5542237e5e1135e50f4d4d41f60f",
+    "state": "approved",
+    "review": "ed8d89fe3ee099152e805da2d6f33d39fc43be7727698fb5ca90f1d4dc687ca4",
+    "paragraphs": [
+      "Lengua de Gekogeko"
+    ]
+  },
+  "boot.40f588": {
+    "source": "f954cfffaad312a914d231e8a00635492e5c14ea75e56b10afb413904908b2cd",
+    "state": "approved",
+    "review": "e3522b1be85e04969fbae86bacc8eef1511f6bccf18a8f05f15fe200b020ef07",
+    "paragraphs": [
+      "Lengua de Gekogeko"
+    ]
+  },
+  "boot.40f5c0": {
+    "source": "cdf8a905a6241146bade770228d258ccdb04eb79c7530e70b1c01fb33f4cc36f",
+    "state": "approved",
+    "review": "7a216dd8aeca53dcd06caa446e65dec485f1cce03b67952012b40a919d45247e",
+    "paragraphs": [
+      "Caparazón"
+    ]
+  },
+  "boot.40f5c8": {
+    "source": "5145d1e3193775e38e0ede8aad2b11a6a62f77c34a99395d579607f25e15d5ab",
+    "state": "approved",
+    "review": "1a3a6ac68fce39bc8be7d5c5590f019a291787c792f3f63a6a5ea84b15ad5a74",
+    "paragraphs": [
+      "Caparazón"
+    ]
+  },
+  "boot.40f5dc": {
+    "source": "8c2c0c82639c8c87db688dd379373e4a6c083dd481a5d42d66d38e3b60372b32",
+    "state": "approved",
+    "review": "950060121601b2269efc43ddd46ee5beaf64e84b8ade59a82cc8d14d81e53f44",
+    "paragraphs": [
+      "Espina de cactus"
+    ]
+  },
+  "boot.40f5ec": {
+    "source": "01764defe5415d59763bdd9410817eb1d8185148ed21a784cd7768efac07b8f5",
+    "state": "approved",
+    "review": "095f59548585f4f4fc74ad3aa1e6764d294bbdb5ed72f3677ffe3ca5cd4b2422",
+    "paragraphs": [
+      "Espina de cactus"
+    ]
+  },
+  "boot.40f618": {
+    "source": "7bed11d9940d602a1c743d94050612d7c6ba290133083563026e186b74fc6286",
+    "state": "approved",
+    "review": "4de8307a616fb1cc92a6f7c2fc5c87383aa8285bad4157148e2c410ab5c65b9e",
+    "paragraphs": [
+      "Tentáculo"
+    ]
+  },
+  "boot.40f620": {
+    "source": "2035432fc9a4b576ca6dfa01176878e3f50aee2ca2a5d803946d43f24d103aef",
+    "state": "approved",
+    "review": "2fd35c8131d0a30f0f34c6079cac05c750cdc338f2351637b376f23b642b69a2",
+    "paragraphs": [
+      "Tentáculo"
+    ]
+  },
+  "boot.40f65c": {
+    "source": "f44a9043d10bc3276ec165acf1ad4b03fa74290920f41cedcfcc7fd47409c49d",
+    "state": "approved",
+    "review": "be2396be0a5bcb7d36253bdf168fb0563a50b230740cdfc2f7046eaccc6cb4c1",
+    "paragraphs": [
+      "Semilla de Ent nevado"
+    ]
+  },
+  "boot.40f674": {
+    "source": "746c3584a8ecaf944ff2d4bc8e3f7ff4b62e7f1afc8cb04a94b6fca82b095c12",
+    "state": "approved",
+    "review": "eade8137944aa77a9c294f9188765220c9c73a398fb2631fbcc87986397433d9",
+    "paragraphs": [
+      "Semilla de Ent nevado"
+    ]
+  },
+  "boot.40f6b8": {
+    "source": "efbef8c7ec25eac256f51fae008c0ed58c408be4f3e6fe17fe1e7b8cfc5d4af2",
+    "state": "approved",
+    "review": "0894f32373579e7a9df9452088980b03d9313667c25782c048210075e61aa3c7",
+    "paragraphs": [
+      "Trozo de estatua"
+    ]
+  },
+  "boot.40f6c4": {
+    "source": "80fa7f0aa2f2b258042ecaf74e379094ec9eea88febd85a13eb4b88430f8b57c",
+    "state": "approved",
+    "review": "185984bed8fbf3f8f9b99dd803111ca9b9f969dfda599aec8ec701a63185229b",
+    "paragraphs": [
+      "Trozo de estatua"
+    ]
+  },
+  "boot.40f704": {
+    "source": "7ead130c75ee8f485651a2731af53843903dff94cc60e91d31c056a07032baba",
+    "state": "approved",
+    "review": "f15276cd360cb57b6582cb77e5735b10cd63cc879e69a58cf8f118d51fae1845",
+    "paragraphs": [
+      "Flor de osmanto"
+    ]
+  },
+  "boot.40f718": {
+    "source": "c0d7ea3b76b2c4e233863e2e43b81d45b0cd17e4c1486846e0a3532028c80229",
+    "state": "approved",
+    "review": "59d411992f1d382b926c64974ed1a9a965c5be6b93da434bfeaeb550f66b3db1",
+    "paragraphs": [
+      "Flor de osmanto"
+    ]
+  },
+  "boot.40f750": {
+    "source": "61068694b89c8d9af97963e7f6de5c15ad7867f0c88cafc53a9c6e88dfa1f35b",
+    "state": "approved",
+    "review": "040a661566473e999d54e6ed5a3e2562156086c236e7513a4182810f2aa6312c",
+    "paragraphs": [
+      "Cerdo delicioso"
+    ]
+  },
+  "boot.40f794": {
+    "source": "b1c9c4ad3be44e34cf192c4d3514cb9186e086eca441fcfe32486a5cd3f442a4",
+    "state": "approved",
+    "review": "ae6ef44f00f1955a67b78502fb25cdaf5ed5ee6b369757d102535e9dda461f5c",
+    "paragraphs": [
+      "Res deliciosa"
+    ]
+  },
+  "boot.40f7d8": {
+    "source": "99d99f1c7589354a8ef972c2d3d79e3a0ae18fa929e6b9cbec1264180b6ae561",
+    "state": "approved",
+    "review": "4e269ccce9b629e48da3de487505068c2c0e4fff9d5cce8df2943c4e4a32f0d5",
+    "paragraphs": [
+      "Tentáculo espinoso"
+    ]
+  },
+  "boot.40f7e4": {
+    "source": "e9787b45dc014258f5f4af83c6e9b674a870fe6e5910c209738896a29c9d9448",
+    "state": "approved",
+    "review": "1be5cb78c5161092dea4510e92d162af5830f65a5972214c1a1f69b50f9bf5a7",
+    "paragraphs": [
+      "Tentáculo espinoso"
+    ]
+  },
+  "boot.40f824": {
+    "source": "b9e0a74779bcbb10a0c0b9d49d2c5c7f2a35340a991bef6a7b2233f8acc1972a",
+    "state": "approved",
+    "review": "f3322f374dd11d751aed957a34d4ab834c6e6d4b9958965a5d601ebf27a29b6c",
+    "paragraphs": [
+      "Sangre de murciélago"
+    ]
+  },
+  "boot.40f834": {
+    "source": "3c3961a6ef11f6ecd8016031753f0405ea13815ba7cd7be23c3915ce4e56f556",
+    "state": "approved",
+    "review": "6799a944a9c36f00b2e58ea4b55b10daf3a1a6a2b04c7bbe6ab240891d8c9bfc",
+    "paragraphs": [
+      "Sangre de murciélago"
+    ]
+  },
+  "boot.40f860": {
+    "source": "aeb642b9a3503ff068fa4c74d8b8ec098a837708fb658c9da0f491d908594317",
+    "state": "approved",
+    "review": "53d11dd4ef99685c6a35237b8ac03ea3de8b087681cc4d23abb30ab384ada5be",
+    "paragraphs": [
+      "Púa de abeja asesina"
+    ]
+  },
+  "boot.40f870": {
+    "source": "600d11784c494622e66b3262f1e8646474d6d4df0f9eb304d2c79dda36c4709f",
+    "state": "approved",
+    "review": "76390352ab49a337f66bb75fafd5047a73f0c7f04815288f098863bd052aa438",
+    "paragraphs": [
+      "Púa de abeja asesina"
+    ]
+  },
+  "boot.40f8b4": {
+    "source": "1301db23e89012aa17322383ece0d3ff629460a07ae6bafe66d15c30af127d08",
+    "state": "approved",
+    "review": "12ce7ee77b421ecded789a7f7a084f7c02cf675e301d72ac396bf488dfbdc5e7",
+    "paragraphs": [
+      "Hoja de Puri pequeño"
+    ]
+  },
+  "boot.40f8c4": {
+    "source": "1eeb29976649d692695e5ef2bcedaffff5484d4bd511c9fd057cf4ac84766b74",
+    "state": "approved",
+    "review": "7117b669c1c79f893041b353466e11be6e498431ce8a6855ede4ba480f4d4f40",
+    "paragraphs": [
+      "Hoja de Puri pequeño"
+    ]
+  },
+  "boot.40f8f0": {
+    "source": "820be65a4dbf8da195a4631e0a758e88d75da940a3e7003c81c4a386c9c48dee",
+    "state": "approved",
+    "review": "382045fa540074d62c5d8165bff7fbe328fecd99967fcba3fd3a5a85fe8aaa78",
+    "paragraphs": [
+      "Sangre ígnea"
+    ]
+  },
+  "boot.40f904": {
+    "source": "a1f8f9ac16cf3d4ede7e636f22e078cd3897e10e5fb0206f00f58b0064b7fba4",
+    "state": "approved",
+    "review": "fb0906c738329dce4b56090b144c7d811ad518be7632d63514075d1aa0c1398f",
+    "paragraphs": [
+      "Sangre ígnea"
+    ]
+  },
+  "boot.40f934": {
+    "source": "18d22a75aa066099a62ba06e737dc31c0b488b1a9f2c514d7673c25c3522dd92",
+    "state": "approved",
+    "review": "8cd3c32454fb7e95f6d8487bb0b8d0557af41fa19abb8da153f121c33f058fa1",
+    "paragraphs": [
+      "Tentáculo de fuego"
+    ]
+  },
+  "boot.40f940": {
+    "source": "95413e1b4bc5dbcaf8dd728ce41ed3a59bb689368fd8149380cc2eb5ab706c89",
+    "state": "approved",
+    "review": "122f4af4fbfacba0cf8e63be1e7663b8cf37dc1467529dbc0f4ad672f41d5ced",
+    "paragraphs": [
+      "Tentáculo de fuego"
+    ]
+  },
+  "boot.40f97c": {
+    "source": "b15c565e096dec04573722030660fb85115ffcc814a119f60e17b88570c94baa",
+    "state": "approved",
+    "review": "4aa28804bbea7698c74be500039858ee7d463a37c520c04966f861cf1d533a07",
+    "paragraphs": [
+      "Bulbo de mandrágora"
+    ]
+  },
+  "boot.40f990": {
+    "source": "0e6d695c1616f3491ea98de4e3d6964b406c3692d510fa363cc445a800d88c28",
+    "state": "approved",
+    "review": "ceaacb556b509bca4114541a4d9915967c797c68ccea2f859d2a3f41333a40ca",
+    "paragraphs": [
+      "Bulbo de mandrágora"
+    ]
+  },
+  "boot.40f9d8": {
+    "source": "acc1cdf1685829b5c2011588ce2223b3a82fb31c76d0d57cd10a041c98dda371",
+    "state": "approved",
+    "review": "83115ce0aaaa2494646535299bcb2bb4244a35a8fb29102dc6e38a52a262249e",
+    "paragraphs": [
+      "Tentáculo de Rockle"
+    ]
+  },
+  "boot.40f9e8": {
+    "source": "59b2da45e1ebcef4c9ef980594e9a2ac1048f03c529e2634fd231e140d8b315c",
+    "state": "approved",
+    "review": "b6bc9d3d4e1849ce81e8b287a0c6c799c0a6ecdd6b8a4e26d04ab29194298cbf",
+    "paragraphs": [
+      "Tentáculo de Rockle"
+    ]
+  },
+  "boot.40fa30": {
+    "source": "da9f5fcab9a96423c6cdff8d791186e12f134f5c558497029d01ad674c71cc9b",
+    "state": "approved",
+    "review": "e6f69f5f8cbeb450240b6ce4099b20938ecad72cfaff4038112334cf98ba0346",
+    "paragraphs": [
+      "Trozo gárgola espejo"
+    ]
+  },
+  "boot.40fa44": {
+    "source": "a2f3cf7e5e652072c7ffd14ba060ce700858f659673f45506d8b8884a07772b8",
+    "state": "approved",
+    "review": "9e43ffc0fe786c60d1eaa1221c9ba5efa288c4a778dfef21fd48f364bd8d1eb2",
+    "paragraphs": [
+      "Trozo gárgola espejo"
+    ]
+  },
+  "boot.40fa88": {
+    "source": "b8107853c31e1e42f12b910af8b09731700ff85a3afec492ea4e11716a457468",
+    "state": "approved",
+    "review": "96adee0837e5f2a941975f543938b8605ddaaca7c495fde7672e074b3aa80af7",
+    "paragraphs": [
+      "Semilla de Ent"
+    ]
+  },
+  "boot.40fa98": {
+    "source": "930944b5ed3833d263971713e21128b7ccbdb392cc7035db127aeef277563f36",
+    "state": "approved",
+    "review": "e75fe1dcc629c3401974105c53db168d4b28dbc297ac770bcac7820caa5132d8",
+    "paragraphs": [
+      "Semilla de Ent"
+    ]
+  },
+  "boot.40fad0": {
+    "source": "f40cae30db19720d76fa8aef2278b30b02c614cb51963ffe8aa571eed7a630a0",
+    "state": "approved",
+    "review": "f0d2ede7d856eadbe325ad72e87aea4af36ed650accdd81ada9d91114f43ce8a",
+    "paragraphs": [
+      "Ala de Garuda"
+    ]
+  },
+  "boot.40fae0": {
+    "source": "bcc299d1e18b9a8535778030f7468c3384fdd3f3956b675386e9634d7a572198",
+    "state": "approved",
+    "review": "1dc61a1a959024f322734a7ae3556dfdd0bc2be66ec9f0f2852a0c7b9cd9fb21",
+    "paragraphs": [
+      "Ala de Garuda"
+    ]
+  },
+  "boot.40fb10": {
+    "source": "467b6ff87452fce003cf8fcdec7f725d42dac9fe3903234fdee366a3cd057127",
+    "state": "approved",
+    "review": "4ed9999970f540c76f1195b8f95611e32bc8be905848d1253a5933ef1eb483f5",
+    "paragraphs": [
+      "Cactus"
+    ]
+  },
+  "boot.40fb38": {
+    "source": "81fbb544a781456b35ebe41cd8fd8a367d8e0164cde7e12a0aae90abaf434e8f",
+    "state": "approved",
+    "review": "38ca237861e6eb647c65412f11df592e3ce23823eea2b9c73c1843c73f45c08a",
+    "paragraphs": [
+      "Escorpión"
+    ]
+  },
+  "boot.40fb64": {
+    "source": "625ed5fbca13b428af2cc0fe93154fc24b31f5259002d7aed76f952351d89e34",
+    "state": "approved",
+    "review": "61951257cff5a409126b56a23a5dcabd35586879946e68eed1cdec7ac0738c36",
+    "paragraphs": [
+      "Planta aérea"
+    ]
+  },
+  "boot.40fb94": {
+    "source": "d451b602bc6a2f45a0e4aea8f4485b595b99ff2a62f7594dadbbfae537e49b74",
+    "state": "approved",
+    "review": "7424dc92967d620a5cc3ea5028d671d0c7900b71efad8c0610d850ecd2254ff2",
+    "paragraphs": [
+      "Hierba medicinal"
+    ]
+  },
+  "boot.40fb9c": {
+    "source": "bb5658a673ac25e7062d0a8a2f57a1a8d66115e7e3bf77a36da8930d2374ed5d",
+    "state": "approved",
+    "review": "c9892a7f898ef39acc62efdd7d87fa474e6c618cb498b2d5d8ea4ddfb3c3502f",
+    "paragraphs": [
+      "Hierba medicinal"
+    ]
+  },
+  "boot.40fbd0": {
+    "source": "09ce6ddc08340bde3963c316eaa780d51ace35d05074e3e17b818250de6aa4fc",
+    "state": "approved",
+    "review": "5d9adfcfa8afa2122bb388ba91a3ee8f7b2e31233ee2e49b02b362f5cc2f4df8",
+    "paragraphs": [
+      "Raíz de vetiver"
+    ]
+  },
+  "boot.40fbe0": {
+    "source": "45dd651a02deb89f2480a26d7e4806ff66e040dfd4f38a8e7f02e20c8d09e15a",
+    "state": "approved",
+    "review": "87b217761476fd518f092ff19481f316ca18d103c5457ffd0d921c59feed56af",
+    "paragraphs": [
+      "Raíz de vetiver"
+    ]
+  },
+  "boot.40fc08": {
+    "source": "fe7c7a5fb721d7458a706fc5582d1db2b87c351a8b67acab2c7afeb35302c7f9",
+    "state": "approved",
+    "review": "36ceff0dd1f02e11211ba27f84a8bdce4929618c54439d9c4b594179e042177d",
+    "paragraphs": [
+      "Cuarzo de rutilo"
+    ]
+  },
+  "boot.40fc34": {
+    "source": "63d7d826ecb99f8c75effa16c544225775918162b246abf2596c6a30bcee58b6",
+    "state": "approved",
+    "review": "03073e8ae97a4cb468c91dab0c55592e0321bbc25befd1b7cfa61e507bd38dda",
+    "paragraphs": [
+      "Trozo de agua 1"
+    ]
+  },
+  "boot.40fc44": {
+    "source": "da4581dd47330d3dbad1d1b649b1b149acc793c0b1e9543b6e0db6ce78a9e7f8",
+    "state": "approved",
+    "review": "633329f4036490f0fd578f5c1a191cc786ab3dc5fc28e93bce3c575c2b7f3ea7",
+    "paragraphs": [
+      "Trozo de agua 1"
+    ]
+  },
+  "boot.40fc80": {
+    "source": "3df6399c2aba9d940f720b638decb7c2da5d22c04232a0ed5a6993712e68b30d",
+    "state": "approved",
+    "review": "c55e18fc7370c956ea59ca23a4a7d0a4241ecb14c95a996664a6f13bd3475739",
+    "paragraphs": [
+      "Trozo de agua 2"
+    ]
+  },
+  "boot.40fc90": {
+    "source": "6be27e6aa7f7a1260b33a9e87d5ee5c23a480a2b483d7b3c7cb8a47b864316b4",
+    "state": "approved",
+    "review": "ed45800e6f1acf4ef83eee6de38be055035c62fcbc6a09a4f0d825ff41ced4f9",
+    "paragraphs": [
+      "Trozo de agua 2"
+    ]
+  },
+  "boot.40fccc": {
+    "source": "4b605b354253cceab39867cd86208249e104ed65a0fbacebac43011a32109a40",
+    "state": "approved",
+    "review": "1d8d22dcfb503d9a23867568cc48d739ce95dac3fb31b2b3e86659330e62ce76",
+    "paragraphs": [
+      "Trozo de agua 3"
+    ]
+  },
+  "boot.40fcdc": {
+    "source": "71b28ccf1334f92497b21cf55f104656c75cbc480980577f3dcb3584bf29075b",
+    "state": "approved",
+    "review": "0af6f57541484c61655e6cdc25f0ac0570e951c0503b037210cf7bc73305dd00",
+    "paragraphs": [
+      "Trozo de agua 3"
+    ]
+  },
+  "boot.40fd18": {
+    "source": "28cc620a860b37c55dc995470ecb4873292a2d244b0dbf67cef82ac0484ee17f",
+    "state": "approved",
+    "review": "6a6d731b217d0b2830633a8a17fd518fb3378e4f4f4cd3a08f684720b0e8a434",
+    "paragraphs": [
+      "Trozo de agua 4"
+    ]
+  },
+  "boot.40fd28": {
+    "source": "939f8e96bf1ecc64edd50954485b86346639aaa049bcbfb002a854e8c51b190f",
+    "state": "approved",
+    "review": "5f6d93371db18cb242c058bd9364767a2efdce95a4feeb8eedfd40188cc6f972",
+    "paragraphs": [
+      "Trozo de agua 4"
+    ]
+  },
+  "boot.40fd64": {
+    "source": "ac21ae120ec1d25c40975626f0babc49998c69eefa32468ae565562a60bc3ee1",
+    "state": "approved",
+    "review": "ea183cc5bcadbe21f9d59fef54474b780357b1fdc44be3755cd2185d3840f4fe",
+    "paragraphs": [
+      "Trozo de agua 5"
+    ]
+  },
+  "boot.40fd74": {
+    "source": "c9f9306c6bfdd6fcb34f662090432a4f0a3e180e00ace48d32e7c073edc3486e",
+    "state": "approved",
+    "review": "50def96809d3f421d33ee3f6f3e069c838f378093fa87dcc5c0e8823d755643d",
+    "paragraphs": [
+      "Trozo de agua 5"
+    ]
+  },
+  "boot.40fdb0": {
+    "source": "72f7197354d5ceb4baa4e619fba19a091f5192b7b2742ffbf2bcca16814995cb",
+    "state": "approved",
+    "review": "fde56c101d91bda9b7849d313130887ae25efa5286ba4429234ae3796717af52",
+    "paragraphs": [
+      "Trozo de agua 6"
+    ]
+  },
+  "boot.40fdc0": {
+    "source": "88f71f0d101b43717740596102019b8c259f5e8ee96d312c732311a0899c1c31",
+    "state": "approved",
+    "review": "c9ec322db40cf8bbbd8c4defa5e468e6c965f76d9a8f7d3a3a55046526a8a68a",
+    "paragraphs": [
+      "Trozo de agua 6"
+    ]
+  },
+  "boot.40fdfc": {
+    "source": "228748940f11e08538755fe9da0c5679dc38c2d592ca5c638a9e6e1ad5d02a5e",
+    "state": "approved",
+    "review": "4d4473faee00a9642640f80608ab8488446b2b0ef8b6368ba5fdb15b9911df4f",
+    "paragraphs": [
+      "Trozo de luna 1"
+    ]
+  },
+  "boot.40fe0c": {
+    "source": "a38f00898ae91b083827faaa206612e28661e38a36ba5020399c3f3ae276d97c",
+    "state": "approved",
+    "review": "97af83c92afc599234ae599010bfe22008e88e1568bb3cc3f23a5f31f0901d2b",
+    "paragraphs": [
+      "Trozo de luna 1"
+    ]
+  },
+  "boot.40fe48": {
+    "source": "345c6cbbfd61ede2b25637f4f6bd005fe303f15c8ce9e36c7401be43f12078fd",
+    "state": "approved",
+    "review": "b2e3e3071f6589fbbf8e2f1e810f0cc45fcb9f1ff1bbdc8a93179d7e0a8a40e7",
+    "paragraphs": [
+      "Trozo de luna 2"
+    ]
+  },
+  "boot.40fe58": {
+    "source": "c3d1122781e834f010bc9571215f88d12d8fcc9907b4937d696afdb61cd3c846",
+    "state": "approved",
+    "review": "523d06487727caa8b9488cfd21ec0839ba959a352a30d38354534b6940e832a4",
+    "paragraphs": [
+      "Trozo de luna 2"
+    ]
+  },
+  "boot.40fe94": {
+    "source": "a90001758622631c0306311aa44c83a4efb82c412440991cb851e49ae2b7a385",
+    "state": "approved",
+    "review": "abcdee3a08329dac7d03438423b08007d1993a58b3ea1ed558061ad49a78522e",
+    "paragraphs": [
+      "Trozo de luna 3"
+    ]
+  },
+  "boot.40fea4": {
+    "source": "75943d3dbf3c452eca2ef2132349c923079ca0a5b1cc5bc2c12a724ac15b90f1",
+    "state": "approved",
+    "review": "64a6de7eb49913992a65f885dc23896c4e4dc3f9bb955f9ed374f2eeaade77ab",
+    "paragraphs": [
+      "Trozo de luna 3"
+    ]
+  },
+  "boot.40fee0": {
+    "source": "a466b169d6f07735bb2a3e46399fa2568025825d0ad40fca47973e54a957faf6",
+    "state": "approved",
+    "review": "5dd506a32bf71de57cd7170a937680229bf908f9b84be60dbaca28a8bcf8a828",
+    "paragraphs": [
+      "Trozo de luna 4"
+    ]
+  },
+  "boot.40fef0": {
+    "source": "67abc3ccf08300d4dc97df4553a4e52479d03279f463607efd7527f691d32347",
+    "state": "approved",
+    "review": "9f1724df10190d3e74d305e0b22b077012504b93dd0efcc1abd06e72c0636e40",
+    "paragraphs": [
+      "Trozo de luna 4"
+    ]
+  },
+  "boot.40ff2c": {
+    "source": "8a4aa56b86eeeed3a0ca7cd81cd0dcadd137a05f3c1177cae59b8b9014f4a659",
+    "state": "approved",
+    "review": "0589d878ed30242c49876cfba22bb24cfe0195324830b7260b8c5d68a16f22d2",
+    "paragraphs": [
+      "Trozo de luna 5"
+    ]
+  },
+  "boot.40ff3c": {
+    "source": "8e717d0db31623ac1b503bc8d161c6ef8243757791535943cf7e2ee880afbb6b",
+    "state": "approved",
+    "review": "fefc94ab3a62b4b6a1217f0dd355cec6f4fabb11d26a57ced1a94bf51969cdb8",
+    "paragraphs": [
+      "Trozo de luna 5"
+    ]
+  },
+  "boot.40ff78": {
+    "source": "d886e3c426e413dab787d1d723c0ea457e22e671e4c0cedcb7ee885cf6f2df23",
+    "state": "approved",
+    "review": "50e9205dd5a7ec0c2d08b00f57f5a4d86316ffd1137bc6f366c518967e3a6948",
+    "paragraphs": [
+      "Trozo de luna 6"
+    ]
+  },
+  "boot.40ff88": {
+    "source": "a9f69ed3a1b5a6b01a3c9933de6674f47dad1c1075eaac59630878320a07e26c",
+    "state": "approved",
+    "review": "524bb9c4c60c71a37d60cfe16aa3571317f2b34c6fc1617f6c9742ab068c89ea",
+    "paragraphs": [
+      "Trozo de luna 6"
+    ]
+  },
+  "boot.40ffc4": {
+    "source": "d944b6b92b6ac228bbe518ba2101fd71624de725eecf2c44f84923ecbed1275a",
+    "state": "approved",
+    "review": "c002b4e761ab450331754bc194056659b1aa1ce3e2a5ace591ae60dfc57bfb34",
+    "paragraphs": [
+      "Trozo de tierra 1"
+    ]
+  },
+  "boot.40ffd4": {
+    "source": "7c4c5388ba56239b83a1c484ba30b60bc3e78ace051218d4d36a9acb13b1e622",
+    "state": "approved",
+    "review": "7bba15ee681d2543dde3921da755a687be9945e867a6656094700be90ae1ea25",
+    "paragraphs": [
+      "Trozo de tierra 1"
+    ]
+  },
+  "boot.410010": {
+    "source": "45fdbc4aa34ff4246b6aa3330cd5977a66d634483c702a5448b0c1249510cb03",
+    "state": "approved",
+    "review": "18aef618c1081e6e62c935c16aa2a5f97848ad1ece45dfdde53019df6da390f5",
+    "paragraphs": [
+      "Trozo de tierra 2"
+    ]
+  },
+  "boot.410020": {
+    "source": "fe6ea72d2ad4dc9fe735826df29ce1514eeb9fb4fe989f255d916915826ca07f",
+    "state": "approved",
+    "review": "b5895fd3867c86ab3527be67064dca484dc1d757e74b219bf1c484f2d34293ad",
+    "paragraphs": [
+      "Trozo de tierra 2"
+    ]
+  },
+  "boot.41005c": {
+    "source": "80f9d3b4d6ac2aae1bf07133f652fbd386d33a5cd5bfce83cb9c45b86a0489e1",
+    "state": "approved",
+    "review": "b0d46b2f0810f87858465324af04b26409d0acc1f05e5db366bd8ae15e660cae",
+    "paragraphs": [
+      "Trozo de tierra 3"
+    ]
+  },
+  "boot.41006c": {
+    "source": "8194931eec64dbeaf648ba46a30f3e0a379ceee11557d67bcf8eae4ab6141dab",
+    "state": "approved",
+    "review": "d172c28947d0bd54a573d1b1f3641ab3ec03bbac9af8f5991dbcedca3063bb97",
+    "paragraphs": [
+      "Trozo de tierra 3"
+    ]
+  },
+  "boot.4100a8": {
+    "source": "8208ef37df17e8602a82077ca1f7d3a213a8d8dfd45f05c29e1ffebb9c840da8",
+    "state": "approved",
+    "review": "7b69e5d3d879194c917411cbb2c6f2eec166c069936a081b42a86fe0cc3cca2d",
+    "paragraphs": [
+      "Trozo de tierra 4"
+    ]
+  },
+  "boot.4100b8": {
+    "source": "f408dabe58121abb1f52ba9128029eb55209cc46d42ba935d96f1a20ab55621f",
+    "state": "approved",
+    "review": "863ee14a1bf52f35df3fea3a6e60f756ed2d23a2cae4740aacb00a7205f8e009",
+    "paragraphs": [
+      "Trozo de tierra 4"
+    ]
+  },
+  "boot.4100f4": {
+    "source": "9c16f4e37614c1235a8b017c4215e02706323c118f62112c040e2335d7fe648c",
+    "state": "approved",
+    "review": "242e17f5998bf53153c5cfee558f629dae66d5056b59e872da31a6b6eecdeee7",
+    "paragraphs": [
+      "Trozo de tierra 5"
+    ]
+  },
+  "boot.410104": {
+    "source": "9d4721cfb680756fae299b2ba9edc259daeec1d0b940bbff6c1038abb6677a61",
+    "state": "approved",
+    "review": "d7b525f515b6711084caf1fe7526bd740e0160415e5e12021b86caf4809b8dce",
+    "paragraphs": [
+      "Trozo de tierra 5"
+    ]
+  },
+  "boot.410140": {
+    "source": "0993f29b0b490fce9d1ac9d49fc6a2ae9f24b735a6da26857cf2d91cb123b92a",
+    "state": "approved",
+    "review": "40f430b38d63ba9052f2c61ef352c3ea0627e16f741964d526d06660f801a33f",
+    "paragraphs": [
+      "Trozo de tierra 6"
+    ]
+  },
+  "boot.410150": {
+    "source": "c0a8f6c01ea1bddd110af7a008ca1a5128fd3298698b4ccd452e6c475e67301c",
+    "state": "approved",
+    "review": "6c8e2e086697e8736a0c66e1330c1fce04f16b5819760deec53335d9d74ff557",
+    "paragraphs": [
+      "Trozo de tierra 6"
+    ]
+  },
+  "boot.41018c": {
+    "source": "53af7842386b6bcd3f9618d8ef792b8c4cc71135cba384c44dd60175a92046b8",
+    "state": "approved",
+    "review": "a7002532406834d29e9e83f7e97a585ae903b43116db8612900b031fe60e5b37",
+    "paragraphs": [
+      "Trozo de fuego 1"
+    ]
+  },
+  "boot.41019c": {
+    "source": "ae26a91c5637c2de9b945c0feda98c7eb9d02f74744ca789814ede7748ebb489",
+    "state": "approved",
+    "review": "04d6c3bf644c06a8b9e5a5781b0c6e51864f04fde3e955139ba376339984f068",
+    "paragraphs": [
+      "Trozo de fuego 1"
+    ]
+  },
+  "boot.4101d8": {
+    "source": "5cf6f4dafa36d42674cef6dd7bae87b7d9c3515e79612812337b382bab1998be",
+    "state": "approved",
+    "review": "587db3438661540e48c34cd987a8d3df8961c0b11b1f234b0f37cb2dd51f74da",
+    "paragraphs": [
+      "Trozo de fuego 2"
+    ]
+  },
+  "boot.4101e8": {
+    "source": "e147c05385214faed5beee05ca15b40f8037cd0cf7180934fcdf13795f669316",
+    "state": "approved",
+    "review": "4451215b3e7f35bf887c932449c46279dc5a029895e629ef4030d5c9d1f65482",
+    "paragraphs": [
+      "Trozo de fuego 2"
+    ]
+  },
+  "boot.410224": {
+    "source": "efd6cf809406f1ef5ca3457931914a34bcb7f16c1e9b9cbf078fd5b3f0ba5b9c",
+    "state": "approved",
+    "review": "dd531dc20d8d3dee805fc77d9a28f9775234b9948dc1c9a4bec7358309ad9b05",
+    "paragraphs": [
+      "Trozo de fuego 3"
+    ]
+  },
+  "boot.410234": {
+    "source": "81c167e6d0e3c2b186909fdc71fbc73ec2e822566702266546f0cc217a13bdfb",
+    "state": "approved",
+    "review": "d7224483e4bff58902d9be76aa6f4298ef1f138727cc7e8481939b0d498dda2c",
+    "paragraphs": [
+      "Trozo de fuego 3"
+    ]
+  },
+  "boot.410270": {
+    "source": "cc747e4c16706a1072704bde0817fe3887deff2e5f0736d2b81c222306a15721",
+    "state": "approved",
+    "review": "dd2ae159631a21ba022ef92d5c59a1f67f81112db71addbc7ed125abe32c543e",
+    "paragraphs": [
+      "Trozo de fuego 4"
+    ]
+  },
+  "boot.410280": {
+    "source": "8edd90e5952cf5978b5dce8fc09042203b43afa8823bfb4719a6b4d723017282",
+    "state": "approved",
+    "review": "c62fb70d09699b202f489c6e83f5096f0d3da9fd19b2eee5870a8ff30076f75a",
+    "paragraphs": [
+      "Trozo de fuego 4"
+    ]
+  },
+  "boot.4102bc": {
+    "source": "1f0905af54985d1eb9d4297de9462db01d6f5090ef8dc92d38c8756ade02d077",
+    "state": "approved",
+    "review": "f1b2ce5e2f1cbe749641259cf0ea00cfa88ae60b6324373c5f1bae6843de552e",
+    "paragraphs": [
+      "Trozo de fuego 5"
+    ]
+  },
+  "boot.4102cc": {
+    "source": "06b36fb2a6ac0c4f7c2cc61ff29c4ae866e021ac49f43e7f1390211f0b1aa7f6",
+    "state": "approved",
+    "review": "4e385fa6fc76c0bb0601ac208e2648405e49a2b5c3e72b8445382573ac6bcbb0",
+    "paragraphs": [
+      "Trozo de fuego 5"
+    ]
+  },
+  "boot.410308": {
+    "source": "b929272071fe0cd982f3fa8705c8c96e9a0b1f79b3ddb8a5152e535422f72dec",
+    "state": "approved",
+    "review": "9f38766439cbfe11d066b783550a72e251ba64367d0ca99c886442c3c7d650ed",
+    "paragraphs": [
+      "Trozo de fuego 6"
+    ]
+  },
+  "boot.410318": {
+    "source": "a5bfe29b3c84bc029429c30372a25a706bc623ce06a481f36ff837c6a147080f",
+    "state": "approved",
+    "review": "781918782cc5a38b8fc05ee1d6ab5d693430b54991c92f151d7a22c8469fd3f3",
+    "paragraphs": [
+      "Trozo de fuego 6"
+    ]
+  },
+  "boot.410354": {
+    "source": "d6572dde6637a8d600b89753dc4b400a2d9b0efbe016730d5cb0834bf996d084",
+    "state": "approved",
+    "review": "6f3fcfb567da3481adfbec4b0cb8dca2c8e9c7186557a16c5c8fb2302ac8a9a2",
+    "paragraphs": [
+      "Trozo de fuego 7"
+    ]
+  },
+  "boot.410364": {
+    "source": "74a94656a3194512d6a9e9b3d84d613100b1c74134348e4a2cfb5e60f071676d",
+    "state": "approved",
+    "review": "88e01afcbfd877f458805ce97bc337a4bde78fc467bd4226c17f4c6bcbac4b88",
+    "paragraphs": [
+      "Trozo de fuego 7"
+    ]
+  },
+  "boot.4103a0": {
+    "source": "efd897ae7fce6874be6cace72ee10e8f0b891f6940d2f7abe5fda5a7f209a668",
+    "state": "approved",
+    "review": "498409a5d09aa741bf2968cd4c820104d1802d2a702e378cf2447ca3bc86110d",
+    "paragraphs": [
+      "Trozo de árbol 1"
+    ]
+  },
+  "boot.4103b0": {
+    "source": "ab60b1395877fd8d2d5d3e5efd0a1afc83195aa0eabc71317c6118779b2ea525",
+    "state": "approved",
+    "review": "21d0ee2900fa25742b3915e3e91d4405b8aa23349b688a5decc8f732e5327a79",
+    "paragraphs": [
+      "Trozo de árbol 1"
+    ]
+  },
+  "boot.4103ec": {
+    "source": "034cdaeee84d9ed596d838fa3c9d60beacf31fc2f05db3de9fb8b90304d88252",
+    "state": "approved",
+    "review": "fb2b86bbf70b6bf5e5f2640136a36d9a924e8cbf2c231d1b10d87422d3e648bb",
+    "paragraphs": [
+      "Trozo de árbol 2"
+    ]
+  },
+  "boot.4103fc": {
+    "source": "844fe5774dc02c8a059f7fb3490005ec99ace54dd58b5fffc52922375ba58aed",
+    "state": "approved",
+    "review": "6eca1d65b1b72a914b21a8b1816f1b8b39d3bac28173c63da060e6f63fdd9032",
+    "paragraphs": [
+      "Trozo de árbol 2"
+    ]
+  },
+  "boot.410438": {
+    "source": "98653d5e2fb70849040569ab64316d0ff7722f017cd1a5a1c80e800f43a9f4bc",
+    "state": "approved",
+    "review": "46ff9c1bf028527f23c2eb8c254595eece11260e313a235a5aa2304beada6792",
+    "paragraphs": [
+      "Trozo de árbol 3"
+    ]
+  },
+  "boot.410448": {
+    "source": "1d384759faab1c956e7a0cab672cd7a4be8b54c3d92c0f9d47b082b047298422",
+    "state": "approved",
+    "review": "19d21d6a8388c667b62e1fcdbdb98dddb1867a466a99045dd4f5f6f934b5062f",
+    "paragraphs": [
+      "Trozo de árbol 3"
+    ]
+  },
+  "boot.410484": {
+    "source": "2edaa0b6ec0fb44b1529a2a4f68080b008c6740a1f1817cad81bbdad0f299f29",
+    "state": "approved",
+    "review": "e4ca005edfd4f66c15c5379dd1fdaab571067e62e86dc8234ebbdd5f31b29d1c",
+    "paragraphs": [
+      "Trozo de árbol 4"
+    ]
+  },
+  "boot.410494": {
+    "source": "c9bcc99a24d25fe817d5930415497939c9b11821ff6060ef57789ec4edc64f18",
+    "state": "approved",
+    "review": "006ee61227f08862b3c202df911e087b19bc377ec7f7f0d07a5f42e3631468c4",
+    "paragraphs": [
+      "Trozo de árbol 4"
+    ]
+  },
+  "boot.4104d0": {
+    "source": "f7c1073097350e069f232ed02c2bc625499098a1ced54037363e62b462ff1313",
+    "state": "approved",
+    "review": "00974f4ee00ae3eb0c70cc64580603be7a15d5b2057e75ad0e3e2caec4c5eeb6",
+    "paragraphs": [
+      "Trozo de árbol 5"
+    ]
+  },
+  "boot.4104e0": {
+    "source": "070c45b0f4c587237b778f73ceffa88ec06b9b0209e6f9ad5f11a61cd2ddfded",
+    "state": "approved",
+    "review": "ac700d00634f56196f626bf430aa6a69f9aff25cfef842e8a782e3640eb514b5",
+    "paragraphs": [
+      "Trozo de árbol 5"
+    ]
+  },
+  "boot.41051c": {
+    "source": "dad5d4a797a07ae7705ae17684233ecfccef8925882aeb20dceb25d49d375768",
+    "state": "approved",
+    "review": "73d2ee7f3f14a0768f3f68998b59f1ef094aec84cbcda7ad06f65c921649da08",
+    "paragraphs": [
+      "Trozo de árbol 6"
+    ]
+  },
+  "boot.41052c": {
+    "source": "4a87a65a69af66af7ea19a9d60054216d0d47921e863528a1d62715fef825c60",
+    "state": "approved",
+    "review": "7522409293a20757df468150bbef4f28bfb3d7444004479b24292307b2b7722d",
+    "paragraphs": [
+      "Trozo de árbol 6"
+    ]
+  },
+  "boot.410568": {
+    "source": "36a9515f027c3c1be7524cf22ab19d2b783bfec42350b9e12c335224abcef4e8",
+    "state": "approved",
+    "review": "6303211f2c8100881b5a51d0356f871b15eed862563d58f0de2deda056a5b6a6",
+    "paragraphs": [
+      "Trozo de árbol 7"
+    ]
+  },
+  "boot.410578": {
+    "source": "8f9157a7efe1fc3ce34889784b45bde6d031104dbe1af93cedea1d1c080ea449",
+    "state": "approved",
+    "review": "692f8acd1dbd7193eae0afe47d67ec4502e7e62f398de9cf34580e3adc1899c8",
+    "paragraphs": [
+      "Trozo de árbol 7"
+    ]
+  },
+  "boot.4105b4": {
+    "source": "577f2443181076cf49f37f0c7b0197d25952b73a00e1069752e230b46cdaf469",
+    "state": "approved",
+    "review": "514540d242c85080659576625e55d255473a41134986a012b89d731264099cde",
+    "paragraphs": [
+      "Trozo de hielo 1"
+    ]
+  },
+  "boot.4105c4": {
+    "source": "b625a3dfca629929121f59413692e2fd24507b8aecf91143df008000a436b84b",
+    "state": "approved",
+    "review": "915a14a937f3a8a9d09543d795d282b5ad789103f30b7ed7ec862ae9c1cdad00",
+    "paragraphs": [
+      "Trozo de hielo 1"
+    ]
+  },
+  "boot.410604": {
+    "source": "8e0efb428fa46ed016583f31adc36924e83c8ba2304ebd5a064a8d1df251f187",
+    "state": "approved",
+    "review": "373db82917a875e03478578ebe78e4ff3c14e0b7c7cf555b17e478e9c0b5051f",
+    "paragraphs": [
+      "Trozo de hielo 2"
+    ]
+  },
+  "boot.410614": {
+    "source": "35291171a4834d0be8d11f6edc6545fa6a55ed9cf4e5bba16a870333c7fbdd0c",
+    "state": "approved",
+    "review": "9df26906fb5d0aabc28ebf329756feab77d82067bca339a54ef00374ecee36fa",
+    "paragraphs": [
+      "Trozo de hielo 2"
+    ]
+  },
+  "boot.410654": {
+    "source": "60e49859328fdf8ee845ba229b1bba547d9f74e081be40ac1e9d2e7012b2b52f",
+    "state": "approved",
+    "review": "12fd513f7f2c0b77da9183e54fc293767596070068389a76ccfc31e7d1bac8a2",
+    "paragraphs": [
+      "Trozo de hielo 3"
+    ]
+  },
+  "boot.410664": {
+    "source": "31483f351ba0d10f6270f2085d0b37d876266572861f0d6c09f0e29ca055e948",
+    "state": "approved",
+    "review": "fc45c03d2f846bee05062b9acf0a047548d88307137ac4bfca6b7d01c6d7e14d",
+    "paragraphs": [
+      "Trozo de hielo 3"
+    ]
+  },
+  "boot.4106a4": {
+    "source": "3345da714245fc18d85cc222e576910e9fae8cce3933f69cf466622025cd931e",
+    "state": "approved",
+    "review": "ddca7d517f54b8ec709cfd2dbdec8f83097e36417266f9e94556fecb784dd4f2",
+    "paragraphs": [
+      "Trozo de hielo 4"
+    ]
+  },
+  "boot.4106b4": {
+    "source": "8633f064a6b45c7409cf478a6fc018960eb3e5c192bdbf0cfcbc28b7abb35e4a",
+    "state": "approved",
+    "review": "004a50b0a1749bc39dc0ce4a5dd6d9ecbfbc05bc1577e3bb1506e45ab90d9210",
+    "paragraphs": [
+      "Trozo de hielo 4"
+    ]
+  },
+  "boot.4106f4": {
+    "source": "1ac07ccb86ee476a8fc77c8e20f77123094235e2835793be2634781582c7d8ff",
+    "state": "approved",
+    "review": "fb729edb3aa900142dbf61c64ab5d81f766b2232965a2589228a9b31d55f6dbd",
+    "paragraphs": [
+      "Trozo de hielo 5"
+    ]
+  },
+  "boot.410704": {
+    "source": "8df2f0ab7fb4939ef9aa864e4dc20297fd6f1c6f18e694f31005457a9398c6b3",
+    "state": "approved",
+    "review": "21351b291fb82b2ff2df4c18c8a74ab9d2912d880f072ec7edd043ec06e561ab",
+    "paragraphs": [
+      "Trozo de hielo 5"
+    ]
+  },
+  "boot.410744": {
+    "source": "a75ad461bdc589b8dcfe0ca7a7fde3f8cbc4aa1d1f42c68c59b5003c6a1a9ffa",
+    "state": "approved",
+    "review": "e69f9407493b053d862bbb5ae87c4aac576773416cbc1358794101d5ab99b4d2",
+    "paragraphs": [
+      "Trozo de hielo 6"
+    ]
+  },
+  "boot.410754": {
+    "source": "ee08a742913607d914dd987c143bb7a7e20929ec40845c33b3d82bf54ce32eac",
+    "state": "approved",
+    "review": "07e7026c6f8364855eaea18f5a1d6a7df80e335bba72bf0988eaae72e4d2bd0e",
+    "paragraphs": [
+      "Trozo de hielo 6"
+    ]
+  },
+  "boot.410794": {
+    "source": "506a81e2f8c4f6e27492f945829d413e8cd56f7383e0108ea39f08d5cc8a0b24",
+    "state": "approved",
+    "review": "051290f263381bea208d550469060cdcb3bfd41dd4feb3c87a47bbb93d087b8c",
+    "paragraphs": [
+      "Trozo de hielo 7"
+    ]
+  },
+  "boot.4107a4": {
+    "source": "6b77d34820e6141d4659b8a719874416c4493fbb1e6ebbd2857fbf5b1a9c9950",
+    "state": "approved",
+    "review": "9dda350eb4eac6b5623626285dde0b87af29795437bd516996111efb14ede41c",
+    "paragraphs": [
+      "Trozo de hielo 7"
+    ]
+  },
+  "boot.4107e4": {
+    "source": "37851d2aaa00dd84359f0550fd01655a69c4540f5f02e38af8ba4b72d9661525",
+    "state": "approved",
+    "review": "ce0e201ea29ba31edcc19ce6a7589d9e53378f2840ba2b3d9cf4f90f3b4ad644",
+    "paragraphs": [
+      "Trozo de oscuridad 1"
+    ]
+  },
+  "boot.4107f4": {
+    "source": "c92bbf623ff8111b752d9de86f877706d92d8fd8535791ebe738e807bfa11f60",
+    "state": "approved",
+    "review": "c0ebb2aa1b6fca78a237f0107f8098783b6ae83e39eac32ad00f55deaed83e65",
+    "paragraphs": [
+      "Trozo de oscuridad 1"
+    ]
+  },
+  "boot.410830": {
+    "source": "6ce51af61c7125cf5f19842d953c6b9e9d3fe91aa6fe8e0f1375593622d2c117",
+    "state": "approved",
+    "review": "7840040824c4cefe85be69c4e5e0ed8a975caf2b8a92f68894fc9fa9e4d0333a",
+    "paragraphs": [
+      "Trozo de oscuridad 2"
+    ]
+  },
+  "boot.410840": {
+    "source": "a85dcda8a2d6150d6e67866e32d0de26c49b4c5ff4d8789c5188e3f4fad62f51",
+    "state": "approved",
+    "review": "80fac9641dc77406809c672bc8d9b2277471d620ed0903f3eb95f4b774778a90",
+    "paragraphs": [
+      "Trozo de oscuridad 2"
+    ]
+  },
+  "boot.41087c": {
+    "source": "8b67c280d75ff9b15957090ac70c3552e294f2ccb257e2562652db452ed1cf2a",
+    "state": "approved",
+    "review": "2e8186c37265ca240c279e7aa8646eabc1b796bf35e9078a2b0214494072406a",
+    "paragraphs": [
+      "Trozo de oscuridad 3"
+    ]
+  },
+  "boot.41088c": {
+    "source": "b2056cc829edf57fe17cd9d204640385790de9322e28bc02d5cb9f8fdb9a4212",
+    "state": "approved",
+    "review": "6faf7bf6c6f32fbcbf439305559e7748efdd72fd9289e7a59a84eb0a442d2d15",
+    "paragraphs": [
+      "Trozo de oscuridad 3"
+    ]
+  },
+  "boot.4108c8": {
+    "source": "2c3e8f0e7287631ec46297a376e811e2a730fb26e3dc2ac5ef58ea8ceb54d9bd",
+    "state": "approved",
+    "review": "7f7d515e64bc4940903ba0a535301e8523e526dd3a210d1aa1354086c9970a2a",
+    "paragraphs": [
+      "Trozo de oscuridad 4"
+    ]
+  },
+  "boot.4108d8": {
+    "source": "3af6beebc92dea4e0279b3c27c2aade04f3e1890c5d2137685c0a7bf6a49828e",
+    "state": "approved",
+    "review": "3bd05ec66d4dce1da7823387dd52bdf36c9463aa382795f5bda1b1341a980835",
+    "paragraphs": [
+      "Trozo de oscuridad 4"
+    ]
+  },
+  "boot.410914": {
+    "source": "0650eecaa5e7fb0d6fd31e8fa61504e7f561d511d727d277154a937f0a06bcab",
+    "state": "approved",
+    "review": "938c727436a734081e41312f8592ea96254c91787bb8e17339bf118bffb308de",
+    "paragraphs": [
+      "Trozo de oscuridad 5"
+    ]
+  },
+  "boot.410924": {
+    "source": "ca88fd509db23d4a7a2945623afa7369af2451218f9a1a7d7f8ca0802fd28575",
+    "state": "approved",
+    "review": "182a13fd1e2077e094740a2a9b640e741ad4a6a1326411d0e2f33ca814479faa",
+    "paragraphs": [
+      "Trozo de oscuridad 5"
+    ]
+  },
+  "boot.410960": {
+    "source": "d1c44df49af628ff6848f47374d106462ee9fffac2e6ca9a44a0db7911078994",
+    "state": "approved",
+    "review": "75a9fe6fbafa30a8ad3f91e503147c4e399512c248178764035295e54a9be753",
+    "paragraphs": [
+      "Trozo de oscuridad 6"
+    ]
+  },
+  "boot.410970": {
+    "source": "98409b3e71b7bc89582dd432650639f33eaef62d45b629276b6d0443b3ea69de",
+    "state": "approved",
+    "review": "2899fee4445b0f197991264c6f58d462cfeb09fff847d1dee135d1d98af30c41",
+    "paragraphs": [
+      "Trozo de oscuridad 6"
+    ]
+  },
+  "boot.4109ac": {
+    "source": "a90fc7c1b1265a4996be324e50afffffd473ee8bb04690fe467cb50854263d2b",
+    "state": "approved",
+    "review": "a81f4e3bd8b5a2591e06c6dfd3664fd21dd5fce926809be5ab40141ca15d61a2",
+    "paragraphs": [
+      "Trozo de oscuridad 7"
+    ]
+  },
+  "boot.4109bc": {
+    "source": "ac770a68a318aea7388ddfe414594c8baf504fa614ca0ff5ad05368a7926f4d2",
+    "state": "approved",
+    "review": "7a49d533adb9cc1075d948f6ec143c339421a6a202b4672a11682d0cd522df39",
+    "paragraphs": [
+      "Trozo de oscuridad 7"
+    ]
+  },
+  "boot.4109f8": {
+    "source": "df219e1039e191c94353e56e236996cd384e5106a67b8a448d843a7dafc880f1",
+    "state": "approved",
+    "review": "bb8d9b506ab218932d735a5c947f662bae0fd8a977c8919328feab90c048baca",
+    "paragraphs": [
+      "Trozo de oscuridad 8"
+    ]
+  },
+  "boot.410a08": {
+    "source": "e51c665e33d8815cd213601307d8bdc0b38c8544a51f6df77174058c07930690",
+    "state": "approved",
+    "review": "190c8592bbce4138997d4e139cc59358ad58fcfe92f14b485a3dc45c141f1cf4",
+    "paragraphs": [
+      "Trozo de oscuridad 8"
+    ]
+  },
+  "boot.410a44": {
+    "source": "81933c7e4dde2f5f374986c8c89ab5c1046fdd3a0b8197f6ea5c0acfc5b40057",
+    "state": "approved",
+    "review": "0d9235ece6be969df6813ac565c4ca099ab3a27cec67545fe54e69d76b33d557",
+    "paragraphs": [
+      "Trozo de oscuridad 9"
+    ]
+  },
+  "boot.410a54": {
+    "source": "ead1ca8e3a6bb059ae356f4c417be940f68e20b932b900af453a0912d58bf554",
+    "state": "approved",
+    "review": "c305de6fc7492eaed812dc0fc8d4f7cde7ec659b07b37a4ef350a9172b042af4",
+    "paragraphs": [
+      "Trozo de oscuridad 9"
+    ]
+  },
+  "boot.410a90": {
+    "source": "c556182935f1f2b206dd403a333f052360cf843fc0711626fdfe4dd4ab319a56",
+    "state": "approved",
+    "review": "79a35ea273e33ba10e31ea6a7075da481c1ce3149329e01860430c31e5da928c",
+    "paragraphs": [
+      "Trozo de tiempo 1"
+    ]
+  },
+  "boot.410aa0": {
+    "source": "62dce1fe6424b127718f65a51efa701c55745e2ceb4a5f4efdd50141e4f7fa2c",
+    "state": "approved",
+    "review": "31986f0cca26c3e4a4525b295dec15c6ca422e2fec83a9675ba8a99d0ec38e37",
+    "paragraphs": [
+      "Trozo de tiempo 1"
+    ]
+  },
+  "boot.410adc": {
+    "source": "b057c5d9f4540deefbc8dfe97573ac16b579b107ee50d55c96c4ea2a7629afa2",
+    "state": "approved",
+    "review": "77c6540c607b6e34bfdb7ee5b68ce42934ad0d679a0bd65de5907ce6682e9281",
+    "paragraphs": [
+      "Trozo de tiempo 2"
+    ]
+  },
+  "boot.410aec": {
+    "source": "6540ebc12c0e9106baa339a2869f53a8cbb268c2a74f3cc24e45f9475144de8a",
+    "state": "approved",
+    "review": "3d42d76720cd90c9fab9ad059339110de2283dd933ff161164c03ed4aa2a6ad4",
+    "paragraphs": [
+      "Trozo de tiempo 2"
+    ]
+  },
+  "boot.410b28": {
+    "source": "93d8f945d85c0e3294362f2324b82bf2de36fcfc6a0be18919039c2f45db8b6f",
+    "state": "approved",
+    "review": "cd9a0c05370e37db133a59573da91019e3f2d57da4bbe0cac336aeeea3a74ae5",
+    "paragraphs": [
+      "Trozo de tiempo 3"
+    ]
+  },
+  "boot.410b38": {
+    "source": "4ce7b8fd1c2d0f090043e6d7bcefcfbf00edb6e98efda1b8ade4c9dae81a7162",
+    "state": "approved",
+    "review": "d0410b2a63736958bbcab85017635a4712d44b2deab46fd197bd2d3317433511",
+    "paragraphs": [
+      "Trozo de tiempo 3"
+    ]
+  },
+  "boot.410b74": {
+    "source": "23cca53c5eb395a75bb5abc8fe4c98a026eea1c6e9848f45bb4e81ce7a9a6668",
+    "state": "approved",
+    "review": "4403279ebbf1897c29e19587902fb2499553f75623500cf73c707aebc729cbe1",
+    "paragraphs": [
+      "Trozo de tiempo 4"
+    ]
+  },
+  "boot.410b84": {
+    "source": "38b9c321844fa5e6924928037d08ca75335a1e82b8dd3388228465862ed286ae",
+    "state": "approved",
+    "review": "9313d1981df4e14c6cdc817a98b072f7a68cbaf909a703a195577ba31cbc4f43",
+    "paragraphs": [
+      "Trozo de tiempo 4"
+    ]
+  },
+  "boot.410bc0": {
+    "source": "b0516bbe227d2f700ea7472f7aa4792669fcd8b5943b1413c48b3aef99c9ffe4",
+    "state": "approved",
+    "review": "9222e3575b34447ae6a3057852a9e5d50025cfd8516a910007de5ebbbea4b1b1",
+    "paragraphs": [
+      "Trozo de tiempo 5"
+    ]
+  },
+  "boot.410bd0": {
+    "source": "e6f47660cf362c714c5f6bf7be02b1812a4f0c413b05a9bdf0f22ef18fec8913",
+    "state": "approved",
+    "review": "dac9721eaf7ef128d1ffeed8fe4c0f37332dd5fd7313692964f41898c981f837",
+    "paragraphs": [
+      "Trozo de tiempo 5"
+    ]
+  },
+  "boot.410c0c": {
+    "source": "c265c1f79758bbde346a3ac38d2595cbb2eec5aaf1cedb33acd6aed137ef7f8a",
+    "state": "approved",
+    "review": "f2bf0ee5337c08bd9d08a9e210b4a5d3b2ad212f07223cf20feae49f0c05ba8d",
+    "paragraphs": [
+      "Trozo de tiempo 6"
+    ]
+  },
+  "boot.410c1c": {
+    "source": "c8be4e1ebf2c1f8dfb07a85e9d712cf27ec90f9c36f34fa64c6662ef163435ed",
+    "state": "approved",
+    "review": "0a75b62080916f6a003610f1491570d43ecbbb9911063b00a4737cea5e2bffaf",
+    "paragraphs": [
+      "Trozo de tiempo 6"
+    ]
+  },
+  "boot.410c58": {
+    "source": "a92c60e612f4fcbb5cb3a9334eb0ffa1834a05f18a8375f50b398436ef88cc60",
+    "state": "approved",
+    "review": "3428303a550456b2be32be771898ac6d6d7f7119f6f52b16c1806081a87c984e",
+    "paragraphs": [
+      "Trozo de tiempo 7"
+    ]
+  },
+  "boot.410c68": {
+    "source": "0ed80c55eb25cc8ad94bee2a3ceb43ba646332749fb05c731b6bce1d456af771",
+    "state": "approved",
+    "review": "537dde554d7607eeb88980f0ced67a6a682effa9b6ed5229414d5487170b9eca",
+    "paragraphs": [
+      "Trozo de tiempo 7"
+    ]
+  },
+  "boot.410ca4": {
+    "source": "5afe6f97830dec0927ac3eb9141a3e22406003f4430da7a88ecd18d019a57d31",
+    "state": "approved",
+    "review": "a7c2bd061209d60aa3088983e1dc58a4fb3c6d2182f765e8d2760e40c0e6bb60",
+    "paragraphs": [
+      "Trozo de tiempo 8"
+    ]
+  },
+  "boot.410cb4": {
+    "source": "85f2e59496e124a2b69b4dc6faa2db1a6f8d65639d5dca938606adcfc224b546",
+    "state": "approved",
+    "review": "e7c66718fee8cbe7f891a8680a5bcd2300366d21734efd124ba0f0657dc3e564",
+    "paragraphs": [
+      "Trozo de tiempo 8"
+    ]
+  },
+  "boot.410cf0": {
+    "source": "c08050ee42351605d6caf58eef44cc1f4ea1afae0b639f0e3b264bd5352739f1",
+    "state": "approved",
+    "review": "923592db52a89fc243dedff6751c26a3d238e54f932f59b310f0df5e99c17f7a",
+    "paragraphs": [
+      "Trozo de tiempo 9"
+    ]
+  },
+  "boot.410d00": {
+    "source": "2e152b9d3777a24d9aa9aae3bf9c3d03cd6e210d321d22f1de24ff7098a67636",
+    "state": "approved",
+    "review": "bf7e92bcf2128c5b5cdffa2c0248563fe77f49f217054dd7963ab9505b8bf854",
+    "paragraphs": [
+      "Trozo de tiempo 9"
+    ]
+  },
+  "boot.410d3c": {
+    "source": "0c66c30b423ad84d08e779fd442371ff6c51ae1961abe3cf08a54f57d630b3b2",
+    "state": "approved",
+    "review": "40dfe42b4565799e6880bae4217858f3613bf75aa65cbfe071ffed92600a7c76",
+    "paragraphs": [
+      "Trozo de rayo 1"
+    ]
+  },
+  "boot.410d4c": {
+    "source": "1fb5dab858a184bdba879c148fc4e7d3490460bd13c6404fdc639b041b07c028",
+    "state": "approved",
+    "review": "f134d08d4454b9fcdaa73de22356bcc37e7c72d2add5247b7ffad94424d75701",
+    "paragraphs": [
+      "Trozo de rayo 1"
+    ]
+  },
+  "boot.410d8c": {
+    "source": "1b8282a24945188e0274dd1cf33c78d805cd9380895a04f76ed31694d2e8a3bc",
+    "state": "approved",
+    "review": "5442c03b0c2ad0c39fc15c3ecd9a085171a99a060de73944e78392abce33397b",
+    "paragraphs": [
+      "Trozo de rayo 2"
+    ]
+  },
+  "boot.410d9c": {
+    "source": "4373eb1b8bf4bc31ee0d22bf469eafcfc582e2903243be38f613de6bd61ff11a",
+    "state": "approved",
+    "review": "923585a459f1b9c2bd6da35703cd9ff49105134f8a010d65b5cd546a0d131d6c",
+    "paragraphs": [
+      "Trozo de rayo 2"
+    ]
+  },
+  "boot.410ddc": {
+    "source": "8c375ce77d8513e458d319dfc3cc671b641c0334d2b13777afa3004837ba0220",
+    "state": "approved",
+    "review": "2e7b22723ba0d927aaf0da49f92ad8d7f6f04ec7bc8c147fee9ade2f69011aee",
+    "paragraphs": [
+      "Trozo de rayo 3"
+    ]
+  },
+  "boot.410dec": {
+    "source": "23c773b5476f9473188a6cf112cf63a95b7edcc446c5a2182754fd33be3fa510",
+    "state": "approved",
+    "review": "fc3e8851f85d6c33804a3bf22113ab33d2b1519c21d32a55a34d5fbd02bf0745",
+    "paragraphs": [
+      "Trozo de rayo 3"
+    ]
+  },
+  "boot.410e2c": {
+    "source": "d5a4fe6d82e972a5865019179473acaf309b16dffe42cd817d4c93d061b7b726",
+    "state": "approved",
+    "review": "e3744476b4e233d28f2237d54631efbf59a8f9e04fa8c389914f5887579d666b",
+    "paragraphs": [
+      "Trozo de rayo 4"
+    ]
+  },
+  "boot.410e3c": {
+    "source": "260de32852278020cfcf2401000d7d4fbe2b57e3929bb6fff81fc0a737bb32ab",
+    "state": "approved",
+    "review": "521fe921b78a3c61955b109f8ddd7de121402ebbab3ecc8f1ba0384357873371",
+    "paragraphs": [
+      "Trozo de rayo 4"
+    ]
+  },
+  "boot.410e7c": {
+    "source": "0e5f2d6c573a2c7b80ebb779d552d60e883bde3d1c1962ed004fc7256888cf0e",
+    "state": "approved",
+    "review": "21c35b5bb63872a087e22174a4cc750c4a751d01aa0e8e1d157193378f465c10",
+    "paragraphs": [
+      "Trozo de rayo 5"
+    ]
+  },
+  "boot.410e8c": {
+    "source": "125c3d03b9f14e811d5102ed544a08e38abf21149bea06baa1c27eaf4813be4b",
+    "state": "approved",
+    "review": "e5d45899d890eb8403b886d79d4632889fe2c1a21f022b45698b0c4676449cd0",
+    "paragraphs": [
+      "Trozo de rayo 5"
+    ]
+  },
+  "boot.410ecc": {
+    "source": "9616f0e24fb5e8dbffb4770d7e996b67d79e15ba0e82df181235d9648419d8ad",
+    "state": "approved",
+    "review": "81567e2af11aa58577122c5cd119a767ba60184295691122595e5dc6f7a762f8",
+    "paragraphs": [
+      "Trozo de rayo 6"
+    ]
+  },
+  "boot.410edc": {
+    "source": "8db357499b9745dd5617b46f1e5bb0895b2dcf87ab74aa94da79710f08243198",
+    "state": "approved",
+    "review": "1ecb506094f1ab551d743b61fecf250eb71949a2b26ab7913a47f7edefdce92b",
+    "paragraphs": [
+      "Trozo de rayo 6"
+    ]
+  },
+  "boot.410f1c": {
+    "source": "5e72fa7b107ecaa4b3652571fd356ed3e5541f885d74d1933792900b37b7feab",
+    "state": "approved",
+    "review": "ac0ea37ed5bca73376030a3c665fe27858d0d93a883937af6127157425c4e32c",
+    "paragraphs": [
+      "Trozo de rayo 7"
+    ]
+  },
+  "boot.410f2c": {
+    "source": "79f5090e3458e63cd05aa44bb62dedd8cef5198c806c386d0c358a77f596b9e7",
+    "state": "approved",
+    "review": "61f8663fdeead20b93dd06b6e6430939306263ec5debe7be0985f185bb6db8df",
+    "paragraphs": [
+      "Trozo de rayo 7"
+    ]
+  },
+  "boot.410f6c": {
+    "source": "6ec834674af68d46f80364ffad51df6a4e5af1c6e07039b05b9f800ca518fe40",
+    "state": "approved",
+    "review": "2c1342b2d7af1c4b4c8d417a2861681fd41ce960f96674267b9f750ebee7e877",
+    "paragraphs": [
+      "Trozo de rayo 8"
+    ]
+  },
+  "boot.410f7c": {
+    "source": "a2ad66bf07133e301abea0767851997c011408113944a8fdc8f36d8593e9c456",
+    "state": "approved",
+    "review": "c3f58a5d0c38788c1c8b3435091f7832b8df5195fa82292b776a04bbd2d063af",
+    "paragraphs": [
+      "Trozo de rayo 8"
+    ]
+  },
+  "boot.410fbc": {
+    "source": "1cd3246a776e54144ab2f2a91caf67692cfe9bc0d4d2df3accd8e9d9ab729ab1",
+    "state": "approved",
+    "review": "2a388bd56293a2aa8a3c94ff6d906141ddb3731d068e8730bcc44accb6d0e6e7",
+    "paragraphs": [
+      "Trozo de rayo 9"
+    ]
+  },
+  "boot.410fcc": {
+    "source": "8c30be980773cba810ec4f3275b8fa7df4c9e1dd40be6a94a1baee9882ec4e06",
+    "state": "approved",
+    "review": "b17165eeb126f812b3b6bb8608383e7f238fef5d919ab3922b66979276086b71",
+    "paragraphs": [
+      "Trozo de rayo 9"
+    ]
+  },
+  "boot.41100c": {
+    "source": "43fdd047f7887cf9dd9296dc16ce7a10a01cd1c4008c67e79b8ddc2fda258964",
+    "state": "approved",
+    "review": "4be1715b829d25becb036905d4481f3b6eb986c24373df4ce0b83afbd19aec6c",
+    "paragraphs": [
+      "Trozo de origen 1"
+    ]
+  },
+  "boot.41101c": {
+    "source": "b67f48312b862f6e701e54cba45b53672fb622ed66bc43549d631028727ecf0e",
+    "state": "approved",
+    "review": "bfbcd445233a3966a9d67a6077e4167235234cfa615bc1de4d84fedc2d017fc0",
+    "paragraphs": [
+      "Trozo de origen 1"
+    ]
+  },
+  "boot.411058": {
+    "source": "47dc7604864d4d296b6cafa4a0ac567f81bd0f77fa56b026bc28b6e601789686",
+    "state": "approved",
+    "review": "50e4d07505a316a3aabe76e5b1767846320cf9eec4535eb4eec14021d440cb82",
+    "paragraphs": [
+      "Trozo de origen 2"
+    ]
+  },
+  "boot.411068": {
+    "source": "12230196c75c99b8971e0b1e2a8dff27a0a5b90b59a34027842eb6db28cba1fa",
+    "state": "approved",
+    "review": "82b767bcca45d90279c638b0d02eed42d57cc1eefabbfc8f353d576cf8381ee1",
+    "paragraphs": [
+      "Trozo de origen 2"
+    ]
+  },
+  "boot.4110a4": {
+    "source": "bdf7cbaf1275c3d8cd74c28433caa70b3f60bd16c76ed77a4cd172d7d028e648",
+    "state": "approved",
+    "review": "56f30dcd1288ba5ef39866e746a9c9d54a3ac56d3edd136e16bd04fb11a91e2d",
+    "paragraphs": [
+      "Trozo de origen 3"
+    ]
+  },
+  "boot.4110b4": {
+    "source": "b8c420318cf9606908e5b8c98437296bc46abbd909b4dda361fc4c2069afde9d",
+    "state": "approved",
+    "review": "32a8f71301670970e6e745a44e9125b78015a7e00eab4ec990446350a9358106",
+    "paragraphs": [
+      "Trozo de origen 3"
+    ]
+  },
+  "boot.4110f0": {
+    "source": "6833cf8719dd77559a99552bc27fa300193aeb3190b2899e53415f9b0f033de3",
+    "state": "approved",
+    "review": "271dc5043ec515909280bca3f59c779829d7dddccdaf59f627a14b1e795d2d1e",
+    "paragraphs": [
+      "Trozo de origen 4"
+    ]
+  },
+  "boot.411100": {
+    "source": "9d435f9dccbfb5b76cc4e3b33628626c034f8f6d76f7adde466c9ef4fd0b0eaf",
+    "state": "approved",
+    "review": "10e0dfb0469c971143c7217dec5e9135fcb3fc88f2a8f817c9e1a6c8803af95b",
+    "paragraphs": [
+      "Trozo de origen 4"
+    ]
+  },
+  "boot.41113c": {
+    "source": "c6f073e301316f7a5fa717bed706930cd506fbd33d0eda2886163fe5751a7688",
+    "state": "approved",
+    "review": "392c8115f91bf51decc3121b02a57b5db25358d96283f7a753889904edd9f9be",
+    "paragraphs": [
+      "Trozo de origen 5"
+    ]
+  },
+  "boot.41114c": {
+    "source": "975ad76f21722d5dee986df2c491a3f2cf2692ef61f4c5ce4f3ef74341e57662",
+    "state": "approved",
+    "review": "648cfc5e6ee5546b7969a9034a64a4c67b61c0d3dae8a40039d53daa022c3bc4",
+    "paragraphs": [
+      "Trozo de origen 5"
+    ]
+  },
+  "boot.411188": {
+    "source": "2338121283b9c691ccafa529de0e9088181ad2227e90f168fcc02d34115719dd",
+    "state": "approved",
+    "review": "e9a57c7d24f372428b33446161a6cfd14afe007819f8cc8d506bb3ed4b3b4ce2",
+    "paragraphs": [
+      "Trozo de origen 6"
+    ]
+  },
+  "boot.411198": {
+    "source": "f37f69995a856f8bdb5ff60e727781b050d882e46ef12f6096d9551eb269efc0",
+    "state": "approved",
+    "review": "cca5f1607ed9b9b51b72ee8cc1b09d2e3da634d58548c1e0ecbf6671159588d7",
+    "paragraphs": [
+      "Trozo de origen 6"
+    ]
+  },
+  "boot.4111d4": {
+    "source": "36ead3e49e1df83a035b9f722eeaec083a3ce12ed2c1343785825f916dd21423",
+    "state": "approved",
+    "review": "3a81ce4049cc1c59dde6bd9f0af97b01ab177deff1138d6988ff20b5e8b46d01",
+    "paragraphs": [
+      "Trozo de origen 7"
+    ]
+  },
+  "boot.4111e4": {
+    "source": "6682596127a410e6202b101fc58575b1a84be54a5d1944fe14420a67bae359f4",
+    "state": "approved",
+    "review": "bb73942e9f91dd56131f6686ee9f22ec87228d657da15355aeb2f4fa6542dd00",
+    "paragraphs": [
+      "Trozo de origen 7"
+    ]
+  },
+  "boot.411220": {
+    "source": "d6fc8789d0b69c5520b33a803c570d653574a61d6f0201ad6cad9add3997d64e",
+    "state": "approved",
+    "review": "5057e60bac82d9f64caf19905e7b640c7c055fa8e3dff18f2a8a44f6cd1d751d",
+    "paragraphs": [
+      "Trozo de origen 8"
+    ]
+  },
+  "boot.411230": {
+    "source": "69ec1fae87d7aa842f17f14602592135f94e2ea3a3f0c0aa6f459f8373ab078b",
+    "state": "approved",
+    "review": "a90a19eeaeaf0838dee26270fa744bc48f447d4d4389ba542d5be16d58151bc0",
+    "paragraphs": [
+      "Trozo de origen 8"
+    ]
+  },
+  "boot.41126c": {
+    "source": "3f5bc4dd2b19d3677c093753e8121a1c24b3cfe7797b2d413df5895a583c0e36",
+    "state": "approved",
+    "review": "f88066765564531066a5c1114cc0dff28984e6ca4e6bb5b0f264925e48434037",
+    "paragraphs": [
+      "Trozo de origen 9"
+    ]
+  },
+  "boot.41127c": {
+    "source": "65b96d4c82a08fbc08a961843f5a08c80b774b61b6210f204ce25790e3021e08",
+    "state": "approved",
+    "review": "32edc1d8485ac32354bb336895e1e913d43b73107445877d5acd980f9d1b57a4",
+    "paragraphs": [
+      "Trozo de origen 9"
+    ]
+  },
+  "boot.4112b8": {
+    "source": "9470ef6cde3852b0522c1ac4e35c87331a07007c5566cd057e51417af50eeda6",
+    "state": "approved",
+    "review": "12e3b9ca6299800bbb6cab7edeb4736f06e6ff1a90d7cd04fcf5f17b908a3c36",
+    "paragraphs": [
+      "Trozo de origen 10"
+    ]
+  },
+  "boot.4112cc": {
+    "source": "2bd34bb757735f594cefc0adc9e3d6b4c2538bf503289816578579df72889ee9",
+    "state": "approved",
+    "review": "b2a28abac8604e7ed334702e559ba8ad184f5f721d7312f2070aeec43087c8f9",
+    "paragraphs": [
+      "Trozo de origen 10"
+    ]
+  },
+  "boot.41130c": {
+    "source": "242fb70306988d3d1a9baea6adc2bbb04f40b6016301e0979977f3aa0342dbc0",
+    "state": "approved",
+    "review": "99a8ea7714e3de439b9643fec6f15568cc6c45198245a09c35e710de6016a8a3",
+    "paragraphs": [
+      "Trozo de luz 1"
+    ]
+  },
+  "boot.41131c": {
+    "source": "bc86122209757ba4aeafbb4b18b2adec949d01f64e3f5fd1cd26ad9b8edd0c9a",
+    "state": "approved",
+    "review": "a8e0b877856a11660595859d5ddf2ee4564c8668e5bbdec3e02050ce9183874b",
+    "paragraphs": [
+      "Trozo de luz 1"
+    ]
+  },
+  "boot.41135c": {
+    "source": "7cd6ef6d3649eb873ec7965724a09f1ef9088e1aace287d0e1259e371523b738",
+    "state": "approved",
+    "review": "cbb82f0f3307e302dcb5f53111a17a3c0f2dc258ddfb83a79ccffa0c8ff0c8eb",
+    "paragraphs": [
+      "Trozo de luz 2"
+    ]
+  },
+  "boot.41136c": {
+    "source": "39f8dc32592316a256d3b869bedf19fb344a83d8a1df545cc9190b5f19ad2180",
+    "state": "approved",
+    "review": "a224dcf49acaf6a2227d7c43f87caa818ed826cc1ccca98c00a52b4a40e6b5b5",
+    "paragraphs": [
+      "Trozo de luz 2"
+    ]
+  },
+  "boot.4113ac": {
+    "source": "0ebcf5c5bf97c88ea390ae62854fa08a54e826821025d715360deba217c37adb",
+    "state": "approved",
+    "review": "e4d64f40cb8fbdfaec056dfa67795dba8589da24249853dde7f374081b12eb64",
+    "paragraphs": [
+      "Trozo de luz 3"
+    ]
+  },
+  "boot.4113bc": {
+    "source": "be864f0034fce7c611c652b2e5deddc998ec4df37b9bbea7c0a51b908445e777",
+    "state": "approved",
+    "review": "afbf6dbd0a72766b0dc61ca85c5cdb8de2104dba68fddfe6727e7d519f0eca70",
+    "paragraphs": [
+      "Trozo de luz 3"
+    ]
+  },
+  "boot.4113fc": {
+    "source": "07ed3ac72827bc8cce8d4803873b55a14d32ad827189d673e45653e4223808a2",
+    "state": "approved",
+    "review": "d48074d67482e300b105a32650d150c973cf1557f0310c53b20332cb3705a8a7",
+    "paragraphs": [
+      "Trozo de luz 4"
+    ]
+  },
+  "boot.41140c": {
+    "source": "d1274ad14c5724613eebf583e8118cf9e721ce55b525c7fdd5152091439ae08b",
+    "state": "approved",
+    "review": "5bac20cbc2433d24c9c37b9c3d040788b937e8cb3782937dfae1f7eea8c6fa55",
+    "paragraphs": [
+      "Trozo de luz 4"
+    ]
+  },
+  "boot.41144c": {
+    "source": "089d4fa318322f4978e67e91206518f75a145f5889e736be38a221bf7b027381",
+    "state": "approved",
+    "review": "351392cf3c08df91bfb19479c7c312777531b2ba8eef12e7da90afe974dd3695",
+    "paragraphs": [
+      "Trozo de luz 5"
+    ]
+  },
+  "boot.41145c": {
+    "source": "77327ad7acb8077d4af794db5d66a9dbd25750a8faeb5655343a25026106d698",
+    "state": "approved",
+    "review": "b0ccb992216d9bc0a5245101940db614c6c68e7956d4bae96e78b025478fef65",
+    "paragraphs": [
+      "Trozo de luz 5"
+    ]
+  },
+  "boot.41149c": {
+    "source": "c5991b87bc01e6c7f911ec1d28e60f3cc94959322c71c44b85114b36f894af3a",
+    "state": "approved",
+    "review": "b979e5eef57a087d459a32db58218972dd09799553a6b00c1c8f5fbfb4931fea",
+    "paragraphs": [
+      "Trozo de luz 6"
+    ]
+  },
+  "boot.4114ac": {
+    "source": "0a9c2014440d5bd8da1963fe2b3d09565361dc21fceb9d8983501f270ae1bea3",
+    "state": "approved",
+    "review": "1b1e4e635da9348bf4721e20d3e50f71bd34b2fb550ae3d5615babbbe4373be8",
+    "paragraphs": [
+      "Trozo de luz 6"
+    ]
+  },
+  "boot.4114ec": {
+    "source": "4bfd552e638cf09576d9950f416d16b8e0efb8011dc7e029c881552138944f4d",
+    "state": "approved",
+    "review": "3d41f6337838b277afa404b88be7c6807f1d72379b931d020b6745b0feb00c7b",
+    "paragraphs": [
+      "Trozo de luz 7"
+    ]
+  },
+  "boot.4114fc": {
+    "source": "549aa09f479455b4bbd821f87f586ce9cb17b901f900534523a77f7b7d73a796",
+    "state": "approved",
+    "review": "f11b8ffed914cbc082c601b450e1e95f5b33c6faa5f62fb85df1081051467c64",
+    "paragraphs": [
+      "Trozo de luz 7"
+    ]
+  },
+  "boot.41153c": {
+    "source": "39bb1841bf1453af9ca1b503243e8130e7b6db2a731675d882d8ff47b815db77",
+    "state": "approved",
+    "review": "350514813598e1e5b49aed4e4a15b8aed762fb1a1a7f44a70e0976a82d075a97",
+    "paragraphs": [
+      "Trozo de luz 8"
+    ]
+  },
+  "boot.41154c": {
+    "source": "71eb3f5965bc118b5754912cfcbeb1fc6a69fa7f2d98e6ab82d3bcc206bf9205",
+    "state": "approved",
+    "review": "d14321099468eff60b9af163f5bcaab117ec7419e3be854b52411a472ca73f9d",
+    "paragraphs": [
+      "Trozo de luz 8"
+    ]
+  },
+  "boot.41158c": {
+    "source": "24b951fb629459c471957957a4f72502d24a326cd41249c57f6e97301993f6d0",
+    "state": "approved",
+    "review": "c4d45570670ddfb3158bb79de5e1fa861d53240f01542407eb3e59b6b0ad3b4c",
+    "paragraphs": [
+      "Trozo de luz 9"
+    ]
+  },
+  "boot.41159c": {
+    "source": "cace0eccd3c1b565e612faae384b4a607e81401a7ae734f1d1878165442e2ca2",
+    "state": "approved",
+    "review": "ca953e23d710ff4251050e82abf6aa5e5350b971e9d04870021ce7b25e280906",
+    "paragraphs": [
+      "Trozo de luz 9"
+    ]
+  },
+  "boot.4115dc": {
+    "source": "6b04ae96a2d5da9c66ad5856841c3f636a3fe03abba39f3c7466b40815924653",
+    "state": "approved",
+    "review": "25054299fb883ceb8c1bb28b7c6c7591427673289ad568ecb913e4ff57868858",
+    "paragraphs": [
+      "Trozo de luz 10"
+    ]
+  },
+  "boot.4115f0": {
+    "source": "9dd7869b1f2a156bba07cdf07c49f77a9c4631a8c48e07411c1e7b9718d9bef2",
+    "state": "approved",
+    "review": "58573f2ca99c0f77af403bc5ae27be9ebbc0c6016c049262f7017c9ab7a6c851",
+    "paragraphs": [
+      "Trozo de luz 10"
+    ]
+  },
+  "boot.411630": {
+    "source": "0da71b02ac3636aa33204397868a96dd5d91fc88d79da25d027945db8186b3a5",
+    "state": "approved",
+    "review": "a65e1279657500aab08a34a6c59e7588579250f8446b6dcfd9e023a1907e3fbf",
+    "paragraphs": [
+      "Trozo de viento 1"
+    ]
+  },
+  "boot.411640": {
+    "source": "9ebb90fa1e7db46aa1eca8a41e9776adf9bf1bc576a382b467d84646721c40f5",
+    "state": "approved",
+    "review": "a669ab1dc7d1a5f33453325992c1b4d2120708eed6509e774e10c843fe10cebe",
+    "paragraphs": [
+      "Trozo de viento 1"
+    ]
+  },
+  "boot.41167c": {
+    "source": "c653e1fac3c168bd717198f75968aea9fec1bb3c472b2cf96558c4e6162ddad6",
+    "state": "approved",
+    "review": "502af5a7020af91a47aa15ff6a6498798f7859969db8d417fd4a4c388ad195f7",
+    "paragraphs": [
+      "Trozo de viento 2"
+    ]
+  },
+  "boot.41168c": {
+    "source": "eefc071fbd9cf9b78737b52617cc8f1a900edb0d8b09ddcda34fbdb2976f40df",
+    "state": "approved",
+    "review": "3cc59f0eaf890958dfae2d6165911b522f847d6774cb37754686bdd9154a4a96",
+    "paragraphs": [
+      "Trozo de viento 2"
+    ]
+  },
+  "boot.4116c8": {
+    "source": "c37faad3757117ef7a7c2c3ef8cfd4b6459ec708ad89dbe0921afd5141c96429",
+    "state": "approved",
+    "review": "787aa514933dba8dd230561b3c697a0539081b3ce69bae82d09aa0c7713eca18",
+    "paragraphs": [
+      "Trozo de viento 3"
+    ]
+  },
+  "boot.4116d8": {
+    "source": "945d245ae8c6eac46e3c31c1bd9a062e22425922bc23d0e49aa7a32f1e0502a1",
+    "state": "approved",
+    "review": "2360d604407b6f36f0622bdca6fbf1d9f1a38fc25b390fbe66a3dc3927bc0559",
+    "paragraphs": [
+      "Trozo de viento 3"
+    ]
+  },
+  "boot.411714": {
+    "source": "281d212d3b948389ea26676e8312ce46fab80dbc4e29062cd0e01df30cdf5c66",
+    "state": "approved",
+    "review": "12d3c57413dd65ff1856a07a250ee84ad295761f4de6a4699a6b753d966bc1c7",
+    "paragraphs": [
+      "Trozo de viento 4"
+    ]
+  },
+  "boot.411724": {
+    "source": "9f38519700c6e89a8d6e7e12b1bffd078e6a945d1b2629c64d176ecee277f09e",
+    "state": "approved",
+    "review": "4c3547f2c05b57a2b804277098c2ff75e0372ea5ae748db44311a04af09dc9fa",
+    "paragraphs": [
+      "Trozo de viento 4"
+    ]
+  },
+  "boot.411760": {
+    "source": "a40084184d9d59301e297314c3c65f640ed0183f5b94ef5c7253b2a81f5db59a",
+    "state": "approved",
+    "review": "ee3bbced4f9f1d80e018ecb59cd25ec0fdc98e9325faca2a25cab26e385b310d",
+    "paragraphs": [
+      "Trozo de viento 5"
+    ]
+  },
+  "boot.411770": {
+    "source": "da7c5901deee5720f1e57011750c2f3b5678e2bba2d089c2bf39ef422f0b2abe",
+    "state": "approved",
+    "review": "b11b642e7dd2327fdf9defcf812f153e7061d991fbabaaa5f77ee0cb95e8f0c2",
+    "paragraphs": [
+      "Trozo de viento 5"
+    ]
+  },
+  "boot.4117ac": {
+    "source": "108433ccc3a47316f11e237eb38dbddc061f60f7fabd1c1fc42658e6d6712c80",
+    "state": "approved",
+    "review": "1c2452cdf78125505c8d2e3a677cf5467d1d6539b9750bce97150264bb05735e",
+    "paragraphs": [
+      "Trozo de viento 6"
+    ]
+  },
+  "boot.4117bc": {
+    "source": "dac0af52590faae0029e176caaa74dc02046dfd1deb2a69a824c94b6c39bb172",
+    "state": "approved",
+    "review": "21e7c13d81a47cb3a596cb764c22aa4cd1fb53e21e269b368464953924b8d4ab",
+    "paragraphs": [
+      "Trozo de viento 6"
+    ]
+  },
+  "boot.4117f8": {
+    "source": "c8b1642d00b09b888ba42a4cd732394522ed7662019693fde0da53ef8c6cdb6e",
+    "state": "approved",
+    "review": "522f94d51dd1e9cdaf1e2e20ff42be96361aa71934e5b3ca6ddca6ee7283859f",
+    "paragraphs": [
+      "Trozo de viento 7"
+    ]
+  },
+  "boot.411808": {
+    "source": "ea300dd90b7523354837d1b32758fe78c3adebb0f5d87b1fc346cf1b196720cd",
+    "state": "approved",
+    "review": "4edbbcc7615d3589e9c85eb6babccb9ac504c9668e3bf6597ee9c3060efeb6b9",
+    "paragraphs": [
+      "Trozo de viento 7"
+    ]
+  },
+  "boot.411844": {
+    "source": "e5ef1f96a2ede3b1d1683270bcb6153989fa05eeb068b4916168fdbc925aac03",
+    "state": "approved",
+    "review": "5942a3ff90ec26f305fc27b3df285e07b2765524bed9ef338a53ad5cd50b7444",
+    "paragraphs": [
+      "Trozo de viento 8"
+    ]
+  },
+  "boot.411854": {
+    "source": "494bf46f78bbc4a82273219f35c341896f4a4721231f1452f82906404ab98889",
+    "state": "approved",
+    "review": "357c1cb6fe2ea775d63ef56db5fb596c5f1939d97d8cbfb8b1a93d7c8a6b0ace",
+    "paragraphs": [
+      "Trozo de viento 8"
+    ]
+  },
+  "boot.411890": {
+    "source": "e3124e7a7f12a30e9a19d9f37e08030ce35d810e2918bcf156598752c21865e0",
+    "state": "approved",
+    "review": "30982201993462f634bf8c4389a85b8971b67a53aa5d0fff758555936a73920b",
+    "paragraphs": [
+      "Trozo de viento 9"
+    ]
+  },
+  "boot.4118a0": {
+    "source": "3a7bee2f49fbffebbca6a0827c43475b51df1392bf4e5687f357592daef7514a",
+    "state": "approved",
+    "review": "c3c16f9d07e677a80008097d0945ab3f8f0e0f1e41854574501baad92ab0e210",
+    "paragraphs": [
+      "Trozo de viento 9"
+    ]
+  },
+  "boot.4118dc": {
+    "source": "f9b5690fc3aa15237f789c95f15e50cc290b2696dff6392a86c32a077fe157bd",
+    "state": "approved",
+    "review": "3a260a828d6692624f1c2d78f21705a96b55e1dab8add68462ca58ad974a15ca",
+    "paragraphs": [
+      "Trozo de viento 10"
+    ]
+  },
+  "boot.4118f0": {
+    "source": "dcf2537fdd1e16ebf8f20b1687d831da137fd50f2361c255fa85cbeb96659328",
+    "state": "approved",
+    "review": "b03d43a761ce2088724de6bdeaad12a0d05b10936dc3e4934e2498239308d9b1",
+    "paragraphs": [
+      "Trozo de viento 10"
+    ]
+  },
+  "boot.411930": {
+    "source": "dfa4a46e2568c61b39eea614ad32c45ff4cee390124814e4be419566e20122d2",
+    "state": "approved",
+    "review": "13e1510add26d57e5bfd25a8970aead24085ccd2cab5f76c4fa707849c2142a1",
+    "paragraphs": [
+      "Trozo Rey Espíritu 1"
+    ]
+  },
+  "boot.411940": {
+    "source": "64e9349d6e4c86c0c265f002d228d3a64006a027f46f8dd328e2c348aebb3572",
+    "state": "approved",
+    "review": "bec7adfa01ce93af30e6b979387ee07e56acdd9e0ccb80a974a134c75c95c49e",
+    "paragraphs": [
+      "Trozo Rey Espíritu 1"
+    ]
+  },
+  "boot.41197c": {
+    "source": "d69bdd4daaf524d204d7bd609b5872e4e20d1d24e4c3dcc5d15729344daa0713",
+    "state": "approved",
+    "review": "2626ad6c397d9b0c5a6dd6b7ae454387e552fa5e79b6179b435af142abc1a811",
+    "paragraphs": [
+      "Trozo Rey Espíritu 2"
+    ]
+  },
+  "boot.41198c": {
+    "source": "e0ad63904d28610a158da7d9bc80882383739a98a8830bbbf9ce2b43db10c93b",
+    "state": "approved",
+    "review": "688033f65b8316535fc2106591e06cb931962c2a885a6e7f6ae15ff887b64845",
+    "paragraphs": [
+      "Trozo Rey Espíritu 2"
+    ]
+  },
+  "boot.4119c8": {
+    "source": "ea32a3010bcda1f8ada7d32275e4897cb1d9a32fa2ae3acf0e820e179252b39f",
+    "state": "approved",
+    "review": "69dcf5fc27386bb8a1ca5b307266a3d46d496e083b1480c9c441f7812b242224",
+    "paragraphs": [
+      "Trozo Rey Espíritu 3"
+    ]
+  },
+  "boot.4119d8": {
+    "source": "0286e5bdbd53d99c663fbe781fac765bae0e5a11bd08eed1e949dc98f9adfbec",
+    "state": "approved",
+    "review": "ef07a22559d318e5b0f63f2244afcf85b0a73fbe8eece2d9d976a580c819fd2d",
+    "paragraphs": [
+      "Trozo Rey Espíritu 3"
+    ]
+  },
+  "boot.411a14": {
+    "source": "273aa28099f2e9b05653ee4e34e4123a0126304d817c42d8e477785459e70716",
+    "state": "approved",
+    "review": "65c207cc2cd4738e88cba2e245346e3e4da36c3545438f4ee50015bdbf74f699",
+    "paragraphs": [
+      "Trozo Rey Espíritu 4"
+    ]
+  },
+  "boot.411a24": {
+    "source": "f2179b14b7817341545506e4ec26f65a0cd2bb52086e8cd252527eb68b0be9b5",
+    "state": "approved",
+    "review": "d53d0e8046807151dba9ed7aeed1a3b6455854a86ab43c99daf1574bef5e6356",
+    "paragraphs": [
+      "Trozo Rey Espíritu 4"
+    ]
+  },
+  "boot.411a60": {
+    "source": "f190008cb3cd0f1d25a652fa92337181dfcd86f4952eec41ec9d12c5558829f5",
+    "state": "approved",
+    "review": "a3adc15a17d09ccc24ec8d6e7ab526439ea2dde01eb33bda34edb94ddd111cb1",
+    "paragraphs": [
+      "Trozo Rey Espíritu 5"
+    ]
+  },
+  "boot.411a70": {
+    "source": "937454e4723239296873f5996dbdbed0d3dc014fff78a6e2bc9fb08301760b05",
+    "state": "approved",
+    "review": "1fc5dca9204a306c882bdcb36dd99f8e38cab53a8e15e3bca7bda1cafb04adbe",
+    "paragraphs": [
+      "Trozo Rey Espíritu 5"
+    ]
+  },
+  "boot.411aac": {
+    "source": "327d3262fe01991512efacf22611b4651376bce82b763bdd21c68f58e91ece0c",
+    "state": "approved",
+    "review": "6fedc891d65ee6331356e2387f27245b8465f1636d39bc25429d63337447df8b",
+    "paragraphs": [
+      "Trozo Rey Espíritu 6"
+    ]
+  },
+  "boot.411abc": {
+    "source": "ac559a02adafdbacf2f58c3bacf0f31bf4c6e522086e6183ca262ba1cbb910d0",
+    "state": "approved",
+    "review": "bfa4474ace3c5dbdec0cdbcd5c01a12720ad70c9ed35db60430b954a56613dc9",
+    "paragraphs": [
+      "Trozo Rey Espíritu 6"
+    ]
+  },
+  "boot.411af8": {
+    "source": "f9b2e75590dba6cb7d0aed9cce022f815d0536f52cf861cd38684cbe7602b65f",
+    "state": "approved",
+    "review": "ca2537271ab524aeb4808b2c3ccbad80b3411f23f717d28d862cdb72dcccec67",
+    "paragraphs": [
+      "Trozo Rey Espíritu 7"
+    ]
+  },
+  "boot.411b08": {
+    "source": "62a04d63bc1d8598b75f2611a8bb4f1bac4ee6e505899700a917a0de8b87e13c",
+    "state": "approved",
+    "review": "4213753c697227f065f655e5cfd65d5340b31af55798e2caef8c66ee70dece7a",
+    "paragraphs": [
+      "Trozo Rey Espíritu 7"
+    ]
+  },
+  "boot.411b44": {
+    "source": "9e9ac1088ac7e10578ff1e6fe0e8d3f43bae769a930ebdcd3a2da92c8956f0e8",
+    "state": "approved",
+    "review": "2ad111e93db3082eef383e1398c1445a2e81a51e425d02929dc50b7b9da59da1",
+    "paragraphs": [
+      "Trozo Rey Espíritu 8"
+    ]
+  },
+  "boot.411b54": {
+    "source": "6cbe71a043db04907a17766ac8cb9b79778161342e32bd12c319fa579ac1d9a0",
+    "state": "approved",
+    "review": "5978586978ecf25852cb0752771aad3ed78ad70dede083555515d01e581e958b",
+    "paragraphs": [
+      "Trozo Rey Espíritu 8"
+    ]
+  },
+  "boot.411b90": {
+    "source": "72cc8d1027ba65f0ec073faea698870f4792ed7ac2fb7dae5c965699ee7c5cfc",
+    "state": "approved",
+    "review": "4a8895c53e87f6b62429d8cab275dfa388a90cdf6cce035339294afe221ba3a9",
+    "paragraphs": [
+      "Trozo Rey Espíritu 9"
+    ]
+  },
+  "boot.411ba0": {
+    "source": "7b2aa36784fef91799a793d64dd5e48e9f8683b548615a3da7d6a05231c74441",
+    "state": "approved",
+    "review": "395d9102ed1210de35881c97ec2698a1b0a886821596fa813a1eaeb8411c7790",
+    "paragraphs": [
+      "Trozo Rey Espíritu 9"
+    ]
+  },
+  "boot.411bdc": {
+    "source": "0dfc62cb713655f9fb834dda9fb0e2f79c4c73163f3b67dccdd382fa7169bfb2",
+    "state": "approved",
+    "review": "41f039ab5e9504063156a66080ca6d59022e446f6a3de188dd659f0e2a5d4353",
+    "paragraphs": [
+      "Trozo Rey Espíritu 10"
+    ]
+  },
+  "boot.411bf0": {
+    "source": "9089ef2b084362fbdceb1722cc865cd0101a773b7d7a6c26643a6064cf6c2c49",
+    "state": "approved",
+    "review": "e8ae166aa0d7d578de5e9b33352a84b77ab8c3d1451268abbf4947078126dd4c",
+    "paragraphs": [
+      "Trozo Rey Espíritu 10"
+    ]
+  },
+  "boot.411c30": {
+    "source": "1bdd88d49b80c91c24cae0d87ee09b09b6bec1d6390fc7a767b5135ae9a021ff",
+    "state": "approved",
+    "review": "90178a8e21a9d4f90a78c0dcc6b1e148057d9f3966fce36d686a2d37b6f8f491",
+    "paragraphs": [
+      "Batalla 1 - Shiina"
+    ]
+  },
+  "boot.411c44": {
+    "source": "abcf3e584be037e9cc1ffb295c25e9d6c5da686eed43a5159991f8a480b25b58",
+    "state": "approved",
+    "review": "8d24361340243b76b4140f8d6b52c391e9675872a68ad38c38c089746669754d",
+    "paragraphs": [
+      "into the battle - Go Shiina"
+    ]
+  },
+  "boot.411c68": {
+    "source": "d82235a8cae3ddbd36abda3e7d4ad220fb45f536657cb20bb313c99555bc3892",
+    "state": "approved",
+    "review": "64fb78ff9fa9704e90892447e2026d39a0883ce20e98e79a93a8a5823f5bc4b1",
+    "paragraphs": [
+      "Batalla 2 - Shiina"
+    ]
+  },
+  "boot.411c7c": {
+    "source": "4e88f3ab1f59c5fc9eb17f6572a52f1e2a6df7cea63107be0f6415e01b0f9c41",
+    "state": "approved",
+    "review": "1af8bc7f08a56224f16f84040e7068060deceafc27099b2a1d130f9eb0fad768",
+    "paragraphs": [
+      "Triumphant heroes - Go Shiina"
+    ]
+  },
+  "boot.411ca4": {
+    "source": "0a0832348fa6b50902f65b0d01e57aec6dc227abe4cb0478e1e3d1e0f1e5503c",
+    "state": "approved",
+    "review": "8931c681982a0b6f40a538c0fab46bdde52d1cdcf44ccb1d2cf11f590f375146",
+    "paragraphs": [
+      "Jefe medio - Shiina"
+    ]
+  },
+  "boot.411cb8": {
+    "source": "8d0cc65c0d48faa4228919a9f048a3c68c97abaaa4a6a7b344c42b9cb65f1c80",
+    "state": "approved",
+    "review": "f55878babcf1a2cc14a9ebb859b603306cf62a053ad95e38e986d124d82c69fc",
+    "paragraphs": [
+      "Worth dying for - Go Shiina"
+    ]
+  }
+}

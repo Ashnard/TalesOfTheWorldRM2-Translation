@@ -1,0 +1,1442 @@
+{
+  "boot.428ee4": {
+    "source": "b40eb117d4a307ab028677c6b3357383930786ef087f7301bca014a0d0f59182",
+    "state": "approved",
+    "review": "4ca26b99fb7e5417471c3e1bceae2c2ca663cbc620a35cd7b54ab2daea40af75",
+    "paragraphs": [
+      "------"
+    ]
+  },
+  "boot.428f0c": {
+    "source": "90d27efb1fe31633738eac22f5f8655646066ab9bcd0bb014b53981b3a01c1cd",
+    "state": "approved",
+    "review": "baa3af45ee4f4f280d31789e959e1ce04eafa82f83755cba45e1336b7378b7c3",
+    "paragraphs": [
+      "Personas: %d"
+    ]
+  },
+  "boot.428f14": {
+    "source": "d60a4bfce47d9008c53f269bc0c2c47485c7e3b5ea846bd956a29e01eac895e6",
+    "state": "approved",
+    "review": "647ff54881fd3d1e2f8169309e0ef56065dc89e8ade49e8b4c94a25f3c6c86e6",
+    "paragraphs": [
+      "Dificultad"
+    ]
+  },
+  "boot.428f1c": {
+    "source": "7a25f33171e51c18ea0f4f932ec254009525e45d83eb182aecb15469817fb283",
+    "state": "approved",
+    "review": "1d94e5882541a01813a6324fa98eb623b895455862ae084380889098abfb23f6",
+    "paragraphs": [
+      "Tipo"
+    ]
+  },
+  "boot.428f24": {
+    "source": "5e028897a41d589415e0e7357631fe5302e76c1f70cfda97966b710691a6b7a3",
+    "state": "approved",
+    "review": "9cb6a9ff0d7b761ca9b56d9f674c8c83fcd5077dfbabab3806d31aef73d3885e",
+    "paragraphs": [
+      "Cliente"
+    ]
+  },
+  "boot.428f2c": {
+    "source": "0c7d9c2eb352e50d255cc6be2fd1ed84c8f03c926adcee8ed8948c5a6e90c771",
+    "state": "approved",
+    "review": "f8cc042ec0de780d87c981b0567bd21492c3812723a83c3272a7e83c789efd26",
+    "paragraphs": [
+      "Destino"
+    ]
+  },
+  "boot.428f34": {
+    "source": "e4cac6ef826a203237f8376dd3e45e3c7ba8f38459c746d870a6ef0e92fbc596",
+    "state": "approved",
+    "review": "26f559349860b66373d1295b3199e8e46671b12d1a112d9c266bf75bf71c65d0",
+    "paragraphs": [
+      "Objetivo"
+    ]
+  },
+  "boot.428f40": {
+    "source": "9343b6be0bef7ce1581eb229178e72ffe7456e2e188cfd67c6e590d5229846ce",
+    "state": "approved",
+    "review": "deb2c2896e3be6b531ab10314ef8b024185d7752c2185dae6f555bf47db0fa6e",
+    "paragraphs": [
+      "Meta"
+    ]
+  },
+  "boot.428f48": {
+    "source": "da4b81fc081eca25efc56ccac14bfeb852e07e538596ed5e900504ad1bc34e14",
+    "state": "approved",
+    "review": "5ec7938996de5100dfbff5afdf7349219e3b299871aff1503b94c34a9a91a9b9",
+    "paragraphs": [
+      "Grupo"
+    ]
+  },
+  "boot.428f54": {
+    "source": "c69805d2b2edcd4fb20940e4ddd3425a6274fbb53d3333590f5dbf72f2388845",
+    "state": "approved",
+    "review": "54134d38c5cc2c3dc9620c1813db78b019a7885a80ad13bb12ae2481e823a754",
+    "paragraphs": [
+      "------"
+    ]
+  },
+  "boot.428f68": {
+    "source": "ae48a13eea88c74db772c96d1d793fc849e7cf52158ebaf75c8b472e823b043d",
+    "state": "approved",
+    "review": "c5d7417f39cc87c2546fb283dad340cb6a2c6e2da5a23439b79bcb5f6fc7ff83",
+    "paragraphs": [
+      "%d Gald"
+    ]
+  },
+  "boot.428f88": {
+    "source": "511186ce996f72d15da7245c6c4e99d61a675cc945d97531303eccc6a3f58459",
+    "state": "approved",
+    "review": "f433a10df68834375dae3ed161e18b6dcc6783bb6b8aa0e9913ae2a70b457a25",
+    "paragraphs": [
+      "Premio"
+    ]
+  },
+  "boot.428f90": {
+    "source": "663539900eeaf391dc6cd23fd79bd68f390f286f534e641bb0616ed89fae6df4",
+    "state": "approved",
+    "review": "347e7974592ac817b20064d4409d3a591919151d95ebd5040248197861aef9ee",
+    "paragraphs": [
+      "Fama"
+    ]
+  },
+  "boot.428f98": {
+    "source": "d275de780d3b5459d7d3522a5bbcdf9e7d199536bfcd74f57fe513fcd3da8f9a",
+    "state": "approved",
+    "review": "76fa13b7ee035c9a4029fcb05735d07ef1459c76ab5bc9a43cb2b1998891840f",
+    "paragraphs": [
+      "Compañero"
+    ]
+  },
+  "boot.428fa0": {
+    "source": "250d821fb041c3af2ff1219eb07a8743ff85af538054e09e1f3ef258f66ae261",
+    "state": "approved",
+    "review": "fab1e8bdafa0a57a5c63d406d820eeef82c2b49a063cd62b3bba5138b6d96bc8",
+    "paragraphs": [
+      "Cliente"
+    ]
+  },
+  "boot.428fa8": {
+    "source": "558fd9b5574c0f15e34fed30b54ef41602c8b9566cfc317212432589099ae611",
+    "state": "approved",
+    "review": "68b226cffe773ccd7e25a6ee0d5881d294431e0d40c71260aa88f612f25633ea",
+    "paragraphs": [
+      "Misiones"
+    ]
+  },
+  "boot.428fb4": {
+    "source": "3a299f714eab22a4b98cb23e32cc8c8729135569ac195f4ce4bbf2e4f49996de",
+    "state": "approved",
+    "review": "daa731d92ba78dcf275d6b38b2346ac7d09dececfac6a8226b683d548b15306c",
+    "paragraphs": [
+      "Repetir misiones"
+    ]
+  },
+  "boot.428fc4": {
+    "source": "552c0eefb6a456cd328be7139ed82c3cb50d93e2d6c9155c48b098fd5fbf7d0d",
+    "state": "approved",
+    "review": "6e617724b64fe672bbf17f5c1f1c6e9bcdffeb456202616cc3b84f47c86c9264",
+    "paragraphs": [
+      "Volver"
+    ]
+  },
+  "boot.428fd4": {
+    "source": "ccf9e7c9df92dce0aa5ae30eb869b5b8e56dea2db0f0fb30d2b6a57a0d5d76a0",
+    "state": "approved",
+    "review": "25dc83ca26856b2f775f5c8fe8ebd4b9c17b3a4518df8340048ee866ddac4cc4",
+    "paragraphs": [
+      "Cambiar datos"
+    ]
+  },
+  "boot.428fe0": {
+    "source": "c9d08b017a5f433f7d6e9824b35c4189059ce1b6968acfd3599370b136d85288",
+    "state": "approved",
+    "review": "84aefd2424b2b8d5a4218cdf7cb02df0c46b14d81ca05407369253ab404f76d0",
+    "paragraphs": [
+      "Normal"
+    ]
+  },
+  "boot.428ffc": {
+    "source": "2f9edee3b785afe3d5bf85dba741a32c2203748304ac2ef109ad336c13d1bcbd",
+    "state": "approved",
+    "review": "1a3734fe8d8cd50d0ed83efc167818cda58409ed62e075e30effe5ce3c279ec6",
+    "paragraphs": [
+      "???"
+    ]
+  },
+  "boot.429004": {
+    "source": "148814c1d58eb9da8164db620da8cfa03f75421e6061ff2e0d680ede9fba9ca6",
+    "state": "approved",
+    "review": "de322efda60f56f4079117ae1a1b023686854ac44ca82be9f69afcdc4f1f68d8",
+    "paragraphs": [
+      "Ritmo de texto"
+    ]
+  },
+  "boot.429018": {
+    "source": "e8aae881125a850e39c862d7310badbdd8b786c3f4ff9b5b2b473c4acc40368c",
+    "state": "approved",
+    "review": "d204b6545ca72696108d6e7c51e6809db57234f81a849bda7a60c693bc9c9a24",
+    "paragraphs": [
+      "Dificultad"
+    ]
+  },
+  "boot.429028": {
+    "source": "2426b9da8e76a983f0360a9d6d4590924a02c1706bc54f7f587c0035c21aba20",
+    "state": "approved",
+    "review": "c15c4cfd0bb07aa9537abade18ea9cf66ea71558352a47b7b74117a308efb8f2",
+    "paragraphs": [
+      "Prueba sonora"
+    ]
+  },
+  "boot.429038": {
+    "source": "018657cea1f37c5c90700dbf037a36f06214328000346be536f6a2c94ccf5436",
+    "state": "approved",
+    "review": "3db31c0d51b5156de3dec1248c3561ce330ab7d602fae5c4001cf781e2ebd673",
+    "paragraphs": [
+      "Elegir sonido"
+    ]
+  },
+  "boot.42904c": {
+    "source": "201163f54c81695b022320f84a226ecd4423b768fec3957dec984c95a8bb499b",
+    "state": "approved",
+    "review": "351e758127a387435855ddbbfa2252916f84f2f7a0c5b5879e191e1c45b6f3ce",
+    "paragraphs": [
+      "Voces de lucha"
+    ]
+  },
+  "boot.429058": {
+    "source": "ff8c5bae055b2ceb45ccc6e95b57a7436943c6dd1befe460c4da95cb69e23e3d",
+    "state": "approved",
+    "review": "95d8ed402c0d2d0815daf60128ae33b10d92e3533012f41553e67b4e03d834a2",
+    "paragraphs": [
+      "Voces de trama"
+    ]
+  },
+  "boot.429068": {
+    "source": "d393fa56bd0fd5e2f65bbe1881614569199731524003e93a5e92688243004c0e",
+    "state": "approved",
+    "review": "c171fae66022241277441486e4fc70cd135d93f62704e06830beb068b5718ccd",
+    "paragraphs": [
+      "Aviso de lucha"
+    ]
+  },
+  "boot.429080": {
+    "source": "3dba0a8f9f698ddb99d2d86810439acb8f9d2ad7d5db5c09ff599abf6d96a7b8",
+    "state": "approved",
+    "review": "f4d14d08caeeffd4b897f88c3eac618edd2b29752d3c82c214408f093a21ed5f",
+    "paragraphs": [
+      "Ajuste de mapa"
+    ]
+  },
+  "boot.429098": {
+    "source": "6526c67edb4588aa52d96dbcde1388a3131af02ad240c8be4dd7717452272135",
+    "state": "approved",
+    "review": "dc8df10000b60fead0beefa8c3d10c2ab6395a212ca409f18d8896e6fb06a88e",
+    "paragraphs": [
+      "Ajustar nombre"
+    ]
+  },
+  "boot.4290e0": {
+    "source": "f89dba910ff0f464a5a2f99c9ee8419e37e28616d2f4abe35ba317f9c0324851",
+    "state": "approved",
+    "review": "ae4fcf739db96ac9d26257cf3aec3473bcbf4736136bf235517547215886040e",
+    "paragraphs": [
+      "Amplio"
+    ]
+  },
+  "boot.4290e8": {
+    "source": "127cc03280e530dc86ad6276a889c5eb78efa0225cdd17506de817e7bc642c76",
+    "state": "approved",
+    "review": "a3f90a415a8407d57a7adf780c98defdb9c7ed3cc9e95ab4acc96514e4843244",
+    "paragraphs": [
+      "Medio"
+    ]
+  },
+  "boot.4290f0": {
+    "source": "a850512d6eb980e4529cc0d8b52a3644c3187416991c52185df74abfcacd39f8",
+    "state": "approved",
+    "review": "44b67d22d3133ca9c84c7036ade91ba52e918e018ada921789c4d0e5d36a94a6",
+    "paragraphs": [
+      "Oculto"
+    ]
+  },
+  "boot.4290f8": {
+    "source": "ab31fc4ee1338461098802ec5d8e9d654516a172ded480b700ad74d88ff8dceb",
+    "state": "approved",
+    "review": "c5fb195f79cd7feac068c56be67be55b071d152eff6eae7e3e8dc54d6580fc75",
+    "paragraphs": [
+      "Lento"
+    ]
+  },
+  "boot.429100": {
+    "source": "95798d163f16e0b90eb582e23bf7a5b1963ea7d78ab8fe593edb96b43f5b8262",
+    "state": "approved",
+    "review": "6250160e886eb07ec23594380f0389bd883739058f0738482c91d4e89183842d",
+    "paragraphs": [
+      "Normal"
+    ]
+  },
+  "boot.429108": {
+    "source": "2012224ae5dd853333fa8e5cf74d4df66de06440afccc79daac009efa7b04c97",
+    "state": "approved",
+    "review": "5e4e821a95841584006d72eccffaff050eae648100a4eca3490cd16984fbfefa",
+    "paragraphs": [
+      "Rápido"
+    ]
+  },
+  "boot.429110": {
+    "source": "5b7870e3bfab847486d29d63cf34884bbcf39bca3b8c523b2b9d061721d35fe5",
+    "state": "approved",
+    "review": "56842013fb751cb9668659864a74b1cf2e506c6e0ea04b4e68df9004ba87106e",
+    "paragraphs": [
+      "Al instante"
+    ]
+  },
+  "boot.4291c0": {
+    "source": "4171145f244ea32d8f4caa45c3374aede68b004b1790fe60784ef13bc0a724d6",
+    "state": "approved",
+    "review": "55bc9b4fda5f832f458781caba0882287306446af556c427c8f6b93a28304882",
+    "paragraphs": [
+      "■ Verificar"
+    ]
+  },
+  "boot.4291ec": {
+    "source": "1db59d1794e12b34e52ef5c65ec7976c8afe89439894da768a921293e306c07d",
+    "state": "approved",
+    "review": "906bbd5fdb4cfefffd10f24ddbd670749b057f70d85bab7c844725be5c613884",
+    "paragraphs": [
+      "Estándar"
+    ]
+  },
+  "boot.429270": {
+    "source": "622a787930dd043779bc3736089a772bbd5c4f5f18a74c657d8e6a732e8caa47",
+    "state": "approved",
+    "review": "ac780002a7177a41ab7eccbef9e51dc254c4b22361654b72029e3ec5bab0f4e0",
+    "paragraphs": [
+      "Ataque"
+    ]
+  },
+  "boot.429278": {
+    "source": "aee8e9d97fbd4e0fe78bfe48e106ddcb7c5a38fe78537f128d2ae0890e2a7027",
+    "state": "approved",
+    "review": "94dacfeddef199fe3e698d9cd0f69396e961895f8952eccd37397c5a06fffdb7",
+    "paragraphs": [
+      "Ataque físico"
+    ]
+  },
+  "boot.429284": {
+    "source": "0b2325ac1b9ca8e0e71ea25121316722555332a66c546830d4c93373b2d55a4e",
+    "state": "approved",
+    "review": "2e2563ada18b5a6e48cb57fe42cef20b580f7677abfdadbaaba1e20f1f5f2c7e",
+    "paragraphs": [
+      "Defensa"
+    ]
+  },
+  "boot.42928c": {
+    "source": "cf2f449248bce6febc2bb530399a16c073e255078e5aa211c1ff33332dfc74b7",
+    "state": "approved",
+    "review": "89cf6d0acc1367934a407de1efbbab27175e619cce4688048fc7303e7ff2e6ef",
+    "paragraphs": [
+      "Defensa física"
+    ]
+  },
+  "boot.4292c0": {
+    "source": "de218cbf455341dda97d262d838e71699c919c2994e015f56e4ef93f4f3b76fe",
+    "state": "approved",
+    "review": "5af596e6a58ba0e04bd6370876c2819087e0eb82e82951964a5f050898f5e426",
+    "paragraphs": [
+      "Límite de nivel"
+    ]
+  },
+  "boot.4292cc": {
+    "source": "93d01d1ef9f78f2f543efb6b209025346a55710e25926c0b2d70911fc041a8b5",
+    "state": "approved",
+    "review": "64ac2813c76944b8484550830ff7451b29dfe5b529d82d52c9e4468dfeae0a36",
+    "paragraphs": [
+      "No equipable"
+    ]
+  },
+  "boot.429314": {
+    "source": "6826cae5c293dd8f41f05b3942f4f0c233ab0c33521e26c59de58f20352c8a46",
+    "state": "approved",
+    "review": "eb0e2e0e73fd4f4dd159b7290dbe5a609b29f6c1e6a17fdf094ebc58a7936dba",
+    "paragraphs": [
+      "Uso de artes"
+    ]
+  },
+  "boot.429390": {
+    "source": "b8a835cfacd6edd8f629f60cd21294d8c382d20dfada9f9cc77c46baab692539",
+    "state": "approved",
+    "review": "4769ee9561e82e388ed6a1c4153c5e26c20f8e7cc948431fbb972b78026846e1",
+    "paragraphs": [
+      "Sí"
+    ]
+  },
+  "boot.429398": {
+    "source": "b0bc731d886d4f7e5717d88ddf4f415f03436835be95dae4a5f284c630e6b815",
+    "state": "approved",
+    "review": "174ce42d36b131648ea7fb240e36e891d324f86081a75771f68d43cf809039e7",
+    "paragraphs": [
+      "No"
+    ]
+  },
+  "boot.4293a8": {
+    "source": "8ef24a3f6a640092b9849cbc6326ddc981a82619635f99698afac9114a6f90ac",
+    "state": "approved",
+    "review": "7b5332465690c6c8ad95d0b691582c106b12b4c21732c096bb7aad4255760650",
+    "paragraphs": [
+      "■ Insumos"
+    ]
+  },
+  "boot.4293b4": {
+    "source": "bee804f7ddb761439c538e8fc6001e63c6f9ea71db885bbd6281207bdae02066",
+    "state": "approved",
+    "review": "7d3010bafe1b8b2afebb38df5428862969e1b2297a14612ec09a82527923403b",
+    "paragraphs": [
+      "Receta:"
+    ]
+  },
+  "boot.4293c8": {
+    "source": "eb02aa26db392c7bf72140aa404be7075c9a6dd13dea6cde26cae8848c40a672",
+    "state": "approved",
+    "review": "170ad88c4b6d32d4045cdb14857b9b6a01bdaa0917b9ec7b5eafcf3d8eefd4d0",
+    "paragraphs": [
+      "%s:"
+    ]
+  },
+  "boot.4293d4": {
+    "source": "c59fa54d9671363f3dfb3245524efe1818ee12c5722abe82a196ebe7b3ff381b",
+    "state": "approved",
+    "review": "a9945c54b1036de4200f276ab39be800ded160cddbf0340d77239368cdf4216f",
+    "paragraphs": [
+      "■ Receta"
+    ]
+  },
+  "boot.4293ec": {
+    "source": "e446151581be88e72689d653536091f315d676fc11efe3773a1857d6927524d4",
+    "state": "approved",
+    "review": "fc2fad78601b80930e7b5d3083eeafa360e3431f2bb5b56761afc796710981a7",
+    "paragraphs": [
+      "■ Materiales"
+    ]
+  },
+  "boot.42943c": {
+    "source": "9ee6803fd8480279dfc670f2afff3fddecbdc35a6241c2885e47363280744826",
+    "state": "approved",
+    "review": "512a0a01543b5a57052a16ea57c2f4171e8c4f2bb63075e621f2439803cbfdb0",
+    "paragraphs": [
+      "------"
+    ]
+  },
+  "boot.4294bc": {
+    "source": "762175e7ed4e4b3f90af053e5186af8d3b90e8a231dc2cb1fa367f9a84c77301",
+    "state": "approved",
+    "review": "4824fa8518f92dce9834a3ea8365cf22f20f0816690304ffe3b8892adeffa4ed",
+    "paragraphs": [
+      "Ataque %d"
+    ]
+  },
+  "boot.4294c8": {
+    "source": "ec0e9704e8fa0aae4308715365e796daac23319a7755b20f4452a9e585b6e5db",
+    "state": "approved",
+    "review": "0aded2f1fa7604f213584c71ac5bb0d4b4c0459b6984b640dd8c486f0b269eba",
+    "paragraphs": [
+      "Defensa %d"
+    ]
+  },
+  "boot.4294ec": {
+    "source": "0d1b91978eb02c1a6e705adc182cec53e9b93a6a26dc6ee5ba73f79639a015d0",
+    "state": "approved",
+    "review": "46617316c353436152b761a78030cdfb8b4792a0f80bf290d723c19cbb02d2ca",
+    "paragraphs": [
+      "Objetos"
+    ]
+  },
+  "boot.4294f4": {
+    "source": "7decfd073bbd75505c7b3c63a11972c8ae2f7b54fbc3ce7bd72f87c6cc78b8a3",
+    "state": "approved",
+    "review": "7e535d270e3f93f416657ae472165af971cddf227f0b2b8a63f292e601c53988",
+    "paragraphs": [
+      "Platos"
+    ]
+  },
+  "boot.4294fc": {
+    "source": "c59d423b556c269c16397505e05bd0779f97a4a07bb7e53073252a1fe95d9dd1",
+    "state": "approved",
+    "review": "4bf0c379938a3a93ecd4b4f31f45e87fe1bfdea6d6dc3e5c0cd99482d320c780",
+    "paragraphs": [
+      "Ingredientes"
+    ]
+  },
+  "boot.42950c": {
+    "source": "0b0635b05bcf0d3215a16e3d1f73630a517302b2ba7560075f04e91513366eae",
+    "state": "approved",
+    "review": "1a2c51f295d958a5a97ffdacf0b2eb64a2b324cfc70382545d0b3bcea05ed308",
+    "paragraphs": [
+      "Armas"
+    ]
+  },
+  "boot.429558": {
+    "source": "3a2bf21549338f9e4b1d5bbc56794f2441568730671cfff95b81367d70406fe4",
+    "state": "approved",
+    "review": "1a0845da029dd99b69a3a31ef4a58384b157bdadf7969f790ddb3657ca5ff667",
+    "paragraphs": [
+      "%s"
+    ]
+  },
+  "boot.429568": {
+    "source": "291b8874659dacc95ee1822fe2b4d40663ddbeedb52b5a42a14f6097dd1df4e5",
+    "state": "approved",
+    "review": "de6492bd5e154d76f3607dea16331d6d0366e5f84025538603c3aca203fedae7",
+    "paragraphs": [
+      "Último obtenido"
+    ]
+  },
+  "boot.429578": {
+    "source": "468f237196bd1c9bc3fbd3e348ae8f5cc2c96153a6fd299e80fa727a7225cd7c",
+    "state": "approved",
+    "review": "957860e052af1fb4203253eafcc4053803ad052c2ba89608174ac9126380dfdf",
+    "paragraphs": [
+      "Derrotados"
+    ]
+  },
+  "boot.429584": {
+    "source": "1e264b250ff4848823a7a706bf22d94195f36deb09082f312c851108988064a7",
+    "state": "approved",
+    "review": "5c54cfea42f30300f0ac20f8d89e9156afa4480864af16e2676134be76196795",
+    "paragraphs": [
+      "????"
+    ]
+  },
+  "boot.429594": {
+    "source": "58a711cd214c4883e75fd6221120e4fa4d7c105165b1e51f39f349248be6a988",
+    "state": "approved",
+    "review": "b88e1a034af2ef59235405d2c98a9fa497c1aae9b56e245d4b939068fd704602",
+    "paragraphs": [
+      "Monstruo"
+    ]
+  },
+  "boot.4296c8": {
+    "source": "036549201aa272c92074f808021be07b98f19ddd46351ee4bad165fdb2c21040",
+    "state": "approved",
+    "review": "0375d9c9ac32adab10058cbc208ed4eba9be211c85cff593d43d4dfa7eb6bf2e",
+    "paragraphs": [
+      "????"
+    ]
+  },
+  "boot.4296e8": {
+    "source": "03f13894ef59327269b1d368fba5ae7107fe6efeb34c461604b08f79c4487c0d",
+    "state": "approved",
+    "review": "532e49ffcbad45609e7e9429c8cbbbf4a19b7d071ed0987ed88fc76d95ae7a45",
+    "paragraphs": [
+      "Pesado"
+    ]
+  },
+  "boot.4296f8": {
+    "source": "2ae1ab0ce473588519ee04004e2e5b99fa590bd91e3e43e8b6644e79774c9499",
+    "state": "approved",
+    "review": "61145ddd956e0ab78ffb8afbe6e8e5b24358b914ea14b2552053a13bcb3cdded",
+    "paragraphs": [
+      "Nivel"
+    ]
+  },
+  "boot.429700": {
+    "source": "cb2f3e691b910ae8b637cbee02b8b1cc0508a40c28d87e7e3b3109a14d132e2a",
+    "state": "approved",
+    "review": "1a229b5ecca53aee4cad09a8a2bae296b2d38420c25e9be114b9c18ab6bf65d5",
+    "paragraphs": [
+      "HP"
+    ]
+  },
+  "boot.429708": {
+    "source": "d5892fc9503e73f019f457523183685e938e0a08e18df7578dbca4af3a2fd601",
+    "state": "approved",
+    "review": "deac5856db32a8ce729045137e654014e5766f2ec6dac8b98d4f6b9453ed6f98",
+    "paragraphs": [
+      "Físico"
+    ]
+  },
+  "boot.429714": {
+    "source": "ef6f4354b23e35d1e9471654bad5a046d9b332087b0e7ef482caebaed30e9049",
+    "state": "approved",
+    "review": "ba02580d90ec25bc4176b8d27451b6a5c8dc931fe25a01f9c322fecc47289df7",
+    "paragraphs": [
+      "Física"
+    ]
+  },
+  "boot.429720": {
+    "source": "d7eb248264fc0de1530f42bfa11ad56391270b136b9f46890bea49a1022a5eb0",
+    "state": "approved",
+    "review": "2642184ff1a569773f730f525067cef929807d5360b58e69609a064c15e0fd31",
+    "paragraphs": [
+      "Mágico"
+    ]
+  },
+  "boot.429728": {
+    "source": "ee7840d2c5227b3a090c3d87c83ed321d8e13f82f913e90760fb31c6530d2b1c",
+    "state": "approved",
+    "review": "6a3e65718148ecf0b3b5226ecfc8c88441f045ff4c2ee4a770612b29f311b9ba",
+    "paragraphs": [
+      "Mágica"
+    ]
+  },
+  "boot.429730": {
+    "source": "ac3dc2b5d98e5ad9a7d36c7ccaa7c22574bb7c71d57af2314714ad3cb628cf63",
+    "state": "approved",
+    "review": "d7d4d57cdd618e26f82a9b4910c4c13bc50038a78f4d44fbe87ba766cdc48312",
+    "paragraphs": [
+      "Debilidad"
+    ]
+  },
+  "boot.42973c": {
+    "source": "52600fbf6204eb372772f7a8b95b4354090dad0d319d440a0e01ebc9aefdc00a",
+    "state": "approved",
+    "review": "333b9d525715b0b0f943225b466543b3539fdd26f62cdeee894bf2672a04c44a",
+    "paragraphs": [
+      "Afinidad"
+    ]
+  },
+  "boot.429748": {
+    "source": "e84d67e931ef93dc2750b502df8c234e64d1b95a81d3da5303b4aa6e099460f3",
+    "state": "approved",
+    "review": "b6c4549cc62c8e62af3483a1edaab92a23bfa3d820151821ffcfe5038afd4f3b",
+    "paragraphs": [
+      "Peso"
+    ]
+  },
+  "boot.429750": {
+    "source": "bd23e668931f7207aa8dd6451b4bad8de20e0336dde4d87eb5b827d0e443810d",
+    "state": "approved",
+    "review": "4e8c33b843ce45b07b592daec39eb5a04b14c8d38c49654522ad24e9c693ec2c",
+    "paragraphs": [
+      "EXP base"
+    ]
+  },
+  "boot.42975c": {
+    "source": "e6f92ccbffe921eff10237ebab3dd8c4ffe93acacc9e458797140bdb9e4e18f4",
+    "state": "approved",
+    "review": "0af0a3d699132893abf3dd2daf54963e010ccd7d738056cb0d8dfb2e8483d020",
+    "paragraphs": [
+      "Gald"
+    ]
+  },
+  "boot.429764": {
+    "source": "d08cb3961c0e80ebe14fadf629243d1496dc77fb61f57d4735c79ec8daab1901",
+    "state": "approved",
+    "review": "1b0fd625213df7d3e3e54722d7f61eb6449b08eec93a41db19ccbe02dfdbd11a",
+    "paragraphs": [
+      "Sus objetos"
+    ]
+  },
+  "boot.429778": {
+    "source": "3f3119979bd8c9cf8c37b64729eb64a7361894721f5fda2226e8a61f663d60ef",
+    "state": "approved",
+    "review": "ba60513c92a95e1ddd8d3b206c1ef3843941bd9eb957ad72530b1965d329e20a",
+    "paragraphs": [
+      "Objetos a robar"
+    ]
+  },
+  "boot.429788": {
+    "source": "ebd8ec111f821ff049d3390de94999aa065bdbbce1a311f698ea8c3d7c725457",
+    "state": "approved",
+    "review": "f1ccded78f4bdc44e547c80df52bb97d12c43ffb631c440eda185bc0c8a3c79b",
+    "paragraphs": [
+      "Información"
+    ]
+  },
+  "boot.429794": {
+    "source": "01190d8e588d19e11394ee2398e58a447c45c6aa4f06aa9511b645c5a059da9f",
+    "state": "approved",
+    "review": "2647b4e7161df3587235d08177d3907d6d74c077f98630e7f319d3d7e6e59d0e",
+    "paragraphs": [
+      "%3.2f％"
+    ]
+  },
+  "boot.42979c": {
+    "source": "0bfa76868e252f43e3c0cf59ecd0e57345ddebabf15614ffd8285ed55c470063",
+    "state": "approved",
+    "review": "4dff81938205c17fc4c08879ef24fa753cac66235ed96f8f56911c3c2f4d7548",
+    "paragraphs": [
+      "Encuentros"
+    ]
+  },
+  "boot.4297bc": {
+    "source": "383e47b936f1c9e46dc94a09790f03daf1813c119ab6529df4446d90fecd150f",
+    "state": "approved",
+    "review": "6bed7e08ec94d43c48b9410f5644bc95d5ac13d8ad1cbecefa76a7a321881820",
+    "paragraphs": [
+      "Siguiente nivel"
+    ]
+  },
+  "boot.4297cc": {
+    "source": "2345903ac1157e867056f6117c1a01544a60092efdb8f99200c51836fbae9e2b",
+    "state": "approved",
+    "review": "d9460ca3747621f256043b34aaf7b34665e6ac0712f332e1d67c085405f2e73a",
+    "paragraphs": [
+      "Resumen %d"
+    ]
+  },
+  "boot.4297e0": {
+    "source": "a8a7cf89bf29b4ba43a3ea31d69385d15550cf787e834306e5cc93981fe8ec4f",
+    "state": "approved",
+    "review": "7021f4a39d99a834506ec7b6a5e88e8f20f5cf2becb368f4fbe1f8a43be11894",
+    "paragraphs": [
+      "Clase"
+    ]
+  },
+  "boot.4297e8": {
+    "source": "12f64f8650e4772be732bd7cd964996ab2601bf0fd7151b4ffcc464ce4a2b9b0",
+    "state": "approved",
+    "review": "e26e401123c34919da0e12c16222d723984ff89896b670bed29024c31b857170",
+    "paragraphs": [
+      "Nivel"
+    ]
+  },
+  "boot.4297f0": {
+    "source": "2ff133580f00e27aac91113173a9131bbae24ee872b692a315a652b61b990a6f",
+    "state": "approved",
+    "review": "e69f0c7e57774a68ffef11b49d232d323e05a01eb1d6c2bf23d69b1ffa7abe61",
+    "paragraphs": [
+      "HP"
+    ]
+  },
+  "boot.4297f8": {
+    "source": "282f4faf84703015f71c19f2a307998c725aca9768d99d34e0c6a6735eeb66e2",
+    "state": "approved",
+    "review": "9d60bedda6912bf2761449c72be805f00d7485b34c5a9e815666d4277392b067",
+    "paragraphs": [
+      "TP"
+    ]
+  },
+  "boot.429800": {
+    "source": "607a7ea4fdb50ac565d9426475eebc5aa10f145da680a0d88626e4c15c2e412d",
+    "state": "approved",
+    "review": "d0947a5f61041d8e6e409dae61df4eb70b6e0d2d51e1e1ebd62c4316a1e63df9",
+    "paragraphs": [
+      "Experiencia"
+    ]
+  },
+  "boot.429808": {
+    "source": "b1f05613fa1796587d873ac3066674fcb252b142cbeaeedc3a9944e943f8cde0",
+    "state": "approved",
+    "review": "84136c5ba96f0dc0ebee2b0c3b9e738712f72da064bb1f18e3ff025a8256cc1c",
+    "paragraphs": [
+      "Siguiente nivel"
+    ]
+  },
+  "boot.429824": {
+    "source": "99109d010566a26d1c591eb551133d277addc3e314d6046001d68e1b5c1b1ce8",
+    "state": "approved",
+    "review": "02d4765ab093d4645e0cbf97b5a4291a316d68cb75df0214783168b9d2674958",
+    "paragraphs": [
+      "Ataque físico"
+    ]
+  },
+  "boot.429830": {
+    "source": "6b748459a28226aca2a3fe1a7e6cb4246ac3e69122509503bb7f7b45979c8526",
+    "state": "approved",
+    "review": "6d8ede84b137b3775c38e31dbc9cad8015e039278aeb5b00b550cbc2e6364928",
+    "paragraphs": [
+      "Defensa física"
+    ]
+  },
+  "boot.42983c": {
+    "source": "2462e550d5f27148f9ebb4f28b6df0a46e7c4f8edd0264fe2b7aa6c4d241e7ff",
+    "state": "approved",
+    "review": "8393b498772244fb9205cb706c25c433be7529bb092506d63ed60df18c9be3d7",
+    "paragraphs": [
+      "Ataque mágico"
+    ]
+  },
+  "boot.429848": {
+    "source": "ce6326c9a9533b93de7f18b2c42433411b4cb366570cd54c56ba4a99cf54a31c",
+    "state": "approved",
+    "review": "debef8a8218c880dc28bd4ca802102ce3e04c29535c6a8c7291211ced9c9c625",
+    "paragraphs": [
+      "Defensa mágica"
+    ]
+  },
+  "boot.429854": {
+    "source": "7e5d5e5f3b2af08acecd3fdc0fdba52a25cb607fa0ed92f6f2ce7435afbf5c53",
+    "state": "approved",
+    "review": "5f1dccaa57031dc684fcfa8a51fc7a7c8d689ee85308c13951b4d5ca9abe94db",
+    "paragraphs": [
+      "Agilidad"
+    ]
+  },
+  "boot.42985c": {
+    "source": "d02e403da9da45bc6b4bebe026c089b186ae607dfdf9fc7de862893fe713ef35",
+    "state": "approved",
+    "review": "0f8fd1ea4e578fed1464a0d6c42de441f703dbec202c90102cc779a4b3edd9e1",
+    "paragraphs": [
+      "Suerte"
+    ]
+  },
+  "boot.4298ac": {
+    "source": "7949e1e92ce4c1daea5518dfffc209b67308d5d62cd31c8807c6cde164245912",
+    "state": "approved",
+    "review": "afee89db6357edc4532f0084017c4918b422203ca503ef260d461d38d54e65e5",
+    "paragraphs": [
+      "■ Títulos"
+    ]
+  },
+  "boot.4298bc": {
+    "source": "76d665007548e9d0484e413ce634669b788217057745b0fbd8a631a3c0c99d57",
+    "state": "approved",
+    "review": "53f7301c98e793ac3593c205945d5dd842195875ba2c5668283f6e05c0c11d23",
+    "paragraphs": [
+      "Precio"
+    ]
+  },
+  "boot.4298c4": {
+    "source": "e6275295baccdc25a61d6ce5c84c9d50ad62a4f4775e7103af1b30537ac56db4",
+    "state": "approved",
+    "review": "4e74778eb61273dfb31fff2b8368590dd24103dc3aa279187ac8ebe56d8047b9",
+    "paragraphs": [
+      "Cantidad"
+    ]
+  },
+  "boot.4298d4": {
+    "source": "e231df4bbc259e6e0ce850de09d7887d74bbf896030e88561d6811413adcc870",
+    "state": "approved",
+    "review": "49ffe29346e220bdc83da05bd398a724a8466637df28038099a6c532f17a6902",
+    "paragraphs": [
+      "Tuyos"
+    ]
+  },
+  "boot.42998c": {
+    "source": "ab0addbc19787d62310d470aa89bf2ee7b2f676474821bd0c4b3c000bb3d4088",
+    "state": "approved",
+    "review": "356becc6067d54512fadac45340d3c2049aa2f9ede59dd0b53e8aa8b48c65c0d",
+    "paragraphs": [
+      "¿Comprarlo?"
+    ]
+  },
+  "boot.4299e4": {
+    "source": "64e3079350827f92e6869074da749e201826799cfd13f77e2ed60032d89a4b74",
+    "state": "approved",
+    "review": "77ed262c14f792ec840338c81595504cb846176a14b16140052d355b5c8bf03a",
+    "paragraphs": [
+      "¿Comprarlo?"
+    ]
+  },
+  "boot.4299f4": {
+    "source": "b2a0d16d2a1326902b370c4b6791354cc5db848df3fe27b4a379a7479743863c",
+    "state": "approved",
+    "review": "6f397df87962c0ea2e531d226c5afffa39418178aa3cd4665c07a3bbddfcf6c5",
+    "paragraphs": [
+      "Dinero"
+    ]
+  },
+  "boot.429a04": {
+    "source": "c3a2ac36debbdb38392654c442cdff8c07515aeace65921a8cfcd3621c061cef",
+    "state": "approved",
+    "review": "fa133fdd9932bac31addd00ee0b1f016b0e47e1405ed1bd13a3c8d3fea2383dd",
+    "paragraphs": [
+      "Grado actual"
+    ]
+  },
+  "boot.429a1c": {
+    "source": "1dde8dae6ae6bf1d78ac77e7ed535c7b4124f5ca01d636ffa051845750f4179b",
+    "state": "approved",
+    "review": "c1992db5179d84b942b3a2817bbd37847cb54a005d6571e8b7525fdd3a1be8f8",
+    "paragraphs": [
+      "Total"
+    ]
+  },
+  "boot.429a34": {
+    "source": "cfc52252fbc05c8a04b3cdcabb45d4066f9a0fd10e1c13c33d28c6bb77dbacd6",
+    "state": "approved",
+    "review": "52722b5cafb5d3f64dc81aa5af61c32702b2b6dbec577e3ae4f5e5bd83e68459",
+    "paragraphs": [
+      "× %2d"
+    ]
+  },
+  "boot.429b04": {
+    "source": "88e5d54806cc15344c8d10ae22beeaf0f073a11d386bdf35d1646a2b8cc331d1",
+    "state": "approved",
+    "review": "b266860255c7a6ce582055cf980f8be7bcdbf4bd0b186276b649cdb71c358b64",
+    "paragraphs": [
+      "Accesorios"
+    ]
+  },
+  "boot.429b30": {
+    "source": "4eec2331e5afb97d9160c4eef01711db7a82d8edeb2c446fd76a770b2995f919",
+    "state": "approved",
+    "review": "09014eb8848691dbbf1134bc73a157022725eca806aabd57d19adb835788c50c",
+    "paragraphs": [
+      "%s"
+    ]
+  },
+  "boot.429b40": {
+    "source": "dcd6053ad51f327adf95c49d2f934f7277552c0f70a51b85bc850d601369d5e0",
+    "state": "approved",
+    "review": "03537ae9ef6f3c3f60f276eafaddb3e02726f0f0852cbabd354688d2f2b8888f",
+    "paragraphs": [
+      "Espada de una mano"
+    ]
+  },
+  "boot.429bb0": {
+    "source": "7c94cfd1d085354bd9f9f0bde5ed91c2c8e8e58599dead667425e1a6d1903485",
+    "state": "approved",
+    "review": "7cd414e366331e23b69d9e88ce169c118d93be11812733164d0c10ad56df9acf",
+    "paragraphs": [
+      "%s"
+    ]
+  },
+  "boot.429bc0": {
+    "source": "f470fb8814235daec90e8b1a4fc68049137390ee7dbbb759322d9f3b3d873368",
+    "state": "approved",
+    "review": "e7ca1b69e0efc4e214f8caf130cacfdcd2b9f9c8600b71fbd878d2edd5252a27",
+    "paragraphs": [
+      "○"
+    ]
+  },
+  "boot.429bc8": {
+    "source": "b3f0fddae94a5dd5f7a057e0196ca4daa2f5b77b34f3a993ab11e3fca82a0c84",
+    "state": "approved",
+    "review": "e7866b25868f4bf07608d6b83363da041097e95602bf103a680fadea079e588b",
+    "paragraphs": [
+      "Automático"
+    ]
+  },
+  "boot.429bd0": {
+    "source": "ec687343aef208edc9400d1be72caa26d07b6d97bb21a589bff82ffe26754a76",
+    "state": "approved",
+    "review": "52819e789c5e14a7dd8b646843f0353b016aa7a3cb80b7884e915dc0e9338336",
+    "paragraphs": [
+      "Asistido"
+    ]
+  },
+  "boot.429bdc": {
+    "source": "6bb4a389230acc38290664f8014a4993bb6c55a8d48102516453e496806520aa",
+    "state": "approved",
+    "review": "873a12d5577fcb55f23f93e0e467bb7a1b76529af6dbfdc3bd0e0e694cc09a10",
+    "paragraphs": [
+      "Manual"
+    ]
+  },
+  "boot.429be8": {
+    "source": "2b8cfab39135555aac25aac6881b39f906bbced8c87710a116a05de3db4bdc89",
+    "state": "approved",
+    "review": "d33eae9844e7964761ffa75d94006bb4718250932f4494afe1b3a485fcc27e4b",
+    "paragraphs": [
+      "Ranura 1"
+    ]
+  },
+  "boot.429c50": {
+    "source": "a0176805653dc2458185536fdf88df457d3a18b9f3c25c502a2976b353a30964",
+    "state": "approved",
+    "review": "99d55c45deec4a24b365b19e8f7a102e7173c1100111209d044c22fef01697a9",
+    "paragraphs": [
+      "Normal"
+    ]
+  },
+  "boot.429c64": {
+    "source": "fccbf948872dab0caa9160090d6b37baaf529cebba49a468ddd0269fce915e3d",
+    "state": "approved",
+    "review": "ee5cf1d2baffa0cf79f8a8c1175e5a389551a0eb0a47813f3cda5dfe710373d4",
+    "paragraphs": [
+      "Manía"
+    ]
+  },
+  "boot.42a40c": {
+    "source": "172a04827fd22e0c5d32214ae67c44969e38ad50e396a430d85d162153ef0e59",
+    "state": "approved",
+    "review": "8c7d0279fa7415b68ff72a8bc1064ce56b6f8f64fab871f475801485a0b47d42",
+    "paragraphs": [
+      "Total"
+    ]
+  },
+  "boot.42a550": {
+    "source": "477e375f10f7b21372573a3cf11a9de6d845ba8d91bd91bfeb717e03b2bea5da",
+    "state": "approved",
+    "review": "369a4a192c5666b6a76ffd6449720a8d2690c14bfc632c041f9e69c1d2d4c9fa",
+    "paragraphs": [
+      "Cambiar uso"
+    ]
+  },
+  "boot.42a55c": {
+    "source": "eb4d87c8aea60cd80da97100fd0344612a5ff478b8a1a922ea3f2a222ea9880a",
+    "state": "approved",
+    "review": "9231132161a00b050e9ce65e4a14137bb103c071c658165aafe5d011e1316101",
+    "paragraphs": [
+      "Activar arte"
+    ]
+  },
+  "boot.42a568": {
+    "source": "addd8fe9fb04df5a7a39e0ad3fc70e3299f7adc6679842b331275df780e47f9c",
+    "state": "approved",
+    "review": "ed6fd9f53f088abbf878ad892ab2d4664effda8cbd49d4e173ce1c206a87d6b4",
+    "paragraphs": [
+      "Aceptar"
+    ]
+  },
+  "boot.42a570": {
+    "source": "70a44b0bb5500ec11165ef272380a5471bda36d71f4d204b071ed5682f040ddb",
+    "state": "approved",
+    "review": "a31d42ee1ef886b8e93816eb437424eb96685c394f8f8876087d74e316739c0f",
+    "paragraphs": [
+      "Volver"
+    ]
+  },
+  "boot.42a578": {
+    "source": "d3019b073d668207718e4b770875462adeaf0ffee91bde41e63e4a6e95bb6b4e",
+    "state": "approved",
+    "review": "69711ca1d20746dc10d4d053f5b279cb795c7a32e725b3939db9eff9b550a2be",
+    "paragraphs": [
+      "Cambiar control"
+    ]
+  },
+  "boot.42a584": {
+    "source": "e6803a400370faecada083c2e7d28bed6631f66df83e28f75ee96fe1bc6ae066",
+    "state": "approved",
+    "review": "2235b404e5e7362f61a77fb5fca6a7ea4cacf717ececdf0a0d626cf9728fad0a",
+    "paragraphs": [
+      "Quitar"
+    ]
+  },
+  "boot.42a58c": {
+    "source": "f769ad6cef69d6f7c7f195884e834ec6e274467e5e51a588694ec6d2e4412c75",
+    "state": "approved",
+    "review": "4304d3ec3e7186e900d6ad91f377c7a0586270f01491ecaf903ce492d23e9e99",
+    "paragraphs": [
+      "Configurar"
+    ]
+  },
+  "boot.42a5a8": {
+    "source": "32db3fd71b6e1e9bee34dc6e70843fd9bd20ee7082174576c08018ea7648de64",
+    "state": "approved",
+    "review": "28a1aee9b895779eb022d6892974a55de611f220c3500c489538431ee0468760",
+    "paragraphs": [
+      "+"
+    ]
+  },
+  "boot.42a5ac": {
+    "source": "7f5f979a7c7a231bd322e304d7d688d7cb1995221bdf99221da1b70a0588f2f9",
+    "state": "approved",
+    "review": "acc4c8b1eccd1c47c8317253067350ed9433261c41be74b6cde05123800e3680",
+    "paragraphs": [
+      "Pasar página"
+    ]
+  },
+  "boot.42a5b8": {
+    "source": "bdeb801bd9e97265ced352ffe51907a97a1556b0c1ecc929a56daa39a7adc996",
+    "state": "approved",
+    "review": "504ac0ee7994b8db3fdb5e40572c1c9f8f76213913ec2cdaa466b19d3e36cbc7",
+    "paragraphs": [
+      "Ordenar"
+    ]
+  },
+  "boot.42a5c4": {
+    "source": "a99b9e1481eb7893d7f54bb0bd35f1b3f82f289bc9604dd417819ca58cd14ade",
+    "state": "approved",
+    "review": "07df5640ee0e8ef7de0f7f5dffb94d2ba2dad308aa84847f8545e519c2ab2bcf",
+    "paragraphs": [
+      "Descartar"
+    ]
+  },
+  "boot.42a5cc": {
+    "source": "cde3ecfa1da6240d5435ce1b16a19d9b26d3e3eaa788429af0701c2b9c58a090",
+    "state": "approved",
+    "review": "fddc5cd0e0de99726a9475d1fefded6010da610591352f597a5647922d6ff84a",
+    "paragraphs": [
+      "Ver habilidades"
+    ]
+  },
+  "boot.42a5d8": {
+    "source": "e44576887beb3565b50ac98258b5dfdff6123f4438cc292dc2620b9cc591907e",
+    "state": "approved",
+    "review": "9dfccd1c9bcabd5e6b85832940e07d9ac622508d05e534917e932e981d8f7f92",
+    "paragraphs": [
+      "Ver formación"
+    ]
+  },
+  "boot.42a5e4": {
+    "source": "6773ab1952ce23cd482cff80af5f11e786c62707fc8fa5644e08f6c2cf36d3a8",
+    "state": "approved",
+    "review": "903e4ca3eb7afbe6e40298ad6738714923f4f13b959f36070f6985b183a3fea5",
+    "paragraphs": [
+      "Borrar prioridad"
+    ]
+  },
+  "boot.42a5f4": {
+    "source": "58aa79d5b04c183bac410e3e9cd6067922d9194c93ebb454d5b0e3dc88593e4f",
+    "state": "approved",
+    "review": "f3795205f77dc299307c7d79fac6d4a474f54890cc42c4c6cfa303982da55d4b",
+    "paragraphs": [
+      "Cambiar tipo"
+    ]
+  },
+  "boot.42a600": {
+    "source": "a8462eb9162a69d0bba1d1834e9dafaa7c82c117a898558a4c5b9ccffb861464",
+    "state": "approved",
+    "review": "0ec0ad2598247e3c7c260c4bdd22d9a4f8c9b7f4f528dce15ae76b0d9c78ee72",
+    "paragraphs": [
+      "Elegir opción"
+    ]
+  },
+  "boot.42a60c": {
+    "source": "86fadc7bc251738860a66579e5333d2679a2c20fdc156eeb41034aa1b247ad90",
+    "state": "approved",
+    "review": "fcf22bb954334e6ce0eeac2789bee1108b16034942ad98887ff04ea647ceadae",
+    "paragraphs": [
+      "Saltar opción"
+    ]
+  },
+  "boot.42a61c": {
+    "source": "a109d38ca990569586bd7a372ab77d2f249de992bf3a51670e8b432ce816c873",
+    "state": "approved",
+    "review": "25a9c890b01d068d09baa738d3cb31aeb48c5823451d8c8eeb9856d25f3d0941",
+    "paragraphs": [
+      "Ocultar menú"
+    ]
+  },
+  "boot.42a62c": {
+    "source": "3ee5ff56a38ba4b4dbe800697403bc314c68e9c5a91fda57419d265f38b71674",
+    "state": "approved",
+    "review": "056df1904bffe7388c70bf179c8dbc19b248611ba1ba8a22ecb908e2ecdc917e",
+    "paragraphs": [
+      "Girar"
+    ]
+  },
+  "boot.42a634": {
+    "source": "fcfd658062cf66931fed345e0cf15543bf18f03e733f16462761d9f94d29f10f",
+    "state": "approved",
+    "review": "e35939eb13dee2170e0b429df1a996d9a1e5fdca1ccf825e2e27b3183aee2b1d",
+    "paragraphs": [
+      "Mover"
+    ]
+  },
+  "boot.42a63c": {
+    "source": "8fccf9ace3cea818aa41bdaa16dcd52dfc93681e37faf8fc9731fa66bdd3e67c",
+    "state": "approved",
+    "review": "f351394a9d683f6353afaa6671ae4d1b60692eee1e34657e1abbae33e85f01b7",
+    "paragraphs": [
+      "Alejar"
+    ]
+  },
+  "boot.42a644": {
+    "source": "e92d5aa4120f367c7344c8eaf49d059df2a1de3ba0bf7538ac9257198206d4dd",
+    "state": "approved",
+    "review": "722ea891bc318e1e6e98b7fb474520fcd639030cb59158a9e90a6d9cefe41ce4",
+    "paragraphs": [
+      "Acercar"
+    ]
+  },
+  "boot.42a64c": {
+    "source": "c50cd134faff2c0c2c3e1e8f23c7da8b62d08fbb9b5200502e3960c16878995f",
+    "state": "approved",
+    "review": "bc20acffd0f95fe0d3e7d16e396d153b6b28029a9c48ca3705051730508c1064",
+    "paragraphs": [
+      "Estado"
+    ]
+  },
+  "boot.42a658": {
+    "source": "b31e4e0727220c53f2c636d4cd3a18562e7ce20ea9d9578a7eb97d377e3800e7",
+    "state": "approved",
+    "review": "2d91eef2630514bfc22c0a9854a02596066a6c6d8e0404f3d6caf39204d23155",
+    "paragraphs": [
+      "Cambiar datos"
+    ]
+  },
+  "boot.42a664": {
+    "source": "a7e7f84999645cc12d3f7ed28b54a86e651ab68793661103e96346b1d75f3e3c",
+    "state": "approved",
+    "review": "05b90fa8276abb5715b085662775878aa547aac7e8b054b6a470befcf9326980",
+    "paragraphs": [
+      "Cambiar título"
+    ]
+  },
+  "boot.42a67c": {
+    "source": "9b331d9807d37a4aa6357aa66d7ac88f7b42d3efb846ad62bf01e527bcac4ad0",
+    "state": "approved",
+    "review": "ce7e6375a632c6765706044662dbc5cc6326cb1c2d92167053e7f1d80cb70917",
+    "paragraphs": [
+      "Elegir"
+    ]
+  },
+  "boot.42a684": {
+    "source": "8ebe05deca3e9e316fea50f46dcbfb684c6599862ab431bd02aebce574b41fc0",
+    "state": "approved",
+    "review": "67fa6a2eb2d3546dcbe62fac473eba91f6a2aa16931206a118b9c08240db2ab2",
+    "paragraphs": [
+      "Saltar"
+    ]
+  },
+  "boot.42a6b4": {
+    "source": "f8f89270800ad081f06f01c9ba0509a2c87053dcd2b2ffae90a1878ee41921fa",
+    "state": "approved",
+    "review": "61760f30079287728826c9ea0ca363b1d378923b7da037bbf56525295b10d9ec",
+    "paragraphs": [
+      "Anterior"
+    ]
+  },
+  "boot.42a6c4": {
+    "source": "a97949d0566d3a2e27da40a235252d113fc2d5f56dcca644e7f2f30f719ac399",
+    "state": "approved",
+    "review": "20fd59118768621413952f79ebced83dc71967b9eeeccbe4977b749bd06b783f",
+    "paragraphs": [
+      "Siguiente"
+    ]
+  },
+  "boot.42a6d4": {
+    "source": "24f0c2389bb023bc11cba80e7b9bee35ca5efe664853304a88d07b30de0d6c83",
+    "state": "approved",
+    "review": "ec3632312d3a24492889749bd9f5e1b93a7c7ea115ba1b55c172c78a438d0040",
+    "paragraphs": [
+      "Ver detalles"
+    ]
+  },
+  "boot.42a6e0": {
+    "source": "bb0c775776c559eb068d86788f67f139a9212efdf943f5479f8505130fc6b434",
+    "state": "approved",
+    "review": "dcb6ecbf1f0610469e95deda5cad306a102bf6dd463fed018d7fa967d54a7e7a",
+    "paragraphs": [
+      "Cancelar"
+    ]
+  },
+  "boot.42a6ec": {
+    "source": "40457b7d4e3afaf436bd5599a6c6420b0171ba9fa5c0aea882bbbbf2cab9b40a",
+    "state": "approved",
+    "review": "e5687d72040804d2937de37c31eeb314bbbb896609099e02eb66074e0c856268",
+    "paragraphs": [
+      "Cambiar lista"
+    ]
+  },
+  "boot.42a6f8": {
+    "source": "3d0d4555fe7e4340b36f62d2a54315ad5f4233ddc067b4a3492765652a14594f",
+    "state": "approved",
+    "review": "21f9d056cc2e07ef595bd38683c7ce6e2638e27c49d08dc0bad67ba3fa13304f",
+    "paragraphs": [
+      "Intercambiar"
+    ]
+  },
+  "boot.42a704": {
+    "source": "83d3e40292df172c0843a837e584e616d45383a533e77a1ab3b587066d1611a1",
+    "state": "approved",
+    "review": "cf891ea961ac59510a46c5d97e221ec08af79c0dcd7fe22d8b425caffd83975c",
+    "paragraphs": [
+      "Separarse"
+    ]
+  },
+  "boot.42a70c": {
+    "source": "194b12ac1a6fc7c17c395a7cafaeb14bdfb241d72bbf5b412defdd1cf80f9b10",
+    "state": "approved",
+    "review": "c7e3f48a97c7b47fe0cd4bcbcde1a033c804570bf31e4ee99a946cda1cf7c656",
+    "paragraphs": [
+      "Contratar"
+    ]
+  },
+  "boot.42a714": {
+    "source": "68d561a302244316e86e8f3b890f56183a01e302805ac2a50c9de5880e8782c1",
+    "state": "approved",
+    "review": "f90e7064b0039dea1c068ba1510b18c98274eca15131733fc8a354936f2e5436",
+    "paragraphs": [
+      "Por defecto"
+    ]
+  },
+  "boot.42a720": {
+    "source": "ba977eae97be2115c3ac23752ec319560eba3e6875f3bb4d117d21f1c3ae67dd",
+    "state": "approved",
+    "review": "60ba44415ab3931a9cde68db303cdc8113b1052ff9e5e8e60bcbcadb3719a84d",
+    "paragraphs": [
+      "Reproducir"
+    ]
+  },
+  "boot.42a730": {
+    "source": "0db3408d478e23bf77ccd855689d4c373143b8b9d1b34bf216fbea1b1f488d62",
+    "state": "approved",
+    "review": "4979bcb5158961d8857353dc6d8c6e22bea567472e1a4355150badd4517a7c8f",
+    "paragraphs": [
+      "Elegir objeto"
+    ]
+  },
+  "boot.42a740": {
+    "source": "fab7974fd08b76663e4b5af3336622d8768b5c956c237d8ae9663d22aa807ccb",
+    "state": "approved",
+    "review": "bb3879608092fba9bb26bfe685dbeb149296670632972fcf1ec666bc40876481",
+    "paragraphs": [
+      "Elegir cantidad"
+    ]
+  },
+  "boot.42a74c": {
+    "source": "88047387f6d7a5e7a2e36ca8623c6481c67a3331136203f1cf23fc6373d8f59c",
+    "state": "approved",
+    "review": "8d1c148a7c53d5e5cbf8bc80f3cf116d5f0e7ebb007cdde34237bd1f4dced71d",
+    "paragraphs": [
+      "Probar"
+    ]
+  },
+  "boot.42a784": {
+    "source": "87434ad88c63ded4016608777c1a8f5ac8cf6af3986ff38a9ccbf970035f8e3f",
+    "state": "approved",
+    "review": "1a9d6825d1f52fb14ffb66bcc707a3dd63129e517b7367328b5cd6e26652591e",
+    "paragraphs": [
+      "Verificar"
+    ]
+  },
+  "boot.42a78c": {
+    "source": "35727c7f94abec78c371f8d5450d50722f3efe39e7f6de37b134a120a356ad6c",
+    "state": "approved",
+    "review": "288d4616844aefc9bcf760a815439211a92cb8fc338b5415c846da5ad7be123a",
+    "paragraphs": [
+      "Depositar"
+    ]
+  },
+  "boot.42aa58": {
+    "source": "3c653d8f30c2853f3a40f30ee123aee6a00af230609886dd1fa73470052d593c",
+    "state": "approved",
+    "review": "fe082d738dca58b5027615af1152e26335c75dd0d8309c8779d6384ff8aeea2a",
+    "paragraphs": [
+      "No tienes encargos pendientes."
+    ]
+  },
+  "boot.42aad8": {
+    "source": "4e34aaa520055dced9fb5ccab948aa4cfdff3781620bf92fc0a9ba873d63a085",
+    "state": "approved",
+    "review": "3f685baaf0419be3a627e0a73bd78c0a4c7b4d10791fa6351c8f412e4c2468cd",
+    "paragraphs": [
+      "Canjear"
+    ]
+  },
+  "boot.42aae4": {
+    "source": "48b4b91f09745a82d1a057008cc34834e246385630e9cb2d344ec8a8e75dd4f2",
+    "state": "approved",
+    "review": "e036bbee272d2bb910195586a4d4a47e35f02a420a3c3777324b30c20a882a7b",
+    "paragraphs": [
+      "Canjear por categoría"
+    ]
+  },
+  "boot.42aafc": {
+    "source": "ccd0758d57b01d82512714af80c9e2fb9543aee553b6062a6e96cea5ac350510",
+    "state": "approved",
+    "review": "91ca4726969f6727df0df3f4088fc53a29ff6600f9fb62c5c31f32977fd1be0f",
+    "paragraphs": [
+      "Accesorio"
+    ]
+  },
+  "boot.42ab04": {
+    "source": "f5df114d3de453645746f36383d6e5789b20a1f07f6f0b61cc7628b3e37f2bfa",
+    "state": "approved",
+    "review": "02afe7fcaf45e5dba4d145aa5d9d7c1a2f08a30e035e9f6f938f06711518bb81",
+    "paragraphs": [
+      "Materiales"
+    ]
+  },
+  "boot.42ab0c": {
+    "source": "578a61fcaa6abc1aaa430339dc862f57c3125e169aa35f571a692bac16c76d60",
+    "state": "approved",
+    "review": "902d771de4bc65ad79cef79304f07119f71770568564b494b8b56ed0443b0685",
+    "paragraphs": [
+      "Receta"
+    ]
+  },
+  "boot.42ab48": {
+    "source": "85a52c3846f0cfc89dfa927ba43dbc3882918a5a47738a7d48a13f33c0c1a2c6",
+    "state": "approved",
+    "review": "021c1966a769f5a1f1e2b9f764a484a6f842a17b07cab506dcb29ae915dacffe",
+    "paragraphs": [
+      "Novato"
+    ]
+  },
+  "boot.42ab68": {
+    "source": "a87c152e79c85c403184265a5e1f74d47826afc8af0a34b6e3cac46cf1d8284a",
+    "state": "approved",
+    "review": "3c30636d4329851a840685ab7df955a7944a6a9a03b6b2857805e2d2edade4da",
+    "paragraphs": [
+      "Cocina"
+    ]
+  },
+  "boot.42ab70": {
+    "source": "b3fdefe7393a2c5156ad0ccb49a66e20b50e499127643d1729bb84b728b5aebc",
+    "state": "approved",
+    "review": "841da80def70fef5d6eded298ae1e66a15cbfb2652497bb58b0ddada977a0a8e",
+    "paragraphs": [
+      "Herrería"
+    ]
+  },
+  "boot.42ab78": {
+    "source": "1a23496707d3d947f9f1b644e282fd4db5211bcded5869622d6e24c1b51efdcc",
+    "state": "approved",
+    "review": "30c40727589d608db1d4fe37a3ea30eb4af5fb23455583bb1e14a9bb6cba77b1",
+    "paragraphs": [
+      "Costura"
+    ]
+  },
+  "boot.42ab80": {
+    "source": "9a029421889e3f2cea117a2369ae487ebc8300e33cf5362c08a507676486dae1",
+    "state": "approved",
+    "review": "c84752964a228c582bbd7222028d1a8be82465cc421824e19e8cf355e0b0bd54",
+    "paragraphs": [
+      "Oficio"
+    ]
+  },
+  "boot.42acd8": {
+    "source": "3db165612448099fb96e7ebadd718ab640dd7062a8398a63379e6f54380b3faf",
+    "state": "approved",
+    "review": "bb248c43d681d4da46ea2ee9bd403e7ace2537012b53a4705a9ca00476cba789",
+    "paragraphs": [
+      "Permite usar y revisar objetos."
+    ]
+  },
+  "boot.42acfc": {
+    "source": "551eaa15491314fad5b6e47ebb16484cf767cd68e9c598668f59a9264e9acc79",
+    "state": "approved",
+    "review": "bf6ddfd257e1f9d03f4a19b456a253f0e576c1a4da52390e8b5a81a94970220a",
+    "paragraphs": [
+      "Permite ver y cambiar tácticas y formación."
+    ]
+  },
+  "boot.42ad20": {
+    "source": "e6a67a8ad61e28241e9fd4f7fa58f6155e9837746b4013d196a5417c480f5b1c",
+    "state": "approved",
+    "review": "dda6fa23cc0d45d655fbe5b7a7a21de22130516480053e79ae96e83a5407a2d6",
+    "paragraphs": [
+      "Permite revisar el estado."
+    ]
+  },
+  "boot.42ad40": {
+    "source": "f5e92a58f4d5b64e86e05a8b06d67aec8a8da97977b9dc3ec9d075be68e8bf14",
+    "state": "approved",
+    "review": "984e312c0da873ee6e5076cb9365b89881bfe6a8806a0d1c14d5b2b7b233c0e4",
+    "paragraphs": [
+      "Se practica cocina, herrería, costura y oficio."
+    ]
+  },
+  "boot.42ad6c": {
+    "source": "e53621e130bb502a1573661995c1cf1a8aa9f1ef021ca5eb8976e12cf7f4ed7f",
+    "state": "approved",
+    "review": "b6ca2ab62cbfc786ac6fefaa71729670678786e4e0984b99e4c1b4f94e31fea0",
+    "paragraphs": [
+      "Permite ver misiones, resumen, bestiario, tablilla y guía."
+    ]
+  },
+  "boot.42adb8": {
+    "source": "c4d8af826f69c23387266e3085a18e84c36dade1eb20884c5441dead643b79b7",
+    "state": "approved",
+    "review": "ddfb8872877b169f1e11d96381f9b7eaad1ec9009b1ec2a223a1b669c68b2be7",
+    "paragraphs": [
+      "Permite guardar, cargar y ajustar opciones."
+    ]
+  },
+  "boot.42ade8": {
+    "source": "82bdec1ae02199621ff790eddc81ec210efd7e440677f515c76fe46c67478f1b",
+    "state": "approved",
+    "review": "43170a7a97ba7efae4497bc997da14ab857b18e51a83a2f2315a048dbf0b0281",
+    "paragraphs": [
+      "Permite cocinar platos con ingredientes."
+    ]
+  },
+  "boot.42ae08": {
+    "source": "446704df0f94c36ca99ddebe19eb9f8232ed4bad851a442a6221e94cf5476a72",
+    "state": "approved",
+    "review": "a4c24528bf59bcf5ba787e9b8f36fc1e4d6720761b2b62f786ab92ca04bc70db",
+    "paragraphs": [
+      "Permite refinar minerales y mejorar armas."
+    ]
+  }
+}

@@ -1,0 +1,2102 @@
+{
+  "boot.427958": {
+    "source": "f881754ef48b63fd78a6369ce8fc13328b5b36af9e3d8efa5f4744335ad3c67b",
+    "state": "draft",
+    "paragraphs": [
+      "Pon el interruptor WLAN."
+    ]
+  },
+  "boot.427978": {
+    "source": "cfbd302bff2427ea04f8cd7a0d2b2700432dc3b5c984c69ba0ef0b2d1064c95d",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 1:%d"
+    ]
+  },
+  "boot.427988": {
+    "source": "44be932857b9fc974d81063e123cebe40808d83ae2d8f27d16b8ab64719058ef",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 2:%d"
+    ]
+  },
+  "boot.427998": {
+    "source": "0f21c3a6f4c2d6afbd587f2e50961ee778ca2957c56edadf3e3606e3e0d1fe1e",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 3:%d"
+    ]
+  },
+  "boot.4279a8": {
+    "source": "8e246b9cea3ef863db8dd48813f182d0a2478448828ad8fee3ad2e725303332f",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 4:%d"
+    ]
+  },
+  "boot.4279b8": {
+    "source": "5c8c31a86867a8e456e146d699ecd5a66faf35b494c445ebeedadfa61737ab31",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 5:%d"
+    ]
+  },
+  "boot.4279c8": {
+    "source": "08d911ca580db5ea6de0d834c450bf1b4cfa982496bc843e9f621f2e7e1ff5d9",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 6:%d"
+    ]
+  },
+  "boot.4279d8": {
+    "source": "e2a65ae47547dd1e9ff00ea47c632acd6f4a096261828171c7041b5109aab4bb",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace %d:%d"
+    ]
+  },
+  "boot.4279ec": {
+    "source": "f979ba6e5e226766342a1f9fd1f24561f23cff53dc42005623c9874e28595019",
+    "state": "draft",
+    "paragraphs": [
+      "Enlace 10:%d"
+    ]
+  },
+  "boot.427a10": {
+    "source": "b9db9c16dd77d2acbd1564ed191c441447a6c52c45f4e4f3b0aeb3d9a1760901",
+    "state": "draft",
+    "paragraphs": [
+      "Obteniendo ID."
+    ]
+  },
+  "boot.427a28": {
+    "source": "a0c16798aae354d3f1f58aca704c1c5f74c863315f0d6908c3428d7572dc03fc",
+    "state": "draft",
+    "paragraphs": [
+      "Esperando"
+    ]
+  },
+  "boot.427a60": {
+    "source": "0d128fd44e36e19069072ce752cc6e95a06a0c24c052ca0624ddf6dc1a0cdb0a",
+    "state": "draft",
+    "paragraphs": [
+      "¿Aceptar misión?"
+    ]
+  },
+  "boot.427a78": {
+    "source": "45888ee13ce7dc1dbfc3286151ddc1f2c26bc4d84f92b9d1e855b8f275381ea3",
+    "state": "draft",
+    "paragraphs": [
+      "Indica el número de misión."
+    ]
+  },
+  "boot.427a9c": {
+    "source": "cb08c6e030d53a76b497984c6e7a95ec2112f4ad70b3ef171b1d2adad771ce95",
+    "state": "draft",
+    "paragraphs": [
+      "Dejar misión"
+    ]
+  },
+  "boot.427af8": {
+    "source": "c6920eecb490db3ea173686d6794f1788b4c3380dfca582261c7c820d7a6b9a2",
+    "state": "draft",
+    "paragraphs": [
+      "Vaya... Tu afinidad ha bajado. Tendrás que trabajar duro para recuperar la confianza."
+    ]
+  },
+  "boot.427b48": {
+    "source": "122f3fb51f54c4bf7d7ee513e1a23268e8c123b74d90d61cf6ac6d206c761740",
+    "state": "draft",
+    "paragraphs": [
+      "Aún hay distancia. ¿Por qué no hacen una misión juntos?"
+    ]
+  },
+  "boot.427b8c": {
+    "source": "a0789297881da54af44608b99f786f43d2979a49ae82de97b5b6f91d482c4c32",
+    "state": "draft",
+    "paragraphs": [
+      "Parece que confían en ti, %s. ¡Sigue esforzándote así!"
+    ]
+  },
+  "boot.427bdc": {
+    "source": "39bfc410a4dac92860400a052503e37af023b2dc6358a7a3647621419ab021e7",
+    "state": "draft",
+    "paragraphs": [
+      "¡La confianza es tanta que sin %s, %s no podría vivir! Es un decir, claro."
+    ]
+  },
+  "boot.427c28": {
+    "source": "a15d742c309505bf0d1e8cba50a54f04afb891aa6de016d8e790841120d376b1",
+    "state": "draft",
+    "paragraphs": [
+      "Aún hay distancia. Si trabajas más, tu afinidad podría subir."
+    ]
+  },
+  "boot.427c88": {
+    "source": "f4bf3f37a60b35f2dc2eeb9ca8a475be50e64d6b453f878176d57f0ae319f812",
+    "state": "draft",
+    "paragraphs": [
+      "Esto... ¿Quieres saber? Es algo cruel..."
+    ]
+  },
+  "boot.427cc4": {
+    "source": "7de749a8e1534e697794337b18a534fe4c385aea32d38c5a6df762d58d1aa868",
+    "state": "draft",
+    "paragraphs": [
+      "Tendrás que trabajar mucho para mí. ¡Cuento contigo!"
+    ]
+  },
+  "boot.427d10": {
+    "source": "7af119387f8fd823c8c7fd726e5beee863696fba5f391920c03a0fe3741237ae",
+    "state": "draft",
+    "paragraphs": [
+      "Sí, confío en ti. ¡Sigue esforzándote así!"
+    ]
+  },
+  "boot.427d50": {
+    "source": "0d652c2a270666c4fd02a284447a70f4d54eefb474c3e1121212a3cd86991c48",
+    "state": "draft",
+    "paragraphs": [
+      "Eh... Quédate conmigo de ahora en más, %s... ¿Sí? ¿De acuerdo?"
+    ]
+  },
+  "boot.427d94": {
+    "source": "82137182bf61b5d2d16d1f691d79d5f211db60b7dc69884c8e735684d83a81c6",
+    "state": "draft",
+    "paragraphs": [
+      "¿Eh? ¿Mío?"
+    ]
+  },
+  "boot.427e58": {
+    "source": "696fa75aed50a05d43511d1592a6f61cc5062592fc529fd33de2547d7159f447",
+    "state": "draft",
+    "paragraphs": [
+      "Se retiró %s."
+    ]
+  },
+  "boot.427e70": {
+    "source": "40cf2f2da4422daee6b9c19d5825b0c5fcffd3edfca94cae43aa61dc6d434f1f",
+    "state": "draft",
+    "paragraphs": [
+      "Tus objetos están llenos. Organízalos para aceptar."
+    ]
+  },
+  "boot.427eb4": {
+    "source": "f65da823522fe56d51ef058b98ff447a4aa039d451f56eac4c202d84b1a36d6b",
+    "state": "draft",
+    "paragraphs": [
+      "■ Datos"
+    ]
+  },
+  "boot.427ec4": {
+    "source": "ad092a95b91a6b6c849bf8b4443f45664b75187e1bf7b5cec9fdedebd96f3c9d",
+    "state": "draft",
+    "paragraphs": [
+      "Clase: %s"
+    ]
+  },
+  "boot.427ed8": {
+    "source": "2e1f298129e04294d68f5b190eb79813e320e9f78f1ee637523d87d889939692",
+    "state": "draft",
+    "paragraphs": [
+      "■ Datos"
+    ]
+  },
+  "boot.427ee8": {
+    "source": "8b94e8523cb62f15498cb2143e25489880270779f5027eaf2a11b4b82d34cd7f",
+    "state": "draft",
+    "paragraphs": [
+      "Solo %s conoce la entrada a EX %s y guiará allí al grupo actual."
+    ]
+  },
+  "boot.427f2c": {
+    "source": "be078d7bd2d8bd4bd0ae1521fb9625450d26a8206333b52efbebf725f1a65a2a",
+    "state": "draft",
+    "paragraphs": [
+      "Guíame"
+    ]
+  },
+  "boot.427f3c": {
+    "source": "dd68a2196d494e0287883f313d5376c4a54dbf3e5e595fca97b1e8b6d432b0a7",
+    "state": "draft",
+    "paragraphs": [
+      "Atrás"
+    ]
+  },
+  "boot.427f4c": {
+    "source": "a18297b74463c52ea7051e4cbe91fda7700be98a639feaf98b0f188cb8e20c92",
+    "state": "draft",
+    "paragraphs": [
+      "Ya te guió %s. Busca a otro mercenario."
+    ]
+  },
+  "boot.427f8c": {
+    "source": "c57fbe3da4d9f5c98f371aa3ed4c5e68ae5b982906047f4cb200018af8bf2bfd",
+    "state": "draft",
+    "paragraphs": [
+      "La diferencia de nivel es muy grande para guiarte."
+    ]
+  },
+  "boot.427fcc": {
+    "source": "a263f9305b03a2b6b519cc3d9ca511936f66dbc02cdbe569cedae9838af52673",
+    "state": "draft",
+    "paragraphs": [
+      "No pueden guiarte con un encargo activo."
+    ]
+  },
+  "boot.427ffc": {
+    "source": "8f5a26e2f014da3d17d7a3c28b670e51264356a0f43ffb3ffcb3cf1259526423",
+    "state": "draft",
+    "paragraphs": [
+      "El grupo está completo. Haz lugar en el grupo para que te guíen."
+    ]
+  },
+  "boot.428050": {
+    "source": "901e592d08156ff8e55c5ad8c55fb1598b40daceadf9d8c16e2df94f131c2fd5",
+    "state": "draft",
+    "paragraphs": [
+      "Misión"
+    ]
+  },
+  "boot.42805c": {
+    "source": "afd45167d598f8008f92d88f77658900f4b8b6c53e19dde771195696b99b0684",
+    "state": "draft",
+    "paragraphs": [
+      "Dejar misión"
+    ]
+  },
+  "boot.4280a8": {
+    "source": "4ea9f2ba132465f07df4769b639d3df5e92f92dbb712453186a6f6cc85df127b",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede disolver: falta un miembro."
+    ]
+  },
+  "boot.4280dc": {
+    "source": "d56e1f58a0ef912daf42fd788da6f93cbfdee8b348c9bb75ec7f7d91eb05d23d",
+    "state": "draft",
+    "paragraphs": [
+      "¿Disolver el grupo?"
+    ]
+  },
+  "boot.4280f8": {
+    "source": "46b7111b0096a86ca3cf039166d3eeddbc2338e359cd59afb47b65033ee08b63",
+    "state": "draft",
+    "paragraphs": [
+      "Grupo disuelto."
+    ]
+  },
+  "boot.428114": {
+    "source": "4baaef71c94f115cfdbefd91179372ce9f908573916218d49af8e835a6815155",
+    "state": "draft",
+    "paragraphs": [
+      "%s salió del grupo."
+    ]
+  },
+  "boot.428134": {
+    "source": "39b9f6eb042e1a79ace1efd85935afc02b244288e94692cc9d6fa10b6966032c",
+    "state": "draft",
+    "paragraphs": [
+      "¿Cambiar %s y %s?"
+    ]
+  },
+  "boot.428150": {
+    "source": "b46e85701d06d26bcb1ed98961c5e21993ac1c5ab58b5d53deef20ab56518004",
+    "state": "draft",
+    "paragraphs": [
+      "¿Emplear a %s?"
+    ]
+  },
+  "boot.428194": {
+    "source": "15027118ffd21d4b0ce66e519447186d751ed14e3e252206d52a858fbcc20f1a",
+    "state": "draft",
+    "paragraphs": [
+      "Empleo..."
+    ]
+  },
+  "boot.4281f0": {
+    "source": "3a99418f1db44ae1883740ffbf35ebeb1545985f4c1425351fc012215180881c",
+    "state": "draft",
+    "paragraphs": [
+      "¿Dejar misión?"
+    ]
+  },
+  "boot.428208": {
+    "source": "2205d55e706f89890efb48c38f9ece762287d751e9a96d23032204bc84249e32",
+    "state": "draft",
+    "paragraphs": [
+      "En proceso"
+    ]
+  },
+  "boot.428290": {
+    "source": "5ebc0aaff092349134444c66c52cc271427adfcf7ec084ce34883989a9459f8e",
+    "state": "draft",
+    "paragraphs": [
+      "Torso"
+    ]
+  },
+  "boot.428298": {
+    "source": "04fac40a68e28dc84a6456acc2bcb1fdf30feef233482aad5cf99662f368d650",
+    "state": "draft",
+    "paragraphs": [
+      "Testa"
+    ]
+  },
+  "boot.4282a0": {
+    "source": "feca866f752c39e0f94ac12a5b937246ae9b7ec51ac3a272b1dba2a835aedf5b",
+    "state": "draft",
+    "paragraphs": [
+      "Cara"
+    ]
+  },
+  "boot.4282a8": {
+    "source": "247a3fc10f2d2c41c0839adb9aa6de1724815702082344564cab819fc8439f59",
+    "state": "draft",
+    "paragraphs": [
+      "Mano"
+    ]
+  },
+  "boot.4282b0": {
+    "source": "150df3732f4c2c384fdac938bcbd2d258e47d24723fef6cf29853683cda67b40",
+    "state": "draft",
+    "paragraphs": [
+      "Pies"
+    ]
+  },
+  "boot.4282bc": {
+    "source": "6f531284d90d62e52c1892300b42618d92c215bd9ec4708d0569d81e3cbd3cde",
+    "state": "draft",
+    "paragraphs": [
+      "Nada"
+    ]
+  },
+  "boot.4282cc": {
+    "source": "aca490171204c68f74bfe4807791407cc0dbe22a0db6514117f7941edff1830a",
+    "state": "draft",
+    "paragraphs": [
+      "Dejar misión"
+    ]
+  },
+  "boot.4282dc": {
+    "source": "733e15dcb2dea5ea28b635d1db1e41611938a7ae7937ca337efe6cea050391a4",
+    "state": "draft",
+    "paragraphs": [
+      "Misión"
+    ]
+  },
+  "boot.4282f0": {
+    "source": "d603f4f856a29418d54010629ae70126958381d3739a13bda2b8a62beaef054d",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Phantasia"
+    ]
+  },
+  "boot.428310": {
+    "source": "653c532307dbe4837ce2bc3814ef5d455d5063fa9699a4a5d1d973bc264b4e93",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Destiny"
+    ]
+  },
+  "boot.428330": {
+    "source": "8851af9478743d03f0025e0acf60fbd16612b50c71f140c51ef0c7420a3113e7",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Eternia"
+    ]
+  },
+  "boot.42834c": {
+    "source": "8724bcaf0257b0d0273e4e0ad539c9a79f6819c06126a15a259e423eeb868888",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Destiny 2"
+    ]
+  },
+  "boot.42836c": {
+    "source": "3f6d0520da3e9922dc224470629e72f81f0adcbc2bcf8149c1ba9140b1efbab6",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Symphonia"
+    ]
+  },
+  "boot.42838c": {
+    "source": "34d0a59b5490467d49300e92fa99e20e6ce9d18b7e983dd280260f6e09b4c956",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Rebirth"
+    ]
+  },
+  "boot.4283a8": {
+    "source": "b2c6d9c4e373147b8bc8010b229fada38d3045bbb6539ac95b70e7c0a1255657",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Legendia"
+    ]
+  },
+  "boot.4283c8": {
+    "source": "de1596e2fe92e4b45c4c019f707221d239c89b04f128ce24255b36371816bbf5",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of the Abyss"
+    ]
+  },
+  "boot.4283e4": {
+    "source": "ac44f157a41f89a0182a5edcd0ca64234d6f987f4a5375a44deac6b5ea03e0cf",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of the Tempest"
+    ]
+  },
+  "boot.428404": {
+    "source": "8d49e513b18df3eea4591a0e5c910ff33d15e8c81c385179b17b13f6e947c939",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Innocence"
+    ]
+  },
+  "boot.428420": {
+    "source": "1d52c083b5e67a756d7f9d3d1ce8bae7fd731608888816ff975fae22dd65814b",
+    "state": "draft",
+    "paragraphs": [
+      "Tales of Vesperia"
+    ]
+  },
+  "boot.428440": {
+    "source": "eee335afd993db582be317b4151743072f75b6c276493561d0965ccb221e7b03",
+    "state": "draft",
+    "paragraphs": [
+      "Otros"
+    ]
+  },
+  "boot.428448": {
+    "source": "38ef7031f07d0c711456a7c16789e7d7047b62ba4d6b80ee93a47765b4dda07c",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel más bajo"
+    ]
+  },
+  "boot.428458": {
+    "source": "777bf0278eb7c82748872be25ba6bc25f100eaf69e6b0c7ebcef005642f58c06",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel más alto"
+    ]
+  },
+  "boot.428498": {
+    "source": "4360417608552550f7313204558f6cd1628c2a2a28ce8ab430d8769000086168",
+    "state": "draft",
+    "paragraphs": [
+      "Dhaos"
+    ]
+  },
+  "boot.4284a0": {
+    "source": "270c73995a98ea5cb035ee5976f4bbf13f7c6f4a628fae329efccd2597f94766",
+    "state": "draft",
+    "paragraphs": [
+      "Stahn"
+    ]
+  },
+  "boot.4284a8": {
+    "source": "1b831c41944899b2eaa11533e0c09758dd2f006a16380e32eac5e3f36d2b466d",
+    "state": "draft",
+    "paragraphs": [
+      "Rutee"
+    ]
+  },
+  "boot.4284b4": {
+    "source": "14bbda5e8592af88ed17163381f585bffdd2365ba48ea0c2188679e22326c561",
+    "state": "draft",
+    "paragraphs": [
+      "Leon"
+    ]
+  },
+  "boot.4284bc": {
+    "source": "35d3e5d2eb06d0126d4970adb699bceb102b70e3b8ba5ba83dff1e0cf828774d",
+    "state": "draft",
+    "paragraphs": [
+      "Philia"
+    ]
+  },
+  "boot.4284c8": {
+    "source": "a5da29cb7333e4ec0a1c432360502cfac62998fa5ece7a8753f8e7fafd9c28c3",
+    "state": "draft",
+    "paragraphs": [
+      "Woodrow"
+    ]
+  },
+  "boot.4284d4": {
+    "source": "3450a5bf67b046fa5b5052d32518b1711840772b636f57406f09ce81b9ce5840",
+    "state": "draft",
+    "paragraphs": [
+      "Lilith"
+    ]
+  },
+  "boot.4284dc": {
+    "source": "7febf485e8ef4441b954f8d4a8159b2ecd5a65fb7025a44d49f68f6dca3dfef3",
+    "state": "draft",
+    "paragraphs": [
+      "Kongman"
+    ]
+  },
+  "boot.42850c": {
+    "source": "2196cdcabd7654180ac9a2fd6ffbaca734607aaf3f601440f63ddb6e8607b741",
+    "state": "draft",
+    "paragraphs": [
+      "Kyle"
+    ]
+  },
+  "boot.428514": {
+    "source": "69204c68e40f754bf86d412fb9ad6754cb398ac454e483dfc9f5b92295472dee",
+    "state": "draft",
+    "paragraphs": [
+      "Reala"
+    ]
+  },
+  "boot.42851c": {
+    "source": "3b21bfac6af9b2ff83057a808dd93f7584a67b8c6ee8f92a083070333d1f31d7",
+    "state": "draft",
+    "paragraphs": [
+      "Nanaly"
+    ]
+  },
+  "boot.428528": {
+    "source": "83827f78865703a7822198281304dad2482cebc0f7984fce467862de5ef9a1f2",
+    "state": "draft",
+    "paragraphs": [
+      "Harold"
+    ]
+  },
+  "boot.428534": {
+    "source": "5754aaf87e3ae63e90de58a11a390232c8ae33dceea01294b1799874886ace45",
+    "state": "draft",
+    "paragraphs": [
+      "Barbatos"
+    ]
+  },
+  "boot.428540": {
+    "source": "ea45476a9fccf0a28c598f9738e8f24a13abaa5f2ec5d73013964f6347653804",
+    "state": "draft",
+    "paragraphs": [
+      "Lloyd"
+    ]
+  },
+  "boot.428548": {
+    "source": "306febfe3f85571c5fcdf17a0a9fbb4c8cf20516667fc0a2220b8b340cbf2b54",
+    "state": "draft",
+    "paragraphs": [
+      "Colette"
+    ]
+  },
+  "boot.428554": {
+    "source": "f133942d6970c9f3a658828afd91794fb832b51dbf6aaa1d7834f9f8fcce0f2c",
+    "state": "draft",
+    "paragraphs": [
+      "Genis"
+    ]
+  },
+  "boot.428560": {
+    "source": "4a15774a1a0dd860b0d656f570ac698a32bf793f45a35aa0786cc89072df584d",
+    "state": "draft",
+    "paragraphs": [
+      "Raine"
+    ]
+  },
+  "boot.42856c": {
+    "source": "7717879e6472ff7b54872408912667076dcff447dc3aa2b1ebe9c4e88841026a",
+    "state": "draft",
+    "paragraphs": [
+      "Kratos"
+    ]
+  },
+  "boot.428578": {
+    "source": "840f9e0911fef042a48058a3aac8ac94b04805d695c2a347fc190c9bf09d5a0c",
+    "state": "draft",
+    "paragraphs": [
+      "Zelos"
+    ]
+  },
+  "boot.428580": {
+    "source": "43c98f49512e8fae2236d04f2ef298d390881f1eb08a7ef21c943ce826068f79",
+    "state": "draft",
+    "paragraphs": [
+      "Presea"
+    ]
+  },
+  "boot.42858c": {
+    "source": "2b0050f5995baa351dd90543d498030a524aac7fef476e3ed79421e4b0351d1a",
+    "state": "draft",
+    "paragraphs": [
+      "Celsius"
+    ]
+  },
+  "boot.428598": {
+    "source": "6f959c8810908ba57b749b837de8b27d41357c9a8047081b551f132b8a172618",
+    "state": "draft",
+    "paragraphs": [
+      "Veigue"
+    ]
+  },
+  "boot.4285a4": {
+    "source": "a7657c2287877cd779b6f9452f96bd6057522f699a558b06c65a93208ad2b7fb",
+    "state": "draft",
+    "paragraphs": [
+      "Claire"
+    ]
+  },
+  "boot.4285ac": {
+    "source": "48200f61299a0455c0887ddd5129d5b48ca3705398a1bc26dad4126c5437044b",
+    "state": "draft",
+    "paragraphs": [
+      "Eugene"
+    ]
+  },
+  "boot.4285b8": {
+    "source": "6bba22b564750225c354a397f4fd626c6480c7db249834d5c198c06c24ac4e60",
+    "state": "draft",
+    "paragraphs": [
+      "Mao"
+    ]
+  },
+  "boot.4285c0": {
+    "source": "b8cf0153b9fc9711f971478711e8846ebf30db3b9c6e6679c48f7f1092f9153f",
+    "state": "draft",
+    "paragraphs": [
+      "Annie"
+    ]
+  },
+  "boot.4285c8": {
+    "source": "256a9dde2ccb7c28b38adc5117f0f9894689789269d70d60b2ca38fd88aeb636",
+    "state": "draft",
+    "paragraphs": [
+      "Senel"
+    ]
+  },
+  "boot.4285d0": {
+    "source": "90535b647e1a42225b43aba778ccb123a0c6d7e144dbcac8a118cae9dc866554",
+    "state": "draft",
+    "paragraphs": [
+      "Chloe"
+    ]
+  },
+  "boot.4285d8": {
+    "source": "01bde0c599d45181c2b6ac70a53d022cb63d47422bab9e7ff857f06fa26dead1",
+    "state": "draft",
+    "paragraphs": [
+      "Luke"
+    ]
+  },
+  "boot.4285e0": {
+    "source": "9be7c7f005ce36dd981fa818667d021add9fcc61443ff04172b748fab2b20ca1",
+    "state": "draft",
+    "paragraphs": [
+      "Tear"
+    ]
+  },
+  "boot.4285e8": {
+    "source": "8bf7de621410da348a435185339c67ff25a5d2c0163338b8fd4fe1c4c6636ea2",
+    "state": "draft",
+    "paragraphs": [
+      "Guy"
+    ]
+  },
+  "boot.4285f0": {
+    "source": "b818f7378ea6ae442af0fd9d915263bd961f40df87440125fc9936a0747dd198",
+    "state": "draft",
+    "paragraphs": [
+      "Jade"
+    ]
+  },
+  "boot.4285fc": {
+    "source": "fc057310b8f2d7c65ca1123c59ab7504e4377714f0c5408deb89261dcf903224",
+    "state": "draft",
+    "paragraphs": [
+      "Anise"
+    ]
+  },
+  "boot.428604": {
+    "source": "5a89094d93119d5580bd050b02c631ceaf93741551d967f2c88799ff7695a721",
+    "state": "draft",
+    "paragraphs": [
+      "Asch"
+    ]
+  },
+  "boot.428610": {
+    "source": "aff1d99c098f98449377c9faae41c9aa5ecb33861d805ec7237ac00de6e700e5",
+    "state": "draft",
+    "paragraphs": [
+      "Caius"
+    ]
+  },
+  "boot.42861c": {
+    "source": "393ac03b3f7c746e2d8cf91728f875d4ea197c210686641d9a9ab9f56b28929e",
+    "state": "draft",
+    "paragraphs": [
+      "Rubia"
+    ]
+  },
+  "boot.428624": {
+    "source": "db9984cec6d9975c2b62bc7c0d8f49768c8c945ebb74c60420b13d8a4556caf1",
+    "state": "draft",
+    "paragraphs": [
+      "Ruca"
+    ]
+  },
+  "boot.42862c": {
+    "source": "6da6bf3fbbf4f2e81ee023b75f6b3010c148b09158ece000f5fcdf729cd8d221",
+    "state": "draft",
+    "paragraphs": [
+      "Illia"
+    ]
+  },
+  "boot.428634": {
+    "source": "0de88bc4fd7f6cf86ebf3faf1adaf49a4273d8bf297a2c1c22834f0ce3e87330",
+    "state": "draft",
+    "paragraphs": [
+      "Spada"
+    ]
+  },
+  "boot.428640": {
+    "source": "367ca775686160bfd1a4e3328e0e9c60e036e6c086937bd1f258ff5153b5e515",
+    "state": "draft",
+    "paragraphs": [
+      "Kanonno"
+    ]
+  },
+  "boot.42864c": {
+    "source": "baebe80ede21d0f6fe854473053acf1031d9287a9b003f892729e0de5a2c9f71",
+    "state": "draft",
+    "paragraphs": [
+      "Yuri"
+    ]
+  },
+  "boot.428654": {
+    "source": "70786dd9b23644473cc1f6d008db64edea33300819270776832a2ae693103379",
+    "state": "draft",
+    "paragraphs": [
+      "Estelle"
+    ]
+  },
+  "boot.428660": {
+    "source": "98813f8230a2dc7eeceb92310d48a1025d5ec9a12b08086027c9da8d446dc68c",
+    "state": "draft",
+    "paragraphs": [
+      "Libre"
+    ]
+  },
+  "boot.428694": {
+    "source": "9dbc55496171e281620e2baacef84fa222329033de3982f7eee26010284a441e",
+    "state": "draft",
+    "paragraphs": [
+      "Duro y fuerte de cerca."
+    ]
+  },
+  "boot.4286b4": {
+    "source": "f7e37c1a4223a84e71f35ae1e694896c5049794d1e96819d0c2979cfe8c24033",
+    "state": "draft",
+    "paragraphs": [
+      "Espadachín: mil artes."
+    ]
+  },
+  "boot.4286d4": {
+    "source": "f33cb2226ed0aa51961f2db0d1d423af859818994467da0c9c0b73ac93719ed5",
+    "state": "draft",
+    "paragraphs": [
+      "Hoja mágica: versátil y difícil."
+    ]
+  },
+  "boot.428700": {
+    "source": "7f5e82d5874e3f71f9cfff357974a2634f60d2e537846d9efd67d395a4fccd37",
+    "state": "draft",
+    "paragraphs": [
+      "Cerca: golpes rápidos y llaves."
+    ]
+  },
+  "boot.428728": {
+    "source": "62d99558426df911c1668564d2226f446e6d08bd2961fedd0644fdbff648ad20",
+    "state": "draft",
+    "paragraphs": [
+      "Arco para lejos. Débil de cerca."
+    ]
+  },
+  "boot.428754": {
+    "source": "1ad5e6c3cf8d6fcba49e23f3bf9c0e19b6a15abe93f2d11f07835d0b1bcf823b",
+    "state": "draft",
+    "paragraphs": [
+      "Golpes rápidos sin respuesta."
+    ]
+  },
+  "boot.428778": {
+    "source": "5afd5a387056f0887015f273977622cab5b3d3313da8c0b29cd0e3ad2ee10a12",
+    "state": "draft",
+    "paragraphs": [
+      "Movimientos imprevisibles"
+    ]
+  },
+  "boot.42879c": {
+    "source": "25e842e81248a780dbb92d622ce9e27902c2590f6346d404d7afd21542af2e33",
+    "state": "draft",
+    "paragraphs": [
+      "Magia de ataque. Frágil de cerca."
+    ]
+  },
+  "boot.4287c8": {
+    "source": "2609936d82b5a069636bfdf1911e06281793fd80947e6464de44722e8b14c057",
+    "state": "draft",
+    "paragraphs": [
+      "Cura y apoya al grupo."
+    ]
+  },
+  "boot.4287e4": {
+    "source": "638e2d102bab1a205131b8f117f2426f344f7724f13c1cc1106771ce373cd75c",
+    "state": "draft",
+    "paragraphs": [
+      "Mago versátil: ataque y cura."
+    ]
+  },
+  "boot.42880c": {
+    "source": "6bf34c5796df60e344e0c7854ffc1a697a02b7c19e95d0d4cf1d0f24b12fcd1b",
+    "state": "draft",
+    "paragraphs": [
+      "Espadachín de dos espadas."
+    ]
+  },
+  "boot.428830": {
+    "source": "537960f1ecb8ce56f7f391e0a7fc8d8da40ad3866a7ba3dc65ffce6efc326d0e",
+    "state": "draft",
+    "paragraphs": [
+      "Guerrero de espada gigante."
+    ]
+  },
+  "boot.42885c": {
+    "source": "a7a13fc08dfb51664e1e9c320f49eb552e69b49ebd8ebc3e8919ca88d43bc04b",
+    "state": "draft",
+    "paragraphs": [
+      "Luchador que cura con su energía."
+    ]
+  },
+  "boot.428888": {
+    "source": "03a447b22296b348373f76cc91707e1280c0786bf22ce25b9a51aa020357e360",
+    "state": "draft",
+    "paragraphs": [
+      "Dispara a distancia y ataca con daga."
+    ]
+  },
+  "boot.4288bc": {
+    "source": "e24fff101fcfd93c2b9cf141e0d25a17eda5d0b14123f3a7b2c63a43d326a6ab",
+    "state": "draft",
+    "paragraphs": [
+      "Caballero de gran espada que cura."
+    ]
+  },
+  "boot.428918": {
+    "source": "5e443dec9aae966ce7a540e38fcd54a103135cbc8290c973d892da94b0b8b87a",
+    "state": "draft",
+    "paragraphs": [
+      "Tu clase actual."
+    ]
+  },
+  "boot.42892c": {
+    "source": "ea04b9c1f23ac183f4262d9cf538e48f6d999c1d4cf030753bc2a9527b43cf29",
+    "state": "draft",
+    "paragraphs": [
+      "No puedes cambiar de clase con un encargo activo."
+    ]
+  },
+  "boot.428960": {
+    "source": "37c778c620b7af4d257edebac527180eda3ac52cc039b1a889fdc93dca9186ac",
+    "state": "draft",
+    "paragraphs": [
+      "Puntos de grado insuficientes."
+    ]
+  },
+  "boot.4289d0": {
+    "source": "69e9ee54ff29a9cbc5cf1af3edd26c95e31364c9fbc311a1fee1d03821c09529",
+    "state": "draft",
+    "paragraphs": [
+      "¿Nueva clase?"
+    ]
+  },
+  "boot.428a24": {
+    "source": "8575b5b7a46b8c0204fe8de6f79e507c4f5ce4009bf6b38a786527919179972e",
+    "state": "draft",
+    "paragraphs": [
+      "Cambio de clase"
+    ]
+  },
+  "boot.428a2c": {
+    "source": "57cb8c91747c51d1218467c7aef48ea052281cb9d54b20889f7f70394c524a8e",
+    "state": "draft",
+    "paragraphs": [
+      "Detalles"
+    ]
+  },
+  "boot.428a38": {
+    "source": "e7537fee2a62ed3e734331f6ae78c5e5c3e31c29d2a9cbbf6c8df35b1bd584bb",
+    "state": "draft",
+    "paragraphs": [
+      "Salir"
+    ]
+  },
+  "boot.428a40": {
+    "source": "feffdd090e370e3af3c75b8717a105705c143f65525a350161091bd5ad03071e",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede invitar: objetivo de misión."
+    ]
+  },
+  "boot.428a78": {
+    "source": "7f479ee89436d866e3e943e337b775973563e7d4583d7c09c5065ece56deb3d8",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede invitar por el nivel."
+    ]
+  },
+  "boot.428ac0": {
+    "source": "7865928ce7972ce0188c4087206f86ea1c8b2c4035623455219d65b0f42fef2d",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede sacar al jugador del grupo."
+    ]
+  },
+  "boot.428af0": {
+    "source": "fcc3814939d85e1cef872c7dbf35bb76f419fe758ec962b32722bd7307dd8e8e",
+    "state": "draft",
+    "paragraphs": [
+      "El encargo no permite más personal."
+    ]
+  },
+  "boot.428b1c": {
+    "source": "86af7177bbe241fe15b491a8e1839619ce2a91dcf1073eab4bec2e4a66b75244",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede quitar a un miembro del encargo."
+    ]
+  },
+  "boot.428b5c": {
+    "source": "32aa6682834f33b95b74826445a721d91baf9b77f8d44d512900a45caffb9b6c",
+    "state": "draft",
+    "paragraphs": [
+      "¿Quitar equipo de %s?"
+    ]
+  },
+  "boot.428b78": {
+    "source": "e4a1bcb51db95ad983ff8e54fa2605d25ee7ec4a9934bd4b28a25297971b8282",
+    "state": "draft",
+    "paragraphs": [
+      "Equipo de %s retirado."
+    ]
+  },
+  "boot.428b94": {
+    "source": "c76d03b703f92185c1d72667472a467cc3623d80c2a8fa9f2edff415498f6247",
+    "state": "draft",
+    "paragraphs": [
+      "No hay espacio para objetos; no se pudo quitar el equipo."
+    ]
+  },
+  "boot.428bd4": {
+    "source": "dc362b92b54f85ddf0d70e54d6eb866c415f6c8e46948b9129b1c208b0fade3a",
+    "state": "draft",
+    "paragraphs": [
+      "¿Echar a %s del grupo?"
+    ]
+  },
+  "boot.428d68": {
+    "source": "894c4b80179562ac47c83fbd13dbdae203be421b7c45929b5cba4819f45a3ae7",
+    "state": "draft",
+    "paragraphs": [
+      "El objetivo del encargo está en tu grupo. Sácalo antes de aceptar."
+    ]
+  },
+  "boot.428dcc": {
+    "source": "58312a4251e8dee273076dffe46ea74d25bbc17119a5d3f29acf812f3c7a5249",
+    "state": "draft",
+    "paragraphs": [
+      "Superaste el límite de miembros. Para aceptar, saca del grupo a %d que no sean acompañantes."
+    ]
+  },
+  "boot.428e38": {
+    "source": "b3a32bd82b4cd907795a7c0d2b4818074b91c7451870a180e8b53a22740d820c",
+    "state": "draft",
+    "paragraphs": [
+      "¿Disolver el grupo para aceptar?"
+    ]
+  },
+  "boot.428e78": {
+    "source": "2458905552abaca9e40134bdd340e684d4121a4206c39fc6dd7f69d1d9ad974a",
+    "state": "draft",
+    "paragraphs": [
+      "Grupo disuelto."
+    ]
+  },
+  "boot.428e94": {
+    "source": "71f1938d06d2dbdfae5bce2d601c6b54bcb1be649026a04146a420d082b1021e",
+    "state": "draft",
+    "paragraphs": [
+      "%s salió del grupo."
+    ]
+  },
+  "boot.428ecc": {
+    "source": "8b6ee9976b9e0e8b06335fecb99775eb8408bc542a7a04d7537fa7ca48e17c74",
+    "state": "draft",
+    "paragraphs": [
+      "En proceso"
+    ]
+  },
+  "boot.428ef8": {
+    "source": "2081373f83816055742336d6f402199cec072fc52d8f4627eacbde63018b5ae7",
+    "state": "draft",
+    "paragraphs": [
+      "%d(hoy %d)"
+    ]
+  },
+  "boot.428f7c": {
+    "source": "cfb10d1171c1755e812bb78ffbd769dcbab3b25be4cd3d1ab76c422cbac788ba",
+    "state": "draft",
+    "paragraphs": [
+      "%s x %d"
+    ]
+  },
+  "boot.428fec": {
+    "source": "a15d3186627d0a58aa49639e15df33cd504179f5c6eefa1d464960ea923ab8f9",
+    "state": "draft",
+    "paragraphs": [
+      "Difícil"
+    ]
+  },
+  "boot.428ff4": {
+    "source": "11cf7ab4efce3ea18e65599c344066269d657c511ac1be8ee6e0c9ecf897e3b6",
+    "state": "draft",
+    "paragraphs": [
+      "Manía"
+    ]
+  },
+  "boot.4290b0": {
+    "source": "ca46ba25fe3d762979a22c7695871f107b893ab874ed54e69237c42859b11664",
+    "state": "draft",
+    "paragraphs": [
+      "????????"
+    ]
+  },
+  "boot.4290c4": {
+    "source": "23623f62b66901b9d8126545f4616c4a80db6cfbcc9ff18c9521a1217854badd",
+    "state": "draft",
+    "paragraphs": [
+      "Aún no disponible."
+    ]
+  },
+  "boot.429120": {
+    "source": "45437c9aebc7671cdc22abd9aec06dbc9d28e23b78998f0192bc137ac4b423b5",
+    "state": "draft",
+    "paragraphs": [
+      "Escribe tu nombre."
+    ]
+  },
+  "boot.429140": {
+    "source": "5b7a72efaf930b7ea34f18327332f056ba2f293444092fce5ff3705386dace84",
+    "state": "draft",
+    "paragraphs": [
+      "Aún no disponible."
+    ]
+  },
+  "boot.42915c": {
+    "source": "e0f472c957404a1a2de28843a63adc870b9d00568d8b810c8f027eb1041c6b84",
+    "state": "draft",
+    "paragraphs": [
+      "??????"
+    ]
+  },
+  "boot.42916c": {
+    "source": "ae56827772ae31ab1f358ecb414de70b7cac99cdc4a1ddb3715064e01df9fca1",
+    "state": "draft",
+    "paragraphs": [
+      "Combate normal"
+    ]
+  },
+  "boot.429178": {
+    "source": "931a914834d918bd7e5cc968cc69ad01eb1b5f82440b86656392fb1ec40a7857",
+    "state": "draft",
+    "paragraphs": [
+      "Combate de historia"
+    ]
+  },
+  "boot.42918c": {
+    "source": "8dc4f694c4a97fb81037c4a3b15e2f3881efbc74797833fd4e5951db59509949",
+    "state": "draft",
+    "paragraphs": [
+      "Combate de jefes"
+    ]
+  },
+  "boot.429198": {
+    "source": "71d3d01e37ed62385b2bcf0c48a8698149cad3b2ea7b979eee04baad4dfc2681",
+    "state": "draft",
+    "paragraphs": [
+      "Combate final 1"
+    ]
+  },
+  "boot.4291a8": {
+    "source": "f087db0cebc7186e1fdc57067e179b8b44daa7d56ce4f52d3f41d6e77420af35",
+    "state": "draft",
+    "paragraphs": [
+      "Combate final 2"
+    ]
+  },
+  "boot.4291b8": {
+    "source": "9e3198b66b1e6ec91f67bcc3662df798df27b25bf2511142cbebf6780f80417e",
+    "state": "draft",
+    "paragraphs": [
+      "???"
+    ]
+  },
+  "boot.4291c8": {
+    "source": "90f56ce2c07207949839bb9cdb94e6282207cab960cd57ab9ab132cf30f2329c",
+    "state": "draft",
+    "paragraphs": [
+      "Datos sin definir."
+    ]
+  },
+  "boot.4291f4": {
+    "source": "697627a2a1d5ce96bfbd88621b11eff64d65a214dd6e2934a65d37f3fe68f161",
+    "state": "draft",
+    "paragraphs": [
+      "Por defensa"
+    ]
+  },
+  "boot.429200": {
+    "source": "9b69f6a49d7af8e0907467296b0fcb25a99d894c6f1c80403e18d582d44cf9e3",
+    "state": "draft",
+    "paragraphs": [
+      "Orden A-Z"
+    ]
+  },
+  "boot.42920c": {
+    "source": "d44b30b04023ac2105d18fd0ca57e8f5a4b4da72c5479617a45e9f52d6115af7",
+    "state": "draft",
+    "paragraphs": [
+      "Orden Z-A"
+    ]
+  },
+  "boot.429218": {
+    "source": "bb298c17c03ac6f777a0d48e95e66e380baf71416c32eb055188ee7b934b1fc1",
+    "state": "draft",
+    "paragraphs": [
+      "Por nivel"
+    ]
+  },
+  "boot.429228": {
+    "source": "6c4a7a4d4a77ad48b4e1fb7519365b77a8761f8cbc0662689d7dcb764617649b",
+    "state": "draft",
+    "paragraphs": [
+      "Por ataque"
+    ]
+  },
+  "boot.42923c": {
+    "source": "112a2730d1f4414da82c2d6bb58fa35d46b2eeff3babf520524e81147e405399",
+    "state": "draft",
+    "paragraphs": [
+      "■ %s"
+    ]
+  },
+  "boot.429244": {
+    "source": "eaa476775dbf39fb961db8ff499da7b9dc860ea6d3e841bce17f76979931d2d8",
+    "state": "draft",
+    "paragraphs": [
+      "Página"
+    ]
+  },
+  "boot.429250": {
+    "source": "e22025ae95d69338aa5eb0ac6c81354c29057d38215d62e7b0a01fe41a03e1c6",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel"
+    ]
+  },
+  "boot.42925c": {
+    "source": "886f406e640747a944f23984e5fd5edd0f9b0086825e1db1c3e56a8ba1a4dd34",
+    "state": "draft",
+    "paragraphs": [
+      "Antes"
+    ]
+  },
+  "boot.429264": {
+    "source": "3476d552079aaeadbc470f1e164ffa8e74301eee37613d28ec76efc6cfc02f6c",
+    "state": "draft",
+    "paragraphs": [
+      "Luego"
+    ]
+  },
+  "boot.4292a0": {
+    "source": "31c07317aa612bfa60bb00d9081bd452e49225d152d1ac3e2a393e1595b62eaf",
+    "state": "draft",
+    "paragraphs": [
+      "%4d →"
+    ]
+  },
+  "boot.4292a8": {
+    "source": "e652efaab351195a6d87d84ede203403ed35e775c4d56594a2748d4625e9f952",
+    "state": "draft",
+    "paragraphs": [
+      "▲"
+    ]
+  },
+  "boot.4292ac": {
+    "source": "87eefa0f8019f52a3db1957c635dc29f7a699982b6180dfa98d4c7c2d18bd1f6",
+    "state": "draft",
+    "paragraphs": [
+      "▼"
+    ]
+  },
+  "boot.4292b4": {
+    "source": "c1c2b9f450bdc957dca85b0dd3ba0314cc067807833091991ffb262112adc76e",
+    "state": "draft",
+    "paragraphs": [
+      "Zurda"
+    ]
+  },
+  "boot.4292dc": {
+    "source": "2c608f58f4f028220fd5e0d8ff66bfed8cdfdc6e9068e486291b4ff43a7d55f8",
+    "state": "draft",
+    "paragraphs": [
+      "Para clases"
+    ]
+  },
+  "boot.4292f0": {
+    "source": "bdca9a3ceda6b694769e732d9d55623f6826c7daf40fa795e93094f7eab69123",
+    "state": "draft",
+    "paragraphs": [
+      "Para personajes"
+    ]
+  },
+  "boot.429308": {
+    "source": "68ae0331dd9ef7eb79a4058bc7b549d9e977e8bb1c0cb7062eb6f9c5d379cb6b",
+    "state": "draft",
+    "paragraphs": [
+      "Cambiar"
+    ]
+  },
+  "boot.429320": {
+    "source": "82d316521318c7fb2758ad5f0ffd80ca9ed214a624c4d7d3e4f4b6e1be4099b7",
+    "state": "draft",
+    "paragraphs": [
+      "HP antes"
+    ]
+  },
+  "boot.429330": {
+    "source": "2f60994156766e0616fd559c011246a38540a32d66c8ed3617d79bcadb75cd98",
+    "state": "draft",
+    "paragraphs": [
+      "TP antes"
+    ]
+  },
+  "boot.429340": {
+    "source": "2f3a72e528ffd4f749f2f5772ed836af182fb3f5fdb33dfe59da1b25bfd8eb60",
+    "state": "draft",
+    "paragraphs": [
+      "Curar antes"
+    ]
+  },
+  "boot.429354": {
+    "source": "c53ec30b9f39d57348e90448df1511b08bb033008353c53d14bc3ecec71a3bd9",
+    "state": "draft",
+    "paragraphs": [
+      "Auto"
+    ]
+  },
+  "boot.429364": {
+    "source": "d186c8318ede3be49903f647768aa95565746af2a7acb78b3908f923c8e221fa",
+    "state": "draft",
+    "paragraphs": [
+      "○"
+    ]
+  },
+  "boot.429368": {
+    "source": "2187d2150bda3e49de18e95c4e9928f306375c77fb436a87254a051bb35b28c1",
+    "state": "draft",
+    "paragraphs": [
+      "×"
+    ]
+  },
+  "boot.42936c": {
+    "source": "a07186ba3282956c59d0ec2da0bfb4532e106e4a02b5f2db8c4016d08bf80433",
+    "state": "draft",
+    "paragraphs": [
+      "Slot 1"
+    ]
+  },
+  "boot.429378": {
+    "source": "3171f77123f2e2c4212d08e5cfeac93ceb4a21f390b1f90c971eb3fde242e7fd",
+    "state": "draft",
+    "paragraphs": [
+      "Slot 2"
+    ]
+  },
+  "boot.429384": {
+    "source": "b22bc06d75cb58d243f7d7d0bf91a26ec9a314af4487512c94b49736e53bc619",
+    "state": "draft",
+    "paragraphs": [
+      "Slot 3"
+    ]
+  },
+  "boot.4293a0": {
+    "source": "abe53d1c70fcd9b49296492711eda8a0e2f3aa9b735f77fe5568225ac700f800",
+    "state": "draft",
+    "paragraphs": [
+      "■Hato"
+    ]
+  },
+  "boot.4293e0": {
+    "source": "284d7e88a0a8ca4dc714ec684289440ad2dc28d886eee94c4723e1dc2d17e6e9",
+    "state": "draft",
+    "paragraphs": [
+      "■Hecho"
+    ]
+  },
+  "boot.429404": {
+    "source": "7380e519df697e10276f2d0caeee915fe5aa5c5f9319f7dd8400d69974ab59f1",
+    "state": "draft",
+    "paragraphs": [
+      "■ Número"
+    ]
+  },
+  "boot.429410": {
+    "source": "ac4bc7bbe82d1900179aec16d872e3c4047fb27ad8997d10193cb1c7e76c9a1a",
+    "state": "draft",
+    "paragraphs": [
+      "Ingresa un valor."
+    ]
+  },
+  "boot.42944c": {
+    "source": "aec5f93a7658af029584f178f6ea0a41b18c2b97fcf06ab77ba53c0ebd878a57",
+    "state": "draft",
+    "paragraphs": [
+      "No hay espacio para objetos; no se pudo quitar el equipo."
+    ]
+  },
+  "boot.42948c": {
+    "source": "1fd975543d30ca73c6c8fe7c988067a54c4dd12fbf888cd3d94949d79faaaf2b",
+    "state": "draft",
+    "paragraphs": [
+      "■ Estado"
+    ]
+  },
+  "boot.4294a0": {
+    "source": "38e88d2b3b6abce2fd967f31e4baf9c708c858a99274c6e6b4bea82e74240eda",
+    "state": "draft",
+    "paragraphs": [
+      "▲"
+    ]
+  },
+  "boot.4294a4": {
+    "source": "90c7346be0a13c3553ecffd3e2ca571374df41d6615e535cd346511f8ba3f2d5",
+    "state": "draft",
+    "paragraphs": [
+      "▼"
+    ]
+  },
+  "boot.4294a8": {
+    "source": "750d7498b124715e90cc6875f5f2ad0cc0d5789da6d6fad90deda2066a68e0a9",
+    "state": "draft",
+    "paragraphs": [
+      "→"
+    ]
+  },
+  "boot.4294ac": {
+    "source": "c1de3ccbff6992224f25e39b5bfa53ba16aba19e5c44a7272992b119a44c7a11",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel %d"
+    ]
+  },
+  "boot.4294d4": {
+    "source": "136f66b787f11d5124665f416c7a4802f0878fb94b456192d525ba03e8a0b483",
+    "state": "draft",
+    "paragraphs": [
+      "■ Pericia"
+    ]
+  },
+  "boot.4294e4": {
+    "source": "3ecbae3108efa66f2ab12c175844b5079f570bad720749a7d9ad88ffe8e46d0b",
+    "state": "draft",
+    "paragraphs": [
+      "○○"
+    ]
+  },
+  "boot.429504": {
+    "source": "bcee3cdfe9926b611cc5c736b288fafa6db3e58bcee8891989eeea7a8add09f9",
+    "state": "draft",
+    "paragraphs": [
+      "Insumos"
+    ]
+  },
+  "boot.429514": {
+    "source": "05f9a727581ba6e810104a030b5d5b9f3ea9524bf8ece9878e02f3e844a5addd",
+    "state": "draft",
+    "paragraphs": [
+      "Cuerpo"
+    ]
+  },
+  "boot.42951c": {
+    "source": "c73f965988cac3a94335528e95e16de605f1474d832aea6b4f398c19829c16fa",
+    "state": "draft",
+    "paragraphs": [
+      "Cabeza"
+    ]
+  },
+  "boot.429524": {
+    "source": "d9a7dbf91081e7e67f8f4dce7ac47fd9958d0a2fc661172cb68260fc0ef45fda",
+    "state": "draft",
+    "paragraphs": [
+      "Cara"
+    ]
+  },
+  "boot.42952c": {
+    "source": "d81f755e6d5c631430abe1ee52ef85961873e06bcfd1ddbde8a2e21ed7586d96",
+    "state": "draft",
+    "paragraphs": [
+      "Manos"
+    ]
+  },
+  "boot.429534": {
+    "source": "ec9a7353614a87a7632bb8b635583d21f675de2be83460cee3d6f3080b25282c",
+    "state": "draft",
+    "paragraphs": [
+      "Pies"
+    ]
+  },
+  "boot.42953c": {
+    "source": "0b031ade6146c5ab742ca139011c133d886274231c3351e351115cb974abc346",
+    "state": "draft",
+    "paragraphs": [
+      "Escudo"
+    ]
+  },
+  "boot.429540": {
+    "source": "2b9bcf4d74a0b52617333e680643b87139c3c4ffa4bdd7d1305e71be45189268",
+    "state": "draft",
+    "paragraphs": [
+      "Accesorios"
+    ]
+  },
+  "boot.429548": {
+    "source": "87265cd5d3d79d3124662ad78ea42d2d479c048467479ba4a54ec20ee658b48f",
+    "state": "draft",
+    "paragraphs": [
+      "Mapa"
+    ]
+  },
+  "boot.429550": {
+    "source": "3e5412b2340a4bb7a01e1eed595ad661e5bd01e7b8a88300cbda6411cec935db",
+    "state": "draft",
+    "paragraphs": [
+      "Valiosos"
+    ]
+  },
+  "boot.4296b8": {
+    "source": "42addf9b60c029822308c7ec03ed7eb71728f37e4af5151d00628ef9f77097c1",
+    "state": "draft",
+    "paragraphs": [
+      "------"
+    ]
+  },
+  "boot.4296d8": {
+    "source": "127bf299774a4375caffb805ddae89fa5e2ff620aef5f539bdd10636aeb5f779",
+    "state": "draft",
+    "paragraphs": [
+      "Leve"
+    ]
+  },
+  "boot.4296e0": {
+    "source": "0e74b01995a9ed0865106652effad80cecac3b40e3fd575afacfe8b5d1f93a08",
+    "state": "draft",
+    "paragraphs": [
+      "Medio"
+    ]
+  },
+  "boot.4297d8": {
+    "source": "5a7f30aabdd1dc6508166a237eeada0d111aeeb7aef88650351630eabdf42d34",
+    "state": "draft",
+    "paragraphs": [
+      "○○"
+    ]
+  },
+  "boot.42986c": {
+    "source": "5b1cfefb9907091ea246a794c60aadf6c0367918c6fac7302f1d25be76ac1e9b",
+    "state": "draft",
+    "paragraphs": [
+      "Elaboración"
+    ]
+  },
+  "boot.429874": {
+    "source": "82f9ea2aeda53979160f1b0eaa68acf98a748f0e57823a8b78621f7a8480961d",
+    "state": "draft",
+    "paragraphs": [
+      "Cocina"
+    ]
+  },
+  "boot.42987c": {
+    "source": "154bd51cbaf0fe531e09f3336cc7248557b6fb9deb8c05405530319aad6c170c",
+    "state": "draft",
+    "paragraphs": [
+      "Herrería"
+    ]
+  },
+  "boot.429884": {
+    "source": "a15d2785fa4493bae8ebe402a4c52d37665b2683a6524ac614bcf7b46fb25051",
+    "state": "draft",
+    "paragraphs": [
+      "Costura"
+    ]
+  },
+  "boot.42988c": {
+    "source": "2471ef8ca2e3bba67cef2d127b139b1ff6f459c550c083abc40b1fd0ecbc4230",
+    "state": "draft",
+    "paragraphs": [
+      "Artesanía"
+    ]
+  },
+  "boot.429894": {
+    "source": "2b8a47072c926a9f09b8f9bd121d10e31f949abc4be2e09a7f215c3a6a81afe9",
+    "state": "draft",
+    "paragraphs": [
+      "Nivel"
+    ]
+  },
+  "boot.42989c": {
+    "source": "fd0d54d2a0538993794c20cdcefdfb3623c79dbf78ae6e8aa24642034d70ff99",
+    "state": "draft",
+    "paragraphs": [
+      "Tipo"
+    ]
+  },
+  "boot.4298cc": {
+    "source": "b3ee228cf6c674f0878b862ab0745cc43d4548efbc8f9dc9b0a812292d304a6a",
+    "state": "draft",
+    "paragraphs": [
+      "Venta"
+    ]
+  },
+  "boot.4298dc": {
+    "source": "d3fa5896e26f3bfee871add02b405c63ef8388dc0d78ca8e76cceeedb19b00c3",
+    "state": "draft",
+    "paragraphs": [
+      "Solo para Tales; no se puede probar."
+    ]
+  },
+  "boot.42990c": {
+    "source": "07bcb308e856d533749bd396d3e18cfb6ef837c4baa8294a6834618a5972d51c",
+    "state": "draft",
+    "paragraphs": [
+      "Clase no puede equiparlo ni probarlo."
+    ]
+  },
+  "boot.42993c": {
+    "source": "22890d069af4652588cfb8fef30141787798c81b65b8c46f50700ee9468fc4de",
+    "state": "draft",
+    "paragraphs": [
+      "No puedes llevar más equipo."
+    ]
+  },
+  "boot.429964": {
+    "source": "dedfb33093c339e507fd39bec6cd24abe19916fdb0b6c013ae465f1449f1cac9",
+    "state": "draft",
+    "paragraphs": [
+      "Falta nivel para probarlo."
+    ]
+  },
+  "boot.42999c": {
+    "source": "f6aaade2e8faa392eb4f166d11f848d243ffeb7566ca8c0df61d32219e746d6f",
+    "state": "draft",
+    "paragraphs": [
+      "Objetos que %s no puede equipar. ¿Comprar?"
+    ]
+  },
+  "boot.4299d4": {
+    "source": "c653aaffc67963367021606e406275526f88ab28234bfb669205715f6d41f62f",
+    "state": "draft",
+    "paragraphs": [
+      "¿Equiparlo?"
+    ]
+  },
+  "boot.429a40": {
+    "source": "b4bde921a76a97e63185133182e9209120c41765599db4f94ca99daf51c887d9",
+    "state": "draft",
+    "paragraphs": [
+      "Incluye equipo Radiant y equipo único. ¿Vender?"
+    ]
+  },
+  "boot.429a80": {
+    "source": "698953ada6bed8c85c33a650d0e5317e9789da99efcdb4bce4c05765d5e406b4",
+    "state": "draft",
+    "paragraphs": [
+      "Incluye equipo único. ¿Vender?"
+    ]
+  },
+  "boot.429ab0": {
+    "source": "59d4f81c83d9c3f4c5af3b484a2bd09e198df956e0ad7d7e5a1734e4c147b708",
+    "state": "draft",
+    "paragraphs": [
+      "Incluye equipo Radiant. ¿Vender?"
+    ]
+  },
+  "boot.429ae4": {
+    "source": "88e92061d0be7294c0a90f53a683e69a28878b4b4726cb95a2e6bd4990846ebb",
+    "state": "draft",
+    "paragraphs": [
+      "¿Venderlo?"
+    ]
+  },
+  "boot.429af4": {
+    "source": "03a964e39147a3817bef1401f532210bd6b0f02618387d258e2d6276f0c0cb4e",
+    "state": "draft",
+    "paragraphs": [
+      "¿Cambiar?"
+    ]
+  },
+  "boot.429b0c": {
+    "source": "8e502c047521adbf0f9939e1fe9ad5cd5bdc9c15da987a9a84d80540c5a53c00",
+    "state": "draft",
+    "paragraphs": [
+      "Materiales"
+    ]
+  },
+  "boot.429b14": {
+    "source": "84f174a538e40b8344f0909ac1c2d34a9f31220adc48cc5ae9590ad37e062eed",
+    "state": "draft",
+    "paragraphs": [
+      "Receta"
+    ]
+  },
+  "boot.429b1c": {
+    "source": "577b122c47fed316eef7632e51d5d5782c421da54720c84f635eacdcc4bcfcc3",
+    "state": "draft",
+    "paragraphs": [
+      "IA"
+    ]
+  },
+  "boot.429b24": {
+    "source": "420264e9a17fd4a9f886a5b732a8c42a6e2ee0a69902b0255f10d0f823a34b67",
+    "state": "draft",
+    "paragraphs": [
+      "Fragmento de tablilla"
+    ]
+  },
+  "boot.429b48": {
+    "source": "67c91fbfca8776d8dd7010ee53a628a9756af4035965f0ce7fc647d009315e6a",
+    "state": "draft",
+    "paragraphs": [
+      "Espada a dos manos"
+    ]
+  },
+  "boot.429b50": {
+    "source": "d619f71ca86dd6227ab1474da0858d6ea6c04734c787a0ccdf802152d9e81c48",
+    "state": "draft",
+    "paragraphs": [
+      "Daga"
+    ]
+  },
+  "boot.429b58": {
+    "source": "7a7f569dbeb638fa5efbfcb0f00a458e11e7e933132b7a2471bb7baab5341124",
+    "state": "draft",
+    "paragraphs": [
+      "Hacha"
+    ]
+  },
+  "boot.429b5c": {
+    "source": "b8eaf8f8728809f42f20c23486fd7f837cadf352b01a8f5e6699a4d4ac7162e6",
+    "state": "draft",
+    "paragraphs": [
+      "Bastón"
+    ]
+  },
+  "boot.429b60": {
+    "source": "4f31b3b49603c9e70039667f15af85c5023b507edd39acd7242b1fb1bc0967e9",
+    "state": "draft",
+    "paragraphs": [
+      "Puños"
+    ]
+  },
+  "boot.429b64": {
+    "source": "6736e356c2b18b166056d607fffdecaead4463a2ccd43f75590e9de03eb448e1",
+    "state": "draft",
+    "paragraphs": [
+      "Arco"
+    ]
+  },
+  "boot.429b68": {
+    "source": "ca29ec06ba1aa10bfeffc4b4fbc83010f33007d82972f4819c7a28799362624b",
+    "state": "draft",
+    "paragraphs": [
+      "Lanza"
+    ]
+  },
+  "boot.429b6c": {
+    "source": "df1fff5af6b00bbd3292d2ad63690038d724d34bdc516d52b80a63cce20a416b",
+    "state": "draft",
+    "paragraphs": [
+      "Bolsa"
+    ]
+  },
+  "boot.429b74": {
+    "source": "f60cfc520ba8729798d7c78108ce512838544137f589b739b8e8995a4e25d5ad",
+    "state": "draft",
+    "paragraphs": [
+      "Kendama"
+    ]
+  },
+  "boot.429b7c": {
+    "source": "a4cfcb85caf9eb568f66b2ac84002c5ee5b3469b88bc5cd63de8da4524ab91d0",
+    "state": "draft",
+    "paragraphs": [
+      "Tonfa"
+    ]
+  },
+  "boot.429b88": {
+    "source": "2568f1b5d69b1ce278ce83556de7dc992a417f14de8b3debd633f1768cf8d5a6",
+    "state": "draft",
+    "paragraphs": [
+      "Chakram"
+    ]
+  },
+  "boot.429b90": {
+    "source": "78c3c24af19d45552070819586f48a7f77c7e998acf5f27ffb57a87b6a1c01fd",
+    "state": "draft",
+    "paragraphs": [
+      "Útiles de limpieza"
+    ]
+  },
+  "boot.429b98": {
+    "source": "79d01b2258b83b8534316286a5a0cdcda07c8f3908801f77fdbe8f2b969244c8",
+    "state": "draft",
+    "paragraphs": [
+      "Pistola"
+    ]
+  },
+  "boot.429ba0": {
+    "source": "cc592fe1e4eacc3ed0face5dba534c450aa26f78daf60f011e657e0e5201f0b3",
+    "state": "draft",
+    "paragraphs": [
+      "Cucharón"
+    ]
+  },
+  "boot.429ba8": {
+    "source": "3d09f9c5512776f70cac4d1fc77dc0e5160c9c41a3c2847162026a86273bc625",
+    "state": "draft",
+    "paragraphs": [
+      "Especial"
+    ]
+  },
+  "boot.429bc4": {
+    "source": "8da6245590e5a85bd153ed68400a9f6ce03dd23ebfb5be583839be63073689c4",
+    "state": "draft",
+    "paragraphs": [
+      "×"
+    ]
+  },
+  "boot.429bf4": {
+    "source": "1c9bdae4bee43d97e7ac6699bb62f21ef2f91fc30f5bc113b3f4f9c678769f93",
+    "state": "draft",
+    "paragraphs": [
+      "Slot 2"
+    ]
+  },
+  "boot.429c00": {
+    "source": "ee92b34f97cd99e90fa76bb056a24c7c2b958560ff336c87fd7dac0ad17094db",
+    "state": "draft",
+    "paragraphs": [
+      "Slot 3"
+    ]
+  },
+  "boot.429c0c": {
+    "source": "1febf5039953a00671f4ac5fd4f7f3a07b215fc27380f17792ae456d363594d2",
+    "state": "draft",
+    "paragraphs": [
+      "Plan"
+    ]
+  },
+  "boot.429c14": {
+    "source": "8c9a4dcdeff5380d3d4e190b101d3587972585c4adb1061ad8d182ad5f3222e8",
+    "state": "draft",
+    "paragraphs": [
+      "■ Cambio"
+    ]
+  },
+  "boot.429c20": {
+    "source": "8aaf7744662224adf494aee68658dd534e45d0b5254bc98011be1ddb910b00bd",
+    "state": "draft",
+    "paragraphs": [
+      "Omitir"
+    ]
+  },
+  "boot.429c2c": {
+    "source": "0627d983b53796fbf36f8e02984d9b18b8909516a6eb04c841cd62efda30ef6e",
+    "state": "draft",
+    "paragraphs": [
+      "Aplicar"
+    ]
+  },
+  "boot.429c38": {
+    "source": "375f43cf93fe9962a44be5417f1b2714c611f5699e601e1abcca60f4273b4dc8",
+    "state": "draft",
+    "paragraphs": [
+      "Rehacer"
+    ]
+  },
+  "boot.429c44": {
+    "source": "6441ed4dd6002949bae9e193ff1c9fea02b72ad189493284ee836f8b16c6aec3",
+    "state": "draft",
+    "paragraphs": [
+      "■ Fijo"
+    ]
+  },
+  "boot.429c5c": {
+    "source": "6abaaf336b1463b8561354debdd53878777a86964f3d39711530364207a17f4e",
+    "state": "draft",
+    "paragraphs": [
+      "Duro"
+    ]
+  },
+  "boot.429c6c": {
+    "source": "d37e3b0c4ce06ff14a56f678899ff871295318a377ba23682e1e36649492eec4",
+    "state": "draft",
+    "paragraphs": [
+      "No se puede cambiar la dificultad en una mazmorra. (Actual: %s)"
+    ]
+  },
+  "boot.429cd4": {
+    "source": "6e6bd5ae04f088dc27bce284e3aafcd566b0c128998dbf45b3507246bc73b4ee",
+    "state": "draft",
+    "paragraphs": [
+      "¡%s subió!"
+    ]
+  },
+  "boot.429cec": {
+    "source": "e9a5b122510bac17961c091c526a7a1fc1feacc616df59397b360a0b4368ad7b",
+    "state": "draft",
+    "paragraphs": [
+      "Creaste %s."
+    ]
+  },
+  "boot.429d00": {
+    "source": "1d486a76ccb9100f4e7d29909870c3b632d3ec170605e8e4e491fbbf8c39b0f8",
+    "state": "draft",
+    "paragraphs": [
+      "Falló y salió %s..."
+    ]
+  },
+  "boot.429d1c": {
+    "source": "a3ed01d22f203d0bb3ed22d18b76fd62bd6772607071911d6cb1972a5e5634e4",
+    "state": "draft",
+    "paragraphs": [
+      "No se creó %s..."
+    ]
+  },
+  "boot.429d38": {
+    "source": "0fb90f0bff93facbead1448764f93c1b8ad04d2c1ff0519acc98b115b9664eca",
+    "state": "draft",
+    "paragraphs": [
+      "Sube %s con %s."
+    ]
+  },
+  "boot.429d4c": {
+    "source": "98500559fc7fa998d7e0788a37f6f2e6aa844b243af29195181f10fc93c21933",
+    "state": "draft",
+    "paragraphs": [
+      "Se mejoró %s."
+    ]
+  },
+  "boot.429d60": {
+    "source": "9f1d5f46b45b033b211ac1d9deb9af2d4d121de4a5341d6af5be84e156d28593",
+    "state": "draft",
+    "paragraphs": [
+      "No se mejoró %s."
+    ]
+  },
+  "boot.429d78": {
+    "source": "a6ab6a9371bfef70f0d0e1244c6aa63fa371362c39aeebecfef771c072702bf3",
+    "state": "draft",
+    "paragraphs": [
+      "¿Crear %s?"
+    ]
+  },
+  "boot.429d8c": {
+    "source": "5d1a663a17efaaabe58f7e8a1ab78ae3af7c95a68ed22ace2e7fa81e520d74c8",
+    "state": "draft",
+    "paragraphs": [
+      "Listo."
+    ]
+  },
+  "boot.429d9c": {
+    "source": "c00d52686a81652d9c88f6fd850e0e943eb3f0dffea603c5ace136be2e4a8efd",
+    "state": "draft",
+    "paragraphs": [
+      "Ajusta tu Gald."
+    ]
+  },
+  "boot.429db0": {
+    "source": "d45de72d56f06b71250db668dba8768617dfd1bcb929d30fe45479418e2552b1",
+    "state": "draft",
+    "paragraphs": [
+      "Fija tu fama."
+    ]
+  },
+  "boot.429dc4": {
+    "source": "54ca9b87553d39b99eb2e0ff86c7a451d51eefe2901008f7d485c07a7e3d23a5",
+    "state": "draft",
+    "paragraphs": [
+      "Fija puntos de grado."
+    ]
+  },
+  "boot.429de4": {
+    "source": "d1732dbc91f0e4a73f3a35a4f0e0fd1dba59621332ac564d072fd562b504a325",
+    "state": "draft",
+    "paragraphs": [
+      "■ Fallos"
+    ]
+  },
+  "boot.429df0": {
+    "source": "451656b0b8812bd209c4029bcb4a0b84f0b26fba9fc8b6f010eb8185b4047778",
+    "state": "draft",
+    "paragraphs": [
+      "Ver fragmentos de memoria (consola)."
+    ]
+  },
+  "boot.429e24": {
+    "source": "18897acc5f9ee241017604896bb16907e2b25b113ae0a017a9a3aa980870f96a",
+    "state": "draft",
+    "paragraphs": [
+      "Poner usos de habilidad en 49."
+    ]
+  },
+  "boot.429e4c": {
+    "source": "587156703d07166ab08449245b691b5c7c9dc69a44700b164dd5a044bad80716",
+    "state": "draft",
+    "paragraphs": [
+      "Usos de habilidad a maestro."
+    ]
+  },
+  "boot.429e74": {
+    "source": "ceccd92559f9bed593fbf62a01aa25fd7d35ca6f9a8d0d5919b71ae44ab7e2ea",
+    "state": "draft",
+    "paragraphs": [
+      "Todas las artes."
+    ]
+  },
+  "boot.429e8c": {
+    "source": "8a34d918c0f3b1d3d3cbe3072d49073fc7c2e5dce62741cbcc5ae3daab1c86bc",
+    "state": "draft",
+    "paragraphs": [
+      "Todos los títulos."
+    ]
+  },
+  "boot.429ea4": {
+    "source": "747f5533340251501d605fee4f3956e8c1a102d16fdc48c8a4d3601ac84c9b54",
+    "state": "draft",
+    "paragraphs": [
+      "Todas las recetas."
+    ]
+  },
+  "boot.429ebc": {
+    "source": "07531e8d44ddc6c6ee279d2c61e44d8426cf23be2b1e47cfcb984caa75b36a3f",
+    "state": "draft",
+    "paragraphs": [
+      "Habilidades de oficio"
+    ]
+  },
+  "boot.429edc": {
+    "source": "6ad133109a9ac8447aa2d31795af53dc22e2c6656fdc65283a00aa2ee822c0f2",
+    "state": "draft",
+    "paragraphs": [
+      "Cartas de clases avanzadas."
+    ]
+  },
+  "boot.429f00": {
+    "source": "0d87a891646c80fd853a1abf4d83a408a9fd9063037790390806054bad99da35",
+    "state": "draft",
+    "paragraphs": [
+      "Añadir 1 herramienta."
+    ]
+  },
+  "boot.429f20": {
+    "source": "2d5767a0557dbb68ff8972020d0601256fb56b047279d19ee84ab6d8b7b78129",
+    "state": "draft",
+    "paragraphs": [
+      "Llenar de herramientas"
+    ]
+  },
+  "boot.429f3c": {
+    "source": "a6ea2e7e410ed81de35e21b09ad0ee85662c7097b754c8cafef83b8de22495ee",
+    "state": "draft",
+    "paragraphs": [
+      "Llenar de materiales."
+    ]
+  },
+  "boot.429f58": {
+    "source": "c7631d258f89be026235b1182fc092115130552c4e06880c70c8c2a0dfc0c315",
+    "state": "draft",
+    "paragraphs": [
+      "Llenar de equipo."
+    ]
+  },
+  "boot.429f74": {
+    "source": "62a76069c94cc8757fac53367c0b9586a848248d1d3c8554582c239cdd016ee8",
+    "state": "draft",
+    "paragraphs": [
+      "Eliminar el equipo."
+    ]
+  },
+  "boot.429f90": {
+    "source": "5f09ddccbc1174b995e8448a9b6cbf1f4d11dd992649d4d3768053f0ac1f8e7c",
+    "state": "draft",
+    "paragraphs": [
+      "Añadir equipo único."
+    ]
+  },
+  "boot.429fb0": {
+    "source": "deccfa6aa144f2c44c498773c3c1579b738c9e0506649d34f0ed7c9364806576",
+    "state": "draft",
+    "paragraphs": [
+      "Añadir equipo Radiant (100)."
+    ]
+  },
+  "boot.429fe0": {
+    "source": "953bd263175b7ce2b5659435396df61fbcb067c79242a085e2bd417ec66e542a",
+    "state": "draft",
+    "paragraphs": [
+      "Añadir equipo Radiant (resto)."
+    ]
+  },
+  "boot.42a00c": {
+    "source": "2f5fd16bdbfc5168fbfdb33c74f634b517167c7f1eb37611c359e7de93416935",
+    "state": "draft",
+    "paragraphs": [
+      "Llenar el equipo libre con estoques."
+    ]
+  },
+  "boot.42a03c": {
+    "source": "147275692155ffcfa914a2466e6a25a01dec1eaf182c736a44bde80fa70cac0b",
+    "state": "draft",
+    "paragraphs": [
+      "Afinidad máxima total."
+    ]
+  },
+  "boot.42a058": {
+    "source": "62969fe647178ff9bd76a52fbdc3ec605eb9eb90755eb022413a994c93f50282",
+    "state": "draft",
+    "paragraphs": [
+      "Fijar Gald."
+    ]
+  },
+  "boot.42a068": {
+    "source": "332255676179d9b597bd3870f6dae035c534d5fde5ed2ae844006cf87e91cc42",
+    "state": "draft",
+    "paragraphs": [
+      "Fija fama."
+    ]
+  },
+  "boot.42a074": {
+    "source": "9932872c486c1886b5599a5231970b8a5d93b5d12c7c8921c4fafc38fe57607a",
+    "state": "draft",
+    "paragraphs": [
+      "Puntos de grado"
+    ]
+  }
+}

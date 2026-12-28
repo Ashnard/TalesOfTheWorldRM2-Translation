@@ -1,0 +1,1202 @@
+{
+  "boot.414678": {
+    "source": "2422cc8a43c3690b3578bb4b503cb1f558a9fc57f3c7930dd4c510d3a11bb842",
+    "state": "approved",
+    "review": "1f7c07f7bfad55187d03037c86b01129fc1e715a79c843f5c32498e64e6d67c7",
+    "paragraphs": [
+      "Recetario especial de Panille"
+    ]
+  },
+  "boot.4146ac": {
+    "source": "2decdf3fba670f167ac52c410bd194e52bcb8ba34679619da45be9fd981291b4",
+    "state": "approved",
+    "review": "2fb90bffdc6de22704ca76e2630b4f64636f9f4fe32fcfd9cd568e913cc0ffbb",
+    "paragraphs": [
+      "Recetario de dulces de Panille"
+    ]
+  },
+  "boot.4146e4": {
+    "source": "b40dbf106f95cef836628a8f1ffe1a24e425678fdbfd5545cd4df51d38d4efe2",
+    "state": "approved",
+    "review": "245f60ab5927712831f399aebead397be0f6a1bb2a586ce5b418047bffd0c4ba",
+    "paragraphs": [
+      "Recetario de guisos de Panille"
+    ]
+  },
+  "boot.414718": {
+    "source": "204012cf51c7e4e66ed270c3d03d6c8ce749b62b8f46352e88ab8e1412053aaf",
+    "state": "approved",
+    "review": "9fb7cdf9ca5b3fff11e449057f573657a8f60047de9d764897fb02ccdfa1b9be",
+    "paragraphs": [
+      "Recetario de aperitivos de Panille"
+    ]
+  },
+  "boot.414748": {
+    "source": "14a76f615418a661d2fe5d13f9f618ca0334c7b4d7d0e730ac87d60b4e0ad833",
+    "state": "approved",
+    "review": "66f28227400ac47423cff7115c2ea8930aa1d2c5b92b6fb76a34b85bd64efb76",
+    "paragraphs": [
+      "Libro sobre cómo hacer carne molida"
+    ]
+  },
+  "boot.41477c": {
+    "source": "94b58e66cde26783170fd26ef1e350fb6072e3a479abfd1a77e10525f14e1e6c",
+    "state": "approved",
+    "review": "4449fb25c655b4df728f68b5f2706899e7e36f2ff7a97c64059e20cfdfb15e63",
+    "paragraphs": [
+      "Libro sobre cómo hacer pasta de pescado"
+    ]
+  },
+  "boot.4147b0": {
+    "source": "82912bee1707e69ada2e4378e50b87d47983292af9724d5acb0509e5970b5c66",
+    "state": "approved",
+    "review": "722785f1391dc9657696e0c7e47b0299dd71da8050df5a455b0bce5270bde666",
+    "paragraphs": [
+      "Recetario básico de cocina casera"
+    ]
+  },
+  "boot.4147d8": {
+    "source": "eda8806f2776e4726b9196875876ca53801e461710e0a1facb2844020674791a",
+    "state": "approved",
+    "review": "ef336a761b6b4c0840adba95236df9ef94d5e56736cf13b28ba657e2024a4138",
+    "paragraphs": [
+      "Recetario avanzado de cocina casera"
+    ]
+  },
+  "boot.414800": {
+    "source": "52b5113a74d1be8a95f3589fe3ed00ea750d76238780f80737dbdb3d5b5603d3",
+    "state": "approved",
+    "review": "57bf8a4306736390f7dbecc96079671e7652f51ee5ead18137add81b40eb82c6",
+    "paragraphs": [
+      "Libro secreto de cocina casera"
+    ]
+  },
+  "boot.414824": {
+    "source": "9c71724ce7cb1fca8a40ed4e68a65f9626724e71bc2c9c39cf3064e271498c54",
+    "state": "approved",
+    "review": "ed9acd1bcfde69a3ff03a39de326ac3c7490eedb2b3a71364099fe4d6dfb4f7b",
+    "paragraphs": [
+      "Recetario de medicina básica"
+    ]
+  },
+  "boot.414850": {
+    "source": "43c0eba6bf0e5e8ae07e9342d9dcc9ae652b7323c62347cef9259911caf256e0",
+    "state": "approved",
+    "review": "97d7611783962516fad2f768fc4518b87d4f3ec369af0b014c110565f78788c1",
+    "paragraphs": [
+      "Tomo avanzado de medicina"
+    ]
+  },
+  "boot.414874": {
+    "source": "c3b2c8813934819332b2a251e6aa29741f47ff72906dd5e9f0f7f4489e429157",
+    "state": "approved",
+    "review": "fe91899e6a84c377fbddce4c1f89b66fb85deda81abb9f0423f2893fb5fff93c",
+    "paragraphs": [
+      "Libro con lo básico para hacer geles"
+    ]
+  },
+  "boot.4148a8": {
+    "source": "5c3c199f7cda80d455b2341af6a18a7c581137d908625a230d47ccf57b39848f",
+    "state": "approved",
+    "review": "fd1af377373e072330c24ba549bf1ad47201f070d2059750a950b518e440e352",
+    "paragraphs": [
+      "Libro con métodos avanzados para hacer geles"
+    ]
+  },
+  "boot.4148e0": {
+    "source": "3aa54c744803d63c3b098f9d77c7e31a90decdd12b9a29c6a3c35d324126368e",
+    "state": "approved",
+    "review": "74f71fdfe6e31fedb00b45a1b2cdfa40d0eb9e0865882c95d3a3f495580e77e0",
+    "paragraphs": [
+      "Libro con los pasos para crear herramientas"
+    ]
+  },
+  "boot.414914": {
+    "source": "a553b457b0e9afbecbca7fdd8cf8552bf07975aeb35a974a67652372ed581504",
+    "state": "approved",
+    "review": "eef5771c638f12d7d9cf24c9eb02d4af4af0e77ff6c8688652e18b91099ca52e",
+    "paragraphs": [
+      "Libro con los pasos para herramientas de cobre"
+    ]
+  },
+  "boot.414950": {
+    "source": "f5983bce2f6a5aeab9dc2c0710bac0f7273bb56d7a651533bb95b2c495b066ad",
+    "state": "approved",
+    "review": "5908ba371ccf439a61f439b5ba307de845591643de9ac39bc9fc1fc4fa0f6102",
+    "paragraphs": [
+      "Libro con los pasos para herramientas de plata"
+    ]
+  },
+  "boot.41498c": {
+    "source": "7aa28b69d2a108e7adbce98dff7f80c092a129b90593c67fa55f12b2233bafa8",
+    "state": "approved",
+    "review": "b1fda2f8591d5a2234cfc8b4d4948d2059b777bed857352a1d6eda5957a36f4b",
+    "paragraphs": [
+      "Libro con los pasos para herramientas de oro"
+    ]
+  },
+  "boot.4149c4": {
+    "source": "1cbb14368fca5e6396b704fe702586fceafaa66b8d2961bab705f765c3a2ca73",
+    "state": "approved",
+    "review": "589e603fa770a46fcf241a59d358f4de1e1fb2210a79989a7386576c0faeec0e",
+    "paragraphs": [
+      "Libro de técnicas básicas para fundir mineral"
+    ]
+  },
+  "boot.4149fc": {
+    "source": "32afab8415edfbb94764cfdc603f88c546a9ceed9c30b4c1e85ff3594860674c",
+    "state": "approved",
+    "review": "3af84f4c813836cf60f30470df2d33cfd57032b90b5881b99543630b79138b5f",
+    "paragraphs": [
+      "Libro de técnicas avanzadas para fundir mineral"
+    ]
+  },
+  "boot.414a34": {
+    "source": "37acf099852d2017d6f81e5a7fe9ba8f5ebea89a85a11c0c1d1a932c435f9a57",
+    "state": "approved",
+    "review": "eaab7b32912fd0cddac768704422a87ccadb3eab3e0de52b2e83ae3e58fe946e",
+    "paragraphs": [
+      "Libro con resultados del estudio del haroldio"
+    ]
+  },
+  "boot.414a68": {
+    "source": "c430276f52c0a0785a8b93a0a3ccff0f293b4c0c3fbaa41368a543029a55fa62",
+    "state": "approved",
+    "review": "5f81ff5a52437e16b3cb72ffb30777d11d67482f1ddace982e0f9ecc9aec8ee2",
+    "paragraphs": [
+      "Libro para sacar el poder de la espada"
+    ]
+  },
+  "boot.414aa0": {
+    "source": "6f3a06115be64fed4d4c84bc1d63c29bd812b48fc6bebcdaaee0062583e0dbc0",
+    "state": "approved",
+    "review": "bce5101d4f9fe07c7acc7675acd1be1ec004b2e6981010986b9dbf690b2efba0",
+    "paragraphs": [
+      "Libro para sacar el poder del espadón"
+    ]
+  },
+  "boot.414ad8": {
+    "source": "1c1f6024437b52465291a3aedd2efb071c6164760a40df2f5ced82ad45f185af",
+    "state": "approved",
+    "review": "784d7c18919eb057681782f3874e7a4e7847c7a19b2b16d3ae65635cf5482e92",
+    "paragraphs": [
+      "Libro para sacar el poder de la daga"
+    ]
+  },
+  "boot.414b0c": {
+    "source": "0c129a88ec18025f8f955e4b5757c5823462a06bd2428d8d412db2bfc703fe21",
+    "state": "approved",
+    "review": "9950c06b82f37e23ddafa65e82fe12a65a4793eea4d31fd46c230a03dc15ad9e",
+    "paragraphs": [
+      "Libro para sacar el poder del hacha"
+    ]
+  },
+  "boot.414b3c": {
+    "source": "acfb2d706aef62e065872931c43c44a6348007bd8889a4b882f9aa5bc5610f15",
+    "state": "approved",
+    "review": "02411b91b4151e8d15b0eda80a5a721097a1770ef07625224db97c75a45f4eca",
+    "paragraphs": [
+      "Libro para sacar el poder del bastón"
+    ]
+  },
+  "boot.414b6c": {
+    "source": "9c68dcb6091ff4cdf21b15c1dac0e3770b0cb79a2000906802e81a3e958c380b",
+    "state": "approved",
+    "review": "a8e1983b5fdf4f778b2a4125b149d5a3ec2438c158a604b3383c42c8dbb5a090",
+    "paragraphs": [
+      "Libro para sacar el poder de los guantes"
+    ]
+  },
+  "boot.414ba4": {
+    "source": "e9930803f8ecfe4c790f2a67275c65c7ba367ce3043ab2c36a4968b491943daa",
+    "state": "approved",
+    "review": "79ef3fe55437fa5a26e5602e8e57621352a5d0bc024d81b03454f8be928db47e",
+    "paragraphs": [
+      "Libro para sacar el poder del arco"
+    ]
+  },
+  "boot.414bd4": {
+    "source": "d108b6d874787746ce764c55f83ef2d7c12ff3db6650254abb647b9abf64148f",
+    "state": "approved",
+    "review": "92b31be02ab4dc9a78f2fb87405c5c81e8526a3538f5265499d8fbbcf1b2ddca",
+    "paragraphs": [
+      "Libro para sacar el poder de la lanza"
+    ]
+  },
+  "boot.414c08": {
+    "source": "2995817789e30d7d10463e683e73edcb7919db2335547e371ba24965531288f3",
+    "state": "approved",
+    "review": "e2301464b6f5decfaaf4b09d00a8fa97b015633964968da757efc69bae769a3a",
+    "paragraphs": [
+      "Libro para sacar el poder de la bolsa"
+    ]
+  },
+  "boot.414c40": {
+    "source": "b904c90dfc2bc01eb506047e304ad2f51126239510d6d064f894affb04261605",
+    "state": "approved",
+    "review": "cb897b402256b3c81388b483f608f0211355231ff7d217b78f6c0ff3b9787b1c",
+    "paragraphs": [
+      "Libro para sacar el poder del kendama"
+    ]
+  },
+  "boot.414c7c": {
+    "source": "b4003d3879e8a5c7dd2fc626b963cc2ceb9e0be6c1768040041cf8ee3a8ab4a0",
+    "state": "approved",
+    "review": "9b66b472b5a163115cedb0079463f14e8ba675f1c67f7818ec1ee3cee6fb4cc5",
+    "paragraphs": [
+      "Libro para sacar el poder de la tonfa"
+    ]
+  },
+  "boot.414cb8": {
+    "source": "38fd585168bda71b07c3590426376c2acc227e1ce435f1320fde1c8673825c28",
+    "state": "approved",
+    "review": "746f801d4f460d842b5915632f43bb5ae2f4ed8326dda103a626e09c89a20cc3",
+    "paragraphs": [
+      "Libro para sacar el poder del chakram"
+    ]
+  },
+  "boot.414cf0": {
+    "source": "c9ac8025a19add07158592dac64c446139c8ce01f3064edb8055ad172ffbb4e2",
+    "state": "approved",
+    "review": "b81d11eb670b540a3aea5192f857f22f6547deadd80a85ea1d4a905cc16aa3dd",
+    "paragraphs": [
+      "Libro para sacar el poder de útiles de limpieza"
+    ]
+  },
+  "boot.414d28": {
+    "source": "633fc92673465591349f2bcd497636784ec5a6121a7c4780a5df2a6b151b8f67",
+    "state": "approved",
+    "review": "306111226b7dad6f2e124b247aade6d8097e36ebbab74c1e0e8839d39cdd4db1",
+    "paragraphs": [
+      "Libro para sacar el poder de la pistola"
+    ]
+  },
+  "boot.414d60": {
+    "source": "9a700720fab9b0f0783c555e861cf6f5314c9673d004642d48db9068db8c30bf",
+    "state": "approved",
+    "review": "4d1dcd9f9de2236c75d2d6e15f85be6fd60fc0632103988b6b7cd5e96bee6218",
+    "paragraphs": [
+      "Libro para sacar el poder del cucharón"
+    ]
+  },
+  "boot.414d9c": {
+    "source": "a804f1b6c54bac7dcd6b890b9a3eed62598e18308e09559eb6888b2227c4a726",
+    "state": "approved",
+    "review": "ad8ee0da00eac43c6d47b4db64ca5655d8a70d6c20da7d3b150cebd8c6cac142",
+    "paragraphs": [
+      "Libro de técnicas básicas para pulir gemas"
+    ]
+  },
+  "boot.414dd4": {
+    "source": "98541bd3d7ceb67312ecd3ec1349f360ef974aa735fbc4396503937622e81e9e",
+    "state": "approved",
+    "review": "51f092636b6489704019576a73d1e7d067de2e57acb831ed43379c3834da8c7c",
+    "paragraphs": [
+      "Libro de técnicas avanzadas para pulir gemas"
+    ]
+  },
+  "boot.414e0c": {
+    "source": "7b385efc66621b7697f9744ef7ffd6a34f0564c4d231c900beddedc6f83f84ca",
+    "state": "approved",
+    "review": "58e38f0e5ed5f6891184e8234bb113e1bf74ddb33bfddbd9752adc73db1417fb",
+    "paragraphs": [
+      "Libro con resultados del estudio del gibeón"
+    ]
+  },
+  "boot.414e3c": {
+    "source": "ba6ea1306c1bc6c7e87ecde2f9c23b5ce6fce8bd2525f14d1d64c5fce792d6ea",
+    "state": "approved",
+    "review": "81ee7bc9836aed471e0e9be7e1100abb8cc54aff1cef937e9b29e1585e7ac25d",
+    "paragraphs": [
+      "Libro para hacer broches de perla y coral"
+    ]
+  },
+  "boot.414e78": {
+    "source": "b5d2c966b5d34d746aa47f7b4146b496fbe107e7f3db4b5d8d2ba329021c98a6",
+    "state": "approved",
+    "review": "abf65dbc28d0fd77aa6dcb5b684ccd5abfee505bfc8c5f31fa6f8b2c8b3b96d0",
+    "paragraphs": [
+      "Libro para sacar el poder de la armadura"
+    ]
+  },
+  "boot.414ea8": {
+    "source": "71c569c25ea97d70a4d0efc92a5f82379302c828b5fd5e52e69555ce16609549",
+    "state": "approved",
+    "review": "cdccba92a988167c43f101ee5bed2222b7092d01e87a212483e43d2afa009220",
+    "paragraphs": [
+      "Libro para sacar el poder de la ropa"
+    ]
+  },
+  "boot.414edc": {
+    "source": "e581af4694890c2f37f1809b6e36353a3333420694e48d70d2c42a6669a0d259",
+    "state": "approved",
+    "review": "1960c679efa80f90514ca574aef5412618b6c885317ea8ff18ab0f95490b8ff2",
+    "paragraphs": [
+      "Libro para sacar el poder de la túnica"
+    ]
+  },
+  "boot.414f10": {
+    "source": "446e1fdc8564d3dc91656cfaecc0f59d58991e672f457fbc5e8f8755d92bd209",
+    "state": "approved",
+    "review": "f55ac93f59427eda25fbfd392f60de59c55fcdff158dd6a054ea4b4beba7c327",
+    "paragraphs": [
+      "Libro para sacar el poder del yelmo"
+    ]
+  },
+  "boot.414f44": {
+    "source": "6a747a419e3aa32811e346efdfcc366f81a8ccc24f2e8ed0cc13ef2d89fe3bf5",
+    "state": "approved",
+    "review": "6870593a0578355cdb330c202875c540ed141caefafbc5ca37bfee4f230fa231",
+    "paragraphs": [
+      "Libro para sacar el poder del sombrero"
+    ]
+  },
+  "boot.414f7c": {
+    "source": "3a071a42e3cbb48ff1c250daff0c38002584b4135dfbb645cdd73bdd03104f4e",
+    "state": "approved",
+    "review": "502b7b026b3127ccea426845b635408caf67e57c91b34f08fa695c3991b0444a",
+    "paragraphs": [
+      "Libro para sacar el poder del equipo de rostro"
+    ]
+  },
+  "boot.414fb4": {
+    "source": "ed6123fea16058021a235f75667da509a71791e5dba613770d8f1ace489573ac",
+    "state": "approved",
+    "review": "e9991f31fbb667e5a33f8987c3d5e252255c30129e9b72ac759350091008b502",
+    "paragraphs": [
+      "Libro para sacar el poder de los guanteletes"
+    ]
+  },
+  "boot.414fec": {
+    "source": "28a022f113def23bc8cfff2d588c10dfa61b64206003e4d2aaa8ae27520738fc",
+    "state": "approved",
+    "review": "1efb571fc51cf8645fffc8b20f682035a69996dae9e49854d8e9a238fb508197",
+    "paragraphs": [
+      "Libro para sacar el poder de las botas"
+    ]
+  },
+  "boot.415020": {
+    "source": "43c8b3e17822c947519e1e53db1d911476c4e440c2d3e45f1406f0d32252cc06",
+    "state": "approved",
+    "review": "e08c0edacf77913c62ede4df47d7887e5cd0e8f31af2b70406e841c81a110001",
+    "paragraphs": [
+      "Libro para sacar el poder del escudo"
+    ]
+  },
+  "boot.4156b0": {
+    "source": "d61a166a5a923ea6d649df8077f15d8413dc053b8cd003fb20ed5dde3fedbacc",
+    "state": "approved",
+    "review": "5fef961c0ed5126a0c8897bb6960e9d05d682edc67cf8680e8a9e7b5c8701c3a",
+    "paragraphs": [
+      "Hechizo: recupera un poco de HP a un aliado."
+    ]
+  },
+  "boot.4156e0": {
+    "source": "6e302a0cee5a32c0a4492b66a935dee44342cf3362a26f4d58739d3130b30465",
+    "state": "approved",
+    "review": "105a5c7d51d1ba04e58af03eaa79843130133ef27bd7004ac529be951764eded",
+    "paragraphs": [
+      "Hechizo: recupera algo de HP a los aliados."
+    ]
+  },
+  "boot.415714": {
+    "source": "ce59590201e04b7d3cdb7938317849176ea083e5dc7dd25836d7d83edf54a1ee",
+    "state": "approved",
+    "review": "d3ec05d655ab244a8150c81be71e046d591c9402c0260dfcfea3990c0992a032",
+    "paragraphs": [
+      "Cura algo de HP al grupo (área en combate)."
+    ]
+  },
+  "boot.415754": {
+    "source": "16a935996e07b363a60ee26304cf0927f03ce6a324e7ae541d37feebbd0d69df",
+    "state": "approved",
+    "review": "8be296b70bfe6fa7202dea11bdc7be9300a528ab10c41d83bef2034ef5d1ffc0",
+    "paragraphs": [
+      "Cura mucho HP al grupo (área en combate)."
+    ]
+  },
+  "boot.415794": {
+    "source": "06ff62eebb822b78b2c8f286e5cd9853c47c1e9f21945b46ca4b10446e32ac23",
+    "state": "approved",
+    "review": "1edcbfa722b6add22841fe0490d3c8aedf32e818bbc638f8486aadfd50c7c7ce",
+    "paragraphs": [
+      "Hechizo: revive a un aliado fuera de combate."
+    ]
+  },
+  "boot.4157d0": {
+    "source": "08373798e4649feb34130c112eab058d9eaf5ab94f3d7245765ab29f8ca7732a",
+    "state": "approved",
+    "review": "a8f7a2ba29575f59e4b3de66a0dd91d1b741237df1438bab2e31877ba0c325cf",
+    "paragraphs": [
+      "Hechizo: cura estados alterados de un aliado."
+    ]
+  },
+  "boot.41580c": {
+    "source": "bb567ed90c7412fe0ee2a4caa64654daa740ab2cdf03d06cc4bedd9484f0ac3f",
+    "state": "approved",
+    "review": "7acbf909181d1fba04ccc655c099f7965228d5b4370f983a3a61a2f59749ac66",
+    "paragraphs": [
+      "Hechizo: cura estados alterados en el área."
+    ]
+  },
+  "boot.415844": {
+    "source": "85a26b139fdf109699298724263566d4d3c4f32b91a7587aaa1edb973453c2e1",
+    "state": "approved",
+    "review": "c92ce222e8b43a467f16d9c40849adfc5e7813771828d1daf6c170dfd18432b1",
+    "paragraphs": [
+      "Hechizo: anula cambios de estado de un aliado."
+    ]
+  },
+  "boot.41587c": {
+    "source": "04162978ca0e236b2afde31b6884b5b2c0be32335b29f0465df62c1b64d7514f",
+    "state": "approved",
+    "review": "60b186ee8a9e6f5e68cd075df8f7fd72b7e00168658553b7c9c18c866fcf9726",
+    "paragraphs": [
+      "Hechizo: anula cambios de estado del grupo."
+    ]
+  },
+  "boot.4158a8": {
+    "source": "9b6ac8ea2a620ea93ea24b78e1971b9237b32054a342d821b69c72937e92f435",
+    "state": "approved",
+    "review": "97d1b701f8323cb8758154afb91d2efb4bb86e324446d4b30a1d6bffb230cb7c",
+    "paragraphs": [
+      "Hechizo: sube la defensa de un aliado un tiempo."
+    ]
+  },
+  "boot.4158e4": {
+    "source": "4b608712eeabf793ab492fb1078e0829653bdc54d3386643980c15d89a445811",
+    "state": "approved",
+    "review": "34b10ca115203fad16a29ef0789385cc3fde388b4e03299a403ba8c8b441b652",
+    "paragraphs": [
+      "Hechizo: sube la defensa del grupo un tiempo."
+    ]
+  },
+  "boot.415918": {
+    "source": "d749ddf82a95bee126283b95002d1968877c4d0c1696d1242da750299dff179d",
+    "state": "approved",
+    "review": "90cadfe6f61614624dbf0a023048d205caeac761ac82fd124402cb7c1033f645",
+    "paragraphs": [
+      "Hechizo: comparte tu TP con un aliado."
+    ]
+  },
+  "boot.415948": {
+    "source": "951d201deed4d4e4d655cfea28250de667e1d7adbd312db4c3a2a4e1326331bc",
+    "state": "approved",
+    "review": "04ee61cd792201fbdd0046ae3baacef2261c38b843434991080b875944932b6f",
+    "paragraphs": [
+      "Hechizo: luz convergente golpea al enemigo."
+    ]
+  },
+  "boot.415970": {
+    "source": "1cdf4e014f7307c5584768c45b1c24f72569f3b9e848da68d7b6371f52d362ba",
+    "state": "approved",
+    "review": "7dab916f0de0875faf096c0ba9ef4b36ea943b480c3ef88504410fce4d045a35",
+    "paragraphs": [
+      "Hechizo: rodea al enemigo de incontables rayos."
+    ]
+  },
+  "boot.4159b4": {
+    "source": "bc09f275958f204dc36eb5690661c2adacbead4c78940a8c818083274b0b32a2",
+    "state": "approved",
+    "review": "e3aa12114fa606778acef66f1483043a58e66e569fed117d2158f4f6ebf47dc7",
+    "paragraphs": [
+      "Arte místico"
+    ]
+  },
+  "boot.4159cc": {
+    "source": "3273cd73bac5facbee8c09d206a900eb3d7b805ef4d6bc624232a0fac2a3c365",
+    "state": "approved",
+    "review": "394589d768fed214ad2febdb50c1902627bc76314584b746e64600a74c78b519",
+    "paragraphs": [
+      "Hechizo: lanza masas de agua al enemigo."
+    ]
+  },
+  "boot.415a04": {
+    "source": "cb6927e4293fce32a1659625e7368577335e6721babf4f217c198e8bd83bad56",
+    "state": "approved",
+    "review": "190984160fc315b1b401065012022a6283459dee0152dfd67a821a132755b319",
+    "paragraphs": [
+      "Hechizo: comprime agua y la lanza hacia arriba."
+    ]
+  },
+  "boot.415a44": {
+    "source": "4a2d30776f8119eb104decc2c37ee3d47c4e5ad8666baddf9ec626f69b12ac2a",
+    "state": "approved",
+    "review": "7072de198a5eb776a80699a55c3710961b7b7746f08f25abe10eeef732506469",
+    "paragraphs": [
+      "Hechizo: causa una gran inundación."
+    ]
+  },
+  "boot.415a6c": {
+    "source": "6b931da5d307c5616c9446dc9c9fc1d6671be027d5d75a8ea2b66939b10d7b5a",
+    "state": "approved",
+    "review": "1833d5ba9fe576cbc24827cd9815e115c8030f077a911d115fad219645703515",
+    "paragraphs": [
+      "Hechizo: dispara bolas de fuego al enemigo."
+    ]
+  },
+  "boot.415aa4": {
+    "source": "ea0168a7d4f3854552f86d17d9f45c8972b9bea52d01dd957e00680b30c5a801",
+    "state": "approved",
+    "review": "4b4c9afb9214b9fe19695cc83c380f132b132fce49ea1c8d1c909175d9258ace",
+    "paragraphs": [
+      "Hechizo: hace brotar lava en torno al enemigo."
+    ]
+  },
+  "boot.415ae0": {
+    "source": "bdf71fbc8879ab1c649fa3ebdb9a89f3a36b50311c6cd8d02639663bcdd016b7",
+    "state": "approved",
+    "review": "7b8a4c4512d000f5296fd67c0a0d6079c838ac47590d4d70d6ab7d14f5c4338c",
+    "paragraphs": [
+      "Hechizo: bola de fuego del cielo que estalla."
+    ]
+  },
+  "boot.415b1c": {
+    "source": "cbe63f31ee94feb48e31745881fa042e75c411991d642befd5de8d615341b2be",
+    "state": "approved",
+    "review": "5e210328697c93060f5d0831f98d10339f3ee297bfefd1ce45025fbe2921c0d9",
+    "paragraphs": [
+      "Hechizo: rodea al enemigo con filos de viento."
+    ]
+  },
+  "boot.415b58": {
+    "source": "da18538b00d43f28eb3ecd5f35f65d76393838601660284bdbbadc6129715a7b",
+    "state": "approved",
+    "review": "0ba6e2a3f0043d83c4f5655828be2f9d38fd9a1aea740e6977601e4a207d17ec",
+    "paragraphs": [
+      "Hechizo: filos de viento que cortan al tocarlos."
+    ]
+  },
+  "boot.415b94": {
+    "source": "5c672b4b86eb8a476c628d06dd24bf7a4690ce23eeba2bba5bf76b7fdd0e1dde",
+    "state": "approved",
+    "review": "5221c12a740d1ee18be8168153dfd4fe88d6192889795d399a2a6caeb08e1730",
+    "paragraphs": [
+      "Hechizo: crea un tornado en torno al enemigo."
+    ]
+  },
+  "boot.415bd0": {
+    "source": "9185ed09a26a06b121ce254ec6f260454684f69db239e4c3db413f26e2a1ee1a",
+    "state": "approved",
+    "review": "9845a268567b3ca87643c1b57cf0827669a158eba62241fa77571030f18ab118",
+    "paragraphs": [
+      "Hechizo: brotan piedras alrededor del enemigo."
+    ]
+  },
+  "boot.415c10": {
+    "source": "4d777e15de3171b97dac707aa9f4ebd92f3f773aa4f7760454157e4bebd49ae7",
+    "state": "approved",
+    "review": "6b1b84069a5c2c531ab88a53445becc8e1ef9fedee5959f7c2da2aaa224e4e9a",
+    "paragraphs": [
+      "Hechizo: alza rocas afiladas bajo el enemigo."
+    ]
+  },
+  "boot.415c54": {
+    "source": "c01f0dfadde6078dd35d1910355886cd041397f5b7ad92424221549e8b8d53f5",
+    "state": "approved",
+    "review": "50cf7d90b8b880c7dcc9669ee48f37002c2c22c525a560182e62c3c908f95323",
+    "paragraphs": [
+      "Hechizo: invoca el poder destructivo del suelo."
+    ]
+  },
+  "boot.415c8c": {
+    "source": "9df8ecda83f711c30114b80e57dbb6f3f5b76f933608193a5b0e2a1e01d1ec69",
+    "state": "approved",
+    "review": "53394a4d0f800c7ffcf5417cc5dca195ff53ed7d4e899c1a64b3f2b78973ae83",
+    "paragraphs": [
+      "Hechizo: cae un pequeño rayo sobre el enemigo."
+    ]
+  },
+  "boot.415ccc": {
+    "source": "8dd3655fee8b06e192ed1150040a38f17c82d362ac247bb5eb7c3b8d89cc44a9",
+    "state": "approved",
+    "review": "7ae9a8a5fe503ff5d29a9532056dfaec2b1a4bed0ed57503b8eaa530feb3098f",
+    "paragraphs": [
+      "Hechizo: clava una espada de rayos en el suelo."
+    ]
+  },
+  "boot.415d10": {
+    "source": "ab1b0172ad7ea1db496da5676b38d8cb2b73341e9ff8f7f6438de350d847442c",
+    "state": "approved",
+    "review": "4863b4e1105ec02a5db0051d14bb27fb9fb1062489d2554b8d695f3a1ed1488f",
+    "paragraphs": [
+      "Hechizo: cae un rayo divino sobre el enemigo."
+    ]
+  },
+  "boot.415d44": {
+    "source": "9b144daca323231ab68de82da27fdfb01f2c1aa4e39ee15312104e6806a7e4ce",
+    "state": "approved",
+    "review": "33440910a8f3744fa52406f645b63042e574981659970f5e47addba601f65427",
+    "paragraphs": [
+      "Hechizo: alza hielo afilado bajo el enemigo."
+    ]
+  },
+  "boot.415d8c": {
+    "source": "bd4e34b278b73941e001eda48652beae615fd61a46ae56c27adb2c565aa6d534",
+    "state": "approved",
+    "review": "3a4c327cb7d64464537cd26ec7a402f0f69e824e1ec3bbf4722d64d59c21c8a4",
+    "paragraphs": [
+      "Hechizo: desata una tormenta de hielo."
+    ]
+  },
+  "boot.415db8": {
+    "source": "f32408a83f2db34cf59985f331a69e320633d7620b743f426181dd762bab468d",
+    "state": "approved",
+    "review": "3557c3de37d50e53fd5b4f496db99836def93059d6c77c52882cee4835dd8e76",
+    "paragraphs": [
+      "Hechizo: ataca con niebla ardiente al enemigo."
+    ]
+  },
+  "boot.415df0": {
+    "source": "9b8cb173425860ea1240b01c8cb63e5aa5f0f7b4e5236189615c33c812113715",
+    "state": "approved",
+    "review": "a18409a8d6071301998a601cd64ffb75cf40d4fa7767cfb58a3f74bf9bea3bd9",
+    "paragraphs": [
+      "Hechizo: invoca meteoros que caen del cielo."
+    ]
+  },
+  "boot.415e48": {
+    "source": "cd261aa1888633f18f33c26677e96c60915c48efe703354ee3e1c5daa253416a",
+    "state": "approved",
+    "review": "969d5bc634ed9b978e03e5f4485987f990039f447d09a7b3b803aa195564654f",
+    "paragraphs": [
+      "Hechizo: lanza trozos de hielo al enemigo."
+    ]
+  },
+  "boot.415e7c": {
+    "source": "38cf84580529fde967fbaac6c4755f9e66e6735fe7fe7ea35bcb3a494fe39d6a",
+    "state": "approved",
+    "review": "63a358b8b1bccc105f1af7b8f0c80a35988ea46b92bc1ad879c340e8ee6cc72c",
+    "paragraphs": [
+      "Hechizo: lanza una ráfaga contra el enemigo."
+    ]
+  },
+  "boot.415eb0": {
+    "source": "7e160878cad2c8851828e966016aee85a1d413e73047e51344f72e82bfe97c56",
+    "state": "approved",
+    "review": "32decaac0772e4cc68ef86f6c04ba2e9ee3110f2d0853c3dd9351607778adba6",
+    "paragraphs": [
+      "Hechizo: alza varias rocas bajo el enemigo."
+    ]
+  },
+  "boot.415ef4": {
+    "source": "96d11eee39d42e184825cce6bd3e5708e66144c7b0548f3f6007015c97444704",
+    "state": "approved",
+    "review": "12be9bfa9522aa2f23edbfc3ae87543b306713fa5a2275df336c1ac1c629dd76",
+    "paragraphs": [
+      "Hechizo: eleva al enemigo sin usar elemento."
+    ]
+  },
+  "boot.415f24": {
+    "source": "37cc015f7b23019b36f70e86308b4b2ae2c0780605fce225890aba00880d46f0",
+    "state": "approved",
+    "review": "f070de001b386a8f79a893586c2dad203f2f3939dfa0ebe872fbf5c3f04f3e17",
+    "paragraphs": [
+      "Hechizo: lanza viento de fuego al enemigo."
+    ]
+  },
+  "boot.415f5c": {
+    "source": "d9d374b474d2730c6a2d89cb19fa2f8c413d529cf924d21f8b6d26255667fd10",
+    "state": "approved",
+    "review": "686b276eb3c628142b9b79b9fb8d76b60a9a9df710e0353eaba62a845c4ca0e2",
+    "paragraphs": [
+      "Hechizo: hace caer incontables rocas del cielo."
+    ]
+  },
+  "boot.415f94": {
+    "source": "a35505ad888a7fd883a24d41abaf9804571a8d6cc7ea32961924a28cb3c0a06a",
+    "state": "approved",
+    "review": "f8b451b612bcfcf1309a0000fb0bbbee46845ab1ec5696ed0dccc9b433261f81",
+    "paragraphs": [
+      "Hechizo: corrientes de agua rodean al enemigo."
+    ]
+  },
+  "boot.415fd4": {
+    "source": "fdead5a80cfc2772c37c9826311078b19c0f8cd7af47756c7033a480c1a0c9c8",
+    "state": "approved",
+    "review": "c75165b5051a778d36e4ff76438c72a65a46eb107fe0be60aafe3d805c3106a6",
+    "paragraphs": [
+      "Hechizo: un círculo mágico invoca gran viento."
+    ]
+  },
+  "boot.416010": {
+    "source": "83c9611448e0c989cb051ce091ef92e348e8cd81b2c3f58aacca1d275cf058cd",
+    "state": "approved",
+    "review": "9b561d642dcf089cfee30151ef4c3dcf97ea0484abf76944c284a8c6558da67f",
+    "paragraphs": [
+      "Hechizo: subespacio que daña mucho al rival."
+    ]
+  },
+  "boot.416050": {
+    "source": "9997fe440c2c1d0e828d193537d9568d7a38c8158504798c519bc5224c863953",
+    "state": "approved",
+    "review": "ce53d7b232e537b2d689832913af71ddbefd12c6906ce01256db7b7e3479f30f",
+    "paragraphs": [
+      "Hechizo: mata al instante a todos los enemigos."
+    ]
+  },
+  "boot.416090": {
+    "source": "a032c56d2cac0fff522d66a44878d94d9af57967b8c07c3e9cd70aabd7d62a95",
+    "state": "approved",
+    "review": "89cfe86847ff1d1bb37c3db1fd47c77f9b08b42d5e736e50e3503efb10b47123",
+    "paragraphs": [
+      "Da algo de HP al grupo (área en combate)."
+    ]
+  },
+  "boot.4160d0": {
+    "source": "03393d675e85ebd19481bb95b7e63def54c6fb504bb3b6094cf77ab4e33bd162",
+    "state": "approved",
+    "review": "7e60b91708f79683387ba4c726da0c5ecd4ca1e118f74281e262f3e65e07371a",
+    "paragraphs": [
+      "Da poco HP al grupo (área en combate)."
+    ]
+  },
+  "boot.416110": {
+    "source": "5f239e86b1c4c4b435b7443a707678fd3e44fc738f2023514715ae2c2209bcb4",
+    "state": "approved",
+    "review": "9fe342ede62054ac315bd17c0666779d46658174f77dda08eb3908ee28549eb0",
+    "paragraphs": [
+      "Hechizo: luz de juicio golpea en torno al rival."
+    ]
+  },
+  "boot.416144": {
+    "source": "5d2cadbb69751a3a8b39020f4afc289e9d8fb2ddabb14cfd7efddb9f6b74753a",
+    "state": "approved",
+    "review": "673a841824c0eb37d49784345398dca63e2020cde994aa363eb12cf664d9b443",
+    "paragraphs": [
+      "Hechizo: recupera algo de HP a un aliado."
+    ]
+  },
+  "boot.416180": {
+    "source": "77297f18263c12668eaa7612a532d3091db34ab54bda7240ca3da3f2d64622c7",
+    "state": "approved",
+    "review": "341c3b8d51de907c61a25b0eef01e4f8bfc2ddea9c6eb3b783a2fe883ab6b583",
+    "paragraphs": [
+      "Hechizo: sube el ataque de un aliado un tiempo."
+    ]
+  },
+  "boot.4161b8": {
+    "source": "dc2aa594bd682b6dcd72dadd0d948806543cc4ad00bc0304568a34bc4c10a09b",
+    "state": "approved",
+    "review": "bd8b7f8ec2e2ad7f841d1010f74a48aeb013d4d077a89141687d20581bdbdf12",
+    "paragraphs": [
+      "Hechizo: aumenta el daño infligido a enemigos."
+    ]
+  },
+  "boot.4161ec": {
+    "source": "a560974dcce687687c20d95f83892ba5d497a6ff4e9800b8a9f74e78ec85123b",
+    "state": "approved",
+    "review": "5812fd0507776f78e920a639bccfc8edf5026d93cebaba92d19bb637596afd55",
+    "paragraphs": [
+      "Hechizo: reduce los críticos del enemigo."
+    ]
+  },
+  "boot.416228": {
+    "source": "27e05a525d2d532882b6681d69e8ea890b606cbb3cb55c2c2e872f0f8e396df7",
+    "state": "approved",
+    "review": "55140c81f32905ebafbd9a88d75543848744b0df0b833e9acc5bb05ed7db6cf1",
+    "paragraphs": [
+      "Hechizo: sella los hechizos del enemigo."
+    ]
+  },
+  "boot.416248": {
+    "source": "4ea900f2d575b91ab12b19aaff132d1834ee3c08293d34ebbb9080c1ff8b4076",
+    "state": "approved",
+    "review": "640d98bb6c525688b007b859089520297cc7037a9b7c69116b4ee6606063c274",
+    "paragraphs": [
+      "Hechizo: recupera mucho HP a un aliado."
+    ]
+  },
+  "boot.416280": {
+    "source": "d0c8396cab5ac544aa2505811f5a76fbf86dbf1d1eb3b09d28b43af5867a6d2b",
+    "state": "approved",
+    "review": "bc1d190b1e3fec13d0d240d4bf557405204915add2d70d1f09c356ea3078af5e",
+    "paragraphs": [
+      "Hechizo: desata una ventisca de hielo."
+    ]
+  },
+  "boot.4162a4": {
+    "source": "205af2deab2c07f1c2122509af138cc0b227f84c51e1f1dae784d6c73c7f5189",
+    "state": "approved",
+    "review": "d3c8d75d17123e7d4c3e90a1bdb420d49e9ee63f92c4930400ed37e06b295c93",
+    "paragraphs": [
+      "Hechizo: ataca con Martillo pío desde arriba."
+    ]
+  },
+  "boot.4162e0": {
+    "source": "188a8a3a7db557e7a922e2b3bd6ffa2a8effc05a790f702fe5fab0f74684f2c9",
+    "state": "approved",
+    "review": "673394ee26c00fae0886802eb75a894763dbd4d55d417c2479ae1ed858a6899b",
+    "paragraphs": [
+      "Hechizo: pequeña explosión sobre el enemigo."
+    ]
+  },
+  "boot.416324": {
+    "source": "f8df53e11ec486457c2bacfe0eb0aa76616dc9ec882ebaa98bab0f0ca4a0fa45",
+    "state": "approved",
+    "review": "9ff82f71382fbcdae347951eb1abebc4edde6601e6c89bc59ef5374df44b54c3",
+    "paragraphs": [
+      "Hechizo: arroja un montón de martillos."
+    ]
+  },
+  "boot.41635c": {
+    "source": "05aade77126f854c777db1c6ba1746765c77e5a7feec633e8485820745f0f6ba",
+    "state": "approved",
+    "review": "72f5cdbcce67b3a5d3c3c4f2833b4ceed374af180d0c1bc7ae8c4e356383ce7b",
+    "paragraphs": [
+      "Hechizo: revela los atributos del enemigo."
+    ]
+  },
+  "boot.416398": {
+    "source": "468860189a013a7cf061dfeb5b6f808071808c2a5d937b1e60c6b7006bbd7a43",
+    "state": "approved",
+    "review": "36f0e430195d2c4afed6c8431ad1ffddbc1b1ddb26afab9e27a850be7488d7c1",
+    "paragraphs": [
+      "Hechizo: sube el ataque del grupo un tiempo."
+    ]
+  },
+  "boot.4163d0": {
+    "source": "52799f9b82da3db3dc2b04eb34fe083e151f317e6439bc8fd539571097dc849d",
+    "state": "approved",
+    "review": "edb9221e267fc38e18163dec4ee267cb165c3f7de1d87e6d5e0c140ca662c558",
+    "paragraphs": [
+      "Hechizo: una lanza sagrada perfora al enemigo."
+    ]
+  },
+  "boot.416404": {
+    "source": "2c0566ad8a94cf860c2b47fc142e1278448a47b71e41d83e463a4898e87fadca",
+    "state": "approved",
+    "review": "41d8e2e8dda9e10200892ab0480097bfc15a4223561c69b0782709b69dfb4aab",
+    "paragraphs": [
+      "Hechizo: campo de gravedad que tritura todo."
+    ]
+  },
+  "boot.41644c": {
+    "source": "066ba252149c6ea7b6994ceb84790dac91e03d9a5d55e9bc030d8a6bfd5b418c",
+    "state": "approved",
+    "review": "39b1219c15405ffc98090d27041d5ce39e48ec0ce6fba86bc62314578d4bdef7",
+    "paragraphs": [
+      "Hechizo: llueven bombas de fuego explosivas."
+    ]
+  },
+  "boot.416488": {
+    "source": "c36ab92590c208e422e5238a3d3aa21fe13413b4fa54577ee45e82802532204b",
+    "state": "approved",
+    "review": "b38a75151de9142af52bc76dab1824536107d98ac954bee2a6fec5390871d994",
+    "paragraphs": [
+      "Hechizo: lanza agua comprimida girando veloz."
+    ]
+  },
+  "boot.4164c0": {
+    "source": "71e53635a24e859e7101bc13b8b5659b13ea51de329a7d4c74aed872ff471a88",
+    "state": "approved",
+    "review": "00468412fa013b2d648ab03758b2f2df0a7fb73a36eefebb7a3a5f49f5a5badc",
+    "paragraphs": [
+      "Hechizo: filo de vacío sin importar la distancia."
+    ]
+  },
+  "boot.416504": {
+    "source": "34bfd3300d56f39a88d638de84c0555ae34157267be6d9c95d9f011090b70107",
+    "state": "approved",
+    "review": "d1e5afb5fa08d5a35b1399e9e1b57e11fe1954ee2d1bf729d18430425b4847f4",
+    "paragraphs": [
+      "Hechizo: ataúd de hielo que da fin al enemigo."
+    ]
+  },
+  "boot.416548": {
+    "source": "7b354eebb2fdd4ef97a6ad2ba7af876459d94a19fd46f41ab93bdbfbe74a4149",
+    "state": "approved",
+    "review": "62083722384ae3d36cb2651bebab38e7734a55f883151d655934ed7a9fdc64e5",
+    "paragraphs": [
+      "Hechizo: restaura todo el HP de los aliados."
+    ]
+  },
+  "boot.416578": {
+    "source": "181321add3e0dbfff798579dbb939f66da820d96e1144d2e506c161f92e76b7b",
+    "state": "approved",
+    "review": "aea6e4e8fec463013d932962b175785e5e7cd1831f862f3df709cd5d1a95c253",
+    "paragraphs": [
+      "Hechizo: una lanza oscura atraviesa al enemigo."
+    ]
+  },
+  "boot.4165ac": {
+    "source": "6462140223b1c3a6464cac2d3b27b1ab72841434fee050790a9ac6c9b4b17497",
+    "state": "approved",
+    "review": "b511fe5855fb982329273decc6600a3ce5916656d4ec848449536f86271b1642",
+    "paragraphs": [
+      "Cura estados y da algo de HP a un aliado."
+    ]
+  },
+  "boot.4165ec": {
+    "source": "41115bd4dba77121dd5fcead79c7e7e1c97d4fbb34ce60006f0fa5bf20d7a018",
+    "state": "approved",
+    "review": "1e39436fead22375dc7d04a629c5e6e9c5d1c908439a0df6374c74f506264dc9",
+    "paragraphs": [
+      "Hechizo: acorta el tiempo de canto a un aliado."
+    ]
+  },
+  "boot.416630": {
+    "source": "6b4e2c9abcad9db117fbaf304bad39d97da2897afcf5d8a896a9c607551a7f0a",
+    "state": "approved",
+    "review": "74f2a614bec03af1ebe3837f3c16bfc579d6e4564bd2e5547bb7e7dc3f7b64b9",
+    "paragraphs": [
+      "Hechizo: graba a fuego una marca en cruz."
+    ]
+  },
+  "boot.416654": {
+    "source": "1539d081ed008ac7b10db9ac81b0b4a99c293bd5923e2e26dbb439f6293c8b4d",
+    "state": "approved",
+    "review": "5aaf1c4a78eee727d7c72f3ebcbb4454b346c04aaaf8be0b21ec576fdab46a43",
+    "paragraphs": [
+      "Hechizo: puede aturdir al enemigo."
+    ]
+  },
+  "boot.41668c": {
+    "source": "97a688d956ea79e14d266e5e10a62159b4bce2e41a2522889c7e1003a954ee99",
+    "state": "approved",
+    "review": "29229c913b411ad47d7cfd6eac48ebcf2f84387ab240a5be29701f635bccd5cf",
+    "paragraphs": [
+      "Hechizo: mejora al grupo y da algo de HP."
+    ]
+  },
+  "boot.4166d0": {
+    "source": "e7d7699335cdf41e3203995c3bf0e85943336c66acf522ae18501977fb1db36d",
+    "state": "approved",
+    "review": "9bd7d80f204e07a0dd77aa6c1147d00bc1bc8d7b924d475c4dd3c33270ec7055",
+    "paragraphs": [
+      "Hechizo: ataca con luz que destruye al mal."
+    ]
+  },
+  "boot.41671c": {
+    "source": "80c070d5c58ce315fb353402bc7dfcc41383e774ea994649106206f9c4b95270",
+    "state": "approved",
+    "review": "710c02672264a1a185a7dfa01dfffec9c70a4a1f6bf9f01e4b93dd3d8ef9672e",
+    "paragraphs": [
+      "Hechizo: pequeña explosión ígnea en el rival."
+    ]
+  },
+  "boot.41675c": {
+    "source": "4ee4bbee6f4f7788a7f9bdf86cfb3e5e9404241909e7ee40b1085f22941bd148",
+    "state": "approved",
+    "review": "b9f0d7f9005cd6feae36980ba6ee352951108e79b7d7cf10e43636666747d798",
+    "paragraphs": [
+      "Hechizo: ráfaga que alza y golpea al enemigo."
+    ]
+  },
+  "boot.416798": {
+    "source": "4ef6ec2eab7da28eeff7f9789281b58850a4c438f976bb6d58cab572de9fdb8b",
+    "state": "approved",
+    "review": "bca5b3450c882b0dfebf3ad7f9f09e47936a4d2a677c93df177a4541da98daa4",
+    "paragraphs": [
+      "Hechizo: espacio mágico que atrapa al enemigo."
+    ]
+  },
+  "boot.4167d4": {
+    "source": "46d3d9ec74c5e9c987ed126b3e4c642e6b5c996c75f5cfd65a02e48bd2f1c1b9",
+    "state": "approved",
+    "review": "3870f6115c7d94a3c451d77d6d29a61fb7f166af9ea935dbe851539de77da7bd",
+    "paragraphs": [
+      "Hechizo: invoca el fuego purificador antiguo."
+    ]
+  },
+  "boot.416830": {
+    "source": "5ef81a5bce45371e61ac5e0b84f8a5cd162945d671f7b58781de982c3c0d19ee",
+    "state": "approved",
+    "review": "0099e253e81e54c5cf54421e4395f4d920668684e3e6896387e7cee4e81e4da8",
+    "paragraphs": [
+      "Hechizo: lanzas de piedra bloquean el paso."
+    ]
+  },
+  "boot.416870": {
+    "source": "ab1542d9fd43990f410f3b9e24f8ca0aea2c51abb2365d28302887f34f1574fd",
+    "state": "approved",
+    "review": "64ac2da0bd4ef6e3872bc177f6b3185471948c714e8d93fac0055719d3082d79",
+    "paragraphs": [
+      "Hechizo: filo oscuro del suelo perfora al rival."
+    ]
+  },
+  "boot.4168a0": {
+    "source": "652e82301f10821c72f5e370158bec9afd560504ab737b51b274bdfed29a47ac",
+    "state": "approved",
+    "review": "cb868948fdf72edde7a89367505ce56b7ab59ff1b3e1844465f102e5175c0b13",
+    "paragraphs": [
+      "Hechizo: dispara tres bolas de luz a la vez."
+    ]
+  },
+  "boot.4168cc": {
+    "source": "2231d34791326930c775cf6c07d7662b0721d553b5726b9590a0f2b2a5292344",
+    "state": "approved",
+    "review": "d0bd4fc36dc6a044776a2bd06bdc0407b4a207a5e7ef9001157498e01f8c641a",
+    "paragraphs": [
+      "Hechizo: deja caer un martillo que entumece."
+    ]
+  },
+  "boot.416904": {
+    "source": "b57b9ac2dd844dc7c49f5cdb1ea5f9a07e54428650a34b8ab47d077ed3d36e65",
+    "state": "approved",
+    "review": "a1a7034ce47e635bbee8c94a0b2914b022ca2c652f1106e8b0324cd956ac1234",
+    "paragraphs": [
+      "Hechizo: varias bolas de fuego buscan al rival."
+    ]
+  },
+  "boot.416930": {
+    "source": "8350f0b755e5e508697e2e9f258903b8082417527f0801cf3a9162c93bc0702a",
+    "state": "approved",
+    "review": "3c5db18e84741785642011d0a93f50d1ecde4d0562b397738be27a20846d8d35",
+    "paragraphs": [
+      "Hechizo: azota el suelo con chorros de agua."
+    ]
+  },
+  "boot.416968": {
+    "source": "c4f908d3323fc92caeaed992e39afca8742aaa4f0cdf1d7cb64f6371889d69af",
+    "state": "approved",
+    "review": "2a54009bfcfadd07b47dec57e23281c6fce87435acbb1c15bfa77546e286d540",
+    "paragraphs": [
+      "Hechizo: corta al enemigo con filos de vacío."
+    ]
+  },
+  "boot.41699c": {
+    "source": "0ca02a1fecddbcb904aab94824cb886d1a08d4662e08ef6b10bddc8abcb300be",
+    "state": "approved",
+    "review": "f434029e3acb445f6c11ae45885713c149309b51745e9b7c289616853e241254",
+    "paragraphs": [
+      "Hechizo: incontables proyectiles de hielo caen."
+    ]
+  },
+  "boot.4169d8": {
+    "source": "59b5d9fa270f6c517e753538290e3a0fd32d535f7d23ba7351fb037054c20c44",
+    "state": "approved",
+    "review": "da47c509baa1aa6ab5508aa5fe8d867d5b8638f7ec1e8028b6849e4599d208cf",
+    "paragraphs": [
+      "Hechizo: alza muchas burbujas bajo el enemigo."
+    ]
+  },
+  "boot.416a18": {
+    "source": "1b21589bc40548c8bd389ec81720a1f82ba6c6bad19453ab70f395e2fe51a706",
+    "state": "approved",
+    "review": "dc87e26b8654e63327f59e847cde5c8998619989319138b088e4649d79f709e0",
+    "paragraphs": [
+      "Hechizo: ataca al enemigo con frío extremo."
+    ]
+  },
+  "boot.416a50": {
+    "source": "c6f2e0e4e723c45a5e92e5502dd658674a9ad89558a28d7198ed73f2e0ed6e02",
+    "state": "approved",
+    "review": "9476103b11a2a3a18deae7fcf3d6f767312871111685c1d559e88fe1453076b9",
+    "paragraphs": [
+      "Hechizo: el frío terrestre crea flechas de hielo."
+    ]
+  },
+  "boot.416aac": {
+    "source": "e287c375028b87ce22fedfb6e34868c361965638a5e75bb8570897db2b48ac21",
+    "state": "approved",
+    "review": "515204023391c88fe67ee8e3dfb80520dc798cca115e26488ac02377180cad4a",
+    "paragraphs": [
+      "Hechizo: lanza el rayo sagrado del juicio."
+    ]
+  },
+  "boot.416ae0": {
+    "source": "a428470b4e0d4946ed6ec8537200bfc03b1a16609df73736e3e3ca96fdf53f0e",
+    "state": "approved",
+    "review": "6202fed4ecf6b10c3c456d4412d2463ed93e48adcb443fa0e3bf25cec018d637",
+    "paragraphs": [
+      "Hechizo: hace brotar llamas del suelo."
+    ]
+  },
+  "boot.416b14": {
+    "source": "4233cc7383cf317b0cc01a13aa72a65cf6ac5ab6ffd5db3c5b62f9d80724fa78",
+    "state": "approved",
+    "review": "091ce90b7ef8db2387a9ab29529eeb98d4f891f3a89774eaf0326fd5d2e938c7",
+    "paragraphs": [
+      "Hechizo: martillo lujoso cae sobre el enemigo."
+    ]
+  },
+  "boot.416b54": {
+    "source": "26621c9018da3499b295ff2509376a8f90dce3c53e56633f5a79051231d7adc1",
+    "state": "approved",
+    "review": "e4bda7fdc0a11cb3acafee7333c8de62eae3d2475ce1be41132d6d70647ff797",
+    "paragraphs": [
+      "Hechizo: gran esfera de rayo cae sobre el rival."
+    ]
+  },
+  "boot.416b94": {
+    "source": "ca9dab15c022de1c1efa04b75a065eea07d73f950dbe1b8674ce8866fee83089",
+    "state": "approved",
+    "review": "bc4d826f5e5cb17971565617f82ea8d0d26b62ea3f784fd183f5225d1e61cc5b",
+    "paragraphs": [
+      "Hechizo: viento caliente lanza lejos al enemigo."
+    ]
+  },
+  "boot.416bd4": {
+    "source": "603e4495dcb1a5d73129d070739c51d16b13ab22ee276c2dee9f1dd3ab238a4b",
+    "state": "approved",
+    "review": "6f69efacee4d583ed27d224c8c3cceb3f2e50438ed7f3f3007f756bafb0da648",
+    "paragraphs": [
+      "Hechizo: ataca con anillos de luz."
+    ]
+  },
+  "boot.416c0c": {
+    "source": "7d9a931c8fae75253473b0edd5c5ebfee2ce326260af1efe16fd4188e5f8a4ec",
+    "state": "approved",
+    "review": "10e59af15cd80eef9d0e6e037b4dc5015f7120abda2bbdb5b752ce38c5f71914",
+    "paragraphs": [
+      "Hechizo: cura el veneno de un aliado."
+    ]
+  },
+  "boot.416c5c": {
+    "source": "349c37fafb0546deefe68dae762fb9fdc8bf38c58c92145f1cbadbf48727a172",
+    "state": "approved",
+    "review": "d10df903dd0ce5370deb64ea83a5e617c5742d64215b79f630474ba89aff8754",
+    "paragraphs": [
+      "Un aliado evita estados alterados por un tiempo."
+    ]
+  },
+  "boot.416c9c": {
+    "source": "58bc0400079c41236c935fe707884f6597927ec036f1a66f95e0bb0b584feb24",
+    "state": "approved",
+    "review": "e363f2429f2fb448d602b400c90c08a5f38c8d4498511678f354dbee77adecbb",
+    "paragraphs": [
+      "Un aliado recibe menos daño mágico un tiempo."
+    ]
+  },
+  "boot.416cdc": {
+    "source": "17f709718afc9dff4869b26bd47fda59fa9ce794267dd34510b7efd0e0c2add1",
+    "state": "approved",
+    "review": "49483fd305456e7e07a330398894b4dfc6977a593200819aafbaaf775bd4ede3",
+    "paragraphs": [
+      "Hechizo: caen lanzas de fuego sobre el enemigo."
+    ]
+  },
+  "boot.416d1c": {
+    "source": "90d14b94ff6fe3939cd72f1becee054083896ac2769742ccd4dbc3777b7e1305",
+    "state": "approved",
+    "review": "a5386affa0137fa6785d0182129e7a89f82096e956fa5e5bb596a132a67ce7d0",
+    "paragraphs": [
+      "Hechizo: invoca meteoros en una zona amplia."
+    ]
+  },
+  "boot.416d50": {
+    "source": "3fe29b5b89613c050f8350f463d2c457253e3886a1c60cab819884eaf34e1989",
+    "state": "approved",
+    "review": "727a1a1afe12089cbc0033d236fe16265148f9332d661bf367548a61b33f05de",
+    "paragraphs": [
+      "Hechizo: recupera poco a poco el daño recibido."
+    ]
+  },
+  "boot.416d88": {
+    "source": "222d8b7eeb1911351acad4da2705326fa3471a28bcc145c98b947daddec3b697",
+    "state": "approved",
+    "review": "26f96f460d44ddecbedd53b2729bf91fd94132940665655604768cd98a48ed0a",
+    "paragraphs": [
+      "Hechizo: lanza piedras en arco al enemigo."
+    ]
+  },
+  "boot.416dc4": {
+    "source": "f510901634def1926fe46e579fc936c0aa8f339508ad4517dc99b07e525ee7c3",
+    "state": "approved",
+    "review": "f347be7b320f3ad15a7a83dfdce02b5a0806d6b51c2afb3b35dfdd897b59d9c7",
+    "paragraphs": [
+      "Hechizo: desata una tormenta devastadora."
+    ]
+  }
+}
