@@ -18,9 +18,9 @@
   "boot.428f14": {
     "source": "d60a4bfce47d9008c53f269bc0c2c47485c7e3b5ea846bd956a29e01eac895e6",
     "state": "approved",
-    "review": "647ff54881fd3d1e2f8169309e0ef56065dc89e8ade49e8b4c94a25f3c6c86e6",
+    "review": "ee13fdd3acf4f9b7ac5b6e4fc434e406975709a740e7fb9e99fee918697db8c8",
     "paragraphs": [
-      "Dificultad"
+      "Rango"
     ]
   },
   "boot.428f1c": {
@@ -50,9 +50,9 @@
   "boot.428f34": {
     "source": "e4cac6ef826a203237f8376dd3e45e3c7ba8f38459c746d870a6ef0e92fbc596",
     "state": "approved",
-    "review": "26f559349860b66373d1295b3199e8e46671b12d1a112d9c266bf75bf71c65d0",
+    "review": "b8704c7bcaa910b930b250d0410a446798ba5a8bb003d4ca0ef28e76287a07b2",
     "paragraphs": [
-      "Objetivo"
+      "Blanco"
     ]
   },
   "boot.428f40": {
@@ -106,9 +106,9 @@
   "boot.428f98": {
     "source": "d275de780d3b5459d7d3522a5bbcdf9e7d199536bfcd74f57fe513fcd3da8f9a",
     "state": "approved",
-    "review": "76fa13b7ee035c9a4029fcb05735d07ef1459c76ab5bc9a43cb2b1998891840f",
+    "review": "247b4b57f959381fb74817e0cb62c8a4438b7b2e42b0cd8657b39acaeec64b80",
     "paragraphs": [
-      "Compañero"
+      "Aliado"
     ]
   },
   "boot.428fa0": {
@@ -130,9 +130,9 @@
   "boot.428fb4": {
     "source": "3a299f714eab22a4b98cb23e32cc8c8729135569ac195f4ce4bbf2e4f49996de",
     "state": "approved",
-    "review": "daa731d92ba78dcf275d6b38b2346ac7d09dececfac6a8226b683d548b15306c",
+    "review": "2a816af5b79fce32eef108726bd8f9f5d2b459202c433733405b607e821d3b6c",
     "paragraphs": [
-      "Repetir misiones"
+      "Repetir misión"
     ]
   },
   "boot.428fc4": {
@@ -146,9 +146,9 @@
   "boot.428fd4": {
     "source": "ccf9e7c9df92dce0aa5ae30eb869b5b8e56dea2db0f0fb30d2b6a57a0d5d76a0",
     "state": "approved",
-    "review": "25dc83ca26856b2f775f5c8fe8ebd4b9c17b3a4518df8340048ee866ddac4cc4",
+    "review": "793acbbe0d9df48c7f99947bfb17ced52e5191b743af61d756f47a0776afe9b9",
     "paragraphs": [
-      "Cambiar datos"
+      "Datos"
     ]
   },
   "boot.428fe0": {
@@ -290,9 +290,9 @@
   "boot.429110": {
     "source": "5b7870e3bfab847486d29d63cf34884bbcf39bca3b8c523b2b9d061721d35fe5",
     "state": "approved",
-    "review": "56842013fb751cb9668659864a74b1cf2e506c6e0ea04b4e68df9004ba87106e",
+    "review": "298cd0cd1afaafd194f7193d662c4f578b77d5fa082cd037262b08106a661eb7",
     "paragraphs": [
-      "Al instante"
+      "Ahora"
     ]
   },
   "boot.4291c0": {
@@ -962,9 +962,9 @@
   "boot.42a55c": {
     "source": "eb4d87c8aea60cd80da97100fd0344612a5ff478b8a1a922ea3f2a222ea9880a",
     "state": "approved",
-    "review": "9231132161a00b050e9ce65e4a14137bb103c071c658165aafe5d011e1316101",
+    "review": "bef7efe63e4a8854a8a375b92b323384233c76f411961bb382254159907037e4",
     "paragraphs": [
-      "Activar arte"
+      "Usar arte"
     ]
   },
   "boot.42a568": {
@@ -978,17 +978,17 @@
   "boot.42a570": {
     "source": "70a44b0bb5500ec11165ef272380a5471bda36d71f4d204b071ed5682f040ddb",
     "state": "approved",
-    "review": "a31d42ee1ef886b8e93816eb437424eb96685c394f8f8876087d74e316739c0f",
+    "review": "dc536f5a70e16cf1bc2b5bfb8bb86373b7003e96779675f361d1ff08e96e6098",
     "paragraphs": [
-      "Volver"
+      "Atrás"
     ]
   },
   "boot.42a578": {
     "source": "d3019b073d668207718e4b770875462adeaf0ffee91bde41e63e4a6e95bb6b4e",
     "state": "approved",
-    "review": "69711ca1d20746dc10d4d053f5b279cb795c7a32e725b3939db9eff9b550a2be",
+    "review": "2a3f3b0b126bf8574cabc53e25c42047f567d23d0e0fbf50e6a82d401ce6377b",
     "paragraphs": [
-      "Cambiar control"
+      "Cambiar"
     ]
   },
   "boot.42a584": {
@@ -1002,9 +1002,9 @@
   "boot.42a58c": {
     "source": "f769ad6cef69d6f7c7f195884e834ec6e274467e5e51a588694ec6d2e4412c75",
     "state": "approved",
-    "review": "4304d3ec3e7186e900d6ad91f377c7a0586270f01491ecaf903ce492d23e9e99",
+    "review": "43b22087da444836376d70c9b351853367be62a5608e16fd5f418a0bce8a8c9b",
     "paragraphs": [
-      "Configurar"
+      "Fijar"
     ]
   },
   "boot.42a5a8": {
@@ -1018,9 +1018,9 @@
   "boot.42a5ac": {
     "source": "7f5f979a7c7a231bd322e304d7d688d7cb1995221bdf99221da1b70a0588f2f9",
     "state": "approved",
-    "review": "acc4c8b1eccd1c47c8317253067350ed9433261c41be74b6cde05123800e3680",
+    "review": "b8bd71c47132e479e514fc6f33b428047e57f22869a6d6f3f9007a6918f77975",
     "paragraphs": [
-      "Pasar página"
+      "Página"
     ]
   },
   "boot.42a5b8": {
@@ -1034,9 +1034,9 @@
   "boot.42a5c4": {
     "source": "a99b9e1481eb7893d7f54bb0bd35f1b3f82f289bc9604dd417819ca58cd14ade",
     "state": "approved",
-    "review": "07df5640ee0e8ef7de0f7f5dffb94d2ba2dad308aa84847f8545e519c2ab2bcf",
+    "review": "3e487f007d8b71a779cb97cf7f21f5830882fe7dc6938066c08fc8a554da7a5a",
     "paragraphs": [
-      "Descartar"
+      "Tirar"
     ]
   },
   "boot.42a5cc": {
@@ -1138,9 +1138,9 @@
   "boot.42a658": {
     "source": "b31e4e0727220c53f2c636d4cd3a18562e7ce20ea9d9578a7eb97d377e3800e7",
     "state": "approved",
-    "review": "2d91eef2630514bfc22c0a9854a02596066a6c6d8e0404f3d6caf39204d23155",
+    "review": "0e9846364ce920d4c5b4497167dabbc2b28e1700258d22636853ee3961df4b50",
     "paragraphs": [
-      "Cambiar datos"
+      "Datos"
     ]
   },
   "boot.42a664": {
@@ -1250,17 +1250,17 @@
   "boot.42a730": {
     "source": "0db3408d478e23bf77ccd855689d4c373143b8b9d1b34bf216fbea1b1f488d62",
     "state": "approved",
-    "review": "4979bcb5158961d8857353dc6d8c6e22bea567472e1a4355150badd4517a7c8f",
+    "review": "2ab937bb274b8e7cef47f90712b330bdd14ace80af575192106740b704d81e39",
     "paragraphs": [
-      "Elegir objeto"
+      "Elegir"
     ]
   },
   "boot.42a740": {
     "source": "fab7974fd08b76663e4b5af3336622d8768b5c956c237d8ae9663d22aa807ccb",
     "state": "approved",
-    "review": "bb3879608092fba9bb26bfe685dbeb149296670632972fcf1ec666bc40876481",
+    "review": "dc708afc6d031378066189db2f3326a318936f31db3a7e44f6bdc8c9ef47448d",
     "paragraphs": [
-      "Elegir cantidad"
+      "Cantidad"
     ]
   },
   "boot.42a74c": {
@@ -1306,9 +1306,9 @@
   "boot.42aae4": {
     "source": "48b4b91f09745a82d1a057008cc34834e246385630e9cb2d344ec8a8e75dd4f2",
     "state": "approved",
-    "review": "e036bbee272d2bb910195586a4d4a47e35f02a420a3c3777324b30c20a882a7b",
+    "review": "dbb692f3b7b4d66a4ea463ef2ffcac5da99640aec86d7547ab1e3db9351efc31",
     "paragraphs": [
-      "Canjear por categoría"
+      "Canjear por tipo"
     ]
   },
   "boot.42aafc": {

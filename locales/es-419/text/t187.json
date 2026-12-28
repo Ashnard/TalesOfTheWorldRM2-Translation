@@ -274,25 +274,25 @@
   "boot.4367a8": {
     "source": "0ccb3177cb88ce7dffc25439adbc3b1cfdbaacfbcde849b97a73b9db74e96b53",
     "state": "approved",
-    "review": "d5e4b802bde328ab6b02d7c573c0fd8fc69bc927a219423dda4bdd88b4ab7669",
+    "review": "201b5a84ffb4dbfacf7ce18915dcfec9b7492fcf177a249ea1f223338b3e216d",
     "paragraphs": [
-      "Ficha del objetivo"
+      "Info objetivo"
     ]
   },
   "boot.4367b8": {
     "source": "a9383d449a5ab043d10331c7cf27ce6399e2abc0d54d097879900571a5cd0f16",
     "state": "approved",
-    "review": "11e2150277e7c7d7b481a24063f5f2c92e39aa8c28e4023e11769f176451ebf5",
+    "review": "b51f9d7149232cb702285e9d49d45382e2fa0431cc8481af4a657832384150cf",
     "paragraphs": [
-      "Reglas de misión"
+      "Reglas"
     ]
   },
   "boot.4367c8": {
     "source": "b2c78023cb081abe4447de40af41b661ed6b394d0a4e1cfb0c1765e93cc6fd88",
     "state": "approved",
-    "review": "34d96186cad6cb4f3a26ec314bf00b091e79f59348949d45f5b5b06844ccd672",
+    "review": "0ee5f0087ac33e9b4043a8a54f9b290045a21229356b8bef1f13d9660a0a18b7",
     "paragraphs": [
-      "Registros"
+      "Marcas"
     ]
   },
   "boot.4367d4": {
@@ -354,25 +354,25 @@
   "boot.4368fc": {
     "source": "1bcbbeb90adccdcea0117b82c5dc5a199ed693421c9f90e58a8f4e29d9573851",
     "state": "approved",
-    "review": "6bc7ae439edeb60a7b957ff349618ad648bac8e54b8044ee0e78dfe470391ca1",
+    "review": "5462b446a0a93bcfb22fd5a7051360997348a3c1b8f390c20554786e1ad1b245",
     "paragraphs": [
-      "Pasar hoja"
+      "Página"
     ]
   },
   "boot.436908": {
     "source": "fd7846ee16cb0ae5f5234f540ed0c0ed13f7907bed55b9806ac3e06c620dd2fc",
     "state": "approved",
-    "review": "02253c90ffcbe65a7cd0e9e22977f312d92979aee3371218db7773273ed40815",
+    "review": "177ed6da0a4db4f714aac1674345a8c0bee6462863462fa0d20a0eeb8ba3d1dd",
     "paragraphs": [
-      "Aceptar"
+      "OK"
     ]
   },
   "boot.436910": {
     "source": "7db3c28ef4e4e5776c838ecd5c4cb9c5efa6e03fbb0e5ca9723c7c57695ffc46",
     "state": "approved",
-    "review": "2fc868d738e1a7ddb7108282d2f637ff6e013bce810a2de8d4402e86808871f1",
+    "review": "f10e388af175c747691a8bad046e52329d3155deb90c158d5d67ed325aec01c8",
     "paragraphs": [
-      "Volver"
+      "Salir"
     ]
   },
   "boot.436930": {
@@ -386,9 +386,9 @@
   "boot.436938": {
     "source": "5ec558b2a2cc7439fd2261886893d6f0a693cdbc8a8368c5ad9714e5e65ba057",
     "state": "approved",
-    "review": "b11c6824d52880a305f0f81f52b4558879ef1477bb853414db7ad93548bf9834",
+    "review": "63a50e017ef65dd298822537532127f685641c07d380af4b28e68189e8842502",
     "paragraphs": [
-      "No"
+      "-"
     ]
   },
   "boot.43693c": {
@@ -402,25 +402,25 @@
   "boot.436950": {
     "source": "d780270d9c14096d88e42915ee4a3730779da1ec1653ba32e31312b389518e02",
     "state": "approved",
-    "review": "11c0f5fed25a00db53eb43a04293251f0f10881792bd297d3a48b4ecdc49d07d",
+    "review": "f4b81d1fec445cfd8851aa9f1eff21742c48e6403ec6e9f2cc2fded4f2e35d02",
     "paragraphs": [
-      "Regla"
+      "Ley"
     ]
   },
   "boot.436958": {
     "source": "83502d04257892a1f05ac5cded0833fb27e32f2a6e1a6e597ef7ccebf3249ed1",
     "state": "approved",
-    "review": "0a5a5a0f2432e8cd9e54b7ef07bcd93c5400db762c5dfb8db55ac5cadf0a0f09",
+    "review": "ccc0acee5b75e543a4983a40bff9ce201b869f30b47ae557a999307b53e6b68e",
     "paragraphs": [
-      "Cupo"
+      "Máx"
     ]
   },
   "boot.436960": {
     "source": "9f71d60f9440e2a6c5f8a31ce67cb38f0a3a8fb1d94cb5445ed2a8b3c5a7f2c5",
     "state": "approved",
-    "review": "2758e45c3f571e084ffaeafdcd608949892e1e5d4a5af36fe06420dc688a87d8",
+    "review": "3ccd1cf1a7b2625425cb49cff620d9ae926c2a36500371c14be535981d25b883",
     "paragraphs": [
-      "Objetivo"
+      "Blanco"
     ]
   },
   "boot.43696c": {
@@ -482,9 +482,9 @@
   "boot.42077c": {
     "source": "35152fb55bce35cfdbde97dddf25c0490edae3ebe7f59ecd107836f20bdbb2d3",
     "state": "approved",
-    "review": "a2f99fd9f8dd40ef8319ab03f5cd6d16dc792deeb32c6a64636bb2de3717f097",
+    "review": "1e8984e286ffe69136c3ac78a8f50a311f6102c41bbfda6c37abb985a628a67c",
     "paragraphs": [
-      "Volver"
+      "Atrás"
     ]
   },
   "boot.420794": {
@@ -1178,9 +1178,9 @@
   "boot.4289f4": {
     "source": "650c5be7cfe8ed05a248335da60489b0335fb6de8205e71208c55fc597af25bd",
     "state": "approved",
-    "review": "76f88133d680ffcede8a00d0e9667b0c77b4c53a12d0b4210bf904b6624ddf55",
+    "review": "47189b9ef324e5e9a72619f710c116d4c09f3f6306a0451c7677be72ae49ef4e",
     "paragraphs": [
-      "Grado necesario"
+      "Grado mínimo"
     ]
   },
   "boot.428a04": {
@@ -1258,9 +1258,9 @@
   "boot.428c1c": {
     "source": "c61d30c0c69f4e46e16ec9a7c802cfb6d504802e542713d1a3b6448dd36c3df4",
     "state": "approved",
-    "review": "a4ea47484cfcf4c892f685f82e1bc72540ab1b643cc8cde4942e4d6183d1785a",
+    "review": "d3cdb15554130963242e31a38d4ad499560056ee375d5d0c720092508b57c8a8",
     "paragraphs": [
-      "Comprar por categoría"
+      "Comprar por tipo"
     ]
   },
   "boot.428c34": {
@@ -1322,9 +1322,9 @@
   "boot.428cb8": {
     "source": "c21f3af52542c331cfbbdc415bebbba7fd2178fc0c44f04593f1ea646ba07276",
     "state": "approved",
-    "review": "66a648cb98bfb41e0698138a9958e634d93a79946c4ab51603ed5ae0e2a69162",
+    "review": "dd0676c1589f45c2d82923506b844389eff3e789f6327a99849486ce47d83522",
     "paragraphs": [
-      "Puntos de grado"
+      "Puntos grado"
     ]
   },
   "boot.428ccc": {
@@ -1370,9 +1370,9 @@
   "boot.428d24": {
     "source": "ea4662260fd3d04864f3411c7f5e94c73a72c67992e836639787b0017a59ccd0",
     "state": "approved",
-    "review": "201e3c7b3be1fc06d6002815b96eebbfdf76f1e7baa596550d6a1404f30682bf",
+    "review": "d3dcdd64d7064c223f111353f42097171d992251a100c74c518f5fc0727aa570",
     "paragraphs": [
-      "Repetir misiones"
+      "Repetir misión"
     ]
   },
   "boot.428d34": {
@@ -1394,9 +1394,9 @@
   "boot.428d48": {
     "source": "27d45a172fa9f4425bd396e0e6379726261f30600c3d9757dc4f9f872db05ab1",
     "state": "approved",
-    "review": "498e1a5fe6f81a4c5ef4980664844bf024b3114c7d881c9c8653068ace312562",
+    "review": "0e8d314cc735ad6ef09c5ed2bbdc09644c0aafc95917868cade1db592aa302eb",
     "paragraphs": [
-      "Misiones probadas"
+      "Probadas"
     ]
   },
   "boot.428d50": {

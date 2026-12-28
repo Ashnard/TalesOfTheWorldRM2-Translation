@@ -6,6 +6,25 @@ El usuario aprobó el piloto de 120 entradas del commit `1cbcb44` y autorizó in
 la fase 4 con agentes en paralelo. Mantener el tono y los términos del piloto para
 dar continuidad a la traducción. La publicación requiere autorización aparte.
 
+## Fase 6 (QA en emulador)
+
+- Los nombres de objeto/receta que se muestran en las listas de dos columnas de
+  la bolsa se limitan a ≤194 unidades (el límite real del widget es ~196; el
+  valor 230 de fichas/tiendas no aplica ahí). Se corrigieron 64 nombres y sus
+  duplicados de lectura/receta.
+- El lector de sinopsis del juego inserta un hueco tras el carácter 25 de cada
+  línea de `recap`: el render envuelve los recaps a ≤25 caracteres y se
+  mantiene el límite de 128 líneas (se condensaron 5 recaps largos).
+- Los prompts de botón de 128×24 usan textos que caben en su posición fija
+  (`OK`, `Página`, `Salir`); los de 256×24 usan `Atrás`; las etiquetas de una
+  línea se ajustaron al ancho real medido en captura (p. ej. `Puntos grado`,
+  `Info objetivo`, `Reglas`, `Marcas`, `Ley`, `Máx`).
+- El prefijo de efecto de objeto de 14 bytes usa `Grupo entero: ` (14 bytes con
+  espacio final); cualquier prefijo de esa familia no puede superar 14 bytes.
+- Los falsos positivos de QA se documentan en `docs/es-419/fase6.md`
+  (fragmento de fondo `.mester` en `class_change`, `章` D16, diálogo de
+  firmware en guardado, `???` de dificultad, cadenas originales).
+
 ## English baseline
 
 The user's rulings, newest last. If a later decision replaces one, mark the old one "replaced by D<n>".

@@ -2,9 +2,9 @@
   "boot.411cdc": {
     "source": "841fa7da6e7aa6ead894a73e99e21b35927e8757e9e7e705b0db2c68608581a2",
     "state": "approved",
-    "review": "f31e411ffa64fa8bd76122c72da146fb6b84a871252a5070335325928abc2187",
+    "review": "a9fbbe108273d5dbc8998dc5a4d3613c6d45e898d3e932c74012ea741e977a8f",
     "paragraphs": [
-      "Batalla final 1 - Shiina"
+      "Final 1 - Shiina"
     ]
   },
   "boot.411cf0": {
@@ -18,9 +18,9 @@
   "boot.411d14": {
     "source": "a0a726aa9750142017ebadbc2c4c9507e3ff325f0243cdec2caeab0e913057d3",
     "state": "approved",
-    "review": "7293660d9f39ea641957f3241cd4c9e599433365f47e737467a91b8ce27a752e",
+    "review": "6acdc253eb1443389d2a0a6b11984cf2071e462216cb3535ee8115c7defcba4e",
     "paragraphs": [
-      "Batalla final 2 - Shiina"
+      "Final 2 - Shiina"
     ]
   },
   "boot.411d28": {
@@ -34,9 +34,9 @@
   "boot.411d4c": {
     "source": "17446ed2b85f3fd79a9836da355aec45d1c0e0e1bbc530744b2a0bb4ea307ccb",
     "state": "approved",
-    "review": "2ecd97270214e6d6c94a12348033aaa57ffb7ee350b371555fe75274bcde589a",
+    "review": "19fb90f4549d8f0a9b434a3fd04beb4e4f6fc6422b102a4c5adff22ccb601a62",
     "paragraphs": [
-      "Batalla 1 - Sakuraba"
+      "Pelea 1 - Sakuraba"
     ]
   },
   "boot.411d60": {
@@ -50,9 +50,9 @@
   "boot.411d88": {
     "source": "ffa41134713d497d57ff96dc737df27de2b2558fdcb963163b6b8fa59c8474c5",
     "state": "approved",
-    "review": "abe9136819c21f5ad2cb78cc15785aa0fb5a223dcb865fd01e1fccfcfbb57758",
+    "review": "19a9e18c5cc4d270b7bc6aff6ae8be8fc419fa72a336b35f5cb9d1342ec0d14e",
     "paragraphs": [
-      "Batalla 2 - Sakuraba"
+      "Pelea 2 - Sakuraba"
     ]
   },
   "boot.411d9c": {
@@ -114,9 +114,9 @@
   "boot.411e64": {
     "source": "f9a1a9a68e5590cec02bcded521e6887e7f7d4d35a814ae6a12cd6f50af8f194",
     "state": "approved",
-    "review": "dc3297101176a85ca5c54cad93f9431209a20e0193c598397c9bda20db594a54",
+    "review": "b31f79422dbef34833508d865e4bc67b06b318f6ffe467b8f8ccae1fe84ae672",
     "paragraphs": [
-      "Selección de sonido"
+      "Elegir sonido"
     ]
   },
   "boot.411e7c": {
@@ -130,9 +130,9 @@
   "boot.411ea8": {
     "source": "05384c3ccbcf5f12227b6cc692aa7af8f326744a25df9e8a57dd0226ad4a8976",
     "state": "approved",
-    "review": "274f36cea06d27b09c7898ee7fd988d9308600569dfedcc8d9eaed1cedd77741",
+    "review": "09e6aa7b9ae0804b8baf43232b455b6d7828b65681bc3c47de97064d6a000f36",
     "paragraphs": [
-      "Elegir batalla final 1"
+      "Elegir final 1"
     ]
   },
   "boot.411ec0": {
@@ -146,9 +146,9 @@
   "boot.411ee8": {
     "source": "d195267e9b9227b82c41a625bef54044f978c0051ea6da33bd0aee38a338b7ea",
     "state": "approved",
-    "review": "662eceda745ea24121d7dee7c74cb8c6ba2bd1f928755a05dc0a6fd79816fe73",
+    "review": "78457cf4db2446ddbaf2d76eb157307e010f614b3e9929670fc76c897cd660e0",
     "paragraphs": [
-      "Elegir batalla final 2"
+      "Elegir final 2"
     ]
   },
   "boot.411f00": {

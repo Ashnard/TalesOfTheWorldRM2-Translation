@@ -117,7 +117,11 @@ def render(entry, group, row):
     units, _ = fit.limit(entry, group)
     if group == "guide_body":
         units = min(units, 300)
-    value = "".join(x if x in ("\n", "$p", "#") else wrap(x, units, fit.CHAR_LIMIT.get(group))
+    chars = fit.CHAR_LIMIT.get(group)
+    if group == "recap":
+        # The synopsis reader injects a gap after the 25th character of a line.
+        chars = 25
+    value = "".join(x if x in ("\n", "$p", "#") else wrap(x, units, chars)
                     for x in re.split(r"(\n|\$p|#)", raw))
     if group == "recap":
         value = value.rstrip("\n") + "\n"

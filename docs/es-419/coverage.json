@@ -1,0 +1,244 @@
+{
+  "logs": 67,
+  "strings_logged": 2574,
+  "seen": 1821,
+  "total": 32018,
+  "by_group": {
+    "arena_name": {
+      "seen": 3,
+      "total": 198
+    },
+    "arena_text": {
+      "seen": 1,
+      "total": 158
+    },
+    "arte_name": {
+      "seen": 66,
+      "total": 819
+    },
+    "arte_text": {
+      "seen": 1,
+      "total": 627
+    },
+    "choice": {
+      "seen": 7,
+      "total": 306
+    },
+    "creation_class": {
+      "seen": 11,
+      "total": 15
+    },
+    "creation_label": {
+      "seen": 0,
+      "total": 3
+    },
+    "credits": {
+      "seen": 133,
+      "total": 378
+    },
+    "dialogue": {
+      "seen": 42,
+      "total": 13575
+    },
+    "enemy_name": {
+      "seen": 38,
+      "total": 233
+    },
+    "field_128x24_10": {
+      "seen": 0,
+      "total": 1
+    },
+    "field_128x24_12": {
+      "seen": 60,
+      "total": 61
+    },
+    "field_128x24_14": {
+      "seen": 1,
+      "total": 1
+    },
+    "field_192x24_10": {
+      "seen": 4,
+      "total": 4
+    },
+    "field_192x24_12": {
+      "seen": 34,
+      "total": 37
+    },
+    "field_192x24_14": {
+      "seen": 8,
+      "total": 17
+    },
+    "field_192x32_12": {
+      "seen": 3,
+      "total": 4
+    },
+    "field_192x32_8": {
+      "seen": 1,
+      "total": 1
+    },
+    "field_192x40_12": {
+      "seen": 18,
+      "total": 19
+    },
+    "field_256x24_12": {
+      "seen": 104,
+      "total": 152
+    },
+    "field_256x24_14": {
+      "seen": 1,
+      "total": 1
+    },
+    "field_256x32_12": {
+      "seen": 27,
+      "total": 28
+    },
+    "field_320x24_12": {
+      "seen": 20,
+      "total": 26
+    },
+    "field_384x32_12": {
+      "seen": 5,
+      "total": 5
+    },
+    "field_448x24_12": {
+      "seen": 4,
+      "total": 4
+    },
+    "field_448x24_16": {
+      "seen": 1,
+      "total": 1
+    },
+    "field_512x24_12": {
+      "seen": 3,
+      "total": 7
+    },
+    "field_512x24_13": {
+      "seen": 0,
+      "total": 23
+    },
+    "field_512x24_14": {
+      "seen": 1,
+      "total": 1
+    },
+    "field_512x32_12": {
+      "seen": 13,
+      "total": 17
+    },
+    "field_64x24_12": {
+      "seen": 6,
+      "total": 6
+    },
+    "guide_body": {
+      "seen": 1,
+      "total": 144
+    },
+    "guide_title": {
+      "seen": 67,
+      "total": 186
+    },
+    "item_name": {
+      "seen": 470,
+      "total": 3022
+    },
+    "item_text": {
+      "seen": 165,
+      "total": 2027
+    },
+    "label": {
+      "seen": 5,
+      "total": 42
+    },
+    "music": {
+      "seen": 0,
+      "total": 48
+    },
+    "name": {
+      "seen": 35,
+      "total": 154
+    },
+    "notice": {
+      "seen": 1,
+      "total": 88
+    },
+    "own": {
+      "seen": 175,
+      "total": 1525
+    },
+    "place": {
+      "seen": 5,
+      "total": 291
+    },
+    "puzzle_list": {
+      "seen": 2,
+      "total": 14
+    },
+    "puzzle_place": {
+      "seen": 3,
+      "total": 14
+    },
+    "puzzle_prompt": {
+      "seen": 1,
+      "total": 2
+    },
+    "qsummary": {
+      "seen": 1,
+      "total": 224
+    },
+    "quest_category": {
+      "seen": 41,
+      "total": 389
+    },
+    "quest_client": {
+      "seen": 120,
+      "total": 474
+    },
+    "quest_place": {
+      "seen": 0,
+      "total": 442
+    },
+    "quest_title": {
+      "seen": 4,
+      "total": 474
+    },
+    "recap": {
+      "seen": 24,
+      "total": 71
+    },
+    "recap_title": {
+      "seen": 24,
+      "total": 71
+    },
+    "skit_list": {
+      "seen": 17,
+      "total": 118
+    },
+    "skit_title": {
+      "seen": 1,
+      "total": 490
+    },
+    "speaker": {
+      "seen": 26,
+      "total": 67
+    },
+    "tactic_name": {
+      "seen": 6,
+      "total": 57
+    },
+    "tactic_text": {
+      "seen": 5,
+      "total": 52
+    },
+    "title_name": {
+      "seen": 3,
+      "total": 40
+    },
+    "title_text": {
+      "seen": 1,
+      "total": 66
+    },
+    "window": {
+      "seen": 2,
+      "total": 4698
+    }
+  }
+}

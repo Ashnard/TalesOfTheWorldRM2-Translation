@@ -42,9 +42,9 @@
   "guide.013b": {
     "source": "bd230c27fc3fc1938dfa8560bdc458e33531a7741005b88c56ac1b7e1aeabb88",
     "state": "approved",
-    "review": "af032bd091e845e7e0d058da471eb42db9ac660170f97465599247412bd10fe0",
+    "review": "522622aed577e72eac8cf4e19dbb2af4f1e5808fbad7f073c028830343d9e726",
     "paragraphs": [
-      "\"Botella curativa\": cura estados alterados. \"Botella de anulación\": quita cambios de estado. Son objetos que curan alteraciones o fortalecen al grupo.",
+      "\"Botella curativa\": cura estados alterados. \"Botella anuladora\": quita cambios de estado. Son objetos que curan alteraciones o fortalecen al grupo.",
       "Los estados alterados y los cambios de estado afectan mucho al combate, así que las botellas son muy útiles como medio de curación o recuperación."
     ]
   },
