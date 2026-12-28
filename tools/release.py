@@ -180,6 +180,8 @@ def make_zip(patches, zpath, version):
         return "\n".join((f"{Path(p[i]).name}: " if many else "") + "{:,} bytes, CRC32 {}, SHA-1 {}".format(*sums(p[i]))
                          for p in images())
     text = (ROOT / ZIP_README).read_text(encoding="utf-8")
+    # The ZIP holds no screenshots or source tree: drop the gallery section from its README.
+    text = re.sub(r"(?ms)^## Screenshots\n.*?(?=^## )", "", text)
     text = text.replace("{VERSION}", version).replace("{BASE}", ids(0)).replace("{PATCHED}", ids(1))
     # gloria's {BASE_SHA1} shipped raw; yggdra's own release.py filled @PATCH@ tokens, which would ship raw here
     if left := sorted(set(re.findall(r"\{[A-Z][A-Z0-9_]*\}|@[A-Z][A-Z0-9_]*@", text))):

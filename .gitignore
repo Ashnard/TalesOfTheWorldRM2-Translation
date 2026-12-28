@@ -32,6 +32,23 @@ evidence/private/
 !tools/asm/
 !tools/emu-config/
 
-# skill is installed from skills-lock.json
-.agents/
-.claude/skills
+# Agent working files (kept local)
+/.agents/
+/.claude/
+/.codex/
+/.opencode/
+/AGENTS.md
+/CLAUDE.md
+/skills-lock.json
+/PLAN.md
+/docs/status.*
+/docs/decisions.md
+/docs/finish-plan.md
+/docs/polish.md
+/docs/skill-gotchas.md
+/docs/translator-brief.md
+/docs/style-reference.md
+/docs/synopsis.md
+/docs/pilot/
+/docs/re/debug.md
+/docs/screenshots/README.md

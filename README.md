@@ -1,39 +1,101 @@
-# Tales of the World: Radiant Mythology 2 — English translation
+# Tales of the World: Radiant Mythology 2 — English translation (PSP)
 
-Unofficial English fan translation of **Tales of the World: Radiant Mythology 2** (PSP, Namco Bandai Games, 2009, ULJS00175, version 1.01). Patch version **1.0**.
+An unofficial English fan translation of **Tales of the World: Radiant Mythology 2**, a 3D action RPG crossover released for the
+PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, items, artes, redrawn textures and subtitles for
+the voiced movies are all in English.
 
-The ZIP contains the xdelta3 patch and this README. You need your own copy of the game.
+**Patch version 1.0** · Japanese disc: `ULJS00175` (v1.01) · Tested emulator: PPSSPP 2.0.2
 
-## Requirements
+## Screenshots
 
-- Your own clean Japanese disc dump: **1,066,598,400 bytes**, CRC32 `9B3ED950`, MD5 `d9d7e0b0c0362a365f08e68163265a77`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-- **xdelta3** installed separately and available on your command line.
-- A PSP emulator or PSP. The build was tested in **PPSSPP**; real PSP hardware was not available for testing.
+| | | |
+|:-:|:-:|:-:|
+| ![Title screen](docs/screenshots/01_title.png) | ![Story dialogue with Philia](docs/screenshots/02_story.png) | ![Item menu](docs/screenshots/03_menu.png) |
+| ![Battle against Otaota](docs/screenshots/04_battle.png) | | |
 
-## Patch
+## How to play
 
-Extract the ZIP into the folder containing your Japanese ISO. Open a terminal there and run the following command, adjusting the input filename if needed. Use a new file for the output.
+You need your own clean dump of the Japanese game. No patched disc image is included here.
 
+1. Get the release ZIP (`TalesOfTheWorldRM2_EN_v1.0.zip`) and extract it. It contains the patch and this README.
+2. Check your Japanese ISO against these values:
+   - **Size:** 1,066,598,400 bytes
+   - **CRC32:** `9B3ED950`
+   - **MD5:** `d9d7e0b0c0362a365f08e68163265a77`
+   - **SHA-1:** `02ca9a344c7e76d080bc110aaad9447248bbf220`
+3. Install [xdelta3](https://github.com/jmacd/xdelta) and make sure it is on your command line.
+4. Open a terminal in the folder containing your Japanese ISO and run the command below, adjusting the input filename if
+   needed. Use a new file for the output.
+
+   ```
+   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0.xdelta tow_rm2_en.iso
+   ```
+
+5. Verify the patched image before playing:
+   - **Size:** 1,076,488,192 bytes
+   - **CRC32:** `E8E004B5`
+   - **MD5:** `7c79cf28e35d88d9bec8a8309b7189b9`
+   - **SHA-1:** `fa4032ebee6154f20a1fca90f50c7ed418fc5846`
+6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
+   start a new game.
+
+Keep your original dump untouched. Do not patch an already patched ISO or stack patches. In-game saves from the original
+Japanese release may not carry over after patching, and emulator savestates are tied to the emulator version. Start a new
+game on the patched image.
+
+## About the game
+
+*Tales of the World: Radiant Mythology 2* is an action RPG set in the world of Granide. You create a silent hero (boy or
+girl) who falls from the sky onto the guild ship Van Eltia, joins the guild and takes on quests while meeting characters
+from across the *Tales* series. Explore towns and dungeons, change classes, craft items, gather party members and follow
+the story through skits, quests and voiced cutscenes.
+
+The original game was Japan-only and has Japanese voice audio. This patch adds an English script and English subtitles
+for the voiced movies.
+
+## What's translated
+
+- All 32,018 script strings: main story, skits, side quests, Game Show episodes, NPC and map dialogue, quests, menus,
+  items, artes, titles, enemies, tutorials, system text and staff credits.
+- Text drawn into textures: common menu headers, puzzle help pages, the "Meanwhile" card, Golden Victory banners and the
+  mercenary card artwork.
+- English subtitles burned into the six voiced movies (`ev0012`, `ev0013`, `ev0709`, `ev2811`, `ev3002`, `ev3003`),
+  including the "One month later" card in the epilogue.
+- Names, artes and terms follow the official English *Tales* releases where they exist; honorifics are dropped and names
+  are in Western order.
+- The opening song movie is left as it is in the original game.
+
+## Known issues and notes
+
+- A rare loading-race crash with the forest monster `bst020` also happens with the original disc under emulation. It
+  depends on timing and is not a translation change.
+- A debug-only crash after jumping from the developers' chapter menu to chapter 28 is a limitation of the chapter-warp
+  debug tool, not normal play.
+- The patch was tested in PPSSPP only; real PSP hardware was not available for testing. PPSSPP uses its own stand-in for
+  the PSP system font, so text spacing on hardware may differ slightly.
+
+## Building from source
+
+From the repository root, put your clean Japanese ISO at `iso/Tales of the World Radiant Mythology 2 (JPN).iso` and use
+Python 3.12 or newer.
+
+```sh
+python -X utf8 tools/check.py    # run the checks and tests
+python -X utf8 tools/build.py    # write build/tow_rm2_en.iso
 ```
-xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0.xdelta tow_rm2_en.iso
-```
 
-Verify the new image before playing. It should be **1,076,488,192 bytes**, CRC32 `E8E004B5`, MD5 `7c79cf28e35d88d9bec8a8309b7189b9`, SHA-1 `fa4032ebee6154f20a1fca90f50c7ed418fc5846`. Keep the original dump untouched.
+The English script is in `script/`, redrawn textures in `gfx/`, and technical notes in `docs/re/`.
 
-## What is translated
+## Credits
 
-- Every one of the 32,018 script strings: main story, skits, side quests, Game Show episodes, NPC and map dialogue, quests, menus, items, artes, titles, enemies, tutorials, system text and credits.
-- Redrawn English textures: common menu headers, puzzle help pages, the "Meanwhile" card, Golden Victory banners, and the mercenary card artwork.
-- English subtitles burned into the six voiced movies (`ev0012`, `ev0013`, `ev0709`, `ev2811`, `ev3002`, `ev3003`), including the English "One month later" card in the epilogue. The opening song movie is left unchanged (ruling D10).
-- Speech bubbles, names, quest text and credits follow the official English Tales names where they exist; honorifics are dropped and names are in Western order.
+- **Translation and hacking:** [Ashnard](https://github.com/Ashnard)
+- **Original game:** Alfa System and Namco Bandai Games
+- **Original character designs:** Mutsumi Inomata and Kōsuke Fujishima
+- **Fonts used in redrawn graphics:** Liberation Sans, Barlow Condensed and Bangers (SIL OFL 1.1)
 
-## Notes and known issues
+This is an unofficial fan project, not affiliated with or endorsed by Bandai Namco or the other rights holders. The game,
+its characters and its artwork belong to their owners. The tools and the English translation are available under the MIT
+License (see `LICENSE`); that licence does not cover the game or its artwork. Please do not share patched disc images.
 
-- Save from the original Japanese release may not carry over after patching; start a new game with the patched image.
-- A rare loading-race crash with the forest monster `bst020` was also observed with the original disc under emulation; the debug tour retries it. It is not a translation change.
-- A debug-only crash after jumping from the developers' chapter menu to chapter 28 is a limitation of the debug tool, not normal play.
-- The translation was produced with AI assistance (Claude by Anthropic) and checked with automated text/width/QA gates, read-only review passes and emulator screenshots.
-
-## Repository / tooling
-
-The source repository includes the extraction/insertion tools, review records (`docs/`), and the full check pipeline (`python -X utf8 tools/check.py`). Tools are MIT-licensed (see `LICENSE`); the game and its original text belong to their respective owners. This project is not affiliated with Bandai Namco.
+*Made with AI:* the translation, tools and redrawn graphics were created with Anthropic's Claude under human direction and
+checked with automated text, width and emulator QA passes. No human Japanese-speaking review was completed.
