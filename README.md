@@ -2,6 +2,8 @@
 
 Unofficial English fan translation of **Tales of the World: Radiant Mythology 2** (PSP, Namco Bandai Games, 2009, ULJS00175, version 1.01). Patch version **1.0**.
 
+This repository hosts two translations in separate branches: **English 1.0** on `main` (this branch) and **Latin American Spanish** on [`es`](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es) (beta `v1.0-beta.1`). Release downloads: [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases).
+
 The ZIP contains the xdelta3 patch and this README. You need your own copy of the game.
 
 ## Requirements
