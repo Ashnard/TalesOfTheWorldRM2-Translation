@@ -102,8 +102,13 @@ def main():
     ap.add_argument("--out")
     ap.add_argument("--lang", choices=["en", "es-419"], default="en")
     ap.add_argument("--preview", action="store_true", help="incomplete Spanish with original Japanese assets")
+    ap.add_argument("--media-preview", action="store_true", help="incomplete Spanish with localized graphics and movies")
     ap.add_argument("--font-probe", action="store_true", help="Spanish font test ISO, original movies")
     a = ap.parse_args()
+    if a.media_preview:
+        if a.preview or a.lang != "es-419":
+            ap.error("--media-preview requires --lang es-419 without --preview")
+        a.preview = True
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
     sub = text.Insert(entries, marker) if a.marker else text.Insert(entries)
@@ -134,9 +139,11 @@ def main():
             # None preserves original bytes, including explicitly retained text.
             sub = text.Insert(entries, lambda e: lines.get(e["id"]))
             a.out = ROOT / "build" / ("preview_es419.iso" if a.preview else "tow_rm2_es419.iso")
-            if not a.preview:
+            if a.media_preview:
+                a.out = ROOT / "build/media_preview_es419.iso"
+            if not a.preview or a.media_preview:
                 es419.media()
-    original_media = es and (a.preview or a.marker)
+    original_media = es and ((a.preview and not a.media_preview) or a.marker)
     new = changed_files(sub, movies=not (a.font_probe or original_media),
                         graphics=not original_media, es=es or a.font_probe)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}

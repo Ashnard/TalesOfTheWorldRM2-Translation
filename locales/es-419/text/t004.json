@@ -634,9 +634,9 @@
   "boot.430734": {
     "source": "b369ef03cc54b46ccfa39b1890d74b94779df42929f84afb765f30a7e534aa3e",
     "state": "approved",
-    "review": "f10ac1ed389644f9d30f5a4903052f4948701fdda99cee49395c2e41c641e5fe",
+    "review": "01d289f30dd21b4a5f82964dab9c6956ab1ac09d32855fa722da3a2ea570f140",
     "paragraphs": [
-      "[Bonos de finalización] Al reanudar el juego desde una partida creada después de terminar la historia, se añaden los siguientes bonos."
+      "[Bonos de finalización] Al reanudar una partida creada tras el final, obtienes estos bonos."
     ]
   },
   "boot.430794": {

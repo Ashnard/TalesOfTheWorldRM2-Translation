@@ -1,4 +1,4 @@
-"""Burn English subtitles into the voiced movies (PSMF/PMF, H.264 + ATRAC3+).
+"""Burn subtitles into the voiced movies (PSMF/PMF, H.264 + ATRAC3+).
 
     python -X utf8 tools/pmf_sub.py build ev0012 [ev0013 ...]
     python -X utf8 tools/pmf_sub.py build-all
@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FFMPEG = ROOT / "tools/ffmpeg/ffmpeg.exe"
 FFPROBE = ROOT / "tools/ffmpeg/ffprobe.exe"
 SUBS = ROOT / "gfx/movie_subs"
+MONTH_CARD = "One month later"
 WORK = ROOT / "work/movie"
 IN = WORK / "in"
 OUT = WORK / "out"
@@ -169,9 +170,9 @@ def encode(movie, orig, ass, bitrate_kbps, raw_path):
     frames, keys = ffprobe_frames(orig)
     plog = TMP / f"{movie}_2pass"
     vf = f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir=fonts"
-    if movie == "ev3003":  # replace the baked Japanese title card (frames 0-194) with English
+    if movie == "ev3003":  # replace the baked Japanese title card (frames 0-194)
         vf = ("drawbox=x=110:y=88:w=260:h=82:color=black:t=fill:enable='lt(t,6.5)',"
-              "drawtext=fontfile=fonts/LiberationSans-Regular.ttf:text='One month later':"
+              f"drawtext=fontfile=fonts/LiberationSans-Regular.ttf:text='{MONTH_CARD}':"
               "fontcolor=white:fontsize=36:x=(w-text_w)/2:y=(h-text_h)/2-6:enable='lt(t,6.5)',"
               + vf)
     common = [

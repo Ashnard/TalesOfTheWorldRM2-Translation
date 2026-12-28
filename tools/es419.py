@@ -157,6 +157,7 @@ def media():
     import pmf_sub
     gfx.GFX = HOME / "gfx"
     pmf_sub.SUBS = gfx.GFX / "movie_subs"
+    pmf_sub.MONTH_CARD = "Un mes después"
     pmf_sub.WORK = WORK / "movie"
     pmf_sub.IN, pmf_sub.OUT, pmf_sub.TMP = (pmf_sub.WORK / n for n in ("in", "out", "tmp"))
     files = [gfx.GFX / Path(p).name for p in gfx.MEMBERS.values()] + [gfx.GFX / "common.png"]

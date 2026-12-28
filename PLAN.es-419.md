@@ -60,7 +60,7 @@ Adaptar las reglas de voz de `glossary.md` y `docs/translator-brief.md` con la
 **Salida.** Entregar ejemplos comparados, capturas y términos dudosos para aprobación del
 usuario antes de traducir en serie. Registrar decisiones y motivos en `docs/es-419/`.
 
-## 4. Traducción y revisión · en curso
+## 4. Traducción y revisión · completada
 
 Ver [avance y pendientes](docs/es-419/fase4.md).
 
@@ -72,7 +72,7 @@ Revisar los 46 conjuntos narrativos y volver a revisar cada corrección importan
 **Salida.** Los 32 018 IDs tienen traducción revisada o una excepción individual justificada.
 No quedan incidencias críticas ni importantes.
 
-## 5. Gráficos y subtítulos
+## 5. Gráficos y subtítulos · completada
 
 Inventariar las imágenes con texto desde `docs/re/graphics.md`. Redibujar los rótulos en
 español, revisar licencias de fuentes y validar los acentos. Adaptar las seis películas

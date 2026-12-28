@@ -13,14 +13,14 @@
   "pipeline_evidence": "docs/es-419/flujo.md",
   "font_evidence": "docs/es-419/fuente.md",
   "media_evidence": "docs/es-419/fase5.md",
-  "media_preview_sha1": "e358027fcc46a41d43dd60fff6fe06f0d4c6740a",
+  "media_preview_sha1": "aa3e0d3840b71eb61f6460fbd99c5aa091260e4b",
   "milestones": {
     "baseline_inventory": "done",
     "font_probe": "done",
     "locale_pipeline": "done",
     "pilot_approval": "done",
     "translation_and_review": "done",
-    "graphics_and_subtitles": "in_progress",
+    "graphics_and_subtitles": "done",
     "emulator_qa": "pending",
     "release_verification": "pending",
     "publication": "requires_separate_approval"

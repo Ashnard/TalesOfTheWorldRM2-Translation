@@ -1,7 +1,7 @@
-"""Redraw the Japanese textures from the survey (docs/re/graphics.md) in English.
+"""Redraw the Japanese textures from the survey (docs/re/graphics.md).
 
     python -X utf8 tools/gfx.py generate     write gfx/*.png from the original disc
-    python -X utf8 tools/gfx.py check        compare originals and redraws side by side in work/gfx/
+    python -X utf8 tools/gfx.py generate --lang es-419     write locales/es-419/gfx/*.png
 
 The PNGs are the source of truth; tools/build.py encodes them into each .ppt copy in the disc."""
 import mmap
@@ -125,7 +125,7 @@ def redraw_telop(orig, text="— Meanwhile —"):
     return img
 
 
-def redraw_gv(orig, region, boxes):
+def redraw_gv(orig, region, boxes, subtitle="Golden Victory"):
     img = orig.convert("RGBA")
     a = np.asarray(img).copy()
     x0, y0, x1, y1 = region
@@ -142,13 +142,13 @@ def redraw_gv(orig, region, boxes):
     img = Image.fromarray(a, "RGBA")
     # sample the text red
     red = (210, 34, 24, 255)
-    for text, box in zip(("Tales of", "Golden Victory"), boxes):
+    for text, box in zip(("Tales of", subtitle), boxes):
         size = fit_size(F_COMIC, text, box[2] - box[0], box[3] - box[1], 34, 8)
         paste_text(img, text, box, F_COMIC, size, red)
     return img
 
 
-def redraw_merc(orig):
+def redraw_merc(orig, subtitle="Golden Victory"):
     img = orig.convert("RGBA")
     a = np.asarray(img).copy()
     R, G, B = a[..., 0].astype(int), a[..., 1].astype(int), a[..., 2].astype(int)
@@ -161,13 +161,13 @@ def redraw_merc(orig):
     a = inpaint(a, mask)
     img = Image.fromarray(a, "RGBA")
     red = (210, 34, 24, 255)
-    for text, box in (("Tales of", (35, 40, 114, 58)), ("Golden Victory", (35, 60, 114, 79))):
+    for text, box in (("Tales of", (35, 40, 114, 58)), (subtitle, (35, 60, 114, 79))):
         size = fit_size(F_COMIC, text, box[2] - box[0], box[3] - box[1], 20, 5)
         paste_text(img, text, box, F_COMIC, size, red)
     return img
 
 
-def redraw_common(orig):
+def redraw_common(orig, es=False):
     img = orig.convert("RGBA")
     a = np.asarray(img).copy()
     labels = [
@@ -187,6 +187,10 @@ def redraw_common(orig):
         ("Quests", 196, 183, 52, 12, (174, 175, 218, 191)),
         ("Guidebook", 139, 225, 52, 12, (111, 214, 168, 237)),
     ]
+    if es:
+        names = ("Bestiario", "Herrería", "Estado", "Costura", "Tácticas", "Artes",
+                 "Oficio", "Cocina", "Equipo", "Resumen", "Opciones", "Objetos", "Misiones", "Guía")
+        labels = [(name, *row[1:]) for name, row in zip(names, labels, strict=True)]
     for text, cx, cy, maxw, size, (x0, y0, x1, y1) in labels:
         sub = a[y0:y1, x0:x1].astype(int)
         m = (sub[..., 0] > 110) & (sub[..., 1] > 80) & (sub[..., 2] > 55)
@@ -203,7 +207,7 @@ def redraw_common(orig):
     return img
 
 
-def redraw_hex(orig, which):
+def redraw_hex(orig, which, es=False):
     img = orig.convert("RGBA")
     a = np.asarray(img).copy()
     # clear the right panel body and header with their flat colours
@@ -219,6 +223,8 @@ def redraw_hex(orig, which):
     d.rectangle((232, 61, 456, 77), fill=head_col)
     d.rectangle((229, 79, 459, 235), fill=body_col)
     title = "How to Play (1/2)" if which == 0 else "How to Play (2/2)"
+    if es:
+        title = f"Cómo jugar ({which + 1}/2)"
     paste_text(img, title, (233, 61, 420, 78), F_BODY, 12, WHITE)
     if which == 0:
         lines = [
@@ -233,7 +239,7 @@ def redraw_hex(orig, which):
         # labels in the brown bubbles on the diagram
         for text, rect, box in (
             ("Cursor", (50, 51, 101, 67), (48, 51, 103, 67)),
-            ("Piece", (78, 221, 127, 237), (76, 221, 129, 237)),
+            ("Pieza" if es else "Piece", (78, 221, 127, 237), (76, 221, 129, 237)),
         ):
             # sample brown fill from inside the bubble, away from white text
             sub = np.asarray(img)[rect[1]:rect[3], rect[0]:rect[2]].astype(int)
@@ -259,7 +265,21 @@ def redraw_hex(orig, which):
         keep[140:161, 90:172] = True
         a2 = inpaint(a2, mask & keep)
         img = Image.fromarray(a2, "RGBA")
-        paste_text(img, "Complete!", (100, 142, 166, 159), F_NARROW, 11, WHITE)
+        paste_text(img, "¡Listo!" if es else "Complete!", (100, 142, 166, 159), F_NARROW, 11, WHITE)
+    if es:
+        lines = [
+            "Ordena las piezas para reconstruir",
+            "la imagen original.",
+            "",
+            "Gira el cursor hacia la izquierda",
+            "o la derecha. Colócalo sobre una",
+            "pieza y pulsa el botón Círculo para",
+            "moverla en la dirección de la flecha.",
+        ] if which == 0 else [
+            "Gira el cursor y mueve las piezas",
+            "hasta reconstruir la imagen original.",
+            "¡Así resolverás el rompecabezas!",
+        ]
     y = 94
     for line in lines:
         paste_text(img, line, (230, y, 460, y + 14), F_BODY, 12, WHITE)
@@ -319,32 +339,40 @@ def patch_boot(elf):
 # --- targets ----------------------------------------------------------------
 
 
-def generate():
-    GFX.mkdir(exist_ok=True)
+def generate(es=False):
+    dest = ROOT / "locales/es-419/gfx" if es else GFX
+    dest.mkdir(parents=True, exist_ok=True)
+    subtitle = "Victoria Dorada" if es else "Golden Victory"
     # telop
     src = member_bytes("/PSP_GAME/USRDIR/facechat/ev0807.arc", "/telop1.ppt")
-    redraw_telop(ppt.decode(src)).save(GFX / "telop1.png")
+    title = "— Mientras tanto —" if es else "— Meanwhile —"
+    redraw_telop(ppt.decode(src), title).save(dest / "telop1.png")
     # gv1 and gv2 (same layout, different underlying art)
     for arc, member, name in (("facechat/gv0102.arc", "/gv1.ppt", "gv1.png"),
                               ("facechat/gv0502.arc", "/gv2.ppt", "gv2.png")):
         src = member_bytes("/PSP_GAME/USRDIR/" + arc, member)
-        img = redraw_gv(ppt.decode(src), (166, 43, 313, 123),
-                        [(172, 48, 298, 79), (168, 83, 309, 122)])
-        img.save(GFX / name)
+        # In the skits, the portraits leave only x=188..290 visible.
+        boxes = ([(191, 48, 288, 79), (191, 83, 288, 122)] if es else
+                 [(172, 48, 298, 79), (168, 83, 309, 122)])
+        img = redraw_gv(ppt.decode(src), (166, 43, 313, 123), boxes, subtitle)
+        img.save(dest / name)
     # mercenary card
     src = member_bytes("/PSP_GAME/USRDIR/common/network.arc", "/mercenary_bg14.ppt")
-    redraw_merc(ppt.decode(src)).save(GFX / "mercenary_bg14.png")
+    redraw_merc(ppt.decode(src), subtitle).save(dest / "mercenary_bg14.png")
     # common.ppt inside BOOT.BIN's embedded EZBIND
-    redraw_common(ppt.decode(boot_member("common.ppt"))).save(GFX / "common.png")
+    redraw_common(ppt.decode(boot_member("common.ppt")), es).save(dest / "common.png")
     # hex help pages
     for which, member in ((0, "/hex_help_0.ppt.gz"), (1, "/hex_help_1.ppt.gz")):
         src = member_bytes("/PSP_GAME/USRDIR/puzzle/hex_help.arc", member)
-        redraw_hex(ppt.decode(src), which).save(GFX / f"hex_help_{which}.png")
-    print("wrote", len(list(GFX.glob("*.png"))), "PNGs in", GFX)
+        redraw_hex(ppt.decode(src), which, es).save(dest / f"hex_help_{which}.png")
+    print("wrote", len(list(dest.glob("*.png"))), "PNGs in", dest)
 
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "generate":
-        generate()
+        import argparse
+        parser = argparse.ArgumentParser()
+        parser.add_argument("--lang", choices=["en", "es-419"], default="en")
+        generate(es=parser.parse_args(sys.argv[2:]).lang == "es-419")
     else:
         print(__doc__)
