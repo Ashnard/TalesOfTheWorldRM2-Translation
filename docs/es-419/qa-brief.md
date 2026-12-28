@@ -10,7 +10,7 @@ subagentes.
 - Tu archivo de veredictos:
   `work/qa/es-419/verdicts/<chunk>.tsv`.
 - La compilación es `build/tow_rm2_es419.iso` (SHA-1
-  `8b30bbc47766da8a076cf8c3e4ffd35d4b7a3076`). Las hojas están en
+  `1f6fcb68b7b5298f2392bc498220a75ea671b31a`). Las hojas están en
   `work/qa/es-419/tour/`.
 
 ## Cómo mirar

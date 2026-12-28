@@ -4,7 +4,7 @@
   "base_iso_sha1": "02ca9a344c7e76d080bc110aaad9447248bbf220",
   "source_ids": 32018,
   "spanish_ids_reviewed": 32018,
-  "phase": "emulator_qa",
+  "phase": "release_verification",
   "pilot": "docs/es-419/piloto/revision.html",
   "pilot_iso_sha1": "191b1e96e2e97f04b519994ab136e68bbfdfd08a",
   "spanish_ids_draft": 0,
@@ -17,6 +17,10 @@
   "qa_iso_sha1": "1f6fcb68b7b5298f2392bc498220a75ea671b31a",
   "qa_evidence": "docs/es-419/fase6.md",
   "qa_manifest": "work/qa/es-419/manifest.tsv",
+  "release_evidence": "docs/es-419/fase7.md",
+  "release_zip": "release/TalesOfTheWorldRM2_ES419_v1.0.zip",
+  "release_zip_sha1": "708e884d6f1d9b390cf8b1bd913305a6bde98759",
+  "release_xdelta_sha1": "392c7fdbe29cee0f0ee68f60969f67504833de43",
   "milestones": {
     "baseline_inventory": "done",
     "font_probe": "done",
@@ -25,7 +29,7 @@
     "translation_and_review": "done",
     "graphics_and_subtitles": "done",
     "emulator_qa": "done",
-    "release_verification": "pending",
+    "release_verification": "done",
     "publication": "requires_separate_approval"
   }
 }

@@ -25,6 +25,19 @@ dar continuidad a la traducción. La publicación requiere autorización aparte.
   (fragmento de fondo `.mester` en `class_change`, `章` D16, diálogo de
   firmware en guardado, `???` de dificultad, cadenas originales).
 
+## Fase 7 (parche local)
+
+- El paquete local es `TalesOfTheWorldRM2_ES419_v1.0.zip` (parche xdelta3 +
+  guía en español); no se publica hasta recibir autorización expresa y aparte.
+- La compilación de referencia es `build/tow_rm2_es419.iso`, SHA-1
+  `1f6fcb68b7b5298f2392bc498220a75ea671b31a`; el parche se audita con
+  `patchaudit.py`, se reaplica a una copia limpia de la ISO japonesa y se
+  compara byte a byte con la compilación probada.
+- El pase de historia (`work/qa/es-419/story/`, 46 capítulos) y la cobertura
+  de texto (`work/qa/es-419/cover/` de la gira marcadora española,
+  `docs/es-419/text_unshown.tsv`) son propios de es-419; no se reutilizan
+  aprobaciones ni exenciones inglesas.
+
 ## English baseline
 
 The user's rulings, newest last. If a later decision replaces one, mark the old one "replaced by D<n>".
