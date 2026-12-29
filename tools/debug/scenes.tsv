@@ -29,10 +29,10 @@ menu_equip	hall	-	.30 triangle:90 down:15 circle:90 ! circle:60 !	equipment
 menu_items	hall	counts	.30 triangle:90 down*2:15 circle:90 ! rtrigger:40 ! rtrigger:40 ! rtrigger:40 ! rtrigger:40 ! ltrigger*5:25 ! down*8:15 !	items with two-digit counts, materials and key items
 menu_tactics	hall	-	.30 triangle:90 down*3:15 circle:90 ! circle:60 !	tactics and formation
 menu_status	hall	skills	.30 triangle:90 down*4:15 circle:90 ! right:60 ! triangle:60 ! down*18:15 ! cross right ! right !	status, titles, equipment and max crafting skills
-menu_cooking	hall	recipes	.30 triangle:90 down*5:15 circle:60 ! circle:90 ! down*2:20 circle ! cross down*4:20 circle !	crafting: cooking
-menu_smithing	hall	recipes	.30 triangle:90 down*5:15 circle:60 down:15 circle:90 ! circle ! cross down*4:20 circle !	crafting: smithing
-menu_sewing	hall	recipes	.30 triangle:90 down*5:15 circle:60 down*2:15 ! circle:90 ! down*2:20 circle ! cross down circle !	crafting: armoring
-menu_tools	hall	recipes	.30 triangle:90 down*5:15 circle:60 down*3:15 ! circle:90 ! circle ! cross down*5:20 circle !	crafting: supplies
+menu_cooking	hall	recipes_max	.30 triangle:90 down*5:15 circle:60 ! circle:90 ! down*2:20 circle ! cross down*4:20 circle ! cross down*2:20 circle !	crafting: cooking at 100
+menu_smithing	hall	recipes_max	.30 triangle:90 down*5:15 circle:60 down:15 circle:90 ! circle:90 ! cross:60 down*4:20 .60 ! circle:90 !	crafting: smithing at 100
+menu_sewing	hall	recipes_max	.30 triangle:90 down*5:15 circle:60 down*2:15 ! circle:90 ! down*2:20 circle ! cross down circle !	crafting: armoring at 100
+menu_tools	hall	recipes_max	.30 triangle:90 down*5:15 circle:60 down*3:15 ! circle:90 ! circle ! cross down*4:20 circle ! cross down circle !	crafting: supplies at 100
 menu_quests	hall	-	.30 triangle:90 down*6:15 circle:60 ! circle:90 !	library: accepted quests
 menu_synopsis	hall	-	.30 triangle:90 down*6:15 circle:60 down:15 circle:90 ! up:30 !	library: story so far
 menu_monsters	hall	-	.30 triangle:90 down*6:15 circle:60 down*2:15 circle:90 !	library: monster book
@@ -41,7 +41,9 @@ menu_guide	hall	-	.30 triangle:90 down*6:15 circle:60 down*4:15 circle:90 ! circ
 menu_options	hall	-	.30 triangle:90 down*7:15 circle:60 ! down*3:15 circle:90 !	system: options
 menu_save	hall	-	.30 triangle:90 down*7:15 circle:60 circle:120 !	system: save (the PSP's own dialog)
 shop_weapon	talk	weapon	! circle:90 ! right:20 circle:60 !	weapon and armour shop
-shop_compare	talk	weapon	down:20 circle:90 triangle ! down ! cross cross up:20 circle:90 triangle ! down ! up cross right:20 circle circle:90 circle circle !	armor and weapon comparisons, level restriction, equip purchased sword
+shop_compare	talk	weapon	down:30 circle:120 triangle:90 ! down:90 !	armor comparison and level restriction
+shop_equip	talk	weapon	circle:120 right:30 circle:90 ! circle:120 ! circle:180 ! circle:90 !	compare purchased sword on equipment screen
+shop_stats	talk	weapon	circle:120 triangle:90 ! down:90 !	weapon comparison and level restriction
 shop_item	talk	item	! circle:90 ! right:20 circle:60 !	item shop
 shop_grade	talk	grade	! circle:90 !	grade shop
 quest_counter	talk	0x11	! circle:75 ! circle:75 ! circle:75 !	captain: accept a quest

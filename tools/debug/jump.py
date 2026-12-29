@@ -349,10 +349,13 @@ def play(row, rom):
                     + [(0xA050, book, i, 10000) for i in range(4)])
         elif kind == "hall" and arg == "counts":
             d.stock()  # ten, including the five added by setup
-        elif kind == "hall" and arg == "recipes":
+        elif kind == "hall" and arg in ("recipes", "recipes_max"):
             # Debug menu "Get all recipes" loop at 0x1DE68C, in this run only.
             book = d.word(BASE + GAME) + 0x38
             d.calls([(0xA1B4, book, i) for i in range(48)])
+            if arg == "recipes_max":
+                d.calls([(0xA050, book, i, 10000) for i in range(4)])
+                d.stock()
         elif kind == "mode":
             cold_mode(d, int(arg))
         elif kind == "chapter":

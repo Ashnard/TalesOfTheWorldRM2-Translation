@@ -39,8 +39,12 @@ EN_LIMIT = {"recap": 300, "guide_body": 335, "qsummary": 330}
 # shop_compare: the texture extends behind other columns. Reserve four digits
 # at x108 after the equip labels (x44), Old at x225 and the shop border at x364.
 COMPARE_LIMIT = {
+    "boot.42b02c": 96, "boot.42b040": 96,
     "boot.42b04c": 96, "boot.42b058": 96, "boot.42b064": 96, "boot.42b070": 96,
     "boot.429278": 145, "boot.42928c": 145, "boot.4292c0": 75,
+    # Status shows a craft, its proficiency (100.00), and its rank in separate columns.
+    "boot.429874": 92, "boot.42987c": 92, "boot.429884": 92, "boot.42988c": 92,
+    "boot.42ab28": 64, "boot.42ab30": 64, "boot.42ab38": 64, "boot.42ab40": 64,
 }
 # Quest summaries are copied into 32-byte line buffers: a 32nd character is lost (a period vanished).
 CHAR_LIMIT = {"qsummary": 31}
