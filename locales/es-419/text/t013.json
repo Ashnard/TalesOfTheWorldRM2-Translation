@@ -258,33 +258,33 @@
   "boot.41dfd0": {
     "source": "4e305ed6af1cff5ee67cd6c3dc7ef5d9b5daca29b97f5f3db38ab4263340eefb",
     "state": "approved",
-    "review": "abede83cfed358f621f41c9f852f47c9c9fdffc88a986d51db1864adec1358e3",
+    "review": "db8f31377cc89ded96389430806ce51a823d214fa0f4bbd2e3a6ad2eeb890c95",
     "paragraphs": [
-      "Maestro consumado en costura."
+      "Domina el arte de mejorar armaduras."
     ]
   },
   "boot.41dfe4": {
     "source": "ae7ec647f5c40175a5578690e966d09af969169e5b696fa4744dc8517f0d7b8f",
     "state": "approved",
-    "review": "246afd1fc95abfa65343df67bca91771ed3a65397e6e3355de5677a5444b4f4a",
+    "review": "b898642897c9a65336e8566fdf2cebb6594ea98bfa94a488807b7e0fd29c639b",
     "paragraphs": [
-      "Sube la probabilidad de éxito en costura."
+      "Aumenta el éxito en Armaduras."
     ]
   },
   "boot.41e014": {
     "source": "4d8c383970b6c2f9cc882acba57134540a2588899f94b9d630cc27c2b5d7e670",
     "state": "approved",
-    "review": "32d6e09fd4b3dec441ec45818b673ea10dc62360776d62e984993f8b71b3a283",
+    "review": "e74ce553650ce9260ed25a6d1897ec68245a332f85d8cf0f1e5941fc416c441b",
     "paragraphs": [
-      "Maestro consumado en oficio."
+      "Domina la elaboración de insumos."
     ]
   },
   "boot.41e02c": {
     "source": "6280f355e1e4b608ef58b8892cedc0f1739df2db9e1611a0ad0345734fe5757e",
     "state": "approved",
-    "review": "ccd6840eeb718f1328de3f5316cf16882ba1c591abe4296dae45a3b4a875b420",
+    "review": "d9b12c9b119be4c5561b75ac80e1c7bac6468c83a9230c17fe0cef7266e4d7dc",
     "paragraphs": [
-      "Sube la probabilidad de éxito en oficio."
+      "Aumenta el éxito en Insumos."
     ]
   },
   "boot.41e050": {

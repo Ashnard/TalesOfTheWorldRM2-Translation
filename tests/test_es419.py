@@ -46,6 +46,21 @@ class PipelineTests(unittest.TestCase):
         self.row.update(state="kept", review=es.review_id(self.row, None))
         self.assertEqual(es.validate(self.data, complete=True), {})
 
+    def test_menu_labels_leave_room_for_values(self):
+        for key, short, long in (
+            ("boot.42b04c", "Atq. fís.", "Ataque físico"),
+            ("boot.4292c0", "Nv. bajo", "Límite de nivel"),
+            ("boot.42ab30", "Maestro", "Gran maestro"),
+            ("boot.429884", "Armaduras", "Armaduras y joyas"),
+        ):
+            with self.subTest(key=key):
+                entry = dict(self.entry, id=key)
+                self.row["paragraphs"] = [short]
+                self.assertEqual(es.render(entry, "field_192x24_14", self.row), short)
+                self.row["paragraphs"] = [long]
+                with self.assertRaisesRegex(ValueError, "next column"):
+                    es.render(entry, "field_192x24_14", self.row)
+
     def test_protection(self):
         self.entry["jp"] = "$M %s ○○"
         for value in ["$M ○○", "$m %s ○○", "%s $M ○○", "$M %s ○○ 😀", "$M %s ○○ です"]:

@@ -144,6 +144,8 @@ _infer((0x428260, 0x428268), "field_320x24_12")
 _infer((0x428FB4, 0x4291C0, 0x429270, 0x429278, 0x429284, 0x42928C, 0x4292C0, 0x4292CC, 0x429314,
         0x4293A8, 0x4293EC, 0x4294BC, 0x4294C8), "field_192x24_14")
 _infer((0x42F9CC,), "field_512x24_12")
+_infer((0x4293A0, 0x4293E0), "field_256x24_12")  # Gear and Result headings
+_infer((0x42989C,), "field_128x24_12")  # Status rank column
 
 
 def inferred(stem, va):

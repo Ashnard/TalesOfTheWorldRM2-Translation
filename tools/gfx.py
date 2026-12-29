@@ -188,8 +188,8 @@ def redraw_common(orig, es=False):
         ("Guidebook", 139, 225, 52, 12, (111, 214, 168, 237)),
     ]
     if es:
-        names = ("Bestiario", "Herrería", "Estado", "Costura", "Tácticas", "Artes",
-                 "Oficio", "Cocina", "Equipo", "Resumen", "Opciones", "Objetos", "Misiones", "Guía")
+        names = ("Bestiario", "Herrería", "Estado", "Armaduras", "Tácticas", "Artes",
+                 "Insumos", "Cocina", "Equipo", "Resumen", "Opciones", "Objetos", "Misiones", "Guía")
         labels = [(name, *row[1:]) for name, row in zip(names, labels, strict=True)]
     for text, cx, cy, maxw, size, (x0, y0, x1, y1) in labels:
         sub = a[y0:y1, x0:x1].astype(int)
@@ -331,7 +331,8 @@ def patch_boot(elf):
         raw = formats.gunzip(d)
         if n == b"common.ppt":
             raw = ppt.encode(Image.open(GFX / "common.png").convert("RGBA"), raw)
-        new_members.append((n, disc.regzip(d, raw) if d[:3] == b"\x1f\x8b\x08" else raw))
+        level = 6 if n == b"menuback.ppt" and GFX.parent.name == "es-419" else 8
+        new_members.append((n, disc.regzip(d, raw, mem_level=level) if d[:3] == b"\x1f\x8b\x08" else raw))
     new = formats.build_ezbind(align, new_members)
     assert len(new) <= orig_len, (len(new), orig_len)
     new = new.ljust(orig_len, b"\0")

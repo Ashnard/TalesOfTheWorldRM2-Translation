@@ -50,12 +50,12 @@ def listing(m):
     return sorted(out, key=lambda r: r[1])
 
 
-def regzip(old, raw):
+def regzip(old, raw, *, mem_level=8):
     """raw as a gzip member with old's header (it holds the file name)."""
     p = 10
     if old[3] & 8:
         p = old.index(b"\0", p) + 1
-    z = zlib.compressobj(9, zlib.DEFLATED, -15)
+    z = zlib.compressobj(9, zlib.DEFLATED, -15, mem_level)
     return old[:p] + z.compress(raw) + z.flush() + struct.pack("<II", zlib.crc32(raw), len(raw) & 0xFFFFFFFF)
 
 

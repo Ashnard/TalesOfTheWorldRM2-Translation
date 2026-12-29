@@ -89,6 +89,16 @@ def fill(paragraph, units, chars):
     return "\n".join(out) + paragraph[end:]
 
 
+# Space before the next column, including the widest numeric value.
+MENU_LIMITS = {
+    "boot.42b02c": 100, "boot.42b040": 100,
+    "boot.42b04c": 100, "boot.42b058": 100, "boot.42b064": 100, "boot.42b070": 100,
+    "boot.429278": 130, "boot.42928c": 130, "boot.4292c0": 82,
+    "boot.429874": 108, "boot.42987c": 108, "boot.429884": 108, "boot.42988c": 108,
+    "boot.42ab28": 81, "boot.42ab30": 81, "boot.42ab38": 81, "boot.42ab40": 81,
+}
+
+
 def render(entry, group, row):
     state = row.get("state")
     parts = row.get("paragraphs")
@@ -115,6 +125,8 @@ def render(entry, group, row):
     if raw.count("#") != jp.count("#") and group.startswith("arena"):
         raise ValueError("arena line separators differ")
     units, _ = fit.limit(entry, group)
+    if entry["id"] in MENU_LIMITS and fit.width(raw) > MENU_LIMITS[entry["id"]]:
+        raise ValueError("menu label overlaps the next column")
     if group == "guide_body":
         units = min(units, 300)
     chars = fit.CHAR_LIMIT.get(group)

@@ -714,25 +714,25 @@
   "boot.412f4c": {
     "source": "40bedf088852f0320c221270a532422d6c31bf5c4f6d596e32eb4b98c9c10436",
     "state": "approved",
-    "review": "b4173b212d450b94ab9fb15c061b98fd21350eae03039f85acfc8844fa8dccd3",
+    "review": "e5916037901a98b180cf7a16e969e0dd100559538b97051f4e6ccb172e062ac5",
     "paragraphs": [
-      "Oficio +"
+      "Insumos +"
     ]
   },
   "boot.412f5c": {
     "source": "2c07a5248de111efb970dee1c9177cc64b6b39cd59212a8a884d4a842c74bf62",
     "state": "approved",
-    "review": "cc979043702329ad008c87c7022ff6f8e3a82a8d37d5efb5ac7aa0e985e9ea5e",
+    "review": "35a2ec9aa6b05ef3dc7040d9544934fb393311b130dcc7bf78ee831b06453cac",
     "paragraphs": [
-      "Oficio +%d"
+      "Insumos +%d"
     ]
   },
   "boot.412f6c": {
     "source": "88fb22ec13da5b5d44ec6ad22353fbaa0bf2e309a06c5ce4bbf96df18531368c",
     "state": "approved",
-    "review": "739e9f334c65ecd07a6d93c7bd26cb59a1afe5784571002f577315c368f17582",
+    "review": "85298e5f159c2d2bc3c145912005c5318e08d3c9711371eecac9c1f81af39e3c",
     "paragraphs": [
-      "Mejora el oficio"
+      "Mejora Insumos"
     ]
   },
   "boot.412f88": {
@@ -762,25 +762,25 @@
   "boot.412fc4": {
     "source": "c11d853d149f9e8430b2359e084234c8b99e4b0185770424fb1e4ded3d39c5c0",
     "state": "approved",
-    "review": "e35839031858ae6948c56a18874097e3a10f7f4dd8ce60bcc91d4772424921af",
+    "review": "2c999c64a74153b1bb40857c2797c8039b8a7976526f955d48bf52d70ef469c7",
     "paragraphs": [
-      "Costura +"
+      "Armaduras +"
     ]
   },
   "boot.412fd4": {
     "source": "e29d77dd281173444dc07d99b3e001fb503c9768e5f2c4b6f01c73a06267c17d",
     "state": "approved",
-    "review": "3882cd778e8b7b00d7d535ee57844dd6fe1b86ac2e995404da433001f44d3d78",
+    "review": "123731824f330f756890e7b3fff599eef380c31cf1406d92b069146aba101338",
     "paragraphs": [
-      "Costura +%d"
+      "Armad. +%d"
     ]
   },
   "boot.412fe4": {
     "source": "be61f8dd25762c4d888c077ee895dbe78fe62c6c06e432a4efbbe0c83a77d7b9",
     "state": "approved",
-    "review": "09559e667b6921269b5b4d1d011c39146cd8d32e730ef1e7d783ed567d2c644e",
+    "review": "a4c157a2982baf042fab88ba748cc942cb09bd2f8d8a4f869b298ec39613866c",
     "paragraphs": [
-      "Mejora la costura"
+      "Mejora Armaduras"
     ]
   },
   "boot.413000": {

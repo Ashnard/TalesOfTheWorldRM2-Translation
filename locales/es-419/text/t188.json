@@ -322,9 +322,9 @@
   "boot.429278": {
     "source": "aee8e9d97fbd4e0fe78bfe48e106ddcb7c5a38fe78537f128d2ae0890e2a7027",
     "state": "approved",
-    "review": "94dacfeddef199fe3e698d9cd0f69396e961895f8952eccd37397c5a06fffdb7",
+    "review": "a59e07ed3c4681cd68e9e8749b9fe3ff515bc18b60ddb0eda5971e63a7493a22",
     "paragraphs": [
-      "Ataque físico"
+      "Atq. físico"
     ]
   },
   "boot.429284": {
@@ -338,17 +338,17 @@
   "boot.42928c": {
     "source": "cf2f449248bce6febc2bb530399a16c073e255078e5aa211c1ff33332dfc74b7",
     "state": "approved",
-    "review": "89cf6d0acc1367934a407de1efbbab27175e619cce4688048fc7303e7ff2e6ef",
+    "review": "4ca4a111a32056b20c919f56547f29d6666cae0ecc3b5a1b11eaff354e82bc76",
     "paragraphs": [
-      "Defensa física"
+      "Def. física"
     ]
   },
   "boot.4292c0": {
     "source": "de218cbf455341dda97d262d838e71699c919c2994e015f56e4ef93f4f3b76fe",
     "state": "approved",
-    "review": "5af596e6a58ba0e04bd6370876c2819087e0eb82e82951964a5f050898f5e426",
+    "review": "b53b6a3b5a83ba0f5fcfed92299993f23104a59bddff5249388727a4d458197f",
     "paragraphs": [
-      "Límite de nivel"
+      "Nv. bajo"
     ]
   },
   "boot.4292cc": {
@@ -386,33 +386,33 @@
   "boot.4293a8": {
     "source": "8ef24a3f6a640092b9849cbc6326ddc981a82619635f99698afac9114a6f90ac",
     "state": "approved",
-    "review": "7b5332465690c6c8ad95d0b691582c106b12b4c21732c096bb7aad4255760650",
+    "review": "851f87660719e077878217b25bf0da1ec03282c5e748c17382771d1c4e127636",
     "paragraphs": [
-      "■ Insumos"
+      "■ Materiales"
     ]
   },
   "boot.4293b4": {
     "source": "bee804f7ddb761439c538e8fc6001e63c6f9ea71db885bbd6281207bdae02066",
     "state": "approved",
-    "review": "7d3010bafe1b8b2afebb38df5428862969e1b2297a14612ec09a82527923403b",
+    "review": "b7f746e613d96b4dcc41f5e739adefdc466a2d983caebe5c088d7c7070eac611",
     "paragraphs": [
-      "Receta:"
+      "■"
     ]
   },
   "boot.4293c8": {
     "source": "eb02aa26db392c7bf72140aa404be7075c9a6dd13dea6cde26cae8848c40a672",
     "state": "approved",
-    "review": "170ad88c4b6d32d4045cdb14857b9b6a01bdaa0917b9ec7b5eafcf3d8eefd4d0",
+    "review": "583a0af2e1c92d8d0ba171a504b0e1824fda35b3860f300bb926657a2f458bae",
     "paragraphs": [
-      "%s:"
+      "%s: "
     ]
   },
   "boot.4293d4": {
     "source": "c59fa54d9671363f3dfb3245524efe1818ee12c5722abe82a196ebe7b3ff381b",
     "state": "approved",
-    "review": "a9945c54b1036de4200f276ab39be800ded160cddbf0340d77239368cdf4216f",
+    "review": "04b07b8b2dfd5faa8f7ea2433625e8e8db01080dfd92ea51b561362d66d598cf",
     "paragraphs": [
-      "■ Receta"
+      "■ Recetas"
     ]
   },
   "boot.4293ec": {
@@ -722,9 +722,9 @@
   "boot.429808": {
     "source": "b1f05613fa1796587d873ac3066674fcb252b142cbeaeedc3a9944e943f8cde0",
     "state": "approved",
-    "review": "84136c5ba96f0dc0ebee2b0c3b9e738712f72da064bb1f18e3ff025a8256cc1c",
+    "review": "f367f0e159f0eb01ac0332f04acf3eed659ab3da4d15fbb0caefdf1f82f85796",
     "paragraphs": [
-      "Siguiente nivel"
+      "Próx. nivel"
     ]
   },
   "boot.429824": {
@@ -778,9 +778,9 @@
   "boot.4298ac": {
     "source": "7949e1e92ce4c1daea5518dfffc209b67308d5d62cd31c8807c6cde164245912",
     "state": "approved",
-    "review": "afee89db6357edc4532f0084017c4918b422203ca503ef260d461d38d54e65e5",
+    "review": "7646580b6e1976e84cfed3b31a8997c22afbd63c7fbab0071f075a6a71371a67",
     "paragraphs": [
-      "■ Títulos"
+      "Títulos"
     ]
   },
   "boot.4298bc": {
@@ -1362,17 +1362,17 @@
   "boot.42ab78": {
     "source": "1a23496707d3d947f9f1b644e282fd4db5211bcded5869622d6e24c1b51efdcc",
     "state": "approved",
-    "review": "30c40727589d608db1d4fe37a3ea30eb4af5fb23455583bb1e14a9bb6cba77b1",
+    "review": "79a163be09f07b15350016df2b616aa731e124679926f165a8da07917b9033ed",
     "paragraphs": [
-      "Costura"
+      "Armaduras"
     ]
   },
   "boot.42ab80": {
     "source": "9a029421889e3f2cea117a2369ae487ebc8300e33cf5362c08a507676486dae1",
     "state": "approved",
-    "review": "c84752964a228c582bbd7222028d1a8be82465cc421824e19e8cf355e0b0bd54",
+    "review": "8a66035aa3929aa2e663794b2320c32e0932a467129d8b65fde7ec741f18199f",
     "paragraphs": [
-      "Oficio"
+      "Insumos"
     ]
   },
   "boot.42acd8": {
@@ -1402,9 +1402,9 @@
   "boot.42ad40": {
     "source": "f5e92a58f4d5b64e86e05a8b06d67aec8a8da97977b9dc3ec9d075be68e8bf14",
     "state": "approved",
-    "review": "984e312c0da873ee6e5076cb9365b89881bfe6a8806a0d1c14d5b2b7b233c0e4",
+    "review": "7ea37f30f7e15ce33d5c2aea806d512fd2842489b34704fc8d9b0a75b3ab751e",
     "paragraphs": [
-      "Se practica cocina, herrería, costura y oficio."
+      "Prepara platos e insumos y mejora tu equipo."
     ]
   },
   "boot.42ad6c": {
@@ -1426,9 +1426,9 @@
   "boot.42ade8": {
     "source": "82bdec1ae02199621ff790eddc81ec210efd7e440677f515c76fe46c67478f1b",
     "state": "approved",
-    "review": "43170a7a97ba7efae4497bc997da14ab857b18e51a83a2f2315a048dbf0b0281",
+    "review": "8727cd0175c8cef17fb3e14028cc07c176b35feee12b44611c391f19bed14c6f",
     "paragraphs": [
-      "Permite cocinar platos con ingredientes."
+      "Prepara ingredientes y cocina platos."
     ]
   },
   "boot.42ae08": {

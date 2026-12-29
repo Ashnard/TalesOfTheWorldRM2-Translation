@@ -213,10 +213,10 @@
   "guide.036b": {
     "source": "3629a6af7f9706ba206ac3216043c76195534e580968d4858ec9cbae8f46c559",
     "state": "approved",
-    "review": "f43e5b440e76b09cbaf53f000ffffd2850c264c06107507bf2bb218b533a8021",
+    "review": "46ad0ee8cc2099c0e558fe537987cd2e391c2ac48a20702abfc8ad98a6245922",
     "paragraphs": [
-      "Existen cuatro habilidades de creación: Cocina, Herrería, Costura y Oficio.",
-      "Suben al crear objetos. Cuanto mayor sea la pericia, más fácil será tener éxito al crear, y sube el rango que indica tu nivel de destreza."
+      "Las cuatro habilidades de creación son Cocina, Herrería, Armaduras e Insumos.",
+      "Al crear objetos, ganas pericia y subes de rango. Cuanta más pericia tengas, mayor será tu probabilidad de éxito."
     ]
   },
   "guide.037b": {

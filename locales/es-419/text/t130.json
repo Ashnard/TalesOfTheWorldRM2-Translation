@@ -450,9 +450,9 @@
   "sq009_09_034.005": {
     "source": "0c30089ba7c540942fa27644316a2172b2ac8331e87b6a60df7b6e81441b9c6f",
     "state": "approved",
-    "review": "875479b70f803e6e732bf600490620f073c079eebfff1c434f92bc0f8e43f119",
+    "review": "43e86bfb20b757f539fc1121cf3ee0cf7aed60e3665fd78a48d18cbefb05c402",
     "paragraphs": [
-      "La \"Mejora de armas\" se ejecuta desde el menú △, dentro de \"Creación / Herrería\"."
+      "Pulsa △, elige \"Creación\" y luego \"Herrería\". Elige la receta de mejora para tu arma."
     ]
   },
   "sq009_09_034.006": {
@@ -466,9 +466,9 @@
   "sq009_09_034.007": {
     "source": "e1dd40ec98c86c1465e300d442d19a97641bbb81a3075c1d7842aceef9ecff3c",
     "state": "approved",
-    "review": "93f7fece2a4b8230c0e6f180e06b2bfffa1c825d45b37b9013f5873993670404",
+    "review": "dd2a23c36c5c332d0cfc2b7ca44b7ba23c076bceabbc4b9d8c296ae24d7b1dd1",
     "paragraphs": [
-      "Si te faltan metales, usa \"Fundición de mineral\" en \"Creación / Herrería\" para conseguir más."
+      "Si te falta metal, elige una receta de \"Fundición\" en \"Herrería\" para refinar minerales."
     ]
   },
   "sq009_09_035.000": {

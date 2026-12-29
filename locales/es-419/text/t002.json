@@ -1530,17 +1530,17 @@
   "boot.4293a0": {
     "source": "abe53d1c70fcd9b49296492711eda8a0e2f3aa9b735f77fe5568225ac700f800",
     "state": "approved",
-    "review": "4bb0a90556151aa6426ddf247077451c3ed1a39967b94d45d94095e6cbfabd75",
+    "review": "4f6053d18bc11752f310fe9f5e5f925b87f9c14fc7c1b9b67f03759922fe70e4",
     "paragraphs": [
-      "Equipo"
+      "■ Equipo"
     ]
   },
   "boot.4293e0": {
     "source": "284d7e88a0a8ca4dc714ec684289440ad2dc28d886eee94c4723e1dc2d17e6e9",
     "state": "approved",
-    "review": "f8ff8e1c1db2c41690aea4a51c0db6d9f379c172492ae438ec66565945674ecd",
+    "review": "0ec7dc9a4d59085222d87d0411037a294db375465d3be5e006de6a161c7a2990",
     "paragraphs": [
-      "■Hecho"
+      "■ Resultado"
     ]
   },
   "boot.429404": {
@@ -1762,17 +1762,17 @@
   "boot.429884": {
     "source": "a15d2785fa4493bae8ebe402a4c52d37665b2683a6524ac614bcf7b46fb25051",
     "state": "approved",
-    "review": "56fd244dee0a7269e5e58a5a515d4bb6ba112ab4a828c856cd9d84b2d4f53b0f",
+    "review": "6b804f88cb66f0d9f03094056c4f96f0b99c895aa396d90e7bda7a9ab1b2d21b",
     "paragraphs": [
-      "Costura"
+      "Armaduras"
     ]
   },
   "boot.42988c": {
     "source": "2471ef8ca2e3bba67cef2d127b139b1ff6f459c550c083abc40b1fd0ecbc4230",
     "state": "approved",
-    "review": "2af7755ea054617384528d65732e7c54602b25311c481e5272fd78f65d8a2a8e",
+    "review": "d86bb330f6498b39be982e8f06bcf6b6427c6be72a272d0484783a2b2adfa361",
     "paragraphs": [
-      "Oficio"
+      "Insumos"
     ]
   },
   "boot.429894": {
@@ -1786,9 +1786,9 @@
   "boot.42989c": {
     "source": "fd0d54d2a0538993794c20cdcefdfb3623c79dbf78ae6e8aa24642034d70ff99",
     "state": "approved",
-    "review": "e471b0542738d4b462fbbcf6a4438192c2a8b91c1415f29f6517b3c24502ce9b",
+    "review": "65562c02963fa22f83dce83d9f8fcded5942dc9d67b9a87c96218ddea082aded",
     "paragraphs": [
-      "Tipo"
+      "Rango"
     ]
   },
   "boot.4298cc": {

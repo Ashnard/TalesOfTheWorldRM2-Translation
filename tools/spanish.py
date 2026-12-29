@@ -39,6 +39,39 @@ def patch(image, start, count):
     for i, row in enumerate(sorted(rows)):
         struct.pack_into("<HBB", image, start + i * 4, *row)
     clamp_top(image)
+    patch_menus(image)
+
+
+def patch_menus(b):
+    # Both crafting header constructors. Widen the frame and background
+    # together, move the title beside the square and shift the skill block.
+    for base in (0x1B2DB8, 0x1B3010):
+        for offset, old, new in (
+            (0, 296, 336), (0x2C, 296, 336),
+            (0xE0, 48, 28), (0x104, 108, 142),
+            # Keep the rank clear of the three-digit skill counter at (100).
+            (0x124, 140, 172), (0x154, 212, 244), (0x19C, 226, 266),
+        ):
+            at = base + offset + 0xC0
+            if struct.unpack_from("<I", b, at)[0] != 0x24050000 + old:
+                raise ValueError(f"unexpected RM2 crafting instruction at {at:#x}")
+            struct.pack_into("<I", b, at, 0x24050000 + new)
+    # Inventory: match the 10px count and its baseline, and allow 6px
+    # more space before it. Artes: 11px in both the list and assigned slots.
+    # Status: use 10px for all three columns and allow for 100.00.
+    for at, old, new in ((0x1BDA5C, 0x2405000C, 0x2405000A), (0x1BDBF4, 0x2405000C, 0x2405000A),
+                         (0x1BDA6C, 0x24060003, 0x24060004), (0x1BDC04, 0x24060003, 0x24060004),
+                         (0x1BD3F0, 0x2625FFE0, 0x2625FFE6),
+                         (0x1D48A8, 0x2405000C, 0x2405000B), (0x1D49C4, 0x2405000C, 0x2405000B),
+                         (0x1D48B8, 0x24060002, 0x24060003), (0x1D49D4, 0x24060002, 0x24060003),
+                         (0x1D5118, 0x2405000C, 0x2405000B), (0x1D5254, 0x2405000C, 0x2405000B),
+                         (0x1C9278, 0x24050016, 0x24050021), (0x1C9544, 0x24050016, 0x24050021),
+                         (0x1C91C4, 0x2405000C, 0x2405000A), (0x1C9490, 0x2405000C, 0x2405000A),
+                         (0x1C9264, 0x2405000C, 0x2405000A), (0x1C9530, 0x2405000C, 0x2405000A),
+                         (0x1C9308, 0x2405000C, 0x2405000A), (0x1C95D4, 0x2405000C, 0x2405000A)):
+        if struct.unpack_from("<I", b, at + 0xC0)[0] != old:
+            raise ValueError(f"unexpected RM2 menu instruction at {at:#x}")
+        struct.pack_into("<I", b, at + 0xC0, new)
 
 
 def clamp_top(image):

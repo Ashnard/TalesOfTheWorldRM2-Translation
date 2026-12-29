@@ -570,17 +570,17 @@
   "boot.42ab28": {
     "source": "8359fe4417d0663797a2c497cea39ebfc4d338679a436289afccbe5128b1fa53",
     "state": "approved",
-    "review": "88e5f16cae581dfec6be6fecb82124e96db26e8716068747a08ef2f91107d5a3",
+    "review": "1cd940f0d9ab6bc21d07e67de3e9e9b89ba9a30fc8c7bf0954b12be289466363",
     "paragraphs": [
-      "Hierro"
+      "Chef"
     ]
   },
   "boot.42ab30": {
     "source": "8c2052035393157f4722b4d61f8d528c795151c67a9ca406a8966c74fa110906",
     "state": "approved",
-    "review": "8eb1a28b95ab524b1275550fa65213bafcd525efd3764248cb9daa136290eb26",
+    "review": "12527abb3d015718f22b173a99ab8a42778dd43d19bf5c631a067b6cd65460d9",
     "paragraphs": [
-      "Gran maestro"
+      "Maestro"
     ]
   },
   "boot.42ab38": {
@@ -594,9 +594,9 @@
   "boot.42ab40": {
     "source": "8f1d4a03b4282ca7151b857fd1f072762d8961fdfd43a893343bdef0c449367a",
     "state": "approved",
-    "review": "ecda97a0a164ae4776dbb8d6e6894e485618bbfecd8a05ac9baa796f489ce6f7",
+    "review": "706b715f0d242a15bd49b585c6760de7fdf0faeb296f34a6f623e30dcb943c05",
     "paragraphs": [
-      "Artesano"
+      "Artífice"
     ]
   },
   "boot.42ab50": {
@@ -642,9 +642,9 @@
   "boot.42b02c": {
     "source": "17b9571fceac54657ea894b1161098b56c9609624553dc7eba597580df512774",
     "state": "approved",
-    "review": "07092b3ee69435ba7f70ae40730e50eed4e141cc265b326f1f5eb07f536f188a",
+    "review": "14625f7c465c0fce21bcad07eccc9d83bc073a3005043377967e8dc95cd260cc",
     "paragraphs": [
-      "HP máximo"
+      "HP máx."
     ]
   },
   "boot.42b038": {
@@ -658,41 +658,41 @@
   "boot.42b040": {
     "source": "e8b3525aa4f900da3ca6895c7ec46746249d3abd217dcb2bcbff828b9ae67741",
     "state": "approved",
-    "review": "4b282f6be0689c5887748eb5ad8b2d246bd0f20c0db1adecaeba6486a73ac837",
+    "review": "9a47a2225056cc9d19f71e01ca9da6e4a782357fbaefa983358ad6cefed8661e",
     "paragraphs": [
-      "TP máximo"
+      "TP máx."
     ]
   },
   "boot.42b04c": {
     "source": "03268124a7055d32c0053ae932a0ec96d993618692745742acd57cdc6101d357",
     "state": "approved",
-    "review": "4c791a0799a65c9e6398d5c62f8cf5c75d8c5780a70c4bcbda384efb240b5b76",
+    "review": "ac56011bb97ffba51c5fcaaef0be471e1ef9d8bfe7a3d76e9781ee4103801b73",
     "paragraphs": [
-      "Ataque físico"
+      "Atq. fís."
     ]
   },
   "boot.42b058": {
     "source": "1222d0334c94e985baf53627f926618e25f23bbcdadce1b7a981b813f21fdea1",
     "state": "approved",
-    "review": "6912899404d134af54b962279655dfc637c99d0a5202bd50fb9edc45365579ce",
+    "review": "bee270b8a039104fcdfc7996c3668646a3e8604c407372c105ec471ed5557052",
     "paragraphs": [
-      "Defensa física"
+      "Def. fís."
     ]
   },
   "boot.42b064": {
     "source": "5194aa87b9f5b2ab38cbb455d3636a184c0d0df2e79834d5714e83e99010bfcd",
     "state": "approved",
-    "review": "bf34ca3439010d58be3fb7c99f9124f12f52677133ea8cd1279f285e8bb66101",
+    "review": "3886f277bcffa0e46ddf538629e738ec6fba8dfca50f4991754574fe11128c27",
     "paragraphs": [
-      "Ataque mágico"
+      "Atq. mág."
     ]
   },
   "boot.42b070": {
     "source": "06fa575d888641e9b4ed0c319132a59f6e3249e63995e3cd8e4bea4b13bc8046",
     "state": "approved",
-    "review": "7631eb3d0a27286e8255f5feb014a5b554608c6c79ccf49d858a5a07056399d8",
+    "review": "0f03412a686f332938bda74c9006c7742f97806b91a60142f017fe520c59f494",
     "paragraphs": [
-      "Defensa mágica"
+      "Def. mág."
     ]
   },
   "boot.42b07c": {
