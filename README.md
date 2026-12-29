@@ -9,7 +9,7 @@ the voiced movies are all in English.
 
 This branch contains the English source. [RC1 notes and known issues](docs/releases/v1.0-rc.1.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
 
-The patch ZIP is not hosted here. See [Building from source](#building-from-source) to test with your own Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
+[Download the English RC1 patch ZIP](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-rc.1-en) for your Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
 ## Screenshots
 
