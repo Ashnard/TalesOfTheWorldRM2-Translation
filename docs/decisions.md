@@ -25,15 +25,20 @@ dar continuidad a la traducción. La publicación requiere autorización aparte.
   (fragmento de fondo `.mester` en `class_change`, `章` D16, diálogo de
   firmware en guardado, `???` de dificultad, cadenas originales).
 
-## Candidata privada 1.0 RC1
+## Publicación de la versión final 1.0
 
-Ambos idiomas usan `1.0-rc.1`. Las [notas de la candidata](es-419/release-notes-v1.0-rc.1.md)
-identifican el paquete vigente. No se autoriza su publicación.
+El usuario autorizó la publicación de las versiones finales en [español](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419)
+e [inglés](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-en). El paquete vigente se documenta en las [notas de la versión 1.0](es-419/release-notes-v1.0.md).
+
+## Historial de la candidata 1.0 RC1
+
+Ambos idiomas usaron `1.0-rc.1` primero en pruebas privadas y después como
+versiones preliminares públicas. Se conservan las [notas de la candidata](es-419/release-notes-v1.0-rc.1.md).
 
 ## Fase 7 (parche local anterior)
 
-- El paquete local es `TalesOfTheWorldRM2_ES419_v1.0.zip` (parche xdelta3 +
-  guía en español); no se publica hasta recibir autorización expresa y aparte.
+- El paquete interno `TalesOfTheWorldRM2_ES419_v1.0.zip` (parche xdelta3 y
+  guía en español) se mantuvo en local durante esa fase.
 - La compilación de referencia es `build/tow_rm2_es419.iso`, SHA-1
   `1f6fcb68b7b5298f2392bc498220a75ea671b31a`; el parche se audita con
   `patchaudit.py`, se reaplica a una copia limpia de la ISO japonesa y se

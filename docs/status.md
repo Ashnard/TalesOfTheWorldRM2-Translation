@@ -1,6 +1,9 @@
-# Status
+# Historical English build report
 
-- **Phase:** 9 passed locally, 2026-12-27. Version 1.0 is unpublished.
+Both final releases are available on GitHub in [English](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-en) and [Latin American Spanish](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419).
+For current Spanish checksums see the [1.0 release notes](es-419/release-notes-v1.0.md).
+
+- **Phase:** 9 passed locally on 2026-12-27. The checksums below identify that earlier internal build only.
 - **Done:**
   - 1: formats, graphics survey, six movies that need subtitles (`docs/re/`).
   - 2: jump tool, 64 scenes, menus, battles and endings, text viewer (`docs/re/debug.md`).
@@ -24,7 +27,7 @@
     Extracted the ZIP and independently verified the README command, hashes and byte-for-byte result.
     - `release/TalesOfTheWorldRM2_EN_v1.0.zip` SHA-256 `f96b742bf5506942476a70951b84939db2762ab67850999004705ee69a0228c6`
     - `release/TalesOfTheWorldRM2_EN_v1.0.xdelta` SHA-256 `19ea6c03207fc121cdbd31edc4c9e8a7f4b2ffc4f88634dd854e84888875a4b3`
-- **Next:** Keep the verified archive local. D7 requires explicit approval before publication.
+- **Publication:** The internal archive stayed local. The final packages were subsequently approved and published.
 - **Open bugs:** crash after a jump to chapter 28, hall to deck; loading race with one monster on entering the
   forest, on the original too (`docs/re/debug.md`).
 - **Waiting on the user:** nothing.

@@ -1,7 +1,7 @@
-# Finish plan (phases 6-9)
+# Historical finish plan (phases 6-9)
 
-Working autonomously from `docs/status.md`. Stop only for a real blocker: a user decision listed in
-`docs/decisions.md` as needing approval (D7: the release), hardware-only testing, or a tool limitation with no workaround.
+This plan predates publication. The user approved both final 1.0 releases.
+See the [English release](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-en) and [Spanish release](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419).
 
 ## A. Close Phase 6 (translation)
 

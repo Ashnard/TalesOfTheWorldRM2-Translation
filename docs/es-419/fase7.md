@@ -5,9 +5,8 @@ Para verificar los archivos actuales, consulta las [notas de la versión final](
 
 ## Estado
 
-Fase completada **en local**. El parche y el ZIP están en `release/` (ignorado
-por git) y **no se han publicado, subido ni distribuido**. La publicación
-requiere autorización expresa y separada del usuario.
+Esta fase se completó en local. El parche y el ZIP de esta compilación interna
+se guardaron en `release/` y no se distribuyeron.
 
 - Paquete: `release/TalesOfTheWorldRM2_ES419_v1.0.zip`
 - Parche: `release/TalesOfTheWorldRM2_ES419_v1.0.xdelta`
@@ -165,15 +164,8 @@ sin probar entradas de sinopsis bloqueadas, categorías de equipo vacías en el
 estado de depuración ni funciones en línea; el paquete es local y no se ha
 publicado.
 
-## Autorización
+## Publicaciones posteriores
 
-El paquete se conserva en `release/` (ignorado por git) a la espera de
-**autorización expresa de publicación**. No se ejecutó ninguna subida,
-release ni publicación.
-
-## Candidatas posteriores a esta verificación
-
-Las ramas `main` (inglés) y `es` (español latinoamericano) comparten la versión
-`1.0-rc.1` para pruebas privadas. Las cifras de este informe solo identifican
-los archivos anteriores. Consulta las [notas actuales](release-notes-v1.0-rc.1.md)
-para comprobar el paquete de la RC1.
+Tras la [RC1](release-notes-v1.0-rc.1.md), el usuario autorizó la publicación
+de la [versión final 1.0](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419).
+Para verificar la descarga, usa las [sumas de la versión final](release-notes-v1.0.md).

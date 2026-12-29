@@ -1,6 +1,6 @@
 # Errores y registro de QA · español latinoamericano
 
-## Pruebas puntuales posteriores a la RC1
+## Verificación de la [versión final 1.0](release-notes-v1.0.md)
 
 - [x] Guía (56c46478). Se corrigió el número de líneas por página y el ajuste del texto. Se comprobaron las 186 entradas (máximo 12 líneas) y se verificaron en PPSSPP Valiosos, mercenarios, artes místicas y los títulos de gestión de misión y grupo.
 - [x] Revisión visual (56c46478). Se alcanzaron las 67 escenas y se aprobaron las 133 hojas sin excepciones, incluidas las 27 aperturas de capítulo y las siete categorías del inventario. Se repitieron el capítulo 1 y la navegación del inventario para confirmar las capturas.
@@ -9,7 +9,12 @@
 - [x] La Hoja de madera se pudo quitar y equipar sin cuelgue al confirmar a los 60 fotogramas. Se comprobó el depósito con el nuevo mensaje «Hoja de madera al baúl.» y se recuperó el arma.
 - [x] La compilación corregida cargó una partida de la RC1. Se probaron combate, inventario, resumen y cambio de piso en la RC1. Las seis películas se decodificaron con el mismo número de fotogramas y audio idéntico al original. Se revisaron muestras de subtítulos, sin partida completa ni escucha humana.
 
-## Problemas conocidos (resueltos o asumidos)
+## Historial de las fases 6 y 7
+
+Los registros siguientes corresponden a la compilación interna anterior a la RC1.
+Las referencias a la ISO final de esas fases identifican la imagen probada entonces.
+
+### Problemas conocidos (resueltos o asumidos)
 
 - [x] resuelto: la ISO de la fase 6 arranca correctamente y supera
       `tools/check.py`, `batches.py check --lang es-419 --complete` y
@@ -40,7 +45,7 @@
       aperturas de capítulo, prueba sonora, sinopsis, inventario ampliado,
       guardado y revisión de textos.
 
-## Evidencia de QA
+### Evidencia de QA de la compilación interna
 
 - [x] Gira de 64 escenas y 27 aperturas de capítulo sobre la ISO final
       (`work/qa/es-419/tow_rm2_es419/jump/` y `warp/`); `jump.py regen --texts`
@@ -70,4 +75,5 @@
       local generados, parche reaplicado a una copia limpia de la ISO japonesa
       y comparado byte por byte con la compilación probada, auditoría de
       `patchaudit.py` sin datos originales y EBOOT firmado; paquete mantenido
-      en local sin publicar.
+      en local durante la verificación inicial. La [versión final](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419)
+      se publicó tras la autorización.

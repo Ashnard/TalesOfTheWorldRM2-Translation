@@ -58,5 +58,4 @@ Herramientas de control en `work/es-419/fase4/` (`make_batches.py`,
   descripción de `t043`), «Meka/meka» en `t115`–`t116` (tarea `meka_fix`) y
   se normalizaron términos de enemigos, clases, objetos y lugares contra los
   archivos aprobados.
-- Sin empaquetado ni publicación: la fase 4 queda cerrada; la publicación
-  requiere autorización aparte.
+- La fase 4 se cerró sin empaquetado ni publicación. La publicación se autorizó por separado.

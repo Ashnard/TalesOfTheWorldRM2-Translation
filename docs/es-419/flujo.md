@@ -75,8 +75,8 @@ capturas, informe de cobertura y guía `locales/es-419/README.md`.
 
 En la fase 2 se comprobaron tres borradores de `probe.json` y quedaron 32 015 ID
 pendientes. El comando `python -X utf8 tools/release.py --lang es-419 --version 1.0`
-rechazó la muestra antes del empaquetado. La ruta de publicación completa se probará
-cuando estén disponibles el texto, los recursos y los resultados de QA en español.
+rechazó la muestra antes del empaquetado. La verificación completa se realizó
+con la [versión final](release-notes-v1.0.md).
 
 | Imagen comprobada | SHA-1 |
 |---|---|

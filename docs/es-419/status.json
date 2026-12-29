@@ -50,6 +50,6 @@
     "graphics_and_subtitles": "done",
     "emulator_qa": "done",
     "release_verification": "package_verified",
-    "publication": "local_package"
+    "publication": "github_release"
   }
 }

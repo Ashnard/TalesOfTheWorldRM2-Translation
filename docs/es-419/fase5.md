@@ -140,4 +140,4 @@ texto en español.
   la ayuda desde el cofre verde ni la tarjeta 14 por la ruta normal de EXTRA,
   que requiere partida/red.
 - No se hizo una escucha humana continua ni un recorrido completo desde una
-  partida nueva. La publicación sigue pendiente de autorización expresa.
+  partida nueva. La publicación se autorizó después de esta fase.

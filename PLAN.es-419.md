@@ -49,7 +49,7 @@ rechaza la misma muestra incompleta. El archivo japonés original permanece inta
 ## 3. Piloto de 120 entradas · aprobado
 
 El [piloto](docs/es-419/piloto/revision.html) y sus [resultados de prueba](docs/es-419/piloto/README.md)
-recibieron la aprobación del usuario. La aprobación de publicación sigue pendiente.
+recibieron la aprobación del usuario. La publicación de la versión 1.0 se autorizó por separado.
 
 Seleccionar 40 diálogos de historia, 20 conversaciones opcionales, 20 etiquetas de menú,
 15 textos de combate, 15 misiones y 10 textos de tutorial o sinopsis. Incluir variables,
@@ -91,10 +91,11 @@ Investigar esa brecha y registrar la cobertura real del español.
 **Salida.** Arranque correcto, controles estáticos limpios, cero capturas pendientes u obsoletas,
 errores corregidos y comprobados, y lista explícita de pantallas o plataformas sin probar.
 
-## 7. Parche local y autorización
+## 7. Publicación de la versión 1.0
 
-La [primera candidata privada](docs/es-419/release-notes-v1.0-rc.1.md) se identifica como
-`TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip`. Incluir solo parche y guía en español. Auditar
-el parche y el ejecutable firmado. Aplicar el parche extraído a una copia limpia de la ISO
-japonesa y comparar byte por byte con la compilación probada. Registrar hashes y limitaciones.
-Mantener el paquete local hasta recibir autorización expresa de publicación.
+El [paquete final](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-es-419) se publicó como
+`TalesOfTheWorldRM2_ES419_v1.0.zip`. Incluye el parche y la guía en español.
+Tras la auditoría, se aplicó el parche a una ISO japonesa limpia y se verificó que el
+resultado coincidía byte por byte con la compilación probada.
+Consulta las [sumas de comprobación y limitaciones](docs/es-419/release-notes-v1.0.md).
+La [RC1](docs/es-419/release-notes-v1.0-rc.1.md) se conserva como referencia histórica.
