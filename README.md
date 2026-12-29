@@ -5,11 +5,11 @@ PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, ite
 the voiced movies are all in English.
 
 > [!WARNING]
-> **1.0 RC1 is a prerelease, not the final release.** Both translations are still being tested. Back up your saves before playing. The older `v1.0` tag does not represent a final release.
+> **English 1.0 · Final release.** Back up your saves before playing. Use the checksums below to distinguish this build from earlier packages.
 
-This branch contains the English source. [RC1 notes and known issues](docs/releases/v1.0-rc.1.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
+This branch contains the English source. [1.0 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/main/docs/releases/v1.0.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
 
-[Download the English RC1 patch ZIP](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-rc.1-en) for your Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
+Use `TalesOfTheWorldRM2_EN_v1.0.zip` from [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases) for your Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
 ## Screenshots
 
@@ -22,7 +22,7 @@ This branch contains the English source. [RC1 notes and known issues](docs/relea
 
 You need your own clean dump of the Japanese game. No patched disc image is included here.
 
-1. Extract `TalesOfTheWorldRM2_EN_v1.0-rc.1.zip`. It contains the patch and this README.
+1. Extract `TalesOfTheWorldRM2_EN_v1.0.zip`. It contains the patch and this README.
 2. Check your Japanese ISO against these values:
    - **Size:** 1,066,598,400 bytes
    - **CRC32:** `9B3ED950`
@@ -33,14 +33,14 @@ You need your own clean dump of the Japanese game. No patched disc image is incl
    needed. Use a new file for the output.
 
    ```
-   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0-rc.1.xdelta tow_rm2_en.iso
+   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0.xdelta tow_rm2_en.iso
    ```
 
 5. Verify the patched image before playing:
    - **Size:** 1,076,488,192 bytes
-   - **CRC32:** `5102D5A2`
-   - **MD5:** `a8fc7963e3c4171ab29594e39ebc7c41`
-   - **SHA-1:** `8364d84d23dc0737db6fd86ccb72b46b2dc92314`
+   - **CRC32:** `963C7CFF`
+   - **MD5:** `de35a85493331c4121aed114defe1c6e`
+   - **SHA-1:** `71c79ddc3367cc8e9fb9d2b03525843091db4442`
 6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
    start a new game.
 
