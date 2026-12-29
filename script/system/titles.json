@@ -339,13 +339,13 @@
   "id": "boot.41dfd0",
   "box": "titles",
   "jp": "服飾を極めた達人",
-  "en": "A true master of tailoring."
+  "en": "A true master of armoring."
  },
  {
   "id": "boot.41dfe4",
   "box": "titles",
   "jp": "服飾生産成功確率が上昇する",
-  "en": "Raises the success rate of tailoring."
+  "en": "Raises the success rate of Armoring."
  },
  {
   "id": "boot.41e000",
@@ -357,13 +357,13 @@
   "id": "boot.41e014",
   "box": "titles",
   "jp": "道具作成を極めた達人",
-  "en": "A true master of toolmaking."
+  "en": "A master at making supplies."
  },
  {
   "id": "boot.41e02c",
   "box": "titles",
   "jp": "道具生産成功確率が上昇する",
-  "en": "Raises the success rate of toolmaking."
+  "en": "Raises the success rate of Supplies."
  },
  {
   "id": "boot.41e048",

@@ -375,7 +375,7 @@
   "id": "guide.036b",
   "box": "guide_body",
   "jp": "「料理」「鍛冶」「服飾」「道具」\nの４つのスキルが存在します。\n　\n生産を行う事で上昇し、熟練度が高い程\n生産が成功しやすくなり、その腕前を示す\nランクが上がってゆきます。",
-  "en": "The four skills are Cooking,\nSmithing, Tailoring and\nToolmaking. Craft items to\ngain skill. Greater skill\nraises your success rate\nand earns you a higher rank."
+  "en": "The four skills are Cooking,\nSmithing, Armoring and\nSupplies. Craft items to\ngain skill. Greater skill\nraises your success rate\nand earns you a higher rank."
  },
  {
   "id": "guide.037t",
@@ -423,19 +423,19 @@
   "id": "guide.041t",
   "box": "guide_title",
   "jp": "服飾について",
-  "en": "Tailoring"
+  "en": "Armoring"
  },
  {
   "id": "guide.041b",
   "box": "guide_body",
   "jp": "防具強化に必要な宝石の研磨や\n防具の強化を行う事ができます。\n　\n防具は強化する事でスキルがつく場合があるので\n積極的に強化していきましょう。",
-  "en": "Polish gems and use them to\nenhance armor. Improving armor\ncan give it new skills, so try\nenhancing pieces you use often."
+  "en": "Polish gems, make jewelry\nand upgrade armor. Upgrades\ncan give armor new skills,\nso try improving the pieces\nyou wear most."
  },
  {
   "id": "guide.042t",
   "box": "guide_title",
   "jp": "道具について",
-  "en": "Toolmaking"
+  "en": "Supplies"
  },
  {
   "id": "guide.042b",

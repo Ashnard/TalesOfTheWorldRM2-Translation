@@ -537,19 +537,19 @@
   "id": "boot.412f4c",
   "box": "enemies",
   "jp": "道具スキル上昇",
-  "en": "Crafting Up"
+  "en": "Supplies Up"
  },
  {
   "id": "boot.412f5c",
   "box": "enemies",
   "jp": "道具スキル＋%d",
-  "en": "Crafting+%d"
+  "en": "Supplies+%d"
  },
  {
   "id": "boot.412f6c",
   "box": "enemies",
   "jp": "道具生産スキルが上昇します",
-  "en": "Raises crafting skill"
+  "en": "Raises Supplies skill"
  },
  {
   "id": "boot.412f88",
@@ -573,19 +573,19 @@
   "id": "boot.412fc4",
   "box": "enemies",
   "jp": "服飾スキル上昇",
-  "en": "Tailoring Up"
+  "en": "Armoring Up"
  },
  {
   "id": "boot.412fd4",
   "box": "enemies",
   "jp": "服飾スキル＋%d",
-  "en": "Tailoring+%d"
+  "en": "Armoring+%d"
  },
  {
   "id": "boot.412fe4",
   "box": "enemies",
   "jp": "服飾生産スキルが上昇します",
-  "en": "Raises tailoring skill"
+  "en": "Raises Armoring skill"
  },
  {
   "id": "boot.413000",

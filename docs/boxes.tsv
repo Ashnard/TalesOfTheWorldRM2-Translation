@@ -6,9 +6,9 @@ notice	px	400	docs/boxes/script_notice--f000515.png	1	window of a scene, centred
 window	px	420	docs/boxes/npc_talk--f000405.png	3	size 12, NPC talk and quest talk; no wrapping, runs out of the frame; $p = next page
 place	px	330	docs/boxes/u_enter--f001656.png	1	name of the floor on arrival, 384 wide texture, banner
 label	px	180	docs/boxes/ship_deck--f000305.png	1	where the door leads, bottom right corner
-item_name	px	230	docs/boxes/menu_items--f000305.png	1	two columns, the count follows at 146 px
+item_name	px	230	docs/boxes/menu_items--f000305.png	1	English inventory size 10, 120 px before a two-digit count
 item_text	px	490	docs/boxes/menu_items--f000305.png	1	size 12 in a 512 texture: cut at 307 px
-arte_name	px	230	docs/boxes/menu_arts--f000285.png	1	list on the right; also the battle banner (384, size 16)
+arte_name	px	230	docs/boxes/menu_arts--f000285.png	1	English list and 128 px assigned slot at size 11; also the battle banner (384, size 16)
 arte_text	px	490	docs/boxes/menu_arts--f000285.png	1	as item_text
 enemy_name	px	180	docs/boxes/battle--f000765.png	1	monster book, arena list and battle target
 tactic_name	px	240	docs/boxes/tactics_list--f000430.png	1	list of tactics

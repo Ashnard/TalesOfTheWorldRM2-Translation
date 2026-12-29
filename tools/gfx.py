@@ -176,10 +176,10 @@ def redraw_common(orig):
         ("Monster Book", 132, 85, 54, 11, (104, 77, 160, 94)),
         ("Smithing", 186, 85, 37, 11, (168, 75, 206, 95)),
         ("Status", 59, 117, 54, 12, (31, 106, 88, 126)),
-        ("Tailoring", 116, 117, 51, 12, (97, 107, 137, 127)),
+        ("Armoring", 116, 117, 51, 12, (97, 107, 137, 127)),
         ("Tactics", 172, 117, 52, 12, (145, 108, 200, 126)),
         ("Artes", 29, 149, 48, 13, (6, 139, 52, 160)),
-        ("Tools", 83, 149, 48, 13, (64, 139, 102, 160)),
+        ("Supplies", 83, 149, 48, 13, (64, 139, 102, 160)),
         ("Cooking", 140, 149, 48, 13, (121, 139, 160, 160)),
         ("Equipment", 195, 149, 50, 13, (176, 140, 214, 161)),
         ("Synopsis", 27, 183, 48, 12, (6, 175, 49, 190)),
@@ -312,7 +312,9 @@ def patch_boot(elf):
         raw = formats.gunzip(d)
         if n == b"common.ppt":
             raw = ppt.encode(Image.open(GFX / "common.png").convert("RGBA"), raw)
-        new_members.append((n, disc.regzip(d, raw) if d[:3] == b"\x1f\x8b\x08" else raw))
+        # Smaller deflate blocks compress menuback.ppt enough for the English headers.
+        level = 6 if n == b"menuback.ppt" else 8
+        new_members.append((n, disc.regzip(d, raw, mem_level=level) if d[:3] == b"\x1f\x8b\x08" else raw))
     new = formats.build_ezbind(align, new_members)
     assert len(new) <= orig_len, (len(new), orig_len)
     new = new.ljust(orig_len, b"\0")

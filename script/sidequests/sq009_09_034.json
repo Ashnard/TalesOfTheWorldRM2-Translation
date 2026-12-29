@@ -37,7 +37,7 @@
   "speaker": "――――",
   "box": "line",
   "jp": "「武器強化」は、△メニューの「生産／鍛冶」\nの中から選んで実行します",
-  "en": "To boost a weapon, open the\nTriangle menu and choose \"Weapon\nBoosting\" under \"Create/Smithing\"."
+  "en": "Press Triangle, choose \"Crafting\",\nthen \"Smithing\". Pick the boosting\nrecipe for your weapon."
  },
  {
   "id": "sq009_09_034.006",
@@ -51,6 +51,6 @@
   "speaker": "――――",
   "box": "line",
   "jp": "強化に必要な金属素材が不足している時には、\n同じく「生産／鍛冶」の「鉱石鍛錬」を\n実行して、素材を確保して下さい",
-  "en": "If you're short on the metal you\nneed, use \"Ore Forging\", also under\n\"Create/Smithing\", to get more."
+  "en": "If you're short on metal, choose\na \"Smelting\" recipe under \"Smithing\"\nto refine some ore."
  }
 ]

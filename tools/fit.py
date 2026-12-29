@@ -36,6 +36,12 @@ ENEMIES = 0x413000                       # the first name after the effects' tex
 SAME = {"boot.4272bc": "boot.4272ac"}     # not drawn on the tour, but a row of the same menu (the ship's floors)
 # The game's scrolling text panels clip lines before the measured Japanese field edge (seen in the QA tour).
 EN_LIMIT = {"recap": 300, "guide_body": 335, "qsummary": 330}
+# shop_compare: the texture extends behind other columns. Reserve four digits
+# at x108 after the equip labels (x44), Old at x225 and the shop border at x364.
+COMPARE_LIMIT = {
+    "boot.42b04c": 96, "boot.42b058": 96, "boot.42b064": 96, "boot.42b070": 96,
+    "boot.429278": 145, "boot.42928c": 145, "boot.4292c0": 75,
+}
 # Quest summaries are copied into 32-byte line buffers: a 32nd character is lost (a period vanished).
 CHAR_LIMIT = {"qsummary": 31}
 CODES = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z%]|\$[A-Za-z]")
@@ -141,6 +147,7 @@ _infer((0x428260, 0x428268), "field_320x24_12")
 _infer((0x428FB4, 0x4291C0, 0x429270, 0x429278, 0x429284, 0x42928C, 0x4292C0, 0x4292CC, 0x429314,
         0x4293A8, 0x4293EC, 0x4294BC, 0x4294C8), "field_192x24_14")
 _infer((0x42F9CC,), "field_512x24_12")
+_infer((0x4293A0, 0x4293E0), "field_128x24_12")  # Gear and Result pane headings
 
 
 def inferred(stem, va):
@@ -246,6 +253,8 @@ def limit(e, g):
     units = max(en_limit(g), jp)
     if g in EN_LIMIT:
         units = min(units, EN_LIMIT[g])
+    if e["id"] in COMPARE_LIMIT:
+        units = min(units, COMPARE_LIMIT[e["id"]])
     return units, max(boxes()[g]["lines"], page_lines(e["jp"]))
 
 

@@ -2151,7 +2151,7 @@
   "id": "boot.429278",
   "box": "menu2",
   "jp": "物理攻撃力",
-  "en": "Physical Attack"
+  "en": "Phys. Attack"
  },
  {
   "id": "boot.429284",
@@ -2163,7 +2163,7 @@
   "id": "boot.42928c",
   "box": "menu2",
   "jp": "物理防御力",
-  "en": "Physical Defense"
+  "en": "Phys. Defense"
  },
  {
   "id": "boot.4292a0",
@@ -2193,7 +2193,7 @@
   "id": "boot.4292c0",
   "box": "menu2",
   "jp": "レベル制限",
-  "en": "Level Limit"
+  "en": "Low Lv"
  },
  {
   "id": "boot.4292cc",
@@ -2295,19 +2295,19 @@
   "id": "boot.4293a0",
   "box": "menu2",
   "jp": "■ 装備",
-  "en": "■Gear"
+  "en": "■ Gear"
  },
  {
   "id": "boot.4293a8",
   "box": "menu2",
   "jp": "■ 材料",
-  "en": "■ Items"
+  "en": "■ Materials"
  },
  {
   "id": "boot.4293b4",
   "box": "menu2",
   "jp": "レシピ：",
-  "en": "Recipe:"
+  "en": "■"
  },
  {
   "id": "boot.4293c8",
@@ -2319,13 +2319,13 @@
   "id": "boot.4293d4",
   "box": "menu2",
   "jp": "■ レシピ",
-  "en": "■ Recipe"
+  "en": "■ Recipes"
  },
  {
   "id": "boot.4293e0",
   "box": "menu2",
   "jp": "■ 完成品",
-  "en": "■Result"
+  "en": "■ Result"
  },
  {
   "id": "boot.4293ec",
@@ -2706,7 +2706,7 @@
   "id": "boot.429808",
   "box": "menu2",
   "jp": "次のレベルまで",
-  "en": "To Next Level"
+  "en": "Next Level"
  },
  {
   "id": "boot.429824",
@@ -2766,13 +2766,13 @@
   "id": "boot.429884",
   "box": "menu2",
   "jp": "服飾",
-  "en": "Tailoring"
+  "en": "Armoring"
  },
  {
   "id": "boot.42988c",
   "box": "menu2",
   "jp": "道具",
-  "en": "Tools"
+  "en": "Supplies"
  },
  {
   "id": "boot.429894",
@@ -4152,13 +4152,13 @@
   "id": "boot.42ab78",
   "box": "menu2",
   "jp": "服飾",
-  "en": "Tailoring"
+  "en": "Armoring"
  },
  {
   "id": "boot.42ab80",
   "box": "menu2",
   "jp": "道具",
-  "en": "Tools"
+  "en": "Supplies"
  },
  {
   "id": "boot.42abb8",
@@ -4302,7 +4302,7 @@
   "id": "boot.42ad40",
   "box": "menu2",
   "jp": "料理、鍛冶、服飾、道具の生産を行えます。",
-  "en": "Craft dishes, metalwork, clothing and tools."
+  "en": "Make food, gear upgrades and supplies."
  },
  {
   "id": "boot.42ad6c",
@@ -4320,7 +4320,7 @@
   "id": "boot.42ade8",
   "box": "menu2",
   "jp": "素材から料理の生産を行えます。",
-  "en": "Cook dishes from ingredients."
+  "en": "Prepare ingredients and cook meals."
  },
  {
   "id": "boot.42ae08",
@@ -4332,13 +4332,13 @@
   "id": "boot.42ae2c",
   "box": "menu2",
   "jp": "宝石の加工や防具の強化を行えます。",
-  "en": "Cut gems and strengthen armor."
+  "en": "Cut gems, make jewelry and improve armor."
  },
  {
   "id": "boot.42ae50",
   "box": "menu2",
   "jp": "素材から道具の生産を行えます。",
-  "en": "Craft tools from materials."
+  "en": "Make medicines, gels, tools and keys."
  },
  {
   "id": "boot.42ae70",
@@ -4428,25 +4428,25 @@
   "id": "boot.42b04c",
   "box": "menu2",
   "jp": "物理攻撃力",
-  "en": "Physical Attack"
+  "en": "Phys. Atk"
  },
  {
   "id": "boot.42b058",
   "box": "menu2",
   "jp": "物理防御力",
-  "en": "Physical Defense"
+  "en": "Phys. Def"
  },
  {
   "id": "boot.42b064",
   "box": "menu2",
   "jp": "術攻撃力",
-  "en": "Magic Attack"
+  "en": "Mag. Atk"
  },
  {
   "id": "boot.42b070",
   "box": "menu2",
   "jp": "術防御力",
-  "en": "Magic Defense"
+  "en": "Mag. Def"
  },
  {
   "id": "boot.42b07c",

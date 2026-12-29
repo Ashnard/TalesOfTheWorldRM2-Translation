@@ -342,7 +342,18 @@ def play(row, rom):
         d = Jump(ROOT / rom, out, state=str(STATES / f"{state}.ppst") if state else None)
         if TEXTS:
             d.log_texts()
-        if kind == "mode":
+        if kind == "hall" and arg == "skills":
+            # Debug menu: all artes, titles and max crafting levels.
+            book = d.word(BASE + GAME) + 0x38
+            d.calls([(0x1DD504,)] + [(0xB2D4, book, i) for i in range(1, 41)]
+                    + [(0xA050, book, i, 10000) for i in range(4)])
+        elif kind == "hall" and arg == "counts":
+            d.stock()  # ten, including the five added by setup
+        elif kind == "hall" and arg == "recipes":
+            # Debug menu "Get all recipes" loop at 0x1DE68C, in this run only.
+            book = d.word(BASE + GAME) + 0x38
+            d.calls([(0xA1B4, book, i) for i in range(48)])
+        elif kind == "mode":
             cold_mode(d, int(arg))
         elif kind == "chapter":
             warp.choose_chapter(d, int(arg), json.loads((STATES / "debugroom.json").read_text(encoding="utf-8")))
