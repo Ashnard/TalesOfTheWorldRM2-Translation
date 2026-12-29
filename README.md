@@ -4,11 +4,11 @@ An unofficial English fan translation of **Tales of the World: Radiant Mythology
 PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, items, artes, redrawn textures and subtitles for
 the voiced movies are all in English.
 
-**Patch version 1.0** · Japanese disc: `ULJS00175` (v1.01) · Tested emulator: PPSSPP 2.0.2
+**1.0 Release Candidate 1 (`v1.0-rc.1`)** · Private testing only · Japanese disc `ULJS00175` (v1.01) · PPSSPP 2.0.2
 
-Download the English patch from [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases).
+This candidate is unpublished. Please keep the test package private. Report any menu overlap with a screenshot, the menu path and your emulator version.
 The [Latin American Spanish translation](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
-is on the `es` branch (beta `v1.0-beta.1`).
+is also in private RC1 testing on the `es` branch. Apply each language patch separately to a clean Japanese ISO.
 
 ## Screenshots
 
@@ -21,7 +21,7 @@ is on the `es` branch (beta `v1.0-beta.1`).
 
 You need your own clean dump of the Japanese game. No patched disc image is included here.
 
-1. Get the release ZIP (`TalesOfTheWorldRM2_EN_v1.0.zip`) and extract it. It contains the patch and this README.
+1. Extract `TalesOfTheWorldRM2_EN_v1.0-rc.1.zip`. It contains the patch and this README.
 2. Check your Japanese ISO against these values:
    - **Size:** 1,066,598,400 bytes
    - **CRC32:** `9B3ED950`
@@ -32,14 +32,14 @@ You need your own clean dump of the Japanese game. No patched disc image is incl
    needed. Use a new file for the output.
 
    ```
-   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0.xdelta tow_rm2_en.iso
+   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.0-rc.1.xdelta tow_rm2_en.iso
    ```
 
 5. Verify the patched image before playing:
    - **Size:** 1,076,488,192 bytes
-   - **CRC32:** `E8E004B5`
-   - **MD5:** `7c79cf28e35d88d9bec8a8309b7189b9`
-   - **SHA-1:** `fa4032ebee6154f20a1fca90f50c7ed418fc5846`
+   - **CRC32:** `5102D5A2`
+   - **MD5:** `a8fc7963e3c4171ab29594e39ebc7c41`
+   - **SHA-1:** `8364d84d23dc0737db6fd86ccb72b46b2dc92314`
 6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
    start a new game.
 
