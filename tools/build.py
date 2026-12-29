@@ -111,7 +111,7 @@ def main():
         a.preview = True
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
-    sub = text.Insert(entries, marker) if a.marker else text.Insert(entries)
+    sub = text.Insert(entries, marker) if a.marker else text.Insert(entries, lambda e: fit.guide_layout(e, e["en"] or None))
     if a.font_probe:
         if a.marker or a.only:
             ap.error("font probe requires the complete non-marker catalog")
@@ -137,7 +137,7 @@ def main():
         else:
             lines = es419.validate(data, complete=not a.preview)
             # None preserves original bytes, including explicitly retained text.
-            sub = text.Insert(entries, lambda e: lines.get(e["id"]))
+            sub = text.Insert(entries, lambda e: fit.guide_layout(e, lines.get(e["id"])))
             a.out = ROOT / "build" / ("preview_es419.iso" if a.preview else "tow_rm2_es419.iso")
             if a.media_preview:
                 a.out = ROOT / "build/media_preview_es419.iso"

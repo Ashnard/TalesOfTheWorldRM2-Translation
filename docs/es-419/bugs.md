@@ -2,6 +2,8 @@
 
 ## Pruebas puntuales posteriores a la RC1
 
+- [x] Guía (56c46478). Se corrigió el número de líneas por página y el ajuste del texto. Se comprobaron las 186 entradas (máximo 12 líneas) y se verificaron en PPSSPP Valiosos, mercenarios, artes místicas y los títulos de gestión de misión y grupo. Las 133 hojas de la revisión visual completa corresponden a una versión anterior.
+
 - [x] En PPSSPP, la comparación de nivel en `0x191e84` aceptó diferencias de 9 y 10 y rechazó 11 con valores controlados. Se verificó el tutorial corregido en pantalla. No se probó la descarga de mercenarios.
 - [x] La Hoja de madera se pudo quitar y equipar sin cuelgue al confirmar a los 60 fotogramas. Se comprobó el depósito con el nuevo mensaje «Hoja de madera al baúl.» y se recuperó el arma.
 - [x] La compilación corregida cargó una partida de la RC1. Se probaron combate, inventario, resumen y cambio de piso en la RC1. Las seis películas se decodificaron con el mismo número de fotogramas y audio idéntico al original. Se revisaron muestras de subtítulos, sin partida completa ni escucha humana.

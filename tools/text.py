@@ -98,8 +98,15 @@ def idtable(g, doc, sub):
 
 def guide(g, doc, sub):
     n = struct.unpack_from("<I", g, 0)[0]
-    return repoint(g, [(0x20 + 0x20 * i + o, 0, f"guide.{i:03d}{k[0]}", {"box": f"guide_{k}"})
-                       for i in range(n) for o, k in ((0x18, "title"), (0x1C, "body"))], sub)
+    refs = [(0x20 + 0x20 * i + o, 0, f"guide.{i:03d}{k[0]}", {"box": f"guide_{k}"})
+            for i in range(n) for o, k in ((0x18, "title"), (0x1C, "body"))]
+    data = bytearray(repoint(g, refs, sub))
+    # The viewer reads exactly the row count at +0x10, even after repointing.
+    for base in range(0x20, 0x20 * (n + 1), 0x20):
+        start = struct.unpack_from("<I", data, base + 0x1C)[0]
+        rows = 1 + data.count(b"\n", start, data.index(0, start))
+        struct.pack_into("<I", data, base + 0x10, rows)
+    return bytes(data)
 
 
 def qdata(g, doc, sub):

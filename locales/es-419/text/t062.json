@@ -234,11 +234,10 @@
   "guide.159b": {
     "source": "b6871774463f950c4bcf6c1f1896f72ae27f53282ceaa63d2075cdef4066cc58",
     "state": "approved",
-    "review": "cd816dd1d1fcbef164382669ba23e19fd652ef358aa07d67785d791231681a09",
+    "review": "d275b216683a623cd33a8806de1443af4454dcbf41e1eac6a4622307e1c427d3",
     "paragraphs": [
-      "Si tú o un aliado ya conocen un arte místico y entran en Sobrelímite cuando pueden usarlo, mantén pulsado el botón Círculo al usar un arte arcano o lanzar magia para desatar el \"arte místico\".",
-      "El arte místico es potente, pero consume todo el medidor y anula Sobrelímite.",
-      "Aprovecha el medidor hasta el final y usa el arte místico para dañar más."
+      "Si tú o un aliado conocen un arte místico y cumplen sus requisitos, entren en Sobrelímite. Mantengan pulsado Círculo al usar un arte arcano o lanzar magia.",
+      "El arte místico agota el medidor y termina el Sobrelímite. Úsenlo al final para causar más daño."
     ]
   }
 }
