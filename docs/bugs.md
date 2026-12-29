@@ -1,5 +1,11 @@
 # Bugs and playtest record
 
+## Post-RC1 targeted checks
+
+- [x] The invitation check at EBOOT offset `0x191e84` accepts a level gap below 11. PPSSPP returned allow for +9 and +10 and reject for +11 with controlled inputs. Corrected `sq009_09_033.004` and checked the rendered dialogue. No network recruitment was attempted.
+- [x] Matched guide headings to Key Items and Check Standing. The reported Wood Blade stall did not recur at the 60-frame confirmation or after cold-loading an in-game save. The comparison, removal, re-equipping and storage deposit worked.
+- [x] The updated build loaded an RC1 save and changed decks. Sampled combat, inventory and synopsis on RC1. All six movies decoded with original frame counts and identical audio frames. Sampled subtitles fit. This was not a full playthrough or a human audio review.
+
 ## Known issues (ruled)
 - [x] ruled: crash after jumping from the developers' chapter menu to chapter 28 and walking from the hall to
       the deck (`0x216688`): a debug-tool warp path, not seen in normal chapter progression; recorded in

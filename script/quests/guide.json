@@ -147,13 +147,13 @@
   "id": "guide.015t",
   "box": "guide_title",
   "jp": "貴重品",
-  "en": "Valuables"
+  "en": "Key Items"
  },
  {
   "id": "guide.015b",
   "box": "guide_body",
   "jp": "一部の入手アイテムは「貴重品」として\nアイテムリストに表示されます。\n　\n「貴重品」は、通常のアイテムと異なり\n売ったり、捨てたりする事が出来ません。",
-  "en": "Certain items appear under\nValuables in your inventory. You\ncannot sell or discard them."
+  "en": "Certain items appear under\nKey Items in your inventory. You\ncannot sell or discard them."
  },
  {
   "id": "guide.016t",
@@ -759,7 +759,7 @@
   "id": "guide.072t",
   "box": "guide_title",
   "jp": "評価の確認",
-  "en": "Checking Favor"
+  "en": "Check Standing"
  },
  {
   "id": "guide.072b",
@@ -813,13 +813,13 @@
   "id": "guide.077t",
   "box": "guide_title",
   "jp": "貴重品",
-  "en": "Valuables"
+  "en": "Key Items"
  },
  {
   "id": "guide.077b",
   "box": "guide_body",
   "jp": "ゲーム内で入手した貴重品の中には\nここで受け取る事ができるものもあります。\n　\nそういったものは忘れずに受け取って下さい。",
-  "en": "You can also collect certain\nvaluables obtained during play\nhere. Remember to pick them up!"
+  "en": "You can collect certain\nKey Items here. Remember to\npick them up!"
  },
  {
   "id": "guide.078t",
