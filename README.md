@@ -4,11 +4,12 @@ An unofficial English fan translation of **Tales of the World: Radiant Mythology
 PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, items, artes, redrawn textures and subtitles for
 the voiced movies are all in English.
 
-**1.0 Release Candidate 1 (`v1.0-rc.1`)** · Private testing only · Japanese disc `ULJS00175` (v1.01) · PPSSPP 2.0.2
+> [!WARNING]
+> **1.0 RC1 is a prerelease, not the final release.** Both translations are still being tested. Back up your saves before playing. The older `v1.0` tag does not represent a final release.
 
-This candidate is unpublished. Please keep the test package private. Report any menu overlap with a screenshot, the menu path and your emulator version.
-The [Latin American Spanish translation](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
-is also in private RC1 testing on the `es` branch. Apply each language patch separately to a clean Japanese ISO.
+This branch contains the English source. [RC1 notes and known issues](docs/releases/v1.0-rc.1.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
+
+The patch ZIP is not hosted here. See [Building from source](#building-from-source) to test with your own Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
 ## Screenshots
 
