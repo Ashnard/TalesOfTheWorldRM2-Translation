@@ -1,6 +1,6 @@
 # Español latinoamericano · Primera candidata a la versión 1.0 · v1.0-rc.1
 
-Prueba privada de **Tales of the World: Radiant Mythology 2** para PSP en la rama `es`. Esta revisión sustituye el paquete anterior de la RC1 y conserva el mismo nombre. Comprueba la suma SHA-256 del ZIP antes de usarlo. No redistribuyas los paquetes.
+**Versión de prueba. No es la versión final.** Esta revisión sustituye el paquete anterior de la RC1 y conserva el mismo nombre. Las sumas de verificación corresponden a archivos de prueba generados localmente. El ZIP no se distribuye en este repositorio.
 
 ## Archivos locales
 

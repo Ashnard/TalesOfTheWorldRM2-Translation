@@ -4,7 +4,10 @@ Traducción de fans al español latinoamericano de **Tales of the World: Radiant
 
 Rama `es` · [Notas de la candidata 1.0 RC1](docs/es-419/release-notes-v1.0-rc.1.md) · [Versión inglesa 1.0 RC1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
 
-**v1.0-rc.1 · Primera candidata a la versión 1.0**. Ambas versiones son privadas y siguen en pruebas. No redistribuyas los paquetes.
+> [!WARNING]
+> **La RC1 es una versión de prueba. No es la versión final.** Ambas traducciones siguen en pruebas. Haz una copia de seguridad de tus partidas antes de jugar. La etiqueta anterior `v1.0` tampoco indica una versión definitiva.
+
+Esta rama contiene el código fuente en español. El ZIP del parche no se distribuye aquí. Si encuentras un error, [envía un informe](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) con una captura, los pasos y la versión del emulador.
 
 ## Capturas
 
