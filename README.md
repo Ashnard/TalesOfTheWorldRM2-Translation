@@ -7,7 +7,11 @@ Rama `es` · [Notas de la versión 1.0](docs/es-419/release-notes-v1.0.md) · [V
 > [!WARNING]
 > **Versión final 1.0.** Haz una copia de seguridad de tus partidas antes de jugar. Verifica la suma de comprobación para distinguir esta versión de las anteriores.
 
-Busca `TalesOfTheWorldRM2_ES419_v1.0.zip` en [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases). Si encuentras un error, [envía un informe](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) con una captura, los pasos y la versión del emulador.
+## Descarga el parche 1.0
+
+[Español latinoamericano (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.0-es-419/TalesOfTheWorldRM2_ES419_v1.0.zip) · [Inglés (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.0-en/TalesOfTheWorldRM2_EN_v1.0.zip)
+
+Aplica un solo parche a la ISO japonesa limpia. Si encuentras un error, [envía un informe](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) con una captura, los pasos y la versión del emulador.
 
 ## Capturas
 
