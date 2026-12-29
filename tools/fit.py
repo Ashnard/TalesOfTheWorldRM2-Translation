@@ -276,6 +276,34 @@ def problems(e, g, en):
     return out
 
 
+def guide_layout(entry, value):
+    """The guide draws characters after the first 25 on a separate 64-unit texture."""
+    if not value or entry["box"] != "guide_body":
+        return value
+
+    def fits(line):
+        return len(line) <= 29 and width(line[25:]) <= 60 and width(line) <= EN_LIMIT["guide_body"]
+
+    original = value.split("\n")
+    if len(original) <= 12 and all(len(line) <= 25 and fits(line) for line in original):
+        return value
+    # Avoid splitting words across textures unless the page needs the extra room.
+    # Row 13 falls below the frame and the detail panel does not scroll.
+    for limit in range(25, 30):
+        rows = [""]
+        for word in value.split():
+            candidate = (rows[-1] + " " + word).strip()
+            if len(candidate) <= limit and fits(candidate):
+                rows[-1] = candidate
+            elif fits(word):
+                rows.append(word)
+            else:
+                raise ValueError(f"{entry['id']}: guide word too wide: {word}")
+        if len(rows) <= 12:
+            return "\n".join(rows)
+    raise ValueError(f"{entry['id']}: guide exceeds 12 rows")
+
+
 def wrap(s, units, count):
     """Break English at spaces into as few lines as fit, then as even as possible (no lone last word)."""
     def fill(room):

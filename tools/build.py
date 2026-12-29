@@ -118,7 +118,7 @@ def main():
     a = ap.parse_args()
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
-    sub = text.Insert(entries, marker) if a.marker else text.Insert(entries)
+    sub = text.Insert(entries, marker) if a.marker else text.Insert(entries, lambda e: fit.guide_layout(e, e["en"] or None))
     new = changed_files(sub)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
     if want - sub.used:

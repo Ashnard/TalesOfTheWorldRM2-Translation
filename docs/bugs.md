@@ -2,6 +2,8 @@
 
 ## Post-RC1 targeted checks
 
+- [x] Guidebook (71c79ddc). Fixed truncated pages by updating the visible row count and wrapping long lines. Checked all 186 entries (12 rows maximum) and verified Key Items, mercenaries and mystic artes in PPSSPP. The 95 full-tour sheets still refer to an earlier build.
+
 - [x] The invitation check at EBOOT offset `0x191e84` accepts a level gap below 11. PPSSPP returned allow for +9 and +10 and reject for +11 with controlled inputs. Corrected `sq009_09_033.004` and checked the rendered dialogue. No network recruitment was attempted.
 - [x] Matched guide headings to Key Items and Check Standing. The reported Wood Blade stall did not recur at the 60-frame confirmation or after cold-loading an in-game save. The comparison, removal, re-equipping and storage deposit worked.
 - [x] The updated build loaded an RC1 save and changed decks. Sampled combat, inventory and synopsis on RC1. All six movies decoded with original frame counts and identical audio frames. Sampled subtitles fit. This was not a full playthrough or a human audio review.
