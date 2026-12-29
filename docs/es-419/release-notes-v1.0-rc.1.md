@@ -36,11 +36,13 @@ Compara las estadísticas del equipo y de la tienda con valores de cuatro cifras
 ## Pruebas y alcance
 
 - Controles estáticos limpios (`tools/check.py`, `batches.py check --lang es-419 --complete`, `fit.py check --lang es-419 --complete`).
-- Las 130 hojas visuales y las 27 aperturas de capítulo de la fase 6 corresponden a la compilación anterior. Falta renovar la revisión visual completa antes de publicar.
+- Se verificaron las 27 aperturas de capítulo y las 133 hojas visuales de la RC1. Pasaron 132. La única incidencia corresponde al contador del Bestiario. La revisión incluye tres comparaciones nuevas en la tienda.
 - La RC1 pasó el arranque y las pruebas de 21 rutas de menús. PPSSPP alcanzó 66 de 67 escenas en el recorrido general. La preparación del inventario falló por la sincronización del depurador y `menu_items` pasó al repetirla por separado.
-- Para la prueba privada se usó la excepción de `qa_gate.py` para correcciones de menús, limitada a la ISO indicada. Antes de distribuir el parche hay que revisar las hojas de esta compilación y repetir el empaquetado sin excepciones.
+- El paquete privado se generó con una excepción temporal para correcciones de menús. La revisión visual posterior se ejecutó sin excepciones. Antes de distribuir el parche hay que corregir el contador, verificarlo y repetir el empaquetado.
 
 ## Limitaciones conocidas
+
+- **Bestiario** · En las dos páginas de datos de un monstruo se recorta «Derrotados» en el contador inferior izquierdo (`full/monster_page`, `boot.429578`). «Bajas» cabe en ambas páginas en la prueba en memoria. La RC1 conserva «Derrotados».
 
 - Las 46 revisiones de historia están vigentes. Al revisar los tutoriales y la guía detectamos que discrepan sobre si se puede contratar a un mercenario exactamente diez niveles por encima del jugador. El original japonés también difiere. Se mantienen ambas cifras hasta comprobar el límite en el juego.
 
