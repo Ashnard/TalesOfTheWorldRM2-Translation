@@ -6,6 +6,10 @@ the voiced movies are all in English.
 
 **Patch version 1.0** · Japanese disc: `ULJS00175` (v1.01) · Tested emulator: PPSSPP 2.0.2
 
+Download the English patch from [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases).
+The [Latin American Spanish translation](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
+is on the `es` branch (beta `v1.0-beta.1`).
+
 ## Screenshots
 
 | | | |
