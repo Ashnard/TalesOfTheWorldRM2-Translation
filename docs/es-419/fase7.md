@@ -1,7 +1,7 @@
 # Fase 7 · Verificación histórica del parche local
 
 Este informe corresponde a la compilación interna anterior a las correcciones de menús.
-Para verificar los archivos actuales, consulta las [notas de la RC1](release-notes-v1.0-rc.1.md).
+Para verificar los archivos actuales, consulta las [notas de la versión final](release-notes-v1.0.md).
 
 ## Estado
 
