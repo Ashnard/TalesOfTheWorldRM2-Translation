@@ -9,7 +9,11 @@ the voiced movies are all in English.
 
 This branch contains the English source. [1.0 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/main/docs/releases/v1.0.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
 
-Use `TalesOfTheWorldRM2_EN_v1.0.zip` from [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases) for your Japanese disc (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
+## Download the 1.0 patch
+
+[English (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.0-en/TalesOfTheWorldRM2_EN_v1.0.zip) · [Latin American Spanish (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.0-es-419/TalesOfTheWorldRM2_ES419_v1.0.zip)
+
+Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
 ## Screenshots
 
