@@ -1,13 +1,13 @@
 # Español latinoamericano · Primera candidata a la versión 1.0 · v1.0-rc.1
 
-Prueba privada de **Tales of the World: Radiant Mythology 2** para PSP, basada en `6399ed3` de la rama `es`. Ambas versiones siguen sin publicarse. No redistribuyas los paquetes.
+Prueba privada de **Tales of the World: Radiant Mythology 2** para PSP en la rama `es`. Esta revisión sustituye el paquete anterior de la RC1 y conserva el mismo nombre. Comprueba la suma SHA-256 del ZIP antes de usarlo. No redistribuyas los paquetes.
 
 ## Archivos locales
 
 | Archivo | Bytes | SHA-1 | SHA-256 |
 |---|---:|---|---|
-| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip` | 79060755 | `9ffd038dd21d0c0b1f20f7666421148a2c1fc01d` | `0a8ce1aa687f77ff866a001da0b6814a1760822db2766a9c2589b815cdc54cf0` |
-| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.xdelta` | 79054829 | `f3f6b257d5a6b2368588ca58b684540b589e983c` | `234b74050e493bab41c313fd1172b8b987403aea4b93656f9aa35c1408a73d74` |
+| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip` | 79060485 | `ce6675229380a320103bad6d5b31efde071095c7` | `4972982a0d85ff32cf7c68ad1f85289c0c04c4fe0f6d73b6ab20b33e13211756` |
+| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.xdelta` | 79054841 | `68c9f57b1996124c7f7e4cfacbf81329ef75801c` | `c89ef92a7f64778e360801c071267b9c256d7269be6ff1c7c1210fbaefe8b28c` |
 
 El ZIP contiene únicamente el parche xdelta3 y la guía en español. Se comprobó que el parche incluido coincide con el archivo independiente y reproduce la ISO de la RC1 byte por byte sobre la ISO japonesa limpia. La auditoría no encontró datos originales en el parche.
 
@@ -21,7 +21,7 @@ El ZIP contiene únicamente el parche xdelta3 y la guía en español. Se comprob
 xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.0-rc.1.xdelta tow_rm2_es419.iso
 ```
 
-- ISO parcheada `tow_rm2_es419.iso` — 1 076 158 464 bytes, CRC32 `57B21B67`, MD5 `ec7a669b82ec8b6e9e1f4765ba950608`, SHA-1 `aaa485e33578bf278a4f1ef5b5f7ec168a9ccb80`.
+- ISO parcheada `tow_rm2_es419.iso` — 1 076 158 464 bytes, CRC32 `1E8359EB`, MD5 `6c2dfe47c258a88f306153ab1cce1430`, SHA-1 `dd653b8acb0d29277916d7f961b4aea4815b8f3f`.
 
 ## Qué probar en la RC1
 
@@ -36,13 +36,11 @@ Compara las estadísticas del equipo y de la tienda con valores de cuatro cifras
 ## Pruebas y alcance
 
 - Controles estáticos limpios (`tools/check.py`, `batches.py check --lang es-419 --complete`, `fit.py check --lang es-419 --complete`).
-- Se verificaron las 27 aperturas de capítulo y las 133 hojas visuales de la RC1. Pasaron 132. La única incidencia corresponde al contador del Bestiario. La revisión incluye tres comparaciones nuevas en la tienda.
+- **Bestiario** · El contador inferior izquierdo ahora dice «Bajas» (`boot.429578`). Se verificó en PPSSPP que el texto se ve completo y separado del número en las páginas de estadísticas y objetos de la ISO corregida.
 - La RC1 pasó el arranque y las pruebas de 21 rutas de menús. PPSSPP alcanzó 66 de 67 escenas en el recorrido general. La preparación del inventario falló por la sincronización del depurador y `menu_items` pasó al repetirla por separado.
-- El paquete privado se generó con una excepción temporal para correcciones de menús. La revisión visual posterior se ejecutó sin excepciones. Antes de distribuir el parche hay que corregir el contador, verificarlo y repetir el empaquetado.
+- Las 133 hojas visuales están aprobadas. Se volvió a capturar `full/monster_page` en la ISO corregida. Para el empaquetado se conservaron las otras 132 aprobaciones de la RC1 anterior, incluidas las 27 aperturas de capítulo, mediante una excepción limitada a esta ISO.
 
 ## Limitaciones conocidas
-
-- **Bestiario** · En las dos páginas de datos de un monstruo se recorta «Derrotados» en el contador inferior izquierdo (`full/monster_page`, `boot.429578`). «Bajas» cabe en ambas páginas en la prueba en memoria. La RC1 conserva «Derrotados».
 
 - Las 46 revisiones de historia están vigentes. Al revisar los tutoriales y la guía detectamos que discrepan sobre si se puede contratar a un mercenario exactamente diez niveles por encima del jugador. El original japonés también difiere. Se mantienen ambas cifras hasta comprobar el límite en el juego.
 

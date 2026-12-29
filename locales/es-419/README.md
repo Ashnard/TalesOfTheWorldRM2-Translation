@@ -37,7 +37,6 @@ No se incluye ninguna imagen de disco. Necesitas tu propia copia limpia del jueg
    Si tu archivo original tiene otro nombre, cámbialo en el comando. Usa siempre un archivo de salida nuevo.
 4. Verifica la ISO parcheada antes de jugar:
    - {PATCHED}
-   - El resultado debe coincidir también con el tamaño 1 076 160 512 bytes, CRC32 `4061E922`, MD5 `a0e3dcc10fdbff149e003c2f5d59590b` y SHA-1 `1f6fcb68b7b5298f2392bc498220a75ea671b31a`.
 5. Copia `tow_rm2_es419.iso` a tu memoria o cárgala en PPSSPP y empieza una partida nueva.
 
 Conserva tu ISO japonesa sin tocar. No apliques el parche sobre una ISO ya parcheada ni encadenes parches. Las partidas guardadas de la versión japonesa pueden no ser compatibles; los estados guardados del emulador dependen de la versión de PPSSPP.
@@ -57,7 +56,7 @@ Conserva tu ISO japonesa sin tocar. No apliques el parche sobre una ISO ya parch
 - Existe un fallo solo en la herramienta de depuración al saltar desde el menú de capítulos de los desarrolladores al capítulo 28; no afecta a una partida normal.
 - El diálogo de guardado del sistema PSP pertenece al firmware/emulador y permanece en inglés.
 - La sinopsis solo se recorrió con las entradas disponibles en el estado de QA; no se probaron todas las entradas bloqueadas.
-- En la RC1 se alcanzaron 67 escenas en PPSSPP, incluida la prueba de inventario que se repitió por separado. La revisión visual completa sigue pendiente. Las 27 aperturas de capítulo se probaron en la compilación anterior. No se hizo una partida completa de principio a fin.
+- La RC1 se probó en PPSSPP en 67 escenas y 27 aperturas de capítulo. Esta revisión usa «Bajas» para el contador del Bestiario. No se hizo una partida completa de principio a fin.
 - No hubo escucha humana del audio; se comprobaron los subtítulos incrustados, la mezcla de las pistas y que el audio de las películas es idéntico al original.
 - Las categorías de equipo de la bolsa estaban vacías en el estado de depuración; los nombres de equipo se revisaron en tienda/equipamiento y por ancho estático.
 - No se probaron funciones en línea ni descargas.

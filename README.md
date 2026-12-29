@@ -27,7 +27,7 @@ xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" T
 ```
 
 ISO japonesa original: 1 066 598 400 bytes, CRC32 `9B3ED950`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-ISO parcheada de la RC1: 1 076 158 464 bytes, CRC32 `57B21B67`, SHA-1 `aaa485e33578bf278a4f1ef5b5f7ec168a9ccb80`.
+ISO parcheada de la RC1 con «Bajas» en el Bestiario: 1 076 158 464 bytes, CRC32 `1E8359EB`, SHA-1 `dd653b8acb0d29277916d7f961b4aea4815b8f3f`.
 
 ## Qué incluye
 
