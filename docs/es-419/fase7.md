@@ -1,4 +1,7 @@
-# Fase 7 · Parche local y autorización
+# Fase 7 · Verificación histórica del parche local
+
+Este informe corresponde a la compilación interna anterior a las correcciones de menús.
+Para verificar los archivos actuales, consulta las [notas de la RC1](release-notes-v1.0-rc.1.md).
 
 ## Estado
 
@@ -168,26 +171,9 @@ El paquete se conserva en `release/` (ignorado por git) a la espera de
 **autorización expresa de publicación**. No se ejecutó ninguna subida,
 release ni publicación.
 
-## Repositorio y releases preparadas
+## Candidatas posteriores a esta verificación
 
-- Repositorio destino: `Ashnard/TalesOfTheWorldRM2-Translation` (público,
-  rama por defecto `main`); **aún no existe remoto configurado ni se subió
-  nada**.
-- Ramas del mismo repositorio: `main` = versión inglesa 1.0; `es` = versión
-  española (beta).
-- Releases preparadas localmente:
-  - `v1.0` sobre `main`: `TalesOfTheWorldRM2_EN_v1.0.zip` (79 058 789 bytes,
-    SHA-1 `9d69085820d0cf2a29a092657c8790f507cf1b41`, SHA-256
-    `a992cea5d7e33f40fe94159a21098c009937efd87a09d460c024147368843140`)
-    y `TalesOfTheWorldRM2_EN_v1.0.xdelta` (79 053 429 bytes, SHA-1
-    `de6868af158ca7731d6b2a2ac8fb70e7517ac958`). Notas:
-    `docs/releases/v1.0.md` en `main`.
-  - `v1.0-beta.1` sobre `es`: `TalesOfTheWorldRM2_ES419_v1.0.zip`
-    (79 060 491 bytes, SHA-1 `708e884d6f1d9b390cf8b1bd913305a6bde98759`,
-    SHA-256 `a6770a44f7b7e471d1a96f761424530a2e926ee8fae637d9840127d04859f8d5`)
-    y `TalesOfTheWorldRM2_ES419_v1.0.xdelta` (79 054 813 bytes, SHA-1
-    `392c7fdbe29cee0f0ee68f60969f67504833de43`). Notas:
-    `docs/es-419/release-notes-v1.0-beta.1.md`.
-- Ambos juegos de assets están copiados en `release/` (local, ignorado) para
-  subirlos cuando se autorice la publicación; la release inglesa `v1.0` es
-  estable y la española `v1.0-beta.1` debe marcarse como pre-release.
+Las ramas `main` (inglés) y `es` (español latinoamericano) comparten la versión
+`1.0-rc.1` para pruebas privadas. Las cifras de este informe solo identifican
+los archivos anteriores. Consulta las [notas actuales](release-notes-v1.0-rc.1.md)
+para comprobar el paquete de la RC1.

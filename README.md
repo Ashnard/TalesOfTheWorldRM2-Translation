@@ -2,9 +2,9 @@
 
 Traducción de fans al español latinoamericano de **Tales of the World: Radiant Mythology 2** (PSP, `ULJS00175`, v1.01). Proyecto no afiliado a Bandai Namco.
 
-Repositorio: [Ashnard/TalesOfTheWorldRM2-Translation](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation) · Rama `es` (español) · La versión inglesa 1.0 está en [`main`](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main) · Descargas en [Releases](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases).
+Rama `es` · [Notas de la candidata 1.0 RC1](docs/es-419/release-notes-v1.0-rc.1.md) · [Versión inglesa 1.0 RC1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
 
-**Estado:** parche local v1.0 construido y verificado; **no publicado** (requiere autorización expresa aparte). ISO de referencia: `build/tow_rm2_es419.iso` · SHA-1 `1f6fcb68b7b5298f2392bc498220a75ea671b31a`.
+**v1.0-rc.1 · Primera candidata a la versión 1.0**. Ambas versiones son privadas y siguen en pruebas. No redistribuyas los paquetes.
 
 ## Capturas
 
@@ -18,21 +18,22 @@ Repositorio: [Ashnard/TalesOfTheWorldRM2-Translation](https://github.com/Ashnard
 
 ## Parche
 
-La guía para jugadores está en [locales/es-419/README.md](locales/es-419/README.md). El paquete local es
-`release/TalesOfTheWorldRM2_ES419_v1.0.zip` (solo parche xdelta3 + guía en español; no incluye ninguna ISO).
+Consulta la [guía de instalación](locales/es-419/README.md).
+
+Extrae `TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip`. Contiene el parche xdelta3 y la guía en español. Usa la ISO japonesa limpia, sin el parche inglés.
 
 ```powershell
-xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.0.xdelta tow_rm2_es419.iso
+xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.0-rc.1.xdelta tow_rm2_es419.iso
 ```
 
 ISO japonesa original: 1 066 598 400 bytes, CRC32 `9B3ED950`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-ISO parcheada: 1 076 160 512 bytes, CRC32 `4061E922`, SHA-1 `1f6fcb68b7b5298f2392bc498220a75ea671b31a`. Se verificó que el parche extraído del ZIP aplicado a una copia limpia reproduce la ISO probada byte a byte.
+ISO parcheada de la RC1: 1 076 158 464 bytes, CRC32 `57B21B67`, SHA-1 `aaa485e33578bf278a4f1ef5b5f7ec168a9ccb80`.
 
 ## Qué incluye
 
 - **32 018 textos** (32 011 aprobados, 7 conservados con motivo): historia, skits, misiones, concurso, PNJ, menús, objetos, artes, enemigos, tutoriales y créditos.
 - Texturas localizadas y subtítulos en español incrustados en las seis películas con voz.
-- QA propio: 64 escenas, 27 aperturas de capítulo, 130 hojas visuales, 46 capítulos de historia, inventario ampliado, prueba sonora, sinopsis, guardado y controles estáticos limpios.
+- Esta candidata ajusta las comparaciones de equipo y tienda, las categorías de recetas y el espacio para valores en objetos, artes y estado. La fase 6 documenta las pruebas anteriores.
 
 ## Documentación
 
@@ -46,4 +47,4 @@ ISO parcheada: 1 076 160 512 bytes, CRC32 `4061E922`, SHA-1 `1f6fcb68b7b5298f239
 
 ## Compilación local
 
-Requisitos: Python 3.12+, ISO japonesa limpia en `iso/` y `python -X utf8 tools/release.py --lang es-419 --version 1.0` (genera el parche y el ZIP en `release/`, ignorado por git). Herramientas bajo licencia MIT (`LICENSE`).
+Para generar la RC1, usa Python 3.12+, la ISO japonesa limpia en `iso/` y `python -X utf8 tools/release.py --lang es-419 --version 1.0-rc.1`. El parche y el ZIP se guardan en `release/`. Las herramientas usan la licencia MIT (`LICENSE`).

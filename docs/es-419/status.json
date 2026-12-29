@@ -4,7 +4,8 @@
   "base_iso_sha1": "02ca9a344c7e76d080bc110aaad9447248bbf220",
   "source_ids": 32018,
   "spanish_ids_reviewed": 32018,
-  "phase": "release_verification",
+  "phase": "private_release_candidate",
+  "version": "1.0-rc.1",
   "pilot": "docs/es-419/piloto/revision.html",
   "pilot_iso_sha1": "191b1e96e2e97f04b519994ab136e68bbfdfd08a",
   "spanish_ids_draft": 0,
@@ -27,10 +28,15 @@
   "repository": "Ashnard/TalesOfTheWorldRM2-Translation",
   "default_branch": "main",
   "spanish_branch": "es",
-  "release_evidence": "docs/es-419/fase7.md",
-  "release_zip": "release/TalesOfTheWorldRM2_ES419_v1.0.zip",
-  "release_zip_sha1": "708e884d6f1d9b390cf8b1bd913305a6bde98759",
-  "release_xdelta_sha1": "392c7fdbe29cee0f0ee68f60969f67504833de43",
+  "release_evidence": "docs/es-419/release-notes-v1.0-rc.1.md",
+  "release_iso_sha1": "aaa485e33578bf278a4f1ef5b5f7ec168a9ccb80",
+  "release_visual_review": "pending",
+  "release_scenes_reached": 67,
+  "release_zip": "release/TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip",
+  "release_zip_sha1": "9ffd038dd21d0c0b1f20f7666421148a2c1fc01d",
+  "release_zip_sha256": "0a8ce1aa687f77ff866a001da0b6814a1760822db2766a9c2589b815cdc54cf0",
+  "release_xdelta_sha1": "f3f6b257d5a6b2368588ca58b684540b589e983c",
+  "release_xdelta_sha256": "234b74050e493bab41c313fd1172b8b987403aea4b93656f9aa35c1408a73d74",
   "milestones": {
     "baseline_inventory": "done",
     "font_probe": "done",
@@ -39,7 +45,7 @@
     "translation_and_review": "done",
     "graphics_and_subtitles": "done",
     "emulator_qa": "done",
-    "release_verification": "done",
+    "release_verification": "private_package_verified",
     "publication": "requires_separate_approval"
   }
 }

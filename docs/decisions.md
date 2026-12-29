@@ -25,7 +25,12 @@ dar continuidad a la traducción. La publicación requiere autorización aparte.
   (fragmento de fondo `.mester` en `class_change`, `章` D16, diálogo de
   firmware en guardado, `???` de dificultad, cadenas originales).
 
-## Fase 7 (parche local)
+## Candidata privada 1.0 RC1
+
+Ambos idiomas usan `1.0-rc.1`. Las [notas de la candidata](es-419/release-notes-v1.0-rc.1.md)
+identifican el paquete vigente. No se autoriza su publicación.
+
+## Fase 7 (parche local anterior)
 
 - El paquete local es `TalesOfTheWorldRM2_ES419_v1.0.zip` (parche xdelta3 +
   guía en español); no se publica hasta recibir autorización expresa y aparte.

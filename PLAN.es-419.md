@@ -93,8 +93,8 @@ errores corregidos y comprobados, y lista explícita de pantallas o plataformas 
 
 ## 7. Parche local y autorización
 
-Adaptar `tools/release.py` y el README antes de invocar el empaquetado. Usar un nombre propio
-como `TalesOfTheWorldRM2_ES419_v1.0.zip`. Incluir solo parche y guía en español. Auditar
+La [primera candidata privada](docs/es-419/release-notes-v1.0-rc.1.md) se identifica como
+`TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip`. Incluir solo parche y guía en español. Auditar
 el parche y el ejecutable firmado. Aplicar el parche extraído a una copia limpia de la ISO
 japonesa y comparar byte por byte con la compilación probada. Registrar hashes y limitaciones.
 Mantener el paquete local hasta recibir autorización expresa de publicación.
