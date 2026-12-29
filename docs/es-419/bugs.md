@@ -1,5 +1,11 @@
 # Errores y registro de QA · español latinoamericano
 
+## Pruebas puntuales posteriores a la RC1
+
+- [x] En PPSSPP, la comparación de nivel en `0x191e84` aceptó diferencias de 9 y 10 y rechazó 11 con valores controlados. Se verificó el tutorial corregido en pantalla. No se probó la descarga de mercenarios.
+- [x] La Hoja de madera se pudo quitar y equipar sin cuelgue al confirmar a los 60 fotogramas. Se comprobó el depósito con el nuevo mensaje «Hoja de madera al baúl.» y se recuperó el arma.
+- [x] La compilación corregida cargó una partida de la RC1. Se probaron combate, inventario, resumen y cambio de piso en la RC1. Las seis películas se decodificaron con el mismo número de fotogramas y audio idéntico al original. Se revisaron muestras de subtítulos, sin partida completa ni escucha humana.
+
 ## Problemas conocidos (resueltos o asumidos)
 
 - [x] resuelto: la ISO de la fase 6 arranca correctamente y supera
