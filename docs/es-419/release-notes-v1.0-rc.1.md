@@ -1,12 +1,12 @@
 # Español latinoamericano · Primera candidata a la versión 1.0 · v1.0-rc.1
 
-**Versión de prueba. No es la versión final.** Esta revisión sustituye el paquete anterior de la RC1 y conserva el mismo nombre. Las sumas de verificación corresponden a archivos de prueba generados localmente. El ZIP no se distribuye en este repositorio.
+**Versión de prueba. No es la versión final.** [Descarga la RC1 en español](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.0-rc.1-es-419). El ZIP público incluye la guía actualizada y el parche probado con «Bajas» en el Bestiario.
 
-## Archivos locales
+## Sumas de verificación
 
 | Archivo | Bytes | SHA-1 | SHA-256 |
 |---|---:|---|---|
-| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip` | 79060485 | `ce6675229380a320103bad6d5b31efde071095c7` | `4972982a0d85ff32cf7c68ad1f85289c0c04c4fe0f6d73b6ab20b33e13211756` |
+| `TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip` | 79060545 | `311ac0036ca52ff08745c426353e5b614902efba` | `c20fe7c2f37c84c4c41595d9b7fcd541b984373735f67640a280020d4065bf79` |
 | `TalesOfTheWorldRM2_ES419_v1.0-rc.1.xdelta` | 79054841 | `68c9f57b1996124c7f7e4cfacbf81329ef75801c` | `c89ef92a7f64778e360801c071267b9c256d7269be6ff1c7c1210fbaefe8b28c` |
 
 El ZIP contiene únicamente el parche xdelta3 y la guía en español. Se comprobó que el parche incluido coincide con el archivo independiente y reproduce la ISO de la RC1 byte por byte sobre la ISO japonesa limpia. La auditoría no encontró datos originales en el parche.

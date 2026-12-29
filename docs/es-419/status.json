@@ -4,7 +4,7 @@
   "base_iso_sha1": "02ca9a344c7e76d080bc110aaad9447248bbf220",
   "source_ids": 32018,
   "spanish_ids_reviewed": 32018,
-  "phase": "private_release_candidate",
+  "phase": "release_candidate",
   "version": "1.0-rc.1",
   "pilot": "docs/es-419/piloto/revision.html",
   "pilot_iso_sha1": "191b1e96e2e97f04b519994ab136e68bbfdfd08a",
@@ -37,8 +37,8 @@
   "visual_retest": "full/monster_page: boot.429578, Bajas, f000510 y f000635",
   "release_scenes_reached": 67,
   "release_zip": "release/TalesOfTheWorldRM2_ES419_v1.0-rc.1.zip",
-  "release_zip_sha1": "ce6675229380a320103bad6d5b31efde071095c7",
-  "release_zip_sha256": "4972982a0d85ff32cf7c68ad1f85289c0c04c4fe0f6d73b6ab20b33e13211756",
+  "release_zip_sha1": "311ac0036ca52ff08745c426353e5b614902efba",
+  "release_zip_sha256": "c20fe7c2f37c84c4c41595d9b7fcd541b984373735f67640a280020d4065bf79",
   "release_xdelta_sha1": "68c9f57b1996124c7f7e4cfacbf81329ef75801c",
   "release_xdelta_sha256": "c89ef92a7f64778e360801c071267b9c256d7269be6ff1c7c1210fbaefe8b28c",
   "milestones": {
@@ -49,7 +49,7 @@
     "translation_and_review": "done",
     "graphics_and_subtitles": "done",
     "emulator_qa": "done",
-    "release_verification": "private_package_verified",
-    "publication": "requires_separate_approval"
+    "release_verification": "package_verified",
+    "publication": "github_prerelease"
   }
 }

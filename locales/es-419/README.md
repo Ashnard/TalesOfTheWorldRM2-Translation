@@ -4,7 +4,7 @@ Parche de traducción al español latinoamericano para **Tales of the World: Rad
 
 **Versión {VERSION} · Primera candidata a la versión 1.0**
 
-Paquete privado de pruebas `TalesOfTheWorldRM2_ES419_v{VERSION}.zip`. No lo redistribuyas. Si ves texto superpuesto, incluye una captura, los pasos y la versión del emulador en tu informe.
+**La RC1 es una versión de prueba. No es la versión final.** Haz una copia de seguridad de tus partidas antes de jugar. Si ves texto superpuesto, incluye una captura, los pasos y la versión del emulador en tu informe.
 
 ## Contenido del paquete
 
@@ -60,7 +60,7 @@ Conserva tu ISO japonesa sin tocar. No apliques el parche sobre una ISO ya parch
 - No hubo escucha humana del audio; se comprobaron los subtítulos incrustados, la mezcla de las pistas y que el audio de las películas es idéntico al original.
 - Las categorías de equipo de la bolsa estaban vacías en el estado de depuración; los nombres de equipo se revisaron en tienda/equipamiento y por ancho estático.
 - No se probaron funciones en línea ni descargas.
-- El parche se probó localmente; **no ha sido publicado**.
+- Esta versión preliminar se distribuye como `TalesOfTheWorldRM2_ES419_v{VERSION}.zip`.
 
 ## Créditos y aviso
 
