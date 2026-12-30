@@ -20,6 +20,7 @@ import disc
 import fit
 import gfx
 import pmf_sub
+import xmb
 import text
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,6 +120,7 @@ def main():
                     help="keep all original PMFs for hardware comparisons, without English movie subtitles")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
+    ap.add_argument("--version", help="label the XMB icon with the language and this patch version")
     a = ap.parse_args()
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
@@ -130,6 +132,8 @@ def main():
     name = "tow_rm2_en_original_movies.iso" if a.original_movies else "tow_rm2_en.iso"
     out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else name))
     out.parent.mkdir(exist_ok=True)
+    if a.version is not None:
+        new[xmb.ICON] = xmb.labeled_icon(gfx.iso_bytes(xmb.ICON), "en", a.version)
     sha = disc.write(new, out)
     disc.verify(out)
     print(f"{out}: {len(sub.used)} strings in {len(new)} files, {out.stat().st_size} bytes, sha1 {sha}")

@@ -95,6 +95,10 @@ python -X utf8 tools/check.py    # run the checks and tests
 python -X utf8 tools/build.py    # write build/tow_rm2_en.iso
 ```
 
+Future releases use the version passed to `tools/release.py --version` for the EN badge on the PSP's XMB icon.
+To preview a badge, run `python -X utf8 tools/build.py --version 1.2.0 --out build/preview.iso`.
+Omitting the build version keeps the original icon. The published 1.1.1 patch is unchanged.
+
 The English script is in `script/`, redrawn textures in `gfx/`, and technical notes in `docs/re/`.
 
 ## Credits

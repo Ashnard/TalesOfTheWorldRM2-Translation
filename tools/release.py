@@ -7,7 +7,7 @@ screenshots committed in docs/screenshots/, textcover, boxes, docs/polish.md and
 NDS menu title in English, README.md filled in, debug off, patch, re-apply to the clean original, patchaudit (no original data in the patch), zip (patch + README).
 Copied from the skill's assets/release.py: fill in the CONFIG section; the rest is shared.
 """
-import argparse, filecmp, glob, hashlib, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
+import argparse, filecmp, hashlib, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,19 +52,25 @@ def sums(path):
     return (ROOT / path).stat().st_size, f"{crc:08X}", sha.hexdigest()
 
 
-def run(name, scripts):
+def run(name, scripts, *, version=None):
     cmd = STEPS[name]
     if cmd is None:
         return f"STEPS[{name!r}] is not filled in: set its command, or [] if this game has none"
     if not cmd:
         print(f"-- {name}: none for this game")
         return None
+    if name == "build":
+        if not version:
+            return "Missing XMB release version"
+        cmd = [*cmd, "--version", version]
     r = subprocess.run([str(c).replace("{scripts}", scripts) for c in cmd], cwd=ROOT)
     return r.returncode and f"exit {r.returncode}"
 
 
 def tour(scripts):
-    mans = sorted(glob.glob(str(ROOT / "work/qa/**/manifest.tsv"), recursive=True))  # manifest.tsv.retired is skipped
+    # A shared checkout can also hold the Spanish branch's separate QA records.
+    qa = ROOT / "work/qa"
+    mans = sorted(str(p) for p in qa.rglob("manifest.tsv") if "es-419" not in p.relative_to(qa).parts)
     if not mans:
         return "no work/qa/**/manifest.tsv: run the visual tour and story pass first"
     story = ROOT / "work/qa/story/manifest.tsv"
@@ -196,7 +202,7 @@ def make_zip(patches, zpath, version):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version", required=True, help="X.Y, used in the file names")
+    ap.add_argument("--version", required=True, help="Patch version for the XMB icon and package names")
     ap.add_argument("--force", action="store_true", help="overwrite this version's existing release files")
     ap.add_argument("--skip-tour", action="store_true", help="skip the qa_gate and page_shots checks, for iteration only: not a release")
     a = ap.parse_args(argv)
@@ -209,7 +215,8 @@ def main(argv=None):
     from skill import SCRIPTS
     scripts = SCRIPTS.replace("\\", "/")
 
-    chain = [(n, lambda s, n=n: run(n, s)) for n in ("build", "tests", "smoke", "jp_left")]
+    chain = [("build", lambda s: run("build", s, version=a.version))]
+    chain += [(n, lambda s, n=n: run(n, s)) for n in ("tests", "smoke", "jp_left")]
     chain += [("qa_gate", tour), ("page_shots", pages)] if not a.skip_tour else []
     chain += [(n, lambda s, n=n: run(n, s)) for n in ("textcover", "boxes")]
     chain += [("polish", polish), ("menu_title", menu_title), ("readme", readme), ("debug_off", lambda s: run("debug_off", s)),
