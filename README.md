@@ -2,14 +2,14 @@
 
 Traducción de fans al español latinoamericano de **Tales of the World: Radiant Mythology 2** (PSP, `ULJS00175`, v1.01). Proyecto no afiliado a Bandai Namco.
 
-Rama `es` · [Notas de la versión 1.1](docs/es-419/release-notes-v1.1.md) · [Versión inglesa 1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
+Rama `es` · [Notas de la versión 1.1.1](docs/es-419/release-notes-v1.1.1.md) · [Versión inglesa 1.1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
 
 > [!WARNING]
-> **La versión 1.1 corrige la reproducción de las cinemáticas en PSP.** Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas la versión 1.0.
+> **La versión 1.1.1 mejora la sincronización de los subtítulos de las seis cinemáticas con voz.** Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
 
-## Descarga el parche 1.1
+## Descarga el parche 1.1.1
 
-[Español latinoamericano 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.zip) · [Inglés 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-en/TalesOfTheWorldRM2_EN_v1.1.zip)
+[Español latinoamericano 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.1.zip) · [Inglés 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip)
 
 Aplica un solo parche a la ISO japonesa limpia. Si encuentras un error, [envía un informe](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) con una captura, los pasos y la versión del emulador.
 
@@ -27,20 +27,20 @@ Aplica un solo parche a la ISO japonesa limpia. Si encuentras un error, [envía 
 
 Consulta la [guía de instalación](locales/es-419/README.md).
 
-Extrae `TalesOfTheWorldRM2_ES419_v1.1.zip`. Contiene el parche xdelta3 y la guía en español. Usa la ISO japonesa limpia, sin parches previos.
+Extrae `TalesOfTheWorldRM2_ES419_v1.1.1.zip`. Contiene el parche xdelta3 y la guía en español. Usa la ISO japonesa limpia, sin parches previos.
 
 ```powershell
-xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.1.xdelta tow_rm2_es419.iso
+xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.1.1.xdelta tow_rm2_es419.iso
 ```
 
 ISO japonesa original: 1 066 598 400 bytes, CRC32 `9B3ED950`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-ISO parcheada de la versión 1.1: 1 076 158 464 bytes, CRC32 `47E705A9`, SHA-1 `3ecef518050d21176e6c5a0264833add0dcca51b`.
+ISO parcheada de la versión 1.1.1: 1 076 158 464 bytes, CRC32 `D8542CFF`, SHA-1 `19319d0496384659fd4e0ddde5fc04491cc92b02`.
 
 ## Qué incluye
 
 - **32 018 textos** (32 011 aprobados, 7 conservados con motivo): historia, skits, misiones, concurso, PNJ, menús, objetos, artes, enemigos, tutoriales y créditos.
 - Texturas localizadas y subtítulos en español incrustados en las seis películas con voz.
-- La versión 1.1 corrige los cortes prematuros en las cinemáticas y mejora la redacción de varios subtítulos. El resto del juego se conserva tal como estaba en la versión 1.0.
+- Los 165 subtítulos respetan las pausas del diálogo japonés. La versión 1.1.1 conserva la corrección de reproducción en PSP de la versión 1.1.
 
 ## Documentación
 
@@ -54,4 +54,4 @@ ISO parcheada de la versión 1.1: 1 076 158 464 bytes, CRC32 `47E705A9`, SHA-1 `
 
 ## Compilación local
 
-Para generar la versión 1.1, usa Python 3.12+, la ISO japonesa limpia en `iso/` y `python -X utf8 tools/release.py --lang es-419 --version 1.1`. El parche y el ZIP se guardan en `release/`. Las herramientas usan la licencia MIT (`LICENSE`).
+Para generar la versión 1.1.1, usa Python 3.12+, la ISO japonesa limpia en `iso/` y `python -X utf8 tools/release.py --lang es-419 --version 1.1.1`. El parche y el ZIP se guardan en `release/`. Las herramientas usan la licencia MIT (`LICENSE`).

@@ -17,7 +17,10 @@ def check_subs(movie, out):
     rows = (pmf.SUBS / name).read_text(encoding="utf-8").splitlines()
     if movie == "ev0012":
         pilot = (gfx.ROOT / "docs/es-419/piloto" / name).read_text(encoding="utf-8").splitlines()
-        assert [r.split("\t")[2] for r in rows[:len(pilot)]] == [r.split("\t")[2] for r in pilot]
+        expected = [r.split("\t")[2] for r in pilot]
+        # The pilot predates the 2.66-second flag cue introduced in 1.1.1.
+        expected[1] = "¡Miren la bandera del barco en apuros!"
+        assert [r.split("\t")[2] for r in rows[:len(pilot)]] == expected
     ass = out / (movie + ".ass")
     pmf.make_ass(movie, ass)
     events = [s for s in ass.read_text(encoding="utf-8").splitlines() if s.startswith("Dialogue:")]
@@ -25,14 +28,12 @@ def check_subs(movie, out):
     end = 0
     for ref, row, event in zip(source, rows, events, strict=True):
         a, b, text = row.split("\t")
-        if movie in ("ev3002", "ev3003"):
-            assert [a, b] == ref.split("\t")[:2], row
+        assert [a, b] == ref.split("\t")[:2], row
         assert end <= float(a) < float(b) and float(b) - float(a) >= 0.699, row
         end = float(b)
         lines = event.split(",", 9)[9].split(r"\N")
         assert 1 <= len(lines) <= 2 and all(s and font.getlength(s) <= 440 for s in lines), row
-        if len(text.replace(r"\n", " ")) / (end - float(a)) > 18:
-            print("Fast:", movie, row)
+        assert len(text.replace(r"\n", " ")) / (end - float(a)) <= 18, row
     print(movie, len(rows), "cues")
     return end
 

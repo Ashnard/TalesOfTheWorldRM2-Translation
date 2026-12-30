@@ -2,9 +2,9 @@
 
 Parche de traducción al español latinoamericano para **Tales of the World: Radiant Mythology 2** (PSP, `ULJS00175`, versión 1.01). Es un proyecto de fans; no está afiliado a Bandai Namco.
 
-**Versión {VERSION} · Corrección de las cinemáticas en PSP**
+**Versión {VERSION} · Sincronización de los subtítulos**
 
-Esta versión corrige el problema que hacía que las cinemáticas con subtítulos se saltaran o terminaran antes de tiempo en PSP. También mejora la redacción de varios subtítulos. Si ya usas la versión 1.0, vuelve a aplicar el parche desde la ISO japonesa limpia.
+Los subtítulos de las seis cinemáticas con voz siguen más de cerca el diálogo japonés. Dividimos varias frases largas para respetar las pausas y conservamos la corrección de reproducción en PSP de la versión 1.1. Si ya usas un parche anterior, aplica el nuevo a la ISO japonesa limpia.
 
 Haz una copia de seguridad de tus partidas antes de jugar. Si ves texto superpuesto, incluye una captura, los pasos y la versión del emulador en tu informe.
 
@@ -58,7 +58,7 @@ Conserva tu ISO japonesa sin tocar. No apliques el parche sobre una ISO ya parch
 - Existe un fallo solo en la herramienta de depuración al saltar desde el menú de capítulos de los desarrolladores al capítulo 28; no afecta a una partida normal.
 - El diálogo de guardado del sistema PSP pertenece al firmware/emulador y permanece en inglés.
 - La sinopsis solo se recorrió con las entradas disponibles en el estado de QA; no se probaron todas las entradas bloqueadas.
-- En la versión 1.0 se probaron 67 escenas y 27 aperturas de capítulo en PPSSPP. En la 1.1 solo cambiaron las seis películas con voz. Verificamos los 19 719 fotogramas y revisamos muestras de las seis películas. No se hizo una partida completa de principio a fin.
+- En la versión 1.0 se probaron 67 escenas y 27 aperturas de capítulo en PPSSPP. En la 1.1.1 verificamos los 165 subtítulos y los 19 719 fotogramas y revisamos muestras de las seis películas. No se hizo una partida completa de principio a fin.
 - No hubo escucha humana del audio; se comprobaron los subtítulos incrustados, la mezcla de las pistas y que el audio de las películas es idéntico al original.
 - Las categorías de equipo de la bolsa estaban vacías en el estado de depuración; los nombres de equipo se revisaron en tienda/equipamiento y por ancho estático.
 - No se probaron funciones en línea ni descargas.
