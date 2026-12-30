@@ -5,13 +5,13 @@ PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, ite
 the voiced movies are all in English.
 
 > [!WARNING]
-> **English 1.1 fixes cinematic playback on PSP hardware.** Back up your saves and apply 1.1 to a clean Japanese ISO, even if you already use 1.0.
+> **English 1.1.1 improves subtitle timing in all six voiced cinematics.** Back up your saves and apply the patch to a clean Japanese ISO, even if you already use an earlier version.
 
-This branch contains the English source. [1.1 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1-en) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
+This branch contains the English source. [1.1.1 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.1-en) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
 
 ## Download the patch
 
-[English 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-en/TalesOfTheWorldRM2_EN_v1.1.zip) · [Latin American Spanish 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.zip)
+[English 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip) · [Latin American Spanish 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.zip)
 
 Both patches include the PSP cinematic playback fix. For Spanish installation instructions and checksums, see the [Spanish 1.1 guide](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/v1.1-es-419/README.md#parche).
 
@@ -28,7 +28,7 @@ Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report iss
 
 You need your own clean dump of the Japanese game. No patched disc image is included here.
 
-1. Extract `TalesOfTheWorldRM2_EN_v1.1.zip`. It contains the patch and this README.
+1. Extract `TalesOfTheWorldRM2_EN_v1.1.1.zip`. It contains the patch and this README.
 2. Check your Japanese ISO against these values:
    - **Size:** 1,066,598,400 bytes
    - **CRC32:** `9B3ED950`
@@ -39,14 +39,14 @@ You need your own clean dump of the Japanese game. No patched disc image is incl
    needed. Use a new file for the output.
 
    ```
-   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.1.xdelta tow_rm2_en.iso
+   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.1.1.xdelta tow_rm2_en.iso
    ```
 
 5. Verify the patched image before playing:
    - **Size:** 1,076,488,192 bytes
-   - **CRC32:** `021174C4`
-   - **MD5:** `7fad191b03c2988af0394c2bd5c55eb4`
-   - **SHA-1:** `06a544b031969cbccc3d0457b6b32343a33c09c8`
+   - **CRC32:** `C4330744`
+   - **MD5:** `4646da80963174f320b6596e08ea1009`
+   - **SHA-1:** `dbbc66e6c0e673b62f3be4d91acc6a891b556604`
 6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
    start a new game.
 
@@ -82,8 +82,8 @@ for the voiced movies.
   depends on timing and is not a translation change.
 - A debug-only crash after jumping from the developers' chapter menu to chapter 28 is a limitation of the chapter-warp
   debug tool, not normal play.
-- A PSP tester confirmed that the airship cinematic plays with the 1.1 fix. The other five subtitled movies
-  still need hardware confirmation. Text spacing may differ because PPSSPP uses a substitute PSP font.
+- A PSP tester confirmed airship playback in 1.1. We tested the retimed 1.1.1 build in PPSSPP only.
+  Text spacing may differ because PPSSPP uses a substitute PSP font.
 
 ## Building from source
 
