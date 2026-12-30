@@ -41,6 +41,15 @@
   "release_zip_sha256": "1aa0b3b2c6019c06c49a8774fb675a183f89b119a9c9ca2ff35044ff70c08ecb",
   "release_xdelta_sha1": "b726114370196101a74490083a44f456859c5f8b",
   "release_xdelta_sha256": "5a6649e1d955ca30f77cc01510fb126ac8760eec2456bda7c86012db5a2d1fc3",
+  "movie_playback_fix": {
+    "date": "2026-12-30",
+    "iso_sha1": "c1708f8dfd4835b37863abf9278d4f4c691ce762",
+    "movies_rebuilt": 6,
+    "indexed_frames": 19719,
+    "checks": "check_media_es419.py --movies; check.py; romdiff.py; smoke.py",
+    "hardware": "pending PSP confirmation",
+    "publication": "not published"
+  },
   "milestones": {
     "baseline_inventory": "done",
     "font_probe": "done",

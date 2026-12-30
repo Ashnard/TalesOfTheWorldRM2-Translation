@@ -141,3 +141,20 @@ texto en español.
   que requiere partida/red.
 - No se hizo una escucha humana continua ni un recorrido completo desde una
   partida nueva. La publicación se autorizó después de esta fase.
+
+## Corrección de reproducción de películas en PSP (2026-12-30)
+
+La versión inglesa 1.1 corrigió el fallo de hardware que cortaba las películas
+subtituladas. La misma lógica se aplicó a esta rama: `pmf_sub.py` recompone la
+codificación con un cuadro de referencia, sin predicción ponderada, con
+marcas de tiempo de imagen y relleno de ceros, y reconstruye el índice de
+cuadros de cada GOP. `romdiff.py` comprueba ahora ese índice y rechaza cambios
+en audio, cabeceras o ubicaciones de paquetes.
+
+Se reconstruyeron los seis PMF españoles con `check_media_es419.py --movies`:
+19 719 cuadros decodificados en total, audio ATRAC3+ idéntico y la tarjeta
+«Un mes después» conservada en `ev3003`. La ISO completa
+`build/tow_rm2_es419.iso` (SHA-1 `c1708f8dfd4835b37863abf9278d4f4c691ce762`)
+pasó `check.py`, `romdiff.py` (6 películas reemplazadas, 7 originales y 19 719
+cuadros indexados) y `smoke.py`. Falta confirmar la reproducción en una PSP
+real; no se publicó un paquete 1.1 en español.

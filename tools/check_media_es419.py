@@ -57,7 +57,9 @@ def main():
             count = int(subprocess.check_output([
                 str(pmf.FFPROBE), "-v", "error", "-select_streams", "v:0", "-count_frames",
                 "-show_entries", "stream=nb_read_frames", "-of", "csv=p=0", str(path)]))
-            assert count == len(pmf.ffprobe_frames(pmf.IN / path.name)[0])
+            slots, _, _ = pmf.layout(orig)
+            orig_count = len(pmf.offsets(b"".join(orig[a:b] for _, a, b in slots))) - 1
+            assert count == orig_count
             assert end <= count / pmf.FPS + 0.05, movie
             print(movie, count, "frames, audio identical")
     boot = gfx.patch_boot(gfx.iso_bytes("/PSP_GAME/SYSDIR/BOOT.BIN"))

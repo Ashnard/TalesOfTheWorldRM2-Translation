@@ -98,6 +98,8 @@ def changed_files(sub, *, movies=True, graphics=True, es=False):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--marker", action="store_true")
+    ap.add_argument("--original-movies", action="store_true",
+                    help="keep all original PMFs for hardware comparisons, without movie subtitles")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
     ap.add_argument("--lang", choices=["en", "es-419"], default="en")
@@ -125,7 +127,7 @@ def main():
     if a.preview and not es:
         ap.error("--preview requires --lang es-419")
     if es:
-        if a.font_probe or a.only or a.out or (a.marker and a.preview):
+        if a.font_probe or a.only or a.out or (a.marker and a.preview) or (a.original_movies and (a.marker or a.preview)):
             ap.error("Spanish uses dedicated output paths. Choose marker, preview or complete.")
         import es419
         try:
@@ -141,17 +143,20 @@ def main():
             a.out = ROOT / "build" / ("preview_es419.iso" if a.preview else "tow_rm2_es419.iso")
             if a.media_preview:
                 a.out = ROOT / "build/media_preview_es419.iso"
+            if a.original_movies:
+                a.out = ROOT / "build/tow_rm2_es419_original_movies.iso"
             if not a.preview or a.media_preview:
                 es419.media()
     original_media = es and ((a.preview and not a.media_preview) or a.marker)
-    new = changed_files(sub, movies=not (a.font_probe or original_media),
+    new = changed_files(sub, movies=not (a.font_probe or original_media or a.original_movies),
                         graphics=not original_media, es=es or a.font_probe)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
     if es and not a.marker:
         want = set(lines)
     if want - sub.used:
         sys.exit(f"{len(want - sub.used)} entries found no place: {sorted(want - sub.used)[:5]}")
-    out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else "tow_rm2_en.iso"))
+    name = "tow_rm2_en_original_movies.iso" if a.original_movies else "tow_rm2_en.iso"
+    out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else name))
     out.parent.mkdir(exist_ok=True)
     sha = disc.write(new, out)
     disc.verify(out)

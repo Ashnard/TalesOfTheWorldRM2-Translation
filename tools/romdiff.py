@@ -44,6 +44,35 @@ def mark(m, allowed):
             add(lba * SECTOR, lba * SECTOR + -(-size // SECTOR) * SECTOR)
 
 
+def check_movies(orig, new):
+    """Allow only indexed AVC payload and matching PSP index changes."""
+    def locations(image):
+        return {p: (lba * SECTOR, size) for p, lba, size, _ in disc.listing(image)
+                if p.lower().endswith(".pmf")}
+
+    files = locations(orig)
+    if locations(new) != files:
+        sys.exit("PMF files moved or resized")
+    changed = frames = 0
+    for path, (start, size) in files.items():
+        expected = bytearray(orig[start:start+size])
+        actual = new[start:start+size]
+        if actual == expected:
+            continue
+        if not pmf_sub.movie_name(path):
+            sys.exit(f"{path}: unexpected movie edit")
+        slots, tables, stamps = pmf_sub.layout(expected)
+        for _, a, b in slots:
+            expected[a:b] = actual[a:b]
+        video = b"".join(actual[a:b] for _, a, b in slots)
+        pmf_sub.index_video(expected, slots, tables, stamps, video)
+        if actual != expected:
+            sys.exit(f"{path}: stale PSP frame index or changed non-video data")
+        changed += 1
+        frames += sum(count for _, _, count in tables)
+    print(f"movies: {len(files)-changed} original, {changed} replaced, {frames} frames indexed")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("orig", nargs="?", default=str(disc.original()[0]))
@@ -52,6 +81,7 @@ def main():
     with open(a.orig, "rb") as fo, open(a.built, "rb") as fn:
         orig = mmap.mmap(fo.fileno(), 0, access=mmap.ACCESS_READ)
         new = mmap.mmap(fn.fileno(), 0, access=mmap.ACCESS_READ)
+        check_movies(orig, new)
         nsec = (max(len(orig), len(new)) + SECTOR - 1) // SECTOR
         allowed = bytearray(nsec)
         mark(orig, allowed)
