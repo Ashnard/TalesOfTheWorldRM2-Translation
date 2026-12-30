@@ -138,19 +138,59 @@ def parse_pack(p):
     return out
 
 
-def ffprobe_frames(path):
-    out = subprocess.run([str(FFPROBE), "-v", "error", "-select_streams", "v:0",
-                          "-show_entries", "frame=key_frame,pts", "-of", "csv=p=0", str(path)],
-                         capture_output=True, text=True, cwd=ROOT).stdout
-    frames, keys = [], []
-    for i, line in enumerate(out.strip().splitlines()):
-        parts = line.split(",")
-        if len(parts) < 2:
-            continue
-        frames.append(int(parts[1]))
-        if parts[0] == "1":
-            keys.append(i)
-    return frames, keys
+def layout(data):
+    """Read this game's private_stream_2 GOP tables and video PES payload ranges."""
+    slots, tables, stamps = [], [], {}
+    size = 0
+    for base in range(2048, len(data), 2048):
+        for pk in parse_pack(data[base:base + 2048]):
+            pos = base + pk["start"]
+            end = base + pk["end"]
+            if pk["kind"] == "priv2":
+                table = pos + 6
+                count = int.from_bytes(data[table+16:table+18], "big")
+                if data[table:table+2] != b"\x01\xe0" or table + 18 + 4 * count != end:
+                    raise ValueError("unexpected PMF frame index")
+                tables.append((size, table, count))
+            elif pk["kind"] == "v":
+                start = pos + 9 + data[pos+8]
+                if data[pos+7] & 128:
+                    pts = pts5(data[pos+9:pos+14])
+                    frame, rem = divmod(pts - 90000, 3003)
+                    if rem:
+                        raise ValueError("unexpected PMF timestamp")
+                    stamps[frame] = size
+                size += end - start
+                slots.append((size, start, end))
+    return slots, tables, stamps
+
+
+def offsets(raw):
+    return [m.start() for m in re.finditer(b"\0\0\0\1\x09", raw)] + [len(raw)]
+
+
+def index_video(data, slots, tables, stamps, raw):
+    """Recompute frame lengths and the sectors containing the first four frame ends."""
+    import bisect
+    au = offsets(raw)
+    frame = 0
+    for size, table, count in tables:
+        if au[frame] != size or raw[size+5] != 0x10 or stamps.get(frame) != size:
+            raise ValueError(f"misaligned GOP at frame {frame}")
+        for j in range(count):
+            end = au[frame+1]
+            length = end - au[frame]
+            if frame in stamps and bisect.bisect_left(au, stamps[frame]) != frame:
+                raise ValueError(f"misaligned timestamp at frame {frame}")
+            if j < 4:
+                sector = slots[bisect.bisect_left(slots, (end,))][1] // 2048
+                pos = table + 2 + j * 2
+                data[pos:pos+2] = (sector - table // 2048).to_bytes(2, "big")
+            pos = table + 18 + j * 4
+            data[pos:pos+4] = (0x800000 | length).to_bytes(4, "big")
+            frame += 1
+    if frame != len(au)-1 or len(raw) != slots[-1][0]:
+        raise ValueError("PMF frame or payload count mismatch")
 
 
 def prepare(movie):
@@ -165,125 +205,48 @@ def prepare(movie):
     return orig, ass
 
 
-def encode(movie, orig, ass, bitrate_kbps, raw_path):
-    frames, keys = ffprobe_frames(orig)
-    plog = TMP / f"{movie}_2pass"
+def encode(movie, orig, ass, keys, frames, crf):
+    # Schedule just before the frame to avoid rounding a timestamp up one frame.
+    times = ",".join(f"{(k - 0.25) / FPS:.6f}" for k in keys[1:])
     vf = f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir=fonts"
     if movie == "ev3003":  # replace the baked Japanese title card (frames 0-194) with English
         vf = ("drawbox=x=110:y=88:w=260:h=82:color=black:t=fill:enable='lt(t,6.5)',"
               "drawtext=fontfile=fonts/LiberationSans-Regular.ttf:text='One month later':"
               "fontcolor=white:fontsize=36:x=(w-text_w)/2:y=(h-text_h)/2-6:enable='lt(t,6.5)',"
               + vf)
-    common = [
-        str(FFMPEG), "-hide_banner", "-loglevel", "error", "-y", "-i", str(orig), "-an",
-        "-c:v", "libx264", "-preset", "medium", "-b:v", f"{max(50, int(bitrate_kbps))}k",
+    cmd = [
+        str(FFMPEG), "-loglevel", "error", "-i", str(orig), "-an", "-vf", "setpts=PTS-STARTPTS," + vf,
+        "-c:v", "libx264", "-preset", "fast", "-crf", str(crf),
         "-profile:v", "main", "-level", "2.1", "-pix_fmt", "yuv420p", "-r", "30000/1001",
-        "-frames:v", str(len(frames)),
-        "-vf", vf,
-        "-x264-params", "aud=1:bframes=0:scenecut=0:keyint=250:min-keyint=25:repeat-headers=1",
+        "-frames:v", str(frames), "-force_key_frames", times, "-forced-idr", "1",
+        "-x264-params", "aud=1:bframes=0:ref=1:weightp=0:scenecut=0:keyint=250:repeat-headers=1:"
+                        "pic-struct=1:nal-hrd=vbr:vbv-maxrate=2000:vbv-bufsize=2000",
+        "-f", "h264", "pipe:1",
     ]
-    for passn, out in (("1", TMP / f"{movie}_pass1.264"), ("2", raw_path)):
-        cmd = common + ["-pass", passn, "-passlogfile", str(plog), "-f", "h264", str(out)]
-        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
-        if r.returncode:
-            raise RuntimeError(f"ffmpeg {movie} pass {passn} failed: {r.stderr[-800:]}")
-    # verify AU count equals frame count
-    raw = raw_path.read_bytes()
-    aus = len(re.findall(b"\x00\x00\x00\x01\x09", raw))
-    if aus != len(frames):
-        raise RuntimeError(f"{movie}: encoded {aus} AUs, original has {len(frames)} frames")
-    return raw
+    raw = subprocess.check_output(cmd, cwd=ROOT)
+    au = offsets(raw)
+    actual = [i for i, x in enumerate(au[:-1]) if raw[x+5] == 16]
+    if len(au) != frames+1 or actual != keys:
+        raise ValueError(f"{movie}: {len(au)-1}/{frames} frames, keys {actual} vs {keys}")
+    return [raw[a:b] for a, b in zip(au, au[1:])]
 
 
-def remux(orig_bytes, raw, frames):
-    header = orig_bytes[:0x800]
-    npacks = (len(orig_bytes) - 0x800) // 2048
-    packs = [bytearray(orig_bytes[0x800 + i * 2048:0x800 + (i + 1) * 2048]) for i in range(npacks)]
-    pts_to_idx = {p: i for i, p in enumerate(frames)}
-    slots = []
-    ts_hdrs = []
-    ts_frames = []
-    for pi, p in enumerate(packs):
-        pks = parse_pack(p)
-        vps = [pk for pk in pks if pk["kind"] == "v"]
-        if not vps:
-            continue
-        assert len(vps) == 1, (pi, vps)
-        pk = vps[0]
-        pos = pk["start"]
-        assert p[pos:pos + 4] == b"\x00\x00\x01\xe0"
-        f1 = p[pos + 6]
-        assert f1 & 0xC0 == 0x80, (pi, hex(f1))
-        hl = p[pos + 8]
-        pstart = pos + 9 + hl
-        hdr_bytes = bytes(p[pos + 6:pstart])
-        flags2 = p[pos + 7]
-        cap_after = 2048 - pos - 6
-        payload_len = pk["end"] - pstart
-        slots.append(dict(pi=pi, start=pos, hdr=hdr_bytes, flags2=flags2,
-                          capacity_after=cap_after, payload_len=payload_len))
-        if flags2 & 0x80:
-            pts = pts5(p[pos + 9:pos + 14])
-            if pts not in pts_to_idx:
-                raise RuntimeError(f"unmatched PTS {pts} in pack {pi}")
-            ts_hdrs.append(hdr_bytes)
-            ts_frames.append(pts_to_idx[pts])
-    if ts_frames[0] != 0:
-        raise RuntimeError("first timestamp packet is not frame 0")
-    if any(b <= a for a, b in zip(ts_frames, ts_frames[1:])):
-        raise RuntimeError("timestamp PES frames are not increasing")
-    au = [m.start() for m in re.finditer(b"\x00\x00\x00\x01\x09", raw)]
-    if len(au) != len(frames):
-        raise RuntimeError(f"AUs {len(au)} != frames {len(frames)}")
-    au.append(len(raw))
-    ts_offsets = [au[f] for f in ts_frames]
-    pos = 0
-    ti = 0
-    total_payload = sum(s["payload_len"] for s in slots)
-    normal_hdr = b"\x81\x00\x00"
-    for si, s in enumerate(slots):
-        pack = packs[s["pi"]]
-        if pos >= len(raw):
-            ln = s["capacity_after"]
-            pack[s["start"]:] = b"\x00\x00\x01\xbe" + ln.to_bytes(2, "big") + b"\x00" * ln
-            continue
-        if ti < len(ts_offsets) and pos == ts_offsets[ti]:
-            hdr = ts_hdrs[ti]
-            ti += 1
-        else:
-            hdr = normal_hdr
-        cap = s["capacity_after"] - len(hdr)
-        limit = len(raw) - pos
-        if ti < len(ts_offsets):
-            nxt = ts_offsets[ti] - pos
-            if nxt < 0:
-                return None
-            limit = min(limit, nxt)
-        take = min(cap, limit)
-        data = raw[pos:pos + take]
-        pos += take
-        if take < cap:
-            data = data + b"\x00" * (cap - take)
-        ln = s["capacity_after"]
-        pack[s["start"]:] = b"\x00\x00\x01\xe0" + ln.to_bytes(2, "big") + hdr + data
-        if ti < len(ts_offsets) and pos > ts_offsets[ti]:
-            return None
-    if pos != len(raw) or ti != len(ts_offsets):
+def pad(frame, n):
+    # Keep the coded slice as the final NAL of each picture, as on disc.
+    return frame + bytes(n)
+
+
+def fit_group(frames, budget, tail):
+    # The next timestamped PES may begin in the previous frame. Keep that
+    # frame crossing the packet boundary so the PTS still names the next AU.
+    spare = budget - sum(map(len, frames))
+    reserve = max(0, tail + 1 - len(frames[-1]))
+    if spare < reserve:
         return None
-    return header + b"".join(packs), total_payload
-
-
-def payload_total(orig_bytes):
-    npacks = (len(orig_bytes) - 0x800) // 2048
-    total = 0
-    for i in range(npacks):
-        p = orig_bytes[0x800 + i * 2048:0x800 + (i + 1) * 2048]
-        for pk in parse_pack(p):
-            if pk["kind"] == "v":
-                pos = pk["start"]
-                hl = p[pos + 8]
-                total += pk["end"] - (pos + 9 + hl)
-    return total
+    each, extra = divmod(spare - reserve, len(frames))
+    result = [pad(f, each + (i < extra) + (reserve if i == len(frames)-1 else 0))
+              for i, f in enumerate(frames)]
+    return b"".join(result)
 
 
 def build(movie, force=False):
@@ -292,22 +255,40 @@ def build(movie, force=False):
     if not force and out.exists() and out.stat().st_mtime >= max(src.stat().st_mtime, Path(__file__).stat().st_mtime):
         return out
     orig, ass = prepare(movie)
-    orig_bytes = orig.read_bytes()
-    frames, keys = ffprobe_frames(orig)
-    duration = len(frames) / FPS
-    bitrate_kbps = payload_total(orig_bytes) * 8 / duration / 1000 * 0.88
-    for attempt in range(5):
-        raw_path = TMP / f"{movie}.264"
-        raw = encode(movie, orig, ass, bitrate_kbps, raw_path)
-        res = remux(orig_bytes, raw, frames)
-        if res is not None:
-            packed, _ = res
-            out.write_bytes(packed)
-            print(f"{movie}: {len(packed)} bytes, {len(frames)} frames, {int(bitrate_kbps)}k")
-            return out
-        print(f"{movie}: pack did not fit at {int(bitrate_kbps)}k; lowering bitrate", flush=True)
-        bitrate_kbps *= 0.92
-    raise RuntimeError(f"{movie}: could not pack re-encoded video")
+    data = bytearray(orig.read_bytes())
+    slots, tables, stamps = layout(data)
+    raw = b"".join(data[a:b] for _, a, b in slots)
+    au = offsets(raw)
+    keys = [au.index(size) for size, _, _ in tables]
+    count = len(au)-1
+    cuts = sorted(stamps) + [count]
+    groups = list(zip(keys, keys[1:] + [count]))
+    chosen = {}
+    for crf in (18, 22, 26, 30, 34, 38, 42, 46, 50):
+        frames = encode(movie, orig, ass, keys, count, crf)
+        for first, last in groups:
+            if first in chosen:
+                continue
+            parts = []
+            for a, b in zip(cuts, cuts[1:]):
+                if first <= a < last:
+                    part = fit_group(frames[a:b], au[b]-au[a], au[b]-stamps.get(b, au[b]))
+                    if part is None:
+                        break
+                    parts.append(part)
+            else:
+                chosen[first] = b"".join(parts)
+        print(f"{movie} CRF {crf}: {len(chosen)}/{len(keys)} GOPs fit", flush=True)
+        if len(chosen) == len(keys):
+            break
+    if len(chosen) != len(keys):
+        raise ValueError(f"{movie}: GOPs too large at {set(keys)-chosen.keys()}")
+    video = b"".join(chosen[k] for k in keys)
+    index_video(data, slots, tables, stamps, video)
+    for end, a, b in slots:
+        data[a:b] = video[end-(b-a):end]
+    out.write_bytes(data)
+    return out
 
 
 def main():

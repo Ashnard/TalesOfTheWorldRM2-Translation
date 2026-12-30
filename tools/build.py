@@ -88,12 +88,14 @@ def patch(b):
     return bytes(b)
 
 
-def changed_files(sub):
+def changed_files(sub, original_movies=False):
     """{disc path: new bytes} for every file sub changes."""
     new = {}
     with open(disc.original()[0], "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
         for path, lba, size, _ in disc.listing(m):
             movie = pmf_sub.movie_name(path)
+            if movie and original_movies:
+                continue
             if path != text.BOOT and not text.textual(path) and not gfx.has_archive(path) and not movie:
                 continue
             b = m[lba * disc.SECTOR:lba * disc.SECTOR + size]
@@ -113,17 +115,20 @@ def changed_files(sub):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--marker", action="store_true")
+    ap.add_argument("--original-movies", action="store_true",
+                    help="keep all original PMFs for hardware comparisons, without English movie subtitles")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
     a = ap.parse_args()
     check_rom.check()
     entries = {i: e for i, e in text.load().items() if re.match(a.only, i)}
     sub = text.Insert(entries, marker) if a.marker else text.Insert(entries, lambda e: fit.guide_layout(e, e["en"] or None))
-    new = changed_files(sub)
+    new = changed_files(sub, a.original_movies)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
     if want - sub.used:
         sys.exit(f"{len(want - sub.used)} entries found no place: {sorted(want - sub.used)[:5]}")
-    out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else "tow_rm2_en.iso"))
+    name = "tow_rm2_en_original_movies.iso" if a.original_movies else "tow_rm2_en.iso"
+    out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else name))
     out.parent.mkdir(exist_ok=True)
     sha = disc.write(new, out)
     disc.verify(out)

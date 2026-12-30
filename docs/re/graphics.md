@@ -32,6 +32,27 @@ XMB `ICON0.PNG` / `PIC1.PNG` also still need a look. The screen tour in phase 8 
 Copies: the build must replace every copy of an image, not just the one listed.
 
 ## Movies
+
+The original private_stream_2 packet (0xBF) at each GOP stores four big-endian
+sector offsets at payload +2, relative to the index pack. They point to the
+sectors containing the ends of the first four frames. Unused slots are FFFF.
+The frame count at +16 precedes one big-endian word per frame at +18
+(0x800000 OR the AVC access unit length). The old mux left these values stale.
+For example, ev0012's first frame was 47,212 bytes but its index still said 58,555.
+
+pmf_sub.py keeps each GOP and timestamp interval within its original byte
+budget, pads the AVC stream and rebuilds the index. A timestamp can occur
+partway through the preceding frame. romdiff.py checks the index and rejects
+changes to sound, PES headers and pack locations. For an English control with
+all 13 PMFs intact, run `python -X utf8 tools/build.py --original-movies`
+to produce `build/tow_rm2_en_original_movies.iso`.
+
+On a real PSP the index repair alone played about one second of the airship
+movie before gameplay resumed. The tester confirmed playback with the second
+encode, which uses one reference frame, disables weighted prediction, emits
+picture timing and uses trailing zeros instead of filler NALs. These changes
+were tested together. The other five subtitled movies still need hardware QA.
+
 13 `.pmf`, 480x272, about 14 minutes in total. Eight frames from each show no text except the title logo.
 `tools/pmf_audio.py` extracts the sound (ATRAC3+); `tools/movie_speech.py` runs Whisper large-v3-turbo and a separate
 voice detector on it (2026-12-26). Control: four samples made from the game's own voice clips, two of them mixed over
