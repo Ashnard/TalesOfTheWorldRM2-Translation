@@ -13,7 +13,7 @@ This branch contains the English source. [1.1.1 release notes](https://github.co
 
 [English 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip) · [Latin American Spanish 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.1.zip)
 
-Both patches include the PSP playback fix and revised subtitle timing for all six voiced movies. For Spanish installation instructions and checksums, see the [Spanish 1.1.1 guide](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/v1.1.1-es-419/README.md#parche).
+The refreshed 1.1.1 downloads add an EN or ES badge and the version number to the PSP menu icon. If you already have 1.1.1, this is the only change. For Spanish installation instructions and checksums, see the [Spanish 1.1.1 guide](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/v1.1.1-es-419/README.md#parche).
 
 Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
@@ -44,9 +44,9 @@ You need your own clean dump of the Japanese game. No patched disc image is incl
 
 5. Verify the patched image before playing:
    - **Size:** 1,076,488,192 bytes
-   - **CRC32:** `C4330744`
-   - **MD5:** `4646da80963174f320b6596e08ea1009`
-   - **SHA-1:** `dbbc66e6c0e673b62f3be4d91acc6a891b556604`
+   - **CRC32:** `282BF782`
+   - **MD5:** `2e9fdc1ec320ce1b1fd39b0414564099`
+   - **SHA-1:** `3b2fcc5030de5cde874381e8a418045605fd27b6`
 6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
    start a new game.
 
@@ -97,7 +97,7 @@ python -X utf8 tools/build.py    # write build/tow_rm2_en.iso
 
 Future releases use the version passed to `tools/release.py --version` for the EN badge on the PSP's XMB icon.
 To preview a badge, run `python -X utf8 tools/build.py --version 1.2.0 --out build/preview.iso`.
-Omitting the build version keeps the original icon. The published 1.1.1 patch is unchanged.
+Omitting the build version keeps the original icon. The refreshed 1.1.1 package includes the badge.
 
 The English script is in `script/`, redrawn textures in `gfx/`, and technical notes in `docs/re/`.
 
