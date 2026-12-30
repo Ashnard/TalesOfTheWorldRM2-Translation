@@ -5,7 +5,7 @@ Traducción de fans al español latinoamericano de **Tales of the World: Radiant
 Rama `es` · [Notas de la versión 1.1.1](docs/es-419/release-notes-v1.1.1.md) · [Versión inglesa 1.1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
 
 > [!WARNING]
-> **La versión 1.1.1 mejora la sincronización de los subtítulos de las seis cinemáticas con voz.** Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
+> **La descarga actualizada muestra «ES 1.1.1» en el icono del menú XMB. Es el único cambio frente a la primera descarga de la versión 1.1.1.** Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
 
 ## Descarga el parche 1.1.1
 
@@ -34,7 +34,7 @@ xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" T
 ```
 
 ISO japonesa original: 1 066 598 400 bytes, CRC32 `9B3ED950`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-ISO parcheada de la versión 1.1.1: 1 076 158 464 bytes, CRC32 `D8542CFF`, SHA-1 `19319d0496384659fd4e0ddde5fc04491cc92b02`.
+ISO parcheada de la versión 1.1.1: 1 076 158 464 bytes, CRC32 `F8F821C6`, SHA-1 `735426d6f3fe4cc8246ffd6cc4aea56f5a9a9ab2`.
 
 ## Qué incluye
 
@@ -59,5 +59,5 @@ Usa Python 3.12+ y coloca la ISO japonesa limpia en `iso/`. Para preparar un lan
 El icono del menú XMB mostrará automáticamente la etiqueta ES y ese número. El parche y el ZIP se guardan en `release/`.
 
 Para probar la etiqueta sin empaquetar el parche, usa `python -X utf8 tools/build.py --lang es-419 --version 1.2.0`.
-Si omites `--version` al compilar con `build.py`, se conserva el icono original. La versión 1.1.1 ya publicada no cambia.
+Si omites `--version` al compilar con `build.py`, se conserva el icono original. La descarga actualizada de la versión 1.1.1 incluye la etiqueta.
 Las herramientas usan la licencia MIT (`LICENSE`).
