@@ -11,7 +11,9 @@ This branch contains the English source. [1.1 release notes](https://github.com/
 
 ## Download the patch
 
-[English 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-en/TalesOfTheWorldRM2_EN_v1.1.zip) · [Latin American Spanish 1.0 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.0-es-419/TalesOfTheWorldRM2_ES419_v1.0.zip)
+[English 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-en/TalesOfTheWorldRM2_EN_v1.1.zip) · [Latin American Spanish 1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.zip)
+
+Both patches include the PSP cinematic playback fix. For Spanish installation instructions and checksums, see the [Spanish 1.1 guide](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/v1.1-es-419/README.md#parche).
 
 Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
