@@ -20,6 +20,7 @@ import disc
 import fit
 import gfx
 import pmf_sub
+import xmb
 import text
 import spanish
 
@@ -102,6 +103,7 @@ def main():
                     help="keep all original PMFs for hardware comparisons, without movie subtitles")
     ap.add_argument("--only", default="", help="regular expression on ids, to find the entry that breaks a build")
     ap.add_argument("--out")
+    ap.add_argument("--version", help="label the XMB icon with the language and this patch version")
     ap.add_argument("--lang", choices=["en", "es-419"], default="en")
     ap.add_argument("--preview", action="store_true", help="incomplete Spanish with original Japanese assets")
     ap.add_argument("--media-preview", action="store_true", help="incomplete Spanish with localized graphics and movies")
@@ -158,6 +160,8 @@ def main():
     name = "tow_rm2_en_original_movies.iso" if a.original_movies else "tow_rm2_en.iso"
     out = Path(a.out or ROOT / "build" / ("marker.iso" if a.marker else name))
     out.parent.mkdir(exist_ok=True)
+    if a.version is not None:
+        new[xmb.ICON] = xmb.labeled_icon(gfx.iso_bytes(xmb.ICON), a.lang, a.version)
     sha = disc.write(new, out)
     disc.verify(out)
     print(f"{out}: {len(sub.used)} strings in {len(new)} files, {out.stat().st_size} bytes, sha1 {sha}")

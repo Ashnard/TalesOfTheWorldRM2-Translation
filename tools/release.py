@@ -52,13 +52,17 @@ def sums(path):
     return (ROOT / path).stat().st_size, f"{crc:08X}", sha.hexdigest()
 
 
-def run(name, scripts):
+def run(name, scripts, *, version=None):
     cmd = STEPS[name]
     if cmd is None:
         return f"STEPS[{name!r}] is not filled in: set its command, or [] if this game has none"
     if not cmd:
         print(f"-- {name}: none for this game")
         return None
+    if name == "build":
+        if not version:
+            return "Missing XMB release version"
+        cmd = [*cmd, "--version", version]
     r = subprocess.run([str(c).replace("{scripts}", scripts) for c in cmd], cwd=ROOT)
     return r.returncode and f"exit {r.returncode}"
 
@@ -228,7 +232,7 @@ def configure_spanish():
 def main(argv=None):
     global LANG
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version", required=True, help="X.Y, used in the file names")
+    ap.add_argument("--version", required=True, help="Patch version for the XMB icon and package names")
     ap.add_argument("--force", action="store_true", help="overwrite this version's existing release files")
     ap.add_argument("--skip-tour", action="store_true", help="skip the qa_gate and page_shots checks, for iteration only: not a release")
     ap.add_argument("--lang", choices=["en", "es-419"], default="en")
@@ -250,7 +254,8 @@ def main(argv=None):
     from skill import SCRIPTS
     scripts = SCRIPTS.replace("\\", "/")
 
-    chain = [(n, lambda s, n=n: run(n, s)) for n in ("build", "tests", "smoke", "jp_left")]
+    chain = [("build", lambda s: run("build", s, version=a.version))]
+    chain += [(n, lambda s, n=n: run(n, s)) for n in ("tests", "smoke", "jp_left")]
     chain += [("qa_gate", tour), ("page_shots", pages)] if not a.skip_tour else []
     chain += [(n, lambda s, n=n: run(n, s)) for n in ("textcover", "boxes")]
     chain += [("polish", polish), ("menu_title", menu_title), ("readme", readme), ("debug_off", lambda s: run("debug_off", s)),

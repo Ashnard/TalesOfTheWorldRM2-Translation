@@ -2,7 +2,7 @@
 
     python -X utf8 tools/romdiff.py [ORIG] [BUILT]
 
-Allowed sectors: EBOOT.BIN, textual files, redrawn texture archives and the six subtitle PMFs (in either image),
+Allowed sectors: EBOOT.BIN, ICON0.PNG, textual files, redrawn texture archives and the six subtitle PMFs (in either image),
 plus ISO9660 PVD/directory sectors and the file table listing moved files. Exit 1 on a differing sector outside
 those ranges.
 """
@@ -17,13 +17,14 @@ import disc
 import gfx
 import pmf_sub
 import text
+import xmb
 
 SECTOR = disc.SECTOR
 
 
 def editable(path):
     p = path.replace("\\", "/")
-    return (p.lower() == "/psp_game/sysdir/eboot.bin" or text.textual(p)
+    return (p == xmb.ICON or p.lower() == "/psp_game/sysdir/eboot.bin" or text.textual(p)
             or gfx.has_archive(p) or bool(pmf_sub.movie_name(p)))
 
 

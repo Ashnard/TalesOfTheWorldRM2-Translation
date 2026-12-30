@@ -54,4 +54,10 @@ ISO parcheada de la versión 1.1.1: 1 076 158 464 bytes, CRC32 `D8542CFF`, SHA-1
 
 ## Compilación local
 
-Para generar la versión 1.1.1, usa Python 3.12+, la ISO japonesa limpia en `iso/` y `python -X utf8 tools/release.py --lang es-419 --version 1.1.1`. El parche y el ZIP se guardan en `release/`. Las herramientas usan la licencia MIT (`LICENSE`).
+Usa Python 3.12+ y coloca la ISO japonesa limpia en `iso/`. Para preparar un lanzamiento, ejecuta
+`python -X utf8 tools/release.py --lang es-419 --version X.Y.Z` con el número de versión correspondiente.
+El icono del menú XMB mostrará automáticamente la etiqueta ES y ese número. El parche y el ZIP se guardan en `release/`.
+
+Para probar la etiqueta sin empaquetar el parche, usa `python -X utf8 tools/build.py --lang es-419 --version 1.2.0`.
+Si omites `--version` al compilar con `build.py`, se conserva el icono original. La versión 1.1.1 ya publicada no cambia.
+Las herramientas usan la licencia MIT (`LICENSE`).
