@@ -16,8 +16,8 @@
 - [x] ruled: rare loading-race crash entering the forest with monster `bst020` (`0x24C524`): happens on the
       original disc under emulation too and depends on timing; `jump.py setup` retries it. Not a translation
       change.
-- [x] ruled: no real PSP hardware was available for testing; the build is tested in PPSSPP only (noted in
-      README).
+- [x] ruled: 1.0 was tested in PPSSPP only; for 1.1 a PSP tester confirmed the airship cinematic plays. The
+      other five subtitled movies still need hardware confirmation (noted in README).
 
 ## QA evidence
 - [x] Story pass: all 46 chapters reviewed in story order; every chapter has a current `ok` verdict
