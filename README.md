@@ -4,14 +4,19 @@ Traducción de fans al español latinoamericano de **Tales of the World: Radiant
 
 Rama `es` · [Notas de la versión 1.1.2](docs/es-419/release-notes-v1.1.2.md) · [Versión inglesa 1.1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
 
-La versión **ES 1.1.2** actualiza 24 textos de diálogos, misiones, menús, el concurso y la guía de combate. Consulta las notas para verificar el paquete local. La descarga publicada sigue siendo la [1.1.1](docs/es-419/release-notes-v1.1.1.md).
+La versión [ES 1.1.2](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419) actualiza 24 textos de diálogos, misiones, menús, el concurso y la guía de combate.
 
 > [!WARNING]
 > Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
 
-## Descarga el parche 1.1.1
+## Descarga el parche 1.1.2
 
-[Español latinoamericano 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.1.zip) · [Inglés 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip)
+[Español latinoamericano 1.1.2 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-es-419/TalesOfTheWorldRM2_ES419_v1.1.2.zip) · [Inglés 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip)
+
+| Archivo | SHA-256 |
+|---|---|
+| `TalesOfTheWorldRM2_ES419_v1.1.2.zip` | `6be8d1431a6d7ee5e614df9b2db1f98d56b0c8495472fe5313873f4c34aede82` |
+| `TalesOfTheWorldRM2_ES419_v1.1.2.xdelta` | `1776bf058a2fd5fcb8c9e35b044db31c241fcd8bcf6bcab225166830b5798cd2` |
 
 Aplica un solo parche a la ISO japonesa limpia. Si encuentras un error, [envía un informe](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) con una captura, los pasos y la versión del emulador.
 
@@ -29,20 +34,20 @@ Aplica un solo parche a la ISO japonesa limpia. Si encuentras un error, [envía 
 
 Consulta la [guía de instalación](locales/es-419/README.md).
 
-Extrae `TalesOfTheWorldRM2_ES419_v1.1.1.zip`. Contiene el parche xdelta3 y la guía en español. Usa la ISO japonesa limpia, sin parches previos.
+Extrae `TalesOfTheWorldRM2_ES419_v1.1.2.zip`. Contiene el parche xdelta3 y la guía en español. Usa la ISO japonesa limpia, sin parches previos.
 
 ```powershell
-xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.1.1.xdelta tow_rm2_es419.iso
+xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_ES419_v1.1.2.xdelta tow_rm2_es419.iso
 ```
 
 ISO japonesa original: 1 066 598 400 bytes, CRC32 `9B3ED950`, SHA-1 `02ca9a344c7e76d080bc110aaad9447248bbf220`.
-ISO parcheada de la versión 1.1.1: 1 076 158 464 bytes, CRC32 `F8F821C6`, SHA-1 `735426d6f3fe4cc8246ffd6cc4aea56f5a9a9ab2`.
+ISO parcheada de la versión 1.1.2: 1 076 158 464 bytes, CRC32 `F00E3AA4`, SHA-1 `742e3a0458f5fb80dff9d170a90613b58d89e8b4`.
 
 ## Qué incluye
 
 - **32 018 textos** (32 011 aprobados, 7 conservados con motivo): historia, skits, misiones, concurso, PNJ, menús, objetos, artes, enemigos, tutoriales y créditos.
 - Texturas localizadas y subtítulos en español incrustados en las seis películas con voz.
-- Los 165 subtítulos respetan las pausas del diálogo japonés. La versión 1.1.1 conserva la corrección de reproducción en PSP de la versión 1.1.
+- Los 165 subtítulos respetan las pausas del diálogo japonés. La versión 1.1.2 conserva la corrección de reproducción en PSP de la versión 1.1.
 
 ## Documentación
 

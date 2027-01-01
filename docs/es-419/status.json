@@ -6,6 +6,13 @@
   "spanish_ids_reviewed": 32018,
   "phase": "release",
   "version": "1.1.2",
+  "release_tag": "v1.1.2-es-419",
+  "release_url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419",
+  "release_download_url": "https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-es-419/TalesOfTheWorldRM2_ES419_v1.1.2.zip",
+  "published_at": "2027-01-01T02:53:27Z",
+  "release_iso_crc32": "F00E3AA4",
+  "release_zip_bytes": 42455013,
+  "release_xdelta_bytes": 42448924,
   "pilot": "docs/es-419/piloto/revision.html",
   "pilot_iso_sha1": "191b1e96e2e97f04b519994ab136e68bbfdfd08a",
   "spanish_ids_draft": 0,
@@ -59,6 +66,6 @@
     "graphics_and_subtitles": "done",
     "emulator_qa": "done",
     "release_verification": "package_verified",
-    "publication": "pending"
+    "publication": "github_release"
   }
 }
