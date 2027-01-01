@@ -1506,25 +1506,25 @@
   "boot.42936c": {
     "source": "a07186ba3282956c59d0ec2da0bfb4532e106e4a02b5f2db8c4016d08bf80433",
     "state": "approved",
-    "review": "694a7d0b16758e240005bfbe10d7328ee89c7a804f3466a168b0aa75fbc5b9c7",
+    "review": "a6e837487344ef658889dd258aa5a7b494f5b00888edbce77e16f003212846e0",
     "paragraphs": [
-      "Slot 1"
+      "Ran. 1"
     ]
   },
   "boot.429378": {
     "source": "3171f77123f2e2c4212d08e5cfeac93ceb4a21f390b1f90c971eb3fde242e7fd",
     "state": "approved",
-    "review": "99eb8cb359821ac98b98befcc48d7e87dee1a2af9e3161f671827f78f31afd1a",
+    "review": "0cefb855fbe2a2d36e915609162cf7d7209fe07b4451e1135991fac1c2f2ea55",
     "paragraphs": [
-      "Slot 2"
+      "Ran. 2"
     ]
   },
   "boot.429384": {
     "source": "b22bc06d75cb58d243f7d7d0bf91a26ec9a314af4487512c94b49736e53bc619",
     "state": "approved",
-    "review": "629601926c61869cfe03fe6ecd568390b294ea85a5aee3928bdf76a96a727c76",
+    "review": "52d8607cdd14d6d69e5edd787af547c858e5af21c24217c75c7db0a0ccc66410",
     "paragraphs": [
-      "Slot 3"
+      "Ran. 3"
     ]
   },
   "boot.4293a0": {
@@ -2050,17 +2050,17 @@
   "boot.429bf4": {
     "source": "1c9bdae4bee43d97e7ac6699bb62f21ef2f91fc30f5bc113b3f4f9c678769f93",
     "state": "approved",
-    "review": "ae6e7308ce4df821224d53097f6b2e1b2fd90aac5179efab446123e1ffd95e21",
+    "review": "9f979ad3c92990714735389341f0e648c3efa5d972725c74e644f4050a69b5ad",
     "paragraphs": [
-      "Slot 2"
+      "Ran. 2"
     ]
   },
   "boot.429c00": {
     "source": "ee92b34f97cd99e90fa76bb056a24c7c2b958560ff336c87fd7dac0ad17094db",
     "state": "approved",
-    "review": "23df7f36d1cd2460969c9e8579fbb0ab843dbbe1d36b7f3aa998807598d0c3d0",
+    "review": "71f85f22062619cb350f8f9a77f6c9f25d37cccc9c15f47263f91c2da3d4a885",
     "paragraphs": [
-      "Slot 3"
+      "Ran. 3"
     ]
   },
   "boot.429c0c": {
@@ -2226,9 +2226,9 @@
   "boot.429de4": {
     "source": "d1732dbc91f0e4a73f3a35a4f0e0fd1dba59621332ac564d072fd562b504a325",
     "state": "approved",
-    "review": "0ee867a3e6ec17ece8eb771f806da532c485c1081517c0ec18a5b3d22ec0a65b",
+    "review": "462e8dfc0bee80128af5bcf8c22a7747e03c90e7c309484fbd983e69f7d1a360",
     "paragraphs": [
-      "■ Debug"
+      "■ Depur."
     ]
   },
   "boot.429df0": {

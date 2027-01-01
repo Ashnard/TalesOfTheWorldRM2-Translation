@@ -98,25 +98,25 @@
   "sq009_03_003.000": {
     "source": "f84ec9f4668de9f8c1a42e62a4c15ed66c84262a9143c4c7050da2d1722826cb",
     "state": "approved",
-    "review": "f7a0afd407560ac5938ac7de03a9922a3a6b59947c067fb54a882049fee9e36a",
+    "review": "19cd7df8f5c57db965c76893ccaa0df1887f77141f1d0ead5a7ecc41f3c4219b",
     "paragraphs": [
-      "¿Quieres escuchar la explicación sobre el \"Infinity Jam\"?"
+      "¿Quieres que te expliquen cómo funciona el Combo infinito?"
     ]
   },
   "sq009_03_003.003": {
     "source": "86356bb7c737fb5c2834738b8381fcde1ef87313db7aff1b21fc1da30f7a3ad9",
     "state": "approved",
-    "review": "866eff8fa9d13350df9a6a71ea16c39f6795caae7da8c889057e44834ba66cfb",
+    "review": "fe2ceb041414ea700135a923339c2f0d8670650e427ebfb094d7e6bc42fd53ea",
     "paragraphs": [
-      "Durante el Sobrelímite, pulsa los botones L y R para activar un \"ataque en cadena\": el \"Infinity Jam\"."
+      "Durante el Sobrelímite, pulsa L y R a la vez para iniciar un ataque en cadena llamado Combo infinito."
     ]
   },
   "sq009_03_003.004": {
     "source": "76e498e1114d7f5ee3648b33afa5fec405153a7540cd99f00f6f18c22cefd09e",
     "state": "approved",
-    "review": "ffe5bb53043b16e9641c9ca81fdc0c2aa66b1bdaf4e61aba8cfc48c2ef6ba120",
+    "review": "0b0479d9dcf44388a48c6980cf0303d44504a3e9d5179377ec5799bc089123a6",
     "paragraphs": [
-      "En el \"Infinity Jam\", el botón R cambia de personaje y atacas sin parar hasta agotar la barra."
+      "En el Combo infinito, cambia de personaje con R y ataca sin parar hasta agotar la barra."
     ]
   },
   "sq009_03_003.005": {
