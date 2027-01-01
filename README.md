@@ -2,10 +2,12 @@
 
 Traducción de fans al español latinoamericano de **Tales of the World: Radiant Mythology 2** (PSP, `ULJS00175`, v1.01). Proyecto no afiliado a Bandai Namco.
 
-Rama `es` · [Notas de la versión 1.1.1](docs/es-419/release-notes-v1.1.1.md) · [Versión inglesa 1.1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
+Rama `es` · [Notas de la versión 1.1.2](docs/es-419/release-notes-v1.1.2.md) · [Versión inglesa 1.1.1](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/main)
+
+La versión **ES 1.1.2** actualiza 24 textos de diálogos, misiones, menús, el concurso y la guía de combate. Consulta las notas para verificar el paquete local. La descarga publicada sigue siendo la [1.1.1](docs/es-419/release-notes-v1.1.1.md).
 
 > [!WARNING]
-> **La descarga actualizada muestra «ES 1.1.1» en el icono del menú XMB. Es el único cambio frente a la primera descarga de la versión 1.1.1.** Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
+> Haz una copia de seguridad de tus partidas y aplica el parche a la ISO japonesa limpia, incluso si ya usas una versión anterior.
 
 ## Descarga el parche 1.1.1
 
@@ -58,6 +60,6 @@ Usa Python 3.12+ y coloca la ISO japonesa limpia en `iso/`. Para preparar un lan
 `python -X utf8 tools/release.py --lang es-419 --version X.Y.Z` con el número de versión correspondiente.
 El icono del menú XMB mostrará automáticamente la etiqueta ES y ese número. El parche y el ZIP se guardan en `release/`.
 
-Para probar la etiqueta sin empaquetar el parche, usa `python -X utf8 tools/build.py --lang es-419 --version 1.2.0`.
-Si omites `--version` al compilar con `build.py`, se conserva el icono original. La descarga actualizada de la versión 1.1.1 incluye la etiqueta.
+Para probar la etiqueta sin empaquetar el parche, usa `python -X utf8 tools/build.py --lang es-419 --version 1.1.2`.
+Si omites `--version` al compilar con `build.py`, se conserva el icono original.
 Las herramientas usan la licencia MIT (`LICENSE`).
