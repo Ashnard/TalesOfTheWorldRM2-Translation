@@ -11,9 +11,11 @@ This branch contains the English source. [1.1.1 release notes](https://github.co
 
 ## Download the patch
 
-[English 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip) · [Latin American Spanish 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-es-419/TalesOfTheWorldRM2_ES419_v1.1.1.zip)
+[English 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip) · [Latin American Spanish 1.1.2 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-es-419/TalesOfTheWorldRM2_ES419_v1.1.2.zip)
 
-The refreshed 1.1.1 downloads add an EN or ES badge and the version number to the PSP menu icon. If you already have 1.1.1, this is the only change. For Spanish installation instructions and checksums, see the [Spanish 1.1.1 guide](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/v1.1.1-es-419/README.md#parche).
+The refreshed English 1.1.1 download adds an EN badge and the version number to the PSP menu icon. If you already have English 1.1.1, this is the only change.
+
+Spanish 1.1.2 updates 24 text entries. See the [Spanish 1.1.2 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419) for installation instructions and checksums.
 
 Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
