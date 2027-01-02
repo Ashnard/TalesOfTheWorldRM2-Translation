@@ -262,6 +262,9 @@ def limit(e, g):
     return units, max(boxes()[g]["lines"], page_lines(e["jp"]))
 
 
+SAVE_NUMBER_CELLS = {f"boot.{va:x}" for va in range(0x41E5CC, 0x41E5F8, 4)}
+
+
 def problems(e, g, en):
     """What does not fit about en."""
     units, count = limit(e, g)
@@ -273,6 +276,10 @@ def problems(e, g, en):
         out.append(f"{page_lines(en)} lines, {count} fit")
     if "bytes" in e and len(en.encode("euc_jp", "replace")) > e["bytes"]:
         out.append(f"over {e['bytes']} bytes: the game copies this string into a fixed place")
+    # The native save formatter at 0x54b8 copies two bytes per digit or
+    # leading space. A one-byte replacement copies its NUL into the number.
+    if e.get("id") in SAVE_NUMBER_CELLS and en != e["jp"]:
+        out.append("keep the original two-byte save digit or padding space")
     return out
 
 

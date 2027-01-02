@@ -8,6 +8,17 @@ import text
 
 
 class MenuFitTests(unittest.TestCase):
+    def test_save_number_cells_cannot_embed_terminators(self):
+        entries = text.load()
+        for i, ascii_char in enumerate("0123456789 "):
+            key = f"boot.{0x41e5cc + 4 * i:x}"
+            with self.subTest(key=key):
+                entry = entries[key]
+                group = fit.group(entry, "system/rooms")
+                self.assertEqual(len(entry["en"].encode("euc_jp")), 2)
+                self.assertFalse(fit.problems(entry, group, entry["en"]))
+                self.assertTrue(fit.problems(entry, group, ascii_char))
+
     def test_menu_labels_leave_room_for_values(self):
         entries = text.load()
         for key, long_label in (
