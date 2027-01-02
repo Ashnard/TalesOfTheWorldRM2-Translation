@@ -51,6 +51,11 @@ def patch(image, start, count):
 
 
 def patch_menus(b):
+    # Dungeon exit confirmations and gathering tool lists each have two
+    # constructors. Both center from the measured width.
+    for at in (0x16C548, 0x16DDC8, 0x177D60, 0x17D90C):
+        assert struct.unpack_from("<I", b, at + 0xC0)[0] == 0x24050080, hex(at)
+        struct.pack_into("<I", b, at + 0xC0, 0x240500A0)  # 128 -> 160 px
     # Both crafting header constructors. Widen the frame and background
     # together, move the title beside the square and shift the skill block.
     for base in (0x1B2DB8, 0x1B3010):
