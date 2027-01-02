@@ -627,19 +627,19 @@
   "id": "qtext.023e5",
   "box": "qtext",
   "jp": "目的：$Sにいる\n　　　$M　$N体の退治",
-  "en": "At $S, defeat $M. Target count: $N."
+  "en": "$S\nDefeat $M x$N."
  },
  {
   "id": "qtext.02409",
   "box": "qtext",
   "jp": "目的：$Sにある\n　　　$I　$Nつの探索",
-  "en": "Search $S for $I. Quantity needed: $N."
+  "en": "$S\nCollect $I x$N."
  },
  {
   "id": "qtext.0242d",
   "box": "qtext",
   "jp": "目的：$Sにいる\n　　　$Mの調査",
-  "en": "Study $M at $S."
+  "en": "$S\nStudy $M."
  },
  {
   "id": "qtext.0244b",
@@ -651,19 +651,19 @@
   "id": "qtext.0245a",
   "box": "qtext",
   "jp": "目的：$Sにいる\n　　　$Tとの対決",
-  "en": "Face $T at $S."
+  "en": "$S\nFace $T."
  },
  {
   "id": "qtext.0247a",
   "box": "qtext",
   "jp": "目的：$Sにいる$Mを狩って\n　　　$Iを$Nつ入手せよ！",
-  "en": "Hunt $M at $S for $I. Collect $N of them!"
+  "en": "$M ($S)\nCollect $I x$N."
  },
  {
   "id": "qtext.024ac",
   "box": "qtext",
   "jp": "目的：$fと$Sにいる\n　　$Mを$N体倒せ！",
-  "en": "Join $f at $S to hunt $M. Defeat $N of them!"
+  "en": "Join $f on $S.\nDefeat $M x$N."
  },
  {
   "id": "qtext.024d2",
@@ -1659,7 +1659,7 @@
   "id": "qtext.03b5d",
   "box": "qtext",
   "jp": "すでに$Iを\n持っているようですね。\nそれを渡してもらえれば、依頼完了としますよ",
-  "en": "I see you already have $I. Give it to\nme and I'll consider the job complete."
+  "en": "You've got $I!\nHand it over and I'll mark\nthis job complete."
  },
  {
   "id": "qtext.03baa",

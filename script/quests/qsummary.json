@@ -321,7 +321,7 @@
   "id": "qsummary.02834",
   "box": "qsummary",
   "jp": "今度、彼が私の家に来るので\n料理を振舞いたいのですが\n$Iが手に入らなくて\n困っています。\n$Dの$Sに\nあるらしいのですが…。",
-  "en": "My boyfriend is coming over\nsoon, and I would like to cook\nfor him, but I simply can't get\nany $I and I'm at a loss. I\nhear it can be found in $D\n($S)..."
+  "en": "My boyfriend's coming over\nand I'd love to cook for him.\nI'm missing one ingredient:\n$I.\nI hear you can find it in\n$D\n($S)."
  },
  {
   "id": "qsummary.028aa",
@@ -345,7 +345,7 @@
   "id": "qsummary.02a54",
   "box": "qsummary",
   "jp": "…$Iが$Nつ欲しいのです…。\n…私、まだまだ腕が未熟なので\n先生が、$Iで\n腕を鍛えなさいって…。\n$Dの$Sで\n採れるそうなので、よろしくお願いします…。",
-  "en": "...I would like $N $I... ...I'm\nstill not very skilled, so my\nteacher told me to train with\n$I... I hear it can be found in\n$D ($S), so please help me..."
+  "en": "I need $N $I.\nI'm still learning the craft,\nand my teacher wants me to\npractice with $I.\nCould you get some from\n$D\n($S)?"
  },
  {
   "id": "qsummary.02ae4",
@@ -387,7 +387,7 @@
   "id": "qsummary.02e93",
   "box": "qsummary",
   "jp": "今度、彼が私の家に来るので\n料理を振舞いたいのですが\n$Iが、あと$Nつ\n手に入らなくて困っています。\n$Dの$Sに\nあるらしいのですが…。",
-  "en": "My boyfriend is coming over\nsoon, and I would like to cook\nfor him, but I still need $N\nmore $I and I'm at a loss. I\nhear it can be found in $D\n($S)..."
+  "en": "My boyfriend's coming over\nand I'd love to cook for him.\nCould you bring me $N more\n$I?\nI hear you can find it in\n$D\n($S)."
  },
  {
   "id": "qsummary.02f13",
