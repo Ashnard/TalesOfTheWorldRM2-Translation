@@ -58,6 +58,12 @@ def patch(b):
     The class list's name column is 60 px wide (fits the Japanese name, cuts "Swordsman"); widen it to 80 px, still
     well short of the Level column."""
     b = bytearray(b)
+    # Dungeon exit confirmations and gathering tool lists each have two
+    # constructors. Both center from the measured width. Leave room for
+    # the question mark and the last glyph of "Copper Mattock".
+    for at in (0x16C548, 0x16DDC8, 0x177D60, 0x17D90C):
+        assert struct.unpack_from("<I", b, at + 0xC0)[0] == 0x24050080, hex(at)
+        struct.pack_into("<I", b, at + 0xC0, 0x240500A0)  # 128 -> 160 px
     # Both crafting header constructors. Widen the frame and background
     # together, move the title beside the square and shift the skill block.
     for base in (0x1B2DB8, 0x1B3010):
