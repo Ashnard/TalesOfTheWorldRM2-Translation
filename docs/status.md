@@ -1,7 +1,7 @@
 # Historical English build report
 
-The [Spanish 1.1.2 release](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419) is available on GitHub. [Download the ZIP](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-es-419/TalesOfTheWorldRM2_ES419_v1.1.2.zip) or [check the file hashes](es-419/release-notes-v1.1.2.md#verificación).
-ZIP SHA-256 `6be8d1431a6d7ee5e614df9b2db1f98d56b0c8495472fe5313873f4c34aede82`
+Spanish 1.1.3 is ready for publication. [Release notes and checksums](es-419/release-notes-v1.1.3.md#verificación) · [ZIP after publication](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.3-es-419/TalesOfTheWorldRM2_ES419_v1.1.3.zip)
+ZIP SHA-256 `2d8c550d43b11ade7916ac7bfd5c000015e260302378c30f04bea240bad0e66e`
 
 - **Phase:** 9 passed locally on 2026-12-27. The checksums below identify that earlier internal build only.
 - **Done:**

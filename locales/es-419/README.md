@@ -2,9 +2,11 @@
 
 Parche de traducción al español latinoamericano para **Tales of the World: Radiant Mythology 2** (PSP, `ULJS00175`, versión 1.01). Es un proyecto de fans; no está afiliado a Bandai Namco.
 
-**Versión {VERSION} · Correcciones de traducción**
+**Versión {VERSION} · Partidas guardadas, misiones y objetos**
 
-Actualizamos 24 textos de diálogos, misiones, menús, el concurso y la guía de combate. Ahora encontrarás «Combo infinito» tanto en la guía como en el tutorial y «Despertar de muertos» en los diálogos de la familia Aileron.
+La pantalla de guardado y carga vuelve a mostrar las horas y los minutos. Guarda en otra ranura para ver el cambio sin sobrescribir tu partida anterior.
+
+Ajustamos las descripciones, los objetivos y las entregas de las misiones para que se lean los nombres largos y las cantidades. Ahora verás «Encontraste…» al recibir objetos tras un combate y «Obtuviste…» al explorar.
 
 El icono del menú de la PSP muestra «ES {VERSION}». Se conservan los subtítulos de las seis cinemáticas con voz. Si ya usas un parche anterior, aplica el nuevo a la ISO japonesa limpia.
 
