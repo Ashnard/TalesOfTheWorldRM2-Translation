@@ -5,17 +5,19 @@ PlayStation Portable in Japan in 2009. The story, skits, side quests, menus, ite
 the voiced movies are all in English.
 
 > [!WARNING]
-> **English 1.1.1 improves subtitle timing in all six voiced cinematics.** Back up your saves and apply the patch to a clean Japanese ISO, even if you already use an earlier version.
+> **English 1.1.2 fixes missing hours on the PSP save screen and clipped quest text.** Back up your saves and apply the patch to a clean Japanese ISO, even if you already use an earlier version.
 
-This branch contains the English source. [1.1.1 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.1-en) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
+This branch contains the English source. [1.1.2 release notes and checksums](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/main/docs/releases/v1.1.2.md) · [Español latinoamericano](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/tree/es)
 
 ## Download the patch
 
-[English 1.1.1 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.1-en/TalesOfTheWorldRM2_EN_v1.1.1.zip) · [Latin American Spanish 1.1.2 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-es-419/TalesOfTheWorldRM2_ES419_v1.1.2.zip)
+Downloads become available when each release is published.
 
-The refreshed English 1.1.1 download adds an EN badge and the version number to the PSP menu icon. If you already have English 1.1.1, this is the only change.
+[English 1.1.2 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.2-en/TalesOfTheWorldRM2_EN_v1.1.2.zip) · [Latin American Spanish 1.1.3 (ZIP)](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/download/v1.1.3-es-419/TalesOfTheWorldRM2_ES419_v1.1.3.zip)
 
-Spanish 1.1.2 updates 24 text entries. See the [Spanish 1.1.2 release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/releases/tag/v1.1.2-es-419) for installation instructions and checksums.
+Save in a new slot to see the corrected hours and minutes. Existing save descriptions stay as written until you save again.
+
+Spanish 1.1.3 also improves item pickup messages. See the [Spanish release notes](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/blob/es/docs/es-419/release-notes-v1.1.3.md).
 
 Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report issues](https://github.com/Ashnard/TalesOfTheWorldRM2-Translation/issues) with a screenshot, steps to reproduce and your emulator version.
 
@@ -30,7 +32,7 @@ Apply one patch to a clean Japanese ISO (`ULJS00175`, v1.01). Please [report iss
 
 You need your own clean dump of the Japanese game. No patched disc image is included here.
 
-1. Extract `TalesOfTheWorldRM2_EN_v1.1.1.zip`. It contains the patch and this README.
+1. Extract `TalesOfTheWorldRM2_EN_v1.1.2.zip`. It contains the patch and this README.
 2. Check your Japanese ISO against these values:
    - **Size:** 1,066,598,400 bytes
    - **CRC32:** `9B3ED950`
@@ -41,14 +43,14 @@ You need your own clean dump of the Japanese game. No patched disc image is incl
    needed. Use a new file for the output.
 
    ```
-   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.1.1.xdelta tow_rm2_en.iso
+   xdelta3 -d -B 1066598400 -s "Tales of the World Radiant Mythology 2 (JPN).iso" TalesOfTheWorldRM2_EN_v1.1.2.xdelta tow_rm2_en.iso
    ```
 
 5. Verify the patched image before playing:
    - **Size:** 1,076,488,192 bytes
-   - **CRC32:** `282BF782`
-   - **MD5:** `2e9fdc1ec320ce1b1fd39b0414564099`
-   - **SHA-1:** `3b2fcc5030de5cde874381e8a418045605fd27b6`
+   - **CRC32:** `0C92F74F`
+   - **MD5:** `4e9c91e7510992c45fd07304f14bea02`
+   - **SHA-1:** `f1a7f4c2606738d1a4beff356bd6349dd1b0a896`
 6. Load `tow_rm2_en.iso` in [PPSSPP](https://www.ppsspp.org/) (2.0.2 was tested) or on a PSP with custom firmware, then
    start a new game.
 
@@ -84,7 +86,7 @@ for the voiced movies.
   depends on timing and is not a translation change.
 - A debug-only crash after jumping from the developers' chapter menu to chapter 28 is a limitation of the chapter-warp
   debug tool, not normal play.
-- A PSP tester confirmed airship playback in 1.1. We tested the retimed 1.1.1 build in PPSSPP only.
+- A PSP tester confirmed airship playback in 1.1. We checked the 1.1.2 save and quest fixes in PPSSPP only.
   Text spacing may differ because PPSSPP uses a substitute PSP font.
 
 ## Building from source
@@ -99,7 +101,7 @@ python -X utf8 tools/build.py    # write build/tow_rm2_en.iso
 
 Future releases use the version passed to `tools/release.py --version` for the EN badge on the PSP's XMB icon.
 To preview a badge, run `python -X utf8 tools/build.py --version 1.2.0 --out build/preview.iso`.
-Omitting the build version keeps the original icon. The refreshed 1.1.1 package includes the badge.
+Omitting the build version keeps the original icon. This package shows EN 1.1.2.
 
 The English script is in `script/`, redrawn textures in `gfx/`, and technical notes in `docs/re/`.
 
