@@ -394,9 +394,11 @@
   "qtext.03b5d": {
     "source": "58d8b57ba48128fd573b1b9ffea342fbe36de2c189a49999a903abccdec75cfe",
     "state": "approved",
-    "review": "7bad5261d6c6fb2937a729ae1745f91762119b27d7a72be1aeef8370c4a1f8b6",
+    "review": "f5e09f9b425fae2a2dd2f35ec0ceea4be711c02c0b1205f71daf71ab4f40e248",
     "paragraphs": [
-      "Parece que ya tiene $I. Si me lo entrega, daré el encargo por completado."
+      "Ya tiene $I.",
+      "Cuando me lo entregue, daré",
+      "por terminada la misión."
     ]
   },
   "qtext.03baa": {

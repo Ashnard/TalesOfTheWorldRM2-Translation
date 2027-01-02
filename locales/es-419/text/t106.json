@@ -458,57 +458,63 @@
   "qtext.023e5": {
     "source": "019a62cdffd8f9f9559a43f3f9f0d862bb26356846840e4e98ccb0980a8ef665",
     "state": "approved",
-    "review": "0db33825e6a1ee05783e6b7d6189114806bad20692191b4def1212aa816ff1fd",
+    "review": "102c9bbd29083d232390f49683b7a9a28134159447a02f619d884d20c6f4de8f",
     "paragraphs": [
-      "Objetivo: en $S, derrota a $M. Son $N."
+      "$S",
+      "Derrota a $M x$N."
     ]
   },
   "qtext.02409": {
     "source": "033297b1e4ccca501cd2743375e3eedb32a385da56569a90565e31660543ba36",
     "state": "approved",
-    "review": "d0ea622ac60657e37203c4ed35b1ea749fc151f1fb224352960bcc0750710f24",
+    "review": "aefcc98482b2d9398f237027627ebc4d53e7d185bcf2315179637da1c4e2b05b",
     "paragraphs": [
-      "Objetivo: en $S, busca $I. Se necesitan $N."
+      "$S",
+      "Recoge $I x$N."
     ]
   },
   "qtext.0242d": {
     "source": "8831ab54fc71e0358a4003851bc5368b7d571c13128882e4bf2006a870a74ff9",
     "state": "approved",
-    "review": "f371fbf0018cbd5873853ff518a27c38b438d1dd5761883b0d5b715442add6c8",
+    "review": "97496b5038f57838519517e57053cea5c66cb0b32aa7157b6beeec5c06488aca",
     "paragraphs": [
-      "Objetivo: en $S, investiga a $M."
+      "$S",
+      "Investiga a $M."
     ]
   },
   "qtext.0244b": {
     "source": "9a59726540e485fb04941ca783a6ddc147b184f85a362b224a4154902fe62662",
     "state": "approved",
-    "review": "e6b9545b9e4fd9986a34d28b91563a38c61cf66429cc763f22a4bb34edd1ca57",
+    "review": "806947f021569ac0823c64f9ea08ed0e6cc7a99e78865d254218ab6c3067c9a7",
     "paragraphs": [
-      "Objetivo: investigar $S."
+      "Investiga $S."
     ]
   },
   "qtext.0245a": {
     "source": "93e21665cc2cc014fb042a7796fd004afab47230fcb01b3cdb68259c99f1ad64",
     "state": "approved",
-    "review": "e852b5b9e5bbe7565379cbd49d1e70aa9de55b7743573a8d9fa1e52a8fa70b97",
+    "review": "73ab6086e1f664e27a9fd33210537ec34014770a285030d71ed6510e5a748aea",
     "paragraphs": [
-      "Objetivo: en $S, enfréntate a $T."
+      "$S",
+      "Enfréntate a $T."
     ]
   },
   "qtext.0247a": {
     "source": "d09a06454d1780259131ae3524320ce79d9769fbf5c5c13d62d5c4179dffedc4",
     "state": "approved",
-    "review": "f1bcaa613785c54e302bb6e9bcee7159f6f7c07e92a9ffce9543c4bf78493ddc",
+    "review": "858a16f1079125699b0a9787684bd7dcabbfef1ab92b503edbb46c2d18c8cd5c",
     "paragraphs": [
-      "Objetivo: en $S, caza $M para obtener $I. Consigue $N."
+      "$S: $M",
+      "Recoge $I x$N."
     ]
   },
   "qtext.024ac": {
     "source": "d90aced263cf93580d2441f2ff9bcc35d1169cd5bc166421264cd3221f784d7a",
     "state": "approved",
-    "review": "65cf8fa59e97ee240b9a43fceacfa60c45599c053b80053f63542264ba1214ed",
+    "review": "be8054b44b72ed81103867e26291db108f297d6df8526b2bd5dec2c86672241b",
     "paragraphs": [
-      "Objetivo: junto a $f en $S, derrota a $M. Son $N."
+      "Con $f en $S",
+      "Derrota a $M x$N."
     ]
   },
   "qtext.024d2": {

@@ -13,6 +13,45 @@ import text
 
 
 class PipelineTests(unittest.TestCase):
+    def test_expanded_quest_messages(self):
+        entries = text.load()
+        rows = {}
+        for name in ("quests015", "t106", "t107"):
+            rows.update(json.loads((es.HOME / f"text/{name}.json").read_text(encoding="utf-8")))
+
+        def check(key, **values):
+            entry = entries[key]
+            group = fit.group(entry, "quests")
+            line = es.render(entry, group, rows[key])
+            for token, value in values.items():
+                line = line.replace("$" + token, value)
+            self.assertNotIn("$", line)
+            self.assertFalse(fit.problems(entry, group, line), (key, line))
+            for part in line.splitlines():
+                if group == "qsummary":
+                    self.assertLessEqual(len(es.spanish.encode(part)), 31, part)
+                else:
+                    self.assertLessEqual(fit.width(part), 380, part)
+            if group == "window":
+                # The centered objective popup only splits at the first newline.
+                self.assertLessEqual(len(line.splitlines()), 3 if key == "qtext.03b5d" else 2)
+
+        levels = "Niveles 1 y 2"
+        for key in ("qsummary.02834", "qsummary.02e93"):
+            check(key, I="Trigo", D="Nido de Mixomicetos", N="3", S=levels)
+        for item in ("Ópalo en bruto", "Aguamarina bruta"):
+            check("qsummary.02a54", I=item, N="3", D="Bosque de Coral", S=levels)
+        for enemy in ("Rhinenail", "Mandroten", "Abeja caballero"):
+            check("qtext.023e5", S=levels, M=enemy, N="10")
+            check("qtext.0242d", S=levels, M=enemy)
+            check("qtext.0247a", S=levels, M=enemy, I="Aguamarina bruta", N="10")
+            check("qtext.024ac", S=levels, M=enemy, f="Kanonno", N="10")
+        check("qtext.0244b", S=levels)
+        check("qtext.0245a", S=levels, T="Barbatos")
+        for item in ("Hongo", "Trigo", "Aguamarina bruta"):
+            check("qtext.02409", S=levels, I=item, N="3")
+            check("qtext.03b5d", I=item)
+
     def test_native_save_number_cells(self):
         rows = {}
         for name in ("t003", "t189", "blank01"):

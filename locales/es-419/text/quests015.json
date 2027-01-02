@@ -394,9 +394,15 @@
   "qsummary.02834": {
     "source": "aae6d58e8c78f316f920d217fc040cfb1569d20e5aa8a472021a71e46ac04e40",
     "state": "approved",
-    "review": "54fe31cc34d3f3f73d252d21fcd58db5a66cb0a6ae08f59e2db721ff704c1a91",
+    "review": "ca32368e69ca029a54daba7a72a768575d784610c7c05613cf366f1e27c4e0c5",
     "paragraphs": [
-      "Mi novio va a venir a mi casa y quiero prepararle algo rico, pero no consigo un ingrediente... $I. Dicen que se consigue en $D ($S)."
+      "Mi novio viene a cenar y",
+      "quiero prepararle algo rico.",
+      "Me falta un ingrediente:",
+      "$I.",
+      "Dicen que se consigue en",
+      "$D",
+      "($S)."
     ]
   },
   "qsummary.028aa": {
@@ -426,9 +432,15 @@
   "qsummary.02a54": {
     "source": "9e40a7b45b0362c4c67098aca15714acca0f7793e4133e1d56a835ad61b34e51",
     "state": "approved",
-    "review": "d7c67ba64682998506ede738e0dd09814b378c37f5f22fc51b5b6805e60b683c",
+    "review": "27364143bf1e0b4ae2c5288019ed4100c053a6ba4953876000673c74a8165745",
     "paragraphs": [
-      "Quisiera conseguir este material... $I. Necesito $N unidades. Todavía me falta práctica y mi maestro me dijo que practicara con $I. Dicen que se consigue en $D ($S). ¿Me ayudas?"
+      "Me falta práctica. Mi maestro",
+      "me pidió trabajar con",
+      "$I.",
+      "¿Me traes $N unidades de",
+      "$I? Busca en",
+      "$D",
+      "($S)."
     ]
   },
   "qsummary.02ae4": {
@@ -482,9 +494,15 @@
   "qsummary.02e93": {
     "source": "4ac47e0e747740e4b33a34acb3c0071edfca5dfb137b0226800a7b8452348a23",
     "state": "approved",
-    "review": "767f728453881efee1388dda5f6a6fbf21dd121f61add21d10e6a7ade00771ed",
+    "review": "8a4db7f9fbc801e8dcfad4f3a560abd418709cf867e50ff806e99cdb4f70af08",
     "paragraphs": [
-      "Mi novio va a venir a mi casa y quiero prepararle algo rico, pero me falta un ingrediente... $I. Aún necesito $N unidades. Dicen que se consigue en $D ($S)."
+      "Mi novio viene a cenar y",
+      "quiero prepararle algo rico.",
+      "Me falta $I.",
+      "Aún necesito $N unidades.",
+      "¿Me las consigues en",
+      "$D",
+      "($S)?"
     ]
   },
   "qsummary.02f13": {
