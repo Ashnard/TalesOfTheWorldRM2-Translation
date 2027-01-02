@@ -249,6 +249,9 @@ def limit(e, g):
     if g == "own" and e["id"].startswith("boot."):
         jp = max(jp, peers().get(int(e["id"][5:], 16), 0))
     units = max(en_limit(g), jp)
+    if e.get("id") == "boot.422984":
+        # The full Spanish sentence now uses the 255 px item row, not the suffix box.
+        units = 140
     if g in EN_LIMIT:
         units = min(units, EN_LIMIT[g])
     return units, max(boxes()[g]["lines"], page_lines(e["jp"]))

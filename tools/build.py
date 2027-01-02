@@ -71,7 +71,7 @@ def patch(b, *, es=False):
     return bytes(b)
 
 
-def changed_files(sub, *, movies=True, graphics=True, es=False):
+def changed_files(sub, *, movies=True, graphics=True, es=False, pickup_formats=False):
     """{disc path: new bytes} for every file sub changes."""
     new = {}
     with open(disc.original()[0], "rb") as fh, mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as m:
@@ -81,7 +81,7 @@ def changed_files(sub, *, movies=True, graphics=True, es=False):
                 continue
             b = m[lba * disc.SECTOR:lba * disc.SECTOR + size]
             if path == text.BOOT:
-                boot = text.executable(b, "boot", sub)
+                boot = text.executable(b, "boot", sub, pickup_formats=pickup_formats)
                 new[EBOOT] = sign(patch(gfx.patch_boot(boot) if graphics else boot, es=es))
             elif movie:
                 if not movies:
@@ -151,7 +151,7 @@ def main():
                 es419.media()
     original_media = es and ((a.preview and not a.media_preview) or a.marker)
     new = changed_files(sub, movies=not (a.font_probe or original_media or a.original_movies),
-                        graphics=not original_media, es=es or a.font_probe)
+                        graphics=not original_media, es=es or a.font_probe, pickup_formats=es and not a.marker)
     want = {i for i, e in entries.items() if (marker(e) if a.marker else e["en"])}
     if es and not a.marker:
         want = set(lines)

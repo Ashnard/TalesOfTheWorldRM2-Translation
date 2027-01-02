@@ -33,6 +33,9 @@ class FontTest(unittest.TestCase):
 
     def test_elf(self):
         elf = build.patch(text.sources()[0][1], es=True)
+        for va, size in ((0x41E5F8, 20), (0x41E654, 12)):
+            start = va + 0xc0
+            self.assertEqual(elf[start:start + size + 1], b" " * size + b"\0")
         start = fit.WIDTHS_AT + 0xc0
         rows = list(struct.iter_unpack("<HBB", elf[start:start + 4 * fit.WIDTHS]))
         self.assertEqual(rows, sorted(rows))

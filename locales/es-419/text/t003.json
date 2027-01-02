@@ -2258,9 +2258,10 @@
   "boot.41e664": {
     "source": "2aa76e605829e7a27062077351349177701c168ac58f3e37fe9bf3caf96ab1b3",
     "state": "approved",
-    "review": "6eccecd9759b9c011363e5bdccc29476f94bfde83bf3695c0c313c2571a5bd53",
+    "review": "999a2058ab569c806553226b6e84653a8ea6de96f38e023d2acabc8f118f724f",
     "paragraphs": [
-      "%s Nivel %s HP %s TP %s"
+      "%s Nv%s HP%s TP%s",
+      ""
     ]
   },
   "boot.42ece4": {

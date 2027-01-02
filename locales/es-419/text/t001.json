@@ -2082,9 +2082,9 @@
   "boot.422984": {
     "source": "ee4a7cacd15e1476fecdcccf3c3d140a85ab65c6943862ef3b5a41258fbcf5b9",
     "state": "approved",
-    "review": "02a599b48e6e66019a18631ed5b05324370cb9cb1905b37105ad84b8f67a4021",
+    "review": "02a10adf0aad1df73151950237b9e7a57d8fc19353419de83f1c7cc1ec20d524",
     "paragraphs": [
-      " para ti"
+      "Encontraste %s."
     ]
   },
   "boot.422990": {
@@ -2250,9 +2250,9 @@
   "boot.4275a0": {
     "source": "076268d32df12220c9cd567f280c24420b21067117daf696f1a56d08e19dd0ff",
     "state": "approved",
-    "review": "165d505a4ba92150162c797bcec192b560150d39f6c76c8b5ae947937a05bc09",
+    "review": "33ea6d622e933114b95bb032dbd6b6fd9c2ec8fa6e88c2348004ca650af5d9f9",
     "paragraphs": [
-      " para ti."
+      "Obtuviste %s."
     ]
   },
   "boot.4275b0": {

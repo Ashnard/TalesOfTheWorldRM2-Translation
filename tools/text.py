@@ -165,7 +165,7 @@ def section(va):
     return [name for at, name in SECTIONS if at <= va][-1]
 
 
-def executable(b, stem, sub, span=POOL):
+def executable(b, stem, sub, span=POOL, *, pickup_formats=False):
     e, new = parsed(b), {}
     for va in e.strings(*span):
         s, about = e.raw(va), {"box": section(va) if stem == "boot" else stem}
@@ -176,6 +176,9 @@ def executable(b, stem, sub, span=POOL):
         t = sub(f"{stem}.{va:x}", s, **about)
         if t != s:
             new[va] = t
+    if pickup_formats:
+        import pickups
+        return pickups.insert(e, new)
     return e.replace(new)[0] if new else bytes(b)
 
 

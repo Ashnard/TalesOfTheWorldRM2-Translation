@@ -40,6 +40,14 @@ def patch(image, start, count):
         struct.pack_into("<HBB", image, start + i * 4, *row)
     clamp_top(image)
     patch_menus(image)
+    # Save location and party names overwrite a fixed number of bytes of
+    # padding. Odd-length names can split a two-byte space and break the
+    # PSP's UTF-8 reader. Keep the separate numeric padding cell two bytes.
+    for va, size in ((0x41E5F8, 20), (0x41E654, 12)):
+        at = va + 0xC0
+        if image[at:at + size] != b"\xa1\xa1" * (size // 2):
+            raise ValueError(f"unexpected save padding at {va:#x}")
+        image[at:at + size] = b" " * size
 
 
 def patch_menus(b):

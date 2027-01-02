@@ -99,6 +99,11 @@ MENU_LIMITS = {
 }
 
 
+# The native PSP save formatter copies two bytes for each digit and leading
+# space. An ASCII replacement copies a NUL into the time, HP or TP field.
+SAVE_NUMBER_CELLS = {f"boot.{va:x}" for va in range(0x41E5CC, 0x41E5F8, 4)}
+
+
 def render(entry, group, row):
     state = row.get("state")
     parts = row.get("paragraphs")
@@ -116,11 +121,15 @@ def render(entry, group, row):
     if any(not isinstance(p, str) or "\r" in p or "\n" in p for p in parts):
         raise ValueError("use separate paragraphs for mandatory line breaks")
     raw = unicodedata.normalize("NFC", "\n".join(parts))
+    if entry["id"] in SAVE_NUMBER_CELLS and raw != entry["jp"]:
+        raise ValueError("keep the original two-byte save digit or padding space")
     if (not raw.strip() or re.search(r"[ぁ-ヿ一-鿿]", raw) or
             any(c != "\n" and ord(c) not in fit.widths() for c in raw)):
         raise ValueError("empty text or missing glyph")
     jp = entry["jp"]
-    if CONTROL.findall(raw) != CONTROL.findall(jp) or raw.count("%") != jp.count("%"):
+    # The Spanish pickup patch passes the name as the only format argument.
+    template = "%s" if entry["id"] in ("boot.422984", "boot.4275a0") else jp
+    if CONTROL.findall(raw) != CONTROL.findall(template) or raw.count("%") != template.count("%"):
         raise ValueError("control codes or variables differ")
     if raw.count("#") != jp.count("#") and group.startswith("arena"):
         raise ValueError("arena line separators differ")

@@ -13,6 +13,41 @@ import text
 
 
 class PipelineTests(unittest.TestCase):
+    def test_native_save_number_cells(self):
+        rows = {}
+        for name in ("t003", "t189", "blank01"):
+            rows.update(json.loads((es.HOME / f"text/{name}.json").read_text(encoding="utf-8")))
+        entries = text.load()
+        for i, char in enumerate("0123456789 "):
+            key = f"boot.{0x41e5cc + i * 4:x}"
+            with self.subTest(key=key):
+                entry = entries[key]
+                group = fit.group(entry, "system/rooms")
+                value = es.render(entry, group, rows[key])
+                cell = entry["jp"] if value is None else value
+                self.assertEqual(cell, "０１２３４５６７８９　"[i])
+                self.assertEqual(len(cell.encode("euc_jp")), 2)
+                with self.assertRaisesRegex(ValueError, "two-byte save"):
+                    es.render(entry, group, dict(state="draft", paragraphs=[char]))
+        # The game concatenates these rows, so each must end in one newline.
+        key = "boot.41e664"
+        line = es.render(entries[key], "own", rows[key])
+        self.assertEqual(line.splitlines(keepends=True), [line])
+        self.assertTrue(line.endswith("\n"))
+
+    def test_pickups_take_one_item_name(self):
+        rows = json.loads((es.HOME / "text/t001.json").read_text(encoding="utf-8"))
+        entries = text.load()
+        for key, verb in (("boot.422984", "Encontraste"), ("boot.4275a0", "Obtuviste")):
+            entry = entries[key]
+            line = es.render(entry, "own", rows[key])
+            self.assertEqual(line % "Agua de la armonía", verb + " Agua de la armonía.")
+            for invalid in (" para ti", "%d", "%s %s"):
+                with self.assertRaisesRegex(ValueError, "variables differ"):
+                    es.render(entry, "own", dict(rows[key], paragraphs=[invalid]))
+        with self.assertRaisesRegex(ValueError, "variables differ"):
+            es.render(self.entry, "dialogue", dict(self.row, paragraphs=["Obtuviste %s."]))
+
     def setUp(self):
         self.entry = dict(id="test", jp="テスト", en="English fallback")
         self.row = dict(source=es.digest(self.entry), state="draft", paragraphs=["¡Bienvenido!"])
